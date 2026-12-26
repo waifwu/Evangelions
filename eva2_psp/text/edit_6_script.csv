@@ -1,0 +1,669 @@
+﻿jp,was,en,where,note
+"何？
+","What?!
+","What is it?
+",tev1401.har TEV1401 #0090,"Misato invites Shinji to go on after ""Um...""; she is not shocked"
+"シンジ君。
+","...Shinji-kun.
+","Shinji-kun.
+",cev0117.har CEV0117 #0075,Leading dots only close the pilot roll call of a003; here they simply address him
+"シンジ君。
+","...Shinji-kun.
+","Shinji-kun.
+",cev0117.har CEV0117 #0082,Leading dots only close the pilot roll call of a003; here they simply address him
+"シンジ君。
+","...Shinji-kun.
+","Shinji-kun.
+",cev0117.har CEV0117 #0083,Leading dots only close the pilot roll call of a003; here they simply address him
+"シンジ君。
+","...Shinji-kun.
+","Shinji-kun.
+",cev0117.har CEV0117 #0084,Leading dots only close the pilot roll call of a003; here they simply address him
+"シンジ君。
+","...Shinji-kun.
+","Shinji-kun.
+",cev0117.har CEV0117 #0085,Leading dots only close the pilot roll call of a003; here they simply address him
+"シンジ君。
+","...Shinji-kun.
+","Shinji-kun.
+",cev0117.har CEV0117 #0086,Leading dots only close the pilot roll call of a003; here they simply address him
+"シンジ君。
+","...Shinji-kun.
+","Shinji-kun.
+",cev0117.har CEV0117 #0087,Leading dots only close the pilot roll call of a003; here they simply address him
+"シンジ君。
+","...Shinji-kun.
+","Shinji-kun.
+",cev0117.har CEV0117 #0088,Leading dots only close the pilot roll call of a003; here they simply address him
+"シンジ君。
+","...Shinji-kun.
+","Shinji-kun.
+",tev1313.har TEV1313 #0004,Leading dots only close the pilot roll call of a003; here they simply address him
+"シンジ君。
+","...Shinji-kun.
+","Shinji-kun.
+",tev1315.har TEV1315 #0000,Leading dots only close the pilot roll call of a003; here they simply address him
+"碇シンジ。
+","...Shinji Ikari.
+","Shinji Ikari.
+",levent.har LE004 #0008,"Plain answer to ""...Who?""; leading dots belong to the roll call of a003"
+"惣流・アスカ・ラングレー。
+","...Asuka Langley Soryu.
+","Asuka Langley Soryu.
+",levent.har LE004 #0018,"Plain answer to ""Who's there?""; leading dots belong to the roll call of a003"
+"綾波レイ。
+","...Rei Ayanami.
+","Rei Ayanami.
+",levent.har LE004 #0024,"Plain answer to ""Who are you?""; leading dots belong to the roll call of a003"
+"フフ…。
+","Heh...
+","Hehe...
+",cev0817.har CEV0817 #0019,"Maya giggles about the date; ""Heh..."" is Kaworu's smirk"
+"このまま膠着状態を
+続けるしかないか…。
+","Guess all we can do is
+keep this stalemate going...
+","I suppose all we can do is
+keep this stalemate going...
+",a006.har A006 #0031,"Fuyutsuki speaks here; ""Guess"" is Misato's casual voice"
+"はい。
+","Yes.
+","Yes, I have one.
+",f013.har F013 #0040,Ritsuko raises her hand when Tokita asks for questions; no yes/no question
+"はい。
+","Yes.
+","Yes, I have one.
+",tev0505.har TEV0505 #0029,Ritsuko raises her hand when Tokita asks for questions; no yes/no question
+"はい。
+","Yes.
+","Yes?
+",f014.har F014 #0059,"Answers being called, before hearing what is wanted"
+"はい。
+","Yes.
+","Yes?
+",tev0405.har TEV0405 #0163,"Answers being called, before hearing what is wanted"
+"はい。
+","Yes.
+","Yes, sir.
+",tev1302.har TEV1302 #0020,"Accepts Keel's ban and dismissal; bare ""Yes."" reads as contradicting him"
+"はい。
+","Yes.
+","Yes, sir.
+",tev1302.har TEV1302 #0022,"Accepts Keel's ban and dismissal; bare ""Yes."" reads as contradicting him"
+"はい。
+","Yes.
+","Here.
+",imtext.bin IM0264 string 34,"Handing something over (neighbours ""Here you go.""), not answering yes"
+"はい。
+","Yes.
+","Here.
+",imtext.bin IM0264 string 35,"Handing something over (neighbours ""Here you go.""), not answering yes"
+"はい。
+","Yes.
+","Here.
+",imtext.bin IM0264 string 42,"Handing something over (neighbours ""Here you go.""), not answering yes"
+"はい。
+","Yes.
+","Here.
+",imtext.bin IM0264 string 43,"Handing something over (neighbours ""Here you go.""), not answering yes"
+"はい。
+","Yes.
+","Here.
+",imtext.bin IM0264 string 46,"Handing something over (neighbours ""Here you go.""), not answering yes"
+"はい。
+","Yes.
+","Here.
+",imtext.bin IM0264 string 56,"Handing something over (neighbours ""Here you go.""), not answering yes"
+"はい。
+","Yes.
+","Here.
+",imtext.bin IM0264 string 57,"Handing something over (neighbours ""Here you go.""), not answering yes"
+"ああ…。
+","Yeah...
+","Yes...
+",bs008.har BS008 #0002,"Gendo to Fuyutsuki's ""We won.""; ""Yeah"" is not his voice"
+"ああ…。
+","Yeah...
+","No...
+",e003.har E003 #0006,"Agrees with ""Not catching anything..."", so English needs No"
+"ああ…。
+","Yeah...
+","Ah...
+",imtext.bin IM1577 string 9,"Absent-minded sound when he was not listening, not an agreement; not his voice"
+"はい、わかりました。
+","Yes, I understand.
+","Yes, certainly.
+",imtext.bin IM0264 string 17,"Agrees to fetch something he was asked for, not that he understood"
+"…はい。
+","...Yes.
+","...Yes?
+",cev0702.har CEV0702 #0008,"Opens the scene answering Ritsuko's call, so it is a question"
+"はい…。
+","Yes...
+","Yes...?
+",tev0505.har TEV0505 #0009,"Answers Misato calling his name, before she says why"
+"…シンジ君にはわからないよ。
+","...Shinji-kun won't understand.
+","...You wouldn't understand,
+Shinji-kun.
+",bs999.har BS999 #1433,He says this to Shinji's face; it read as about someone else
+"…シンジ君にはわからないよ。
+","...Shinji-kun won't understand.
+","...You wouldn't understand,
+Shinji-kun.
+",bs999.har BS999 #1438,He says this to Shinji's face; it read as about someone else
+"そう。
+","Yes.
+","I see.
+",tev1205.har TEV1205 #0035,Ritsuko says she is leaving; no question here for a yes
+"そんな事ないよ。
+","Not at all.
+","No, I didn't mind.
+",cev0103.har CEV0103 #0058,"After ""Did you not like it?"", ""Not at all"" says he hated it"
+"そうですね。
+",That's right.,"I suppose so.
+",imtext.bin IM0580 string 7,"Answers whether she watches or likes the show, not a fact to confirm"
+"…うん。
+","...Yeah.
+","...Okay.
+",cev0112.har CEV0112 #0033,"Accepts his invitation to sit beside him, not a yes to a question"
+"いいですよ。
+",It's fine.,"Sure.
+",imtext.bin IM0264 string 1,"Agrees to fetch something on request; ""It's fine"" reads as refusing"
+"いいですよ。
+",It's fine.,"Sure.
+",imtext.bin IM0264 string 25,"Agrees to fetch something on request; ""It's fine"" reads as refusing"
+"いいですよ。
+",It's fine.,"Sure.
+",imtext.bin IM0264 string 27,"Agrees to fetch something on request; ""It's fine"" reads as refusing"
+"そうなんですか？
+",Is that right?,"Really?
+",cev0108.har CEV0108 #0064,"Surprised at Maya's confession; ""Is that right?"" sounds doubting and cool"
+"ハイ。
+","Okay.
+","Hello?
+",tev0214.har TEV0214 #0003,"He is picking up the phone, not agreeing to anything"
+"ハイ。
+","Okay.
+","Yes.
+",tev1603.har TEV1603 #0065,"Maya on duty answering Ritsuko's grave decision; ""Okay"" is too casual"
+"そうか。
+","I see.
+","All right, then.
+",cev0111.har CEV0111 #0015,"Accepts Shinji's invitation to come in; ""I see"" does not answer it"
+"…そうですか？
+","...You think so?
+","...Is that so?
+",imtext.bin IM1525 string 5,"Doubts a rumor she was told, not somebody's opinion"
+"うん。
+","Yeah.
+","Yeah?
+",cev0112.har CEV0112 #0009,"Prompts Hikari to go on after ""Ikari-kun, um...""; nothing to say yes to"
+"ミサトがフロアに設置された
+爆破装置に手をかけた。▽
+自分が遠くに行ったのを確認して、
+パスワードを入力する。
+","Misato reached for the explosive
+device set in the floor.▽
+Once sure they were clear,
+she entered the password.
+","Misato reached for the explosive
+device set in the floor.▽
+Once sure I was far enough
+away, she entered the password.
+",cev0116.har CEV0116 #0143,"The pilot narrates and is the one getting clear: I, not they"
+"ミサトがフロアに設置された
+爆破装置に手をかけた。▽
+自分が遠くに行ったのを確認して、
+パスワードを入力する。
+","Misato reached for the explosive
+device set in the floor.▽
+Once sure they were clear,
+she entered the password.
+","Misato reached for the explosive
+device set in the floor.▽
+Once sure I was far enough
+away, she entered the password.
+",cev0116.har CEV0116 #0236,"The pilot narrates and is the one getting clear: I, not they"
+"ミサトがフロアに設置された
+爆破装置に手をかけた。▽
+自分が遠くに行ったのを確認して、
+パスワードを入力する。
+","Misato reached for the explosive
+device set in the floor.▽
+Once sure they were clear,
+she entered the password.
+","Misato reached for the explosive
+device set in the floor.▽
+Once sure I was far enough
+away, she entered the password.
+",tev1903.har TEV1903 #0136,"The pilot narrates and is the one getting clear: I, not they"
+"ミサトがフロアに設置された
+爆破装置に手をかけた。▽
+自分が遠くに行ったのを確認して、
+パスワードを入力する。
+","Misato reached for the explosive
+device set in the floor.▽
+Once sure they were clear,
+she entered the password.
+","Misato reached for the explosive
+device set in the floor.▽
+Once sure I was far enough
+away, she entered the password.
+",cev1210.har CEV1210 #0238,"The pilot narrates and is the one getting clear: I, not they"
+"ミサトがフロアに設置された
+爆破装置に手をかけた。▽
+自分が遠くに行ったのを確認して、
+パスワードを入力する。
+","Misato reached for the explosive
+device set in the floor.▽
+Once sure they were clear,
+she entered the password.
+","Misato reached for the explosive
+device set in the floor.▽
+Once sure I was far enough
+away, she entered the password.
+",cev1210.har CEV1210 #0397,"The pilot narrates and is the one getting clear: I, not they"
+"ミサトがフロアに設置された
+爆破装置に手をかけた。▽
+自分が遠くに行ったのを確認して、
+パスワードを入力する。
+","Misato reached for the explosive
+device set in the floor.▽
+Once sure they were clear,
+she entered the password.
+","Misato reached for the explosive
+device set in the floor.▽
+Once sure I was far enough
+away, she entered the password.
+",f042.har F042 #0899,"The pilot narrates and is the one getting clear: I, not they"
+"ミサトがフロアに設置された
+爆破装置に手をかけた。▽
+自分が遠くに行ったのを確認して、
+パスワードを入力する。
+","Misato reached for the explosive
+device set in the floor.▽
+Once sure they were clear,
+she entered the password.
+","Misato reached for the explosive
+device set in the floor.▽
+Once sure I was far enough
+away, she entered the password.
+",f042.har F042 #1020,"The pilot narrates and is the one getting clear: I, not they"
+"ごめんなさい…。
+何度もそうつぶやいた。▽
+自分なんか、居なくなればいい。
+消えてしまえばいい。▽
+いつもそんな事ばかり考えていた
+自分を、命を捨ててまで助けて
+くれた。▽
+ごめんなさい、ありがとう。
+もう、そんな馬鹿な事は考えない。
+そんな迷いには屈しない。▽
+ただ今は、この現実を真っ向から
+受け止めよう。
+そして、勝とう…。
+","I'm sorry... I whispered
+it over and over.▽
+It would be better if I weren't
+here. I should just disappear.▽
+I was always thinking that way,
+and she gave her life to save me.▽
+I'm sorry. Thank you. I won't
+think such stupid things anymore.
+I won't give in to those doubts.▽
+For now, I'll face this reality
+head-on. And I will win...
+","I'm sorry... I whispered
+it over and over.▽
+It would be better if I weren't
+here. I should just disappear.▽
+I was always thinking that way,
+and someone gave their life
+to save me.▽
+I'm sorry. Thank you. I won't
+think such stupid things anymore.
+I won't give in to those doubts.▽
+For now, I'll face this reality
+head-on. And I will win...
+",cev1210.har CEV1210 #0348,"The rescuer may be Hyuga or Aoba here, so not ""she"""
+"ごめんなさい…。
+何度もそうつぶやいた。▽
+自分なんか、居なくなればいい。
+消えてしまえばいい。▽
+いつもそんな事ばかり考えていた
+自分を、命を捨ててまで助けて
+くれた。▽
+ごめんなさい、ありがとう。
+もう、そんな馬鹿な事は考えない。
+そんな迷いには屈しない。▽
+ただ今は、この現実を真っ向から
+受け止めよう。
+そして、勝とう…。
+","I'm sorry... I whispered
+it over and over.▽
+It would be better if I weren't
+here. I should just disappear.▽
+I was always thinking that way,
+and she gave her life to save me.▽
+I'm sorry. Thank you. I won't
+think such stupid things anymore.
+I won't give in to those doubts.▽
+For now, I'll face this reality
+head-on. And I will win...
+","I'm sorry... I whispered
+it over and over.▽
+It would be better if I weren't
+here. I should just disappear.▽
+I was always thinking that way,
+and someone gave their life
+to save me.▽
+I'm sorry. Thank you. I won't
+think such stupid things anymore.
+I won't give in to those doubts.▽
+For now, I'll face this reality
+head-on. And I will win...
+",f042.har F042 #0979,"The rescuer may be Hyuga or Aoba here, so not ""she"""
+"なあに？
+",What?,"What is it?
+",imtext.bin IM0260 string 14,"Maya answering someone who wants her; a bare ""What?"" is brusque, not her soft なあに"
+"はい、どうぞ。
+","Yes, come in.
+","Here you go.
+",imtext.bin IM0264 string 30,"handing over a thing that was asked for, not answering a knock"
+"はい、どうぞ。
+","Yes, come in.
+","Here you go.
+",imtext.bin IM0264 string 45,"handing over a thing that was asked for, not answering a knock"
+"そうですか。
+",Is that so.,"I see.
+",tev1509.har TEV1509 #0008,"accepts an answer or a withdrawn offer; ""Is that so."" sounds doubting or cold here"
+"そうですか。
+",Is that so.,"I see.
+",imtext.bin IM0192 string 7,"accepts an answer or a withdrawn offer; ""Is that so."" sounds doubting or cold here"
+"そうですか。
+",Is that so.,"I see.
+",imtext.bin IM0193 string 6,"accepts an answer or a withdrawn offer; ""Is that so."" sounds doubting or cold here"
+"そうですか。
+",Is that so.,"I see.
+",imtext.bin IM0193 string 14,"accepts an answer or a withdrawn offer; ""Is that so."" sounds doubting or cold here"
+"…え。
+","...Huh.
+","...Huh?
+",cev0704.har CEV0704 #0029,startled by what was just said; with a full stop it reads as a musing
+"…え。
+","...Huh.
+","...Huh?
+",cev1427.har CEV1427 #0073,startled by what was just said; with a full stop it reads as a musing
+"え…。
+",Eh...,"What...
+",cev1310.har CEV1310 #0005,"shock at the news that Toji is dead; ""Eh..."" reads as a shrug"
+"え…。
+",Eh...,"What...
+",cev1420.har CEV1420 #0007,"shock at the news that Toji is dead; ""Eh..."" reads as a shrug"
+"え…。
+",Eh...,"What...
+",cev1428.har CEV1428 #0007,"shock at the news that Toji is dead; ""Eh..."" reads as a shrug"
+"いえ…。
+","No...
+","Not at all...
+",f049.har F049 #0061,"staff member waving off Fuyutsuki's apology; ""No..."" answers nothing here"
+"うん…。
+","Yeah...
+","No...
+",f044.har F044 #0091,"agrees that he does not remember (""Don't you remember?""); ""Yeah"" says he does"
+"うん…。
+","Yeah...
+","Yes...
+",tev1905.har TEV1905 #0076,"Rei speaking; ""Yeah..."" is not her voice"
+"うん…。
+","Yeah...
+","Yes...
+",imtext.bin IM1572 string 6,"Rei speaking; ""Yeah..."" is not her voice"
+"はい。
+詳しくは追って報告いたします。
+","Understood. I'll report
+the details shortly.
+","Yes. I will report
+the details shortly.
+",f020.har F020 #0020,"answers the question whether a countermeasure has been devised, so yes, not Understood"
+"はい。
+詳しくは追って報告いたします。
+","Understood. I'll report
+the details shortly.
+","Yes. I will report
+the details shortly.
+",f020.har F020 #0021,"answers the question whether a countermeasure has been devised, so yes, not Understood"
+"はい。
+詳しくは追って報告いたします。
+","Understood. I'll report
+the details shortly.
+","Yes. I will report
+the details shortly.
+",f020.har F020 #0022,"answers the question whether a countermeasure has been devised, so yes, not Understood"
+"はい。
+詳しくは追って報告いたします。
+","Understood. I'll report
+the details shortly.
+","Yes. I will report
+the details shortly.
+",f020.har F020 #0023,"answers the question whether a countermeasure has been devised, so yes, not Understood"
+"はい。
+詳しくは追って報告いたします。
+","Understood. I'll report
+the details shortly.
+","Yes. I will report
+the details shortly.
+",f020.har F020 #0024,"answers the question whether a countermeasure has been devised, so yes, not Understood"
+"どうしたというのだ！？
+","What's going on!?
+","What's the matter with you!?
+",imtext.bin IM0116 string 38,"said to someone who pulled away from him, not about an event going on"
+"いずれ報告するつもりでしたが、
+今回は緊急を要し、実戦での使用に
+踏み切りました。
+","I intended to report, but this
+time was urgent so I made the
+call to use it in actual combat.
+","We intended to report, but this
+time was urgent, so we decided
+to use it in actual combat.
+",f019.har F019 #0014,a staff operator speaks for NERV; she did not make that call herself
+"もういいの？
+","Are you feeling better?
+","Have you had enough?
+",levent.har LE007 #0012,"his mother's voice asks if he wants to stop; he answers ""I've had enough"", nobody was ill"
+"もういいの？
+","Are you feeling better?
+","Have you had enough?
+",levent.har LE008 #0012,"his mother's voice asks if he wants to stop; he answers ""I've had enough"", nobody was ill"
+"もういいの？
+","Are you feeling better?
+","Have you had enough?
+",levent.har LE010 #0011,"his mother's voice asks if he wants to stop; he answers ""I've had enough"", nobody was ill"
+"もういいの？
+","Are you feeling better?
+","Have you had enough?
+",levent.har LE007 #0017,"his mother's voice asks if he wants to stop; he answers ""I've had enough"", nobody was ill"
+"もういいの？
+","Are you feeling better?
+","Have you had enough?
+",levent.har LE008 #0017,"his mother's voice asks if he wants to stop; he answers ""I've had enough"", nobody was ill"
+"もういいの？
+","Are you feeling better?
+","Have you had enough?
+",levent.har LE010 #0016,"his mother's voice asks if he wants to stop; he answers ""I've had enough"", nobody was ill"
+"もういいの？
+","Are you feeling better?
+","Can I go now?
+",tev1506.har TEV1506 #0016,"Misato, held by Security, asks the guard if it is over; nobody was ill"
+"何だ…。
+","Huh, is that it...
+","What is it...
+",imtext.bin IM0103 string 9,Gendo asks what is the matter; not a disappointed remark as in the other places
+"何だ…。
+","Huh, is that it...
+","What is it...
+",imtext.bin IM0222 string 2,Gendo asks what is the matter; not a disappointed remark as in the other places
+"あ、はい…。
+","Oh, yes...
+","Oh, okay...
+",tev0503.har TEV0503 #0020,Shinji takes in Ritsuko's instruction; there is no question to say yes to
+"…まさか。
+","...No way.
+","...It can't be.
+",tev1508.har TEV1508 #0009,Hyuga fears something happened to Misato; not disbelief at a guess
+"…どうした？
+",...What happened?,"...What's wrong?
+",imtext.bin IM0126 string 11,"Asks what is the matter with the other person, not what took place"
+"…どうした？
+",...What happened?,"...What's wrong?
+",imtext.bin IM0143 string 9,"Asks what is the matter with the other person, not what took place"
+"すまない…。
+",Sorry...,"Thank you...
+",imtext.bin IM0653 string 9,"Gendo is thanking someone for accepting his gift, not apologizing"
+"…すまんな。
+",...Sorry about that.,"...I appreciate it.
+",imtext.bin IM0219 string 10,"Gendo is thanking someone for allowing a study break, not apologizing"
+"どうした？
+",What's wrong?,"What happened?
+",imtext.bin IM1545 string 9,"Said to someone in a cheerful mood, so nothing is wrong"
+"はい、いいですよ。
+","Yes, that's fine.","Yes, of course.
+",imtext.bin IM0264 string 21,Agrees to fetch something; 'that's fine' reads as giving permission
+"ああ、いいよ。
+","Yeah, that's fine.","Sure, no problem.
+",imtext.bin IM0264 string 26,Agrees to fetch something; 'that's fine' reads as giving permission
+"どうぞ。
+",Here you go.,"Go ahead.
+",imtext.bin IM1280 string 5,Invites the other to speak; nothing is being handed over here
+"いただきます。
+",Don't mind if I do.,"Thank you for the food.
+",imtext.bin IM0341 string 1,"Plain words before a meal, not a jaunty yes to an offer; jars for Rei"
+"いただきます。
+",Don't mind if I do.,"Thank you for the food.
+",imtext.bin IM0341 string 3,"Plain words before a meal, not a jaunty yes to an offer; jars for Rei"
+"いただきます。
+",Don't mind if I do.,"Thank you for the food.
+",imtext.bin IM0341 string 7,"Plain words before a meal, not a jaunty yes to an offer; jars for Rei"
+"いただきます。
+",Don't mind if I do.,"Thank you for the food.
+",imtext.bin IM0341 string 8,"Plain words before a meal, not a jaunty yes to an offer; jars for Rei"
+"いただきます。
+",Don't mind if I do.,"Thank you for the food.
+",imtext.bin IM0341 string 13,"Plain words before a meal, not a jaunty yes to an offer; jars for Rei"
+"いただきます。
+",Don't mind if I do.,"Thank you for the food.
+",imtext.bin IM0341 string 26,"Plain words before a meal, not a jaunty yes to an offer; jars for Rei"
+"いただきます。
+",Don't mind if I do.,"Thank you for the food.
+",imtext.bin IM0341 string 39,"Plain words before a meal, not a jaunty yes to an offer; jars for Rei"
+"いただきます。
+",Don't mind if I do.,"Thank you for the food.
+",imtext.bin IM0341 string 16,"Plain words before a meal, not a jaunty yes to an offer; jars for Rei"
+"いただきます。
+",Don't mind if I do.,"Thank you for the food.
+",imtext.bin IM0341 string 29,"Plain words before a meal, not a jaunty yes to an offer; jars for Rei"
+"いただきます。
+",Don't mind if I do.,"Thank you for the food.
+",imtext.bin IM0586 string 1,"Plain words before a meal, not a jaunty yes to an offer; jars for Rei"
+"いただきます。
+",Don't mind if I do.,"Thank you for the food.
+",imtext.bin IM0588 string 19,"Plain words before a meal, not a jaunty yes to an offer; jars for Rei"
+"…はぁ。
+",...Sigh.,"...Phew.
+",imtext.bin IM0341 string 52,A breath of relief or contentment here; 'Sigh' reads as displeased
+"…はぁ。
+",...Sigh.,"...Phew.
+",imtext.bin IM0350 string 13,A breath of relief or contentment here; 'Sigh' reads as displeased
+"…はぁ。
+",...Sigh.,"...Phew.
+",imtext.bin IM0575 string 7,A breath of relief or contentment here; 'Sigh' reads as displeased
+"…はぁ。
+",...Sigh.,"...Phew.
+",imtext.bin IM0578 string 15,A breath of relief or contentment here; 'Sigh' reads as displeased
+"…はぁ。
+",...Sigh.,"...Phew.
+",imtext.bin IM1498 string 15,A breath of relief or contentment here; 'Sigh' reads as displeased
+"…はぁ。
+",...Sigh.,"...Phew.
+",imtext.bin IM1499 string 15,A breath of relief or contentment here; 'Sigh' reads as displeased
+"…はぁ。
+",...Sigh.,"...Phew.
+",imtext.bin IM0592 string 13,A breath of relief or contentment here; 'Sigh' reads as displeased
+"…はぁ。
+",...Sigh.,"...Phew.
+",imtext.bin IM0603 string 11,A breath of relief or contentment here; 'Sigh' reads as displeased
+"…どうぞ。
+",...Go ahead.,"...Here.
+",imtext.bin IM1353 string 5,Rei hands over an item the other asked for; not 'go ahead'
+"ほな、お邪魔します。
+","Well then, don't mind me.","Well then, pardon the intrusion.
+",imtext.bin IM0614 string 12,"Toji is entering someone's home, not squeezing in beside them"
+"そ、そうですか…。
+",I-I see...,"R-really...?
+",imtext.bin IM0519 string 1,"Shinji is bashful at a compliment, not taking in news"
+"そうだね。
+",Sure.,"Yeah, that's right.
+",imtext.bin IM1500 string 5,Agrees with what was said; 'Sure' accepts a proposal
+"そうですね…。
+","Let's see...
+","I suppose so...
+",imtext.bin IM1501 string 9,Rei agrees with the other's story; she is not thinking of an answer
+"…。$m
+レイは無視した。
+","......$m
+Rei ignored her.
+","......$m
+Rei ignored the invitation.
+",imtext.bin IM1251 string 3,"Anyone may be asking her to come along, so 'her' is wrong"
+"そうね…。
+","I see...
+","You're right...
+",imtext.bin IM1542 string 6,"Rei admits to a reproach about her low AT, not taking in news"
+"そうだな。
+","Indeed.
+","Yeah, that's right.
+",imtext.bin IM1571 string 18,Aoba talks casually; 'Indeed' is Gendo's and Fuyutsuki's voice
+"第$d使徒
+","The $dth Angel
+","The $drd Angel
+",n000.har N000 #0011,"the number is written as a bare digit and Sachiel is the 3rd: it read ""The 3th Angel"""
+"第$d使徒
+","The $dth Angel
+","The $drd Angel
+",n000.har N000 #0012,"the number is written as a bare digit and Sachiel is the 3rd: it read ""The 3th Angel"""
+"第$d使徒、第３新東京市
+$fエリア付近に出現。
+","The $dth Angel has appeared
+near area $f of Tokyo-3.
+","The $drd Angel has appeared
+near area $f of Tokyo-3.
+",a000.har A000 #0009,"the number is written as a bare digit and Sachiel is the 3rd: it read ""The 3th Angel"""
+"第$d使徒、第３新東京市
+$fエリア付近に出現。
+","The $dth Angel has appeared
+near area $f of Tokyo-3.
+","The $drd Angel has appeared
+near area $f of Tokyo-3.
+",a000.har A000 #0010,"the number is written as a bare digit and Sachiel is the 3rd: it read ""The 3th Angel"""
+"第$d使徒、$e。
+殲滅を確認しました！
+","The $dth Angel, $e.
+Target neutralization confirmed!
+","Angel No. $d, $e.
+Target neutralization confirmed!
+",bs031.har BS031 #0002,"said of every Angel, the 3rd too: a wording that fits any number"
+"第$d使徒、$e。
+殲滅を確認しました！
+","The $dth Angel, $e.
+Target neutralization confirmed!
+","Angel No. $d, $e.
+Target neutralization confirmed!
+",bs031.har BS031 #0003,"said of every Angel, the 3rd too: a wording that fits any number"
+"日向君。
+","Hyuga.
+","Hyuga-kun.
+",f042.har F042 #0235,"Fuyutsuki says 日向君, as with Aoba-kun next to it"
+"はあ、そうですね。
+","Yes, that's right.","Yeah, I suppose so.",imtext.bin IM0580 string 19,"Kaji on whether he watches the show, not a fact to confirm"

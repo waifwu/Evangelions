@@ -1,0 +1,33 @@
+### DB03  ダミープラグ：最深度情報   [NERV database]
+[DB-03-23]
+JP: ダミープラグ：最深度情報↵情報コード：ＡＫ４ＺＱ３２６↵↵　ダミーシステムとは、研究の末開発された↵人工的な魂である。↵　ただ機能的には大幅に劣り、エヴァを動か↵すという程度の機能しか持たせられなかった。
+EN: Dummy Plug: Top Secret↵Info Code: ＡＫ４ＺＱ３２６↵$n　The dummy system is an artificial soul↵developed through research. 　But it↵is greatly inferior in function, able$nto be given only enough↵capacity to move an Eva.
+[DB-03-9086]
+JP: ダミープラグ：最深度情報↵情報コード：ＡＫ４ＺＱ３２６↵↵　ダミーシステムとは、研究の末開発された↵人工的な魂である。↵　ただ機能的には大幅に劣り、エヴァを動か↵すという程度の機能しか持たせられなかった。
+EN: I couldn't quite grasp it.
+
+### DB00  ジオフロント：広報公開情報   [NERV database]
+[DB-00-24]
+JP: ジオフロント：広報公開情報↵情報コード：ＫＺＷＯＵＶＴＡ↵↵　第３新東京市の地下に存在し、ネルフ本部↵施設が建築された謎の巨大な地下空間。↵　直径６キロ、高さ０．９キロの半球型の↵空間だが、現在はその８９％が埋没している。↵　地上の集光ブロックから光ファイバーに↵より太陽光が送り込まれ、地上と同様の明る↵さを保つ。$n↵ジオフロント：広報公開情報↵情報コード：ＫＺＷＯＵＶＴＡ↵↵　建築されているのは、ネルフの施設が↵ほとんどだが、民間人の避難シェルターも↵存在する。
+EN: Geofront: Public Disclosure↵Info Code: ＫＺＷＯＵＶＴＡ↵$n　A mysterious vast underground↵space beneath Tokyo-3, where↵NERV HQ facilities were built.$n　A hemispherical space 6 km across and↵0.9 km high, though 89% is now buried.$n　Sunlight is fed from surface↵light-collecting blocks via optical fiber,↵keeping brightness like the surface.$nGeofront: Public Disclosure↵Info Code: ＫＺＷＯＵＶＴＡ↵$n　Most of what is built here is↵NERV facilities, but civilian↵evacuation shelters exist too.
+
+### DB01  ジオフロント：一般情報   [NERV database]
+[DB-01-24]
+JP: ジオフロント：一般情報↵情報コード：ＱＥＭＸＱＵＬＡ↵↵　ネルフ本部があるジオフロントとは別に、↵南極にもジオフロントは存在した。↵　そして、その中にはアダムと称される↵第一使徒が発見された。
+EN: Geofront: General Info↵Info Code: ＱＥＭＸＱＵＬＡ↵$n　Apart from the Geofront↵where NERV HQ sits, a Geofront↵existed in Antarctica as well.$n　And within it, the First Angel↵called Adam was discovered.
+[DB-01-9087]
+JP: ジオフロント：一般情報↵情報コード：ＱＥＭＸＱＵＬＡ↵↵　ネルフ本部があるジオフロントとは別に、↵南極にもジオフロントは存在した。↵　そして、その中にはアダムと称される↵第一使徒が発見された。
+EN: Let's see,↵what should I ask for as a reward?
+
+### DB02  ジオフロント：非公開情報   [NERV database]
+[DB-02-24]
+JP: ジオフロント：非公開情報↵情報コード：Ｈ８Ｔ８ＵＨＺＶ↵↵　ジオフロントの正体は、ネルフ本部が↵あるものを「黒い月」、南極のものを↵「白い月」という。↵　黒い月にはリリス、白い月にはアダムが↵入っている。
+EN: Geofront: Classified↵Info Code: Ｈ８Ｔ８ＵＨＺＶ↵$n　The true nature of the Geofront: the↵one at NERV HQ is called the "Black Moon,"↵the Antarctic one the "White Moon."$n　The Black Moon holds Lilith,↵the White Moon holds Adam.
+[DB-02-9085]
+JP: ジオフロント：非公開情報↵情報コード：Ｈ８Ｔ８ＵＨＺＶ↵↵　ジオフロントの正体は、ネルフ本部が↵あるものを「黒い月」、南極のものを↵「白い月」という。↵　黒い月にはリリス、白い月にはアダムが↵入っている。
+EN: What's the matter, mumbling↵like that... If something's on↵your mind, feel free to say it.
+
+### DB03  ジオフロント：最深度情報   [NERV database]
+[DB-03-24]
+JP: ジオフロント：最深度情報↵情報コード：ＯＮＫＫＣＯＺ５↵↵　まず、アダムを入れた白い月が地球に↵落ち、本来別の星系に行くはずだった黒い↵月が地球重力に囚われて、地面に激突して↵バウンドした後、地球の周囲を巡る衛星に↵なった。↵　リリスを入れた黒い月は、残骸だけを↵残して天に残り、中の種たるリリスは、↵地球に着床した。$n↵ジオフロント：最深度情報↵情報コード：ＯＮＫＫＣＯＺ５↵↵　リリスが落ちたのは今で言う南極付近↵だったと思われるが、そのあとのプレート↵移動によって、最終的には日本の箱根付近↵にまで移動することになる。↵　箱根の大空洞はそれであり、後のネルフ↵本部は、ここに作られることになった。
+EN: Geofront: Top Secret↵Info Code: ＯＮＫＫＣＯＺ５↵$n　First, the White Moon holding↵Adam fell to Earth; the Black↵Moon, meant to go to another$nstar system, was caught by Earth's↵gravity, slammed into the ground, bounced,↵and became a satellite orbiting Earth.$n　The Black Moon holding Lilith left only↵wreckage in the sky, and its inner seed,↵Lilith, implanted on Earth.$nGeofront: Top Secret↵Info Code: ＯＮＫＫＣＯＺ５↵$n　Lilith is thought to have fallen↵near what is now Antarctica,↵but through later plate$nmovement it ultimately moved to↵near Hakone, Japan. 　The great↵cavern of Hakone is that, and the$nlater NERV HQ came to be built here.

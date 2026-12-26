@@ -1,0 +1,229 @@
+=== FIX 1 ===
+id: MW-03-00145    kind: Diary phrase    scene: MW section 3     speaker: Asuka / Rei / Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Kensuke / Kaworu
+limits: one line, no line break; at most 22 bytes
+THE ROW:
+    JP: 今朝、
+    EN now: Today,
+what is wrong (wrong_meaning): JP 今朝 means 'this morning'; EN 'Today,' loses the time of day and duplicates the separate 今日 phrase.
+second judge: a real but small inaccuracy. 今朝 is 'this morning'; 'Today,' loses the time of day.
+suggested English: This morning,
+
+=== FIX 2 ===
+id: MW-04-00246    kind: Diary phrase    scene: MW section 4     speaker: Gendo / Fuyutsuki
+limits: one line, no line break; at most 30 bytes
+THE ROW:
+    JP: 葛城一尉の自宅
+    EN now: Lt. K's House
+what is wrong (wrong_term): JP 葛城一尉 is Captain Katsuragi (一尉 = Captain); EN gives 'Lt.'.
+suggested English: Capt. K's House
+
+=== FIX 3 ===
+id: MW-04-00264    kind: Diary phrase    scene: MW section 4     speaker: Gendo / Fuyutsuki
+limits: one line, no line break; at most 30 bytes
+THE ROW:
+    JP: 葛城一尉の部屋
+    EN now: Lt. K's Room
+what is wrong (wrong_term): JP 葛城一尉 is Captain Katsuragi (一尉 = Captain); EN gives 'Lt.'.
+suggested English: Capt. K's Room
+
+=== FIX 4 ===
+id: MW-04-00269    kind: Diary phrase    scene: MW section 4     speaker: Shinji / Asuka / Rei / Gendo / Fuyutsuki / Hikari / Toji / Kensuke / Kaworu
+limits: one line, no line break; at most 22 bytes
+THE ROW:
+    JP: 司令室
+    EN now: Bridge
+what is wrong (wrong_meaning): JP 司令室 is the Commander's office; EN 'Bridge' suggests the command bridge (発令所, given as 'Ops' elsewhere).
+second judge: a real but small inaccuracy. 司令室 is the commander's room; 'Bridge' suggests the command center (発令所, 'Ops'), a small location mismatch in a diary label.
+suggested English: Cmdr's Room
+
+=== FIX 5 ===
+id: MW-04-00373    kind: Diary phrase    scene: MW section 4     speaker: all
+limits: one line, no line break; at most 30 bytes
+THE ROW:
+    JP: ドイツ第３支部
+    EN now: Germany HQ3
+what is wrong (wrong_term): JP ドイツ第３支部 is NERV's German 3rd Branch; EN 'Germany HQ3' calls it a headquarters.
+suggested English: Germany Br. 3
+
+=== FIX 6 ===
+id: MW-04-00391    kind: Diary phrase    scene: MW section 4     speaker: all
+limits: one line, no line break; at most 24 bytes
+THE ROW:
+    JP: 天井ビル
+    EN now: Roof
+what is wrong (wrong_meaning): JP 天井ビル refers to the inverted 'ceiling buildings' hanging in the Geofront; EN 'Roof' suggests a rooftop.
+second judge: a real but small inaccuracy. 天井ビル are the inverted ceiling buildings of the Geofront; 'Roof' suggests a rooftop.
+suggested English: Ceiling Bldgs
+
+=== FIX 7 ===
+id: MW-06-00591    kind: Diary phrase    scene: MW section 6     speaker: Shinji / Asuka / Rei / Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji / Kaworu
+limits: one line, no line break; at most 22 bytes
+THE ROW:
+    JP: 零号機
+    EN now: Unit00
+what is wrong (wrong_term): 零号機 is Unit-00 in established usage, and the other units in this batch are written Unit-01 to Unit-04. 'Unit00' is missing the hyphen.
+suggested English: Unit-00
+
+=== FIX 8 ===
+id: MW-06-00670a    kind: Diary phrase    scene: MW section 6     speaker: all except Pen Pen
+limits: one line, no line break; at most 20 bytes
+THE ROW:
+    JP: 軍人
+    EN now: Army
+what is wrong (wrong_meaning): Japanese 軍人 means a soldier or military man (a person). 'Army' makes it the institution; the Pen Pen row 00670b has 'a soldier'.
+second judge: a real but small inaccuracy. 軍人 is a soldier/military man; 'Army' names the institution instead of a person.
+suggested English: Soldier
+
+=== FIX 9 ===
+id: MW-06-00675a    kind: Diary phrase    scene: MW section 6     speaker: all except Pen Pen
+limits: one line, no line break; at most 20 bytes
+THE ROW:
+    JP: 先生
+    EN now: Sir 
+what is wrong (wrong_meaning): Japanese 先生 here is the teacher, as a diary noun ('talked with the teacher'). 'Sir' loses that it is the teacher; the Pen Pen row 00675b has 'the teacher'.
+second judge: a real but small inaccuracy. 先生 as a diary noun names the teacher; 'Sir' is an odd noun in a diary list and hides that the teacher is meant, though the Pen Pen row and context make it guessable.
+suggested English: the teacher
+
+=== FIX 10 ===
+id: MW-06-00685    kind: Diary phrase    scene: MW section 6     speaker: all
+limits: one line, no line break; at most 32 bytes
+THE ROW:
+    JP: 妹
+    EN now: my little sister
+what is wrong (addition): Japanese 妹 is just 'little sister' and the row is used for all speakers. 'my little sister' makes every diary writer claim the sister as their own (it is presumably Toji's sister).
+suggested English: the little sister
+
+=== FIX 11 ===
+id: MW-07-00711    kind: Diary phrase    scene: MW section 7     speaker: Rei / Misato / Gendo / Fuyutsuki / Ritsuko / Hyuga / Aoba / Kaji / Toji / Kensuke / Kaworu
+limits: one line, no line break; at most 22 bytes
+THE ROW:
+    JP: を見た
+    EN now: seen 
+what is wrong (typo): Japanese を見た means 'saw it'. 'seen' gives an ungrammatical sentence ('I seen') where the other verb fragments use the past tense.
+suggested English: saw it
+
+=== FIX 12 ===
+id: MW-08-00744b    kind: Diary phrase    scene: MW section 8     speaker: Asuka / Rei / Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu
+limits: one line, no line break; at most 30 bytes
+THE ROW:
+    JP: に本題を尋ねた
+    EN now: asked point
+what is wrong (typo): Japanese: asked X to get to the point. 'asked point' is garbled English.
+suggested English: asked the point
+
+=== FIX 13 ===
+id: MW-08-00761b    kind: Diary phrase    scene: MW section 8     speaker: Rei / Gendo / Kaji
+limits: one line, no line break; at most 30 bytes
+THE ROW:
+    JP: に反感を持った
+    EN now: felt resent
+what is wrong (typo): Japanese: felt resentment toward X. 'felt resent' is ungrammatical.
+suggested English: felt resentment
+
+=== FIX 14 ===
+id: MW-08-00800    kind: Diary phrase    scene: MW section 8     speaker: Shinji / Asuka / Rei / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu
+limits: one line, no line break; at most 28 bytes
+THE ROW:
+    JP: に返礼をした
+    EN now: gave thanks 
+what is wrong (wrong_meaning): Japanese 返礼をした means returned the courtesy or greeting, not thanking. The Misato/Gendo row 00801 has 'returned the courtesy'.
+second judge: a real but small inaccuracy. 返礼をした is returning a courtesy or greeting, not thanking; 'gave thanks' is a nearby but different act.
+suggested English: returned the courtesy
+
+=== FIX 15 ===
+id: MW-08-00827    kind: Diary phrase    scene: MW section 8     speaker: all except Pen Pen
+limits: one line, no line break; at most 32 bytes
+THE ROW:
+    JP: の感想に反論した
+    EN now: argued the view 
+what is wrong (wrong_meaning): Japanese の感想に反論した means argued against X's view. 'argued the view' can read as arguing for it.
+second judge: confirmed as a real error. の感想に反論した is arguing against X's opinion; English 'argued the view' naturally means advocating it, reversing the stance (and it sits next to 'agreed with view').
+suggested English: argued against the view
+
+=== FIX 16 ===
+id: MW-08-00940    kind: Diary phrase    scene: MW section 8     speaker: Shinji / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu
+limits: one line, no line break; at most 36 bytes
+THE ROW:
+    JP: を嫌いであると伝えた
+    EN now: said I disliked it 
+what is wrong (wrong_meaning): Japanese: told X that I dislike them (a person). English 'said I disliked it' makes the object a thing; the other speakers' rows have 'told them I dislike them'.
+second judge: a real but small inaccuracy. The object of 嫌いであると伝えた is the person in the diary entry; 'it' makes it sound like a thing, but the point (I said I disliked) survives.
+suggested English: said I disliked them
+
+=== FIX 17 ===
+id: MW-08-00955    kind: Diary phrase    scene: MW section 8     speaker: Shinji / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu
+limits: one line, no line break; at most 42 bytes
+THE ROW:
+    JP: に抱き着かれ、喜んでみせた
+    EN now: clung to, acted pleased 
+what is wrong (wrong_meaning): Japanese に抱き着かれ is passive: X clung to me, and I acted pleased. 'clung to, acted pleased' without 'was' reads as though the writer clung to X (the parallel row 00956 has 'was clung to').
+second judge: confirmed as a real error. に抱き着かれ is passive (X clung to me and I acted pleased); without 'was' the English matches the active row 00954 and tells the player the writer did the clinging.
+suggested English: was clung to, acted pleased
+
+=== FIX 18 ===
+id: MW-08-01127    kind: Diary phrase    scene: MW section 8     speaker: all except Pen Pen
+limits: one line, no line break; at most 34 bytes
+THE ROW:
+    JP: の勉強を中断させた
+    EN now: broke off studying
+what is wrong (wrong_meaning): The Japanese の勉強を中断させた means the writer made X stop studying (interrupted X's study). 'broke off studying' reads as the writer stopping their own study.
+second judge: confirmed as a real error. の勉強を中断させた means the writer interrupted X's studying; 'broke off studying' says the writer stopped their own study, misleading about who did what.
+suggested English: interrupted their studying
+
+=== FIX 19 ===
+id: MW-08-01175    kind: Diary phrase    scene: MW section 8     speaker: all except Pen Pen
+limits: one line, no line break; at most 36 bytes
+THE ROW:
+    JP: に情報収集を依頼した
+    EN now: asked to gather info
+what is wrong (wrong_meaning): The Japanese に情報収集を依頼した means the writer asked X to gather information. 'asked to gather info' reads as passive (the writer was asked), and this translation uses that same wording for the passive in MW-08-01181 and MW-08-01183.
+second judge: a real but small inaccuracy. に情報収集を依頼した is the writer asking X to gather info; 'asked to gather info' can be read as passive, though the 'was asked' row next to it helps; I cannot check the other rows the reviewer cites.
+suggested English: asked them to gather info
+
+=== FIX 20 ===
+id: MW-08-01770    kind: Diary phrase    scene: MW section 8     speaker: all except Pen Pen
+limits: one line, no line break; at most 34 bytes
+THE ROW:
+    JP: 黒服に連れ戻された
+    EN now: hauled back home 
+what is wrong (omission): 黒服に連れ戻された says the diarist was brought back by the men in black (Section agents). The English drops who did it and adds 'home'.
+suggested English: hauled back by men in black
+
+=== FIX 21 ===
+id: MW-08-01812    kind: Diary phrase    scene: MW section 8     speaker: all
+limits: one line, no line break; at most 26 bytes
+THE ROW:
+    JP: に殺された
+    EN now: was killed
+what is wrong (wrong_meaning): に殺された means the diarist was killed BY the named person. Joined to the name, the English 'was killed' says the named person was the one killed.
+second judge: confirmed as a real error. Name+に殺された means the diarist was killed by the named person; 'was killed' after the name says the named person died, reversing victim and killer (how the phrase is joined is inferred from the を/に particles).
+suggested English: killed me 
+
+=== FIX 22 ===
+id: MW-08-01827    kind: Diary phrase    scene: MW section 8     speaker: all
+limits: one line, no line break; at most 44 bytes
+THE ROW:
+    JP: から“先生”の所に預けられた
+    EN now: was left with Sensei 
+what is wrong (wrong_meaning): から“先生”の所に預けられた means the diarist was left with Sensei BY the named person. 'was left with Sensei' after the name says the named person was the one left there.
+second judge: confirmed as a real error. Name+から“先生”の所に預けられた means the named person left the diarist with Sensei; 'was left with Sensei' after the name says the named person was left there.
+suggested English: left me with Sensei 
+
+=== FIX 23 ===
+id: MW-08-01844    kind: Diary phrase    scene: MW section 8     speaker: all
+limits: one line, no line break; at most 28 bytes
+THE ROW:
+    JP: の写真を見た
+    EN now: 's photo 
+what is wrong (omission): の写真を見た means 'saw X's photo'. The English "'s photo" has no verb, so the action is lost.
+suggested English: 's photo seen
+
+=== FIX 24 ===
+id: MW-08-01850    kind: Diary phrase    scene: MW section 8     speaker: all
+limits: one line, no line break; at most 38 bytes
+THE ROW:
+    JP: に南極に連れてこられた
+    EN now: taken to the pole 
+what is wrong (wrong_meaning): に南極に連れてこられた means the diarist was brought to Antarctica BY the named person. 'taken to the pole' after the name reads as the named person being taken.
+second judge: a real but small inaccuracy. Xに南極に連れてこられた means X brought the diarist to Antarctica; 'taken to the pole' next to the name can read as X being taken, though a reader may infer an implied 'I', and the sibling row 'ignored me' shows the clearer pattern.
+suggested English: took me to the pole 

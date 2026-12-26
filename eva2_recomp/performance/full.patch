@@ -1,0 +1,71 @@
+--- gs.wgsl
++++ gs.wgsl
+@@ -613,6 +613,7 @@
+     let v = vin - 0.5;
+     let x0 = i32(floor(u));
+     let y0 = i32(floor(v));
++    if (u == f32(x0) && v == f32(y0)) { return fetch(s, x0, y0, k); }
+     return blend4(fetch(s, x0, y0, k), fetch(s, x0 + 1, y0, k), fetch(s, x0, y0 + 1, k), fetch(s, x0 + 1, y0 + 1, k), u - f32(x0), v - f32(y0));
+ }
+ 
+@@ -953,7 +954,7 @@
+     return w > 0.0 || (w == 0.0 && inclusive != 0u);
+ }
+ 
+-fn shade_at(p: u32, s: Setup, x: i32, y: i32, k: u32, px: f32, py: f32) {
++fn shade_at(p: u32, setup_at: u32, x: i32, y: i32, k: u32, px: f32, py: f32) {
+     let kind = data[p + 1u];
+     var at: Attr;
+     switch kind {
+@@ -984,6 +985,7 @@
+             let dy = fat(p + 7u);
+             let a = vertex_tex(p, 0u);
+             let b = vertex_tex(p, 1u);
++            let s = load_setup(setup_at);
+             var du = b.x - a.x;
+             var dv = b.y - a.y;
+             if (has(s, F_FST)) {
+@@ -1028,6 +1030,9 @@
+             let y0 = fat(p + 5u);
+             let x1 = fat(p + 6u);
+             let y1 = fat(p + 7u);
++            let dx = x1 - x0;
++            let dy = y1 - y0;
++            if (abs((f32(x) - x0) * dy - (f32(y) - y0) * dx) > 0.51 * (abs(dx) + abs(dy)) + 1.0) { return; }
+             let steps = i32(data[p + 8u]);
+             let count = max(steps, 1);
+             var guess = 0;
+@@ -1071,7 +1076,7 @@
+             at = Attr(c.x, c.y, c.z, c.w, t.x, t.y, t.z, t.w, data[p + 24u]);
+         }
+     }
+-    plot(s, x, y, k, at);
++    plot(load_setup(setup_at), x, y, k, at);
+ }
+ 
+ @compute @workgroup_size(64)
+@@ -1130,21 +1135,14 @@
+     snapshot_hi = prm(6u);
+     snapshot_stride = max(prm(7u), 1u);
+     snapshot_run = prm(8u);
+-    var last_setup = 0xFFFFFFFFu;
+-    var s: Setup;
+     for (var i = 0u; i < count; i = i + 1u) {
+         let h = first + i;
+         let p = prims + ((data[lists + (h >> 1u)] >> ((h & 1u) * 16u)) & 0xFFFFu) * PRIM_WORDS;
+-        let si = data[p];
+-        if (si != last_setup) {
+-            s = load_setup(setups + si * SETUP_WORDS);
+-            last_setup = si;
+-        }
+         let lo = data[p + 2u];
+         let hi = data[p + 3u];
+         if (x < i32(lo & 0xFFFFu) || y < i32(lo >> 16u) || x > i32(hi & 0xFFFFu) || y > i32(hi >> 16u)) {
+             continue;
+         }
+-        shade_at(p, s, x, y, k, px, py);
+-    }
+-}
++        shade_at(p, setups + data[p] * SETUP_WORDS, x, y, k, px, py);
++    }
++}

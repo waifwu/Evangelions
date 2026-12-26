@@ -1,0 +1,896 @@
+### E001  使徒のリリス接触   [Ending]
+[E001-0021] Misato
+JP: 状況は？
+EN: Status?
+[E001-0022] Fuyutsuki
+JP: どうした、パイロットからの↵信号が消えたぞ！！
+EN: What's wrong? The signal↵from the pilot is gone!!
+[E001-0023] Staff (female)
+JP: パイロットとの↵通信が途絶えました。↵こちらからの信号も受付けません！
+EN: Communication with the↵pilot was lost. We can't↵even pick up their signal!
+[E001-0025] Aoba
+JP: エヴァ…、活動停止。↵パイロット、………死亡確認。
+EN: Eva... stopped. The pilot...↵....... death confirmed.
+[E001-0026] Staff (male)
+JP: エヴァ…、活動停止。↵パイロット、………死亡確認。
+EN: Eva... stopped. The pilot...↵....... death confirmed.
+[E001-0037] Hyuga
+JP: 使徒、ジオフロントに進入！↵依然、侵攻中！
+EN: Angel entered the↵Geofront! Still advancing!
+[E001-0038] Staff (female)
+JP: 使徒、ジオフロントに進入！↵依然、侵攻中！
+EN: Angel entered the↵Geofront! Still advancing!
+[E001-0040] Misato
+JP: 総員、本部から撤退を………、↵急いで！
+EN: All personnel, retreat from↵headquarters...... hurry!
+[E001-0041] Fuyutsuki
+JP: 総員、本部から撤退しろ！
+EN: All personnel, retreat↵from headquarters!
+[E001-0042] Hyuga
+JP: 総員、本部から撤退！！↵繰り返す、↵総員、本部から撤退！！
+EN: All personnel, retreat from↵headquarters!! I repeat,↵retreat from headquarters!!
+[E001-0043] Staff (male)
+JP: 総員、本部から撤退！！↵繰り返す、↵総員、本部から撤退！！
+EN: All personnel, retreat from↵headquarters!! I repeat,↵retreat from headquarters!!
+[E001-0059] Hyuga
+JP: 使徒、ネルフ本部に到達！↵ここまで、すぐ来ます！
+EN: Angel reached NERV HQ!↵It's coming here, fast!
+[E001-0060] Staff (male)
+JP: 使徒、ネルフ本部に到達！↵ここまで、すぐ来ます！
+EN: Angel reached NERV HQ!↵It's coming here, fast!
+[E001-0066] Misato
+JP: くっ…………、↵これまでか………。
+EN: Damn it............ is this↵as far as we go.........?
+[E001-0067] Fuyutsuki
+JP: もはや、これまでか…。
+EN: Is this the end, then...?
+[E001-0068] Gendo
+JP: ………………。
+EN: ..............
+[E001-0089] Narration
+JP: 使徒は、乳濁色の光の霧へとその↵身体を変容させ、光の束となって↵白い巨人の仮面を刺した。
+EN: The Angel transformed↵its body into a mist of↵milky light, became a▽↵beam of light, and pierced↵the white giant's mask.
+[E001-0093] Narration
+JP: 仮面から漏れる、血のような↵光を浴びて、使徒の光の束は↵ヒトの姿を形作っていった。
+EN: Bathed in the blood-like↵light leaking from the↵mask, the Angel's beam▽↵of light took on the↵shape of a human form.
+[E001-0102] Narration
+JP: 仮面が粉々に砕け散った。↵赤い夕焼けのような光が↵一面に広がる。
+EN: The mask shattered into pieces.↵Light like a red sunset↵spread across the entire area.
+[E001-0116] Shinji
+JP: あれ、どうしてここに…？
+EN: Huh, why am I here...?
+[E001-0119] Shinji
+JP: 何で…、↵ここにいるんだろう…？
+EN: Why... am I here...?
+[E001-0123] Asuka
+JP: バカシンジ。↵何よ、ボーッとしちゃってさ。
+EN: Stupid Shinji. What's wrong,↵spacing out like that?
+[E001-0124] Misato
+JP: シンちゃん。
+EN: Shin-chan.
+[E001-0125] Shinji
+JP: アスカ…？↵ミサトさん…？
+EN: Asuka...? Misato-san...?
+[E001-0126] Gendo
+JP: 来ていたか、シンジ。
+EN: So you've come, Shinji.
+[E001-0127] Shinji
+JP: 父さん…。
+EN: Father...
+[E001-0129] Yui
+JP: シンジ…。
+EN: Shinji...
+[E001-0130] Shinji
+JP: 母さん…。
+EN: Mother...
+[E001-0131] Yui
+JP: シンちゃん…、↵泣いてばかりね。
+EN: Shin-chan... you're↵just crying again.
+[E001-0132] Shinji
+JP: 母さん…。
+EN: Mother...
+[E001-0137] Asuka
+JP: 私の部屋…？
+EN: My room...?
+[E001-0139] Asuka
+JP: あれ、でも私…。
+EN: Wait, but I...
+[E001-0141] Misato
+JP: どうしたのよ、アスカ。
+EN: What's wrong, Asuka?
+[E001-0142] Ritsuko
+JP: あら、アスカ。
+EN: Oh, Asuka.
+[E001-0143] Kaji
+JP: 今日は元気ないな、↵どうした…？
+EN: You don't have any energy↵today, what's wrong...?
+[E001-0144] Hikari
+JP: アスカ…、どうかしたの？↵何かあったら話して…。
+EN: Asuka... what's wrong? If↵something happened, tell me...
+[E001-0145] Toji
+JP: 今日は、どないしたんや…。
+EN: What's the matter↵with you today...
+[E001-0146] Kensuke
+JP: アスカがそんな顔するのって↵珍しいね。
+EN: It's rare to see Asuka↵with a face like that.
+[E001-0147] Shinji
+JP: 今、何か言ってなかった…？
+EN: Did you say something just now...?
+[E001-0148] Rei
+JP: 何か言いたそう…。↵…違うの？
+EN: It looks like you want to↵say something... ...No?
+[E001-0149] Asuka
+JP: ……………………………。
+EN: .........................
+[E001-0152] Rei
+JP: 駄目…、来ては駄目。▽↵そう、許してあげる…。▽↵還るの。▽↵還りなさい…。
+EN: No... you must not come.▽↵Yes, I will forgive you...▽↵Return.▽↵Return to me...
+[E001-0155] Misato
+JP: …？▽↵私の部屋？▽↵ペンペン…？
+EN: ...?▽↵My room?▽↵Pen Pen...?
+[E001-0160] Misato
+JP: 何…、待って、↵ここは…！？
+EN: What... wait, where is this...!?
+[E001-0164] Misato
+JP: 私…は、…ここは？
+EN: I am... where is this?
+[E001-0167] Gendo
+JP: ユイ！？▽↵いや、あれは…、かつての…。
+EN: Yui!?▽↵No, that is... from the past...
+[E001-0169] Gendo
+JP: ここは…、レイの…。▽↵レイ、…レイ！！
+EN: This is... Rei's...▽↵Rei... Rei!!
+[E001-0170] Shinji
+JP: 父さん…。
+EN: Father...
+[E001-0171] Gendo
+JP: シンジ…？
+EN: Shinji...?
+[E001-0174] Fuyutsuki
+JP: …！！！！▽↵ここは…、さっきまで私は…？
+EN: ...!!!!▽↵Where is this... until↵a moment ago I was...?
+[E001-0176] Fuyutsuki
+JP: これは、↵どうしたんだ…！？
+EN: What happened to this...!?
+[E001-0178] Yui
+JP: …冬月先生。
+EN: ...Fuyutsuki-sensei.
+[E001-0179] Fuyutsuki
+JP: …ユイ君！？↵君か、君なのか！？
+EN: ...Yui-kun!? Is it you,↵is it really you!?
+[E001-0182] Fuyutsuki
+JP: …は、↵何が、何が一体…。
+EN: ...What, what on earth...
+[E001-0186] Ritsuko
+JP: ………？▽↵ここ…、さっきまで私は…？
+EN: .........?▽↵Where... until a↵moment ago I was...?
+[E001-0188] Naoko
+JP: どこ行くの？
+EN: Where are you going?
+[E001-0189] Ritsuko
+JP: 散歩よ。↵母さんこそ、どこに行くの？
+EN: For a walk. Mother,↵where are you going?
+[E001-0191] Ritsuko
+JP: はっ！？↵な、何、どうしたのよ！！↵何が起こってるの…？
+EN: Hah!? Wh-what, what's wrong!!↵What is happening...?
+[E001-0192] Maya
+JP: どこに行くんですか？
+EN: Where are you going?
+[E001-0193] Hyuga
+JP: どこ行かれるんです？
+EN: Where are you going?
+[E001-0194] Aoba
+JP: どこに行かれるんですか？
+EN: Where are you going?
+[E001-0195] Kaji
+JP: どこに行くんだ？
+EN: Where are you going?
+[E001-0196] Misato
+JP: どこ行くの…？
+EN: Where are you going...?
+[E001-0197] Ritsuko
+JP: …あ。
+EN: ...Ah.
+[E001-0201] Maya
+JP: …あれ、何でこんなところに？
+EN: ...Huh, why am I here?
+[E001-0204] Maya
+JP: …えっ？↵そ、そんなはず…。
+EN: ...Eh? T-that shouldn't↵be possible...
+[E001-0205] Ritsuko
+JP: 期待してるわよ、↵あなたの卒業論文を見て↵採用させてもらったの。
+EN: I'm counting on you. I↵adopted you after looking↵at your graduation thesis.
+[E001-0206] Maya
+JP: ハイ、頑張ります！！
+EN: Yes, I'll do my best!!
+[E001-0207] Maya
+JP: センパイ…って、↵呼んでもいいですか？
+EN: Senpai... may I call you that?
+[E001-0208] Maya
+JP: あれは、私だわ…。↵ココに入ったばかりの私…。▽↵夢？↵何が、何が起こってるの…？
+EN: That's me... The me↵who just joined...▽↵A dream? What, what↵is happening...?
+[E001-0212] Hyuga
+JP: な…！？↵何でここに…？▽↵発令所にいたはずなのに！？
+EN: Wh...!? Why here...?▽↵I should have been in↵the command center!?
+[E001-0215] Hyuga
+JP: えっ、ここは…？
+EN: Eh, where is this...?
+[E001-0216] Misato
+JP: 送ってくれてありがとう。
+EN: Thank you for the ride.
+[E001-0217] Hyuga
+JP: いえ、構いませんよ。
+EN: No, it's alright.
+[E001-0218] Hyuga
+JP: な、なんだ…？↵あれは、僕…？
+EN: Wh-what...? That is, me...?
+[E001-0219] Misato
+JP: 上がってかない？↵お茶くらいだすわ。
+EN: Won't you come up?↵I'll make some tea.
+[E001-0220] Hyuga
+JP: えっ…、ああ、↵でも今日は戻ります。
+EN: Eh... ah, but I'm↵going back today.
+[E001-0221] Misato
+JP: …そう。
+EN: ...I see.
+[E001-0223] Hyuga
+JP: あの時、なぜ誘いを断ったんだろう。↵あんな切ない目を…。↵でも、誘われるままだったら、▽↵ミサトさんが見ているのは↵僕じゃないと思い知らされて↵いたかもしれない…。▽↵それが怖かった…。
+EN: Why did I turn her down↵then? Such sad eyes... But,↵if I had just let myself▽↵be invited, I might have realized↵that Misato-san wasn't looking↵at me... That scared me...
+[E001-0226] Hyuga
+JP: ………？▽↵何だったんだ、今のは…？
+EN: .........?▽↵What was that just now...?
+[E001-0231] Aoba
+JP: ここは！？
+EN: Where is this!?
+[E001-0232] Aoba (flashback)
+JP: やっぱ駄目だわ。↵俺、才能ないって言われた。
+EN: It's no use after all. I↵was told I have no talent.
+[E001-0233] Teruo
+JP: マジで、音楽やめんのかよ…。
+EN: Seriously, you're↵quitting music...?
+[E001-0234] Aoba
+JP: あれ、俺だ…。↵学生時代の…、↵俺と…、テルオ…？
+EN: Huh, that's me... Student↵days... me and... Teruo...?
+[E001-0236] Aoba (flashback)
+JP: デビューしていい曲かけよ。↵応援するからさ。
+EN: Write good songs after you↵debut. I'm rooting for you.
+[E001-0237] Teruo
+JP: 俺がもう一度、事務所に話すから、↵一緒にやろうぜ。↵なあ、シゲル…。
+EN: I'll talk to the agency↵one more time, let's do it↵together. Hey, Shigeru...
+[E001-0240] Aoba
+JP: そうだ、あの時…、↵もう一度、音楽をやりたいと↵思った…。▽↵…でも。
+EN: That's right, at that↵time... I thought I wanted↵to do music one more time...▽↵...But.
+[E001-0243] Aoba
+JP: うっ…！？↵ここは、発令所…？
+EN: Ugh...!? Is this the↵command center...?
+[E001-0247] Kaji
+JP: ………？？？？▽↵ここは、葛城…の。
+EN: .........????▽↵This is Katsuragi's place...
+[E001-0248] Misato
+JP: 加持くぅん…。
+EN: Kaji-kun...
+[E001-0249] Kaji
+JP: 葛城…？
+EN: Katsuragi...?
+[E001-0251] Ritsuko
+JP: 誰を見てるってワケでもなく、↵私とも…とはね。▽↵私も、同罪ね。↵今日の事は忘れるわ。
+EN: Without looking at anyone in↵particular, even with me...▽↵I'm also guilty. I'll↵forget about today.
+[E001-0252] Kaji
+JP: リッ…ちゃん…？
+EN: Ri...chan...?
+[E001-0254] Kaji
+JP: …！！！！▽↵やっぱり…、↵サードインパクトが、↵その時が来たのか…？
+EN: ...!!!!▽↵As I thought... has Third↵Impact, has that time come...?
+[E001-0257] Hikari
+JP: …？▽↵ここは、教室…？▽↵どうして、ここへ…。
+EN: ...?▽↵This is, a classroom...?▽↵Why, here...
+[E001-9018] Hikari
+JP: …？▽↵ここは、教室…？▽↵どうして、ここへ…。
+EN: ...↵Understood.↵(Hmm, I'm curious.)
+[E001-0259] Hikari
+JP: 綾波さん…？
+EN: Ayanami-san...?
+[E001-0260] Rei
+JP: 洞木さん…。↵かえりましょう。
+EN: Horaki-san... Let's go home.
+[E001-0261] Hikari
+JP: ………………。▽↵え、ええ…。
+EN: ..............▽↵Y-yes...
+[E001-0264] Toji
+JP: ………あ？▽↵何や、病院…？▽↵せや、妹は、妹は無事なんか？
+EN: .........Ah?▽↵What is this, a hospital...?▽↵Wait, is my little sister,↵is my little sister okay?
+[E001-0266] Toji
+JP: ………？▽↵綾波…、↵何しに来てん…？
+EN: .........?▽↵Ayanami... why did↵you come here...?
+[E001-0267] Rei
+JP: かえりましょう。
+EN: Let's go home.
+[E001-0269] Toji
+JP: 帰るて、おい。▽↵おい！！↵何や、何も見えへん…。
+EN: Go home, hey.▽↵Hey!! Why, I can't see anything...
+[E001-0270] Toji's sister
+JP: 兄ちゃん、帰ろうや。↵なあ、帰ろうよ。
+EN: Brother, let's go home.↵Hey, let's go home.
+[E001-0271] Toji
+JP: ………お前？
+EN: .........You?
+[E001-0274] Kensuke
+JP: …あれっ？▽↵ここは、学校？↵教室…？▽↵何で…、ここへ…。
+EN: ...Huh?▽↵This is, school? Classroom...?▽↵Why... here...
+[E001-0276] Kensuke
+JP: 綾波…？
+EN: Ayanami...?
+[E001-0277] Rei
+JP: 相田君…。↵かえりましょう。
+EN: Aida-kun... Let's go home.
+[E001-0278] Kensuke
+JP: ……………。▽↵あ、ああ…。
+EN: ..............▽↵Ah, ah...
+[E001-0281] Kaworu
+JP: 呼んでいる…。↵ああ、僕は許されたんだ…。▽↵かえるべき場所が、↵僕にはあったんだ…。
+EN: It is calling...▽↵Ah, I have been forgiven...▽↵There was a place I should↵return to, for me...
+[E001-0287] Rei
+JP: かえりましょう…。
+EN: Let's go home...
+[E001-0292] Shinji
+JP: 綾波…？
+EN: Ayanami...?
+[E001-0293] Asuka
+JP: …ファースト？↵…誰？
+EN: ...First? ...Who?
+[E001-0294] Misato
+JP: レイ…？
+EN: Rei...?
+[E001-0295] Gendo
+JP: レイ、レイなのか！？
+EN: Rei, is it Rei!?
+[E001-9016] Gendo
+JP: レイ、レイなのか！？
+EN: Hehe, isn't that cute.↵Show me more tricks.
+[E001-0296] Fuyutsuki
+JP: レイ…か？
+EN: Rei... is it?
+[E001-0297] Ritsuko
+JP: レイ、レイなの？
+EN: Rei, is it Rei?
+[E001-0298] Maya
+JP: レイ？
+EN: Rei?
+[E001-0299] Hyuga
+JP: 君…か？
+EN: Is it... you?
+[E001-0300] Aoba
+JP: レイ？
+EN: Rei?
+[E001-0301] Kaji
+JP: レイ…？
+EN: Rei...?
+[E001-0302] Hikari
+JP: 綾波さん？
+EN: Ayanami-san?
+[E001-0303] Toji
+JP: 綾波…？
+EN: Ayanami...?
+[E001-0304] Kensuke
+JP: 綾波…？
+EN: Ayanami...?
+[E001-0305] Kaworu
+JP: ファースト…。
+EN: First...
+[E001-0307] Rei
+JP: かえるの、みんな…。↵そして、また巡り会うの。
+EN: We are returning, everyone...↵And then, we will meet again.
+[E001-0309] Narration
+JP: 人の姿と化した光、使徒とレイが↵巨人の顔の中に、あたかも迎え入れ↵られるように取り込まれていく…。▽↵すっかりレイと光を飲み込んだ白い↵巨人は、磔られていた十字架から、↵ずるりと手を引き抜き、動き出した。▽↵そして、巨人の身体が女性の、レイの↵しなやかな身体へと変容する…。
+EN: The light turned into↵a human form, the Angel↵and Rei are being taken▽↵into the giant's face as if↵being welcomed... The white↵giant, having completely▽↵swallowed Rei and the light, pulls↵its hands from the\cross it was↵crucified on and begins to move.▽↵Then, the giant's body↵transforms into a woman's,↵Rei's supple body...
+[E001-0325] Rei
+JP: お帰り…、↵お還りなさい…。
+EN: Welcome back...↵welcome back home...
+[E001-0330] Shinji
+JP: ここはどこ…、↵どこだろう？
+EN: Where is this...↵where could it be?
+[E001-0331] Asuka
+JP: ここ、どこなんだろう…。
+EN: Where is this place...
+[E001-0332] Rei
+JP: …あの光が、私だったもの。↵この波が、碇君…。↵全てが、私を巡っていく…。
+EN: ...That light was what I was.↵This wave is Ikari-kun...↵Everything circles around me...
+[E001-0333] Misato
+JP: ここは、どこかしら…。↵何も、何もないわ…。
+EN: I wonder where this is...↵There is, nothing here...
+[E001-0334] Gendo
+JP: ここは…。
+EN: This is...
+[E001-0335] Fuyutsuki
+JP: 何もない…。↵世界は…無に返ったのか？
+EN: Nothing... Has the world...↵returned to nothing?
+[E001-0336] Ritsuko
+JP: 私、死んだのかしら？↵何も、見えない…。↵どこなのかしら…。
+EN: I wonder if I died? I can't see↵anything... Where would this be...
+[E001-0337] Maya
+JP: 真っ暗…。↵何もない…。▽↵ここは、どこかしら…。
+EN: Pitch black... There is nothing...▽↵Where could this be...
+[E001-0338] Hyuga
+JP: 静かだ…。↵いつからここにいるんだろう。↵真っ暗だ…。
+EN: It is quiet... I wonder when I↵came here. It is pitch black...
+[E001-0339] Aoba
+JP: ここは…？↵何で、こんなところに？
+EN: Where is this...? Why,↵in a place like this?
+[E001-0340] Kaji
+JP: ここは…、↵俺は、死んだのか…？
+EN: This is... did I die...?
+[E001-0341] Hikari
+JP: ここは、何…？↵何も聞こえない、↵なぜ、何も見えないの？
+EN: What is this...? I↵can't hear anything, why↵can't I see anything?
+[E001-0342] Toji
+JP: 何や、ここ…。↵何も、見えへんし…。
+EN: What is this place...↵I can't see anything...
+[E001-0343] Kensuke
+JP: な、何だココ？↵暗いし、何もないし…。
+EN: W-what is this place? It's↵dark and there's nothing...
+[E001-0344] Kaworu
+JP: ここは…。↵…そうか、ここは。
+EN: This is... ...I see, this is.
+[E001-0358] Rei
+JP: ここは、Σ機関の中。↵巡り巡る力の生まれるところ。▽↵かつて、あなただったものが↵他のものと交差するところ。
+EN: This is inside the Sigma Engine.↵Where circulating power is born.▽↵Where what used to be you↵intersects with others.
+[E001-0362] Rei
+JP: ほら、これがあなただったもの。▽↵全ての生命は、↵ここへ過ぎてはやって来る…。
+EN: Look, this is what used to be you.▽↵All life, passes through↵here and comes...
+[E001-0366] Rei
+JP: 使徒と呼ばれたものも、↵すべてここに。↵あなたと共に…。
+EN: Everything called an Angel,↵also here. Together with you...
+[E001-0370] Narration
+JP: 幾多の光、波が通り過ぎていく。↵いや、自分自身が光であり、↵波であった。
+EN: Many lights, waves passing by. No,↵I am light itself, I was a wave.
+[E001-0371] Rei
+JP: 今は眠りなさい…。▽↵そして、いつの日かふたたび、↵この惑星を、生命で覆うのよ。
+EN: Now sleep...▽↵And one day, once again,↵cover this planet with life.
+[E001-0375] Rei
+JP: おやすみなさい…。
+EN: Good night...
+
+### E002  劇場版エンディング   [Ending]
+[E002-0027] Gendo
+JP: アダムとリリスの、↵禁じられた融合。
+EN: The forbidden fusion↵of Adam and Lilith.
+[E002-0029] Gendo
+JP: 人類の母、リリスとの融合を↵果たし、すべてを始まりに還す。
+EN: I achieve fusion with Lilith,↵mother of humanity, and return↵everything to the beginning.
+[E002-0032] Gendo
+JP: 欠けた心の補完。↵不要な身体を捨て、↵全ての魂を今、ひとつに。
+EN: Complementing the missing heart.↵Discarding the unnecessary↵body, now making all souls one.
+[E002-0033] Gendo
+JP: そして、ユイのもとへ行こう。
+EN: And, I'll go to Yui's side.
+[E002-0034] Rei
+JP: ………。
+EN: ......
+[E002-0035] Gendo
+JP: 始めよう、レイ。↵ΑΤフィールドを、↵心の壁を解き放つのだ…。
+EN: Let's begin, Rei. I will↵release the A.T. Field,↵the walls of the heart...
+[E002-9017] Gendo
+JP: 始めよう、レイ。↵ΑΤフィールドを、↵心の壁を解き放つのだ…。
+EN: Thought I might just die... 
+[E002-0039] Gendo
+JP: …レイ。
+EN: ...Rei.
+[E002-0046] Rei
+JP: …来る。↵白い月が…。▽↵全ての刻を戻すために。▽↵…私を…、…呼んでいる…。
+EN: ...It's coming. The↵white moon is...▽↵To return all time.▽↵...It is... calling me...
+[E002-0049] Base announcement
+JP: ネルフ直上に、未確認飛行物体↵計９機を確認。▽↵ネルフ直上に、未確認飛行物体↵計９機を確認。
+EN: Total of 9 unidentified flying↵objects confirmed above NERV.▽↵Total of 9 unidentified flying↵objects confirmed above NERV.
+[E002-0052] Rei
+JP: 闇の入り口、↵そして、闇の終り。↵そこは、私が帰る場所。▽↵…ただいま。
+EN: Entrance to darkness, and,↵the end of darkness. That↵is the place I return to.▽↵...I'm home.
+[E002-0058] Gendo
+JP: …レイ。
+EN: ...Rei.
+[E002-0063] Base announcement
+JP: ネルフ直上に、未確認飛行物体↵計９機を確認。▽↵ネルフ直上に、未確認飛行物体↵計９機を確認。
+EN: Total of 9 unidentified flying↵objects confirmed above NERV.▽↵Total of 9 unidentified flying↵objects confirmed above NERV.
+[E002-0067] Gendo
+JP: エヴァシリーズだな…。▽↵奴等はリリスを…。↵レイ！！
+EN: It's the Eva series...▽↵They are... Lilith...▽↵Rei!!
+[E002-0070] Rei
+JP: 闇の入り口、↵そして、闇の終り。↵そこは、私が帰る場所。▽↵…ただいま。
+EN: Entrance to darkness, and,↵the end of darkness. That↵is the place I return to.▽↵...I'm home.
+[E002-0078] Maya
+JP: エヴァシリーズ、沈黙…！！
+EN: Eva series, silent...!!
+[E002-0079] Hyuga
+JP: エヴァシリーズ、沈黙…！！
+EN: Eva series, silent...!!
+[E002-0080] Aoba
+JP: エヴァシリーズ、沈黙…！！
+EN: Eva series, silent...!!
+[E002-0081] Staff (female)
+JP: エヴァシリーズ、沈黙しました！
+EN: Eva series, has gone silent!
+[E002-0082] Misato
+JP: やった…。↵やったわ…。
+EN: We did it... We really did it...
+[E002-0083] Narration
+JP: 発令所の中では、勝利の喜びと↵安堵の声で沸き上がった。
+EN: Inside the command center, voices↵of victory and relief erupted.
+[E002-0084] Misato
+JP: さ、パイロットの↵回収作業に入るわよ。↵急いで！！
+EN: Now, let's begin the↵pilot recovery. Hurry!!
+[E002-0090] Maya
+JP: ………。
+EN: ......
+[E002-0091] Hyuga
+JP: ………。
+EN: ......
+[E002-0092] Aoba
+JP: ………。
+EN: ......
+[E002-0093] Staff (female)
+JP: ………。
+EN: ......
+[E002-0094] Misato
+JP: 奴等の狙いはここよ。↵次はこっちに来るわ…。
+EN: Their target is here.↵They'll come for us next...
+[E002-0096] Hyuga
+JP: ………。▽↵わかりました、↵心の準備は出来ています。
+EN: .......▽↵Understood, I am↵prepared mentally.
+[E002-0097] Aoba
+JP: ………。▽↵わかりました、↵ここを渡すくらいなら…。
+EN: .......▽↵Understood, if it's to↵give this place up...
+[E002-0098] Maya
+JP: …。▽↵覚悟は、出来ています。
+EN: ...▽↵I am prepared.
+[E002-0099] Staff (female)
+JP: ………。▽↵あなたの決断に従います。
+EN: .......▽↵I will follow your decision.
+[E002-0100] Misato
+JP: ありがとう…。
+EN: Thank you...
+[E002-0101] Misato
+JP: 自爆作動プログラム、↵決行！！
+EN: Self-destruct program, execute!!
+[E002-0105] Announcement (female voice)
+JP: 自爆装置、発動しました。↵爆破予定まで、あと６０秒…。
+EN: Self-destruct device, activated.↵60 seconds until detonation...
+[E002-0106] Narration
+JP: 側にいた職員と、↵一人一人握手を交わした。▽↵誰一人うつむくものはおらず、↵凛とした表情でミサトへ敬礼をした。
+EN: I shook hands with the staff↵who were by my side one by one.▽↵Not a single person hung their↵head, and they saluted Misato↵with dignified expressions.
+[E002-0107] Announcement (female voice)
+JP: 爆発まで１０秒、↵８、７、６、５、４、３、２、１
+EN: 10 seconds until explosion,↵8, 7, 6, 5, 4, 3, 2, 1...
+[E002-0117] Maya
+JP: エヴァシリーズ、沈黙…！！
+EN: Eva series, silent...!!
+[E002-0118] Hyuga
+JP: エヴァシリーズ、沈黙…！！
+EN: Eva series, silent...!!
+[E002-0119] Aoba
+JP: エヴァシリーズ、沈黙…！！
+EN: Eva series, silent...!!
+[E002-0120] Staff (female)
+JP: エヴァシリーズ、沈黙しました！
+EN: Eva series, has gone silent!
+[E002-0122] Fuyutsuki
+JP: …勝ったか。
+EN: ...We won?
+[E002-0124] Ritsuko
+JP: …勝ったのね。
+EN: ...We won, didn't we?
+[E002-0126] Maya
+JP: 勝った…、勝ったのね！！
+EN: We won... we really won!!
+[E002-0128] Hyuga
+JP: よくやった…、↵あのエヴァシリーズに勝つなんて。
+EN: Well done... to think you↵could beat the Eva series.
+[E002-0130] Aoba
+JP: やった！！↵勝ったぜ！！
+EN: We did it!! We won!!
+[E002-0133] Kaji
+JP: 勝ったな…。↵ゼーレのシナリオも↵無に帰す時が来たか…。
+EN: We won... Has the time come↵for SEELE's scenario to vanish?
+[E002-0138] Kaworu
+JP: すべては流れのままに…。↵僕は、彼女に許されるのだろうか…。
+EN: Everything flows as it should...↵Will she forgive me...?
+[E002-0142] Maya
+JP: 早く、機体とパイロットの↵回収を急ぎましょう。
+EN: Hurry, let's get the units↵and pilots recovered quickly.
+[E002-0143] Hyuga
+JP: 早く、機体とパイロットの回収を。
+EN: Hurry, recover the↵units and pilots.
+[E002-0144] Aoba
+JP: 早く、機体とパイロットの回収を。
+EN: Hurry, recover the↵units and pilots.
+[E002-0145] Staff (female)
+JP: 早く、機体とパイロットの↵回収を急ぎましょう。
+EN: Hurry, let's get the units↵and pilots recovered quickly.
+[E002-0153] Maya
+JP: ………。
+EN: ......
+[E002-0154] Hyuga
+JP: ………。
+EN: ......
+[E002-0155] Aoba
+JP: ………。
+EN: ......
+[E002-0156] Staff (female)
+JP: ………。
+EN: ......
+[E002-0158] Fuyutsuki
+JP: …やはり、及ばなかったか。↵だが、この先はリリス次第だ。
+EN: ...As expected, I fell short. But,↵what comes next depends on Lilith.
+[E002-0160] Ritsuko
+JP: …次は私の番ね。
+EN: ...Next is my turn.
+[E002-0162] Maya
+JP: そんな、私達…、↵ここはどうなるの…？
+EN: No way, what will happen to↵us... What will happen here...?
+[E002-0164] Hyuga
+JP: クソッ、↵クソッ、クソッ…！！
+EN: Damn it, damn it, damn it...!!
+[E002-0166] Aoba
+JP: チクショウ…、↵俺達をどうしようってんだ！！
+EN: Damn it... what do you↵intend to do to us!!
+[E002-0171] Kaji
+JP: 人類補完計画が発動する。↵奴等の教義が神への道を開くか…。
+EN: the Human Instrumentality Project↵activates. Will their dogma↵open the path to God...
+[E002-0174] Kaworu
+JP: …わかっている。↵老人達が僕の存在を許したのは↵この時のために…。
+EN: ...I understand. The old↵men permitted my existence↵for this moment...
+[E002-0183] Aoba
+JP: ターミナルドグマより↵高エネルギー体が上昇中！↵人の影なのか、これは？
+EN: High energy signal rising↵from Terminal Dogma! Is↵this... a human shadow?
+[E002-0184] Maya
+JP: ターミナルドグマより↵高エネルギー体が上昇中！↵何これ…、人の影？
+EN: High energy signal rising↵from Terminal Dogma! What↵is this... a human shadow?
+[E002-0185] Hyuga
+JP: ターミナルドグマより↵高エネルギー体が上昇中！↵人の影か、何だこいつは？
+EN: High energy signal rising from↵Terminal Dogma! Is it a human↵shadow? What is this thing?
+[E002-0186] Staff (male)
+JP: ターミナルドグマより↵高エネルギー体が上昇中！↵人の影のようですが…。
+EN: High energy signal rising↵from Terminal Dogma! It looks↵like a human shadow, but...
+[E002-0189] Hyuga
+JP: 分析パターン青！↵まさか、使徒！？▽↵いや、違う。↵ヒト、人間です！！
+EN: Pattern Blue confirmed!↵Could it be an Angel!?▽↵No, it's wrong. It's a↵human, a human being!!
+[E002-0190] Aoba
+JP: 分析パターン青！↵まさか、使徒！？▽↵いや、違う。↵ヒト、人間です！！
+EN: Pattern Blue confirmed!↵Could it be an Angel!?▽↵No, it's wrong. It's a↵human, a human being!!
+[E002-0191] Maya
+JP: 分析パターン青！↵…使徒！？▽↵いえ、違う。↵これ…、ヒト、人間です！！
+EN: Pattern Blue confirmed!↵...An Angel!?▽↵No, it's wrong. This... it's↵a human, a human being!!
+[E002-0192] Staff (female)
+JP: 分析パターン青！↵使徒！？▽↵違う、これは…、↵ヒト、人間です！！
+EN: Pattern Blue confirmed! Angel!?▽↵No, this is... a↵human, a human being!!
+[E002-0199] Narration
+JP: その時、白く細い巨大な人の↵シルエットが発令所に姿を↵あらわした。▽↵それは、レイへと姿を変えた↵リリスであった。▽↵そのシルエットは、何事もない↵ように壁をすり抜けながら↵ジオフロント外へ向かって歩み出た。
+EN: At that moment, a white and↵slender giant human silhouette↵appeared in the command center.▽↵It was Lilith, having↵transformed into Rei.↵The silhouette walked out▽↵toward outside the Geofront,↵passing through the wall↵as if nothing was there.
+[E002-0202] Narration
+JP: リリスは、一度空を仰ぎ、そして↵ゆっくりと、水をすくうように↵初号機を手の中に納めた。
+EN: Lilith looked up at the↵sky once, and then slowly,↵as if scooping water,▽↵placed Unit-01 into her hands.
+[E002-0204] Narration
+JP: リリスは、一度空を仰ぎ、↵そしてゆっくりと、↵水をすくうように手を重ねた。▽↵リリスが、優しく微笑みかけると、↵その手の中に失われた初号機が↵姿をあらわした。
+EN: Lilith looked up at the sky once,↵and then slowly, placed her hands↵together as if scooping water.▽↵When Lilith smiled gently,↵the Unit-01 that had been↵lost appeared in her hands.
+[E002-0208] SEELE 01
+JP: 渚カヲル…、↵己が存在、魂はこの時のために…。↵道標となりて、魂を導くがいい。
+EN: Nagisa Kaworu... my existence↵and soul were for this moment...▽↵Become a signpost↵and guide the souls.
+[E002-0211] Kaworu
+JP: …リリンがリリスに還る時が。↵いや、そのほとんどは無へと帰する。▽↵一部の選ばれし民を除いて…。
+EN: ...The time for Lilin to↵return to Lilith. No, most↵of it returns to nothing.▽↵Except for a chosen few...
+[E002-0233] Maya
+JP: エヴァシリーズ、Σ機関を解放。↵これは、セカンドインパクトの↵初期現象と同じだわ！！▽↵アンチΑΤフィールド、↵物質化します。
+EN: Eva series, Σ Engine released.↵This is the same as the initial↵Second Impact phenomena!!▽↵Anti-A.T. Field, materializing.
+[E002-0234] Hyuga
+JP: エヴァシリーズ、Σ機関を解放。↵これは、セカンドインパクトの↵初期現象と同じだ！！▽↵アンチΑΤフィールド、↵物質化します。
+EN: Eva series, Σ Engine released.↵This is the same as the initial↵Second Impact phenomena!!▽↵Anti-A.T. Field, materializing.
+[E002-0235] Aoba
+JP: エヴァシリーズ、Σ機関を解放。↵セカンドインパクトの初期現象と↵同じ現象が起こっています！！▽↵アンチΑΤフィールド、物質化！
+EN: Eva series, Σ Engine released.↵The same phenomenon as the initial↵Second Impact is occurring!!▽↵Anti-A.T. Field, materializing!
+[E002-0236] Staff (female)
+JP: エヴァシリーズ、↵Σ機関を解放します！▽↵これは、セカンドインパクトの初期↵現象と同じ事が起きています！！▽↵エヴァシリーズ、Σ機関を解放。↵アンチΑΤフィールド、↵物質化します。
+EN: Eva series, releasing↵the Σ Engine!▽↵This is the same thing as↵the Second Impact's initial↵phenomena happening!!▽↵Eva series, Σ Engine released.↵Anti-A.T. Field, materializing.
+[E002-0241] Maya
+JP: エヴァシリーズ、↵Σ機関を解放しはじめました。▽↵１５年前と同じです。↵セカンドインパクトの初期現象と↵同じ現象が起きています。▽↵アンチΑΤフィールド、↵物質化します。
+EN: Eva series, starting to↵release Σ Engine. It's↵the same as 15 years ago.▽↵The same phenomenon as the initial↵Second Impact is occurring.↵Anti-A.T. Field, materializing.
+[E002-0242] Hyuga
+JP: エヴァシリーズ、↵Σ機関を解放しはじめました。▽↵１５年前と同じです。↵セカンドインパクトの初期現象と↵同じ現象が起きています。▽↵アンチΑΤフィールド、物質化！！
+EN: Eva series, starting to↵release Σ Engine. It's↵the same as 15 years ago.▽↵The same phenomenon as the initial↵Second Impact is occurring.↵Anti-A.T. Field, materializing!!
+[E002-0243] Aoba
+JP: エヴァシリーズ、↵Σ機関を解放しはじめました。▽↵１５年前と同じです。↵セカンドインパクトの初期現象と↵同じ現象が起きています。▽↵アンチΑΤフィールド、↵物質化します。
+EN: Eva series, starting to↵release Σ Engine. It's↵the same as 15 years ago.▽↵The same phenomenon as the initial↵Second Impact is occurring.↵Anti-A.T. Field, materializing.
+[E002-0244] Staff (female)
+JP: エヴァシリーズ、↵Σ機関を解放しはじめました。▽↵１５年前と同じです。↵セカンドインパクトの初期現象と↵同じ現象が起きています。▽↵アンチΑΤフィールド、↵物質化します。
+EN: Eva series, starting to↵release Σ Engine. It's↵the same as 15 years ago.▽↵The same phenomenon as the initial↵Second Impact is occurring.↵Anti-A.T. Field, materializing.
+[E002-0250] Maya
+JP: …！？▽↵そんな、倒したはずの↵エヴァシリーズが…。▽↵エヴァシリーズ、Σ機関を解放。↵これは、セカンドインパクトの↵初期現象と同じだわ！！▽↵アンチΑΤフィールド、↵物質化します。
+EN: ...!?▽↵Impossible, the Eva series↵I should have defeated...▽↵Eva series, Σ Engine released.↵This is the same as the initial↵Second Impact phenomena!!▽↵Anti-A.T. Field, materializing.
+[E002-0251] Hyuga
+JP: …！？▽↵倒したはずのエヴァシリーズが…。▽↵エヴァシリーズ、Σ機関を解放。↵これは、セカンドインパクトの↵初期現象と同じだ！！▽↵アンチΑΤフィールド、↵物質化します。
+EN: ...!?▽↵The Eva series I↵should have defeated...▽↵Eva series, Σ Engine released.↵This is the same as the initial↵Second Impact phenomena!!▽↵Anti-A.T. Field, materializing.
+[E002-0252] Aoba
+JP: …！？▽↵まさか、倒したはずの↵エヴァシリーズが…。▽↵エヴァシリーズ、Σ機関を解放。↵セカンドインパクトの初期現象と↵同じ現象が起こっています！！▽↵アンチΑΤフィールド、物質化！
+EN: ...!? No way, the Eva series↵I should have defeated... Eva↵series, Σ Engine released.▽↵The same phenomenon as the initial↵Second Impact is occurring!!↵Anti-A.T. Field, materializing!
+[E002-0253] Staff (female)
+JP: …！？▽↵そんな、倒したはずの↵エヴァシリーズが…。▽↵エヴァシリーズ、↵Σ機関を解放します！▽↵これは、セカンドインパクトの初期↵現象と同じ事が起きています！！▽↵エヴァシリーズ、Σ機関を解放。↵アンチΑΤフィールド、↵物質化します。
+EN: ...!?▽↵Impossible, the Eva series↵I should have defeated...▽↵Eva series, releasing↵the Σ Engine!▽↵The same thing as the↵Second Impact's initial↵phenomena is happening!!▽↵Eva series, S2 Engine released.↵Anti-A.T. Field, materializing.
+[E002-0264] Narration
+JP: リリスは身体を大気圏外へ起こし↵恍惚の表情を浮かべ、↵１２枚の羽を広げはじめた。▽↵リリスを中心に、↵光が地球を覆いはじめる。
+EN: Lilith raised her body↵outside the atmosphere,↵wore an ecstatic expression,▽↵and began to spread her 12↵wings. Centering on Lilith,↵light began to cover the Earth.
+[E002-0266] Maya
+JP: アンチΑΤフィールド、↵臨界点を突破！▽↵このままでは、個体生命の形が↵維持できません！
+EN: Anti-A.T. Field,↵critical point breached!▽↵At this rate, individual life↵forms cannot be maintained!
+[E002-0267] Hyuga
+JP: アンチΑΤフィールド、↵臨界点を突破！▽↵このままでは、個体生命の形が↵維持できません！
+EN: Anti-A.T. Field,↵critical point breached!▽↵At this rate, individual life↵forms cannot be maintained!
+[E002-0268] Aoba
+JP: アンチΑΤフィールド、↵臨界点を突破！▽↵このままでは、個体生命の形が↵維持できません！
+EN: Anti-A.T. Field,↵critical point breached!▽↵At this rate, individual life↵forms cannot be maintained!
+[E002-0269] Staff (female)
+JP: アンチΑΤフィールド、↵臨界点を突破！▽↵このままでは、個体生命の形が↵維持できません！
+EN: Anti-A.T. Field,↵critical point breached!▽↵At this rate, individual life↵forms cannot be maintained!
+[E002-0303] Narration
+JP: 人々はΑΤフィールドを失い、↵生命誕生前のＬＣＬと化していく。▽↵人々の魂だけが、頼りなく↵漂うように地表を流れゆく…。
+EN: People lose their A.T.↵Fields and become LCL↵as before life was born.▽↵Only their souls drift aimlessly↵across the surface of the earth...
+[E002-0323] Narration
+JP: やがて、リリスに導かれるように↵人々の魂は初号機へ向かった…。
+EN: Before long, as if led↵by Lilith, people's souls↵headed toward Unit-01...
+[E002-0328] Gendo
+JP: ユイ…。
+EN: Yui...
+[E002-0330] Gendo
+JP: もう一度会いたかった。↵この時を、どんなに待ったか↵わからない。▽↵お前に会える事だけを信じて↵生きてきた。
+EN: I wanted to see you one more↵time. I don't know how long↵I waited for this moment.▽↵I lived only believing↵that I would meet you.
+[E002-0332] Gendo
+JP: 永遠の時を夢見るままに。↵そうしてこれからも生きて↵いくだろう。▽↵…ユイ。
+EN: Dreaming of eternal time. And↵so, I will probably continue↵living from here on out.▽↵...Yui.
+[E002-0334] Gendo
+JP: ユイ、人の生きた証しを、↵生きていく強さを、↵君は教えてくれた。▽↵ありがとう、ユイ。
+EN: Yui, you taught me the proof of a↵human life, the strength to live.▽↵Thank you, Yui.
+[E002-0342] SEELE 01
+JP: 不要な身体を捨て、神と一つに。↵我々の導きにより、全ての生命を↵終末と再生の道を。
+EN: Discard the unnecessary body↵and become one with God.▽↵By our guidance, lead↵all life to the path of↵extinction and rebirth.
+[E002-0347] Gendo
+JP: …ユイ。
+EN: ...Yui.
+[E002-0348] Gendo
+JP: ようやく会えた…。▽↵こうしてお前に会える日を↵ただただ待ち続けていたよ。
+EN: I finally met you...▽↵I just kept waiting and↵waiting for the day I↵could meet you like this.
+[E002-0349] Yui
+JP: 人を傷付けるだけの自分が↵怖かったのね。▽↵自分から、救われたいと↵思っていた。
+EN: You were scared of being↵someone who just hurts↵people, weren't you.▽↵You wanted, to be saved yourself.
+[E002-0351] Gendo
+JP: 何もすべきではないと、↵シンジにも…、↵傷つけるくらいなら…。
+EN: That you shouldn't do↵anything, even to Shinji...↵If it means hurting them...
+[E002-0352] Yui
+JP: シンジはあなたを望んでいたわ。↵傷ついたって、いつだって…。
+EN: Shinji wanted you. Even↵if he was hurt, always...
+[E002-0354] Gendo
+JP: …そうか。
+EN: ...I see.
+[E002-0362] Kaworu
+JP: 本来の姿を思い出す事になるのか。↵リリスを認識出来なければ↵無へと消える事になる。
+EN: Will we remember our true form?↵If you cannot recognize Lilith,↵you will vanish into nothingness.
+[E002-0364] Kaworu
+JP: そしてリリス、↵君はそれを願ってはいない。▽↵そうだろう…？
+EN: And Lilith, you do↵not desire that.▽↵Isn't that right...?
+[E002-0368] Narration
+JP: カヲルの周りを漂う赤い光を最初に、↵地球の全体から赤い光が↵初号機をめがけて流れていく。
+EN: Starting with the red↵light drifting around↵Kaworu, red light flows▽↵from the whole earth↵toward Unit-01.
+[E002-0369] Kaworu
+JP: 人の心は人にしか開けない。▽↵僕の役目は終ったよ…。↵リリス…、↵これでいいかい？
+EN: A human heart can only↵be opened by a human.▽↵My role is over...↵Lilith... is this alright?
+[E002-0372] Kaworu
+JP: …リリス、↵…そうか、僕は許されるのか。▽↵ありがとう、リリン…。
+EN: ...Lilith... I see,↵will I be forgiven?▽↵Thank you, Lilin...
+[E002-0381] Narration
+JP: 最後の赤い光が初号機へと↵消えていった。▽↵人々の心は補完され、↵安らぎの中に、永遠の刻を↵生きる事になるだろう…。
+EN: The last red light↵faded into Unit-01.▽↵People's hearts are complemented,↵and they will continue to↵live in peace for eternity...
+[E002-0384] Rei
+JP: ありがとう。↵あなたが教えてくれた。▽↵それは、夢…、▽↵それは、涙…、▽↵それは、痛み…、▽↵それは、安らぎ…。▽↵あなたと共に、↵みんなここにあるわ…。
+EN: Thank you. You taught me.▽↵It is, a dream...▽↵It is, tears...▽↵It is, pain...▽↵It is, peace...▽↵Together with you,↵everyone is here...
+[E002-0387] Rei
+JP: ありがとう…。
+EN: Thank you...
+[E002-0394] SEELE 01
+JP: 不要な身体を捨て、神と一つに。↵我々の導きにより、全ての生命を↵終末と再生の道を。
+EN: Discard the unnecessary body↵and become one with God.▽↵By our guidance, lead↵all life to the path of↵extinction and rebirth.
+[E002-0397] Kaworu
+JP: 本来の姿を思い出す事になるのか。↵リリスを認識出来なければ↵無へと消える事になる。
+EN: Will we remember our true form?↵If you cannot recognize Lilith,↵you will vanish into nothingness.
+[E002-0399] Narration
+JP: かつて、世界を裏から操っていた↵ゼーレと呼ばれた者達の魂が↵カヲルの周りを漂う。
+EN: The souls of those↵once called SEELE, who↵manipulated the world from▽↵the shadows, drift around Kaworu.
+[E002-0400] Kaworu
+JP: リリス…。
+EN: Lilith...
+[E002-0404] Narration
+JP: カヲルの周りを漂う赤い光が↵リリスの手の中の初号機へと↵吸い込まれていった。
+EN: The red light drifting↵around Kaworu was sucked into↵Unit-01 in Lilith's hands.
+[E002-0405] Kaworu
+JP: そして、僕の役目も終りだ…。▽↵人の心は人にしか開けない…。
+EN: And my role is over...↵Human hearts can only↵be opened by humans...
+[E002-0407] Narration
+JP: カヲルは目を閉じ、リリスとの↵融合を始めた。▽↵リリスの身体がアメのようにねじれ↵大地に身体を沈めていく。▽↵あちこちから血しぶきを上げながら↵やがて動かなくなり、その姿は↵石と化した…。
+EN: Kaworu closed his eyes and↵began to fuse with Lilith.▽↵Lilith's body twisted like↵candy and sank into the earth.▽↵Spraying blood from here and↵there, it finally stopped moving,↵and its form turned to stone...
+[E002-0413] Narration
+JP: ゼーレの教義は完成した。▽↵彼らは神への道を開き、↵神となった。▽↵アダムもリリスも人類も存在↵しないこの地球の中で…。
+EN: SEELE's dogma is complete.▽↵They opened the path↵to God, and became God.▽↵Inside this Earth where↵neither Adam, nor Lilith,↵nor humanity exists...
+
+### E003  父と子の和解エンディング   [Ending]
+[E003-0004] Shinji
+JP: 釣れないね…。
+EN: Not catching anything...
+[E003-0005] Gendo
+JP: ああ…。
+EN: Yeah...
+[E003-0008] Shinji
+JP: 今日、仕事はよかったの…？
+EN: Was it okay to↵leave work today...?
+[E003-0009] Gendo
+JP: 構わん。
+EN: Doesn't matter.
+[E003-0013] Shinji
+JP: ………お腹空いたの？
+EN: ...Are you hungry?
+[E003-0014] Gendo
+JP: 朝早かったからな…。
+EN: Left early this↵morning, after all...
+[E003-0015] Shinji
+JP: 僕、弁当作ったよ。↵昼ご飯には早いけど、↵食べようか…。
+EN: I made lunchboxes. It's early↵for lunch, but shall we eat...?
+[E003-0016] Gendo
+JP: うむ。
+EN: Mm.
+[E003-0017] Shinji
+JP: あの、レバーの甘辛煮とね、↵ネギ味噌巻卵焼き。↵…僕が作ったんだ。
+EN: Um, sweet and savory liver, and↵rolled omelets with green onion↵miso. ...I made them myself.
+[E003-0018] Gendo
+JP: そうか。
+EN: I see.
+[E003-0019] Shinji
+JP: 美味しくない…？
+EN: Isn't it good...?
+[E003-0020] Gendo
+JP: いや。
+EN: No.
+[E003-0021] Shinji
+JP: アハ…、よかった…。
+EN: Aha... good...
+[E003-0025] Shinji
+JP: 父さん、ビール…？
+EN: Father, beer...?
+[E003-0026] Shinji
+JP: 何か、↵父さんがビール飲むところなんて↵初めて見た…。▽↵やっぱり美味しいんだ、↵ミサトさんも一日に何本も↵飲んでたもんな…。
+EN: It's kind of... the first time↵I've ever seen you drinking↵beer... It really is good, then.▽↵Misato-san drinks several↵cans a day, too...
+[E003-0027] Gendo
+JP: いずれ、わかる。↵すぐにそうなるさ。
+EN: Eventually, you'll understand.↵You'll be like that soon.
+[E003-0029] Gendo
+JP: （誰も敵ではなかった。）▽↵（他人を隔てていたものが、↵　本当は互いを強く結び付ける↵　ものだと…。）
+EN: (No one was an enemy.)▽↵(The things that separated↵others... were actually↵what bound us together...)
+[E003-0031] Gendo
+JP: （ユイと出会って、それに↵　気づいていたはずだった。）
+EN: (After meeting Yui, I↵should have realized that.)
+[E003-0033] Gendo
+JP: （だが、シンジ…。↵　お前を見ていて、ようやく↵　それに気づくことが出来た。）▽↵（心から、…感謝している。）
+EN: (But Shinji... Looking at you, I↵was finally able to realize it.)↵(From the bottom of my heart...▽↵thank you.)
+[E003-0035] Shinji
+JP: ………。▽↵（僕は、父さんの事を…、↵　ずっと、憎んでいた。）▽↵（母さんを死なせて、↵　僕を捨てて…。）▽↵（でも、父さんに呼ばれて、↵　ここへ来てから…、）▽↵（憎んでいたはずなのに、↵　僕は、父さんの事を見ていた。）
+EN: ...▽↵(I... always hated you, Father.)▽↵(Letting Mother die,↵abandoning me...)▽↵(But after you called↵me and I came here...)▽↵(Even though I hated you,↵I was watching you.)
+[E003-0037] Gendo
+JP: 一匹も釣れんな。
+EN: Not a single catch.
+[E003-0038] Shinji
+JP: 僕は…、▽↵僕は、楽しいよ。
+EN: I...▽↵I'm having fun.
+[E003-0039] Gendo
+JP: ………………。▽↵早く酒が飲めるといいな。
+EN: ............▽↵Hope you can drink soon, too.
+[E003-0040] Shinji
+JP: …うん。
+EN: ...Yeah.
+[E003-0055] Shinji
+JP: 父さん、今日はありがとう。
+EN: Father, thank you for today.
+[E003-0056] Gendo
+JP: ああ、シンジ。↵今日は、ありがとう…。
+EN: Yeah, Shinji. Thank↵you for today...

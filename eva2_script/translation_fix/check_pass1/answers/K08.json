@@ -1,0 +1,329 @@
+{
+ "batch": "K08",
+ "checks": [
+  {
+   "id": "IM0003-0188b",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "IM0003-0190",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "IM0003-0191",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "IM0003-0192",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "IM0003-0193",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "IM0003-0195",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "IM0003-0196",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "IM0003-0199",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "IM0003-0200",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "IM0003-0201",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "IM0003-0202",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "IM0003-0203",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "IM0006-0020",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "IM0007-0012",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "IM0010-0239",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "IM0010-0390",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "IM0010-0391",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "IM0010-0436",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "IM0010-0437",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "IM0010-0438",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "IM0010-0439",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "IM0010-0440",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "IM0010-0441",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "IM0010-0442",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "IM0010-0443",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "IM0010-0489",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "IM0010-0490",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "IM0010-0495",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "IM0010-0497",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "IM0010-0499",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "IM0010-0734",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "IM0010-0735",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "IM0010-0751",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "IM0010-1308",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "IM0010-1309",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "IM0012-0089",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "IM0012-0092",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "IM0012-0105",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "IM0012-0106",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "IM0016-0003",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "IM0030-0047",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "IM0030-0113",
+   "verdict": "fix",
+   "problem": "The thought is about $b, who can be any character, but the line says 'he'; and 'Philistine, a philistine...' is awkward. JP: 'Were they always this dull? A philistine, a philistine...'",
+   "english": "(Were they always this boring?↵A philistine, a philistine...)"
+  },
+  {
+   "id": "IM0030-0115",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "IM0030-0117",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "IM0030-0119",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "IM0030-0121",
+   "verdict": "fix",
+   "problem": "The thought is about $b, who can be any character, including a girl, but the line says 'he was' and 'he's'.",
+   "english": "(I wondered what kind of person↵they were, and they're just a↵hopeless philistine.)"
+  },
+  {
+   "id": "IM0030-0123",
+   "verdict": "fix",
+   "problem": "奴 is $b, who can be any character, including a girl, but the line says 'He's'.",
+   "english": "(They're an outrageous↵philistine...)"
+  },
+  {
+   "id": "IM0030-0124",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "IM0030-0127",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "IM0030-0128",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "IM0036-0107",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "IM0037-0012",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "IM0040-0066",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "IM0044-0024",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  }
+ ]
+}

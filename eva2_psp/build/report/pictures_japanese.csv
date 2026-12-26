@@ -1,0 +1,702 @@
+group,width,height,copies,english_art_on_ps2,english_in_port,stored_in
+collages,480,272,1,,,btl/eyecat.har|icatch03.hpt|3
+collages,480,272,1,,,btl/eyecat.har|icatch04.hpt|4
+collages,480,272,1,,,btl/eyecat.har|icatch05.hpt|5
+collages,480,272,1,,,btl/eyecat.har|icatch06.hpt|6
+menus and battle screens,482,40,1,,yes,btl/btl2.har|wk_st03.zpt|0
+menus and battle screens,482,40,1,,yes,btl/btl2.har|wk_ue02.zpt|2
+menus and battle screens,128,64,1,,yes,btl/btl2d.har|b_assist.hpt|35
+menus and battle screens,256,432,1,,yes,btl/btl2d.har|b_name01.hpt|38
+menus and battle screens,80,64,1,,yes,btl/btl2d.har|btl_ic.hpt|50
+menus and battle screens,144,192,1,,yes,btl/btl2d.har|btl_info.hpt|51
+menus and battle screens,176,208,1,,yes,btl/btl2d.har|btl_unit.hpt|8
+menus and battle screens,88,196,1,,yes,btl/btl2d.har|btl_wlis.hpt|52
+menus and battle screens,70,90,1,yes,yes,btl/btl2d.har|ic.hpt|16
+menus and battle screens,144,54,1,yes,yes,btl/btl2d.har|power0.hpt|31
+menus and battle screens,150,280,1,yes,yes,btl/btl2d.har|vunit1.hpt|7
+menus and battle screens,482,40,1,,yes,btl/btl2d.har|wk_st01.hpt|42
+menus and battle screens,482,40,1,,yes,btl/btl2d.har|wk_ue.hpt|44
+menus and battle screens,150,36,1,yes,yes,btl/btl2d.har|yosou.hpt|15
+menus and battle screens,248,264,1,,yes,btl/mission.har|pilot02.hpt|1
+menus and battle screens,196,160,1,,yes,btl/mission.har|pilot03.hpt|2
+menus and battle screens,246,88,1,yes,yes,btl/result.har|rslt_f00.hpt|0
+menus and battle screens,284,304,1,yes,yes,btl/result.har|rslt_f01.hpt|1
+menus and battle screens,396,176,1,yes,yes,btl/result.har|rslt_f02.hpt|2
+menus and battle screens,268,200,1,yes,yes,btl/result.har|rslt_f03.hpt|3
+menus and battle screens,256,96,1,yes,yes,btl/result.har|rslt_f04.hpt|4
+menus and battle screens,458,206,1,yes,yes,btl/result.har|rslt_f05.hpt|5
+menus and battle screens,376,54,1,yes,yes,btl/result.har|rslt_f06.hpt|6
+menus and battle screens,336,300,1,yes,yes,btl/result.har|rslt_f07.hpt|7
+menus and battle screens,402,64,1,yes,yes,btl/study.har|study01.hpt|0
+menus and battle screens,450,62,1,yes,yes,btl/study.har|study02.hpt|1
+menus and battle screens,214,210,1,yes,yes,btl/study.har|study03.hpt|2
+menus and battle screens,444,24,1,yes,yes,btl/study.har|study04.hpt|3
+menus and battle screens,350,100,1,yes,yes,btl/study.har|study06.hpt|5
+menus and battle screens,270,200,1,yes,yes,btl/study.har|study09.hpt|8
+menus and battle screens,220,260,1,yes,yes,btl/study.har|study11.hpt|10
+menus and battle screens,214,50,1,yes,yes,btl/study.har|study12.hpt|11
+menus and battle screens,310,50,1,yes,yes,btl/study.har|study13.hpt|12
+menus and battle screens,220,260,1,yes,yes,btl/study.har|study14.hpt|13
+menus and battle screens,160,264,1,,yes,free/status.har|scn_l01.hpt|0
+menus and battle screens,248,264,1,,yes,free/status.har|scn_l02.hpt|1
+menus and battle screens,152,264,1,,yes,free/status.har|scn_l03.hpt|2
+menus and battle screens,200,264,1,,yes,free/status.har|scn_l04.hpt|3
+menus and battle screens,200,264,1,,yes,free/status.har|scn_l05.hpt|4
+menus and battle screens,200,264,1,,yes,free/status.har|scn_l06.hpt|5
+menus and battle screens,200,264,1,,yes,free/status.har|scn_l07.hpt|6
+menus and battle screens,152,264,1,,yes,free/status.har|scn_l08.hpt|7
+menus and battle screens,200,264,1,,yes,free/status.har|scn_l09.hpt|8
+menus and battle screens,200,264,1,,yes,free/status.har|scn_l10.hpt|9
+menus and battle screens,224,264,1,,yes,free/status.har|scn_l11.hpt|10
+menus and battle screens,192,264,1,,yes,free/status.har|scn_l12.hpt|11
+menus and battle screens,200,264,1,,yes,free/status.har|scn_l13.hpt|12
+menus and battle screens,192,264,1,,yes,free/status.har|scn_l14.hpt|13
+menus and battle screens,152,264,1,,yes,free/status.har|scn_l15.hpt|14
+menus and battle screens,152,264,1,,yes,free/status.har|scn_l16.hpt|15
+menus and battle screens,184,176,1,,yes,game/free.har|con00.zpt|72
+menus and battle screens,240,48,1,,yes,game/free.har|item00.zpt|70
+menus and battle screens,120,40,2,,yes,game/free.har|option.zpt|75; game/title.har|option.hpt|55
+menus and battle screens,104,40,1,,yes,game/free.har|rela04.zpt|65
+menus and battle screens,72,96,1,,yes,game/free.har|rela05.zpt|67
+menus and battle screens,136,40,1,,yes,game/free.har|secret.zpt|59
+menus and battle screens,240,128,1,,yes,game/free.har|status00.zpt|55
+menus and battle screens,144,64,1,,yes,game/free.har|status01.zpt|57
+menus and battle screens,224,152,2,,yes,game/free.har|sys01.zpt|14; game/system.har|sys01.hpt|4
+menus and battle screens,160,40,1,,yes,game/free.har|tutorial.zpt|73
+menus and battle screens,360,390,1,yes,yes,game/ja.har|b_f00.hpt|34
+menus and battle screens,168,56,1,yes,yes,game/ja.har|ja02.hpt|21
+menus and battle screens,144,54,1,yes,yes,game/ja.har|power0.hpt|23
+menus and battle screens,248,208,1,,yes,game/pulse.har|pulse00.zpt|0
+menus and battle screens,280,160,1,yes,yes,game/shop.har|con00.zpt|3
+menus and battle screens,170,80,1,yes,yes,game/shop.har|con01.zpt|5
+menus and battle screens,512,100,1,yes,yes,game/shop.har|sash23.zpt|1
+menus and battle screens,340,90,1,yes,yes,game/shop.har|status01.zpt|8
+menus and battle screens,512,100,1,yes,yes,game/state.har|state01.zpt|0
+menus and battle screens,200,120,1,,yes,game/system.har|load00.hpt|35
+menus and battle screens,72,80,1,,yes,game/system.har|tut_tag.hpt|38
+menus and battle screens,164,300,1,,yes,game/title.har|menu.hpt|49
+menus and battle screens,264,432,1,,yes,game/title.har|scn00.hpt|7
+menus and battle screens,264,432,1,,yes,game/title.har|scn00c.hpt|30
+menus and battle screens,264,504,1,,yes,game/title.har|scn01.hpt|8
+menus and battle screens,264,432,1,,yes,game/title.har|scn01c.hpt|31
+menus and battle screens,136,88,1,,yes,game/title.har|scn03.hpt|10
+menus and battle screens,248,282,1,,yes,game/title.har|scn_c01.hpt|32
+menus and battle screens,248,282,1,,yes,game/title.har|scn_c02.hpt|33
+menus and battle screens,248,282,1,,yes,game/title.har|scn_c03.hpt|34
+menus and battle screens,248,282,1,,yes,game/title.har|scn_c04.hpt|35
+menus and battle screens,248,282,1,,yes,game/title.har|scn_c05.hpt|36
+menus and battle screens,248,282,1,,yes,game/title.har|scn_c06.hpt|37
+menus and battle screens,248,282,1,,yes,game/title.har|scn_c07.hpt|38
+menus and battle screens,248,282,1,,yes,game/title.har|scn_c08.hpt|39
+menus and battle screens,248,282,1,,yes,game/title.har|scn_c09.hpt|40
+menus and battle screens,248,282,1,,yes,game/title.har|scn_c10.hpt|41
+menus and battle screens,248,282,1,,yes,game/title.har|scn_c11.hpt|42
+menus and battle screens,248,282,1,,yes,game/title.har|scn_c12.hpt|43
+menus and battle screens,248,282,1,,yes,game/title.har|scn_c13.hpt|44
+menus and battle screens,248,282,1,,yes,game/title.har|scn_c14.hpt|45
+menus and battle screens,248,282,1,,yes,game/title.har|scn_c15.hpt|46
+menus and battle screens,248,282,1,,yes,game/title.har|scn_c16.hpt|47
+menus and battle screens,248,282,1,,yes,game/title.har|scn_n01.hpt|11
+menus and battle screens,248,282,1,,yes,game/title.har|scn_n02.hpt|12
+menus and battle screens,248,282,1,,yes,game/title.har|scn_n03.hpt|13
+menus and battle screens,248,282,1,,yes,game/title.har|scn_n04.hpt|14
+menus and battle screens,248,282,1,,yes,game/title.har|scn_n05.hpt|15
+menus and battle screens,248,282,1,,yes,game/title.har|scn_n06.hpt|16
+menus and battle screens,248,282,1,,yes,game/title.har|scn_n07w.hpt|17
+menus and battle screens,248,282,1,,yes,game/title.har|scn_n08.hpt|18
+menus and battle screens,248,282,1,,yes,game/title.har|scn_n09.hpt|19
+menus and battle screens,248,282,1,,yes,game/title.har|scn_n10.hpt|20
+menus and battle screens,248,282,1,,yes,game/title.har|scn_n11.hpt|21
+menus and battle screens,248,282,1,,yes,game/title.har|scn_n12.hpt|22
+menus and battle screens,248,282,1,,yes,game/title.har|scn_n13.hpt|23
+menus and battle screens,248,282,1,,yes,game/title.har|scn_n14.hpt|24
+menus and battle screens,248,282,1,,yes,game/title.har|scn_n15.hpt|25
+menus and battle screens,248,282,1,,yes,game/title.har|scn_n16.hpt|26
+menus and battle screens,442,138,1,yes,yes,game/title.har|title00.hpt|3
+menus and battle screens,480,18,1,yes,yes,game/title.har|title10.hpt|4
+menus and battle screens,274,46,1,,yes,game/title.har|title12.hpt|5
+menus and battle screens,274,46,1,,yes,game/title.har|title13.hpt|6
+menus and battle screens,264,384,1,,yes,game/title.har|watchm00.hpt|27
+menus and battle screens,264,384,1,,yes,game/title.har|watchm01.hpt|28
+menus and battle screens,168,40,1,,yes,game/title.har|watchm02.hpt|29
+menus and battle screens,224,144,1,,yes,game/wmap.har|wmap00.zpt|1
+menus and battle screens,184,128,1,,yes,game/wmap.har|wmap_kpo.zpt|2
+room textures,128,128,1,,,map/mansion.har|d_47.hpt|18
+room textures,128,128,1,,,map/mansion.har|liv_41.hpt|8
+room textures,256,256,1,yes,yes,map/mapobj01.har|a_03.hpt|278
+room textures,128,128,2,yes,yes,map/mapobj01.har|a_11.hpt|190; map/mapobj01.har|a_11.hpt|303
+room textures,128,64,1,yes,yes,map/mapobj01.har|a_11.hpt|288
+room textures,64,64,1,yes,yes,map/mapobj01.har|liv_04.hpt|174
+room textures,256,256,1,yes,yes,map/mapobj01.har|s_05.hpt|238
+room textures,256,256,1,yes,yes,map/mapobj01.har|s_05.hpt|274
+room textures,64,64,1,yes,yes,map/mapobj23.har|c_33.hpt|264
+room textures,128,128,1,,yes,map/x_21.har|cl_79.hpt|7
+room textures,256,256,1,,,map/x_23.har|c_71.hpt|5
+room textures,256,256,1,,yes,map/x_50.har|y04.hpt|1
+room textures,128,128,1,,yes,map/x_50.har|y12.hpt|3
+save and disc icons,144,80,1,,yes,PSP_GAME/ICON0.PNG
+save and disc icons,480,272,1,,yes,PSP_GAME/PIC1.PNG
+save and disc icons,144,80,1,,yes,game/save.har|ls00.png
+save and disc icons,144,80,1,,yes,game/save.har|ls01.png
+save and disc icons,144,80,1,,yes,game/save.har|ls02.png
+save and disc icons,144,80,1,,yes,game/save.har|ls03.png
+save and disc icons,144,80,1,,yes,game/save.har|ls04.png
+save and disc icons,144,80,1,,yes,game/save.har|ls05.png
+save and disc icons,144,80,1,,yes,game/save.har|ls06.png
+save and disc icons,144,80,1,,yes,game/save.har|ls07.png
+save and disc icons,144,80,1,,yes,game/save.har|ls08.png
+save and disc icons,144,80,1,,yes,game/save.har|ls09.png
+save and disc icons,144,80,1,,yes,game/save.har|ls10.png
+save and disc icons,144,80,1,,yes,game/save.har|ls11.png
+save and disc icons,144,80,1,,yes,game/save.har|ls12.png
+save and disc icons,144,80,1,,yes,game/save.har|ls13.png
+save and disc icons,144,80,1,,yes,game/save.har|ls14.png
+save and disc icons,144,80,1,,yes,game/save.har|ls15.png
+save and disc icons,144,80,1,,yes,game/save.har|ls16.png
+save and disc icons,144,80,1,,yes,game/save.har|ls17.png
+save and disc icons,144,80,1,,yes,game/save.har|ls18.png
+save and disc icons,480,272,1,,yes,game/save.har|lsyy.png
+staff credits,256,256,1,yes,yes,game/staff.har|staff01.hpt|0
+staff credits,256,256,1,yes,yes,game/staff.har|staff02.hpt|1
+staff credits,256,256,1,yes,yes,game/staff.har|staff03.hpt|2
+staff credits,256,256,1,yes,yes,game/staff.har|staff04.hpt|3
+staff credits,256,256,1,yes,yes,game/staff.har|staff05.hpt|4
+staff credits,256,256,1,yes,yes,game/staff.har|staff06.hpt|5
+staff credits,256,256,1,yes,yes,game/staff.har|staff07.hpt|6
+staff credits,256,256,1,yes,yes,game/staff.har|staff08.hpt|7
+staff credits,256,256,1,yes,yes,game/staff.har|staff09.hpt|8
+staff credits,256,256,1,yes,yes,game/staff.har|staff10.hpt|9
+staff credits,256,256,1,yes,yes,game/staff.har|staff11.hpt|10
+staff credits,256,256,1,yes,yes,game/staff.har|staff12.hpt|11
+staff credits,256,256,1,yes,yes,game/staff.har|staff13.hpt|12
+staff credits,512,240,1,yes,yes,game/staff.har|staff14.hpt|13
+staff credits,256,256,1,yes,yes,game/staff.har|staff16.hpt|15
+staff credits,512,80,1,,yes,game/staff.har|staff17.hpt|16
+staff credits,296,400,1,,yes,game/staff.har|staff18.hpt|17
+staff credits,384,480,1,,yes,game/staff.har|staff19.hpt|18
+staff credits,286,240,1,,yes,game/staff.har|staff20.hpt|19
+story and title cards,480,272,33,yes,yes,event/a000.har|a002_51.zpt|10; event/a001.har|a002_51.zpt|7; event/a002.har|a002_51.zpt|12; event/a003.har|a002_51.zpt|1; event/a004.har|a002_51.zpt|1; event/a005.har|a002_51.zpt|1; event/a006.har|a002_51.zpt|1; event/a010.har|a002_51.zpt|2; event/a011.har|a002_51.zpt|2; event/a012.har|a002_51.zpt|3; event/b2s32.har|a002_51.zpt|1; event/cev0201.har|a002_51.zpt|1; event/cev0401.har|a002_51.zpt|5; event/cev1212.har|a002_51.zpt|1; event/cev1309.har|a002_51.zpt|2; event/cev1418.har|a002_51.zpt|1; event/f005.har|a002_51.zpt|1; event/f007.har|a002_51.zpt|1; event/f008.har|a002_51.zpt|1; event/f011.har|a002_51.zpt|1; event/tev0101.har|a002_51.zpt|4; event/tev0405.har|a002_51.zpt|9; event/tev0601.har|a002_51.zpt|1; event/tev0703.har|a002_51.zpt|1; event/tev0901.har|a002_51.zpt|2; event/tev1005.har|a002_51.zpt|2; event/tev1103.har|a002_51.zpt|1; event/tev1207.har|a002_51.zpt|2; event/tev1309.har|a002_51.zpt|1; event/tev1403.har|a002_51.zpt|2; event/tev1603.har|a002_51.zpt|2; event/tev1703.har|a002_51.zpt|2; event/tev1805.har|a002_51.zpt|3
+story and title cards,480,272,4,yes,yes,event/a000.har|tangel03.zpt|16; event/cev0401.har|tangel03.zpt|26; event/n000.har|tangel03.zpt|23; event/tev0101.har|tangel03.zpt|36
+story and title cards,480,272,49,yes,yes,event/a000.har|tnum03.zpt|17; event/a001.har|tnum03.zpt|12; event/a002.har|tnum03.zpt|23; event/a003.har|tnum03.zpt|11; event/a004.har|tnum03.zpt|13; event/a005.har|tnum03.zpt|16; event/a006.har|tnum03.zpt|9; event/a007.har|tnum03.zpt|12; event/a010.har|tnum03.zpt|14; event/a011.har|tnum03.zpt|8; event/a012.har|tnum03.zpt|11; event/b2s32.har|tnum03.zpt|13; event/cev0201.har|tnum03.zpt|19; event/cev0401.har|tnum03.zpt|28; event/cev1212.har|tnum03.zpt|13; event/cev1309.har|tnum03.zpt|30; event/cev1418.har|tnum03.zpt|20; event/cev1501.har|tnum03.zpt|19; event/f005.har|tnum03.zpt|22; event/f007.har|tnum03.zpt|28; event/f008.har|tnum03.zpt|16; event/f011.har|tnum03.zpt|14; event/n000.har|tnum03.zpt|24; event/n001.har|tnum03.zpt|24; event/n002.har|tnum03.zpt|26; event/n003.har|tnum03.zpt|27; event/n004.har|tnum03.zpt|21; event/n005.har|tnum03.zpt|23; event/n006.har|tnum03.zpt|30; event/n007.har|tnum03.zpt|22; event/n008.har|tnum03.zpt|25; event/n009.har|tnum03.zpt|23; event/n010.har|tnum03.zpt|28; event/n011.har|tnum03.zpt|36; event/n012.har|tnum03.zpt|23; event/n014.har|tnum03.zpt|27; event/tev0101.har|tnum03.zpt|39; event/tev0405.har|tnum03.zpt|23; event/tev0601.har|tnum03.zpt|25; event/tev0703.har|tnum03.zpt|11; event/tev0901.har|tnum03.zpt|13; event/tev1005.har|tnum03.zpt|12; event/tev1103.har|tnum03.zpt|14; event/tev1207.har|tnum03.zpt|8; event/tev1309.har|tnum03.zpt|30; event/tev1403.har|tnum03.zpt|23; event/tev1603.har|tnum03.zpt|10; event/tev1703.har|tnum03.zpt|10; event/tev1805.har|tnum03.zpt|13
+story and title cards,480,272,46,yes,yes,event/a000.har|tnum04.zpt|18; event/a001.har|tnum04.zpt|13; event/a002.har|tnum04.zpt|24; event/a003.har|tnum04.zpt|12; event/a004.har|tnum04.zpt|14; event/a005.har|tnum04.zpt|17; event/a006.har|tnum04.zpt|10; event/a007.har|tnum04.zpt|13; event/a010.har|tnum04.zpt|15; event/a011.har|tnum04.zpt|9; event/a012.har|tnum04.zpt|12; event/b2s32.har|tnum04.zpt|14; event/cev0201.har|tnum04.zpt|20; event/cev1212.har|tnum04.zpt|14; event/cev1309.har|tnum04.zpt|31; event/cev1418.har|tnum04.zpt|21; event/f005.har|tnum04.zpt|23; event/f007.har|tnum04.zpt|29; event/f008.har|tnum04.zpt|17; event/f011.har|tnum04.zpt|15; event/n000.har|tnum04.zpt|25; event/n001.har|tnum04.zpt|25; event/n002.har|tnum04.zpt|27; event/n003.har|tnum04.zpt|28; event/n004.har|tnum04.zpt|22; event/n005.har|tnum04.zpt|24; event/n006.har|tnum04.zpt|31; event/n007.har|tnum04.zpt|23; event/n008.har|tnum04.zpt|26; event/n009.har|tnum04.zpt|24; event/n010.har|tnum04.zpt|29; event/n011.har|tnum04.zpt|37; event/n012.har|tnum04.zpt|24; event/n014.har|tnum04.zpt|28; event/tev0405.har|tnum04.zpt|24; event/tev0601.har|tnum04.zpt|26; event/tev0703.har|tnum04.zpt|12; event/tev0901.har|tnum04.zpt|14; event/tev1005.har|tnum04.zpt|13; event/tev1103.har|tnum04.zpt|15; event/tev1207.har|tnum04.zpt|9; event/tev1309.har|tnum04.zpt|31; event/tev1403.har|tnum04.zpt|24; event/tev1603.har|tnum04.zpt|11; event/tev1703.har|tnum04.zpt|11; event/tev1805.har|tnum04.zpt|14
+story and title cards,480,272,46,yes,yes,event/a000.har|tnum05.zpt|19; event/a001.har|tnum05.zpt|14; event/a002.har|tnum05.zpt|25; event/a003.har|tnum05.zpt|13; event/a004.har|tnum05.zpt|15; event/a005.har|tnum05.zpt|18; event/a006.har|tnum05.zpt|11; event/a007.har|tnum05.zpt|14; event/a010.har|tnum05.zpt|16; event/a011.har|tnum05.zpt|10; event/a012.har|tnum05.zpt|13; event/b2s32.har|tnum05.zpt|15; event/cev0201.har|tnum05.zpt|21; event/cev1212.har|tnum05.zpt|15; event/cev1309.har|tnum05.zpt|32; event/cev1418.har|tnum05.zpt|22; event/f005.har|tnum05.zpt|24; event/f007.har|tnum05.zpt|30; event/f008.har|tnum05.zpt|18; event/f011.har|tnum05.zpt|16; event/n000.har|tnum05.zpt|26; event/n001.har|tnum05.zpt|26; event/n002.har|tnum05.zpt|28; event/n003.har|tnum05.zpt|29; event/n004.har|tnum05.zpt|23; event/n005.har|tnum05.zpt|25; event/n006.har|tnum05.zpt|32; event/n007.har|tnum05.zpt|24; event/n008.har|tnum05.zpt|27; event/n009.har|tnum05.zpt|25; event/n010.har|tnum05.zpt|30; event/n011.har|tnum05.zpt|38; event/n012.har|tnum05.zpt|25; event/n014.har|tnum05.zpt|29; event/tev0405.har|tnum05.zpt|25; event/tev0601.har|tnum05.zpt|27; event/tev0703.har|tnum05.zpt|13; event/tev0901.har|tnum05.zpt|15; event/tev1005.har|tnum05.zpt|14; event/tev1103.har|tnum05.zpt|16; event/tev1207.har|tnum05.zpt|10; event/tev1309.har|tnum05.zpt|32; event/tev1403.har|tnum05.zpt|25; event/tev1603.har|tnum05.zpt|12; event/tev1703.har|tnum05.zpt|12; event/tev1805.har|tnum05.zpt|15
+story and title cards,480,272,46,yes,yes,event/a000.har|tnum06.zpt|20; event/a001.har|tnum06.zpt|15; event/a002.har|tnum06.zpt|26; event/a003.har|tnum06.zpt|14; event/a004.har|tnum06.zpt|16; event/a005.har|tnum06.zpt|19; event/a006.har|tnum06.zpt|12; event/a007.har|tnum06.zpt|15; event/a010.har|tnum06.zpt|17; event/a011.har|tnum06.zpt|11; event/a012.har|tnum06.zpt|14; event/b2s32.har|tnum06.zpt|16; event/cev0201.har|tnum06.zpt|22; event/cev1212.har|tnum06.zpt|16; event/cev1309.har|tnum06.zpt|33; event/cev1418.har|tnum06.zpt|23; event/f005.har|tnum06.zpt|25; event/f007.har|tnum06.zpt|31; event/f008.har|tnum06.zpt|19; event/f011.har|tnum06.zpt|17; event/n000.har|tnum06.zpt|27; event/n001.har|tnum06.zpt|27; event/n002.har|tnum06.zpt|29; event/n003.har|tnum06.zpt|30; event/n004.har|tnum06.zpt|24; event/n005.har|tnum06.zpt|26; event/n006.har|tnum06.zpt|33; event/n007.har|tnum06.zpt|25; event/n008.har|tnum06.zpt|28; event/n009.har|tnum06.zpt|26; event/n010.har|tnum06.zpt|31; event/n011.har|tnum06.zpt|39; event/n012.har|tnum06.zpt|26; event/n014.har|tnum06.zpt|30; event/tev0405.har|tnum06.zpt|26; event/tev0601.har|tnum06.zpt|28; event/tev0703.har|tnum06.zpt|14; event/tev0901.har|tnum06.zpt|16; event/tev1005.har|tnum06.zpt|15; event/tev1103.har|tnum06.zpt|17; event/tev1207.har|tnum06.zpt|11; event/tev1309.har|tnum06.zpt|33; event/tev1403.har|tnum06.zpt|26; event/tev1603.har|tnum06.zpt|13; event/tev1703.har|tnum06.zpt|13; event/tev1805.har|tnum06.zpt|16
+story and title cards,480,272,46,yes,yes,event/a000.har|tnum07.zpt|21; event/a001.har|tnum07.zpt|16; event/a002.har|tnum07.zpt|27; event/a003.har|tnum07.zpt|15; event/a004.har|tnum07.zpt|17; event/a005.har|tnum07.zpt|20; event/a006.har|tnum07.zpt|13; event/a007.har|tnum07.zpt|16; event/a010.har|tnum07.zpt|18; event/a011.har|tnum07.zpt|12; event/a012.har|tnum07.zpt|15; event/b2s32.har|tnum07.zpt|17; event/cev0201.har|tnum07.zpt|23; event/cev1212.har|tnum07.zpt|17; event/cev1309.har|tnum07.zpt|34; event/cev1418.har|tnum07.zpt|24; event/f005.har|tnum07.zpt|26; event/f007.har|tnum07.zpt|32; event/f008.har|tnum07.zpt|20; event/f011.har|tnum07.zpt|18; event/n000.har|tnum07.zpt|28; event/n001.har|tnum07.zpt|28; event/n002.har|tnum07.zpt|30; event/n003.har|tnum07.zpt|31; event/n004.har|tnum07.zpt|25; event/n005.har|tnum07.zpt|27; event/n006.har|tnum07.zpt|34; event/n007.har|tnum07.zpt|26; event/n008.har|tnum07.zpt|29; event/n009.har|tnum07.zpt|27; event/n010.har|tnum07.zpt|32; event/n011.har|tnum07.zpt|40; event/n012.har|tnum07.zpt|27; event/n014.har|tnum07.zpt|31; event/tev0405.har|tnum07.zpt|27; event/tev0601.har|tnum07.zpt|29; event/tev0703.har|tnum07.zpt|15; event/tev0901.har|tnum07.zpt|17; event/tev1005.har|tnum07.zpt|16; event/tev1103.har|tnum07.zpt|18; event/tev1207.har|tnum07.zpt|12; event/tev1309.har|tnum07.zpt|34; event/tev1403.har|tnum07.zpt|27; event/tev1603.har|tnum07.zpt|14; event/tev1703.har|tnum07.zpt|14; event/tev1805.har|tnum07.zpt|17
+story and title cards,480,272,46,yes,yes,event/a000.har|tnum08.zpt|22; event/a001.har|tnum08.zpt|17; event/a002.har|tnum08.zpt|28; event/a003.har|tnum08.zpt|16; event/a004.har|tnum08.zpt|18; event/a005.har|tnum08.zpt|21; event/a006.har|tnum08.zpt|14; event/a007.har|tnum08.zpt|17; event/a010.har|tnum08.zpt|19; event/a011.har|tnum08.zpt|13; event/a012.har|tnum08.zpt|16; event/b2s32.har|tnum08.zpt|18; event/cev0201.har|tnum08.zpt|24; event/cev1212.har|tnum08.zpt|18; event/cev1309.har|tnum08.zpt|35; event/cev1418.har|tnum08.zpt|25; event/f005.har|tnum08.zpt|27; event/f007.har|tnum08.zpt|33; event/f008.har|tnum08.zpt|21; event/f011.har|tnum08.zpt|19; event/n000.har|tnum08.zpt|29; event/n001.har|tnum08.zpt|29; event/n002.har|tnum08.zpt|31; event/n003.har|tnum08.zpt|32; event/n004.har|tnum08.zpt|26; event/n005.har|tnum08.zpt|28; event/n006.har|tnum08.zpt|35; event/n007.har|tnum08.zpt|27; event/n008.har|tnum08.zpt|30; event/n009.har|tnum08.zpt|28; event/n010.har|tnum08.zpt|33; event/n011.har|tnum08.zpt|41; event/n012.har|tnum08.zpt|28; event/n014.har|tnum08.zpt|32; event/tev0405.har|tnum08.zpt|28; event/tev0601.har|tnum08.zpt|30; event/tev0703.har|tnum08.zpt|16; event/tev0901.har|tnum08.zpt|18; event/tev1005.har|tnum08.zpt|17; event/tev1103.har|tnum08.zpt|19; event/tev1207.har|tnum08.zpt|13; event/tev1309.har|tnum08.zpt|35; event/tev1403.har|tnum08.zpt|28; event/tev1603.har|tnum08.zpt|15; event/tev1703.har|tnum08.zpt|15; event/tev1805.har|tnum08.zpt|18
+story and title cards,480,272,46,yes,yes,event/a000.har|tnum09.zpt|23; event/a001.har|tnum09.zpt|18; event/a002.har|tnum09.zpt|29; event/a003.har|tnum09.zpt|17; event/a004.har|tnum09.zpt|19; event/a005.har|tnum09.zpt|22; event/a006.har|tnum09.zpt|15; event/a007.har|tnum09.zpt|18; event/a010.har|tnum09.zpt|20; event/a011.har|tnum09.zpt|14; event/a012.har|tnum09.zpt|17; event/b2s32.har|tnum09.zpt|19; event/cev0201.har|tnum09.zpt|25; event/cev1212.har|tnum09.zpt|19; event/cev1309.har|tnum09.zpt|36; event/cev1418.har|tnum09.zpt|26; event/f005.har|tnum09.zpt|28; event/f007.har|tnum09.zpt|34; event/f008.har|tnum09.zpt|22; event/f011.har|tnum09.zpt|20; event/n000.har|tnum09.zpt|30; event/n001.har|tnum09.zpt|30; event/n002.har|tnum09.zpt|32; event/n003.har|tnum09.zpt|33; event/n004.har|tnum09.zpt|27; event/n005.har|tnum09.zpt|29; event/n006.har|tnum09.zpt|36; event/n007.har|tnum09.zpt|28; event/n008.har|tnum09.zpt|31; event/n009.har|tnum09.zpt|29; event/n010.har|tnum09.zpt|34; event/n011.har|tnum09.zpt|42; event/n012.har|tnum09.zpt|29; event/n014.har|tnum09.zpt|33; event/tev0405.har|tnum09.zpt|29; event/tev0601.har|tnum09.zpt|31; event/tev0703.har|tnum09.zpt|17; event/tev0901.har|tnum09.zpt|19; event/tev1005.har|tnum09.zpt|18; event/tev1103.har|tnum09.zpt|20; event/tev1207.har|tnum09.zpt|14; event/tev1309.har|tnum09.zpt|36; event/tev1403.har|tnum09.zpt|29; event/tev1603.har|tnum09.zpt|16; event/tev1703.har|tnum09.zpt|16; event/tev1805.har|tnum09.zpt|19
+story and title cards,480,272,46,yes,yes,event/a000.har|tnum10.zpt|24; event/a001.har|tnum10.zpt|19; event/a002.har|tnum10.zpt|30; event/a003.har|tnum10.zpt|18; event/a004.har|tnum10.zpt|20; event/a005.har|tnum10.zpt|23; event/a006.har|tnum10.zpt|16; event/a007.har|tnum10.zpt|19; event/a010.har|tnum10.zpt|21; event/a011.har|tnum10.zpt|15; event/a012.har|tnum10.zpt|18; event/b2s32.har|tnum10.zpt|20; event/cev0201.har|tnum10.zpt|26; event/cev1212.har|tnum10.zpt|20; event/cev1309.har|tnum10.zpt|37; event/cev1418.har|tnum10.zpt|27; event/f005.har|tnum10.zpt|29; event/f007.har|tnum10.zpt|35; event/f008.har|tnum10.zpt|23; event/f011.har|tnum10.zpt|21; event/n000.har|tnum10.zpt|31; event/n001.har|tnum10.zpt|31; event/n002.har|tnum10.zpt|33; event/n003.har|tnum10.zpt|34; event/n004.har|tnum10.zpt|28; event/n005.har|tnum10.zpt|30; event/n006.har|tnum10.zpt|37; event/n007.har|tnum10.zpt|29; event/n008.har|tnum10.zpt|32; event/n009.har|tnum10.zpt|30; event/n010.har|tnum10.zpt|35; event/n011.har|tnum10.zpt|43; event/n012.har|tnum10.zpt|30; event/n014.har|tnum10.zpt|34; event/tev0405.har|tnum10.zpt|30; event/tev0601.har|tnum10.zpt|32; event/tev0703.har|tnum10.zpt|18; event/tev0901.har|tnum10.zpt|20; event/tev1005.har|tnum10.zpt|19; event/tev1103.har|tnum10.zpt|21; event/tev1207.har|tnum10.zpt|15; event/tev1309.har|tnum10.zpt|37; event/tev1403.har|tnum10.zpt|30; event/tev1603.har|tnum10.zpt|17; event/tev1703.har|tnum10.zpt|17; event/tev1805.har|tnum10.zpt|20
+story and title cards,480,272,46,yes,yes,event/a000.har|tnum11.zpt|25; event/a001.har|tnum11.zpt|20; event/a002.har|tnum11.zpt|31; event/a003.har|tnum11.zpt|19; event/a004.har|tnum11.zpt|21; event/a005.har|tnum11.zpt|24; event/a006.har|tnum11.zpt|17; event/a007.har|tnum11.zpt|20; event/a010.har|tnum11.zpt|22; event/a011.har|tnum11.zpt|16; event/a012.har|tnum11.zpt|19; event/b2s32.har|tnum11.zpt|21; event/cev0201.har|tnum11.zpt|27; event/cev1212.har|tnum11.zpt|21; event/cev1309.har|tnum11.zpt|38; event/cev1418.har|tnum11.zpt|28; event/f005.har|tnum11.zpt|30; event/f007.har|tnum11.zpt|36; event/f008.har|tnum11.zpt|24; event/f011.har|tnum11.zpt|22; event/n000.har|tnum11.zpt|32; event/n001.har|tnum11.zpt|32; event/n002.har|tnum11.zpt|34; event/n003.har|tnum11.zpt|35; event/n004.har|tnum11.zpt|29; event/n005.har|tnum11.zpt|31; event/n006.har|tnum11.zpt|38; event/n007.har|tnum11.zpt|30; event/n008.har|tnum11.zpt|33; event/n009.har|tnum11.zpt|31; event/n010.har|tnum11.zpt|36; event/n011.har|tnum11.zpt|44; event/n012.har|tnum11.zpt|31; event/n014.har|tnum11.zpt|35; event/tev0405.har|tnum11.zpt|31; event/tev0601.har|tnum11.zpt|33; event/tev0703.har|tnum11.zpt|19; event/tev0901.har|tnum11.zpt|21; event/tev1005.har|tnum11.zpt|20; event/tev1103.har|tnum11.zpt|22; event/tev1207.har|tnum11.zpt|16; event/tev1309.har|tnum11.zpt|38; event/tev1403.har|tnum11.zpt|31; event/tev1603.har|tnum11.zpt|18; event/tev1703.har|tnum11.zpt|18; event/tev1805.har|tnum11.zpt|21
+story and title cards,480,272,46,yes,yes,event/a000.har|tnum12.zpt|26; event/a001.har|tnum12.zpt|21; event/a002.har|tnum12.zpt|32; event/a003.har|tnum12.zpt|20; event/a004.har|tnum12.zpt|22; event/a005.har|tnum12.zpt|25; event/a006.har|tnum12.zpt|18; event/a007.har|tnum12.zpt|21; event/a010.har|tnum12.zpt|23; event/a011.har|tnum12.zpt|17; event/a012.har|tnum12.zpt|20; event/b2s32.har|tnum12.zpt|22; event/cev0201.har|tnum12.zpt|28; event/cev1212.har|tnum12.zpt|22; event/cev1309.har|tnum12.zpt|39; event/cev1418.har|tnum12.zpt|29; event/f005.har|tnum12.zpt|31; event/f007.har|tnum12.zpt|37; event/f008.har|tnum12.zpt|25; event/f011.har|tnum12.zpt|23; event/n000.har|tnum12.zpt|33; event/n001.har|tnum12.zpt|33; event/n002.har|tnum12.zpt|35; event/n003.har|tnum12.zpt|36; event/n004.har|tnum12.zpt|30; event/n005.har|tnum12.zpt|32; event/n006.har|tnum12.zpt|39; event/n007.har|tnum12.zpt|31; event/n008.har|tnum12.zpt|34; event/n009.har|tnum12.zpt|32; event/n010.har|tnum12.zpt|37; event/n011.har|tnum12.zpt|45; event/n012.har|tnum12.zpt|32; event/n014.har|tnum12.zpt|36; event/tev0405.har|tnum12.zpt|32; event/tev0601.har|tnum12.zpt|34; event/tev0703.har|tnum12.zpt|20; event/tev0901.har|tnum12.zpt|22; event/tev1005.har|tnum12.zpt|21; event/tev1103.har|tnum12.zpt|23; event/tev1207.har|tnum12.zpt|17; event/tev1309.har|tnum12.zpt|39; event/tev1403.har|tnum12.zpt|32; event/tev1603.har|tnum12.zpt|19; event/tev1703.har|tnum12.zpt|19; event/tev1805.har|tnum12.zpt|22
+story and title cards,480,272,46,yes,yes,event/a000.har|tnum13.zpt|27; event/a001.har|tnum13.zpt|22; event/a002.har|tnum13.zpt|33; event/a003.har|tnum13.zpt|21; event/a004.har|tnum13.zpt|23; event/a005.har|tnum13.zpt|26; event/a006.har|tnum13.zpt|19; event/a007.har|tnum13.zpt|22; event/a010.har|tnum13.zpt|24; event/a011.har|tnum13.zpt|18; event/a012.har|tnum13.zpt|21; event/b2s32.har|tnum13.zpt|23; event/cev0201.har|tnum13.zpt|29; event/cev1212.har|tnum13.zpt|23; event/cev1309.har|tnum13.zpt|40; event/cev1418.har|tnum13.zpt|30; event/f005.har|tnum13.zpt|32; event/f007.har|tnum13.zpt|38; event/f008.har|tnum13.zpt|26; event/f011.har|tnum13.zpt|24; event/n000.har|tnum13.zpt|34; event/n001.har|tnum13.zpt|34; event/n002.har|tnum13.zpt|36; event/n003.har|tnum13.zpt|37; event/n004.har|tnum13.zpt|31; event/n005.har|tnum13.zpt|33; event/n006.har|tnum13.zpt|40; event/n007.har|tnum13.zpt|32; event/n008.har|tnum13.zpt|35; event/n009.har|tnum13.zpt|33; event/n010.har|tnum13.zpt|38; event/n011.har|tnum13.zpt|46; event/n012.har|tnum13.zpt|33; event/n014.har|tnum13.zpt|37; event/tev0405.har|tnum13.zpt|33; event/tev0601.har|tnum13.zpt|35; event/tev0703.har|tnum13.zpt|21; event/tev0901.har|tnum13.zpt|23; event/tev1005.har|tnum13.zpt|22; event/tev1103.har|tnum13.zpt|24; event/tev1207.har|tnum13.zpt|18; event/tev1309.har|tnum13.zpt|40; event/tev1403.har|tnum13.zpt|33; event/tev1603.har|tnum13.zpt|20; event/tev1703.har|tnum13.zpt|20; event/tev1805.har|tnum13.zpt|23
+story and title cards,480,272,46,yes,yes,event/a000.har|tnum14.zpt|28; event/a001.har|tnum14.zpt|23; event/a002.har|tnum14.zpt|34; event/a003.har|tnum14.zpt|22; event/a004.har|tnum14.zpt|24; event/a005.har|tnum14.zpt|27; event/a006.har|tnum14.zpt|20; event/a007.har|tnum14.zpt|23; event/a010.har|tnum14.zpt|25; event/a011.har|tnum14.zpt|19; event/a012.har|tnum14.zpt|22; event/b2s32.har|tnum14.zpt|24; event/cev0201.har|tnum14.zpt|30; event/cev1212.har|tnum14.zpt|24; event/cev1309.har|tnum14.zpt|41; event/cev1418.har|tnum14.zpt|31; event/f005.har|tnum14.zpt|33; event/f007.har|tnum14.zpt|39; event/f008.har|tnum14.zpt|27; event/f011.har|tnum14.zpt|25; event/n000.har|tnum14.zpt|35; event/n001.har|tnum14.zpt|35; event/n002.har|tnum14.zpt|37; event/n003.har|tnum14.zpt|38; event/n004.har|tnum14.zpt|32; event/n005.har|tnum14.zpt|34; event/n006.har|tnum14.zpt|41; event/n007.har|tnum14.zpt|33; event/n008.har|tnum14.zpt|36; event/n009.har|tnum14.zpt|34; event/n010.har|tnum14.zpt|39; event/n011.har|tnum14.zpt|47; event/n012.har|tnum14.zpt|34; event/n014.har|tnum14.zpt|38; event/tev0405.har|tnum14.zpt|34; event/tev0601.har|tnum14.zpt|36; event/tev0703.har|tnum14.zpt|22; event/tev0901.har|tnum14.zpt|24; event/tev1005.har|tnum14.zpt|23; event/tev1103.har|tnum14.zpt|25; event/tev1207.har|tnum14.zpt|19; event/tev1309.har|tnum14.zpt|41; event/tev1403.har|tnum14.zpt|34; event/tev1603.har|tnum14.zpt|21; event/tev1703.har|tnum14.zpt|21; event/tev1805.har|tnum14.zpt|24
+story and title cards,480,272,46,yes,yes,event/a000.har|tnum15.zpt|29; event/a001.har|tnum15.zpt|24; event/a002.har|tnum15.zpt|35; event/a003.har|tnum15.zpt|23; event/a004.har|tnum15.zpt|25; event/a005.har|tnum15.zpt|28; event/a006.har|tnum15.zpt|21; event/a007.har|tnum15.zpt|24; event/a010.har|tnum15.zpt|26; event/a011.har|tnum15.zpt|20; event/a012.har|tnum15.zpt|23; event/b2s32.har|tnum15.zpt|25; event/cev0201.har|tnum15.zpt|31; event/cev1212.har|tnum15.zpt|25; event/cev1309.har|tnum15.zpt|42; event/cev1418.har|tnum15.zpt|32; event/f005.har|tnum15.zpt|34; event/f007.har|tnum15.zpt|40; event/f008.har|tnum15.zpt|28; event/f011.har|tnum15.zpt|26; event/n000.har|tnum15.zpt|36; event/n001.har|tnum15.zpt|36; event/n002.har|tnum15.zpt|38; event/n003.har|tnum15.zpt|39; event/n004.har|tnum15.zpt|33; event/n005.har|tnum15.zpt|35; event/n006.har|tnum15.zpt|42; event/n007.har|tnum15.zpt|34; event/n008.har|tnum15.zpt|37; event/n009.har|tnum15.zpt|35; event/n010.har|tnum15.zpt|40; event/n011.har|tnum15.zpt|48; event/n012.har|tnum15.zpt|35; event/n014.har|tnum15.zpt|39; event/tev0405.har|tnum15.zpt|35; event/tev0601.har|tnum15.zpt|37; event/tev0703.har|tnum15.zpt|23; event/tev0901.har|tnum15.zpt|25; event/tev1005.har|tnum15.zpt|24; event/tev1103.har|tnum15.zpt|26; event/tev1207.har|tnum15.zpt|20; event/tev1309.har|tnum15.zpt|42; event/tev1403.har|tnum15.zpt|35; event/tev1603.har|tnum15.zpt|22; event/tev1703.har|tnum15.zpt|22; event/tev1805.har|tnum15.zpt|25
+story and title cards,480,272,46,yes,yes,event/a000.har|tnum16.zpt|30; event/a001.har|tnum16.zpt|25; event/a002.har|tnum16.zpt|36; event/a003.har|tnum16.zpt|24; event/a004.har|tnum16.zpt|26; event/a005.har|tnum16.zpt|29; event/a006.har|tnum16.zpt|22; event/a007.har|tnum16.zpt|25; event/a010.har|tnum16.zpt|27; event/a011.har|tnum16.zpt|21; event/a012.har|tnum16.zpt|24; event/b2s32.har|tnum16.zpt|26; event/cev0201.har|tnum16.zpt|32; event/cev1212.har|tnum16.zpt|26; event/cev1309.har|tnum16.zpt|43; event/cev1418.har|tnum16.zpt|33; event/f005.har|tnum16.zpt|35; event/f007.har|tnum16.zpt|41; event/f008.har|tnum16.zpt|29; event/f011.har|tnum16.zpt|27; event/n000.har|tnum16.zpt|37; event/n001.har|tnum16.zpt|37; event/n002.har|tnum16.zpt|39; event/n003.har|tnum16.zpt|40; event/n004.har|tnum16.zpt|34; event/n005.har|tnum16.zpt|36; event/n006.har|tnum16.zpt|43; event/n007.har|tnum16.zpt|35; event/n008.har|tnum16.zpt|38; event/n009.har|tnum16.zpt|36; event/n010.har|tnum16.zpt|41; event/n011.har|tnum16.zpt|49; event/n012.har|tnum16.zpt|36; event/n014.har|tnum16.zpt|40; event/tev0405.har|tnum16.zpt|36; event/tev0601.har|tnum16.zpt|38; event/tev0703.har|tnum16.zpt|24; event/tev0901.har|tnum16.zpt|26; event/tev1005.har|tnum16.zpt|25; event/tev1103.har|tnum16.zpt|27; event/tev1207.har|tnum16.zpt|21; event/tev1309.har|tnum16.zpt|43; event/tev1403.har|tnum16.zpt|36; event/tev1603.har|tnum16.zpt|23; event/tev1703.har|tnum16.zpt|23; event/tev1805.har|tnum16.zpt|26
+story and title cards,480,272,46,yes,yes,event/a000.har|tnum17.zpt|31; event/a001.har|tnum17.zpt|26; event/a002.har|tnum17.zpt|37; event/a003.har|tnum17.zpt|25; event/a004.har|tnum17.zpt|27; event/a005.har|tnum17.zpt|30; event/a006.har|tnum17.zpt|23; event/a007.har|tnum17.zpt|26; event/a010.har|tnum17.zpt|28; event/a011.har|tnum17.zpt|22; event/a012.har|tnum17.zpt|25; event/b2s32.har|tnum17.zpt|27; event/cev0201.har|tnum17.zpt|33; event/cev1212.har|tnum17.zpt|27; event/cev1309.har|tnum17.zpt|44; event/cev1418.har|tnum17.zpt|34; event/f005.har|tnum17.zpt|36; event/f007.har|tnum17.zpt|42; event/f008.har|tnum17.zpt|30; event/f011.har|tnum17.zpt|28; event/n000.har|tnum17.zpt|38; event/n001.har|tnum17.zpt|38; event/n002.har|tnum17.zpt|40; event/n003.har|tnum17.zpt|41; event/n004.har|tnum17.zpt|35; event/n005.har|tnum17.zpt|37; event/n006.har|tnum17.zpt|44; event/n007.har|tnum17.zpt|36; event/n008.har|tnum17.zpt|39; event/n009.har|tnum17.zpt|37; event/n010.har|tnum17.zpt|42; event/n011.har|tnum17.zpt|50; event/n012.har|tnum17.zpt|37; event/n014.har|tnum17.zpt|41; event/tev0405.har|tnum17.zpt|37; event/tev0601.har|tnum17.zpt|39; event/tev0703.har|tnum17.zpt|25; event/tev0901.har|tnum17.zpt|27; event/tev1005.har|tnum17.zpt|26; event/tev1103.har|tnum17.zpt|28; event/tev1207.har|tnum17.zpt|22; event/tev1309.har|tnum17.zpt|44; event/tev1403.har|tnum17.zpt|37; event/tev1603.har|tnum17.zpt|24; event/tev1703.har|tnum17.zpt|24; event/tev1805.har|tnum17.zpt|27
+story and title cards,480,272,2,yes,yes,event/a001.har|tangel04.zpt|11; event/n001.har|tangel04.zpt|23
+story and title cards,480,272,1,yes,yes,event/a002.har|a002_52.zpt|13
+story and title cards,480,272,12,yes,yes,event/a002.har|a015_01a.zpt|14; event/a003.har|a015_01a.zpt|5; event/a010.har|a015_01a.zpt|8; event/a016.har|a015_01a.zpt|1; event/bb011.har|a015_01a.zpt|1; event/f008.har|f007_10a.zpt|9; event/f017.har|f007_10a.zpt|1; event/tev0280.har|a015_01a.zpt|1; event/tev0405.har|a015_01a.zpt|10; event/tev0701.har|f007_10a.zpt|7; event/tev0703.har|a015_01a.zpt|5; event/tev1005.har|a015_01a.zpt|8
+story and title cards,480,272,12,yes,yes,event/a002.har|f014_03a.zpt|19; event/cev0303.har|f014_03a.zpt|4; event/cev1101.har|f014_03a.zpt|4; event/f012.har|f014_03a.zpt|6; event/f014.har|f014_03a.zpt|3; event/f016.har|f014_03a.zpt|1; event/f017.har|f014_03a.zpt|2; event/f041.har|f014_03a.zpt|1; event/f089.har|f014_03a.zpt|2; event/tev0405.har|f014_03a.zpt|15; event/tev0501.har|f014_03a.zpt|1; event/tev1101.har|f014_03a.zpt|1
+story and title cards,480,272,3,yes,yes,event/a002.har|tangel05.zpt|22; event/n002.har|tangel05.zpt|25; event/tev0405.har|tangel05.zpt|21
+story and title cards,480,272,3,yes,yes,event/a003.har|tangel07.zpt|10; event/n003.har|tangel07.zpt|26; event/tev0703.har|tangel07.zpt|10
+story and title cards,480,272,3,yes,yes,event/a004.har|tangel09.zpt|12; event/n004.har|tangel09.zpt|20; event/tev0901.har|tangel09.zpt|12
+story and title cards,480,272,5,yes,yes,event/a005.har|tangel14.zpt|15; event/cev1212.har|tangel14.zpt|12; event/cev1309.har|tangel14.zpt|29; event/n005.har|tangel14.zpt|22; event/tev1403.har|tangel14.zpt|21
+story and title cards,480,272,3,yes,yes,event/a006.har|tangel16.zpt|8; event/n006.har|tangel16.zpt|29; event/tev1703.har|tangel16.zpt|9
+story and title cards,480,272,4,yes,yes,event/a007.har|tangel17.zpt|11; event/cev1501.har|tangel17.zpt|17; event/n007.har|tangel17.zpt|21; event/tev1805.har|tangel17.zpt|12
+story and title cards,480,272,1,yes,yes,event/a009.har|a009_51.zpt|1
+story and title cards,480,272,1,yes,yes,event/a009.har|a009_52.zpt|2
+story and title cards,480,272,1,yes,yes,event/a009.har|a009_53.zpt|3
+story and title cards,480,272,1,yes,yes,event/a009.har|a009_54a.zpt|4
+story and title cards,480,272,1,yes,yes,event/a009.har|a009_54b.zpt|5
+story and title cards,480,272,1,yes,yes,event/a009.har|a009_55a.zpt|6
+story and title cards,480,272,1,yes,yes,event/a009.har|a009_55b.zpt|7
+story and title cards,480,272,1,yes,yes,event/a009.har|a009_56.zpt|8
+story and title cards,480,272,3,yes,yes,event/a010.har|tangel10.zpt|13; event/n010.har|tangel10.zpt|27; event/tev1005.har|tangel10.zpt|11
+story and title cards,480,272,3,yes,yes,event/a011.har|tangel12.zpt|7; event/n011.har|tangel12.zpt|35; event/tev1207.har|tangel12.zpt|7
+story and title cards,480,272,3,yes,yes,event/a012.har|tangel15.zpt|10; event/n012.har|tangel15.zpt|22; event/tev1603.har|tangel15.zpt|9
+story and title cards,480,272,2,yes,yes,event/b2s32.har|tangel08.zpt|12; event/n009.har|tangel08.zpt|22
+story and title cards,480,272,2,yes,yes,event/bs004.har|b004_51a.zpt|9; event/tev1405.har|b004_51a.zpt|4
+story and title cards,480,272,2,yes,yes,event/bs004.har|b004_51b.zpt|10; event/tev1405.har|b004_51b.zpt|5
+story and title cards,480,272,2,yes,yes,event/bs004.har|b004_52a.zpt|11; event/tev1405.har|b004_52a.zpt|6
+story and title cards,480,272,2,yes,yes,event/bs004.har|b004_52b.zpt|12; event/tev1405.har|b004_52b.zpt|7
+story and title cards,480,272,2,yes,yes,event/bs004.har|b004_53a.zpt|13; event/tev1405.har|b004_53a.zpt|8
+story and title cards,480,272,1,yes,yes,event/bs004.har|b004_54a.zpt|14
+story and title cards,480,272,1,yes,yes,event/bs004.har|b004_55a.zpt|15
+story and title cards,480,272,1,,yes,event/cev0101.har|titlec01.zpt|1
+story and title cards,480,272,1,,yes,event/cev0117.har|c0117t1.zpt|18
+story and title cards,480,272,1,,yes,event/cev0117.har|c0117t2.zpt|19
+story and title cards,480,272,1,yes,yes,event/cev0117.har|c0117t3.zpt|20
+story and title cards,480,272,3,yes,yes,event/cev0201.har|s002_52.zpt|14; event/f005.har|s002_52.zpt|18; event/tev0601.har|s002_52.zpt|19
+story and title cards,480,272,3,yes,yes,event/cev0201.har|s002_53.zpt|15; event/f005.har|s002_53.zpt|19; event/tev0601.har|s002_53.zpt|20
+story and title cards,480,272,4,yes,yes,event/cev0201.har|tangel06.zpt|17; event/f005.har|tangel06.zpt|21; event/n008.har|tangel06.zpt|24; event/tev0601.har|tangel06.zpt|22
+story and title cards,480,272,1,,yes,event/cev0201.har|titlec03.zpt|18
+story and title cards,480,272,1,yes,yes,event/cev0210.har|c0210t1.zpt|3
+story and title cards,480,272,1,yes,yes,event/cev0210.har|c0210t2.zpt|4
+story and title cards,480,272,1,,yes,event/cev0210.har|c0210t3.zpt|5
+story and title cards,480,272,3,yes,yes,event/cev0210.har|e001_54a.zpt|8; event/e001.har|e001_54a.zpt|28; event/e004.har|e001_54a.zpt|13
+story and title cards,480,272,3,yes,yes,event/cev0210.har|e004_51a.zpt|17; event/e004.har|e004_51a.zpt|42; event/tev1904.har|e004_51a.zpt|17
+story and title cards,480,272,3,yes,yes,event/cev0210.har|e004_51b.zpt|18; event/e004.har|e004_51b.zpt|43; event/tev1904.har|e004_51b.zpt|18
+story and title cards,480,272,3,yes,yes,event/cev0210.har|e004_51c.zpt|19; event/e004.har|e004_51c.zpt|44; event/tev1904.har|e004_51c.zpt|19
+story and title cards,480,272,3,yes,yes,event/cev0210.har|e004_51d.zpt|20; event/e004.har|e004_51d.zpt|45; event/tev1904.har|e004_51d.zpt|20
+story and title cards,480,272,3,yes,yes,event/cev0210.har|e004_51e.zpt|21; event/e004.har|e004_51e.zpt|46; event/tev1904.har|e004_51e.zpt|21
+story and title cards,480,272,1,yes,yes,event/cev0301.har|titlec02.zpt|20
+story and title cards,480,272,2,yes,yes,event/cev0401.har|s001_51.zpt|15; event/tev0101.har|s001_51.zpt|18
+story and title cards,480,272,2,yes,yes,event/cev0401.har|s001_52.zpt|16; event/tev0101.har|s001_52.zpt|19
+story and title cards,480,272,2,yes,yes,event/cev0401.har|s001_56.zpt|17; event/tev0101.har|s001_56.zpt|20
+story and title cards,480,272,2,yes,yes,event/cev0401.har|s001_57.zpt|18; event/tev0101.har|s001_57.zpt|21
+story and title cards,480,272,2,yes,yes,event/cev0401.har|s001_58.zpt|19; event/tev0101.har|s001_58.zpt|22
+story and title cards,480,272,2,yes,yes,event/cev0401.har|s001_59.zpt|20; event/tev0101.har|s001_59.zpt|23
+story and title cards,480,272,1,yes,yes,event/cev0401.har|s004_02a.zpt|21
+story and title cards,480,272,1,yes,yes,event/cev0401.har|titlec04.zpt|27
+story and title cards,480,272,3,yes,yes,event/cev0405.har|e002_51a.zpt|5; event/e002.har|e002_51a.zpt|40; event/tev1904.har|e002_51a.zpt|16
+story and title cards,480,272,1,yes,yes,event/cev0501.har|titlec05.zpt|7
+story and title cards,480,272,1,,yes,event/cev0601.har|c0601t1.zpt|7
+story and title cards,480,272,1,,yes,event/cev0601.har|titlec06.zpt|9
+story and title cards,480,272,1,,yes,event/cev0701.har|titlec07.zpt|1
+story and title cards,480,272,1,,yes,event/cev0801.har|titlec08.zpt|3
+story and title cards,480,272,2,,yes,event/cev0817.har|t0213t1.zpt|4; event/tev0213.har|t0213t1.zpt|2
+story and title cards,480,272,1,,yes,event/cev0901.har|titlec09.zpt|2
+story and title cards,480,272,1,,yes,event/cev1001.har|titlec10.zpt|4
+story and title cards,480,272,1,,yes,event/cev1013.har|c1013t1.zpt|7
+story and title cards,480,272,1,yes,yes,event/cev1101.har|s009_01a.zpt|7
+story and title cards,480,272,1,yes,yes,event/cev1101.har|s009_02a.zpt|8
+story and title cards,480,272,1,yes,yes,event/cev1101.har|s009_03a.zpt|9
+story and title cards,480,272,1,yes,yes,event/cev1101.har|titlec11.zpt|10
+story and title cards,480,272,1,,yes,event/cev1201.har|titlec12.zpt|2
+story and title cards,480,272,1,,yes,event/cev1301.har|titlec13.zpt|2
+story and title cards,480,272,15,yes,yes,event/cev1309.har|n000_51a.zpt|20; event/cev1501.har|n000_51a.zpt|2; event/n000.har|n000_51a.zpt|12; event/n001.har|n000_51a.zpt|9; event/n002.har|n000_51a.zpt|9; event/n003.har|n000_51a.zpt|8; event/n004.har|n000_51a.zpt|9; event/n005.har|n000_51a.zpt|9; event/n006.har|n000_51a.zpt|9; event/n007.har|n000_51a.zpt|2; event/n008.har|n000_51a.zpt|2; event/n010.har|n000_51a.zpt|8; event/n011.har|n000_51a.zpt|8; event/n012.har|n000_51a.zpt|2; event/n014.har|n000_51a.zpt|15
+story and title cards,480,272,8,yes,yes,event/cev1309.har|n000_52a.zpt|21; event/n000.har|n000_52a.zpt|13; event/n001.har|n000_52a.zpt|10; event/n002.har|n000_52a.zpt|10; event/n003.har|n000_52a.zpt|9; event/n004.har|n000_52a.zpt|10; event/n005.har|n000_52a.zpt|10; event/n006.har|n000_52a.zpt|10
+story and title cards,480,272,6,yes,yes,event/cev1309.har|n000_60a.zpt|22; event/n000.har|n000_60a.zpt|21; event/n001.har|n000_60a.zpt|15; event/n002.har|n000_60a.zpt|14; event/n004.har|n000_60a.zpt|14; event/n005.har|n000_60a.zpt|13
+story and title cards,480,272,6,yes,yes,event/cev1309.har|n000_61a.zpt|23; event/n000.har|n000_61a.zpt|22; event/n001.har|n000_61a.zpt|16; event/n002.har|n000_61a.zpt|15; event/n004.har|n000_61a.zpt|15; event/n005.har|n000_61a.zpt|14
+story and title cards,480,272,2,yes,yes,event/cev1309.har|n005_51a.zpt|28; event/n005.har|n005_51a.zpt|20
+story and title cards,480,272,1,,yes,event/cev1401.har|titlec14.zpt|4
+story and title cards,480,272,4,yes,yes,event/cev1417.har|f007_12a.zpt|5; event/cev1418.har|f007_12a.zpt|14; event/f007.har|f007_12a.zpt|17; event/tev1309.har|f007_12a.zpt|17
+story and title cards,480,272,4,yes,yes,event/cev1417.har|f007_13a.zpt|6; event/cev1418.har|f007_13a.zpt|15; event/f007.har|f007_13a.zpt|18; event/tev1309.har|f007_13a.zpt|18
+story and title cards,480,272,5,yes,yes,event/cev1418.har|tangel13.zpt|19; event/f007.har|tangel13.zpt|27; event/f008.har|tangel13.zpt|15; event/n014.har|tangel13.zpt|26; event/tev1309.har|tangel13.zpt|28
+story and title cards,480,272,2,yes,yes,event/cev1501.har|n007_56b.zpt|7; event/n007.har|n007_56b.zpt|14
+story and title cards,480,272,2,yes,yes,event/cev1501.har|n007_59a.zpt|8; event/n007.har|n007_59a.zpt|16
+story and title cards,480,272,1,yes,yes,event/cev1501.har|s007_52a.zpt|10
+story and title cards,480,272,1,yes,yes,event/cev1501.har|s007_53a.zpt|11
+story and title cards,480,272,1,yes,yes,event/cev1501.har|s007_54a.zpt|12
+story and title cards,480,272,1,yes,yes,event/cev1501.har|s007_55a.zpt|13
+story and title cards,480,272,1,yes,yes,event/cev1501.har|s007_56a.zpt|14
+story and title cards,480,272,1,yes,yes,event/cev1501.har|s007_56b.zpt|15
+story and title cards,480,272,2,yes,yes,event/cev1501.har|s007_58a.zpt|16; event/n007.har|s007_58a.zpt|20
+story and title cards,480,272,1,,yes,event/cev1501.har|titlec15.zpt|18
+story and title cards,480,272,1,,yes,event/cev1601.har|titlec16.zpt|7
+story and title cards,480,272,1,yes,yes,event/cev1701.har|st_t10.zpt|2
+story and title cards,480,272,1,yes,yes,event/e001.har|e001_51a.zpt|25
+story and title cards,480,272,1,yes,yes,event/e001.har|e001_52a.zpt|26
+story and title cards,480,272,1,yes,yes,event/e001.har|e001_53a.zpt|27
+story and title cards,480,272,1,yes,yes,event/e001.har|e001_55a.zpt|29
+story and title cards,480,272,1,yes,yes,event/e001.har|e001_56a.zpt|30
+story and title cards,480,272,1,yes,yes,event/e001.har|e001_56b.zpt|31
+story and title cards,480,272,1,yes,yes,event/e001.har|e001_56c.zpt|32
+story and title cards,480,272,2,yes,yes,event/e002.har|e004_02a.zpt|41; event/e004.har|e004_02a.zpt|41
+story and title cards,480,272,1,yes,yes,event/e003.har|e003_51a.zpt|5
+story and title cards,480,272,1,yes,yes,event/e003.har|e003_52a.zpt|6
+story and title cards,480,272,1,yes,yes,event/e003.har|e003_53a.zpt|7
+story and title cards,480,272,1,yes,yes,event/e003.har|e003_54a.zpt|8
+story and title cards,480,272,2,yes,yes,event/f000.har|st_t02a.zpt|37; event/tev0601.har|titlet06.zpt|24
+story and title cards,480,272,3,yes,yes,event/f000.har|st_t02b.zpt|38; event/f005.har|st_t02b.zpt|20; game/subtitle.har|st_t02.hpt|1
+story and title cards,480,272,2,yes,yes,event/f000.har|st_t04.zpt|39; event/tev1801.har|titlet18.zpt|6
+story and title cards,480,272,2,yes,yes,event/f005.har|s002_51.zpt|17; event/tev0601.har|s002_51.zpt|18
+story and title cards,480,272,2,yes,yes,event/f006.har|f006_03a.zpt|3; event/tev1301.har|f006_03a.zpt|3
+story and title cards,480,272,2,yes,yes,event/f011.har|tangel11.zpt|13; event/tev1103.har|tangel11.zpt|12
+story and title cards,480,272,1,yes,yes,event/f012.har|f012_04a.zpt|5
+story and title cards,480,272,1,yes,yes,event/f013.har|f013_14a.zpt|15
+story and title cards,480,272,1,yes,yes,event/f013.har|f013_15a.zpt|16
+story and title cards,480,272,2,yes,yes,event/f023.har|f023_03a.zpt|6; event/f035.har|f023_03a.zpt|1
+story and title cards,480,272,2,yes,yes,event/f040.har|f040_03a.zpt|4; event/tev1203.har|f040_03a.zpt|4
+story and title cards,480,272,1,yes,yes,event/f086.har|f086_51a.zpt|3
+story and title cards,480,272,1,yes,yes,event/f086.har|f086_51b.zpt|4
+story and title cards,480,272,1,yes,yes,event/f086.har|f086_51c.zpt|5
+story and title cards,480,272,1,yes,yes,event/f086.har|f086_51d.zpt|6
+story and title cards,480,272,1,yes,yes,event/f086.har|f086_51e.zpt|7
+story and title cards,480,272,1,yes,yes,event/f089.har|f089_51a.zpt|6
+story and title cards,480,272,7,yes,yes,event/n000.har|n000_53a.zpt|14; event/n001.har|n000_53a.zpt|11; event/n002.har|n000_53a.zpt|11; event/n003.har|n000_53a.zpt|10; event/n004.har|n000_53a.zpt|11; event/n005.har|n000_53a.zpt|11; event/n006.har|n000_53a.zpt|11
+story and title cards,480,272,1,yes,yes,event/n000.har|n000_54a.zpt|15
+story and title cards,480,272,1,yes,yes,event/n000.har|n000_55a.zpt|16
+story and title cards,480,272,1,yes,yes,event/n000.har|n000_56a.zpt|17
+story and title cards,480,272,4,yes,yes,event/n000.har|n000_57a.zpt|18; event/n001.har|n000_57a.zpt|12; event/n002.har|n000_57a.zpt|12; event/n004.har|n000_57a.zpt|12
+story and title cards,480,272,8,yes,yes,event/n000.har|n000_58a.zpt|19; event/n001.har|n000_58a.zpt|13; event/n002.har|n000_58a.zpt|13; event/n003.har|n000_58a.zpt|11; event/n004.har|n000_58a.zpt|13; event/n005.har|n000_58a.zpt|12; event/n009.har|n000_58a.zpt|2; event/n010.har|n000_58a.zpt|9
+story and title cards,480,272,2,yes,yes,event/n000.har|n000_59a.zpt|20; event/n001.har|n000_59a.zpt|14
+story and title cards,480,272,1,yes,yes,event/n001.har|n001_51a.zpt|19
+story and title cards,480,272,1,yes,yes,event/n001.har|n001_52a.zpt|20
+story and title cards,480,272,2,yes,yes,event/n001.har|n001_53a.zpt|21; event/n006.har|n001_53a.zpt|12
+story and title cards,480,272,1,yes,yes,event/n001.har|n001_54a.zpt|22
+story and title cards,480,272,1,yes,yes,event/n002.har|n002_51a.zpt|19
+story and title cards,480,272,1,yes,yes,event/n002.har|n002_52a.zpt|20
+story and title cards,480,272,1,yes,yes,event/n002.har|n002_53a.zpt|21
+story and title cards,480,272,1,yes,yes,event/n002.har|n002_54a.zpt|22
+story and title cards,480,272,1,yes,yes,event/n002.har|n002_55a.zpt|23
+story and title cards,480,272,2,yes,yes,event/n002.har|n002_56a.zpt|24; event/n004.har|n002_56a.zpt|16
+story and title cards,480,272,1,yes,yes,event/n003.har|n003_51a.zpt|21
+story and title cards,480,272,1,yes,yes,event/n003.har|n003_52a.zpt|22
+story and title cards,480,272,1,yes,yes,event/n003.har|n003_53a.zpt|23
+story and title cards,480,272,1,yes,yes,event/n003.har|n003_54a.zpt|24
+story and title cards,480,272,1,yes,yes,event/n003.har|n003_55a.zpt|25
+story and title cards,480,272,1,yes,yes,event/n004.har|n004_51a.zpt|19
+story and title cards,480,272,1,yes,yes,event/n005.har|n005_52a.zpt|21
+story and title cards,480,272,1,yes,yes,event/n006.har|n006_51a.zpt|16
+story and title cards,480,272,1,yes,yes,event/n006.har|n006_52a.zpt|17
+story and title cards,480,272,1,yes,yes,event/n006.har|n006_53a.zpt|18
+story and title cards,480,272,1,yes,yes,event/n006.har|n006_54a.zpt|19
+story and title cards,480,272,1,yes,yes,event/n006.har|n006_55a.zpt|20
+story and title cards,480,272,1,yes,yes,event/n006.har|n006_56a.zpt|21
+story and title cards,480,272,1,yes,yes,event/n006.har|n006_57a.zpt|22
+story and title cards,480,272,1,yes,yes,event/n006.har|n006_57b.zpt|23
+story and title cards,480,272,1,yes,yes,event/n006.har|n006_58a.zpt|24
+story and title cards,480,272,1,yes,yes,event/n006.har|n006_59a.zpt|25
+story and title cards,480,272,1,yes,yes,event/n006.har|n006_59b.zpt|26
+story and title cards,480,272,1,yes,yes,event/n006.har|n006_60a.zpt|27
+story and title cards,480,272,1,yes,yes,event/n006.har|n006_62a.zpt|28
+story and title cards,480,272,1,yes,yes,event/n007.har|n007_51a.zpt|8
+story and title cards,480,272,1,yes,yes,event/n007.har|n007_52a.zpt|9
+story and title cards,480,272,1,yes,yes,event/n007.har|n007_53a.zpt|10
+story and title cards,480,272,1,yes,yes,event/n007.har|n007_54a.zpt|11
+story and title cards,480,272,1,yes,yes,event/n007.har|n007_55a.zpt|12
+story and title cards,480,272,1,yes,yes,event/n007.har|n007_55b.zpt|13
+story and title cards,480,272,1,yes,yes,event/n007.har|n007_58a.zpt|15
+story and title cards,480,272,1,yes,yes,event/n007.har|n007_60a.zpt|17
+story and title cards,480,272,1,yes,yes,event/n007.har|n007_61a.zpt|18
+story and title cards,480,272,1,yes,yes,event/n007.har|n007_62a.zpt|19
+story and title cards,480,272,1,yes,yes,event/n008.har|n008_51a.zpt|13
+story and title cards,480,272,1,yes,yes,event/n008.har|n008_52a.zpt|14
+story and title cards,480,272,1,yes,yes,event/n008.har|n008_53a.zpt|15
+story and title cards,480,272,1,yes,yes,event/n008.har|n008_54a.zpt|16
+story and title cards,480,272,1,yes,yes,event/n008.har|n008_55a.zpt|17
+story and title cards,480,272,1,yes,yes,event/n008.har|n008_56a.zpt|18
+story and title cards,480,272,1,yes,yes,event/n008.har|n008_57a.zpt|19
+story and title cards,480,272,1,yes,yes,event/n008.har|n008_58a.zpt|20
+story and title cards,480,272,1,yes,yes,event/n008.har|n008_59a.zpt|21
+story and title cards,480,272,1,yes,yes,event/n008.har|n008_60a.zpt|22
+story and title cards,480,272,1,yes,yes,event/n008.har|n008_61a.zpt|23
+story and title cards,480,272,1,yes,yes,event/n009.har|n009_51a.zpt|10
+story and title cards,480,272,1,yes,yes,event/n009.har|n009_52a.zpt|11
+story and title cards,480,272,1,yes,yes,event/n009.har|n009_53a.zpt|12
+story and title cards,480,272,1,yes,yes,event/n009.har|n009_54a.zpt|13
+story and title cards,480,272,1,yes,yes,event/n009.har|n009_55a.zpt|14
+story and title cards,480,272,1,yes,yes,event/n009.har|n009_56a.zpt|15
+story and title cards,480,272,1,yes,yes,event/n009.har|n009_57a.zpt|16
+story and title cards,480,272,1,yes,yes,event/n009.har|n009_58a.zpt|17
+story and title cards,480,272,1,yes,yes,event/n009.har|n009_60a.zpt|18
+story and title cards,480,272,1,yes,yes,event/n009.har|n009_61a.zpt|19
+story and title cards,480,272,1,yes,yes,event/n009.har|n009_62a.zpt|20
+story and title cards,480,272,1,yes,yes,event/n009.har|n009_63a.zpt|21
+story and title cards,480,272,1,yes,yes,event/n010.har|n010_51a.zpt|17
+story and title cards,480,272,1,yes,yes,event/n010.har|n010_52a.zpt|18
+story and title cards,480,272,1,yes,yes,event/n010.har|n010_53a.zpt|19
+story and title cards,480,272,1,yes,yes,event/n010.har|n010_54a.zpt|20
+story and title cards,480,272,1,yes,yes,event/n010.har|n010_55a.zpt|21
+story and title cards,480,272,1,yes,yes,event/n010.har|n010_56a.zpt|22
+story and title cards,480,272,1,yes,yes,event/n010.har|n010_57a.zpt|23
+story and title cards,480,272,1,yes,yes,event/n010.har|n010_58a.zpt|24
+story and title cards,480,272,1,yes,yes,event/n010.har|n010_59a.zpt|25
+story and title cards,480,272,1,yes,yes,event/n010.har|n010_60a.zpt|26
+story and title cards,480,272,1,yes,yes,event/n011.har|n011_51a.zpt|13
+story and title cards,480,272,1,yes,yes,event/n011.har|n011_52a.zpt|14
+story and title cards,480,272,1,yes,yes,event/n011.har|n011_53a.zpt|15
+story and title cards,480,272,1,yes,yes,event/n011.har|n011_53b.zpt|16
+story and title cards,480,272,1,yes,yes,event/n011.har|n011_54a.zpt|17
+story and title cards,480,272,1,yes,yes,event/n011.har|n011_55a.zpt|18
+story and title cards,480,272,1,yes,yes,event/n011.har|n011_56a.zpt|19
+story and title cards,480,272,1,yes,yes,event/n011.har|n011_57a.zpt|20
+story and title cards,480,272,1,yes,yes,event/n011.har|n011_57b.zpt|21
+story and title cards,480,272,1,yes,yes,event/n011.har|n011_58a.zpt|22
+story and title cards,480,272,1,yes,yes,event/n011.har|n011_58b.zpt|23
+story and title cards,480,272,1,yes,yes,event/n011.har|n011_59a.zpt|24
+story and title cards,480,272,1,yes,yes,event/n011.har|n011_60a.zpt|25
+story and title cards,480,272,1,yes,yes,event/n011.har|n011_61a.zpt|26
+story and title cards,480,272,1,yes,yes,event/n011.har|n011_62a.zpt|27
+story and title cards,480,272,1,yes,yes,event/n011.har|n011_63a.zpt|28
+story and title cards,480,272,1,yes,yes,event/n011.har|n011_63b.zpt|29
+story and title cards,480,272,1,yes,yes,event/n011.har|n011_64a.zpt|30
+story and title cards,480,272,1,yes,yes,event/n011.har|n011_66a.zpt|31
+story and title cards,480,272,1,yes,yes,event/n011.har|n011_67a.zpt|32
+story and title cards,480,272,1,yes,yes,event/n011.har|n011_68a.zpt|33
+story and title cards,480,272,1,yes,yes,event/n011.har|n011_69a.zpt|34
+story and title cards,480,272,1,yes,yes,event/n012.har|n012_51a.zpt|10
+story and title cards,480,272,1,yes,yes,event/n012.har|n012_52a.zpt|11
+story and title cards,480,272,1,yes,yes,event/n012.har|n012_53a.zpt|12
+story and title cards,480,272,1,yes,yes,event/n012.har|n012_54a.zpt|13
+story and title cards,480,272,1,yes,yes,event/n012.har|n012_55a.zpt|14
+story and title cards,480,272,1,yes,yes,event/n012.har|n012_56a.zpt|15
+story and title cards,480,272,1,yes,yes,event/n012.har|n012_57a.zpt|16
+story and title cards,480,272,1,yes,yes,event/n012.har|n012_58a.zpt|17
+story and title cards,480,272,1,yes,yes,event/n012.har|n012_59a.zpt|18
+story and title cards,480,272,1,yes,yes,event/n012.har|n012_60a.zpt|19
+story and title cards,480,272,1,yes,yes,event/n012.har|n012_61a.zpt|20
+story and title cards,480,272,1,yes,yes,event/n012.har|n012_61b.zpt|21
+story and title cards,480,272,1,yes,yes,event/n013.har|n013_51a.zpt|12
+story and title cards,480,272,1,yes,yes,event/n013.har|n013_52a.zpt|13
+story and title cards,480,272,1,yes,yes,event/n013.har|n013_53a.zpt|14
+story and title cards,480,272,1,yes,yes,event/n013.har|n013_54a.zpt|15
+story and title cards,480,272,1,yes,yes,event/n013.har|n013_55a.zpt|16
+story and title cards,480,272,1,yes,yes,event/n013.har|n013_56a.zpt|17
+story and title cards,480,272,1,yes,yes,event/n013.har|n013_57a.zpt|18
+story and title cards,480,272,1,yes,yes,event/n013.har|n013_58a.zpt|19
+story and title cards,480,272,1,yes,yes,event/n013.har|n013_59a.zpt|20
+story and title cards,480,272,1,yes,yes,event/n014.har|n014_51a.zpt|21
+story and title cards,480,272,1,yes,yes,event/n014.har|n014_52a.zpt|22
+story and title cards,480,272,1,yes,yes,event/n014.har|n014_53a.zpt|23
+story and title cards,480,272,1,yes,yes,event/n014.har|n014_54a.zpt|24
+story and title cards,480,272,1,yes,yes,event/n014.har|n014_55a.zpt|25
+story and title cards,480,272,1,yes,yes,event/n015.har|n015_51a.zpt|9
+story and title cards,480,272,1,yes,yes,event/n015.har|n015_52a.zpt|10
+story and title cards,480,272,1,yes,yes,event/n015.har|n015_53a.zpt|11
+story and title cards,480,272,1,yes,yes,event/n015.har|n015_54a.zpt|12
+story and title cards,480,272,1,yes,yes,event/n015.har|n015_55a.zpt|13
+story and title cards,480,272,1,yes,yes,event/n015.har|n015_56a.zpt|14
+story and title cards,480,272,1,yes,yes,event/n015.har|n015_57a.zpt|15
+story and title cards,480,272,1,yes,yes,event/n015.har|n015_58a.zpt|16
+story and title cards,480,272,1,yes,yes,event/s006.har|st_t06.zpt|4
+story and title cards,480,272,1,yes,yes,event/s008.har|st_t08.zpt|2
+story and title cards,480,272,1,yes,yes,event/tev0101.har|s001_60.zpt|24
+story and title cards,480,272,1,yes,yes,event/tev0101.har|s001_61.zpt|25
+story and title cards,480,272,1,yes,yes,event/tev0101.har|s001_62.zpt|26
+story and title cards,480,272,1,yes,yes,event/tev0101.har|s001_63.zpt|27
+story and title cards,480,272,1,yes,yes,event/tev0101.har|s001_64.zpt|28
+story and title cards,480,272,1,yes,yes,event/tev0101.har|titlet01.zpt|38
+story and title cards,480,272,1,,yes,event/tev0102.har|t0102t1.zpt|3
+story and title cards,480,272,2,,yes,event/tev0102.har|t0102t2.zpt|4; event/tev0603.har|t0102t2.zpt|5
+story and title cards,480,272,1,,yes,event/tev0201.har|titlet02.zpt|4
+story and title cards,480,272,1,,yes,event/tev0301.har|titlet03.zpt|9
+story and title cards,480,272,1,yes,yes,event/tev0401.har|titlet04.zpt|5
+story and title cards,480,272,1,yes,yes,event/tev0501.har|titlet05.zpt|8
+story and title cards,480,272,1,yes,yes,event/tev0505.har|t0505t2.zpt|9
+story and title cards,480,272,1,,yes,event/tev0505.har|t0505t3.zpt|10
+story and title cards,480,272,1,,yes,event/tev0701.har|titlet07.zpt|9
+story and title cards,480,272,1,,yes,event/tev0801.har|titlet08.zpt|3
+story and title cards,480,272,1,,yes,event/tev0902.har|titlet09.zpt|1
+story and title cards,480,272,1,,yes,event/tev1001.har|titlet10.zpt|8
+story and title cards,480,272,9,,yes,event/tev1003.har|t0505t1.zpt|1; event/tev1205.har|t0505t1.zpt|1; event/tev1206.har|t0505t1.zpt|2; event/tev1301.har|t0505t1.zpt|5; event/tev1304.har|t0505t1.zpt|3; event/tev1306.har|t0505t1.zpt|2; event/tev1308.har|t0505t1.zpt|3; event/tev1503.har|t0505t1.zpt|3; event/tev1506.har|t0505t1.zpt|2
+story and title cards,480,272,1,,yes,event/tev1003.har|t1003t1.zpt|3
+story and title cards,480,272,1,,yes,event/tev1101.har|titlet11.zpt|9
+story and title cards,480,272,1,,yes,event/tev1201.har|titlet12.zpt|5
+story and title cards,480,272,1,,yes,event/tev1206.har|t1206t1.zpt|4
+story and title cards,480,272,1,,yes,event/tev1302.har|titlet13.zpt|3
+story and title cards,480,272,1,,yes,event/tev1401.har|titlet14.zpt|8
+story and title cards,480,272,1,,yes,event/tev1405.har|t1405t1.zpt|14
+story and title cards,480,272,1,,yes,event/tev1405.har|t1405t2.zpt|15
+story and title cards,480,272,1,,yes,event/tev1501.har|titlet15.zpt|5
+story and title cards,480,272,1,,yes,event/tev1601.har|titlet16.zpt|6
+story and title cards,480,272,1,,yes,event/tev1701.har|titlet17.zpt|4
+story and title cards,480,272,1,,yes,event/tev1901.har|titlet19.zpt|4
+story and title cards,480,272,1,,yes,event/tev1904.har|t1901t1.zpt|40
+story and title cards,480,272,1,,yes,event/tev1905.har|t1905t1.zpt|7
+story and title cards,480,272,1,,yes,event/tev1905.har|t1905t2.zpt|8
+story and title cards,480,272,1,yes,yes,game/ja.har|f013_15a.hpt|32
+story and title cards,480,272,1,,yes,game/staff.har|titlee00.hpt|20
+story and title cards,480,272,1,,yes,game/staff.har|titlee01.hpt|21
+story and title cards,480,272,1,,yes,game/staff.har|titlee02.hpt|22
+story and title cards,480,272,1,,yes,game/staff.har|titlee03.hpt|23
+story and title cards,480,272,1,,yes,game/staff.har|titlee04.hpt|24
+story and title cards,480,272,1,,yes,game/staff.har|titlee05.hpt|25
+story and title cards,480,272,1,,yes,game/staff.har|titlee06.hpt|26
+story and title cards,480,272,1,,yes,game/staff.har|titlee07.hpt|27
+story and title cards,480,272,1,,yes,game/staff.har|titlee08.hpt|28
+story and title cards,480,272,1,,yes,game/staff.har|titlee09.hpt|29
+story and title cards,480,272,1,,yes,game/staff.har|titlee10.hpt|30
+story and title cards,480,272,1,,yes,game/staff.har|titlee11.hpt|31
+story and title cards,480,272,1,,yes,game/staff.har|titlee12.hpt|32
+story and title cards,480,272,1,,yes,game/staff.har|titlee13.hpt|33
+story and title cards,480,272,1,,yes,game/staff.har|titlee14.hpt|34
+story and title cards,480,272,1,,yes,game/staff.har|titlee15.hpt|35
+story and title cards,480,272,1,,yes,game/staff.har|titlee16.hpt|36
+story and title cards,480,272,1,,yes,game/staff.har|titlee17.hpt|37
+story and title cards,120,80,1,yes,yes,game/subtitle.har|day10.hpt|100
+story and title cards,120,80,1,yes,yes,game/subtitle.har|day11.hpt|101
+story and title cards,180,80,1,yes,yes,game/subtitle.har|day12.hpt|102
+story and title cards,480,272,1,yes,yes,game/subtitle.har|st_t01.hpt|0
+story and title cards,480,272,1,yes,yes,game/subtitle.har|st_t03.hpt|2
+story and title cards,480,272,1,yes,yes,game/subtitle.har|st_t04.hpt|3
+story and title cards,480,272,1,yes,yes,game/subtitle.har|st_t05.hpt|4
+story and title cards,480,272,1,yes,yes,game/subtitle.har|st_t06.hpt|5
+story and title cards,480,272,1,yes,yes,game/subtitle.har|st_t07.hpt|6
+story and title cards,480,272,1,yes,yes,game/subtitle.har|st_t08.hpt|7
+story and title cards,480,272,1,yes,yes,game/subtitle.har|st_t09.hpt|8
+story and title cards,480,272,1,yes,yes,game/subtitle.har|st_t10.hpt|9
+story and title cards,480,272,1,yes,yes,game/subtitle.har|st_t11.hpt|10
+story and title cards,480,272,1,yes,yes,game/subtitle.har|st_t12.hpt|11
+story and title cards,480,272,1,yes,yes,game/subtitle.har|st_t13.hpt|12
+story and title cards,480,272,1,yes,yes,game/subtitle.har|st_t14.hpt|13
+story and title cards,480,272,1,yes,yes,game/subtitle.har|st_t15.hpt|14
+story and title cards,480,272,1,yes,yes,game/subtitle.har|st_t16.hpt|15
+story and title cards,480,272,1,yes,yes,game/subtitle.har|st_t17.hpt|16
+story and title cards,480,272,1,yes,yes,game/subtitle.har|st_t18.hpt|17
+story and title cards,480,272,1,yes,yes,game/subtitle.har|st_t19.hpt|18
+story and title cards,480,272,1,yes,yes,game/subtitle.har|st_t20.hpt|19
+story and title cards,480,272,1,yes,yes,game/subtitle.har|st_t21.hpt|20
+story and title cards,480,272,1,yes,yes,game/subtitle.har|st_t22.hpt|21
+story and title cards,480,272,1,yes,yes,game/subtitle.har|st_t23.hpt|22
+story and title cards,480,272,1,yes,yes,game/subtitle.har|st_t24.hpt|23
+story and title cards,480,272,1,yes,yes,game/subtitle.har|st_t25.hpt|24
+story and title cards,480,272,1,yes,yes,game/subtitle.har|st_t26.hpt|25
+story and title cards,480,272,1,yes,yes,game/subtitle.har|st_t27.hpt|26
+story and title cards,480,272,1,yes,yes,game/subtitle.har|st_t28.hpt|27
+story and title cards,480,272,1,yes,yes,game/subtitle.har|st_t29.hpt|28
+story and title cards,480,272,1,yes,yes,game/subtitle.har|st_t30.hpt|29
+story and title cards,480,272,1,yes,yes,game/subtitle.har|st_t31.hpt|30
+story and title cards,480,272,1,yes,yes,game/subtitle.har|st_t32.hpt|31
+story and title cards,480,272,1,yes,yes,game/subtitle.har|st_t33.hpt|32
+story and title cards,480,272,1,yes,yes,game/subtitle.har|st_t34.hpt|33
+story and title cards,480,272,1,yes,yes,game/subtitle.har|st_t35.hpt|34
+story and title cards,480,272,1,yes,yes,game/subtitle.har|st_t36.hpt|35
+story and title cards,480,272,1,yes,yes,game/subtitle.har|st_t37.hpt|36
+story and title cards,480,272,1,yes,yes,game/subtitle.har|st_t38.hpt|37
+story and title cards,480,272,1,yes,yes,game/subtitle.har|st_t39.hpt|38
+story and title cards,480,272,1,yes,yes,game/subtitle.har|st_t40.hpt|39
+story and title cards,480,272,1,yes,yes,game/subtitle.har|st_t41.hpt|40
+story and title cards,480,272,1,yes,yes,game/subtitle.har|st_t42.hpt|41
+story and title cards,480,272,1,yes,yes,game/subtitle.har|st_t43.hpt|42
+story and title cards,480,272,1,yes,yes,game/subtitle.har|st_t44.hpt|43
+story and title cards,480,272,1,yes,yes,game/subtitle.har|st_t45.hpt|44
+story and title cards,480,272,1,yes,yes,game/subtitle.har|st_t46.hpt|45
+story and title cards,480,272,1,yes,yes,game/subtitle.har|st_t47.hpt|46
+story and title cards,480,272,1,yes,yes,game/subtitle.har|st_t48.hpt|47
+story and title cards,480,272,1,yes,yes,game/subtitle.har|st_t49.hpt|48
+story and title cards,480,272,1,yes,yes,game/subtitle.har|st_t50.hpt|49
+story and title cards,144,40,1,yes,yes,game/subtitle.har|st_x01.hpt|50
+story and title cards,144,40,1,yes,yes,game/subtitle.har|st_x02.hpt|51
+story and title cards,144,40,1,yes,yes,game/subtitle.har|st_x03.hpt|52
+story and title cards,144,40,1,yes,yes,game/subtitle.har|st_x04.hpt|53
+story and title cards,144,40,1,yes,yes,game/subtitle.har|st_x05.hpt|54
+story and title cards,144,40,1,yes,yes,game/subtitle.har|st_x06.hpt|55
+story and title cards,144,40,1,yes,yes,game/subtitle.har|st_x07.hpt|56
+story and title cards,144,40,1,yes,yes,game/subtitle.har|st_x08.hpt|57
+story and title cards,144,40,1,yes,yes,game/subtitle.har|st_x09.hpt|58
+story and title cards,144,40,1,yes,yes,game/subtitle.har|st_x10.hpt|59
+story and title cards,188,40,1,yes,yes,game/subtitle.har|st_x11.hpt|60
+story and title cards,188,40,1,yes,yes,game/subtitle.har|st_x12.hpt|61
+story and title cards,188,40,1,yes,yes,game/subtitle.har|st_x13.hpt|62
+story and title cards,188,40,1,yes,yes,game/subtitle.har|st_x14.hpt|63
+story and title cards,188,40,1,yes,yes,game/subtitle.har|st_x15.hpt|64
+story and title cards,188,40,1,yes,yes,game/subtitle.har|st_x16.hpt|65
+story and title cards,188,40,1,yes,yes,game/subtitle.har|st_x17.hpt|66
+story and title cards,188,40,1,yes,yes,game/subtitle.har|st_x18.hpt|67
+story and title cards,188,40,1,yes,yes,game/subtitle.har|st_x19.hpt|68
+story and title cards,188,40,1,yes,yes,game/subtitle.har|st_x20.hpt|69
+story and title cards,48,124,1,yes,yes,game/subtitle.har|st_y01.hpt|70
+story and title cards,48,124,1,yes,yes,game/subtitle.har|st_y02.hpt|71
+story and title cards,48,124,1,yes,yes,game/subtitle.har|st_y03.hpt|72
+story and title cards,48,124,1,yes,yes,game/subtitle.har|st_y04.hpt|73
+story and title cards,48,124,1,yes,yes,game/subtitle.har|st_y05.hpt|74
+story and title cards,48,124,1,yes,yes,game/subtitle.har|st_y06.hpt|75
+story and title cards,48,124,1,yes,yes,game/subtitle.har|st_y07.hpt|76
+story and title cards,48,124,1,yes,yes,game/subtitle.har|st_y08.hpt|77
+story and title cards,48,124,1,yes,yes,game/subtitle.har|st_y09.hpt|78
+story and title cards,48,124,1,yes,yes,game/subtitle.har|st_y10.hpt|79
+story and title cards,48,164,1,yes,yes,game/subtitle.har|st_y11.hpt|80
+story and title cards,48,164,1,yes,yes,game/subtitle.har|st_y12.hpt|81
+story and title cards,48,164,1,yes,yes,game/subtitle.har|st_y13.hpt|82
+story and title cards,48,164,1,yes,yes,game/subtitle.har|st_y14.hpt|83
+story and title cards,48,164,1,yes,yes,game/subtitle.har|st_y15.hpt|84
+story and title cards,48,164,1,yes,yes,game/subtitle.har|st_y16.hpt|85
+story and title cards,48,164,1,yes,yes,game/subtitle.har|st_y17.hpt|86
+story and title cards,48,164,1,yes,yes,game/subtitle.har|st_y18.hpt|87
+story and title cards,48,164,1,yes,yes,game/subtitle.har|st_y19.hpt|88
+story and title cards,48,164,1,yes,yes,game/subtitle.har|st_y20.hpt|89
+story and title cards,480,272,1,yes,yes,im/im003551.zpt||0
+story and title cards,480,272,1,yes,yes,im/im003552.zpt||0
+story and title cards,480,272,1,yes,yes,im/im003553.zpt||0
+story and title cards,480,272,1,yes,yes,im/im003554.zpt||0
+story and title cards,480,272,1,yes,yes,im/im003555.zpt||0
+story and title cards,480,272,1,yes,yes,im/im003556.zpt||0
+story and title cards,480,272,1,yes,yes,im/im003557.zpt||0
+story and title cards,480,272,1,yes,yes,im/im003558.zpt||0
+story and title cards,480,272,1,yes,yes,im/im003559.zpt||0
+story and title cards,480,272,1,yes,yes,im/im003560.zpt||0
+story and title cards,480,272,1,yes,yes,im/im003561.zpt||0
+story and title cards,480,272,1,yes,yes,im/im003562.zpt||0
+story and title cards,480,272,1,yes,yes,im/im003563.zpt||0
+title screen flicker frames,128,128,1,,yes,game/title.har|load.hpt|48
+title screen flicker frames,128,128,1,,yes,game/title.har|optmenu.hpt|50
+title screen flicker frames,128,128,1,,yes,game/title.har|scenario.hpt|52
+title screen flicker frames,256,256,1,,,game/title.har|title.hpt|54
+title screen flicker frames,128,128,1,,yes,game/title.har|watch.hpt|53
+writing inside event art,480,272,2,yes,yes,event/bs004.har|b004_09a.zpt|7; event/tev1405.har|b004_09a.zpt|2
+writing inside event art,480,272,2,yes,yes,event/bs094.har|b094_01a.zpt|1; event/tev0506.har|b094_01a.zpt|1
+writing inside event art,480,272,3,,yes,event/cev0105.har|c010502.zpt|2; event/cev0817.har|c010502.zpt|1; event/tev1402.har|c010502.zpt|1
+writing inside event art,480,272,2,,yes,event/cev0109.har|c010901.zpt|1; event/cev0702.har|c010901.zpt|1
+writing inside event art,480,272,3,,yes,event/cev0201.har|s002_08a.zpt|9; event/f005.har|s002_08a.zpt|11; event/tev0601.har|s002_08a.zpt|13
+writing inside event art,480,272,1,,yes,event/cev0601.har|c060105.zpt|5
+writing inside event art,480,256,19,,yes,event/cev0703.har|f015_05a.zpt|4; event/cev0704.har|f015_05a.zpt|3; event/cev0705.har|f015_05a.zpt|4; event/cev0708.har|f015_05a.zpt|3; event/cev0710.har|f015_05a.zpt|4; event/cev0807.har|f015_05a.zpt|1; event/cev0815.har|f015_05a.zpt|3; event/cev1007.har|f015_05a.zpt|4; event/cev1011.har|f015_05a.zpt|3; event/cev1103.har|f015_05a.zpt|3; event/cev1311.har|f015_05a.zpt|3; event/cev1405.har|f015_05a.zpt|3; event/cev1406.har|f015_05a.zpt|3; event/cev1412.har|f015_05a.zpt|3; event/cev1421.har|f015_05a.zpt|3; event/cev1426.har|f015_05a.zpt|3; event/cev1429.har|f015_05a.zpt|3; event/f015.har|f015_05a.zpt|7; event/tev0903.har|f015_05a.zpt|7
+writing inside event art,480,272,26,,yes,event/cev0703.har|pspeb04a.zpt|15; event/cev0704.har|pspeb04a.zpt|14; event/cev0705.har|pspeb04a.zpt|15; event/cev0708.har|pspeb04a.zpt|14; event/cev0709.har|pspeb04a.zpt|14; event/cev0710.har|pspeb04a.zpt|15; event/cev0804.har|pspeb04a.zpt|14; event/cev0814.har|pspeb04a.zpt|14; event/cev0815.har|pspeb04a.zpt|14; event/cev1007.har|pspeb04a.zpt|15; event/cev1011.har|pspeb04a.zpt|14; event/cev1012.har|pspeb04a.zpt|14; event/cev1013.har|c101304.zpt|5; event/cev1103.har|pspeb04a.zpt|14; event/cev1104.har|pspeb04a.zpt|14; event/cev1107.har|c101304.zpt|1; event/cev1311.har|pspeb04a.zpt|14; event/cev1405.har|pspeb04a.zpt|14; event/cev1406.har|pspeb04a.zpt|14; event/cev1412.har|pspeb04a.zpt|14; event/cev1421.har|pspeb04a.zpt|14; event/cev1426.har|pspeb04a.zpt|14; event/cev1429.har|pspeb04a.zpt|14; event/tev1401.har|c101304.zpt|5; event/tev1403.har|c101304.zpt|11; event/tev1508.har|pspeb04a.zpt|1
+writing inside event art,480,272,22,,yes,event/cev0703.har|pspeb04e.zpt|16; event/cev0704.har|pspeb04e.zpt|15; event/cev0705.har|pspeb04e.zpt|16; event/cev0708.har|pspeb04e.zpt|15; event/cev0709.har|pspeb04e.zpt|15; event/cev0710.har|pspeb04e.zpt|16; event/cev0804.har|pspeb04e.zpt|15; event/cev0814.har|pspeb04e.zpt|15; event/cev0815.har|pspeb04e.zpt|15; event/cev1007.har|pspeb04e.zpt|16; event/cev1011.har|pspeb04e.zpt|15; event/cev1012.har|pspeb04e.zpt|15; event/cev1103.har|pspeb04e.zpt|15; event/cev1104.har|pspeb04e.zpt|15; event/cev1311.har|pspeb04e.zpt|15; event/cev1405.har|pspeb04e.zpt|15; event/cev1406.har|pspeb04e.zpt|15; event/cev1412.har|pspeb04e.zpt|15; event/cev1421.har|pspeb04e.zpt|15; event/cev1426.har|pspeb04e.zpt|15; event/cev1429.har|pspeb04e.zpt|15; event/tev1508.har|pspeb04e.zpt|2
+writing inside event art,480,272,24,,yes,event/cev0703.har|pspeb04n.zpt|17; event/cev0704.har|pspeb04n.zpt|16; event/cev0705.har|pspeb04n.zpt|17; event/cev0708.har|pspeb04n.zpt|16; event/cev0709.har|pspeb04n.zpt|16; event/cev0710.har|pspeb04n.zpt|17; event/cev0804.har|pspeb04n.zpt|16; event/cev0814.har|pspeb04n.zpt|16; event/cev0815.har|pspeb04n.zpt|16; event/cev0902.har|c090201.zpt|1; event/cev0911.har|pspeb04n.zpt|1; event/cev1007.har|pspeb04n.zpt|17; event/cev1011.har|pspeb04n.zpt|16; event/cev1012.har|pspeb04n.zpt|16; event/cev1103.har|pspeb04n.zpt|16; event/cev1104.har|pspeb04n.zpt|16; event/cev1311.har|pspeb04n.zpt|16; event/cev1405.har|pspeb04n.zpt|16; event/cev1406.har|pspeb04n.zpt|16; event/cev1412.har|pspeb04n.zpt|16; event/cev1421.har|pspeb04n.zpt|16; event/cev1426.har|pspeb04n.zpt|16; event/cev1429.har|pspeb04n.zpt|16; event/tev1508.har|pspeb04n.zpt|3
+writing inside event art,480,272,1,,yes,event/cev0810.har|c081002.zpt|2
+writing inside event art,480,272,1,,yes,event/cev0813.har|c081301.zpt|1
+writing inside event art,480,272,2,yes,yes,event/cev1001.har|e001_19a.zpt|2; event/f053.har|e001_19a.zpt|1
+writing inside event art,480,272,1,,yes,event/cev1005.har|c100501.zpt|1
+writing inside event art,480,272,1,,yes,event/cev1007.har|c100701.zpt|2
+writing inside event art,480,272,2,yes,yes,event/cev1210.har|f042_01a.zpt|5; event/f042.har|f042_01a.zpt|6
+writing inside event art,480,272,1,,,event/cev1313.har|c131301.zpt|2
+writing inside event art,480,272,1,,yes,event/cev1427.har|c142702.zpt|2
+writing inside event art,480,272,1,,yes,event/cev1601.har|c160101.zpt|1
+writing inside event art,480,272,2,yes,yes,event/cev1601.har|f002_02a.zpt|4; event/f002.har|f002_02a.zpt|2
+writing inside event art,480,272,2,yes,yes,event/cev1601.har|f002_04a.zpt|5; event/f002.har|f002_04a.zpt|4
+writing inside event art,480,272,2,yes,yes,event/e001.har|f053_01a.zpt|54; event/e004.har|f053_01a.zpt|65
+writing inside event art,480,272,2,yes,yes,event/f000.har|f013_11a.zpt|26; event/f013.har|f013_11a.zpt|10
+writing inside event art,480,272,2,yes,yes,event/f000.har|f013_11b.zpt|27; event/f013.har|f013_11b.zpt|11
+writing inside event art,480,272,2,yes,yes,event/f000.har|f013_11c.zpt|28; event/f013.har|f013_11c.zpt|12
+writing inside event art,480,272,2,yes,yes,event/f000.har|f013_11d.zpt|29; event/f013.har|f013_11d.zpt|13
+writing inside event art,480,272,3,,yes,event/f000.har|f015_08a.zpt|31; event/f015.har|f015_08a.zpt|10; event/tev0903.har|f015_08a.zpt|10
+writing inside event art,480,272,2,yes,yes,event/f001.har|f001_03a.zpt|3; event/tev1001.har|f001_03a.zpt|3
+writing inside event art,480,272,2,yes,yes,event/f011.har|f011_04a.zpt|9; event/tev1103.har|f011_04a.zpt|9
+writing inside event art,480,272,2,yes,yes,event/f013.har|f013_02a.zpt|3; event/tev0505.har|f013_02a.zpt|2
+writing inside event art,480,256,2,,yes,event/f015.har|f015_04a.zpt|6; event/tev0903.har|f015_04a.zpt|6
+writing inside event art,480,272,2,yes,yes,event/f030.har|f030_02a.zpt|2; event/tev0301.har|f030_02a.zpt|3
+writing inside event art,480,272,1,yes,yes,event/f042.har|f042_17a.zpt|25
+writing inside event art,480,272,1,yes,yes,event/f042.har|f042_18a.zpt|26
+writing inside event art,480,272,1,yes,yes,event/f046.har|f046_02a.zpt|2
+writing inside event art,480,272,6,yes,yes,event/f077.har|f077_02a.zpt|4; event/f078.har|f077_02a.zpt|5; event/f079.har|f077_02a.zpt|4; event/f080.har|f077_02a.zpt|3; event/f081.har|f077_02a.zpt|4; event/tev1109.har|f077_02a.zpt|1
+writing inside event art,480,272,2,yes,yes,event/f081.har|f081_03a.zpt|8; event/tev1108.har|f081_03a.zpt|10
+writing inside event art,480,272,1,,,event/f089.har|f089_01a.zpt|5
+writing inside event art,480,272,1,,,event/f090.har|f090_01a.zpt|1
+writing inside event art,480,272,1,yes,yes,event/f094.har|f094_01a.zpt|3
+writing inside event art,480,272,1,yes,yes,event/f094.har|f094_02a.zpt|4
+writing inside event art,480,272,1,yes,yes,event/n013.har|n013_03a.zpt|4
+writing inside event art,480,272,1,yes,yes,event/n013.har|n013_09a.zpt|11
+writing inside event art,480,272,1,,yes,event/tev0101.har|t010101.zpt|31
+writing inside event art,480,272,1,,yes,event/tev0101.har|t010102.zpt|32
+writing inside event art,480,272,1,,yes,event/tev0302.har|t030201.zpt|1
+writing inside event art,480,272,1,,yes,event/tev0501.har|t050101.zpt|4
+writing inside event art,480,272,1,,yes,event/tev0501.har|t050201.zpt|6
+writing inside event art,480,272,1,,yes,event/tev1004.har|t100402.zpt|3
+writing inside event art,480,272,1,,,event/tev1101.har|t110201.zpt|7
+writing inside event art,480,272,1,,yes,event/tev1201.har|t120101.zpt|2
+writing inside event art,480,272,1,,yes,event/tev1507.har|t150701.zpt|3
+writing inside event art,480,272,1,yes,yes,game/ja.har|f013_11a.hpt|25
+writing inside event art,480,272,1,yes,yes,game/ja.har|f013_11b.hpt|26
+writing inside event art,480,272,1,yes,yes,game/ja.har|f013_11c.hpt|27
+writing inside event art,480,272,1,yes,yes,game/ja.har|f013_11d.hpt|28
+writing inside event art,192,136,1,,yes,game/worldmap.har|wmap23a.zpt|3
+writing inside event art,192,136,1,,yes,game/worldmap.har|wmap50a.zpt|8
+writing inside event art,480,272,1,yes,yes,im/im057601.zpt||0
+writing inside event art,480,272,1,yes,yes,im/im059801.zpt||0
+writing inside event art,480,272,1,yes,yes,im/im059802.zpt||0
+writing inside event art,480,272,1,yes,yes,im/im059803.zpt||0
+writing inside event art,480,272,1,yes,yes,im/im060501.zpt||0
+writing inside event art,480,272,1,,yes,im/im1600.har|c160203.zpt|2
+writing inside event art,480,272,1,,yes,im/im1600.har|im1601a.zpt|0
+writing inside event art,66,54,1,,yes,im/im1600.har|im1601c.zpt|1
+writing inside event art,480,272,1,,,event/cev1606.har|c160102.zpt|1
+left out: Latin letters only,480,272,4,yes,,event/f077.har|f080_02a.zpt|5; event/f078.har|f080_02a.zpt|6; event/tev1104.har|f080_02a.zpt|2; event/tev1105.har|f080_02a.zpt|3
+left out: Latin letters only,480,272,2,yes,,event/f077.har|f080_02b.zpt|6; event/tev1104.har|f080_02b.zpt|3
+left out: Latin letters only,480,272,4,yes,,event/f078.har|f080_03a.zpt|7; event/f079.har|f080_03a.zpt|6; event/tev1105.har|f080_03a.zpt|4; event/tev1106.har|f080_03a.zpt|3
+left out: Latin letters only,480,272,4,yes,,event/f079.har|f080_04a.zpt|7; event/f080.har|f080_04a.zpt|6; event/tev1106.har|f080_04a.zpt|4; event/tev1107.har|f080_04a.zpt|3
+left out: Latin letters only,480,272,2,yes,,event/f080.har|f080_01a.zpt|5; event/tev1107.har|f080_01a.zpt|2
+left out: placeholder marked 仮,512,256,1,,,game/dogma.har|dogma_e1.hpt|14
+left out: placeholder marked 仮,512,256,1,,,game/dogma.har|dogma_f1.hpt|15
+left out: placeholder marked 仮,512,256,1,,,game/dogma.har|dogma_g1.hpt|16
+left out: placeholder marked 仮,512,256,1,,,game/dogma.har|dogma_h1.hpt|17
+left out: placeholder marked 仮,512,256,1,,,game/dogma.har|dogma_i1.hpt|18
+left out: too small to read,480,272,2,,,event/cev0112.har|c011201.zpt|2; event/cev0117.har|c011201.zpt|12
+left out: too small to read,480,272,1,,,event/cev0402.har|c040201.zpt|1
+left out: too small to read,480,272,3,,,event/cev0601.har|c060103.zpt|3; event/cev0608.har|c060103.zpt|3; event/cev0611.har|c060103.zpt|3
+left out: too small to read,480,272,1,,,event/cev0601.har|c060104.zpt|4
+left out: too small to read,480,272,3,,,event/cev0601.har|c060106.zpt|6; event/cev0608.har|c060106.zpt|4; event/cev0611.har|c060106.zpt|4
+left out: too small to read,480,272,1,,,event/cev1003.har|c100301.zpt|1
+left out: too small to read,480,272,1,,,event/cev1013.har|c101302.zpt|3
+left out: too small to read,480,272,5,,,event/e001.har|f058_01a.zpt|56; event/e004.har|f058_01a.zpt|67; event/f058.har|f058_01a.zpt|3; event/f059.har|f058_01a.zpt|2; event/f060.har|f058_01a.zpt|2
+left out: too small to read,128,128,1,,,map/x_21.har|cl_76.hpt|4

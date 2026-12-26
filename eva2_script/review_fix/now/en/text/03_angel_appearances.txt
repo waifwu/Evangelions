@@ -1,0 +1,2185 @@
+======================================================================
+A000  Sachiel Appears
+======================================================================
+
+#0006  --- [cmd 135: 1]
+
+#0007  --- one of the next 2 lines plays  [cmd 5]
+
+#0008  Aoba 青葉  [voice 27189]
+        Angel $d has appeared
+        near area $f of Tokyo-3.
+
+#0009  Staff (male) ダミーくん  [voice 27193]
+        Angel $d has appeared
+        near area $f of Tokyo-3.
+
+#0010  --- [cmd 135: 1]
+
+#0016  --- IF [cmd 22: Aoba] go to #0017, else go to #0018
+
+#0018  --- one of the next 2 lines plays  [cmd 5]
+
+#0019  Aoba 青葉  [voice 27190]
+        Target visual
+        confirmed, launching!
+
+#0020  Staff (male) ダミーくん  [voice 27194]
+        Target visual
+        confirmed, launching!
+
+#0030  --- one of the next 3 lines plays  [cmd 5]
+
+#0031  Misato ミサト  [voice 27171]
+        My, my... Quite a fine-looking
+        gentleman, isn't he? And he's
+        heading straight for us.
+
+#0032  Fuyutsuki 冬月  [voice 27178]
+        It's moving slowly,
+        heading straight for us.
+
+#0033  Staff (female) ダミーさん  [voice 27197]
+        The target's speed is
+        constant. It's aiming for
+        the point right above us!
+
+#0034  --- one of the next 2 lines plays  [cmd 5]
+
+#0035  Hyuga 日向  [voice 27184]
+        Currently engaged with the UN
+        forces. As expected, conventional
+        weapons have no effect.
+
+#0036  Staff (female) ダミーさん  [voice 27198]
+        Currently engaged with the UN
+        forces. As expected, conventional
+        weapons have no effect.
+
+#0037  --- one of the next 3 lines plays  [cmd 5]
+
+#0038  Misato ミサト  [voice 27173]
+        Do we have a read on
+        its attack pattern?
+
+#0039  Fuyutsuki 冬月  [voice 27179]
+        Any read on this damn
+        thing's attack pattern?
+
+#0040  Staff (female) ダミーさん  [voice 27199]
+        Are there any visible
+        weapons on the target?
+
+#0041  --- one of the next 2 lines plays  [cmd 5]
+
+#0042  Hyuga 日向  [voice 27185]
+        Negative. Nothing
+        visible at the moment.
+        ▽
+        Still, those spear-shaped objects
+        on its forearms bother me...
+
+#0043  Staff (female) ダミーさん  [voice 27200]
+        Negative. Nothing
+        visible at the moment.
+        ▽
+        Still... those spear-shaped
+        objects on its forearms
+        do concern me a bit...
+
+#0045  --- one of the next 2 lines plays  [cmd 5]
+
+#0046  Aoba 青葉  [voice 27191]
+        All civilians have been
+        evacuated! The UN military
+        is deploying an Ｎ２ mine!
+
+#0047  Staff (male) ダミーくん  [voice 27195]
+        All civilians have been
+        evacuated! The UN military
+        is deploying an Ｎ２ mine!
+
+#0049  --- [cmd 135: 509]
+
+#0055  --- one of the next 3 lines plays  [cmd 5]
+
+#0056  Misato ミサト  [voice 27174]
+        So, did that manage to
+        slow it down at all?
+
+#0057  Fuyutsuki 冬月  [voice 27180]
+        Did it inflict any damage?
+
+#0058  Staff (female) ダミーさん  [voice 27202]
+        Severe electromagnetic
+        interference! We have no
+        visual on the monitors!
+
+#0059  --- one of the next 2 lines plays  [cmd 5]
+
+#0060  Hyuga 日向  [voice 27187]
+        Massive energy reading
+        at ground zero! It's the
+        Angel-it's targeting the city!
+
+#0061  Staff (female) ダミーさん  [voice 27203]
+        Massive energy reading
+        at ground zero! It's the
+        Angel-it's targeting the city!
+
+#0064  --- one of the next 3 lines plays  [cmd 5]
+
+#0065  Misato ミサト  [voice 27175]
+        Its face split in two...? Seems
+        to be able to self-regenerate...
+
+#0066  Fuyutsuki 冬月  [voice 27181]
+        Two faces... self-regenerating,
+        I see... It even regenerated
+        its face-like area.
+
+#0067  Staff (female) ダミーさん  [voice 27204]
+        The facial area is
+        duplicating! It must be
+        using its self-regeneration!
+
+#0068  --- one of the next 2 lines plays  [cmd 5]
+
+#0069  Hyuga 日向  [voice 27188]
+        Right. The previous attack
+        also appears to have come
+        from those eye-like organs...
+        ▽
+        An invisible particle beam.
+
+#0070  Staff (female) ダミーさん  [voice 27205]
+        Right. The previous attack
+        also appears to have come
+        from those eye-like organs...
+        ▽
+        An invisible particle beam.
+
+#0072  --- one of the next 4 lines plays  [cmd 5]
+
+#0073  Misato ミサト  [voice 27176]
+        That's one hell of a
+        wink... It can even boost
+        its own power output?
+        ▽
+        Alright, let's move
+        on to briefing!
+
+#0074  Fuyutsuki 冬月  [voice 27182]
+        Quite remarkable... That it can
+        even boost its power output.
+
+#0075  Fuyutsuki 冬月  [voice 27183]
+        We have no time to lose. Relay
+        the plan to the pilot at once.
+
+#0076  Staff (female) ダミーさん  [voice 27206]
+        It appears the Angel is
+        amplifying its functions! I will
+        brief the pilot on our plan.
+
+======================================================================
+A001  Shamshel Appears
+======================================================================
+
+#0006  --- [cmd 135: 1]
+
+#0007  --- one of the next 2 lines plays  [cmd 5]
+
+#0008  Aoba 青葉  [voice 27223]
+        Angel $d has appeared
+        near area $f of Tokyo-3.
+
+#0009  Staff (male) ダミーくん  [voice 27226]
+        Angel $d has appeared
+        near area $f of Tokyo-3.
+
+#0010  --- [cmd 135: 1]
+
+#0019  --- one of the next 2 lines plays  [cmd 5]
+
+#0020  Hyuga 日向  [voice 27218]
+        Target approaching with
+        an ultra-low altitude!
+
+#0021  Staff (male) ダミーくん  [voice 27227]
+        Target approaching with
+        an ultra-low altitude!
+
+#0022  --- one of the next 3 lines plays  [cmd 5]
+
+#0023  Misato ミサト  [voice 27208]
+        Apart from heading toward us,
+        no major moves have been made.
+
+#0024  Fuyutsuki 冬月  [voice 27213]
+        Aside from heading directly
+        towards us, there is a lack
+        of significant movement.
+
+#0025  Staff (female) ダミーさん  [voice 27234]
+        Apart from its approach to
+        our location, no significant
+        activity is detected.
+
+#0027  --- one of the next 2 lines plays  [cmd 5]
+
+#0028  Aoba 青葉  [voice 27224]
+        Central block, retracted!
+        Sixth block, sealed off!
+        Facility containment complete!
+        ▽
+        Government authorities and related
+        ministries have been notified!
+
+#0029  Staff (male) ダミーくん  [voice 27228]
+        Central block, retracted!
+        Sixth block, sealed off!
+        Facility containment complete!
+        ▽
+        Government authorities and related
+        ministries have been notified!
+
+#0030  --- one of the next 3 lines plays  [cmd 5]
+
+#0031  Misato ミサト  [voice 27209]
+        Is that... its combat form?
+
+#0032  Fuyutsuki 冬月  [voice 27214]
+        So this is its battle
+        configuration...
+
+#0033  Staff (female) ダミーさん  [voice 27235]
+        Could that be its battle mode?
+
+#0034  --- one of the next 2 lines plays  [cmd 5]
+
+#0035  Hyuga 日向  [voice 27219]
+        Target has cleared a structure
+        blocking its advance!
+        ▽
+        Damage inflicted by
+        tentacle-like appendages
+        emerging from the arm units!
+
+#0036  Staff (male) ダミーくん  [voice 27230]
+        Target has cleared a structure
+        blocking its advance!
+        ▽
+        Damage inflicted by
+        tentacle-like appendages
+        emerging from the arm units!
+
+#0039  --- one of the next 3 lines plays  [cmd 5]
+
+#0040  Misato ミサト  [voice 27210]
+        So that's what it uses to attack.
+        Cleaving a building in two is
+        pretty crazy destructive power.
+
+#0041  Fuyutsuki 冬月  [voice 27215]
+        So those tentacles are its weapon.
+
+#0042  Staff (female) ダミーさん  [voice 27236]
+        So those tentacles
+        are its weapons, then.
+
+#0044  --- one of the next 2 lines plays  [cmd 5]
+
+#0045  Hyuga 日向  [voice 27221]
+        An order to launch the Eva
+        has been issued by the Committee!
+
+#0046  Staff (male) ダミーくん  [voice 27232]
+        An order to launch the Eva
+        has been issued by the Committee!
+
+#0047  --- one of the next 3 lines plays  [cmd 5]
+
+#0048  Misato ミサト  [voice 27211]
+        Always breathing down my neck...
+        We were going to deploy anyways.
+
+#0049  Fuyutsuki 冬月  [voice 27216]
+        I know. Hurry the
+        launch preparations.
+
+#0050  Staff (female) ダミーさん  [voice 27237]
+        Roger. Commencing Evangelion
+        launch preparations.
+
+#0051  --- one of the next 2 lines plays  [cmd 5]
+
+#0052  Hyuga 日向  [voice 27222]
+        Very well. Please take
+        command of this operation.
+
+#0053  Staff (male) ダミーくん  [voice 27233]
+        Very well. Please take
+        command of this operation.
+
+#0054  --- one of the next 3 lines plays  [cmd 5]
+
+#0055  Misato ミサト  [voice 27212]
+        OK.
+
+#0056  Fuyutsuki 冬月  [voice 27217]
+        Understood.
+
+#0057  Staff (female) ダミーさん  [voice 27238]
+        Very well.
+
+======================================================================
+A002  Ramiel Appears
+======================================================================
+
+#0009  --- IF [cmd 22: Aoba] go to #0010, else go to #0011
+
+#0011  --- one of the next 2 lines plays  [cmd 5]
+
+#0012  Aoba 青葉  [voice 27272]
+        Priority dispatch
+        from the UN Fleet!
+        ▽
+        An Angel appeared while hauling
+        Eva components over the Pacific!
+        They're taking heavy fire!
+
+#0013  Staff (male) ダミーくん  [voice 27275]
+        Priority dispatch
+        from the UN Fleet!
+        ▽
+        An Angel appeared while hauling
+        Eva components over the Pacific!
+        They're taking heavy fire!
+
+#0015  --- one of the next 3 lines plays  [cmd 5]
+
+#0016  Misato ミサト  [voice 27239]
+        Say that again?!
+
+#0017  Fuyutsuki 冬月  [voice 27254]
+        What?!
+
+#0018  Staff (female) ダミーさん  [voice 27290]
+        ！？
+
+#0019  --- one of the next 2 lines plays  [cmd 5]
+
+#0020  Hyuga 日向  [voice 27267]
+        The Angel destroyed the Eva parts
+        and has disappeared right after!
+
+#0021  Staff (male) ダミーくん  [voice 27277]
+        The Angel destroyed the Eva parts
+        and has disappeared right after!
+
+#0022  --- one of the next 3 lines plays  [cmd 5]
+
+#0023  Misato ミサト  [voice 27240]
+        ...Is the Evangelion what's
+        attracting the Angels, I wonder?
+
+#0024  Fuyutsuki 冬月  [voice 27255]
+        ...Damn Angels... So it's
+        the Evangelion they're after.
+
+#0025  Staff (female) ダミーさん  [voice 27291]
+        ...Is it possible the Evangelion
+        is attracting the Angels?
+
+#0026  --- one of the next 2 lines plays  [cmd 5]
+
+#0027  Ritsuko リツコ  [voice 27263]
+        Either way, it'll be here
+        soon enough. The next
+        target is right here...
+
+#0028  Staff (male) ダミーくん  [voice 27278]
+        It will likely head here next.
+
+#0039  --- one of the next 2 lines plays  [cmd 5]
+
+#0040  Hyuga 日向  [voice 27268]
+        Combat analysis from the UN
+        Fleet. The target automatically
+        eliminates threats in range with
+        ▽
+        a particle cannon. The A.T. Field
+        is so strong the phase transition
+        is visible to the naked eye!
+
+#0041  Staff (male) ダミーくん  [voice 27279]
+        These are the combat logs from
+        the UN. The target automatically
+        eliminates threats in range with
+        ▽
+        a particle cannon. The A.T. Field
+        is so strong the phase transition
+        is visible to the naked eye!
+
+#0044  --- one of the next 3 lines plays  [cmd 5]
+
+#0045  Misato ミサト  [voice 27241]
+        A powerful beam and heavy AT
+        Field. A floating fortress with
+        perfect offense and defense.
+
+#0046  Fuyutsuki 冬月  [voice 27256]
+        A powerful particle cannon and
+        a massive A.T. Field. A truly
+        flawless airborne fortress.
+
+#0047  Staff (female) ダミーさん  [voice 27292]
+        A powerful particle cannon
+        and an A.T. Field. It really is
+        a perfect airborne fortress.
+
+#0048  --- one of the next 2 lines plays  [cmd 5]
+
+#0049  Hyuga 日向  [voice 27271]
+        Close-quarters combat
+        with the Eva is way too
+        risky! What do we do now?
+
+#0050  Staff (male) ダミーくん  [voice 27282]
+        Close-range combat with
+        the Eva is much too risky.
+        How should we proceed?
+
+#0052  --- one of the next 4 lines plays  [cmd 5]
+
+#0053  Misato ミサト  [voice 27242]
+        What's the play?
+        Well, let's see...
+
+#0054  Misato ミサト  [voice 27243]
+        Heh-heh... I have a little
+        something I want to try.
+
+#0055  Fuyutsuki 冬月  [voice 27257]
+        It's not that we have no
+        options... but still...
+
+#0056  Staff (female) ダミーさん  [voice 27293]
+        ...If we use that, maybe...
+
+#0061  --- IF [cmd 22: Misato] go to #0062, else go to #0065
+
+#0062  --- IF [cmd 22: Fuyutsuki] go to #0063, else go to #0065
+
+#0063  Fuyutsuki 冬月  [voice 27258]
+        A direct snipe from ultra-long
+        range, outside the target's range?
+
+#0064  Misato ミサト  [voice 27244]
+        Yes. The only way to attack
+        without being hit by the particle
+        cannon is to snipe from outside
+        ▽
+        its range without neutralizing its
+        A.T. Field. MAGI's answer puts the
+        odds at 8.7％-the highest figure.
+
+#0065  --- IF [cmd 22: Misato] go to #0069, else go to #0066
+
+#0066  --- IF [cmd 22: Fuyutsuki] go to #0067, else go to #0069
+
+#0067  Fuyutsuki 冬月  [voice 27259]
+        ........................
+
+#0068  Fuyutsuki 冬月  [voice 27260]
+        To attack without being
+        hit by the particle cannon,
+        we have no choice but
+        ▽
+        to snipe from outside
+        range without neutralizing
+        the A.T. Field.
+
+#0069  --- IF [cmd 22: Misato] go to #0070, else go to #0073
+
+#0070  --- IF [cmd 22: Fuyutsuki] go to #0073, else go to #0071
+
+#0071  Staff (male) ダミーくん  [voice 27283]
+        A direct snipe from ultra-long
+        range, outside the target's range?
+
+#0072  Misato ミサト  [voice 27247]
+        Right. The only way to
+        attack without being hit
+        by the particle cannon
+        ▽
+        is to snipe from outside
+        its range without
+        neutralizing its A.T. Field.
+
+#0073  --- IF [cmd 22: Misato] go to #0077, else go to #0074
+
+#0074  --- IF [cmd 22: Fuyutsuki] go to #0077, else go to #0075
+
+#0075  Staff (male) ダミーくん  [voice 27284]
+        A direct snipe from ultra-long
+        range, outside the target's range?
+
+#0076  Staff (female) ダミーさん  [voice 27294]
+        Snipe from outside range without
+        neutralizing the A.T. Field...
+        Indeed, that's the only way.
+
+#0077  --- IF [cmd 22: Gendo] go to #0078, else go to #0081
+
+#0078  --- IF [cmd 22: Misato] go to #0079, else go to #0081
+
+#0080  Gendo ゲンドウ  [voice 27251]
+        No reason to object.
+        Proceed, Captain Katsuragi.
+
+#0081  --- IF [cmd 22: Gendo] go to #0082, else go to #0086
+
+#0082  --- IF [cmd 22: Misato] go to #0086, else go to #0083
+
+#0083  --- IF [cmd 22: Fuyutsuki] go to #0084, else go to #0086
+
+#0085  Gendo ゲンドウ  [voice 27252]
+        No reason to object. I'll
+        leave the rest to you.
+
+#0086  --- IF [cmd 22: Gendo] go to #0087, else go to #0091
+
+#0087  --- IF [cmd 22: Misato] go to #0091, else go to #0088
+
+#0088  --- IF [cmd 22: Fuyutsuki] go to #0091, else go to #0089
+
+#0090  Gendo ゲンドウ  [voice 27253]
+        Understood. Then let's
+        begin the operation at once.
+
+#0091  --- IF [cmd 22: Gendo] go to #0105, else go to #0092
+
+#0092  --- IF [cmd 22: Misato] go to #0093, else go to #0095
+
+#0093  --- IF [cmd 22: Fuyutsuki] go to #0095, else go to #0094
+
+#0095  --- IF [cmd 22: Misato] go to #0098, else go to #0096
+
+#0096  --- IF [cmd 22: Fuyutsuki] go to #0097, else go to #0098
+
+#0098  --- IF [cmd 22: Misato] go to #0099, else go to #0102
+
+#0099  --- IF [cmd 22: Fuyutsuki] go to #0100, else go to #0102
+
+#0100  Staff (male) ダミーくん  [voice 27285]
+        Understood. Then let's start
+        preparations immediately.
+
+#0102  --- IF [cmd 22: Misato] go to #0105, else go to #0103
+
+#0103  --- IF [cmd 22: Fuyutsuki] go to #0105, else go to #0104
+
+#0104  Staff (male) ダミーくん  [voice 27286]
+        Then let's start
+        preparations immediately.
+
+#0115  --- [cmd 135: 1]
+
+#0116  --- one of the next 2 lines plays  [cmd 5]
+
+#0117  Aoba 青葉  [voice 27274]
+        Angel $d has appeared
+        near area $f of Tokyo-3!
+
+#0118  Staff (male) ダミーくん  [voice 27287]
+        Angel $d has appeared
+        near area $f of Tokyo-3!
+
+#0119  --- [cmd 135: 1]
+
+#0124  --- one of the next 3 lines plays  [cmd 5]
+
+#0125  Misato ミサト  [voice 27249]
+        It's here. How's the
+        positron sniper rifle?
+
+#0126  Fuyutsuki 冬月  [voice 27261]
+        It's here. How's the
+        positron sniper rifle?
+
+#0127  Staff (male) ダミーくん  [voice 27288]
+        We're ready here. How's
+        the positron sniper rifle?
+
+#0129  --- IF [cmd 22: Ritsuko] go to #0130, else go to #0137
+
+#0130  --- IF [cmd 22: Misato] go to #0135, else go to #0131
+
+#0131  --- IF [cmd 22: Fuyutsuki] go to #0132, else go to #0133
+
+#0132  Ritsuko リツコ  [voice 27265]
+        We made it in time. The shield
+        for emergencies is also ready.
+
+#0133  --- IF [cmd 22: Fuyutsuki] go to #0135, else go to #0134
+
+#0135  --- IF [cmd 22: Misato] go to #0136, else go to #0137
+
+#0136  Ritsuko リツコ  [voice 27264]
+        We made it in time. The
+        emergency shield is ready too.
+
+#0137  --- IF [cmd 22: Ritsuko] go to #0141, else go to #0138
+
+#0138  --- one of the next 2 lines plays  [cmd 5]
+
+#0139  Maya マヤ  [voice 27266]
+        Yes, we made it in time. The
+        emergency shield is ready too.
+
+#0140  Staff (female) ダミーさん  [voice 27295]
+        We made it in time. The
+        emergency shield is ready too.
+
+#0141  --- one of the next 3 lines plays  [cmd 5]
+
+#0142  Misato ミサト  [voice 27250]
+        Good work. Then...
+        operation start!
+
+#0143  Fuyutsuki 冬月  [voice 27262]
+        Alright, operation start!
+
+#0144  Staff (male) ダミーくん  [voice 27289]
+        Then, operation start!
+
+======================================================================
+A003  Israfel Appears 2nd time
+======================================================================
+
+#0005  --- [cmd 135: 1]
+
+#0006  --- one of the next 2 lines plays  [cmd 5]
+
+#0007  Aoba 青葉  [voice 27340]
+        Angel $d has
+        appeared near area $f.
+
+#0008  Staff (male) ダミーくん  [voice 27343]
+        Angel $d has
+        appeared near area $f.
+
+#0009  --- [cmd 135: 1]
+
+#0016  --- IF [cmd 75] go to #0017, else go to #0109
+
+#0017  --- one of the next 3 lines plays  [cmd 5]
+
+#0018  Misato ミサト  [voice 27300]
+        It's here. No mistakes this time!
+
+#0019  Fuyutsuki 冬月  [voice 27321]
+        It's here.
+
+#0020  Staff (female) ダミーさん  [voice 27344]
+        It's here.
+
+#0027  --- one of the next 3 lines plays  [cmd 5]
+
+#0028  Misato ミサト  [voice 27301]
+        As I said before, this
+        mission is to destroy the
+        target with a simultaneous
+        ▽
+        attack by two pilots with
+        high AT. And... the pilots
+        for this mission are...
+
+#0029  Fuyutsuki 冬月  [voice 27322]
+        As I said before, this
+        mission is to destroy the
+        target with a simultaneous
+        ▽
+        attack by two pilots with high AT.
+        The pilots for this mission are...
+
+#0030  Staff (female) ダミーさん  [voice 27345]
+        As I said before, this
+        mission is to destroy the
+        target with a simultaneous
+        ▽
+        attack by two pilots with high AT.
+        The pilots for this mission are...
+
+#0031  --- IF [cmd 56: 1, 1] go to #0032, else go to #0036
+
+#0032  --- one of the next 3 lines plays  [cmd 5]
+
+#0033  Misato ミサト  [voice 27303]
+        Shinji-kun and...
+
+#0034  Fuyutsuki 冬月  [voice 27324]
+        Shinji Ikari and...
+
+#0035  Staff (female) ダミーさん  [voice 27347]
+        Shinji-kun and...
+
+#0036  --- IF [cmd 56: 1, 2] go to #0037, else go to #0041
+
+#0037  --- one of the next 3 lines plays  [cmd 5]
+
+#0038  Misato ミサト  [voice 27304]
+        Asuka and...
+
+#0039  Fuyutsuki 冬月  [voice 27325]
+        Asuka Langley Soryu and...
+
+#0040  Staff (female) ダミーさん  [voice 27348]
+        Asuka-san and...
+
+#0041  --- IF [cmd 56: 1, 3] go to #0042, else go to #0046
+
+#0042  --- one of the next 3 lines plays  [cmd 5]
+
+#0043  Misato ミサト  [voice 27305]
+        Rei and...
+
+#0044  Fuyutsuki 冬月  [voice 27326]
+        Rei Ayanami and...
+
+#0045  Staff (female) ダミーさん  [voice 27349]
+        Rei-san and...
+
+#0046  --- IF [cmd 56: 1, 13] go to #0047, else go to #0051
+
+#0047  --- one of the next 3 lines plays  [cmd 5]
+
+#0048  Misato ミサト  [voice 27306]
+        Toji-kun and...
+
+#0049  Fuyutsuki 冬月  [voice 27327]
+        Toji Suzuhara and...
+
+#0050  Staff (female) ダミーさん  [voice 27350]
+        Toji-kun and...
+
+#0051  --- IF [cmd 56: 1, 15] go to #0052, else go to #0056
+
+#0052  --- one of the next 3 lines plays  [cmd 5]
+
+#0053  Misato ミサト  [voice 27307]
+        Kaworu-kun and...
+
+#0054  Fuyutsuki 冬月  [voice 27328]
+        Kaworu Nagisa and...
+
+#0055  Staff (female) ダミーさん  [voice 27351]
+        Kaworu-kun and...
+
+#0056  --- IF [cmd 56: 2, 1] go to #0057, else go to #0061
+
+#0057  --- one of the next 3 lines plays  [cmd 5]
+
+#0058  Misato ミサト  [voice 27308]
+        ...Shinji-kun.
+
+#0059  Fuyutsuki 冬月  [voice 27329]
+        ...Shinji Ikari.
+
+#0060  Staff (female) ダミーさん  [voice 27352]
+        ...Shinji-kun.
+
+#0061  --- IF [cmd 56: 2, 2] go to #0062, else go to #0066
+
+#0062  --- one of the next 3 lines plays  [cmd 5]
+
+#0063  Misato ミサト  [voice 27309]
+        ...Asuka.
+
+#0064  Fuyutsuki 冬月  [voice 27330]
+        ...Asuka Langley Soryu.
+
+#0065  Staff (female) ダミーさん  [voice 27353]
+        ...Asuka-san.
+
+#0066  --- IF [cmd 56: 2, 3] go to #0067, else go to #0071
+
+#0067  --- one of the next 3 lines plays  [cmd 5]
+
+#0068  Misato ミサト  [voice 27310]
+        ...Rei.
+
+#0069  Fuyutsuki 冬月  [voice 27331]
+        ...Rei Ayanami.
+
+#0070  Staff (female) ダミーさん  [voice 27354]
+        ...Rei-san.
+
+#0071  --- IF [cmd 56: 2, 13] go to #0072, else go to #0076
+
+#0072  --- one of the next 3 lines plays  [cmd 5]
+
+#0073  Misato ミサト  [voice 27311]
+        ...Toji-kun.
+
+#0074  Fuyutsuki 冬月  [voice 27332]
+        ...Toji Suzuhara.
+
+#0075  Staff (female) ダミーさん  [voice 27355]
+        ...Toji-kun.
+
+#0076  --- IF [cmd 56: 2, 15] go to #0077, else go to #0081
+
+#0077  --- one of the next 3 lines plays  [cmd 5]
+
+#0078  Misato ミサト  [voice 27312]
+        ...Kaworu-kun.
+
+#0079  Fuyutsuki 冬月  [voice 27333]
+        ...Kaworu Nagisa.
+
+#0080  Staff (female) ダミーさん  [voice 27356]
+        ...Kaworu-kun.
+
+#0081  --- one of the next 3 lines plays  [cmd 5]
+
+#0082  Misato ミサト  [voice 27313]
+        I'm assigning you
+        two to this task.
+
+#0083  Fuyutsuki 冬月  [voice 27334]
+        I expect you two
+        to carry this out.
+
+#0084  Staff (female) ダミーさん  [voice 27357]
+        I'm leaving it to you two.
+
+#0085  --- IF [cmd 56: 0, 1] go to #0086, else go to #0087
+
+#0086  Shinji シンジ  [voice 27296]
+        W-what?!
+
+#0087  --- IF [cmd 56: 0, 2] go to #0088, else go to #0089
+
+#0088  Asuka アスカ  [voice 27298]
+        Hmph, only natural!
+
+#0089  --- IF [cmd 56: 0, 3] go to #0090, else go to #0091
+
+#0090  Rei レイ  [voice 27299]
+        Understood.
+
+#0091  --- IF [cmd 56: 0, 13] go to #0092, else go to #0093
+
+#0092  Toji トウジ  [voice 27341]
+        Ah jeez, picked me...
+
+#0093  --- IF [cmd 56: 0, 15] go to #0094, else go to #0095
+
+#0094  Kaworu カヲル  [voice 27342]
+        Heh...
+
+#0095  --- IF [cmd 56: 0, 1] go to #0096, else go to #0103
+
+#0096  --- IF [cmd 26] go to #0097, else go to #0103
+
+#0097  Shinji シンジ  [voice 27297]
+        Ah, but Unit-01 is frozen,
+        so it can't deploy, right...?
+
+#0098  --- one of the next 3 lines plays  [cmd 5]
+
+#0099  Misato ミサト  [voice 27314]
+        No worries!! The freeze-lift
+        order just came in. So
+        do your best, Shinji-kun.
+
+#0100  Fuyutsuki 冬月  [voice 27335]
+        No issue. The freeze-lift order
+        just came in. Give it your all.
+
+#0101  Staff (female) ダミーさん  [voice 27358]
+        That won't be a problem. The
+        freeze-lift order just came in.
+        ▽
+        Unit-01 is currently
+        preparing to launch.
+
+#0103  --- one of the next 3 lines plays  [cmd 5]
+
+#0104  Misato ミサト  [voice 27316]
+        Everything depends on your
+        unison. I'm counting on you!
+
+#0105  Fuyutsuki 冬月  [voice 27337]
+        Everything depends on your
+        cooperation. I'm counting on you.
+
+#0106  Staff (female) ダミーさん  [voice 27360]
+        Success depends on your
+        coordination. Please do your best!
+
+#0109  --- IF [cmd 76] go to #0110, else go to #0117
+
+#0110  --- one of the next 3 lines plays  [cmd 5]
+
+#0111  Misato ミサト  [voice 27317]
+        Not enough pilots. At this rate,
+        the simultaneous attack is
+        impossible. Is this the end...?
+
+#0112  Fuyutsuki 冬月  [voice 27338]
+        Damn... not enough pilots. At this
+        rate, the simultaneous attack is
+        impossible. Is this the end...?
+
+#0113  Staff (female) ダミーさん  [voice 27361]
+        Not enough pilots!
+        We cannot execute the
+        simultaneous attack mission!!
+
+#0115  --- [cmd 135: 502]
+
+#0117  --- IF [cmd 77] go to #0118, else go to #0125
+
+#0118  --- one of the next 3 lines plays  [cmd 5]
+
+#0119  Misato ミサト  [voice 27319]
+        With the pilots' AT like
+        this, a simultaneous
+        attack is impossible...
+        ▽
+        Can't we do something?!
+        How did this happen...
+
+#0120  Fuyutsuki 冬月  [voice 27339]
+        With the pilots' AT like
+        this, a simultaneous
+        attack is impossible...
+        ▽
+        Any other options...?
+
+#0121  Staff (female) ダミーさん  [voice 27362]
+        Damn... with the pilots'
+        AT like this, a simultaneous
+        attack is impossible!
+        ▽
+        Are we just supposed to
+        sit here and watch...?
+
+#0123  --- [cmd 135: 502]
+
+======================================================================
+A004  Matarael Appears
+======================================================================
+
+#0006  --- [cmd 135: 1]
+
+#0007  --- one of the next 2 lines plays  [cmd 5]
+
+#0008  Aoba 青葉  [voice 27378]
+        Angel $d has
+        appeared near area $f.
+
+#0009  Staff (male) ダミーくん  [voice 27380]
+        Angel $d has
+        appeared near area $f.
+
+#0010  --- [cmd 135: 1]
+
+#0019  --- one of the next 2 lines plays  [cmd 5]
+
+#0020  Hyuga 日向  [voice 27377]
+        It's massive.
+
+#0021  Staff (male) ダミーくん  [voice 27381]
+        This is huge.
+
+#0022  --- one of the next 3 lines plays  [cmd 5]
+
+#0023  Misato ミサト  [voice 27364]
+        A psychedelic spider.
+        It makes me sick.
+
+#0024  Fuyutsuki 冬月  [voice 27369]
+        The body isn't that big. That's
+        likely the weak spot too.
+
+#0025  Staff (female) ダミーさん  [voice 27386]
+        The target is speeding
+        up and heading this way.
+
+#0028  --- one of the next 2 lines plays  [cmd 5]
+
+#0029  Maya マヤ  [voice 27374]
+        Some liquid is dripping
+        from those eye-spots.
+
+#0030  Staff (male) ダミーくん  [voice 27382]
+        Some liquid is dripping
+        from those eye-spots.
+
+#0032  --- one of the next 3 lines plays  [cmd 5]
+
+#0033  Ritsuko リツコ  [voice 27372]
+        The spots where the
+        liquid fell are corroding.
+        ▽
+        It seems the Angel's
+        weapon is that potent acid.
+
+#0034  Maya マヤ  [voice 27375]
+        The spots where the
+        liquid fell are corroding.
+        ▽
+        It seems the Angel's
+        weapon is that potent acid.
+
+#0035  Staff (male) ダミーくん  [voice 27383]
+        The spots where the
+        liquid fell are corroding.
+        ▽
+        It seems the Angel's
+        weapon is that potent acid.
+
+#0036  --- one of the next 4 lines plays  [cmd 5]
+
+#0037  Misato ミサト  [voice 27365]
+        Dripping juices everywhere.
+        What a crude attack.
+
+#0038  Misato ミサト  [voice 27366]
+        But at this rate, we
+        can't approach carelessly.
+
+#0039  Fuyutsuki 冬月  [voice 27370]
+        Ah, likely meant to
+        be fired at enemies.
+
+#0040  Staff (female) ダミーさん  [voice 27387]
+        At this rate, we can't
+        approach carelessly.
+
+#0041  --- one of the next 2 lines plays  [cmd 5]
+
+#0042  Aoba 青葉  [voice 27379]
+        It's aiming for the point above...
+        Does it intend to use that
+        acid to breach the Geofront?!
+
+#0043  Staff (male) ダミーくん  [voice 27385]
+        It's aiming for the point above...
+        Does it intend to use that
+        acid to breach the Geofront?!
+
+#0044  --- one of the next 3 lines plays  [cmd 5]
+
+#0045  Misato ミサト  [voice 27367]
+        A dull method. But I won't let
+        it. Eva, prepare to launch!
+
+#0046  Fuyutsuki 冬月  [voice 27371]
+        Hurry, slow it down.
+        Eva, prepare to launch!
+
+#0047  Staff (female) ダミーさん  [voice 27388]
+        It seems so. Then we'll move
+        to Eva launch preparations.
+
+======================================================================
+A005  Zeruel Appears
+======================================================================
+
+#0006  --- [cmd 135: 1]
+
+#0007  --- one of the next 2 lines plays  [cmd 5]
+
+#0008  Aoba 青葉  [voice 27400]
+        Angel $d has
+        appeared near area $f.
+
+#0009  Staff (male) ダミーくん  [voice 27403]
+        Angel $d has
+        appeared near area $f.
+
+#0010  --- one of the next 2 lines plays  [cmd 5]
+
+#0011  Aoba 青葉  [voice 27401]
+        The target is engaging
+        the defensive line.
+
+#0012  Staff (male) ダミーくん  [voice 27404]
+        The target is engaging
+        the defensive line.
+
+#0013  --- [cmd 135: 1]
+
+#0020  --- one of the next 2 lines plays  [cmd 5]
+
+#0021  Hyuga 日向  [voice 27397]
+        Ah...!!
+
+#0022  Staff (female) ダミーさん  [voice 27407]
+        Ah...!!
+
+#0027  --- one of the next 3 lines plays  [cmd 5]
+
+#0028  Misato ミサト  [voice 27389]
+        What power... To wipe out those
+        interceptors in an instant...
+
+#0029  Fuyutsuki 冬月  [voice 27393]
+        What power... To wipe out those
+        interceptors in an instant.
+
+#0030  Staff (female) ダミーさん  [voice 27408]
+        Incredible power. It wiped
+        out our interceptor systems.
+
+#0035  --- one of the next 2 lines plays  [cmd 5]
+
+#0036  Hyuga 日向  [voice 27398]
+        Bad. That power could easily
+        breach the Geofront's armor...
+
+#0037  Staff (female) ダミーさん  [voice 27409]
+        That power could easily
+        breach the Geofront's armor.
+
+#0038  --- one of the next 3 lines plays  [cmd 5]
+
+#0039  Misato ミサト  [voice 27390]
+        Tough enemy. No time for a will.
+
+#0040  Fuyutsuki 冬月  [voice 27394]
+        One mistake, and
+        casualties will be massive.
+
+#0041  Staff (female) ダミーさん  [voice 27410]
+        This is... a command
+        error could be fatal.
+
+#0042  --- one of the next 2 lines plays  [cmd 5]
+
+#0043  Aoba 青葉  [voice 27402]
+        I'll ask the UN forces
+        to slow it down.
+
+#0044  Staff (male) ダミーくん  [voice 27405]
+        I'll ask the UN forces
+        to slow it down.
+
+#0045  --- one of the next 2 lines plays  [cmd 5]
+
+#0046  Maya マヤ  [voice 27396]
+        Eva startup ready.
+
+#0047  Staff (female) ダミーさん  [voice 27411]
+        Eva startup ready.
+
+#0048  --- one of the next 2 lines plays  [cmd 5]
+
+#0049  Hyuga 日向  [voice 27399]
+        Pilot is ready.
+        Please issue orders.
+
+#0050  Staff (male) ダミーくん  [voice 27406]
+        Pilot is ready.
+        Please issue orders.
+
+#0051  --- one of the next 3 lines plays  [cmd 5]
+
+#0052  Misato ミサト  [voice 27391]
+        Every second counts. Will
+        it reach Area Zero first, or
+        will the Eva defeat it first?
+
+#0053  Fuyutsuki 冬月  [voice 27395]
+        Time is short. I'll
+        issue orders now.
+
+#0054  Staff (female) ダミーさん  [voice 27412]
+        Understood. We'll launch as
+        soon as the pilot is briefed.
+
+======================================================================
+A006  Armisael Appears
+======================================================================
+
+#0006  --- [cmd 135: 1]
+
+#0007  --- one of the next 2 lines plays  [cmd 5]
+
+#0008  Aoba 青葉  [voice 27429]
+        Angel $d has
+        appeared near area $f.
+
+#0009  Staff (male) ダミーくん  [voice 27430]
+        Angel $d has
+        appeared near area $f.
+
+#0010  --- [cmd 135: 1]
+
+#0017  --- one of the next 2 lines plays  [cmd 5]
+
+#0018  Hyuga 日向  [voice 27425]
+        The target's A.T. Field
+        is still active.
+        ▽
+        Its pattern is periodically
+        shifting from blue to orange.
+
+#0019  Staff (male) ダミーくん  [voice 27431]
+        The target's A.T. Field
+        is still active.
+        ▽
+        Its pattern is periodically
+        shifting from blue to orange.
+
+#0020  --- one of the next 3 lines plays  [cmd 5]
+
+#0021  Misato ミサト  [voice 27413]
+        What does this mean?
+
+#0022  Fuyutsuki 冬月  [voice 27417]
+        What does this mean?
+
+#0023  Staff (female) ダミーさん  [voice 27436]
+        Blue to orange...
+        what could that mean?
+
+#0025  --- one of the next 2 lines plays  [cmd 5]
+
+#0026  Maya マヤ  [voice 27423]
+        MAGI returns no data. Its
+        form is clearly not fixed.
+
+#0027  Staff (male) ダミーくん  [voice 27433]
+        MAGI returns no data. Its
+        form is clearly not fixed.
+
+#0028  --- one of the next 5 lines plays  [cmd 5]
+
+#0029  Misato ミサト  [voice 27414]
+        Are we forced to
+        stay in a stalemate?
+
+#0030  Ritsuko リツコ  [voice 27421]
+        Seems we are forced to
+        stay in a stalemate.
+
+#0031  Fuyutsuki 冬月  [voice 27418]
+        Are we forced to
+        stay in a stalemate?
+
+#0032  Hyuga 日向  [voice 27427]
+        Must we simply allow
+        this stalemate?
+
+#0033  Staff (female) ダミーさん  [voice 27437]
+        It seems we have no choice but
+        to continue this stalemate.
+
+#0034  --- one of the next 4 lines plays  [cmd 5]
+
+#0035  Misato ミサト  [voice 27415]
+        Taking it head-on is risky.
+        Avoid close-range combat.
+
+#0036  Ritsuko リツコ  [voice 27422]
+        Can't predict its move.
+        Close-range combat is risky.
+
+#0037  Fuyutsuki 冬月  [voice 27419]
+        Approaching carelessly is risky.
+        Keep distance and attack.
+
+#0038  Staff (female) ダミーさん  [voice 27438]
+        Avoid close-range. Keep moving
+        to stay out of its attack range.
+
+#0039  --- one of the next 2 lines plays  [cmd 5]
+
+#0040  Hyuga 日向  [voice 27428]
+        Pilot is ready.
+
+#0041  Staff (male) ダミーくん  [voice 27435]
+        Pilot is ready.
+
+#0042  --- one of the next 3 lines plays  [cmd 5]
+
+#0043  Misato ミサト  [voice 27416]
+        Yes, I'm heading over.
+
+#0044  Fuyutsuki 冬月  [voice 27420]
+        Understood. I will brief
+        you on the operation.
+
+#0045  Staff (female) ダミーさん  [voice 27439]
+        I will brief them and
+        prepare for launch.
+
+======================================================================
+A007  Tabris Appears
+======================================================================
+
+#0001  Kaworu カヲル  [voice 27459]
+        Come, let's go. Come
+        forth, Adam's offspring,
+        and servant of Lilith...
+
+#0009  --- IF [cmd 22: Hyuga] go to #0010, else go to #0011
+
+#0011  --- one of the next 2 lines plays  [cmd 5]
+
+#0012  Hyuga 日向  [voice 27456]
+        Eva Unit-02, activated!
+
+#0013  Staff (male) ダミーくん  [voice 27460]
+        Eva Unit-02, activated!
+
+#0014  --- IF [cmd 22: Misato] go to #0015, else go to #0017
+
+#0015  --- IF [cmd 22: Asuka] go to #0016, else go to #0017
+
+#0016  Misato ミサト  [voice 27440]
+        No way!! Could it be... Asuka?
+
+#0017  --- one of the next 2 lines plays  [cmd 5]
+
+#0018  Fuyutsuki 冬月  [voice 27448]
+        What...?!
+
+#0019  Staff (female) ダミーさん  [voice 27465]
+        Huh? Unit-02?!
+
+#0020  --- IF [cmd 22: Maya] go to #0021, else go to #0022
+
+#0022  --- IF [cmd 22: Maya] go to #0024, else go to #0023
+
+#0024  --- one of the next 2 lines plays  [cmd 5]
+
+#0025  Maya マヤ  [voice 27455]
+        There's no entry plug inserted in
+        Unit-02! It's moving on its own!
+
+#0026  Staff (male) ダミーくん  [voice 27461]
+        There's no entry plug inserted in
+        Unit-02! It's moving on its own!
+
+#0028  --- one of the next 3 lines plays  [cmd 5]
+
+#0029  Misato ミサト  [voice 27441]
+        No one's inside?
+        What does this mean?!
+
+#0030  Fuyutsuki 冬月  [voice 27449]
+        Unmanned...?
+
+#0031  Staff (female) ダミーさん  [voice 27466]
+        That can't be...
+
+#0032  --- one of the next 2 lines plays  [cmd 5]
+
+#0033  Hyuga 日向  [voice 27457]
+        A.T. Field generation
+        confirmed in Central Dogma!
+
+#0034  Staff (male) ダミーくん  [voice 27462]
+        A.T. Field generation
+        confirmed in Central Dogma!
+
+#0035  --- one of the next 2 lines plays  [cmd 5]
+
+#0036  Misato ミサト  [voice 27442]
+        Unit-02?
+
+#0037  Fuyutsuki 冬月  [voice 27450]
+        Unit-02?
+
+#0039  --- one of the next 2 lines plays  [cmd 5]
+
+#0040  Hyuga 日向  [voice 27458]
+        Pattern Blue. No doubt
+        about it. It's an Angel.
+
+#0041  Staff (male) ダミーくん  [voice 27463]
+        Pattern Blue. No doubt
+        about it. It's an Angel.
+
+#0042  --- one of the next 2 lines plays  [cmd 5]
+
+#0043  Misato ミサト  [voice 27443]
+        What did you say?
+
+#0044  Fuyutsuki 冬月  [voice 27451]
+        What?!
+
+#0054  --- one of the next 3 lines plays  [cmd 5]
+
+#0055  Misato ミサト  [voice 27444]
+        An Angel? That boy?
+
+#0056  Fuyutsuki 冬月  [voice 27452]
+        A gift from SEELE... I see,
+        so this is what it meant.
+
+#0057  Staff (male) ダミーくん  [voice 27464]
+        That's the Fifth Child...
+
+#0060  --- one of the next 4 lines plays  [cmd 5]
+
+#0061  Gendo ゲンドウ  [voice 27446]
+        Use any means necessary
+        to prevent the target from
+        reaching Terminal Dogma!
+
+#0062  Fuyutsuki 冬月  [voice 27453]
+        Use any means necessary
+        to prevent the target from
+        reaching Terminal Dogma!
+
+#0063  Misato ミサト  [voice 27445]
+        We must stop it from reaching
+        Terminal Dogma at all costs.
+
+#0064  Staff (female) ダミーさん  [voice 27467]
+        Hurry, we have to stop it
+        from reaching Terminal Dogma!
+
+#0065  --- one of the next 1 lines plays  [cmd 4]
+
+#0066  Fuyutsuki 冬月  [voice 27454]
+        I never expected SEELE
+        to send one directly.
+
+#0067  --- IF [cmd 22: Gendo] go to #0068, else go to #0071
+
+#0069  Gendo ゲンドウ  [voice 27447]
+        As expected, the old men
+        intend to move up the
+        schedule. With our own hands.
+
+======================================================================
+A009  Sandalphon Appears
+======================================================================
+
+#0019  --- one of the next 3 lines plays  [cmd 5]
+
+#0020  Maya マヤ  [voice 27481]
+        Eva Unit-02, depth limit
+        exceeded. Plus 100... 200.
+
+#0021  Maya マヤ  [voice 27482]
+        Cracks forming in the
+        secondary circulation pipe
+        and various parts of Unit-02.
+
+#0022  Staff (female) ダミーさん  [voice 27487]
+        Eva Unit-02, depth limit
+        exceeded. Plus 100...
+        ▽
+        200. Cracks forming in
+        the secondary circulation
+        pipe and various parts.
+
+#0024  --- one of the next 2 lines plays  [cmd 5]
+
+#0025  Hyuga 日向  [voice 27483]
+        We can't go further!
+        The airframe won't hold!
+
+#0026  Staff (male) ダミーくん  [voice 27484]
+        We can't go further!
+        The airframe won't hold!
+
+#0028  Asuka アスカ  [voice 27468]
+        Found it. I found you, Angel...
+
+#0029  --- one of the next 3 lines plays  [cmd 5]
+
+#0030  Misato ミサト  [voice 27473]
+        Prepare for capture!
+
+#0031  Ritsuko リツコ  [voice 27476]
+        Prepare for capture!
+
+#0032  Staff (male) ダミーくん  [voice 27485]
+        Prepare for capture!
+
+#0033  --- one of the next 2 lines plays  [cmd 5]
+
+#0034  Ritsuko リツコ  [voice 27477]
+        Asuka, convection is sweeping you!
+        Only one chance to make contact!
+
+#0035  Staff (female) ダミーさん  [voice 27489]
+        Asuka, convection is sweeping you!
+        Only one chance to make contact!
+
+#0036  Asuka アスカ  [voice 27469]
+        I know. On axis now. Deploying
+        cage...!? Wh-what is this?!
+
+#0044  --- one of the next 2 lines plays  [cmd 5]
+
+#0045  Ritsuko リツコ  [voice 27478]
+        Bad! It's begun to hatch.
+        Way ahead of schedule!
+
+#0046  Staff (male) ダミーくん  [voice 27486]
+        Bad! The Angel has begun to
+        hatch! It's faster than expected!
+
+#0053  --- one of the next 3 lines plays  [cmd 5]
+
+#0054  Misato ミサト  [voice 27474]
+        Abort capture. Priority:
+        exterminate the Angel! Unit-02,
+        retreat and ready for combat!
+
+#0055  Ritsuko リツコ  [voice 27479]
+        Abort capture. Priority:
+        exterminate the Angel! Unit-02,
+        retreat and ready for combat!
+
+#0056  Staff (female) ダミーさん  [voice 27490]
+        Abort capture. Priority:
+        exterminate the Angel!
+        Ready for combat!
+
+#0057  Asuka アスカ  [voice 27472]
+        I've been waiting!
+
+======================================================================
+A010  Sahaquiel Appears
+======================================================================
+
+#0007  --- IF [cmd 22: Hyuga] go to #0008, else go to #0009
+
+#0009  --- one of the next 2 lines plays  [cmd 5]
+
+#0010  Hyuga 日向  [voice 27519]
+        Angel appeared suddenly
+        in Indian Ocean orbit!
+
+#0011  Staff (male) ダミーくん  [voice 27524]
+        Angel appeared suddenly
+        in Indian Ocean orbit!
+
+#0014  --- IF [cmd 22: Aoba] go to #0015, else go to #0016
+
+#0016  --- one of the next 2 lines plays  [cmd 5]
+
+#0017  Aoba 青葉  [voice 27522]
+        Target visual locked.
+
+#0018  Staff (male) ダミーくん  [voice 27525]
+        Target visual locked.
+
+#0024  --- one of the next 2 lines plays  [cmd 5]
+
+#0025  Hyuga 日向  [voice 27520]
+        Wow, this is amazing!
+
+#0026  Staff (female) ダミーさん  [voice 27533]
+        This is... amazing!
+
+#0027  --- one of the next 3 lines plays  [cmd 5]
+
+#0028  Misato ミサト  [voice 27492]
+        Defies common sense.
+
+#0029  Fuyutsuki 冬月  [voice 27499]
+        What a reckless thing.
+
+#0030  Staff (male) ダミーくん  [voice 27526]
+        Defies common sense.
+
+#0034  --- one of the next 3 lines plays  [cmd 5]
+
+#0035  Misato ミサト  [voice 27493]
+        What power. As expected
+        of an A.T. Field.
+
+#0036  Fuyutsuki 冬月  [voice 27500]
+        What power. An A.T. Field indeed.
+
+#0037  Staff (female) ダミーさん  [voice 27534]
+        Incredible power. As
+        expected of an A.T. Field.
+
+#0038  --- one of the next 2 lines plays  [cmd 5]
+
+#0039  Maya マヤ  [voice 27517]
+        Using kinetic energy too. The
+        Angel itself is like a bomb.
+
+#0040  Staff (female) ダミーさん  [voice 27535]
+        Using kinetic energy too. The
+        Angel itself is like a bomb.
+
+#0042  --- one of the next 2 lines plays  [cmd 5]
+
+#0043  Ritsuko リツコ  [voice 27506]
+        First shot missed bad, hit
+        Pacific. But it's locking on.
+
+#0044  Staff (female) ダミーさん  [voice 27537]
+        First shot hit the Pacific,
+        but... It's locking on better.
+
+#0045  --- one of the next 3 lines plays  [cmd 5]
+
+#0046  Misato ミサト  [voice 27494]
+        It's coming, likely.
+
+#0047  Fuyutsuki 冬月  [voice 27501]
+        ...It's coming.
+
+#0048  Staff (male) ダミーくん  [voice 27527]
+        Likely coming.
+
+#0049  --- IF [cmd 22: Misato] go to #0050, else go to #0052
+
+#0050  --- IF [cmd 22: Ritsuko] go to #0051, else go to #0052
+
+#0051  Ritsuko リツコ  [voice 27507]
+        Next is here, with
+        the body. What to do?
+
+#0052  --- IF [cmd 22: Misato] go to #0056, else go to #0053
+
+#0053  --- IF [cmd 22: Fuyutsuki] go to #0054, else go to #0056
+
+#0054  --- IF [cmd 22: Ritsuko] go to #0055, else go to #0056
+
+#0055  Ritsuko リツコ  [voice 27508]
+        Next is here, with
+        the body. What to do?
+
+#0056  --- IF [cmd 22: Misato] go to #0061, else go to #0057
+
+#0057  --- IF [cmd 22: Fuyutsuki] go to #0061, else go to #0058
+
+#0058  --- one of the next 2 lines plays  [cmd 5]
+
+#0059  Ritsuko リツコ  [voice 27509]
+        Next is here, with
+        the body. What to do?
+
+#0060  Staff (female) ダミーさん  [voice 27539]
+        Next is here, with the
+        body. What do we do...?
+
+#0061  --- one of the next 2 lines plays  [cmd 5]
+
+#0062  Misato ミサト  [voice 27495]
+        ......
+
+#0063  Fuyutsuki 冬月  [voice 27502]
+        ......
+
+#0072  --- one of the next 2 lines plays  [cmd 5]
+
+#0073  Aoba 青葉  [voice 27523]
+        Catch the Angel with the Eva?
+
+#0074  Staff (male) ダミーくん  [voice 27528]
+        Catch the Angel with the Eva?
+
+#0077  --- one of the next 3 lines plays  [cmd 5]
+
+#0078  Misato ミサト  [voice 27496]
+        Right. Place Eva at the
+        impact site and catch
+        it with full A.T. Field.
+
+#0079  Fuyutsuki 冬月  [voice 27503]
+        Right. Place Eva at the
+        impact site and catch
+        it with full A.T. Field.
+
+#0080  Staff (female) ダミーさん  [voice 27540]
+        Place Eva at impact site and
+        catch it with the A.T. Field.
+
+#0081  --- one of the next 2 lines plays  [cmd 5]
+
+#0082  Hyuga 日向  [voice 27521]
+        But the predicted
+        range is too wide...
+
+#0083  Staff (male) ダミーくん  [voice 27529]
+        But the predicted
+        range is too wide...
+
+#0085  --- IF [cmd 22: Misato] go to #0086, else go to #0088
+
+#0086  --- IF [cmd 22: Ritsuko] go to #0087, else go to #0088
+
+#0087  Ritsuko リツコ  [voice 27510]
+        Miss the placement, it's
+        over. Odds are less than one
+        in ten thousand. What to do?
+
+#0088  --- IF [cmd 22: Misato] go to #0092, else go to #0089
+
+#0089  --- IF [cmd 22: Fuyutsuki] go to #0090, else go to #0092
+
+#0090  --- IF [cmd 22: Ritsuko] go to #0091, else go to #0092
+
+#0091  Ritsuko リツコ  [voice 27512]
+        Miss the placement, it's
+        over. Odds are less than
+        one in ten thousand.
+        ▽
+        What do you intend to do?
+
+#0092  --- IF [cmd 22: Misato] go to #0097, else go to #0093
+
+#0093  --- IF [cmd 22: Fuyutsuki] go to #0097, else go to #0094
+
+#0094  --- one of the next 2 lines plays  [cmd 5]
+
+#0095  Ritsuko リツコ  [voice 27514]
+        Miss the placement, it's
+        over. Odds are less than
+        one in ten thousand.
+
+#0096  Staff (male) ダミーくん  [voice 27530]
+        If we miss the Eva placement,
+        it's over. Odds are less
+        than one in ten thousand.
+
+#0097  --- one of the next 3 lines plays  [cmd 5]
+
+#0098  Misato ミサト  [voice 27498]
+        Possibility isn't zero. If no
+        other way, we have to do it.
+
+#0099  Fuyutsuki 冬月  [voice 27505]
+        But exterminating the Angel is
+        our job. ...Let's bet on this.
+
+#0100  Staff (female) ダミーさん  [voice 27541]
+        MAGI calc puts win odds
+        at 0.00001％.
+        ▽
+        But the only other choice
+        is to abandon HQ.
+
+#0101  --- one of the next 2 lines plays  [cmd 5]
+
+#0102  Ritsuko リツコ  [voice 27516]
+        Emergency pilot call. Start
+        mission as soon as ready.
+
+#0103  Staff (male) ダミーくん  [voice 27532]
+        Then call pilots. Start
+        mission as soon as ready.
+
+======================================================================
+A011  Leliel Appears
+======================================================================
+
+#0008  --- IF [cmd 22: Aoba] go to #0009, else go to #0010
+
+#0010  --- one of the next 2 lines plays  [cmd 5]
+
+#0011  Aoba 青葉  [voice 27550]
+        Angel appeared directly
+        above Tokyo-3!
+
+#0012  Staff (male) ダミーくん  [voice 27552]
+        Angel appeared directly
+        above Tokyo-3!
+
+#0020  --- one of the next 3 lines plays  [cmd 5]
+
+#0021  Misato ミサト  [voice 27543]
+        What's going on? Where's
+        the Fuji Observatory?
+
+#0022  Fuyutsuki 冬月  [voice 27545]
+        What happened to the
+        Fuji Observatory?
+
+#0023  Staff (male) ダミーくん  [voice 27553]
+        How about the Fuji Observatory?
+
+#0024  --- one of the next 2 lines plays  [cmd 5]
+
+#0025  Aoba 青葉  [voice 27551]
+        No detection. It appeared
+        suddenly right above.
+
+#0026  Staff (female) ダミーさん  [voice 27556]
+        No detection. It appeared
+        suddenly right above.
+
+#0028  --- one of the next 2 lines plays  [cmd 5]
+
+#0029  Hyuga 日向  [voice 27549]
+        Pattern Orange. No
+        A.T. Field detected.
+
+#0030  Staff (male) ダミーくん  [voice 27554]
+        Pattern Orange. No
+        A.T. Field detected.
+
+#0031  --- one of the next 2 lines plays  [cmd 5]
+
+#0032  Ritsuko リツコ  [voice 27547]
+        What? No A.T. Field?
+        A new Angel type?!
+
+#0033  Staff (female) ダミーさん  [voice 27557]
+        No A.T. Field!? What
+        could this mean...
+
+#0034  --- one of the next 2 lines plays  [cmd 5]
+
+#0035  Maya マヤ  [voice 27548]
+        MAGI is withholding judgment.
+
+#0036  Staff (male) ダミーくん  [voice 27555]
+        MAGI is withholding judgment.
+
+#0037  --- one of the next 3 lines plays  [cmd 5]
+
+#0038  Misato ミサト  [voice 27544]
+        Everything unknown. Keep watch
+        and lead it away from the city.
+
+#0039  Fuyutsuki 冬月  [voice 27546]
+        Everything unknown. Keep watch
+        and lead it away from the city.
+
+#0040  Staff (female) ダミーさん  [voice 27558]
+        Everything unknown.
+        Hurry, prepare Eva launch.
+
+======================================================================
+A012  Arael Appears
+======================================================================
+
+#0007  --- IF [cmd 22: Aoba] go to #0008, else go to #0009
+
+#0009  --- one of the next 2 lines plays  [cmd 5]
+
+#0010  Aoba 青葉  [voice 27574]
+        Unidentified object
+        appeared suddenly in orbit!
+
+#0011  Staff (male) ダミーくん  [voice 27576]
+        Unidentified object
+        appeared suddenly in orbit!
+
+#0013  --- one of the next 3 lines plays  [cmd 5]
+
+#0014  Misato ミサト  [voice 27559]
+        In orbit?
+
+#0015  Fuyutsuki 冬月  [voice 27564]
+        In orbit, you say?
+
+#0016  Staff (female) ダミーさん  [voice 27583]
+        In orbit?
+
+#0019  --- one of the next 2 lines plays  [cmd 5]
+
+#0020  Hyuga 日向  [voice 27571]
+        Pattern Blue, Angel!
+
+#0021  Staff (male) ダミーくん  [voice 27577]
+        Pattern Blue, Angel!
+
+#0022  --- one of the next 2 lines plays  [cmd 5]
+
+#0023  Aoba 青葉  [voice 27575]
+        Angel on screen. Max zoom.
+
+#0024  Staff (female) ダミーさん  [voice 27584]
+        Angel on screen. Max zoom.
+
+#0027  --- one of the next 3 lines plays  [cmd 5]
+
+#0028  Misato ミサト  [voice 27560]
+        This one looks huge...
+
+#0029  Fuyutsuki 冬月  [voice 27565]
+        At max zoom and still
+        this big? It's huge.
+
+#0030  Staff (male) ダミーくん  [voice 27578]
+        This is... something else.
+
+#0031  --- one of the next 2 lines plays  [cmd 5]
+
+#0032  Hyuga 日向  [voice 27572]
+        Not moving from orbit.
+        Maintaining a fixed distance.
+
+#0033  Staff (female) ダミーさん  [voice 27585]
+        Not moving from orbit.
+        Maintaining a fixed distance.
+
+#0035  --- one of the next 3 lines plays  [cmd 5]
+
+#0036  Misato ミサト  [voice 27561]
+        Looking for a chance to descend?
+        Or can it destroy us from there?
+
+#0037  Fuyutsuki 冬月  [voice 27566]
+        Looking for a chance to descend?
+        Or can it destroy us from there?
+
+#0038  Staff (male) ダミーくん  [voice 27579]
+        Looking for a chance
+        to descend? Or can it
+        destroy us from there...?
+
+#0039  --- one of the next 2 lines plays  [cmd 5]
+
+#0040  Hyuga 日向  [voice 27573]
+        Can't move carelessly.
+
+#0041  Staff (male) ダミーくん  [voice 27580]
+        Can't move carelessly.
+
+#0042  --- one of the next 2 lines plays  [cmd 5]
+
+#0043  Ritsuko リツコ  [voice 27569]
+        Can't do a thing unless
+        it enters our range. Eva
+        can't hit orbital targets.
+
+#0044  Staff (female) ダミーさん  [voice 27586]
+        Can't do a thing unless
+        it enters our range. Eva
+        can't hit orbital targets.
+
+#0045  --- one of the next 3 lines plays  [cmd 5]
+
+#0046  Misato ミサト  [voice 27562]
+        Agreed. Watch it first. Ready
+        anti-air. Prepare long-range fire!
+
+#0047  Fuyutsuki 冬月  [voice 27567]
+        Agreed. Watch it first. Ready
+        anti-air. Prepare long-range fire!
+
+#0048  Staff (male) ダミーくん  [voice 27581]
+        Start anti-air prep! It's
+        coming from above regardless.
+
+======================================================================
+A015  Simulation Battle 1
+======================================================================
+
+#0005  Misato ミサト  [voice 27598]
+        Waiting, Shinji-kun.
+        Finally finished analyzing
+        the recent battle.
+
+#0006  Shinji シンジ  [voice 27590]
+        Oh, really? Did you find
+        anything out about the Angel?
+
+#0007  Misato ミサト  [voice 27600]
+        Not much about the Angel
+        itself... But I made a battle
+        simulation from its behavior.
+
+#0008  Shinji シンジ  [voice 27591]
+        That's good.
+
+#0009  Misato ミサト  [voice 27602]
+        Sounds like it's not your problem.
+        It's a simulation for you.
+
+#0010  Shinji シンジ  [voice 27592]
+        ...For me?
+
+#0011  Misato ミサト  [voice 27603]
+        Piloting Eva is a miracle,
+        yet you did it and won.
+
+#0012  Shinji シンジ  [voice 27593]
+        I didn't know anything
+        at that time, just...
+
+#0013  Misato ミサト  [voice 27604]
+        Maybe it was luck. But the next
+        Angel could attack anytime. You
+        need more training to improve.
+
+#0014  Shinji シンジ  [voice 27594]
+        So I have to ride that again...
+        A simulation for that.
+
+#0015  Misato ミサト  [voice 27607]
+        Luck or not, you won. That's
+        talent too. Have confidence.
+        We're all supporting you.
+
+#0016  Shinji シンジ  [voice 27596]
+        ...Understood.
+
+#0017  Misato ミサト  [voice 27609]
+        Let's start training.
+
+#0018  Shinji シンジ  [voice 27597]
+        Okay... I'll go change.
+
+======================================================================
+A016  Simulation Battle 2
+======================================================================
+
+#0001  --- IF [cmd 22: Misato] go to #0002, else go to #0052
+
+#0006  Misato ミサト  [voice 27619]
+        Hi, Shin-chan. Everyone's waiting.
+
+#0007  Shinji シンジ  [voice 27611]
+        More combat training?
+
+#0008  Misato ミサト  [voice 27620]
+        Not a simulation today. I don't
+        think you need that anymore.
+
+#0009  Misato ミサト  [voice 27622]
+        Today's training is
+        more like studying.
+
+#0010  Shinji シンジ  [voice 27612]
+        What are we studying?
+
+#0011  Misato ミサト  [voice 27623]
+        Two main things today.
+
+#0012  --- [cmd 135: 1]
+
+#0014  --- [cmd 135: 1]
+
+#0015  Misato ミサト  [voice 27624]
+        One: your AT and Eva relationship.
+
+#0016  --- [cmd 135: 1]
+
+#0017  Misato ミサト  [voice 27625]
+        Two: feedback between
+        Eva and pilot.
+
+#0018  Shinji シンジ  [voice 27613]
+        ...Okay.
+
+#0019  Misato ミサト  [voice 27626]
+        First, I'll explain the link
+        between your AT and Eva.
+
+#0020  --- [cmd 135: 1]
+
+#0021  Misato ミサト  [voice 27627]
+        AT level is proportional to
+        sync rate and A.T. Field. Sync
+        is attack, A.T. Field is defense.
+
+#0022  Shinji シンジ  [voice 27614]
+        So, high AT means Eva
+        attack and defense go up...?
+
+#0023  --- [cmd 135: 1]
+
+#0024  Misato ミサト  [voice 27629]
+        Exactly! Eva's strength
+        depends on your AT.
+
+#0025  Misato ミサト  [voice 27630]
+        Skill matters, but AT-your mental
+        state-is key to winning. So you
+        must work to keep your AT high.
+
+#0026  --- [cmd 135: 1]
+
+#0027  --- [cmd 135: 1]
+
+#0028  Misato ミサト  [voice 27632]
+        And the other: feedback
+        between Eva and pilot.
+
+#0029  --- [cmd 135: 1]
+
+#0030  Misato ミサト  [voice 27633]
+        Eva moves by your thoughts, right?
+        Because we connect neural links
+        and feedback your image to Eva.
+
+#0031  --- [cmd 135: 1]
+
+#0032  Misato ミサト  [voice 27635]
+        Main point: when Eva takes damage,
+        you feel phantom pain, right?
+
+#0033  Shinji シンジ  [voice 27615]
+        Oh, that's why that
+        sensation happens.
+
+#0034  Misato ミサト  [voice 27636]
+        That's Eva's damage being fed
+        back to you via neural connection.
+
+#0035  --- [cmd 135: 1]
+
+#0036  Misato ミサト  [voice 27637]
+        Damage fed back creates
+        unpleasant memories, lowering
+        your AT. And if AT drops...
+
+#0037  Shinji シンジ  [voice 27616]
+        Sync rate and A.T.
+        Field also drop.
+
+#0038  Misato ミサト  [voice 27639]
+        Correct!
+
+#0039  Misato ミサト  [voice 27640]
+        Even if Eva has durability left,
+        a low AT drops its combat power,
+
+#0040  --- [cmd 135: 1]
+
+#0041  Misato ミサト  [voice 27641]
+        If sync rate hits 30 or less,
+        you can't move the Eva anymore.
+
+#0042  Shinji シンジ  [voice 27617]
+        ...Can't move it?
+
+#0043  --- [cmd 135: 1]
+
+#0044  Misato ミサト  [voice 27642]
+        Conversely, if you
+        damage the Angel, your
+        mood lifts and AT rises.
+
+#0045  --- [cmd 135: 1]
+
+#0046  --- [cmd 135: 1]
+
+#0049  Misato ミサト  [voice 27643]
+        Anyway, remember that
+        your AT is vital to
+        defeating Angels with Eva.
+
+#0050  Shinji シンジ  [voice 27618]
+        ...Yes.
+
+#0051  Misato ミサト  [voice 27644]
+        Okay. Basic lessons are
+        done. Learn the rest
+        yourself in actual combat.
+

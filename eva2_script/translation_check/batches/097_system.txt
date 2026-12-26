@@ -1,0 +1,1810 @@
+### SLPS_252.99     [System text]
+[SYS-0002]
+JP: 音声のステレオ／モノラルを設定できます。
+EN: Sets audio to stereo or mono.
+[SYS-0003]
+JP: ゲーム中の時間経過速度を設定できます。↵戦闘の速度には関係ありません。
+EN: Sets in-game time-passing speed.↵Not in battle.
+[SYS-0004]
+JP: 振動機能のＯＮ／ＯＦＦを設定できます。
+EN: Sets vibration on or off.
+[SYS-0005]
+JP: キャラボイスの有／無を設定できます。
+EN: Sets character voice on or off.
+[SYS-0006]
+JP: オプション設定を、現在の設定状態に変更し、↵タイトルメニューに戻ります。
+EN: Apply settings and return to title.
+[SYS-0007]
+JP: オプション設定を、現在の設定状態に変更し、↵ゲームプレイに戻ります。
+EN: Apply current settings and↵return to gameplay.
+[SYS-0008]
+JP: 新世紀エヴァンゲリオン２
+EN: EVANGELION 2
+[SYS-0009]
+JP: [警告] イベント処理コールバックを上書きします。
+EN: [WARN] Overwriting the event callback.
+[SYS-0010]
+JP: モデルオブジェクト以外が渡されました
+EN: A non-model object was passed
+[SYS-0011]
+JP: 戦闘デバッグＯＮ
+EN: Battle debug ON
+[SYS-0012]
+JP: サンプル１
+EN: Sample 1
+[SYS-0013]
+JP: サンプル２
+EN: Sample 2
+[SYS-0014]
+JP: サンプル３
+EN: Sample 3
+[SYS-0015]
+JP: サンプル４
+EN: Sample 4
+[SYS-0016]
+JP: サンプル５
+EN: Sample 5
+[SYS-0017]
+JP: 現在、未実装です。
+EN: Not implemented yet.
+[SYS-0018]
+JP: 不機嫌
+EN: Upset
+[SYS-0019]
+JP: 驚き
+EN: Shock
+[SYS-0020]
+JP: 困惑
+EN: Puzzled
+[SYS-0021]
+JP: 発情
+EN: Aroused
+[SYS-0022]
+JP: 真剣
+EN: Serious
+[SYS-0023]
+JP: 笑い
+EN: Laugh
+[SYS-0024]
+JP: 悲しみ
+EN: Sadness
+[SYS-0025]
+JP: 怒り
+EN: Anger
+[SYS-0026]
+JP: 通常
+EN: Normal
+[SYS-0027]
+JP: 無し
+EN: None
+[SYS-0028]
+JP: --: 次回予告
+EN: --: Next prev
+[SYS-0029]
+JP: --: シナリオクリア
+EN: --: Scenario Clear
+[SYS-0030]
+JP: --: エンディング２
+EN: --: Ending 2
+[SYS-0031]
+JP: --: エンディング１
+EN: --: Ending 1
+[SYS-0032]
+JP: 17: ゲームオーバー
+EN: 17: Game Over
+[SYS-0033]
+JP: --: 初号機のテーマ
+EN: --: Unit-01's Theme
+[SYS-0034]
+JP: 10: 怪しい雰囲気
+EN: 10: Uneasy Mood
+[SYS-0035]
+JP: --: アスカのテーマ
+EN: --: Asuka's Theme
+[SYS-0036]
+JP: 08: ミサトのテーマ
+EN: 08: Misato's Theme
+[SYS-0037]
+JP: 07: 切ない雰囲気
+EN: 07: Wistful Mood
+[SYS-0038]
+JP: 06: レイのテーマ
+EN: 06: Rei's Theme
+[SYS-0039]
+JP: 05: レイのマンション
+EN: 05: Rei's Flat
+[SYS-0040]
+JP: 04: ネルフのテーマ
+EN: 04: NERV's Theme
+[SYS-0041]
+JP: 03: ミサトのマンション
+EN: 03: Misato's Flat
+[SYS-0042]
+JP: 02: ワールドマップ
+EN: 02: World Map
+[SYS-0043]
+JP: 01: オープニング
+EN: 01: Opening
+[SYS-0044]
+JP: セーブ情報取得
+EN: Get Save Info
+[SYS-0045]
+JP: メモリーカード
+EN: Memory Card
+[SYS-0046]
+JP: 会話テスト２
+EN: Talk Test 2
+[SYS-0047]
+JP: 会話テスト
+EN: Talk Test
+[SYS-0048]
+JP: ＢＧＭテスト
+EN: BGM Test
+[SYS-0049]
+JP: ＳＥテスト
+EN: SE Test
+[SYS-0050]
+JP: ファイルシーク
+EN: File Seek
+[SYS-0051]
+JP: ファイルライト
+EN: File Write
+[SYS-0052]
+JP: ファイルリード
+EN: File Read
+[SYS-0053]
+JP: マロックテスト
+EN: Malloc Test
+[SYS-0054]
+JP: ムービー再生
+EN: Play Movie
+[SYS-0055]
+JP: 数値入力ＥＸ
+EN: Enter value EX
+[SYS-0056]
+JP: 数値入力
+EN: Enter value
+[SYS-0057]
+JP: ＡＤＰＣＭテスト
+EN: ADPCM Test
+[SYS-0058]
+JP: スプライトテスト
+EN: Sprite Test
+[SYS-0059]
+JP: ウィンドウテスト
+EN: Window Test
+[SYS-0060]
+JP: 項目選択テスト
+EN: Item Sel Test
+[SYS-0061]
+JP: アーカイブテスト
+EN: Archive Test
+[SYS-0062]
+JP: ファイル受信
+EN: File Receive
+[SYS-0063]
+JP: ネットワーク設定
+EN: Network Setup
+[SYS-0064]
+JP: ものぐさサンプル
+EN: Lazy sample
+[SYS-0065]
+JP: 白雪
+EN: Shira
+[SYS-0066]
+JP: 春歌
+EN: Haruka
+[SYS-0067]
+JP: 亜里亜
+EN: Aria
+[SYS-0068]
+JP: 可憐
+EN: Karen
+[SYS-0069]
+JP: 雛子(記憶会話文字列)
+EN: Hinako(mem talk)
+[SYS-0070]
+JP: 鈴凛(時間テスト)
+EN: Rinrin (time test)
+[SYS-0071]
+JP: 千影
+EN: Chikage
+[SYS-0072]
+JP: 衛(一枚絵を出そう)
+EN: Mamoru (show a still)
+[SYS-0073]
+JP: 仕事する。
+EN: Work.
+[SYS-0074]
+JP: 何もない
+EN: Nothing
+[SYS-0075]
+JP: 内部処理のみ
+EN: Internal only
+[SYS-0076]
+JP: 会話抜出実行
+EN: Extract talks
+[SYS-0077]
+JP: 通常実行
+EN: Run normal
+[SYS-0078]
+JP: 第３新東京市壊滅
+EN: Tokyo-3 destroyed
+[SYS-0079]
+JP: アスカに部屋を取られた
+EN: Asuka took the room
+[SYS-0080]
+JP: フリーターンチュートリアル３回目
+EN: Free turn tutorial, 3rd
+[SYS-0081]
+JP: フリーターンチュートリアル２回目
+EN: Free turn tutorial, 2nd
+[SYS-0082]
+JP: 新武器登場
+EN: New weapon
+[SYS-0083]
+JP: 新エヴァ登場
+EN: New Eva Appears
+[SYS-0084]
+JP: フリーターンチュートリアル
+EN: Free turn tutorial
+[SYS-0085]
+JP: エヴァ融合後、シンジ
+EN: After Eva fusion,Shinji
+[SYS-0086]
+JP: レリエル戦後、シンジ
+EN: After Leliel, Shinji
+[SYS-0087]
+JP: ペナルティー暗殺８
+EN: Penalty Assassin 8
+[SYS-0088]
+JP: ペナルティー暗殺７
+EN: Penalty Assassin 7
+[SYS-0089]
+JP: ペナルティー暗殺６
+EN: Penalty Assassin 6
+[SYS-0090]
+JP: ペナルティー暗殺５
+EN: Penalty Assassin 5
+[SYS-0091]
+JP: イロウル戦その五
+EN: Ireul Battle 5
+[SYS-0092]
+JP: イロウル戦その四
+EN: Ireul Battle 4
+[SYS-0093]
+JP: イロウル戦その三
+EN: Ireul Battle 3
+[SYS-0094]
+JP: イロウル戦その二
+EN: Ireul Battle 2
+[SYS-0095]
+JP: イロウル戦その一
+EN: Ireul Battle 1
+[SYS-0096]
+JP: ターミナルドグマ
+EN: Terminal Dogma
+[SYS-0097]
+JP: 研究室横ダクト
+EN: Lab Side Duct
+[SYS-0098]
+JP: ヘブンズドア？
+EN: Heaven's Door?
+[SYS-0099]
+JP: セントラルドグマ
+EN: Central Dogma
+[SYS-0100]
+JP: ＥＶＡ素体廃棄所
+EN: Eva body dump
+[SYS-0101]
+JP: 出張ドイツ
+EN: Germany Trip
+[SYS-0102]
+JP: 出張小笠原
+EN: Trip: Ogasawara
+[SYS-0103]
+JP: 出張南極
+EN: Trip: Antarctic
+[SYS-0104]
+JP: 出張第２支部
+EN: Trip: Branch 2
+[SYS-0105]
+JP: 出張京都
+EN: Trip: Kyoto
+[SYS-0106]
+JP: ペナルティー暗殺４
+EN: Penalty Assassin 4
+[SYS-0107]
+JP: ペナルティー暗殺３
+EN: Penalty Assassin 3
+[SYS-0108]
+JP: ペナルティー暗殺２
+EN: Penalty Assassin 2
+[SYS-0109]
+JP: ペナルティー暗殺１
+EN: Penalty Assassin 1
+[SYS-0110]
+JP: 怒るゼーレ
+EN: SEELE Angry
+[SYS-0111]
+JP: 心理描写シリーズ、レイ
+EN: Psych series, Rei
+[SYS-0112]
+JP: 心理描写シリーズ、アスカ
+EN: Psych series, Asuka
+[SYS-0113]
+JP: 心理描写シリーズ、ミサト
+EN: Psych series, Misato
+[SYS-0114]
+JP: 心理描写シリーズ、シンジ
+EN: Psych series, Shinji
+[SYS-0115]
+JP: ケンスケ
+EN: Kensuke
+[SYS-0116]
+JP: トウジ
+EN: Toji
+[SYS-0117]
+JP: ヒカリ
+EN: Hikari
+[SYS-0118]
+JP: 加持
+EN: Kaji
+[SYS-0119]
+JP: 青葉
+EN: Aoba
+[SYS-0120]
+JP: 日向
+EN: Hyuga
+[SYS-0121]
+JP: マヤ
+EN: Maya
+[SYS-0122]
+JP: リツコ
+EN: Ritsuko
+[SYS-0123]
+JP: 冬月
+EN: Kozo
+[SYS-0124]
+JP: ゲンドウ
+EN: Gendo
+[SYS-0125]
+JP: ミサト
+EN: Misato
+[SYS-0126]
+JP: レイ
+EN: Rei
+[SYS-0127]
+JP: アスカ
+EN: Asuka
+[SYS-0128]
+JP: シンジ
+EN: Shinji
+[SYS-0129]
+JP: 戦略自衛隊侵入（学生用）
+EN: JSSDF raid (student)
+[SYS-0130]
+JP: 戦略自衛隊侵入（ネルフ職員用）
+EN: JSSDF raid (NERV staff version)
+[SYS-0131]
+JP: カヲル登場
+EN: Kaworu Appears
+[SYS-0132]
+JP: 墓参り
+EN: Grave
+[SYS-0133]
+JP: スカートが捲れる
+EN: Skirt Flips Up
+[SYS-0134]
+JP: 出会い頭にぶつかる
+EN: Bumping into someone
+[SYS-0135]
+JP: アンサンブル
+EN: Ensemble
+[SYS-0136]
+JP: チェロを弾く
+EN: Playing Cello
+[SYS-0137]
+JP: 学園祭
+EN: Fest
+[SYS-0138]
+JP: 修学旅行
+EN: Sch. trip
+[SYS-0139]
+JP: 綾波のふともも
+EN: Ayanami Thighs
+[SYS-0140]
+JP: あなたはパイロットですか？
+EN: Are you a pilot?
+[SYS-0141]
+JP: 結婚式
+EN: Wedding
+[SYS-0142]
+JP: 暗殺５（暗殺阻止）
+EN: Assassin 5 (stop)
+[SYS-0143]
+JP: 暗殺４（暗殺阻止）
+EN: Assassin 4 (stop)
+[SYS-0144]
+JP: 暗殺３（暗殺阻止）
+EN: Assassin 3 (stop)
+[SYS-0145]
+JP: 暗殺２（暗殺阻止）
+EN: Assassin 2 (stop)
+[SYS-0146]
+JP: 暗殺１（暗殺阻止）
+EN: Assassin 1 (stop)
+[SYS-0147]
+JP: 星を見る
+EN: Stargazing
+[SYS-0148]
+JP: ゼーレのやりとり５
+EN: SEELE Exchange 5
+[SYS-0149]
+JP: ゼーレのやりとり４
+EN: SEELE Exchange 4
+[SYS-0150]
+JP: ゼーレのやりとり３
+EN: SEELE Exchange 3
+[SYS-0151]
+JP: ゼーレのやりとり２
+EN: SEELE Exchange 2
+[SYS-0152]
+JP: ゼーレのやりとり１
+EN: SEELE Exchange 1
+[SYS-0153]
+JP: ＥＶＡ量産開始
+EN: MP Eva start
+[SYS-0154]
+JP: ロンギヌスの槍輸送
+EN: Lance Transport
+[SYS-0155]
+JP: 停電
+EN: Outage
+[SYS-0156]
+JP: アダムの輸送
+EN: Adam Transport
+[SYS-0157]
+JP: ＪＡに横やり
+EN: Interfere J.A.
+[SYS-0158]
+JP: 使徒のサンプルを見る
+EN: View angel samples
+[SYS-0159]
+JP: イロウル登場
+EN: Ireul Appears
+[SYS-0160]
+JP: 初号機凍結
+EN: Freeze Unit-01
+[SYS-0161]
+JP: 四号機をカヲルが召喚
+EN: Kaworu calls Unit-04
+[SYS-0162]
+JP: バルディエル登場
+EN: Bardiel Appears
+[SYS-0163]
+JP: 三号機到着
+EN: Unit-03 lands
+[SYS-0164]
+JP: アメリカ支部消滅
+EN: US Branch Lost
+[SYS-0165]
+JP: アスカ登場
+EN: Asuka Appears
+[SYS-0166]
+JP: 温泉
+EN: Onsen
+[SYS-0167]
+JP: イスラフェル登場、一回目
+EN: Israfel Appears, 1st time
+[SYS-0168]
+JP: ペンペンの発情
+EN: Pen Pen In Heat
+[SYS-0169]
+JP: ミサトの昇進
+EN: Misato Promoted
+[SYS-0170]
+JP: テスト処理
+EN: Test Routine
+[SYS-0171]
+JP: 第１７使徒
+EN: Angel 17
+[SYS-0172]
+JP: 第１６使徒
+EN: Angel 16
+[SYS-0173]
+JP: 第１５使徒
+EN: Angel 15
+[SYS-0174]
+JP: 第１４使徒
+EN: Angel 14
+[SYS-0175]
+JP: 第１３使徒
+EN: Angel 13
+[SYS-0176]
+JP: 第１２使徒
+EN: Angel 12
+[SYS-0177]
+JP: 第１１使徒
+EN: Angel 11
+[SYS-0178]
+JP: 第１０使徒
+EN: Angel 10
+[SYS-0179]
+JP: 第９使徒
+EN: Angel 9
+[SYS-0180]
+JP: 第８使徒
+EN: Angel 8
+[SYS-0181]
+JP: 第７使徒
+EN: Angel 7
+[SYS-0182]
+JP: 第６使徒
+EN: Angel 6
+[SYS-0183]
+JP: 第５使徒
+EN: Angel 5
+[SYS-0184]
+JP: 第４使徒
+EN: Angel 4
+[SYS-0185]
+JP: 第３使徒
+EN: Angel 3
+[SYS-0187]
+JP: 夕方
+EN: Evening
+[SYS-0190]
+JP: 謎レベル調整
+EN: Mystery Level
+[SYS-0191]
+JP: 戦闘技能調整
+EN: Tune skill
+[SYS-0192]
+JP: ＡＴ値調整
+EN: Tune AT
+[SYS-0193]
+JP: 登場と退場
+EN: Enter and exit
+[SYS-0194]
+JP: フラグ調整
+EN: Flag Tuning
+[SYS-0195]
+JP: 対人防衛能力
+EN: Anti-personnel
+[SYS-0196]
+JP: 起動済みイベント
+EN: Started Events
+[SYS-0197]
+JP: 新エヴァ
+EN: New Eva
+[SYS-0198]
+JP: トウジパイロット
+EN: Toji Pilots
+[SYS-0199]
+JP: カヲルパイロット
+EN: Kaworu Pilots
+[SYS-0200]
+JP: 登場待ち
+EN: Awaiting
+[SYS-0201]
+JP: 登場
+EN: Enter
+[SYS-0202]
+JP: 出場停止
+EN: Suspended
+[SYS-0203]
+JP: 退場
+EN: Exit
+[SYS-0204]
+JP: 死亡
+EN: Dead
+[SYS-0205]
+JP: ＡＴ除数変更
+EN: AT divisor
+[SYS-0206]
+JP: ＡＴ大ダウン
+EN: AT Down Big
+[SYS-0207]
+JP: ＡＴ大アップ
+EN: AT Up Big
+[SYS-0208]
+JP: ＡＴダウン
+EN: AT Down
+[SYS-0209]
+JP: ＡＴアップ
+EN: AT Up
+[SYS-0210]
+JP: 初期値：ＡＴ＝%3d 除数＝%5d
+EN: init: AT=%3d div=%5d
+[SYS-0211]
+JP: 現在値：ＡＴ＝%3d 除数＝%5d
+EN: now: AT=%3d div=%5d
+[SYS-0212]
+JP: 実行
+EN: Run
+[SYS-0213]
+JP: イベント：%s
+EN: Event: %s
+[SYS-0214]
+JP: プレーヤ：%s
+EN: Player: %s
+[SYS-0215]
+JP: 謎レベル調整：%3d
+EN: Mystery Level: %3d
+[SYS-0216]
+JP: 戦闘技能調整：%3d
+EN: battle skill:%3d
+[SYS-0217]
+JP: ＡＴ値変更　：%3d
+EN: AT change :%3d
+[SYS-0218]
+JP: 環境設定
+EN: Settings
+[SYS-0219]
+JP: 時間帯　：%s
+EN: time  :%s
+[SYS-0220]
+JP: 実行方法：%s
+EN: method: %s
+[SYS-0221]
+JP: エンディング行き
+EN: Going to the ending
+[SYS-0222]
+JP: タブリス
+EN: Tabris
+[SYS-0223]
+JP: アルミサエル
+EN: Armisael
+[SYS-0224]
+JP: アラエル
+EN: Arael
+[SYS-0225]
+JP: ゼルエル
+EN: Zeruel
+[SYS-0226]
+JP: バルディエル
+EN: Bardiel
+[SYS-0227]
+JP: レリエル
+EN: Leliel
+[SYS-0228]
+JP: イロウル
+EN: Ireul
+[SYS-0229]
+JP: サハクィエル
+EN: Sahaquiel
+[SYS-0230]
+JP: マトリエル
+EN: Matarael
+[SYS-0231]
+JP: サンダルフォン
+EN: Sandalphon
+[SYS-0232]
+JP: イスラフェル
+EN: Israfel
+[SYS-0233]
+JP: ガギエル
+EN: Gaghiel
+[SYS-0234]
+JP: ラミエル
+EN: Ramiel
+[SYS-0235]
+JP: シャムシエル
+EN: Shamshel
+[SYS-0236]
+JP: サキエル
+EN: Sachiel
+[SYS-0237]
+JP: 使徒のリリス接触
+EN: Angel meets Lilith
+[SYS-0238]
+JP: 劇場版敗北エンディング
+EN: Movie defeat ending
+[SYS-0239]
+JP: 父と子の和解エンディング
+EN: Father-son ending
+[SYS-0240]
+JP: 劇場版勝利エンディング
+EN: Movie victory ending
+[SYS-0241]
+JP: キャラ登場
+EN: Chara Appears
+[SYS-0242]
+JP: ゲンドウとレイ融合
+EN: Gendo and Rei fuse
+[SYS-0243]
+JP: 量産機戦勝利
+EN: MP Eva Win
+[SYS-0244]
+JP: 初号機ロスト
+EN: Unit-01 Lost
+[SYS-0245]
+JP: 開始
+EN: Start
+[SYS-0246]
+JP: 戦闘シミュレーション２
+EN: Battle Simulation 2
+[SYS-0247]
+JP: 戦闘シミュレーション１
+EN: Battle Simulation 1
+[SYS-0248]
+JP: アラエル登場
+EN: Arael Appears
+[SYS-0249]
+JP: レリエル登場
+EN: Leliel Appears
+[SYS-0250]
+JP: サハクィエル登場
+EN: Sahaquiel Appears
+[SYS-0251]
+JP: サンダルフォン登場
+EN: Sandalphon Appears
+[SYS-0252]
+JP: タブリス登場
+EN: Tabris Appears
+[SYS-0253]
+JP: アルミサエル登場
+EN: Armisael Appears
+[SYS-0254]
+JP: ゼルエル登場
+EN: Zeruel Appears
+[SYS-0255]
+JP: マトリエル登場
+EN: Matarael Appear
+[SYS-0256]
+JP: イスラフェル登場　２回目
+EN: Israfel Appears  2nd time
+[SYS-0257]
+JP: ラミエル登場
+EN: Ramiel Appears
+[SYS-0258]
+JP: シャムシエル登場
+EN: Shamshel Appears
+[SYS-0259]
+JP: サキエル登場
+EN: Sachiel Appears
+[SYS-0260]
+JP: エリアＨ
+EN: Area H
+[SYS-0261]
+JP: エリアＧ
+EN: Area G
+[SYS-0262]
+JP: エリアＦ
+EN: Area F
+[SYS-0263]
+JP: エリアＥ
+EN: Area E
+[SYS-0264]
+JP: エリアＤ
+EN: Area D
+[SYS-0265]
+JP: エリアＣ
+EN: Area C
+[SYS-0266]
+JP: エリアＢ
+EN: Area B
+[SYS-0267]
+JP: エリアＡ
+EN: Area A
+[SYS-0284]
+JP: 戦わずして敗北
+EN: Lost, no fight
+[SYS-0285]
+JP: ハイロットのAT平均が低い
+EN: Average pilot AT is low
+[SYS-0286]
+JP: パイロット２人いない
+EN: Not two pilots
+[SYS-0287]
+JP: パイロット２人いる
+EN: Two pilots
+[SYS-0289]
+JP: キャラ登場設定
+EN: Chara Appear Set
+[SYS-0290]
+JP: 量産機
+EN: MP Eva
+[SYS-0292]
+JP: ＪＡ捕獲失敗（ＪＡミ二ゲームのみ）
+EN: J.A. capture fail (J.A. minigame only)
+[SYS-0293]
+JP: 決裂勝利（タブリス戦のみ）
+EN: Rift win (Tabris battle only)
+[SYS-0294]
+JP: 和解勝利（タブリス戦のみ）
+EN: Peace win (Tabris battle only)
+[SYS-0295]
+JP: 敗北
+EN: Lose
+[SYS-0296]
+JP: ロスト勝利
+EN: Lost Victory
+[SYS-0297]
+JP: 通常勝利
+EN: Normal Win
+[SYS-0298]
+JP: 新初号機
+EN: New Unit-01
+[SYS-0299]
+JP: 四号機
+EN: Unit-04
+[SYS-0300]
+JP: 参号機
+EN: Unit-03
+[SYS-0301]
+JP: 弐号機
+EN: Unit-02
+[SYS-0302]
+JP: 初号機
+EN: Unit-01
+[SYS-0303]
+JP: 零号機
+EN: Unit-00
+[SYS-0304]
+JP: 戦闘結果：%s
+EN: result: %s
+[SYS-0305]
+JP: 参加機体：%s
+EN: units: %s
+[SYS-0306]
+JP: ナレ統括テスト
+EN: Narration Test
+[SYS-0307]
+JP: 初めて指示を拒否されたとき
+EN: First time an order is refused
+[SYS-0308]
+JP: メインシャフト戦で初号機敗北（耐久度０）（後半）
+EN: Unit-01 loses in the main shaft (HP 0) (part 2)
+[SYS-0309]
+JP: ゼルエルのATF中和
+EN: Zeruel ATF Neutralize
+[SYS-0310]
+JP: チャージゲージの説明（シナリオ１・サキエル戦用）
+EN: Charge gauge info (scenario 1, Sachiel battle)
+[SYS-0311]
+JP: ジオフロントに使徒が侵入(後)
+EN: Angel enters Geofront (2)
+[SYS-0312]
+JP: ＪＡ２登場
+EN: JA2 enters
+[SYS-0313]
+JP: 合体攻撃（アルミサエル戦自爆）
+EN: Combo (Armisael selfdest)
+[SYS-0314]
+JP: ダミーシステムを使用しろ
+EN: Use the dummy system
+[SYS-0315]
+JP: ロンギヌスの槍を使え
+EN: Use the Lance
+[SYS-0316]
+JP: ＪＡ２退場
+EN: JA2 exits
+[SYS-0317]
+JP: アルミサエル戦自爆
+EN: Armisael Self-Destruct
+[SYS-0318]
+JP: 移動指示の応用
+EN: Move order adv
+[SYS-0319]
+JP: 神経接続切断の説明
+EN: Nerve cut info
+[SYS-0320]
+JP: 接敵後の指示の説明
+EN: Orders after contact
+[SYS-0321]
+JP: 移動指示の説明
+EN: Move order info
+[SYS-0322]
+JP: 使徒の動きの説明
+EN: Angel movement info
+[SYS-0323]
+JP: 勝敗条件の説明
+EN: Win/lose info
+[SYS-0324]
+JP: 防御技の説明
+EN: Guard info
+[SYS-0325]
+JP: 暇のつぶし方
+EN: Killing Time
+[SYS-0326]
+JP: 他の兵装ビルの説明
+EN: Other armory info
+[SYS-0327]
+JP: 戦闘開始時、武器ビルの説明
+EN: Armory info at battle start
+[SYS-0328]
+JP: 敗北パターン３体内電源０
+EN: Loss 3: power hits zero
+[SYS-0329]
+JP: 敗北パターン２ゼロエリア突破
+EN: Loss 2: Zero Area breached
+[SYS-0330]
+JP: 敗北パターン１初号機敗北
+EN: Loss 1: Unit-01 down
+[SYS-0331]
+JP: 戦闘シミュレーション１クリア
+EN: Battle simulation 1 cleared
+[SYS-0332]
+JP: チャージ時間の説明
+EN: Charge time info
+[SYS-0333]
+JP: ＡＴフィールド中和の説明
+EN: AT Field neutralize info
+[SYS-0334]
+JP: 耐久度ゲージの説明
+EN: Durability gauge info
+[SYS-0335]
+JP: 射撃武器が命中したら
+EN: When a shot connects
+[SYS-0336]
+JP: 戦闘の復習
+EN: Battle recap
+[SYS-0337]
+JP: アンビリカルケーブルの復習
+EN: Umbilical cable review
+[SYS-0338]
+JP: 全域マップの起動方法
+EN: How to open the map
+[SYS-0339]
+JP: 戦闘ルール勝利／敗北条件
+EN: Battle rules: win / lose
+[SYS-0340]
+JP: 始めてダメージを受けたとき
+EN: The first time damage is taken
+[SYS-0341]
+JP: 始めてダメージを与えたとき
+EN: The first time damage is dealt
+[SYS-0342]
+JP: 視界に入ったら格闘戦の説明
+EN: Melee info once in sight
+[SYS-0343]
+JP: アンビリカルケーブルの説明２
+EN: Umbilical cable info 2
+[SYS-0344]
+JP: アンビリカルケーブルの説明１
+EN: Umbilical cable info 1
+[SYS-0345]
+JP: 使徒との接敵方法の説明
+EN: How to engage angels
+[SYS-0346]
+JP: 目的説明＆移動操作説明
+EN: Goal & move info
+[SYS-9292]
+JP: 目的説明＆移動操作説明
+EN: Even if you say that,↵I've got no confidence...
+[SYS-0347]
+JP: Ｓ２機関のアナウンス
+EN: S2 Engine announcement
+[SYS-0348]
+JP: 出撃メンバーから外される
+EN: Dropped from the sortie
+[SYS-0349]
+JP: ○○、神経接続切断　急いで！
+EN: ○○, nerve link cut. Hurry!
+[SYS-0350]
+JP: 移動指示中にケーブルMAX
+EN: Cable MAX during move
+[SYS-0351]
+JP: タブリスに敗北(耐久度０)
+EN: Lost to Tabris (HP 0)
+[SYS-0352]
+JP: エヴァ量産機撃破
+EN: MP Eva Destroyed
+[SYS-0353]
+JP: エヴァ戦闘不能
+EN: Eva Disabled
+[SYS-0354]
+JP: 戦闘開始
+EN: Battle start
+[SYS-0355]
+JP: イスラフェル合体
+EN: Israfel Merges
+[SYS-0356]
+JP: 自爆
+EN: Explode
+[SYS-0357]
+JP: カヲルが先にドグマへ
+EN: Kaworu to Dogma first
+[SYS-0358]
+JP: エヴァ量産機復活
+EN: MP Eva Revived
+[SYS-0359]
+JP: 恫喝する
+EN: Threaten
+[SYS-0360]
+JP: 絞め殺されそうになる
+EN: Nearly strangled
+[SYS-0361]
+JP: 再充填、急いで！
+EN: Recharge, hurry!
+[SYS-0362]
+JP: 迎撃開始ライン侵入
+EN: Intercept line crossed
+[SYS-0363]
+JP: 仲間が戦闘不能
+EN: Ally down
+[SYS-0364]
+JP: 体内電源０です
+EN: Power is 0
+[SYS-0365]
+JP: 動かない…
+EN: It wont move...
+[SYS-0366]
+JP: そろそろだな・・・
+EN: It is almost time...
+[SYS-0367]
+JP: 勝ったな（冬月）
+EN: We won (Fuyutsuki)
+[SYS-0368]
+JP: ○○頼んだわよ
+EN: ○○, on you
+[SYS-0369]
+JP: 本部から撤退を
+EN: Withdraw to HQ
+[SYS-0370]
+JP: ジオフロントに使徒が侵入(前)
+EN: Angel enters Geofront (1)
+[SYS-0371]
+JP: 融合～捕食
+EN: Fuse~Devour
+[SYS-0372]
+JP: 暴走
+EN: Berserk
+[SYS-0373]
+JP: 退院
+EN: Release
+[SYS-0374]
+JP: 家出、黒服登場
+EN: Runaway, suits
+[SYS-0375]
+JP: 補完される心
+EN: Complemented
+[SYS-0376]
+JP: 人類補完計画
+EN: Instrumentality
+[SYS-0377]
+JP: シバムラティックバランス
+EN: Shibamuratic Balance
+[SYS-0378]
+JP: ＶＳゼーレ
+EN: VS SEELE
+[SYS-0379]
+JP: トウジふたたび
+EN: Toji Again
+[SYS-0380]
+JP: エンジェルバスター
+EN: Angel Buster
+[SYS-0381]
+JP: アナザー・ワールド
+EN: Another World
+[SYS-0382]
+JP: 女の戦い
+EN: Woman's Battle
+[SYS-0383]
+JP: 最後のシ者
+EN: The Final Envoy
+[SYS-0384]
+JP: レイ　心のむこうに
+EN: Rei, Beyond the Heart
+[SYS-0385]
+JP: アスカ来日
+EN: Asuka Arrives
+[SYS-0386]
+JP: 使徒襲来
+EN: Angel Attack
+[SYS-0387]
+JP: イベントテスト
+EN: Event Test
+[SYS-0388]
+JP: パイロット顔グラテスト
+EN: Pilot Face Test
+[SYS-0389]
+JP: タブリス戦テスト
+EN: Tabris Battle Test
+[SYS-0390]
+JP: デモイベント
+EN: Demo Event
+[SYS-0391]
+JP: エンディングイベント
+EN: Ending Event
+[SYS-0392]
+JP: スタートイベント
+EN: Start Event
+[SYS-0393]
+JP: 使徒出現イベント
+EN: Angel Appear Event
+[SYS-0394]
+JP: 非プレイ戦闘イベント
+EN: Non-Play Battle Event
+[SYS-0395]
+JP: 戦闘イベント ( カヲル問答 )
+EN: Battle event ( Kaworu Q&A )
+[SYS-0396]
+JP: 戦闘イベント ( ブリーフィング )
+EN: Battle event ( briefing )
+[SYS-0397]
+JP: 戦闘イベント ( リアルタイム )
+EN: Battle event ( real time )
+[SYS-0398]
+JP: 戦闘イベント ( 非リアルタイム )
+EN: Battle event ( not real time )
+[SYS-0399]
+JP: フリーイベント
+EN: Free Event
+[SYS-0400]
+JP: 92 : フリーターンチュートリアル３回目
+EN: 92 : Free turn tutorial, 3rd
+[SYS-0401]
+JP: 91 : フリーターンチュートリアル２回目
+EN: 91 : Free turn tutorial, 2nd
+[SYS-0402]
+JP: 90 : 新武器登場
+EN: 90 : New weapon
+[SYS-0403]
+JP: 89 : 新エヴァ登場
+EN: 89 : New Eva Appears
+[SYS-0404]
+JP: 88 : フリーターンチュートリアル
+EN: 88 : Free turn tutorial
+[SYS-0405]
+JP: 87 : エヴァ融合後、シンジ
+EN: 87 : After Eva fusion, Shinji
+[SYS-0406]
+JP: 86 : レリエル戦後、シンジ
+EN: 86 : After Leliel, Shinji
+[SYS-0407]
+JP: 85 : ペナルティー暗殺８
+EN: 85 : Penalty Assassin 8
+[SYS-0408]
+JP: 84 : ペナルティー暗殺７
+EN: 84 : Penalty Assassin 7
+[SYS-0409]
+JP: 83 : ペナルティー暗殺６
+EN: 83 : Penalty Assassin 6
+[SYS-0410]
+JP: 82 : ペナルティー暗殺５
+EN: 82 : Penalty Assassin 5
+[SYS-0411]
+JP: 81 : イロウル戦その五
+EN: 81 : Ireul Battle 5
+[SYS-0412]
+JP: 80 : イロウル戦その四
+EN: 80 : Ireul Battle 4
+[SYS-0413]
+JP: 79 : イロウル戦その三
+EN: 79 : Ireul Battle 3
+[SYS-0414]
+JP: 78 : イロウル戦その二
+EN: 78 : Ireul Battle 2
+[SYS-0415]
+JP: 77 : イロウル戦その一
+EN: 77 : Ireul Battle 1
+[SYS-0416]
+JP: 76 : ターミナルドグマ  ジオフロント
+EN: 76 : Terminal Dogma  Geofront
+[SYS-0417]
+JP: 75 : 研究室横ダクト    ダミープラグ
+EN: 75 : Lab side duct   Dummy Plug
+[SYS-0418]
+JP: 74 : ヘブンズドア？    アダムについて
+EN: 74 : Heaven's Door?  About Adam
+[SYS-0419]
+JP: 73 : セントラルドグマ  レイについて
+EN: 73 : Central Dogma  About Rei
+[SYS-0420]
+JP: 72 : ＥＶＡ素体廃棄所  ＥＶＡの構造
+EN: 72 : Eva body dump  Eva structure
+[SYS-0421]
+JP: 71 : 出張ドイツ    アスカについて
+EN: 71 : Germany trip  About Asuka
+[SYS-0422]
+JP: 70 : 出張小笠原    第１始祖民族
+EN: 70 : Trip: Ogasawara 1st Anc
+[SYS-0423]
+JP: 69 : 出張南極      ロンギヌスの槍
+EN: 69 : Antarctic     Lance of Longinus
+[SYS-0424]
+JP: 68 : 出張第２支部  Ｓ２機関
+EN: 68 : Trip: Br2  S2 Engine
+[SYS-0425]
+JP: 67 : 出張京都      マルドック機関
+EN: 67 : Kyoto trip    Marduk Institute
+[SYS-0426]
+JP: 66 : ペナルティー暗殺４
+EN: 66 : Penalty Assassin 4
+[SYS-0427]
+JP: 65 : ペナルティー暗殺３
+EN: 65 : Penalty Assassin 3
+[SYS-0428]
+JP: 64 : ペナルティー暗殺２
+EN: 64 : Penalty Assassin 2
+[SYS-0429]
+JP: 63 : ペナルティー暗殺１
+EN: 63 : Penalty Assassin 1
+[SYS-0430]
+JP: 62 : 怒るゼーレ
+EN: 62 : SEELE Mad
+[SYS-0431]
+JP: 61 : 心理描写シリーズ、レイ
+EN: 61 : Psych series, Rei
+[SYS-0432]
+JP: 60 : 心理描写シリーズ、アスカ
+EN: 60 : Psych series, Asuka
+[SYS-0433]
+JP: 59 : 心理描写シリーズ、ミサト
+EN: 59 : Psych series, Misato
+[SYS-0434]
+JP: 58 : 心理描写シリーズ、シンジ
+EN: 58 : Psych series, Shinji
+[SYS-0435]
+JP: 57 : ケンスケ
+EN: 57 : Kensuke
+[SYS-0436]
+JP: 56 : トウジ
+EN: 56 : Toji
+[SYS-0437]
+JP: 55 : ヒカリ
+EN: 55 : Hikari
+[SYS-0438]
+JP: 51 : マヤ
+EN: 51 : Maya
+[SYS-0439]
+JP: 50 : リツコ
+EN: 50 : Ritsuko
+[SYS-0440]
+JP: 48 : ゲンドウ
+EN: 48 : Gendo
+[SYS-0441]
+JP: 47 : ミサト
+EN: 47 : Misato
+[SYS-0442]
+JP: 46 : レイ
+EN: 46 : Rei
+[SYS-0443]
+JP: 45 : アスカ
+EN: 45 : Asuka
+[SYS-0444]
+JP: 44 : シンジ
+EN: 44 : Shinji
+[SYS-0445]
+JP: 43 : 戦略自衛隊侵入（学生用）
+EN: 43 : JSSDF raid (student)
+[SYS-0446]
+JP: 42 : 戦略自衛隊侵入（ネルフ職員用）
+EN: 42 : JSSDF Raid (NERV staff)
+[SYS-0447]
+JP: 41 : カヲル登場
+EN: 41 : Kaworu
+[SYS-0448]
+JP: 39 : スカートが捲れる
+EN: 39 : Skirt Flips Up
+[SYS-0449]
+JP: 38 : 出会い頭にぶつかる
+EN: 38 : Bumping Into You
+[SYS-0450]
+JP: 37 : アンサンブル
+EN: 37 : Ensemble
+[SYS-0451]
+JP: 36 : チェロを弾く
+EN: 36 : Playing Cello
+[SYS-0452]
+JP: 31 : 綾波のふともも
+EN: 31 : Ayanami's Thighs
+[SYS-0453]
+JP: 30 : あなたはパイロットですか？
+EN: 30 : Are you a pilot?
+[SYS-0454]
+JP: 28 : 暗殺５（暗殺阻止）
+EN: 28 : Assassin 5 (stop)
+[SYS-0455]
+JP: 27 : 暗殺４（暗殺阻止）
+EN: 27 : Assassin 4 (stop)
+[SYS-0456]
+JP: 26 : 暗殺３（暗殺阻止）
+EN: 26 : Assassin 3 (stop)
+[SYS-0457]
+JP: 25 : 暗殺２（暗殺阻止）
+EN: 25 : Assassin 2 (stop)
+[SYS-0458]
+JP: 24 : 暗殺１（暗殺阻止）
+EN: 24 : Assassin 1 (stop)
+[SYS-0459]
+JP: 23 : 星を見る
+EN: 23 : Stargazing
+[SYS-0460]
+JP: 22 : ゼーレのやりとり５
+EN: 22 : SEELE Exchange 5
+[SYS-0461]
+JP: 21 : ゼーレのやりとり４
+EN: 21 : SEELE Exchange 4
+[SYS-0462]
+JP: 20 : ゼーレのやりとり３
+EN: 20 : SEELE Exchange 3
+[SYS-0463]
+JP: 19 : ゼーレのやりとり２
+EN: 19 : SEELE Exchange 2
+[SYS-0464]
+JP: 18 : ゼーレのやりとり１
+EN: 18 : SEELE Exchange 1
+[SYS-0465]
+JP: 17 : ＥＶＡ量産開始
+EN: 17 : MP Eva start
+[SYS-0466]
+JP: 16 : ロンギヌスの槍輸送
+EN: 16 : Lance Transport
+[SYS-0467]
+JP: 14 : アダムの輸送
+EN: 14 : Transporting Adam
+[SYS-0468]
+JP: 13 : ＪＡに横やり
+EN: 13 : Interfere J.A.
+[SYS-0469]
+JP: 12 : 使徒のサンプルを見る
+EN: 12 : View Angel Samples
+[SYS-0470]
+JP: 11 : イロウル登場
+EN: 11 : Ireul Appears
+[SYS-0471]
+JP: 10 : 初号機凍結
+EN: 10 : Frz U-01
+[SYS-0472]
+JP: 09 : 四号機をカヲルが召喚
+EN: 09 : Kaworu Calls Unit-04
+[SYS-0473]
+JP: 08 : バルディエル登場
+EN: 08 : Bardiel Appears
+[SYS-0474]
+JP: 07 : 参号機到着
+EN: 07 : U-03 lands
+[SYS-0475]
+JP: 06 : アメリカ支部消滅
+EN: 06 : US Branch Lost
+[SYS-0476]
+JP: 05 : アスカ登場
+EN: 05 : Asuka
+[SYS-0477]
+JP: 03 : イスラフェル登場、一回目
+EN: 03 : Israfel Appears, 1st time
+[SYS-0478]
+JP: 02 : ペンペンの発情
+EN: 02 : Pen Pen In Heat
+[SYS-0479]
+JP: 01 : ミサトの昇進
+EN: 01 : Misato Promoted
+[SYS-0480]
+JP: 098 : メインシャフト戦でシンジのエヴァが敗北（耐久度０）（後半）
+EN: 098 : Shinji's Eva loses in the main shaft (HP 0) (part 2)
+[SYS-0481]
+JP: 097 : ゼルエルに初めて中和されたとき
+EN: 097 : First time Zeruel neutralizes you
+[SYS-0482]
+JP: 096 : チャージゲージの説明（シナリオ１・サキエル戦用)
+EN: 096 : Charge gauge info (scenario 1, Sachiel battle)
+[SYS-0483]
+JP: 095 : ジオフロントに使徒が侵入（後半）
+EN: 095 : Angel enters Geofront (part 2)
+[SYS-0484]
+JP: 093 : 合体攻撃（自爆）
+EN: 093 : Combo atk (blow)
+[SYS-0485]
+JP: 092 : ダミーシステムを使用しろ
+EN: 092 : Use the dummy system
+[SYS-0486]
+JP: 091 : ロンギヌスの槍を使え
+EN: 091 : Use the Lance of Longinus
+[SYS-0487]
+JP: 090 : アンビリカルケーブル接続
+EN: 090 : Umbilical cable linked
+[SYS-0488]
+JP: 089 : アンビリカルケーブル切断
+EN: 089 : Umbilical cable cut
+[SYS-0489]
+JP: 086 : 移動指示の応用
+EN: 086 : Move order adv
+[SYS-0490]
+JP: 085 : 神経接続切断の説明
+EN: 085 : Nerve cut info
+[SYS-0491]
+JP: 084 : 接敵後の指示の説明
+EN: 084 : Orders after contact info
+[SYS-0492]
+JP: 083 : 移動指示の説明
+EN: 083 : Move order info
+[SYS-0493]
+JP: 082 : 使徒の動きの説明
+EN: 082 : Angel movement
+[SYS-0494]
+JP: 081 : 勝敗条件の説明
+EN: 081 : Win/lose info
+[SYS-0495]
+JP: 080 : 防御技の説明
+EN: 080 : Guard info
+[SYS-0496]
+JP: 079 : 暇のつぶし方
+EN: 079 : Killing Time
+[SYS-0497]
+JP: 078 : 他の兵装ビルの説明
+EN: 078 : Other armory info
+[SYS-0498]
+JP: 077 : 戦闘開始時　武器ビルの説明
+EN: 077 : Armory info at battle start
+[SYS-0499]
+JP: 076 : 敗北パターン３　体内電源が０になったとき
+EN: 076 : Loss pattern 3  internal power hits 0
+[SYS-0500]
+JP: 075 : 敗北パターン２　ゼロエリア突破
+EN: 075 : Loss 2  Zero Area breached
+[SYS-0501]
+JP: 074 : 敗北パターン１　初号機敗北
+EN: 074 : Loss pattern 1  Unit-01 down
+[SYS-0502]
+JP: 073 : 戦闘シミュレーション１クリア
+EN: 073 : Battle simulation 1 cleared
+[SYS-0503]
+JP: 072 : チャージ時間の説明（接近攻撃でダメージを与えたら）
+EN: 072 : Charge time info (after a melee hit lands)
+[SYS-0504]
+JP: 071 : ＡＴフィールド中和の説明
+EN: 071 : AT Field neutralize info
+[SYS-0505]
+JP: 070 : 耐久度ゲージの説明　※射撃武器の注意（シャムシエル戦）に内容変更。
+EN: 070 : Durability gauge info  *changed to ranged-weapon note (Shamshel)
+[SYS-0506]
+JP: 069 : 射撃武器が命中したら（射程内で発砲したら）
+EN: 069 : When a shot connects (fired in range)
+[SYS-0507]
+JP: 068 : 戦闘の復習　※内容を耐久度の説明に変更。
+EN: 068 : Battle review *now durability info.
+[SYS-0508]
+JP: 067 : アンビリカルケーブルの復習＆切断時の説明。
+EN: 067 : Umbilical cable review & cutting info.
+[SYS-0509]
+JP: 066 : 全域マップの起動方法
+EN: 066 : How to open the full map
+[SYS-0510]
+JP: 065 : 戦闘ルールの説明（勝利条件と敗北条件）
+EN: 065 : Battle rules (win and lose conditions)
+[SYS-0511]
+JP: 064 : 始めてダメージを受けたとき
+EN: 064 : The first time damage is taken
+[SYS-0512]
+JP: 063 : 始めてダメージを与えたとき
+EN: 063 : The first time damage is dealt
+[SYS-0513]
+JP: 062 : 視界に入ったら格闘戦の説明
+EN: 062 : Melee info once in sight
+[SYS-0514]
+JP: 061 : アンビリカルケーブルの説明２（切断）
+EN: 061 : Umbilical cable info 2 (cutting)
+[SYS-0515]
+JP: 060 : アンビリカルケーブルの説明１（移動範囲制限／電源ビルの繋ぎ変え）
+EN: 060 : Umbilical cable info 1 (move limit / switching power towers)
+[SYS-0516]
+JP: 059 : 使徒との接敵方法の説明（ミサトの移動指示）
+EN: 059 : How to engage angels (Misato's move order)
+[SYS-0517]
+JP: 058 : プレイヤーの目的説明＆移動操作説明
+EN: 058 : Objective info & move controls info
+[SYS-0518]
+JP: 040 : 移動指示中にケーブルＭＡＸになった場合
+EN: 040 : Cable hits MAX during a move order
+[SYS-0519]
+JP: 039 : メインシャフト戦でシンジのエヴァが敗北
+EN: 039 : Shinji's Eva loses in the main shaft
+[SYS-0520]
+JP: 032 : エヴァ量産機撃破
+EN: 032 : MP Eva destroyed
+[SYS-0521]
+JP: 030 : エヴァ戦闘不能
+EN: 030 : Eva disabled
+[SYS-0522]
+JP: 021 : イスラフェル合体
+EN: 021 : Israfel merges
+[SYS-0523]
+JP: 019 : カヲルが先にドグマへ
+EN: 019 : Kaworu to Dogma first
+[SYS-0524]
+JP: 018 : エヴァ量産機復活
+EN: 018 : MP Eva revived
+[SYS-0525]
+JP: 017 : 恫喝する
+EN: 017 : Threaten
+[SYS-0526]
+JP: 016 : 絞め殺されそうになる
+EN: 016 : Nearly strangled
+[SYS-0527]
+JP: 014 : 再充填、急いで！
+EN: 014 : Recharge, hurry!
+[SYS-0528]
+JP: 013 : 迎撃開始ライン侵入
+EN: 013 : Intercept line crossed
+[SYS-0529]
+JP: 012 : 仲間が戦闘不能
+EN: 012 : Ally down
+[SYS-0530]
+JP: 011 : 体内電源０です
+EN: 011 : Power is 0
+[SYS-0531]
+JP: 010 : 動かない…
+EN: 010 : It will not move
+[SYS-0532]
+JP: 009 : そろそろだな・・・
+EN: 009 : It is almost time...
+[SYS-0533]
+JP: 008 : 勝ったな（冬月）
+EN: 008 : We won (Fuyutsuki
+[SYS-0534]
+JP: 007 : ○○頼んだわよ
+EN: 007 : ○○, on you
+[SYS-0535]
+JP: 006 : 本部から撤退を
+EN: 006 : Withdraw from HQ
+[SYS-0536]
+JP: 005 : ジオフロントに使徒が侵入（前半）
+EN: 005 : Angel enters Geofront (part 1)
+[SYS-0537]
+JP: 043 : 移動指定ポイントに到着
+EN: 043 : Reached the move point
+[SYS-0538]
+JP: 042 : 使徒が国連軍を破壊した場合（ジオフロント戦用）
+EN: 042 : When an angel wrecks the UN force (Geofront)
+[SYS-0539]
+JP: 041 : 使徒が支援ビルを破壊した場合（ジオフロント戦用）
+EN: 041 : When an angel wrecks a support bldg (Geofront)
+[SYS-0540]
+JP: 040 : 使徒が国連軍にダメージを与えた場合（ジオフロント戦用）
+EN: 040 : When an angel damages the UN force (Geofront)
+[SYS-0541]
+JP: 039 : 国連軍が使徒にダメージを与えた場合（ジオフロント戦用）
+EN: 039 : When the UN force damages an angel (Geofront)
+[SYS-0542]
+JP: 038 : 使徒が支援ビルにダメージを与えた場合（ジオフロント戦用）
+EN: 038 : When an angel damages a support bldg (Geofront)
+[SYS-0543]
+JP: 037 : 兵装ビルが使徒にダメージを与えた場合（ジオフロント戦用）
+EN: 037 : When an armory damages an angel (Geofront battle)
+[SYS-0544]
+JP: 036 : ＪＡ２がＥＶＡ量産機からダメージを受けた場合
+EN: 036 : When J.A.2 is hurt by an MP Eva
+[SYS-0545]
+JP: 035 : ＪＡ２がＥＶＡ量産機にダメージを与えた場合
+EN: 035 : When J.A.2 damages an MP Eva
+[SYS-0546]
+JP: 034 : ＥＶＡ量産機が支援ビルを破壊した場合
+EN: 034 : When an MP Eva wrecks a support bldg
+[SYS-0547]
+JP: 033 : ＥＶＡ量産機が支援ビルにダメージを与えた場合
+EN: 033 : When an MP Eva damages a support bldg
+[SYS-0548]
+JP: 032 : 迎撃ビルがＥＶＡ量産機にダメージを与えた場合
+EN: 032 : When a tower damages an MP Eva
+[SYS-0549]
+JP: 031 : ＥＶＡがＥＶＡ量産機からダメージを受けた場合
+EN: 031 : When an EVA is hurt by an MP Eva
+[SYS-0550]
+JP: 030 : ＥＶＡがＥＶＡ量産機にダメージを与えた場合
+EN: 030 : When an EVA damages an MP Eva
+[SYS-0551]
+JP: 029 : 乗っ取られＥＶＡが国連軍を破壊した場合
+EN: 029 : When a hijacked EVA wrecks the UN force
+[SYS-0552]
+JP: 028 : 乗っ取られＥＶＡが兵装ビルを破壊した場合
+EN: 028 : When a hijacked EVA wrecks an armory
+[SYS-0553]
+JP: 027 : 乗っ取られＥＶＡが国連軍にダメージを与えた場合
+EN: 027 : When a hijacked EVA damages the UN force
+[SYS-0554]
+JP: 026 : 国連軍が乗っ取られＥＶＡにダメージを与えた場合
+EN: 026 : When the UN force damages a hijacked EVA
+[SYS-0555]
+JP: 025 : 乗っ取られＥＶＡが支援ビルにダメージを与えた場合
+EN: 025 : When a hijacked EVA damages a support bldg
+[SYS-0556]
+JP: 024 : 兵装ビルが乗っ取られＥＶＡにダメージを与えた場合
+EN: 024 : When an armory damages a hijacked EVA
+[SYS-0557]
+JP: 023 : ＥＶＡがＥＶＡにダメージを与えた場合
+EN: 023 : When an EVA damages an EVA
+[SYS-0558]
+JP: 022 : 再充填、急いで！（ＮＰＣ時）
+EN: 022 : Recharge, hurry! (NPC case)
+[SYS-0559]
+JP: 021 : 迎撃開始ライン侵入（ＮＰＣ時）
+EN: 021 : Intercept line crossed (NPC)
+[SYS-0560]
+JP: 020 : 体内電源０です（ＮＰＣ時）
+EN: 020 : Internal power is 0 (NPC)
+[SYS-0561]
+JP: 019 : 動かない…（ＮＰＣ時）
+EN: 019 : It will not move... (NPC)
+[SYS-0562]
+JP: 018 : アンビリカルケーブルを接続した時（ＮＰＣ時）
+EN: 018 : Umbilical cable linked (NPC case)
+[SYS-0563]
+JP: 017 : アンビリカルケーブルを切断した時（ＮＰＣ時）
+EN: 017 : Umbilical cable cut (NPC case)
+[SYS-0564]
+JP: 016 : 使徒が国連軍を破壊した場合
+EN: 016 : When an angel wrecks the UN force
+[SYS-0565]
+JP: 015 : 使徒が支援ビルを破壊した場合
+EN: 015 : Angel wrecks a support bldg
+[SYS-0566]
+JP: 014 : 使徒が国連軍にダメージを与えた場合
+EN: 014 : When an angel damages the UN force
+[SYS-9294]
+JP: 014 : 使徒が国連軍にダメージを与えた場合
+EN: You were told to↵eliminate me, weren't you.
+[SYS-0567]
+JP: 013 : 国連軍が使徒にダメージを与えた場合
+EN: 013 : When the UN force damages an angel
+[SYS-0568]
+JP: 012 : 使徒が支援ビルにダメージを与えた場合
+EN: 012 : When an angel damages a support bldg
+[SYS-0569]
+JP: 011 : 兵装ビルが使徒にダメージを与えた場合
+EN: 011 : When an armory damages an angel
+[SYS-0570]
+JP: 010 : ＥＶＡが使徒からダメージを受けた場合
+EN: 010 : When an EVA is hurt by an angel
+[SYS-0571]
+JP: 009 : ＥＶＡが使徒にダメージを与えた場合
+EN: 009 : When an EVA damages an angel
+[SYS-0572]
+JP: 008 : ○○は移動して
+EN: 008 : ○○, move
+[SYS-0573]
+JP: 007 : ○○はその場で待機
+EN: 007 : ○○, hold position
+[SYS-0575]
+JP: 005 : ○○は距離をとって射撃して
+EN: 005 : ○○, keep range and fire
+[SYS-0576]
+JP: 004 : ○○は接近戦よ
+EN: 004 : ○○, close in
+[SYS-0577]
+JP: 003 : ○○は退避して
+EN: 003 : ○○, fall back
+[SYS-0578]
+JP: 002 : ＡＴフィールド中和３（使徒の中和距離からエヴァが出た場合）
+EN: 002 : AT Field Neutralize 3 (Eva left the neutralize range)
+[SYS-0579]
+JP: 001 : ＡＴフィールド中和２（使徒残りＡＴフィールド無し）
+EN: 001 : AT Field Neutralize 2 (no angel AT field left)
+[SYS-0580]
+JP: 000 : ＡＴフィールド中和１（使徒残りＡＴフィールド有り）
+EN: 000 : AT Field Neutralize 1 (angel AT field remains)
+[SYS-0581]
+JP: 008 : 初号機凍結解除イベント
+EN: 008 : Unit-01 unfrozen event
+[SYS-0582]
+JP: 007 : 情報を選択した時
+EN: 007 : Info was selected
+[SYS-0583]
+JP: 005 : 「迎撃ポイント設定」の説明
+EN: 005 : "Set intercept point" info
+[SYS-0584]
+JP: 004 : エヴァを初めて選択した時
+EN: 004 : First Eva pick
+[SYS-0585]
+JP: 003 : 武器選択＆エヴァ配置
+EN: 003 : Weapon Choice & Eva Setup
+[SYS-0586]
+JP: 002 : パイロットの選択
+EN: 002 : Pilot Selection
+[SYS-0587]
+JP: 001 : アドバイスさせてくれたまえ
+EN: 001 : Let me give you advice
+[SYS-0588]
+JP: 057 : シンジのＡＴが１５以下になると…（ターミナルドグマ戦）
+EN: 057 : When Shinji's AT drops to 15 or less (Terminal Dogma)
+[SYS-0589]
+JP: 056 : ターミナルドグマ戦でのシンジとの会話ＡＴ２０％（セントラルドグマ戦）
+EN: 056 : Talk with Shinji at AT 20% (Central Dogma battle)
+[SYS-0590]
+JP: 055 : ターミナルドグマ戦でのシンジとの会話ＡＴ５０％（セントラルドグマ戦）
+EN: 055 : Talk with Shinji at AT 50% (Central Dogma battle)
+[SYS-0591]
+JP: 054 : ターミナルドグマ戦でのシンジとの会話ＡＴ８０％（セントラルドグマ戦）
+EN: 054 : Talk with Shinji at AT 80% (Central Dogma battle)
+[SYS-0592]
+JP: 053 : ターミナルドグマ戦でのシンジとの会話ＡＴ２０％（ターミナルドグマ戦）
+EN: 053 : Talk with Shinji at AT 20% (Terminal Dogma battle)
+[SYS-0593]
+JP: 052 : ターミナルドグマ戦でのシンジとの会話ＡＴ５０％（ターミナルドグマ戦）
+EN: 052 : Talk with Shinji at AT 50% (Terminal Dogma battle)
+[SYS-0594]
+JP: 051 : ターミナルドグマ戦でのシンジとの会話ＡＴ８０％（ターミナルドグマ戦）
+EN: 051 : Talk with Shinji at AT 80% (Terminal Dogma battle)
+[SYS-0595]
+JP: 050 : ターミナルドグマ戦に突入した場合
+EN: 050 : Entering Terminal Dogma battle
+[SYS-0596]
+JP: 049 : カヲルの敵意が０になった場合（和解勝利）
+EN: 049 : Kaworu's hostility hits 0 (peace win)
+[SYS-0597]
+JP: 048 : カヲルの敵意２０％状態アナウンス（セントラルドグマ戦）
+EN: 048 : Kaworu's hostility at 20% (Central Dogma battle)
+[SYS-0598]
+JP: 047 : カヲルの敵意５０％状態アナウンス（セントラルドグマ戦）
+EN: 047 : Kaworu's hostility at 50% (Central Dogma battle)
+[SYS-0599]
+JP: 046 : カヲルの敵意８０％状態アナウンス（セントラルドグマ戦）
+EN: 046 : Kaworu's hostility at 80% (Central Dogma battle)
+[SYS-0600]
+JP: 045 : ４５：僕は…、君と生きたいんだ
+EN: 045 : 45: I... want to live with you
+[SYS-0601]
+JP: 044 : ４４：行かないで！！
+EN: 044 : 44: Do not go!!
+[SYS-0602]
+JP: 043 : ４３：そんなの嫌だ
+EN: 043 : 43: I do not want that
+[SYS-0603]
+JP: 042 : ４２：行かないって、言って！！
+EN: 042 : 42: Say that you will not go!!
+[SYS-0604]
+JP: 041 : ４１：でも、傷つけたくない
+EN: 041 : 41: But I do not want to hurt you
+[SYS-0605]
+JP: 040 : ４０：君を傷つけたくない
+EN: 040 : 40: I will not hurt you
+[SYS-0606]
+JP: 039 : ３９：君とは戦いたくない
+EN: 039 : 39: I will not fight you
+[SYS-0607]
+JP: 038 : ３８：行かないで、行かないで！！
+EN: 038 : 38: Do not go, please do not go!!
+[SYS-0608]
+JP: 037 : ３７：行くなら、本気で僕を倒せよ
+EN: 037 : 37: If you go, beat me for real
+[SYS-9293]
+JP: 037 : ３７：行くなら、本気で僕を倒せよ
+EN: Understood, Kaworu-kun. Watch the↵timing of the Angel's attacks.
+[SYS-0609]
+JP: 035 : ３５：君と戦うなら死んだ方がいい
+EN: 035 : 35: I would sooner die than fight
+[SYS-0610]
+JP: 034 : ３４：いっそ殺してよ
+EN: 034 : 34: Just kill me, then
+[SYS-0611]
+JP: 033 : ３３：そんなの信用できない
+EN: 033 : 33: I cannot trust that
+[SYS-0612]
+JP: 032 : ３２：なんで僕の前に現われたの
+EN: 032 : 32: Why did you appear before me
+[SYS-0613]
+JP: 031 : ３１：どうして？
+EN: 031 : 31: Why?
+[SYS-0614]
+JP: 030 : ３０：卑怯だよ
+EN: 030 : 30: Unfair
+[SYS-0615]
+JP: 029 : ２９：僕と友達になってもう一度
+EN: 029 : 29: Be my friend once again
+[SYS-0616]
+JP: 028 : ２８：そんなの、逃げでしかないよ
+EN: 028 : 28: That is nothing but escape
+[SYS-0617]
+JP: 027 : ２７：君は僕にとって必要な人間なんだ
+EN: 027 : 27: You are someone I need in my life
+[SYS-0618]
+JP: 026 : ２６：君が使徒でも構わない
+EN: 026 : 26: Angel or not, I do not care
+[SYS-0619]
+JP: 025 : ２５：一緒にやり直せばいい
+EN: 025 : 25: We could start over together
+[SYS-0620]
+JP: 024 : ２４：わからないよ
+EN: 024 : 24: I do not understand
+[SYS-0621]
+JP: 023 : ２３：どうして死にたいの
+EN: 023 : 23: Why want to die
+[SYS-0622]
+JP: 022 : ２２：生きていてうれしいの
+EN: 022 : 22: Are you glad you are alive
+[SYS-0623]
+JP: 021 : ２１：なのに、何故
+EN: 021 : 21: And yet, why

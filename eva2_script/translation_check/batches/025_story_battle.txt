@@ -1,0 +1,1131 @@
+### BA046     [Battle callout]
+[BA046-0002] Aoba
+JP: エヴァ初号機、↵ΑΤフィールド中和開始！
+EN: Eva Unit-01, A.T. Field↵neutralization start!
+[BA046-0003] Staff (male)
+JP: エヴァ初号機、↵ΑΤフィールド中和開始！
+EN: Eva Unit-01, A.T. Field↵neutralization start!
+[BA046-0005] Aoba
+JP: エヴァシリーズ、↵残留ΑΤフィールド$g。↵初号機、残留ΑΤフィールド$h。
+EN: Eva Series, residual↵A.T. Field $g. Unit-01,↵residual A.T. Field $h.
+[BA046-0006] Staff (male)
+JP: エヴァシリーズ、↵残留ΑΤフィールド$g。↵初号機、残留ΑΤフィールド$h。
+EN: Eva Series, residual↵A.T. Field $g. Unit-01,↵residual A.T. Field $h.
+[BA046-0010] Aoba
+JP: エヴァ弐号機、↵ΑΤフィールド中和開始！
+EN: Eva Unit-02, A.T. Field↵neutralization start!
+[BA046-0011] Staff (male)
+JP: エヴァ弐号機、↵ΑΤフィールド中和開始！
+EN: Eva Unit-02, A.T. Field↵neutralization start!
+[BA046-0013] Aoba
+JP: エヴァシリーズ、↵残留ΑΤフィールド$g。↵弐号機、残留ΑΤフィールド$h。
+EN: Eva Series, residual↵A.T. Field $g. Unit-02,↵residual A.T. Field $h.
+[BA046-0014] Staff (male)
+JP: エヴァシリーズ、↵残留ΑΤフィールド$g。↵弐号機、残留ΑΤフィールド$h。
+EN: Eva Series, residual↵A.T. Field $g. Unit-02,↵residual A.T. Field $h.
+[BA046-0018] Aoba
+JP: エヴァ零号機、↵ΑΤフィールド中和開始！
+EN: Eva Unit-00, A.T. Field↵neutralization start!
+[BA046-0019] Staff (male)
+JP: エヴァ零号機、↵ΑΤフィールド中和開始！
+EN: Eva Unit-00, A.T. Field↵neutralization start!
+[BA046-0021] Aoba
+JP: エヴァシリーズ、↵残留ΑΤフィールド$g。↵零号機、残留ΑΤフィールド$h。
+EN: Eva Series, residual↵A.T. Field $g. Unit-00,↵residual A.T. Field $h.
+[BA046-0022] Staff (male)
+JP: エヴァシリーズ、↵残留ΑΤフィールド$g。↵零号機、残留ΑΤフィールド$h。
+EN: Eva Series, residual↵A.T. Field $g. Unit-00,↵residual A.T. Field $h.
+[BA046-0026] Aoba
+JP: エヴァ参号機、↵ΑΤフィールド中和開始！
+EN: Eva Unit-03, A.T. Field↵neutralization start!
+[BA046-0027] Staff (male)
+JP: エヴァ参号機、↵ΑΤフィールド中和開始！
+EN: Eva Unit-03, A.T. Field↵neutralization start!
+[BA046-9078] Staff (male)
+JP: エヴァ参号機、↵ΑΤフィールド中和開始！
+EN: And it's just getting↵interesting... What↵a boring person.
+[BA046-0029] Aoba
+JP: エヴァシリーズ、↵残留ΑΤフィールド$g。↵参号機、残留ΑΤフィールド$h。
+EN: Eva Series, residual↵A.T. Field $g. Unit-03,↵residual A.T. Field $h.
+[BA046-0030] Staff (male)
+JP: エヴァシリーズ、↵残留ΑΤフィールド$g。↵参号機、残留ΑΤフィールド$h。
+EN: Eva Series, residual↵A.T. Field $g. Unit-03,↵residual A.T. Field $h.
+[BA046-0034] Aoba
+JP: エヴァ四号機、↵ΑΤフィールド中和開始！
+EN: Eva Unit-04, A.T. Field↵neutralization start!
+[BA046-0035] Staff (male)
+JP: エヴァ四号機、↵ΑΤフィールド中和開始！
+EN: Eva Unit-04, A.T. Field↵neutralization start!
+[BA046-0037] Aoba
+JP: エヴァシリーズ、↵残留ΑΤフィールド$g。↵四号機、残留ΑΤフィールド$h。
+EN: Eva Series, residual↵A.T. Field $g. Unit-04,↵residual A.T. Field $h.
+[BA046-0038] Staff (male)
+JP: エヴァシリーズ、↵残留ΑΤフィールド$g。↵四号機、残留ΑΤフィールド$h。
+EN: Eva Series, residual↵A.T. Field $g. Unit-04,↵residual A.T. Field $h.
+
+### BA047     [Battle callout]
+[BA047-0002] Maya
+JP: 初号機のシールドが↵破壊されました！
+EN: Unit-01's shield↵has been destroyed!
+[BA047-0003] Staff (female)
+JP: 初号機のシールドが↵破壊されました！
+EN: Unit-01's shield↵has been destroyed!
+[BA047-0007] Maya
+JP: 弐号機のシールドが↵破壊されました！
+EN: Unit-02's shield↵has been destroyed!
+[BA047-0008] Staff (female)
+JP: 弐号機のシールドが↵破壊されました！
+EN: Unit-02's shield↵has been destroyed!
+[BA047-0012] Maya
+JP: 零号機のシールドが↵破壊されました！
+EN: Unit-00's shield↵has been destroyed!
+[BA047-0013] Staff (female)
+JP: 零号機のシールドが↵破壊されました！
+EN: Unit-00's shield↵has been destroyed!
+[BA047-0017] Maya
+JP: 参号機のシールドが↵破壊されました！
+EN: Unit-03's shield↵has been destroyed!
+[BA047-0018] Staff (female)
+JP: 参号機のシールドが↵破壊されました！
+EN: Unit-03's shield↵has been destroyed!
+[BA047-0022] Maya
+JP: 四号機のシールドが↵破壊されました！
+EN: Unit-04's shield↵has been destroyed!
+[BA047-9076] Maya
+JP: 四号機のシールドが↵破壊されました！
+EN: How about you?↵Your body okay?
+[BA047-0023] Staff (female)
+JP: 四号機のシールドが↵破壊されました！
+EN: Unit-04's shield↵has been destroyed!
+
+### BA048     [Battle callout]
+[BA048-0002] Misato
+JP: 初号機、移動して！
+EN: Unit-01, get moving!
+[BA048-0003] Fuyutsuki
+JP: 初号機、移動！
+EN: Unit-01, move!
+[BA048-0004] Staff (female)
+JP: 初号機、移動して下さい！
+EN: Unit-01, please move!
+[BA048-0007] Misato
+JP: 弐号機、移動して！
+EN: Unit-02, move!
+[BA048-0008] Fuyutsuki
+JP: 弐号機、移動！
+EN: Unit-02, move!
+[BA048-0009] Staff (female)
+JP: 弐号機、移動して下さい！
+EN: Unit-02, please move!
+[BA048-0012] Misato
+JP: 零号機、移動して！
+EN: Unit-00, move!
+[BA048-0013] Fuyutsuki
+JP: 零号機、移動！
+EN: Unit-00, move!
+[BA048-0014] Staff (female)
+JP: 零号機、移動して下さい！
+EN: Unit-00, please move!
+[BA048-0017] Misato
+JP: 参号機、移動して！
+EN: Unit-03, move!
+[BA048-0018] Fuyutsuki
+JP: 参号機、移動！
+EN: Unit-03, move!
+[BA048-0019] Staff (female)
+JP: 参号機、移動して下さい！
+EN: Unit-03, please move!
+[BA048-0022] Misato
+JP: 四号機、移動して！
+EN: Unit-04, move!
+[BA048-0023] Fuyutsuki
+JP: 四号機、移動！
+EN: Unit-04, move!
+[BA048-0024] Staff (female)
+JP: 四号機、移動して下さい！
+EN: Unit-04, please move!
+[BA048-0027] Misato
+JP: エヴァ両機、移動して！
+EN: Both Evas, move!
+[BA048-0028] Fuyutsuki
+JP: エヴァ両機、移動！
+EN: Both Evas, move!
+[BA048-0029] Staff (female)
+JP: エヴァ両機、移動して下さい！
+EN: Both Evas, please move!
+
+### D001  パレットライフル攻撃デモ   [Battle callout]
+[D001-0003] Shinji
+JP: このぉ！
+EN: Damn you!
+[D001-0004] Shinji
+JP: 行けぇ！！
+EN: Go!!
+[D001-0005] Shinji
+JP: よぉし！！
+EN: All right!!
+[D001-0008] Asuka
+JP: 見てらっしゃい！！
+EN: Just you watch!!
+[D001-0009] Asuka
+JP: 覚悟なさい！！
+EN: Prepare yourself!!
+[D001-0010] Asuka
+JP: これでも食らえ！！
+EN: Eat this!!
+[D001-0013] Rei
+JP: 今だわ…。
+EN: Now is the time...
+[D001-0014] Rei
+JP: 今だわ…。
+EN: Now is the time...
+[D001-0015] Rei
+JP: 捉えた…。
+EN: Got a lock on it...
+[D001-0018] Toji
+JP: しばいたるわ！！
+EN: I'm gonna kick your ass!!
+[D001-0019] Toji
+JP: 見とれよ、ワレェ！！
+EN: Watch this, you bastard!!
+[D001-0020] Toji
+JP: いっちょ、いわしたろか！！
+EN: Time to bust some heads!!
+[D001-0023] Kaworu
+JP: 今だ…。
+EN: Now...
+[D001-0024] Kaworu
+JP: 手加減なしだよ…。
+EN: No holding back...
+[D001-0025] Kaworu
+JP: チャンス！！
+EN: Got an opening!!!
+
+### D002  垂直チョップ攻撃デモ   [Battle callout]
+[D002-0003] Shinji
+JP: このぉ！
+EN: Damn you!
+[D002-0004] Shinji
+JP: 行けぇ！！
+EN: Go!!
+[D002-0005] Shinji
+JP: よぉし！！
+EN: All right!!
+[D002-0008] Asuka
+JP: 見てらっしゃい！！
+EN: Just you watch!!
+[D002-0009] Asuka
+JP: 覚悟なさい！！
+EN: Prepare yourself!!
+[D002-0010] Asuka
+JP: これでも食らえ！！
+EN: Eat this!!
+[D002-0013] Rei
+JP: 今だわ…。
+EN: Now is the time...
+[D002-0014] Rei
+JP: 今だわ…。
+EN: Now is the time...
+[D002-0015] Rei
+JP: 捉えた…。
+EN: Got a lock on it...
+[D002-0018] Toji
+JP: しばいたるわ！！
+EN: I'm gonna kick your ass!!
+[D002-0019] Toji
+JP: 見とれよ、ワレェ！！
+EN: Watch this, you bastard!!
+[D002-0020] Toji
+JP: いっちょ、いわしたろか！！
+EN: Time to bust some heads!!
+[D002-0023] Kaworu
+JP: 今だ…。
+EN: Now...
+[D002-0024] Kaworu
+JP: 手加減なしだよ…。
+EN: No holding back...
+[D002-0025] Kaworu
+JP: チャンス！！
+EN: Got an opening!!!
+
+### D003  水平チョップ攻撃デモ   [Battle callout]
+[D003-0003] Shinji
+JP: このぉ！
+EN: Damn you!
+[D003-0004] Shinji
+JP: 行けぇ！！
+EN: Go!!
+[D003-0005] Shinji
+JP: よぉし！！
+EN: All right!!
+[D003-0008] Asuka
+JP: 見てらっしゃい！！
+EN: Just you watch!!
+[D003-0009] Asuka
+JP: 覚悟なさい！！
+EN: Prepare yourself!!
+[D003-0010] Asuka
+JP: これでも食らえ！！
+EN: Eat this!!
+[D003-0013] Rei
+JP: 今だわ…。
+EN: Now is the time...
+[D003-0014] Rei
+JP: 今だわ…。
+EN: Now is the time...
+[D003-0015] Rei
+JP: 捉えた…。
+EN: Got a lock on it...
+[D003-0018] Toji
+JP: しばいたるわ！！
+EN: I'm gonna kick your ass!!
+[D003-0019] Toji
+JP: 見とれよ、ワレェ！！
+EN: Watch this, you bastard!!
+[D003-0020] Toji
+JP: いっちょ、いわしたろか！！
+EN: Time to bust some heads!!
+[D003-0023] Kaworu
+JP: 今だ…。
+EN: Now...
+[D003-0024] Kaworu
+JP: 手加減なしだよ…。
+EN: No holding back...
+[D003-0025] Kaworu
+JP: チャンス！！
+EN: Got an opening!!!
+
+### D004  まわし蹴り攻撃デモ   [Battle callout]
+[D004-0003] Shinji
+JP: このぉ！
+EN: Damn you!
+[D004-0004] Shinji
+JP: 行けぇ！！
+EN: Go!!
+[D004-0005] Shinji
+JP: よぉし！！
+EN: All right!!
+[D004-0008] Asuka
+JP: 見てらっしゃい！！
+EN: Just you watch!!
+[D004-0009] Asuka
+JP: 覚悟なさい！！
+EN: Prepare yourself!!
+[D004-0010] Asuka
+JP: これでも食らえ！！
+EN: Eat this!!
+[D004-0013] Rei
+JP: 今だわ…。
+EN: Now is the time...
+[D004-0014] Rei
+JP: 今だわ…。
+EN: Now is the time...
+[D004-0015] Rei
+JP: 捉えた…。
+EN: Got a lock on it...
+[D004-0018] Toji
+JP: しばいたるわ！！
+EN: I'm gonna kick your ass!!
+[D004-0019] Toji
+JP: 見とれよ、ワレェ！！
+EN: Watch this, you bastard!!
+[D004-0020] Toji
+JP: いっちょ、いわしたろか！！
+EN: Time to bust some heads!!
+[D004-0023] Kaworu
+JP: 今だ…。
+EN: Now...
+[D004-0024] Kaworu
+JP: 手加減なしだよ…。
+EN: No holding back...
+[D004-0025] Kaworu
+JP: チャンス！！
+EN: Got an opening!!!
+
+### D005  １６文キック攻撃デモ   [Battle callout]
+[D005-0003] Shinji
+JP: このぉ！
+EN: Damn you!
+[D005-0004] Shinji
+JP: 行けぇ！！
+EN: Go!!
+[D005-0005] Shinji
+JP: よぉし！！
+EN: All right!!
+[D005-0008] Asuka
+JP: 見てらっしゃい！！
+EN: Just you watch!!
+[D005-0009] Asuka
+JP: 覚悟なさい！！
+EN: Prepare yourself!!
+[D005-0010] Asuka
+JP: これでも食らえ！！
+EN: Eat this!!
+[D005-0013] Rei
+JP: 今だわ…。
+EN: Now is the time...
+[D005-0014] Rei
+JP: 今だわ…。
+EN: Now is the time...
+[D005-0015] Rei
+JP: 捉えた…。
+EN: Got a lock on it...
+[D005-0018] Toji
+JP: しばいたるわ！！
+EN: I'm gonna kick your ass!!
+[D005-0019] Toji
+JP: 見とれよ、ワレェ！！
+EN: Watch this, you bastard!!
+[D005-0020] Toji
+JP: いっちょ、いわしたろか！！
+EN: Time to bust some heads!!
+[D005-0023] Kaworu
+JP: 今だ…。
+EN: Now...
+[D005-0024] Kaworu
+JP: 手加減なしだよ…。
+EN: No holding back...
+[D005-0025] Kaworu
+JP: チャンス！！
+EN: Got an opening!!!
+
+### D008  プログナイフ斬り攻撃デモ   [Battle callout]
+[D008-0003] Shinji
+JP: このぉ！
+EN: Damn you!
+[D008-0004] Shinji
+JP: 行けぇ！！
+EN: Go!!
+[D008-0005] Shinji
+JP: よぉし！！
+EN: All right!!
+[D008-0008] Asuka
+JP: 見てらっしゃい！！
+EN: Just you watch!!
+[D008-0009] Asuka
+JP: 覚悟なさい！！
+EN: Prepare yourself!!
+[D008-0010] Asuka
+JP: これでも食らえ！！
+EN: Eat this!!
+[D008-0013] Rei
+JP: 零号機、行きます…。
+EN: Unit 0, launching...
+[D008-0014] Rei
+JP: 今だわ…。
+EN: Now is the time...
+[D008-0015] Rei
+JP: 捉えた…。
+EN: Got a lock on it...
+[D008-0018] Toji
+JP: しばいたるわ！！
+EN: I'm gonna kick your ass!!
+[D008-0019] Toji
+JP: 見とれよ、ワレェ！！
+EN: Watch this, you bastard!!
+[D008-0020] Toji
+JP: いっちょ、いわしたろか！！
+EN: Time to bust some heads!!
+[D008-0023] Kaworu
+JP: 今だ…。
+EN: Now...
+[D008-0024] Kaworu
+JP: 手加減なしだよ…。
+EN: No holding back...
+[D008-0025] Kaworu
+JP: チャンス！！
+EN: Got an opening!!!
+
+### D009  プログナイフ突き攻撃デモ   [Battle callout]
+[D009-0003] Shinji
+JP: このぉ！
+EN: Damn you!
+[D009-0004] Shinji
+JP: 行けぇ！！
+EN: Go!!
+[D009-0005] Shinji
+JP: よぉし！！
+EN: All right!!
+[D009-0008] Asuka
+JP: 見てらっしゃい！！
+EN: Just you watch!!
+[D009-0009] Asuka
+JP: 覚悟なさい！！
+EN: Prepare yourself!!
+[D009-0010] Asuka
+JP: これでも食らえ！！
+EN: Eat this!!
+[D009-0013] Rei
+JP: 捉えた…。
+EN: Got a lock on it...
+[D009-0014] Rei
+JP: 今だわ…。
+EN: Now is the time...
+[D009-0015] Rei
+JP: 捉えた…。
+EN: Got a lock on it...
+[D009-0018] Toji
+JP: しばいたるわ！！
+EN: I'm gonna kick your ass!!
+[D009-0019] Toji
+JP: 見とれよ、ワレェ！！
+EN: Watch this, you bastard!!
+[D009-0020] Toji
+JP: いっちょ、いわしたろか！！
+EN: Time to bust some heads!!
+[D009-0023] Kaworu
+JP: 今だ…。
+EN: Now...
+[D009-0024] Kaworu
+JP: 手加減なしだよ…。
+EN: No holding back...
+[D009-0025] Kaworu
+JP: チャンス！！
+EN: Got an opening!!!
+
+### D010  サキエル光の槍ダメージデモ   [Battle callout]
+[D010-0003] Shinji
+JP: わぁぁっ！
+EN: Aaaah!
+[D010-0004] Shinji
+JP: わぁぁっ！
+EN: Aaaah!
+[D010-0005] Shinji
+JP: わぁぁっ！
+EN: Aaaah!
+[D010-0008] Asuka
+JP: キャー！
+EN: Kyaa!
+[D010-0009] Asuka
+JP: キャー！
+EN: Kyaa!
+[D010-0010] Asuka
+JP: キャー！
+EN: Kyaa!
+[D010-0013] Rei
+JP: ……っ！
+EN: Ngh!
+[D010-0014] Rei
+JP: きゃぁぁぁ…！！
+EN: Kyaaaaa...!!
+[D010-0015] Rei
+JP: くっ…！！
+EN: Ngh...!!
+[D010-0018] Toji
+JP: …んがっ！？
+EN: ...Gagh?!
+[D010-0019] Toji
+JP: …んがっ！？
+EN: ...Gagh?!
+[D010-0020] Toji
+JP: …んがっ！？
+EN: ...Gagh?!
+[D010-0023] Kaworu
+JP: ………うっ！
+EN: ...Ugh!
+[D010-0024] Kaworu
+JP: ………うっ！
+EN: ...Ugh!
+[D010-0025] Kaworu
+JP: ………うっ！
+EN: ...Ugh!
+
+### D011     [Battle callout]
+[D011-0003] Shinji
+JP: わぁぁっ！
+EN: Aaaah!
+[D011-0004] Shinji
+JP: くぁぁっ！！
+EN: Gah!!
+[D011-0005] Shinji
+JP: わぁぁっ！
+EN: Aaaah!
+[D011-0008] Asuka
+JP: キャー！
+EN: Kyaa!
+[D011-0009] Asuka
+JP: きゃうッ！！
+EN: Gyaaaah!!
+[D011-0010] Asuka
+JP: きゃうッ！！
+EN: Gyaaaah!!
+[D011-0013] Rei
+JP: ……っ！
+EN: Ngh!
+[D011-0014] Rei
+JP: ……っ！
+EN: Ngh!
+[D011-0015] Rei
+JP: くっ…！！
+EN: Ngh...!!
+[D011-0018] Toji
+JP: ぎゃあ！！
+EN: Gyaaa!!
+[D011-0019] Toji
+JP: ぎゃあ！！
+EN: Gyaaa!!
+[D011-0020] Toji
+JP: ぎゃあ！！
+EN: Gyaaa!!
+[D011-0023] Kaworu
+JP: ………うっ！
+EN: ...Ugh!
+[D011-0024] Kaworu
+JP: ぐあっ！！
+EN: Guah!!
+[D011-0025] Kaworu
+JP: ………うっ！
+EN: ...Ugh!
+
+### D014  ポジトロンライフル攻撃デモ   [Battle callout]
+[D014-0003] Shinji
+JP: このぉ！
+EN: Damn you!
+[D014-0004] Shinji
+JP: 行けぇ！！
+EN: Go!!
+[D014-0005] Shinji
+JP: よぉし！！
+EN: All right!!
+[D014-0008] Asuka
+JP: 見てらっしゃい！！
+EN: Just you watch!!
+[D014-0009] Asuka
+JP: 覚悟なさい！！
+EN: Prepare yourself!!
+[D014-0010] Asuka
+JP: これでも食らえ！！
+EN: Eat this!!
+[D014-0013] Rei
+JP: 零号機、行きます…。
+EN: Unit 0, launching...
+[D014-0014] Rei
+JP: 今だわ…。
+EN: Now is the time...
+[D014-0015] Rei
+JP: 捉えた…。
+EN: Got a lock on it...
+[D014-0018] Toji
+JP: しばいたるわ！！
+EN: I'm gonna kick your ass!!
+[D014-0019] Toji
+JP: 見とれよ、ワレェ！！
+EN: Watch this, you bastard!!
+[D014-0020] Toji
+JP: いっちょ、いわしたろか！！
+EN: Time to bust some heads!!
+[D014-9077] Toji
+JP: いっちょ、いわしたろか！！
+EN: (Pen Pen, you really↵are such a good boy….)
+[D014-0023] Kaworu
+JP: 今だ…。
+EN: Now...
+[D014-0024] Kaworu
+JP: 手加減なしだよ…。
+EN: No holding back...
+[D014-0025] Kaworu
+JP: チャンス！！
+EN: Got an opening!!!
+
+### D016  サキエル怪光線ダメージデモ   [Battle callout]
+[D016-0003] Shinji
+JP: わぁぁっ！
+EN: Aaaah!
+[D016-0004] Shinji
+JP: くぁぁっ！！
+EN: Gah!!
+[D016-0005] Shinji
+JP: わぁぁっ！
+EN: Aaaah!
+[D016-0008] Asuka
+JP: キャー！
+EN: Kyaa!
+[D016-0009] Asuka
+JP: きゃうッ！！
+EN: Gyaaaah!!
+[D016-0010] Asuka
+JP: あああああッ…！！
+EN: Aaaaaah...!!
+[D016-0013] Rei
+JP: ……っ！
+EN: Ngh!
+[D016-0014] Rei
+JP: きゃぁぁぁ…！！
+EN: Kyaaaaa...!!
+[D016-0015] Rei
+JP: くっ…！！
+EN: Ngh...!!
+[D016-0018] Toji
+JP: …んがっ！？
+EN: ...Gagh?!
+[D016-0019] Toji
+JP: うあっ…！？
+EN: Uah...!?
+[D016-0020] Toji
+JP: うあっ…！？
+EN: Uah...!?
+[D016-0023] Kaworu
+JP: ………うっ！
+EN: ...Ugh!
+[D016-0024] Kaworu
+JP: ………うっ！
+EN: ...Ugh!
+[D016-0025] Kaworu
+JP: ぐあっ！！
+EN: Guah!!
+
+### D017  サキエルパンチダメージデモ   [Battle callout]
+[D017-0003] Shinji
+JP: わぁぁっ！
+EN: Aaaah!
+[D017-0004] Shinji
+JP: くぁぁっ！！
+EN: Gah!!
+[D017-0005] Shinji
+JP: わぁぁっ！
+EN: Aaaah!
+[D017-0008] Asuka
+JP: キャー！
+EN: Kyaa!
+[D017-0009] Asuka
+JP: きゃうッ！！
+EN: Gyaaaah!!
+[D017-0010] Asuka
+JP: あああああッ…！！
+EN: Aaaaaah...!!
+[D017-0013] Rei
+JP: ……っ！
+EN: Ngh!
+[D017-0014] Rei
+JP: きゃぁぁぁ…！！
+EN: Kyaaaaa...!!
+[D017-0015] Rei
+JP: くっ…！！
+EN: Ngh...!!
+[D017-0018] Toji
+JP: …んがっ！？
+EN: ...Gagh?!
+[D017-0019] Toji
+JP: うあっ…！？
+EN: Uah...!?
+[D017-0020] Toji
+JP: うあっ…！？
+EN: Uah...!?
+[D017-0023] Kaworu
+JP: ………うっ！
+EN: ...Ugh!
+[D017-0024] Kaworu
+JP: ………うっ！
+EN: ...Ugh!
+[D017-0025] Kaworu
+JP: ぐあっ！！
+EN: Guah!!
+
+### D018  バルディエル跳び蹴りダメージデモ   [Battle callout]
+[D018-0003] Shinji
+JP: わぁぁっ！
+EN: Aaaah!
+[D018-0004] Shinji
+JP: わぁぁっ！
+EN: Aaaah!
+[D018-0005] Shinji
+JP: わぁぁっ！
+EN: Aaaah!
+[D018-0008] Asuka
+JP: キャー！
+EN: Kyaa!
+[D018-0009] Asuka
+JP: キャー！
+EN: Kyaa!
+[D018-0010] Asuka
+JP: キャー！
+EN: Kyaa!
+[D018-0013] Rei
+JP: ……っ！
+EN: Ngh!
+[D018-0014] Rei
+JP: ……っ！
+EN: Ngh!
+[D018-0015] Rei
+JP: ……っ！
+EN: Ngh!
+[D018-0018] Kaworu
+JP: ………うっ！
+EN: ...Ugh!
+[D018-0019] Kaworu
+JP: ………うっ！
+EN: ...Ugh!
+[D018-0020] Kaworu
+JP: ………うっ！
+EN: ...Ugh!
+
+### D019  スナイパーライフル攻撃デモ   [Battle callout]
+[D019-0003] Shinji
+JP: このぉ！
+EN: Damn you!
+[D019-0004] Shinji
+JP: 行けぇ！！
+EN: Go!!
+[D019-0005] Shinji
+JP: よぉし！！
+EN: All right!!
+[D019-0008] Asuka
+JP: 見てらっしゃい！！
+EN: Just you watch!!
+[D019-0009] Asuka
+JP: 覚悟なさい！！
+EN: Prepare yourself!!
+[D019-0010] Asuka
+JP: これでも食らえ！！
+EN: Eat this!!
+[D019-0013] Rei
+JP: 零号機、行きます…。
+EN: Unit 0, launching...
+[D019-0014] Rei
+JP: 今だわ…。
+EN: Now is the time...
+[D019-0015] Rei
+JP: 捉えた…。
+EN: Got a lock on it...
+[D019-0018] Toji
+JP: しばいたるわ！！
+EN: I'm gonna kick your ass!!
+[D019-0019] Toji
+JP: 見とれよ、ワレェ！！
+EN: Watch this, you bastard!!
+[D019-0020] Toji
+JP: いっちょ、いわしたろか！！
+EN: Time to bust some heads!!
+[D019-0023] Kaworu
+JP: 今だ…。
+EN: Now...
+[D019-0024] Kaworu
+JP: 手加減なしだよ…。
+EN: No holding back...
+[D019-0025] Kaworu
+JP: チャンス！！
+EN: Got an opening!!!
+
+### D021  バルディエルタックルダメージデモ   [Battle callout]
+[D021-0003] Shinji
+JP: わぁぁっ！
+EN: Aaaah!
+[D021-0004] Shinji
+JP: くぁぁっ！！
+EN: Gah!!
+[D021-0005] Shinji
+JP: わぁぁっ！
+EN: Aaaah!
+[D021-0008] Asuka
+JP: キャー！
+EN: Kyaa!
+[D021-0009] Asuka
+JP: きゃうッ！！
+EN: Gyaaaah!!
+[D021-0010] Asuka
+JP: キャー！
+EN: Kyaa!
+[D021-0013] Rei
+JP: ……っ！
+EN: Ngh!
+[D021-0014] Rei
+JP: きゃぁぁぁ…！！
+EN: Kyaaaaa...!!
+[D021-0015] Rei
+JP: くっ…！！
+EN: Ngh...!!
+[D021-0018] Kaworu
+JP: ………うっ！
+EN: ...Ugh!
+[D021-0019] Kaworu
+JP: ………うっ！
+EN: ...Ugh!
+[D021-0020] Kaworu
+JP: ぐあっ！！
+EN: Guah!!
+
+### D022  バルベアクローダメージデモ   [Battle callout]
+[D022-0003] Shinji
+JP: わぁぁっ！
+EN: Aaaah!
+[D022-0004] Shinji
+JP: くぁぁっ！！
+EN: Gah!!
+[D022-0005] Shinji
+JP: わぁぁっ！
+EN: Aaaah!
+[D022-0008] Asuka
+JP: キャー！
+EN: Kyaa!
+[D022-0009] Asuka
+JP: きゃうッ！！
+EN: Gyaaaah!!
+[D022-0010] Asuka
+JP: キャー！
+EN: Kyaa!
+[D022-0013] Rei
+JP: ……っ！
+EN: Ngh!
+[D022-0014] Rei
+JP: きゃぁぁぁ…！！
+EN: Kyaaaaa...!!
+[D022-0015] Rei
+JP: くっ…！！
+EN: Ngh...!!
+[D022-0018] Kaworu
+JP: ………うっ！
+EN: ...Ugh!
+[D022-0019] Kaworu
+JP: ………うっ！
+EN: ...Ugh!
+[D022-0020] Kaworu
+JP: ぐあっ！！
+EN: Guah!!
+
+### D023  バルディエルキックメージデモ   [Battle callout]
+[D023-0003] Shinji
+JP: わぁぁっ！
+EN: Aaaah!
+[D023-0004] Shinji
+JP: くぁぁっ！！
+EN: Gah!!
+[D023-0005] Shinji
+JP: わぁぁっ！
+EN: Aaaah!
+[D023-0008] Asuka
+JP: キャー！
+EN: Kyaa!
+[D023-0009] Asuka
+JP: きゃうッ！！
+EN: Gyaaaah!!
+[D023-0010] Asuka
+JP: キャー！
+EN: Kyaa!
+[D023-0013] Rei
+JP: ……っ！
+EN: Ngh!
+[D023-0014] Rei
+JP: きゃぁぁぁ…！！
+EN: Kyaaaaa...!!
+[D023-0015] Rei
+JP: くっ…！！
+EN: Ngh...!!
+[D023-0018] Kaworu
+JP: ………うっ！
+EN: ...Ugh!
+[D023-0019] Kaworu
+JP: ………うっ！
+EN: ...Ugh!
+[D023-0020] Kaworu
+JP: ぐあっ！！
+EN: Guah!!
+
+### D024  シャムシエル ムチ貫きダメージデモ   [Battle callout]
+[D024-0003] Shinji
+JP: わぁぁっ！
+EN: Aaaah!
+[D024-0004] Shinji
+JP: わぁぁっ！
+EN: Aaaah!
+[D024-0005] Shinji
+JP: わぁぁっ！
+EN: Aaaah!
+[D024-0008] Asuka
+JP: キャー！
+EN: Kyaa!
+[D024-0009] Asuka
+JP: キャー！
+EN: Kyaa!
+[D024-0010] Asuka
+JP: キャー！
+EN: Kyaa!
+[D024-0013] Rei
+JP: ……っ！
+EN: Ngh!
+[D024-0014] Rei
+JP: きゃぁぁぁ…！！
+EN: Kyaaaaa...!!
+[D024-0015] Rei
+JP: くっ…！！
+EN: Ngh...!!
+[D024-0018] Toji
+JP: …んがっ！？
+EN: ...Gagh?!
+[D024-0019] Toji
+JP: うあっ…！？
+EN: Uah...!?
+[D024-0020] Toji
+JP: うあっ…！？
+EN: Uah...!?
+[D024-0023] Kaworu
+JP: ………うっ！
+EN: ...Ugh!
+[D024-0024] Kaworu
+JP: ………うっ！
+EN: ...Ugh!
+[D024-0025] Kaworu
+JP: ぐあっ！！
+EN: Guah!!
+
+### D025  シャムシエル ムチ叩きダメージデモ   [Battle callout]
+[D025-0003] Shinji
+JP: わぁぁっ！
+EN: Aaaah!
+[D025-0004] Shinji
+JP: くぁぁっ！！
+EN: Gah!!
+[D025-0005] Shinji
+JP: わぁぁっ！
+EN: Aaaah!
+[D025-0008] Asuka
+JP: キャー！
+EN: Kyaa!
+[D025-0009] Asuka
+JP: きゃうッ！！
+EN: Gyaaaah!!
+[D025-0010] Asuka
+JP: あああああッ…！！
+EN: Aaaaaah...!!
+[D025-0013] Rei
+JP: ……っ！
+EN: Ngh!
+[D025-0014] Rei
+JP: きゃぁぁぁ…！！
+EN: Kyaaaaa...!!
+[D025-0015] Rei
+JP: くっ…！！
+EN: Ngh...!!
+[D025-0018] Toji
+JP: …んがっ！？
+EN: ...Gagh?!
+[D025-0019] Toji
+JP: うあっ…！？
+EN: Uah...!?
+[D025-0020] Toji
+JP: うあっ…！？
+EN: Uah...!?
+[D025-0023] Kaworu
+JP: ………うっ！
+EN: ...Ugh!
+[D025-0024] Kaworu
+JP: ………うっ！
+EN: ...Ugh!
+[D025-0025] Kaworu
+JP: ぐあっ！！
+EN: Guah!!
+
+### D040  都市型ポジトロンスナイパーライフル攻撃デモ   [Battle callout]
+[D040-0003] Shinji
+JP: このぉ！
+EN: Damn you!
+[D040-0004] Shinji
+JP: 行けぇ！！
+EN: Go!!
+[D040-0005] Shinji
+JP: よぉし！！
+EN: All right!!
+[D040-0008] Asuka
+JP: 見てらっしゃい！！
+EN: Just you watch!!
+[D040-0009] Asuka
+JP: 覚悟なさい！！
+EN: Prepare yourself!!
+[D040-0010] Asuka
+JP: これでも食らえ！！
+EN: Eat this!!
+[D040-0013] Rei
+JP: 捉えた…。
+EN: Got a lock on it...
+[D040-0014] Rei
+JP: 今だわ…。
+EN: Now is the time...
+[D040-0015] Rei
+JP: 捉えた…。
+EN: Got a lock on it...
+[D040-0018] Toji
+JP: しばいたるわ！！
+EN: I'm gonna kick your ass!!
+[D040-0019] Toji
+JP: 見とれよ、ワレェ！！
+EN: Watch this, you bastard!!
+[D040-0020] Toji
+JP: いっちょ、いわしたろか！！
+EN: Time to bust some heads!!
+[D040-0023] Kaworu
+JP: 今だ…。
+EN: Now...
+[D040-0024] Kaworu
+JP: 手加減なしだよ…。
+EN: No holding back...
+[D040-0025] Kaworu
+JP: チャンス！！
+EN: Got an opening!!!
+
+### D045  ドグマ落下時 弐号機パンチ攻撃ダメージデモ   [Battle callout]
+[D045-0003] Shinji
+JP: わぁぁっ！
+EN: Aaaah!
+[D045-0004] Shinji
+JP: くぁぁっ！！
+EN: Gah!!
+[D045-0005] Shinji
+JP: わぁぁっ！
+EN: Aaaah!
+
+### D047  ドグマ落下時 弐号機ナイフ攻撃ダメージデモ   [Battle callout]
+[D047-0003] Shinji
+JP: わぁぁっ！
+EN: Aaaah!
+[D047-0004] Shinji
+JP: くぁぁっ！！
+EN: Gah!!
+[D047-0005] Shinji
+JP: くぁぁっ！！
+EN: Gah!!
+
+### D051  ゼルエル 腕カッターダメージデモ   [Battle callout]
+[D051-0003] Shinji
+JP: わぁぁっ！
+EN: Aaaah!
+[D051-0004] Shinji
+JP: くぁぁっ！！
+EN: Gah!!
+[D051-0005] Shinji
+JP: わぁぁっ！
+EN: Aaaah!
+[D051-0008] Asuka
+JP: キャー！
+EN: Kyaa!
+[D051-0009] Asuka
+JP: きゃうッ！！
+EN: Gyaaaah!!
+[D051-0010] Asuka
+JP: あああああッ…！！
+EN: Aaaaaah...!!
+[D051-0013] Rei
+JP: ……っ！
+EN: Ngh!
+[D051-0014] Rei
+JP: きゃぁぁぁ…！！
+EN: Kyaaaaa...!!
+[D051-0015] Rei
+JP: くっ…！！
+EN: Ngh...!!
+[D051-0018] Toji
+JP: …んがっ！？
+EN: ...Gagh?!
+[D051-0019] Toji
+JP: うあっ…！？
+EN: Uah...!?
+[D051-0020] Toji
+JP: うあっ…！？
+EN: Uah...!?
+[D051-0023] Kaworu
+JP: ………うっ！
+EN: ...Ugh!
+[D051-0024] Kaworu
+JP: ………うっ！
+EN: ...Ugh!
+[D051-0025] Kaworu
+JP: ぐあっ！！
+EN: Guah!!

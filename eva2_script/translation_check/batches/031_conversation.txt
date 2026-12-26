@@ -1,0 +1,1092 @@
+### IM0009  会話を切り上げる   [Conversation]
+[IM0009-0001] Shinji -> anyone
+JP: じゃあ、僕はこれで…。
+EN: Well, I'll be going then...
+[IM0009-0003] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: じゃあ、私行くから。
+EN: Well, I'm off.
+[IM0009-0004] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 私、もう行きます。
+EN: I'll be going now.
+[IM0009-0005] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: じゃあ、もう行くから。
+EN: Well, I'm off now.
+[IM0009-0006] Misato -> Gendo / Fuyutsuki
+JP: 用がお済みでしたら行きます。
+EN: If your business is done, I'll go.
+[IM0009-0007] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 用がないなら行くわ。
+EN: If you don't need me,↵I'll go.
+[IM0009-0008] Gendo -> anyone
+JP: 用がなければ、私は行く。
+EN: If there's no business,↵I am leaving.
+[IM0009-0009] Fuyutsuki -> anyone
+JP: もう私は行くが、用はないな。
+EN: I am leaving now, I assume you↵have no further business.
+[IM0009-0010] Ritsuko -> Gendo / Fuyutsuki
+JP: 用がなければ、私はこれで…。
+EN: If there's no business,↵I'll be off...
+[IM0009-0011] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 用がなければ行くわ。↵それじゃ…。
+EN: If you don't need me,↵I'll go. Well then…
+[IM0009-0012] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あの、私は、これで失礼します。
+EN: Um, I'll excuse myself here.
+[IM0009-0013] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 私、行くわ。↵もう用事はないんでしょう。
+EN: I'm off. You don't have↵any more business, right.
+[IM0009-0014] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: 用が済まれたのなら、↵行かせて頂きますが。
+EN: If you're done with your business,↵I'll be on my way.
+[IM0009-0015] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 用は済んだかい？↵じゃ、…行くよ。
+EN: Done with your business?↵Then... I'm off.
+[IM0009-0016] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: 用件がお済みであれば↵失礼します。
+EN: If your business is finished,↵I'll excuse myself.
+[IM0009-0017] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 俺、もう行くけど…。↵用、済んだんだろ？
+EN: I'm going now, but...↵you're done, right?
+[IM0009-0018] Kaji -> Gendo / Fuyutsuki
+JP: 用はお済みですか…。↵じゃ、私はこれで。
+EN: Is your business done...?↵Then, I'll be off.
+[IM0009-0019] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: じゃあ、俺は行くよ。↵もう、用は済んだんだろ。↵またな。
+EN: Then I'll go. Your↵business is done, right.↵Later.
+[IM0009-0020] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あ、じゃあ、私はこれで…。
+EN: Ah, well, I'll be off then...
+[IM0009-0021] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 用件が済んだのならいいわ。↵…じゃあ。
+EN: If your business is done,↵that's fine. ...See you.
+[IM0009-0022] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 用って、もうないんやったら↵行ってもええですか？
+EN: If you've got no more business,↵mind if I go?
+[IM0009-0023] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 用ないんやったら行くわ。↵ほな、またな。
+EN: If you don't need anything,↵I'm off. Well, see you.
+[IM0009-0024] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あの、用がないなら↵僕、これで…。
+EN: Um, if you don't need anything,↵I'll be off...
+[IM0009-0025] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: じゃ、俺行くよ。↵用って、それだけなんだろ？
+EN: Well, I'm off.↵That was all you needed, right?
+[IM0009-0026] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: もう用はないんですね…？↵それじゃあ。
+EN: You've got no more business,↵right...? Well then.
+[IM0009-0027] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 用がないなら行くよ。
+EN: If you don't need↵anything, I'm off.
+[IM0009-0028] Pen Pen -> anyone
+JP: キュゥウゥ～。$m↵ペンペンは、↵もう話す事がないようだ。
+EN: Kyuuuu-.$m↵Pen-Pen seems to have nothing↵more to say.
+
+### IM0010  答える   [Conversation]
+[IM0010-0001] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: まあ、普通です。
+EN: Well, normal.
+[IM0010-0002] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: まあ、普通かな。
+EN: Well, normal, I guess.
+[IM0010-0003] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 別に、普通ですけど。
+EN: Nothing special, just normal.
+[IM0010-0004] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 変な事聞くのね。↵いたって普通の状態よ。
+EN: What a strange thing to ask.↵I'm in a perfectly normal state.
+[IM0010-0005] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 気分？↵…普通です。↵いつもと変わりありません。
+EN: Mood?↵...Normal.↵No different from usual.
+[IM0010-0006] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 気分？↵…普通よ。↵いつもと変わりないわ。
+EN: Mood?↵...Normal.↵Same as always.
+[IM0010-0007] Misato -> Gendo / Fuyutsuki
+JP: 普通ですよ。
+EN: Normal.
+[IM0010-0008] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 別に…、普通かな。
+EN: Nothing… normal, I guess.
+[IM0010-0009] Gendo -> anyone
+JP: 普段と同じだ。
+EN: Same as usual.
+[IM0010-0010] Fuyutsuki -> anyone
+JP: 今の気分か？↵いや、私は普通にしているが。
+EN: My current mood?↵No, I'm feeling normal.
+[IM0010-0011] Ritsuko -> Gendo / Fuyutsuki
+JP: まあ、普通ですね。
+EN: Well, normal.
+[IM0010-0012] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 別に…、普通よ。
+EN: Nothing… normal.
+[IM0010-0013] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 普通です。↵いつも通りですからね。
+EN: Normal. It's the same↵as always, after all.
+[IM0010-0014] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 気分？↵まあ、普通かな。
+EN: Mood?↵Well, normal, I guess.
+[IM0010-0015] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: 気分ですか…？↵いえ、普通にしていますけど。
+EN: My mood...?↵No, I'm just being normal.
+[IM0010-0016] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 気分…？↵僕は普通だよ。
+EN: Mood...?↵I'm normal.
+[IM0010-0017] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: はあ、気分ですか？↵普通ですけど…。
+EN: Huh, my mood?↵It's normal...
+[IM0010-0018] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 気分、ねぇ…。↵まあ、普通かな。
+EN: Mood, huh...↵Well, normal, I guess.
+[IM0010-0019] Kaji -> Gendo / Fuyutsuki
+JP: いつもと変わらず、普通ですよ。
+EN: Same as always, normal.
+[IM0010-0020] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 変に見えるかい？↵普通だよ。
+EN: Do I look odd? I'm↵normal.
+[IM0010-0021] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 普通の、いつもの気分です。
+EN: A normal, usual mood.
+[IM0010-0022] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 普通の、いつもの気分よ。
+EN: A normal, usual mood.
+[IM0010-0023] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: いえ、いつもと同じ。↵普通ですわ。
+EN: No, same as always.↵Normal.
+[IM0010-0024] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 何やそれ？↵気分は普通やけど…。
+EN: What's that?↵My mood's normal, though...
+[IM0010-0025] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 気分ねぇ…、普通ですよ。
+EN: My mood, huh...it's normal.
+[IM0010-0026] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 気分は…、普通かな。
+EN: My mood's...normal, I guess.
+[IM0010-0027] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 僕ですか？↵特に、どんな感情も…。↵普通ですよ。
+EN: Me? No particular feeling↵either way... Normal.
+[IM0010-0028] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 僕かい？↵特に、どんな感情も…。↵普通だよ。
+EN: Me? No particular feeling↵either way... Normal.
+[IM0010-0029] Pen Pen -> anyone
+JP: クワ～ゥ～…クァッア。$m↵ペンペンの気分は、↵いたって普通のようだ。
+EN: Quau-... quaa.$m↵Pen-Pen's mood seems↵perfectly normal.
+[IM0010-0030] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: うん、何だか爽快な感じです。
+EN: Yeah, somehow I feel refreshed.
+[IM0010-0031] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: うん、何だか爽快な感じが↵するんだ。
+EN: Yeah, I feel kind of↵refreshed.
+[IM0010-0032] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 私はとーっても↵さわやかな気分なんです！！
+EN: I'm feeling super↵refreshed!!
+[IM0010-0033] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 私？↵何だかとーっても↵さわやかな気分よ！！
+EN: Me?↵I'm in a really↵refreshing mood!!
+[IM0010-0034] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 自分でも不思議なくらい、↵爽快な気分です…。
+EN: I feel strangely refreshed,↵even to myself...
+[IM0010-0035] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 自分でも不思議なくらい、↵さわやかな気分…。
+EN: Strangely refreshed, even↵to myself...
+[IM0010-0036] Misato -> Gendo / Fuyutsuki
+JP: 何だか爽快な気分なんです。↵若返ったような感じがして！
+EN: Somehow I'm in a refreshed mood.↵Like I've gotten younger!
+[IM0010-0037] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 何だか爽快な気分～。↵若返ったような感じよ！
+EN: Feeling refreshed~. Like↵I've grown younger!
+[IM0010-0038] Gendo -> anyone
+JP: とても爽快だ。
+EN: I feel very refreshed.
+[IM0010-0039] Fuyutsuki -> anyone
+JP: とても爽快な気分だよ。
+EN: I'm in a very refreshed mood.
+[IM0010-0040] Ritsuko -> Gendo / Fuyutsuki
+JP: 今、とても爽快なんです。
+EN: Right now I feel very refreshed.
+[IM0010-0041] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 今、とても爽快なのよ。
+EN: I feel very refreshed↵now.
+[IM0010-0042] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 私ですか？↵今、とっても爽快な気分なんです！
+EN: Me? I'm feeling really↵refreshed right now!
+[IM0010-0043] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 私…？↵今、とっても爽快な気分よ！
+EN: Me...? I'm feeling really↵refreshed right now!
+[IM0010-0044] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: 僕、何だか今、↵爽快な気分なんです！
+EN: Somehow, right now, I'm in↵a refreshed mood!
+[IM0010-0045] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: とっても爽快な気分だよ！
+EN: I feel absolutely refreshed!
+[IM0010-0046] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: 今、とても爽快な気分ですよ！
+EN: Right now, I'm in a↵very refreshed mood!
+[IM0010-0047] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 今、とても爽快な気分なんだ！
+EN: I'm feeling really↵refreshed right now!
+[IM0010-0048] Kaji -> Gendo / Fuyutsuki
+JP: ええ、とっても爽快な気分↵なんですよ。
+EN: Yes, I'm in a very refreshed↵mood.
+[IM0010-0049] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 今はとても爽快な気分なんだ。
+EN: I feel very refreshed↵right now.
+[IM0010-0050] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 私、今とっても気分が爽快なんです。
+EN: I'm feeling really↵refreshed right now.
+[IM0010-0051] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 私、今とっても気分が爽快なのよ。
+EN: I'm feeling really↵refreshed right now.
+[IM0010-0052] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 何や、とってもええ気分ですわ。
+EN: Ah, I'm feelin' great.
+[IM0010-0053] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 何や、とってもええ気分なんよ。
+EN: Ah, I'm feelin' real good.
+[IM0010-0054] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: すごくいい、爽快な気分です。
+EN: I'm feeling great,↵really refreshed.
+[IM0010-0055] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: すごくいい、爽快な気分だよ。
+EN: I'm feeling great,↵really refreshed.
+[IM0010-0056] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 僕、とても爽快な気分です。
+EN: I'm feeling really refreshed.
+[IM0010-0057] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 僕、とても爽快な気分なんだ。
+EN: I'm feeling really refreshed.
+[IM0010-0058] Pen Pen -> anyone
+JP: クワァ～、クワァ～↵クァクァクァ！$m↵ペンペンの気分は、↵とても爽快のようだ。
+EN: Kwaaa-, kwaaa-↵quack-quack-quack!$m↵Pen-Pen's mood seems↵very refreshed.
+[IM0010-0059] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 僕ですか？↵今、怒ってるんです。↵何かこう、イライラします。
+EN: Me?↵Right now, I'm angry.↵Something's just irritating me.
+[IM0010-0060] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 僕？↵今、怒ってるんだ。↵何かこう、イライラするし…。
+EN: Me?↵I'm angry right now.↵Something's just irritating me...
+[IM0010-0061] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: もう、とにかくムシャクシャして！↵今の私、とにかく機嫌悪いんで↵あんまり話しかけないで下さい！
+EN: Ugh, I'm just fed up with↵everything! Right now$n↵I'm in a terrible mood,↵so don't talk to me much!
+[IM0010-9094] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: もう、とにかくムシャクシャして！↵今の私、とにかく機嫌悪いんで↵あんまり話しかけないで下さい！
+EN: Well then... Today is the day we↵go pick up the new pilot and Eva.
+[IM0010-0062] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: もう、とにかくムシャクシャして！↵今の私、気分最悪だから↵話しかけないで！
+EN: Ugh, I'm just fed up with↵everything! My mood right now is↵the worst, so don't talk to me!
+[IM0010-0063] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 怒ってます。↵…理由は聞かないで下さい。
+EN: I'm angry.↵...Please don't ask why.
+[IM0010-0064] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 怒ってるわ。↵…理由は聞かないで。
+EN: I'm angry.↵...Don't ask why.
+[IM0010-0065] Misato -> Gendo / Fuyutsuki
+JP: ええ、怒ってますとも！↵あー、もう！
+EN: Yes, I'm angry alright!↵Ah, geez!
+[IM0010-0066] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ええ、怒ってるわよ！↵あー、もう！
+EN: Yes, I'm angry! Ugh,↵honestly!
+[IM0010-0067] Gendo -> anyone
+JP: 怒りを押さえているところだ。↵用がないなら話しかけるな！！
+EN: I am suppressing my anger.↵If you have no business,↵do not speak to me!!
+[IM0010-0068] Fuyutsuki -> anyone
+JP: まったく怒りがおさまらんよ！！↵今、不機嫌なんだ。↵あまり触れないでもらいたい！！
+EN: I can't calm my anger at↵all!! I'm in a foul mood$n↵right now. I'd appreciate↵it if you left me alone!!
+[IM0010-0069] Ritsuko -> Gendo / Fuyutsuki
+JP: 今、怒っているんです。↵何も手に付かないくらい…。↵そっとしておいてくれませんか？
+EN: Right now I'm angry. So much↵I can't focus on anything...↵Could you leave me alone, please?
+[IM0010-0070] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 今、怒っているのよ。↵何も手に付かないくらい…。↵そっとしておいてくれる？
+EN: I'm angry now. Can't↵focus on anything… leave↵me be, would you?
+[IM0010-0071] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 今の、気分ですか…！？↵今、ちょうど↵怒っているところなんです！！
+EN: My mood, right now...!?↵I'm right in the middle↵of being angry!!
+[IM0010-0072] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 今の気分…！？↵今、ちょうど↵怒っているところなのよ！！
+EN: My mood right now...!?↵I'm right in the middle↵of being angry!!
+[IM0010-0073] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: 気分ですか…、↵今は、とにかく怒っています。
+EN: My mood...↵right now, I'm just plain angry.
+[IM0010-0074] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 気分かい…？↵今は、とにかく怒ってるんだ。
+EN: My mood...?↵Right now, I'm just plain angry.
+[IM0010-0075] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: 今の気分ですか？↵……今は、怒りの感情で↵いっぱいなんです。
+EN: My mood right now?↵...Right now, I'm full of↵feelings of anger.
+[IM0010-0076] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 今の気分？↵……今は怒りの感情で↵いっぱいなんだよ。
+EN: My current mood?↵......Right now I'm↵full of anger.
+[IM0010-0077] Kaji -> Gendo / Fuyutsuki
+JP: 今はどうにも…、↵この怒りを押さえるのに↵精一杯ですよ。
+EN: Right now I really can't...↵I'm doing all I can to hold↵back this anger.
+[IM0010-0078] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 今はどうにも…、↵この怒りを押さえるのに↵精一杯なんだよ。
+EN: Right now… it's all I can↵do to hold back this↵anger.
+[IM0010-0079] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 私、怒っているんです！↵もう、カーッとなって、↵どうにかなりそう！！
+EN: I'm angry!↵I'm so worked up I feel↵like I'll lose it!!
+[IM0010-0080] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 私怒っているのよ！↵もう、カーッとなって、↵どうにかなりそう！！
+EN: I'm angry!↵I'm so worked up I feel↵like I'll lose it!!
+[IM0010-0081] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 今めっちゃ腹立ってますわ。
+EN: I'm super angry right now.
+[IM0010-0082] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ワシ今めっちゃ腹立って腹立って↵しゃあない！
+EN: I'm so mad right now I just↵can't stand it!
+[IM0010-0083] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 何かこう…、ああ、もう！！↵とにかく今は、怒っているんです！
+EN: Something's just...ah, ugh!!↵Anyway, right now, I'm angry!
+[IM0010-0084] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 何かこう…、ああ、もう！！↵とにかく今は、怒っているんだ！
+EN: Something's just...ah, ugh!!↵Anyway, right now, I'm angry!
+[IM0010-0085] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 僕はね、今怒ってるんです。↵なのに、何を聞くかと思ったら…。
+EN: I'm angry right now.↵And yet, of all things to ask...
+[IM0010-0086] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 僕はね、今怒ってるんだよ。↵なのに、何を聞くかと思ったら…。
+EN: I'm angry right now.↵And yet, of all things to ask...
+[IM0010-0087] Pen Pen -> anyone
+JP: グァッ、グヴゥゥゥ、グァ！！$m↵ペンペンは、↵とても怒っているようだ。
+EN: Gwa! Gwuuuuu, gwa!!$m↵Pen-Pen seems to be very angry.
+[IM0010-0088] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 悲しい…、↵とても悲しい気分です。
+EN: I'm sad...↵a very sad mood.
+[IM0010-0089] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 悲しい…、↵とても悲しい気分なんだ。
+EN: I'm sad...↵I'm in a very sad mood.
+[IM0010-0090] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: なんだか悲しい…。↵今、悲しい事しか浮かばないんです。
+EN: Somehow I'm sad... Right now,↵only sad things come to mind.
+[IM0010-0091] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: なんか悲しい…。↵今、悲しい事しか浮かばないの。
+EN: I'm kind of sad... Right now,↵only sad things come to mind.
+[IM0010-0092] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 体が冷えるような感じ。↵とても…悲しいです。
+EN: A feeling like my body's↵going cold. So...sad.
+[IM0010-0093] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 体が冷えるような感じ。↵とても…悲しい。
+EN: A feeling like my body's↵going cold. So...sad.
+[IM0010-0094] Misato -> Gendo / Fuyutsuki
+JP: 悲しみでいっぱいなんです。↵何も、手に付かないほど…。
+EN: I'm full of sadness. So much↵I can't focus on anything...
+[IM0010-0095] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 悲しみでいっぱいなの…。↵何も手に付かないくらいに…。
+EN: I'm full of sorrow…↵can't focus on anything…
+[IM0010-0096] Gendo -> anyone
+JP: 悲しい気分だ。
+EN: I feel sad.
+[IM0010-0097] Fuyutsuki -> anyone
+JP: どうにもこうにも…、↵悲しみで胸がいっぱいなのだよ。
+EN: No matter what... my heart is↵full of sadness.
+[IM0010-0098] Ritsuko -> Gendo / Fuyutsuki
+JP: 悲しくて…、悲しくて↵やりきれない気分です。
+EN: I'm sad... so sad I can't↵bear it.
+[IM0010-0099] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 悲しくて…、悲しくて↵やりきれない気分なのよ。
+EN: So sad… so sad I can't↵bear it.
+[IM0010-0100] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 今の、私…ですか？↵…悲しくて…、悲しくて…、↵泣きたい気分です。
+EN: Me, right now...?↵...Sad... so sad...↵I feel like crying.
+[IM0010-0101] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 今の、私…？↵…悲しくて…、悲しくて…、↵泣きたい気分なのよ。
+EN: Me, right now...?↵...Sad... so sad...↵I feel like crying.
+[IM0010-0102] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: 悲しいです…。↵ただただ、悲しくて↵しょうがないんです。
+EN: I'm sad... I'm just so sad,↵I can't help it.
+[IM0010-0104] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: こう見えても、泣きそうなくらい、↵悲しくてしょうがないんです…。
+EN: I may not look it, but I'm so sad↵I could cry...
+[IM0010-0105] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: こう見えても、泣きそうなくらい↵悲しくてしょうがないんだよ…。
+EN: Believe it or not, I'm so sad↵I could just about cry...
+[IM0010-0106] Kaji -> Gendo / Fuyutsuki
+JP: 今は、悲しみで…↵胸が張り裂けそうなんです…。
+EN: Right now, with sadness...↵my chest feels like it'll burst...
+[IM0010-0107] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 今は悲しみで…↵胸が張り裂けそうなんだ…。
+EN: Now, with sorrow… my↵chest could burst…
+[IM0010-0108] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 悲しくて、悲しくて…、↵胸が押しつぶされそうです…。
+EN: So sad, so sad... my chest↵feels like it'll be crushed...
+[IM0010-0109] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 悲しくて、悲しくて…、↵胸が押しつぶされそう…。
+EN: So sad, so sad... my chest↵feels like it'll be crushed...
+[IM0010-0110] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 悲しくて…、↵何も力が入らんのですわ…。
+EN: So sad...↵I've got no strength in me...
+[IM0010-0111] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 悲しくて悲しくて…、↵何も力が入らへんのや…。
+EN: So sad, so sad...↵I've got no strength in me...
+[IM0010-0112] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: とても悲しいんです…。↵はたから見て、↵すごく小さく見えたんでしょう？
+EN: I'm very sad...↵From the outside, I must have↵looked so small, right?
+[IM0010-0113] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: とても悲しいんだ…。↵はたから見て、↵すごく小さく見えたんだろう…？
+EN: I'm very sad...↵From the outside, I must have↵looked so small, right...?
+[IM0010-0114] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 胸が、悲しみでいっぱいで…、↵消えてしまいたいです…。
+EN: My chest is full of sadness...↵I want to disappear...
+[IM0010-0115] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 胸が、悲しみでいっぱいで…、↵消えてしまいたいよ…。
+EN: My chest is full of sadness...↵I want to disappear...
+[IM0010-0116] Pen Pen -> anyone
+JP: クゥ～クッ、クァッア、↵ククゥックゥ…。$m↵ペンペンの気分は、↵悲しみでいっぱいのようだ。
+EN: Quu-quk, quaaa,↵ququuquu...$m↵Pen-Pen's mood seems↵full of sadness.
+[IM0010-0117] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 苦痛です…。↵何もかもが苦痛に感じるんです。
+EN: It's painful...↵Everything feels painful.
+[IM0010-0118] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 苦痛なんだ…。↵何もかもが苦痛に感じる…。
+EN: It's painful...↵Everything feels painful...
+[IM0010-0119] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 苦痛…、本当に苦痛…。↵そうとしか言いようがないんです。
+EN: Painful... truly painful...↵That's the only way to put it.
+[IM0010-0120] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 苦痛…、本当に苦痛…。↵そうとしか言いようがないわ。
+EN: Painful... truly painful...↵That's the only way to put it.
+[IM0010-0121] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: とても苦しい…。↵私だけが、つらくて、↵苦しいような気がします…。
+EN: It's so painful...↵It feels like I'm the only one↵suffering, in pain...
+[IM0010-0122] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: とても苦しい…。↵私だけが、つらくて、↵苦しいような気がする…。
+EN: It's so painful...↵It feels like I'm the only one↵suffering, in pain...
+[IM0010-9096] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: とても苦しい…。↵私だけが、つらくて、↵苦しいような気がする…。
+EN: Hyuga is walking↵along looking gloomy.
+[IM0010-0123] Misato -> Gendo / Fuyutsuki
+JP: 何の希望もない感じ…。↵つらい…、↵全てが苦痛に感じます…。
+EN: A feeling of no hope...↵Painful...↵everything feels like pain...
+[IM0010-0124] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 何の希望もない感じ…。↵つらい…、↵全てが苦痛に感じるの…。
+EN: A feeling of no hope…↵it's hard… everything↵feels like pain…
+[IM0010-0125] Gendo -> anyone
+JP: 何もかもが苦痛に感じる…。
+EN: Everything feels like pain...
+[IM0010-0126] Fuyutsuki -> anyone
+JP: とてもつらい…。↵苦痛に押しつぶされそうだ…。
+EN: It's very hard... I feel like I'm↵being crushed by pain...
+[IM0010-0127] Ritsuko -> Gendo / Fuyutsuki
+JP: ストレスが多くて…、↵すべてが苦痛なんです。
+EN: There's so much stress...↵everything is painful.
+[IM0010-0128] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ストレスが多くて…、↵すべてが苦痛なの。
+EN: So much stress…↵everything is painful.
+[IM0010-0129] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 心の暗闇が広がる感じ…。↵心も身体も苦痛でいっぱい。↵…苦痛なんです。
+EN: A feeling of the heart's darkness↵spreading... My heart and body↵are full of pain. ...It's painful.
+[IM0010-0130] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 心の暗闇が広がる感じ…。↵心も身体も苦痛でいっぱい。↵…苦痛でたまらない！
+EN: A feeling of the heart's↵darkness spreading... My heart$n↵and body are full of pain.↵...The pain is unbearable!
+[IM0010-0131] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: この世の全てが僕を↵憎んでいるような…、↵嫌な…、苦痛を感じます…。
+EN: It's like all the world↵hates me... a bad...↵painful feeling...
+[IM0010-0132] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: この世の全てが僕を↵憎んでいるような…、↵嫌な…、苦痛を感じるんだ…。
+EN: It's like the whole world↵hates me... an awful...↵painful feeling...
+[IM0010-0133] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: 苦痛…です。↵…ああ、もうこの言葉にも↵押しつぶされてしまいそうだ…。
+EN: It's painful...↵...Ah, I feel like I'm about to be↵crushed by this word too...
+[IM0010-0134] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 苦痛だよ…。↵…ああ、もうこの言葉にも↵押しつぶされてしまいそうだ…。
+EN: It's painful...↵...Ah, I feel like even this word↵is about to crush me...
+[IM0010-0135] Kaji -> Gendo / Fuyutsuki
+JP: 出口のない闇の中にいるようで、↵つらいんです、とても…。↵もう、すべてが苦痛で…。
+EN: It's like being in darkness with↵no exit, it's painful, very...↵Everything's a pain now...
+[IM0010-0136] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 出口のない闇の中にいるようだ。↵つらいんだ、とても…。↵苦痛に感じるよ…。
+EN: Like being in exitless↵darkness. It's so hard…↵it feels like agony…
+[IM0010-0137] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 何でこんなにって思うくらい、↵苦痛なんです…。
+EN: It's painful to the point↵where I wonder why this much...
+[IM0010-0138] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 何でこんなにって思うくらい↵苦痛なの…。↵自分でもどうしたらいいのか…。
+EN: It's painful to the point where↵I wonder why this much... I don't↵even know what to do myself...
+[IM0010-0139] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 何ちゅうか…、↵もう、耐えられない苦痛を↵抱えている感じですわ…。
+EN: How to put it...↵it feels like I'm carrying pain↵I just can't bear anymore...
+[IM0010-0140] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 何ちゅうか…、↵もう、耐えられない苦痛を↵抱えている感じやわ…。
+EN: How to put it...↵it feels like I'm carrying pain↵I just can't bear anymore...
+[IM0010-0141] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 絶望的な気分…。↵苦痛…、頭の中が苦痛で↵いっぱい…。体が重い…。
+EN: A hopeless mood...↵Pain... my head's full of pain...↵My body feels heavy...
+[IM0010-0142] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: …うつで、絶望的な気分…。↵苦痛…、そう、頭の中が苦痛で↵いっぱいで、体が重い…。
+EN: ...A depressed, hopeless mood...↵Pain... yes, my head's full of↵pain and my body feels heavy...
+[IM0010-0143] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 心がもだえて、↵耐えられない感じです…。↵とても苦痛な感じです。
+EN: A feeling of my heart writhing,↵unbearable...↵It feels very painful.
+[IM0010-0144] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 心がもだえて↵耐えられない感じ…。↵とても、苦痛な感じがする…。
+EN: A feeling of my heart writhing,↵unbearable...↵It feels very painful...
+[IM0010-0145] Pen Pen -> anyone
+JP: クゥ～ゥ、クュ。$m↵ペンペンの気分は、↵苦痛でいっぱいのようだ。
+EN: Quu-uu, kyu.$m↵Pen-Pen's mood seems full of pain.
+[IM0010-0146] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 緊張してます…。↵落ち着かなくて、↵ついソワソワしてしまうんです。
+EN: I'm tense...↵I can't settle down, and↵I keep fidgeting.
+[IM0010-0147] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 緊張してるよ…。↵落ち着かなくて、↵ついソワソワしてしまう…。
+EN: I'm nervous...↵I can't settle down, and↵I keep fidgeting...
+[IM0010-0148] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 珍しく緊張して、胸が高鳴ってます。↵落ち着かないんです。
+EN: I'm unusually tense, my heart's↵pounding. I can't settle down.
+[IM0010-0149] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 私にしては珍しく緊張してるわよ。↵ほら、胸なんかドッキドキよ。
+EN: I'm nervous, which is rare for me.↵See, my heart's just pounding.
+[IM0010-0150] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 緊張しています…。↵少し、呼吸がつらい感じもします。
+EN: I'm nervous... My breathing↵feels a bit labored too.
+[IM0010-0151] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 緊張しているわ…。↵少し、呼吸がつらい感じもする…。
+EN: I'm nervous... My breathing↵feels a bit labored too...
+[IM0010-0152] Misato -> Gendo / Fuyutsuki
+JP: 私ですか…？↵今はとても緊張しています。
+EN: Me...?↵Right now I'm very tense.
+[IM0010-0153] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 私…？↵今はとても緊張しているわ。
+EN: Me…? I'm very tense right↵now.
+[IM0010-0154] Gendo -> anyone
+JP: 私か…。↵今、とても緊張している。
+EN: Me...?↵I'm very nervous right now.
+[IM0010-0155] Fuyutsuki -> anyone
+JP: とにかく、緊張しっぱなしなんだ…。
+EN: In any case, I'm↵constantly on edge...
+[IM0010-0156] Ritsuko -> Gendo / Fuyutsuki
+JP: 緊張しています…。↵自分でもビクビクしているのが↵わかるんです…。
+EN: I'm tense...↵I can tell even I'm↵trembling...
+[IM0010-0157] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 緊張しているわ…。↵自分でもビクビクしているのが↵わかるもの…。
+EN: I'm tense… I can feel↵myself trembling…
+[IM0010-0158] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 緊張しています…。↵落ち着こうと、↵努めてはいるのですが…。
+EN: I'm nervous...↵Even though I'm trying↵to calm down...
+[IM0010-0159] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 緊張しているわ…。↵落ち着こうと↵努めてはいるのだけれど…。
+EN: I'm nervous...↵Even though I'm trying↵to calm down...
+[IM0010-0160] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: 緊張で、息が詰まる感じです。
+EN: I feel choked up with tension.
+[IM0010-0161] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 緊張で、息が詰まる感じがするよ。
+EN: I feel like the tension's↵choking me.
+[IM0010-0162] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: いえ、あの…、↵とても緊張しています。
+EN: No, um...↵I'm very tense.
+[IM0010-0163] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: いや、あの、俺…、↵とても緊張しているんだよ。
+EN: No, um, I'm...↵really nervous.
+[IM0010-0164] Kaji -> Gendo / Fuyutsuki
+JP: いや、今は、とても緊張しています。
+EN: No, right now I'm very tense.
+[IM0010-0165] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: いや、今は、とても緊張してるよ。
+EN: No, I'm very tense right↵now.
+[IM0010-0166] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 緊張し過ぎて…、↵何だかドキドキするんです…。
+EN: I'm so nervous...↵my heart's kind of pounding...
+[IM0010-0167] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 緊張し過ぎて…、↵何だかドキドキするの…。
+EN: I'm so nervous...↵my heart's kind of pounding...
+[IM0010-0168] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 何や、めっちゃ、緊張してますわ。
+EN: Man, I'm super nervous.
+[IM0010-0169] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ワシか？↵何や、めっちゃ緊張しとるわ…。
+EN: Me?↵Man, I'm super nervous...
+[IM0010-0170] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あの、とっても…、↵とっても緊張してます。
+EN: Um, I'm very...↵very nervous.
+[IM0010-0171] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あの、とっても…、↵とっても緊張してるんだよ。
+EN: Um, I'm very...↵very nervous.
+[IM0010-0172] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 何だか、とても緊張します…。
+EN: Somehow, I feel very nervous...
+[IM0010-0173] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 何だか、とても緊張してるよ…。
+EN: Somehow, I'm very nervous...
+[IM0010-0174] Pen Pen -> anyone
+JP: …グヮァ～～～。$m↵ペンペンは、↵とても緊張しているようだ。
+EN: ...Gwaaaa-.$m↵Pen-Pen seems to be very nervous.
+[IM0010-0175] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 何だか、ドキドキして…。↵ああ…何だろう？↵すごく興奮してるんです…。
+EN: Somehow my heart's racing...↵Ah...what is this?↵I'm really excited...
+[IM0010-0176] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: な、何だか、ドキドキして…。↵ああ…何だろう？↵すごく興奮してるんだ…。
+EN: S-somehow, my heart's racing...↵Ah...what is this?↵I'm really excited...
+[IM0010-0177] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 私…、私、もしかしたら↵何だか変な気分になってるのかも↵しれない。$n↵恥ずかしい…。
+EN: I...I might possibly be in a↵kind of strange mood.$n↵It's embarrassing...
+[IM0010-0178] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 私…、私、もしかしたら↵何だか変な気分になってるかも↵しれない。$n↵やだ、何だか恥ずかしい…。
+EN: I...I might somehow be in a↵strange mood right now.$n↵No, this is kind↵of embarrassing...
+[IM0010-0179] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そうして見つめられるのは、↵変な感じ…。↵嫌じゃないけど、落着かない…。
+EN: Being stared at like that↵feels strange...↵Not unpleasant, but unsettling...
+[IM0010-0180] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そうして見つめられるのは、↵変な感じ…。↵嫌じゃない、でも、落着かない…。
+EN: Being stared at like that↵feels strange...↵Not unpleasant, but unsettling...
+[IM0010-0181] Misato -> Gendo / Fuyutsuki
+JP: 何かこう…、↵身体の奥から込み上げる感じ。↵それでいて、変な感じです。
+EN: Somehow, like... a feeling↵welling up from deep in the body.↵And yet, it's a strange feeling.
+[IM0010-0182] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 何かこう…、↵身体の奥から込み上げる感じ。↵それでいて、変な感じがするの…。
+EN: Something like… a welling↵from deep within. And yet↵it feels strange…
+[IM0010-0183] Gendo -> anyone
+JP: 劣情を催している。
+EN: I am feeling base desires.
+[IM0010-0184] Fuyutsuki -> anyone
+JP: 興奮していて、落ち着かない感じだ。↵闇雲に、感情が高ぶっているようだ。
+EN: I'm excited and can't settle↵down. My emotions seem to be↵running high for no reason.
+[IM0010-0185] Ritsuko -> Gendo / Fuyutsuki
+JP: なんだか…やるせない感じです。↵色めくような、そんな気持ちです。
+EN: Somehow...a wistful feeling.↵A flushed sort of feeling.
+[IM0010-0186] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: なんだかやるせない感じなの。↵色めくような、そんな気持ち…。
+EN: A kind of wistful feeling.↵A flush of something…
+[IM0010-0187] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: はなやかな気持ち。↵でも、緊張もしている…。↵何だか、興奮するんです。
+EN: A giddy feeling.↵But I'm nervous too...↵Somehow, I feel excited.
+[IM0010-0188] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: はなやかな気持ち。↵でも、緊張もしている…。↵何だか、とても興奮するのよ。
+EN: A giddy feeling.↵But I'm nervous too...↵Somehow, I feel really excited.
+[IM0010-9095] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: はなやかな気持ち。↵でも、緊張もしている…。↵何だか、とても興奮するのよ。
+EN: Wanna watch stars↵together tonight?▽↵Somewhere like... the school roof.↵I want to see shooting stars.
+[IM0010-0189] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: 何だか、自分の本音を↵出してしまいそうな感じです。
+EN: Somehow I feel like I might↵blurt out my true feelings.
+[IM0010-0190] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 何だか、自分の本音を↵出してしまいそうな感じなんだよ。
+EN: Somehow I feel like I'm about to↵blurt out my true feelings.
+[IM0010-0191] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: 何だか、変な気持ちなんです。↵…ああ、あまりよくないですよね…、↵こんな気持ちは…。
+EN: Somehow, I'm in a strange mood.↵...Ah, this kind of feeling↵isn't really good, huh...
+[IM0010-0192] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 何だか、変な気持ちなんだ。↵ああ、あまりよくないよな…、↵こんな気持ちは…。
+EN: Somehow I feel strange.↵Ah, this isn't good...↵a feeling like this...
+[IM0010-0193] Kaji -> Gendo / Fuyutsuki
+JP: 何か落ち着かない…、↵恥ずべき事なんですが、いやしい事↵しか思い浮かばないんですよ。
+EN: Somehow restless...↵it's shameful, but only↵vulgar things come to mind.
+[IM0010-0194] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 何か落ち着かない…、↵いやしい事しか、↵思い浮かばないんだよ。
+EN: Restless somehow…↵only base thoughts come↵to mind.
+[IM0010-0195] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: ぎゅっと、抱きしめてもらいたい↵ような…、どきどきする感じです。↵恥ずかしい…ような気持ち。
+EN: Like I want to be held tight...↵a fluttery feeling.↵A...kind of embarrassed feeling.
+[IM0010-0196] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ぎゅっと抱きしめてもらいたい↵ような…、どきどきする感じ。↵恥ずかしいような…気持ちなの。
+EN: Like I want to be held tight...↵a fluttery feeling.↵A...kind of embarrassed feeling.
+[IM0010-0197] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 何や、めっちゃ↵ムラムラするんですわ…。
+EN: I'm feeling super restless↵and worked up...
+[IM0010-0198] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 何やめっちゃ、↵ムラムラするんやけど…。
+EN: I'm feeling super restless↵and worked up, though...
+[IM0010-0199] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: な、何か…、↵変な気持ちなんです。↵ああ、どうにかならないかなぁ。
+EN: S-somehow...↵I'm in a strange mood.↵Ah, can't something be done.
+[IM0010-0200] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: な、何か…、↵変な気持ちなんだよ。↵ああ、どうにかならないかなぁ。
+EN: S-somehow...↵I'm in a strange mood.↵Ah, can't something be done.
+[IM0010-0201] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 今まで経験したことのない…、↵変な…気持ちなんです。
+EN: A strange...feeling I've never↵experienced before...
+[IM0010-0202] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 今まで、経験したことのない…、↵変な…気持ちなんだ。↵君にわかるかな…。
+EN: A strange...feeling I've never↵experienced before...↵Would you understand...?
+[IM0010-0203] Pen Pen -> anyone
+JP: グュ～ァァ～！！↵グュァ、グュァ、グュァッ！！$m↵ペンペンは、発情しているようだ。
+EN: Gyuaaa-!!↵Gyua, gyua, gyuack!!$m↵Pen-Pen seems to be in heat.
+[IM0010-0204] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 普通…、↵まったく普通ですよ。
+EN: Normal...↵It's perfectly normal.
+[IM0010-0205] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 普通…、↵まったく普通だよ。
+EN: Normal...↵Perfectly normal.
+[IM0010-0206] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 難しいですね…。↵だって今、別に普通の気分だし。
+EN: That's difficult... Right now,↵I don't feel anything but normal.
+[IM0010-0207] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 難しいわね…。↵だって今、普通の感じだし。
+EN: That's hard to say...↵Because right now, I feel normal.
+[IM0010-0208] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 普通です…。
+EN: It's normal...
+[IM0010-0209] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 特に…何も。↵普通だから…。
+EN: Not much...↵Just normal...
+[IM0010-0210] Misato -> Gendo / Fuyutsuki
+JP: んー、別に普通ですけど。
+EN: Hmm, it's just normal.
+[IM0010-0211] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: んー、別に普通だけど。
+EN: Hmm, nothing but normal.
+[IM0010-0212] Gendo -> anyone
+JP: 普通だ、…問題無い。
+EN: Normal... No problems.
+[IM0010-0213] Fuyutsuki -> anyone
+JP: 考えてもいない事を…。↵何もない、普通だ…。
+EN: I'm not even thinking about it.↵Nothing's wrong, I'm normal...
+[IM0010-0214] Ritsuko -> Gendo / Fuyutsuki
+JP: そうですね…、普通…ですよ。
+EN: Let's see... I'm↵normal... I think.
+[IM0010-0215] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そうね…、でもいたって普通よ。
+EN: Well... but I'm perfectly normal.
+[IM0010-0216] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 特には…、普通ですよ…。
+EN: Nothing really... I'm normal...
+[IM0010-0217] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 特には…、普通よ…。↵何も思い浮かばないわ。
+EN: Nothing really... I'm normal...↵Nothing comes to mind.
+[IM0010-0218] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: いえ、普通…ですけど。↵何か？
+EN: No, I'm normal... though.↵Is something wrong?
+[IM0010-0219] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: いや、普通…だけど。↵何か？
+EN: No, I'm normal... though.↵Is something wrong?
+[IM0010-0220] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: 気分って…特に…。↵普通ですよ。
+EN: My mood? Nothing in particular...↵It's normal.
+[IM0010-0221] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 気分って…特に…。↵普通だよ。
+EN: My mood? Nothing in particular...↵It's normal.
+[IM0010-0222] Kaji -> Gendo / Fuyutsuki
+JP: そうですね、…普通ですかね。
+EN: Let's see... normal, I suppose.
+[IM0010-0223] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そうだな、…まあ、普通かな。
+EN: Let's see... well, normal I guess.
+[IM0010-0224] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 普通だと思いますけど…。↵あんまり、気にするほどでも↵ないですから。
+EN: I think I am normal...↵It is not really anything to↵worry about.
+[IM0010-0225] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 普通だと思うけど…。↵あんまり気にするほどでも↵ないから…。
+EN: I think I'm normal...↵It's not really anything to↵worry about...
+[IM0010-0226] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: さあ、自分でもあんまり…。↵普通やと思いますけど。
+EN: Well, I am not really sure...↵I think I'm just normal, though.
+[IM0010-0227] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: さあ、自分でもあんまり…。↵普通やと思うんやけど。
+EN: Well, I'm not really sure...↵I think I'm just normal.
+[IM0010-0228] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: どうだろう、↵普通…ですよ。↵別に今、何も思ってないし。
+EN: I wonder.↵I'm normal... I think.↵I'm not thinking about anything.
+[IM0010-0229] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: どうだろう、↵普通…のはずだよ。↵別に今、何も思ってないし。
+EN: I wonder.↵I should be normal.↵I'm not thinking about anything.
+[IM0010-0230] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 特に思う事はないです。↵まあ、普通にしてますよ。
+EN: I don't have much to say.↵Well, I am just being normal.
+[IM0010-0231] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 特に思う事はないです。↵まあ、普通にしてるけどね。
+EN: I don't have much to say.↵Well, I'm just being normal.
+[IM0010-0232] Pen Pen -> anyone
+JP: グワッ。$m↵ペンペンの気分は、↵まあ普通のようだ。
+EN: Gwaa!$m↵Pen-Pen's mood↵seems fairly normal.
+[IM0010-0233] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 何となく、↵爽快な感じがします。
+EN: For some reason,↵I feel refreshed.
+[IM0010-0234] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そうだね、↵何となく爽快な感じがするよ。
+EN: Yeah,↵I feel somewhat refreshed.
+[IM0010-0235] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: まあ、爽快かな？↵いい感じですよ。
+EN: Well, refreshed?↵It feels good.
+[IM0010-0236] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: まあ、爽快かな？↵いい感じよ。
+EN: Well, refreshed?↵It feels good.
+[IM0010-0237] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: いつもより心地いい、↵すがすがしい感じがします。
+EN: It's more pleasant than usual.↵I feel refreshed.
+[IM0010-0238] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: いつもより心地いい、↵すがすがしい感じがするわ。
+EN: It's more pleasant than usual.↵I feel refreshed.
+[IM0010-0239] Misato -> Gendo / Fuyutsuki
+JP: 普段よりは、いい感じ。↵爽快な気分ですね。
+EN: It feels better than usual.↵Refreshed, isn't it?
+[IM0010-0240] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 普段よりはいい感じ。↵爽快な気分カナ？
+EN: It feels better than usual.↵Refreshed, maybe?
+[IM0010-0241] Gendo -> anyone
+JP: いつもよりは爽快だ。
+EN: I'm more refreshed than usual.
+[IM0010-0242] Fuyutsuki -> anyone
+JP: そうだな…、↵普段よりは爽快な気分だよ。
+EN: Yeah...↵I'm more refreshed than usual.
+[IM0010-0243] Ritsuko -> Gendo / Fuyutsuki
+JP: しいていえば、爽快な感じですね。↵いつもよりは心地よいですわ。
+EN: If I had to say, I feel↵refreshed. I'm feeling↵more pleasant than usual.
+[IM0010-0244] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: しいていえば、爽快な感じね。↵いつもよりは心地よい気分よ。
+EN: If I had to say, I feel refreshed.↵I'm in a better mood than usual.
+[IM0010-0245] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そうですね、↵ちょっと爽快かなー↵…って思います。
+EN: Well... I think I'm↵feeling a bit refreshed.
+[IM0010-0246] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そうね、↵ちょっと爽快かなって思うわ。
+EN: Well,↵I think I'm a bit refreshed.
+[IM0010-0247] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: まあ、なかなか爽快な気分です。
+EN: Well, I'm feeling quite refreshed.
+[IM0010-0248] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: まあ、なかなか爽快な気分だよ。
+EN: Well, I'm feeling quite refreshed.
+[IM0010-0249] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: んー…、↵何となく、爽快な気分ですね。
+EN: Hmm...↵I guess I'm feeling refreshed.
+[IM0010-0250] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: んー…、↵何となく爽快な気分かな。
+EN: Hmm...↵I guess I feel somewhat refreshed.
+[IM0010-0251] Kaji -> Gendo / Fuyutsuki
+JP: まあ、いつもよりかは↵爽快な気分ですね。
+EN: Well, I'm feeling more refreshed↵than usual.
+[IM0010-0252] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: まあ、いつもよりかは↵爽快な気分みたいだな。
+EN: Well, I seem to be in a more↵refreshed mood than usual.
+[IM0010-0253] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 今日は気持ちがいい。↵何となく、爽快な気分です。
+EN: I feel good today.↵I'm feeling somewhat refreshed.
+[IM0010-0254] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 今日は気持ちがいい…。↵何となく、爽快な気分なの。
+EN: I feel good today...↵I'm feeling somewhat refreshed.
+[IM0010-0255] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そうでんなぁ…。↵普段よりは、ええ感じですよ。
+EN: Well...↵I'm feeling better than usual.
+[IM0010-0256] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そうやなぁ…、↵普段よりは、ええ感じするわ。
+EN: Well...↵I feel better than usual.
+[IM0010-0257] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 悪い気分ではないですね…。↵どちらかというと、↵爽快な気分がします。
+EN: I don't feel bad. If anything,↵I'm feeling refreshed.
+[IM0010-0258] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 悪い気分はしないね…。↵どちらかというと、↵爽快な気分がするよ。
+EN: I don't feel bad... If anything,↵I'm feeling refreshed.
+[IM0010-0259] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 今の気分ですか？↵まあ、爽快な気分ですよ。
+EN: My current mood?↵Well, I feel refreshed.
+[IM0010-0260] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 今の気分ですか？↵まあ、爽快な気分だよ。
+EN: My current mood?↵Well, I feel refreshed.
+[IM0010-0261] Pen Pen -> anyone
+JP: クワ～ゥ～…クァッア。$m↵ペンペンの気分は、↵わりと爽快のようだ。
+EN: Qu-waaa... qua-aa!$m↵Pen-Pen's mood seems↵quite refreshed.
+[IM0010-0262] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 今の気分ですか…？↵何だかちょっと、↵イライラしてるんですよね。
+EN: My mood...?↵I guess I'm feeling↵a bit irritable.
+[IM0010-0263] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 今の気分…？↵何だかちょっと、↵イライラしてる…かな。
+EN: My mood...?↵I guess I'm feeling↵a bit irritable.
+[IM0010-0264] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 私ですか？↵ちょっと、ムカ付いてるかも↵しれません…。
+EN: Me?↵I might be feeling a little↵pissed off right now...
+[IM0010-0265] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 私？↵ちょっと、ムカ付いてるかも↵しれないわね…。
+EN: Me?↵I might be feeling a little↵pissed off right now...
+[IM0010-0266] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 何となく、落ち着かない感じです。
+EN: For some reason, I feel restless.
+[IM0010-0267] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 何となく、落ち着かないわ。
+EN: For some reason, I feel restless.
+[IM0010-0268] Misato -> Gendo / Fuyutsuki
+JP: まあ、怒っているんですけど、↵それほどでも…。
+EN: Well, I'm angry, but↵it's not really that bad...
+[IM0010-0269] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: まあ、怒っているけど、↵それほどでもないわ…。
+EN: Well, I'm angry, but↵it's not that bad...
+[IM0010-0270] Gendo -> anyone
+JP: 確かに、いらだちはある。
+EN: There is certainly↵some irritation.
+[IM0010-0271] Fuyutsuki -> anyone
+JP: 少々の怒りはあるが、↵押さえがきかないわけでもない。
+EN: I have some anger, but it's↵not uncontrollable.
+[IM0010-0272] Ritsuko -> Gendo / Fuyutsuki
+JP: 多少怒ってはいますが、↵大した事ではありませんので…。
+EN: I'm a little angry, but↵it's not really a big deal...
+[IM0010-0273] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 多少怒ってはいるけど、↵大した事じゃないわ…。
+EN: I'm a little angry, but↵it's no big deal...
+[IM0010-0274] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 何か今日は、イライラ、↵怒りっぽいんですよね…。
+EN: Somehow I'm irritable and↵touchy today...
+[IM0010-0275] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 何か今日は、イライラ、↵怒りっぽいのよ…。
+EN: Somehow I'm irritable and↵touchy today...
+[IM0010-0276] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: 僕ですか…？↵少し、…いらだっているかも↵しれません。
+EN: My mood...?↵I guess I might be feeling↵a little... irritated.
+[IM0010-0277] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 僕の気分…？↵少し、…いらだっているかも↵しれないな。
+EN: My mood...?↵I guess I might be feeling↵a little... irritated.
+[IM0010-0278] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: そういえば、自分でも↵虫の居所が悪い気がします。
+EN: Come to think of it, I feel↵like I'm in a bad mood.
+[IM0010-0279] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そういえば、自分でも↵虫の居所が悪い気がするんだ。↵怒りっぽいかもね。
+EN: Come to think of it, I feel↵like I'm in a bad mood.↵I might be a bit touchy.
+[IM0010-0280] Kaji -> Gendo / Fuyutsuki
+JP: ちょいとムシャクシャしますが、↵大したほどじゃありませんよ。
+EN: I'm feeling a bit annoyed.↵It's not a big deal, though.
+[IM0010-0281] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ちょっと、ムシャクシャするんだ。↵大したほどでもないがね。
+EN: I'm feeling a bit annoyed.↵It's not a big deal, though.
+[IM0010-0282] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 何だか…イライラする感じ。↵ちょっと、怒鳴ったりするかも↵しれません。
+EN: I feel somewhat irritable.↵I might end up yelling↵a little.
+[IM0010-0283] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 何だかイライラする感じ。↵ちょっと、怒鳴ったりするかも↵しれないわ。
+EN: I feel somewhat irritable.↵I might end up yelling↵a little.
+[IM0010-0284] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: なんや、怒りがある感じですわ…。↵そんなに怒ってるわけや↵ないですけど。
+EN: I feel like I'm angry...↵though it's not like I'm↵that mad...
+[IM0010-0285] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: なんや怒りがある感じ…。↵そんなに怒ってるわけや↵ないけどな…。
+EN: I feel like I'm angry...↵though it's not like I'm↵that mad...
+[IM0010-0286] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: うう～ん、今、怒ってますけど↵そこまで激しくってわけじゃ↵ないです…。
+EN: Hmm, I'm angry right now,↵but it's not like it's↵super intense...
+[IM0010-0287] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: うう～ん、今、怒ってはいるけど、↵そこまで激しくってわけじゃ↵ないよ…。
+EN: Hmm, I'm angry right now, but↵it's not like it's super↵intense...
+[IM0010-0288] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 今の気分ですか？↵何となく、イライラが↵拭い切れない感じです。
+EN: My current mood?↵I feel like I just can't↵shake off this irritation.
+[IM0010-0289] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 今の気分ね…。↵何となく、イライラが↵拭い切れない感じだよ。
+EN: My mood...?↵I feel like I just can't↵shake off this irritation.
+[IM0010-0290] Pen Pen -> anyone
+JP: …グヮァ～～～。$m↵何となく怒っているようだ。
+EN: ...Gwaaaaaa.$m↵He seems somewhat angry.
+[IM0010-0291] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 何か、…何となく、↵悲しい気分です。
+EN: Somehow... I'm just↵feeling sad.
+[IM0010-0292] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 何か、…今は何となく、↵悲しい気分なんだ。
+EN: Somehow... right now, I just feel↵sad for some reason.
+[IM0010-0293] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 何だか胸が痛むわ…。↵悲しい気分なのかも…。
+EN: My heart aches somehow...↵I might be feeling sad...
+[IM0010-0294] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 何だか胸が痛い…。↵悲しい気分なのかな…。
+EN: My heart aches somehow...↵I wonder if I'm feeling sad...
+[IM0010-0295] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 溜息ばかり出るんです…。↵もしかしたら私、↵悲しい気分なのかも知れない…。
+EN: I can't stop sighing...↵Maybe I'm feeling↵sad right now...
+[IM0010-0296] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 溜息ばかり出るの…。↵もしかしたら私、↵悲しい気分なのかも知れない…。
+EN: I can't stop sighing...↵Maybe I'm feeling↵sad right now...
+[IM0010-0297] Misato -> Gendo / Fuyutsuki
+JP: 何となく、うつむき加減になって↵しまうんです…。↵少し悲しい気分なので…。
+EN: I just find myself hanging↵my head for some reason...↵Since I'm a bit sad...
+[IM0010-0298] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 何となく、うつむき加減になって↵しまうのよ…。↵少し、悲しい気分だからかな…。
+EN: I just find myself hanging↵my head for some reason...↵Maybe because I'm a bit sad...
+[IM0010-0299] Gendo -> anyone
+JP: …もの悲しい感じだ。
+EN: ...I feel melancholy.
+[IM0010-0300] Fuyutsuki -> anyone
+JP: 心に、隙間風が吹いているようだ。↵何となく悲しい気分だと思う…。
+EN: It feels as if a cold draft is↵blowing through my heart.↵I think I'm just feeling sad...
+[IM0010-0301] Ritsuko -> Gendo / Fuyutsuki
+JP: そういえば、↵何となくもの悲しい感じがします…。
+EN: Come to think of it,↵I'm feeling somewhat melancholy...
+[IM0010-0302] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そういえば、↵何となくもの悲しい感じがするわ…。
+EN: Come to think of it,↵I'm feeling somewhat melancholy...
+[IM0010-0303] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: ちょっぴり、悲しい気分です。
+EN: I'm feeling a little sad.
+[IM0010-0304] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ちょっぴり、悲しい気分かな…。
+EN: I guess I'm feeling↵a little sad...
+[IM0010-0305] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: 何となく、悲しい気分ですね。
+EN: Somehow, I'm just feeling sad.
+[IM0010-0306] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 何となく、悲しい気分なんだ。
+EN: Somehow, I'm just feeling sad.
+[IM0010-0307] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: 心なしか、悲しい気分ですね。
+EN: I feel sad for some reason.
+[IM0010-0308] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 心なしか、悲しい気分だよ。
+EN: I feel sad for some reason.
+[IM0010-0309] Kaji -> Gendo / Fuyutsuki
+JP: 少しばかり悲しい気分ですね。
+EN: I'm feeling a little bit sad.
+[IM0010-0310] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 少しばかり悲しい気分だよ。↵何となく…、という感じかな。
+EN: I'm feeling a little bit sad.↵Just a vague feeling, I guess.
+[IM0010-0311] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: ほんの少し、↵悲しい気分なんです。
+EN: I'm feeling a tiny bit sad.
+[IM0010-0312] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ほんの少し、↵悲しい気分なのかな…。
+EN: I wonder if I'm just↵feeling a tiny bit sad...
+[IM0010-0313] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 何となくですけど、↵こう、…悲しい気分ですわ。
+EN: It's just a feeling, but↵I'm feelin' sad.
+[IM0010-0314] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 何となくですけど、↵こう、…悲しい気分やわ。
+EN: It's just a feeling, but↵I'm feelin' sad.
+[IM0010-0315] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 頼りない感じ…。↵何となく悲しい気分です。
+EN: I feel helpless...↵Somehow, I'm just feeling sad.
+[IM0010-0316] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 頼りない感じ…。↵何となく悲しい気分なんだ。
+EN: I feel helpless...↵Somehow, I'm just feeling sad.
+[IM0010-0317] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: ゆううつな感じ…。↵少しだけ、悲しいような気分です。
+EN: I feel depressed...↵I'm feeling a little bit sad.
+[IM0010-0318] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ゆううつな感じ…。↵少しだけ、悲しいような気分だよ。
+EN: I feel depressed...↵I'm feeling a little bit sad.
+[IM0010-0319] Pen Pen -> anyone
+JP: クゥ～クッ、クァッア、↵ククゥックゥ…。$m↵ペンペンは、↵ちょっぴり悲しいようだ。
+EN: Kuu~ ku, kuaa,↵kukuukuu...$m↵Pen-Pen seems a little bit sad.
+[IM0010-0320] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 心が晴れない感じ…。↵そういえば、何となく↵つらいかもしれないです。
+EN: I feel down...↵Come to think of it, I might↵be hurting a bit.
+[IM0010-0321] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 心が晴れない感じ…。↵そういえば、何となく↵つらいかもしれない。
+EN: I feel down...↵Come to think of it, I might↵be hurting a bit.
+[IM0010-0322] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 体が重いような…。↵何となく、つらい気分なんです…。
+EN: My body feels heavy...↵I'm just feeling a bit pained.
+[IM0010-0323] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 体が重いような…。↵何となくつらい気分なのよ…。
+EN: My body feels heavy...↵I'm just feeling a bit pained.
+[IM0010-0324] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 心が、チクチクする感じ…。↵つらい気分です。
+EN: My heart feels like it's being↵pricked... I'm feeling pained.
+[IM0010-0325] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 心が、チクチクする感じ…。↵何となく、つらい…。
+EN: My heart feels like it's being↵pricked... I feel pained somehow.
+[IM0010-0326] Misato -> Gendo / Fuyutsuki
+JP: いろいろあって、↵少しつらい気分です。
+EN: A lot of things happened,↵and I'm feeling a bit pained.
+[IM0010-0327] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: いろいろあって、↵少しつらい気分なのよ。
+EN: A lot of things happened,↵and I'm feeling a bit pained.
+[IM0010-0328] Gendo -> anyone
+JP: 多少の苦痛を感じる…。
+EN: I feel some pain.
+[IM0010-0329] Fuyutsuki -> anyone
+JP: 何となく気が滅入る…。↵少しつらい気分だ。
+EN: I'm feeling a bit down...↵I'm in a bit of a pained mood.
+[IM0010-0330] Ritsuko -> Gendo / Fuyutsuki
+JP: つらい気分です。↵でも、そんなに大した事は↵ありません。
+EN: I'm feeling pained.↵But it's not really a big deal.
+[IM0010-0331] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: つらい気分よ。↵でも、そんなに大した事はないわ…。
+EN: I'm feeling pained.↵But it's not a big deal...
+[IM0010-0332] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: ちょっぴり、↵つらい気分なんです…。
+EN: I'm feeling a tiny bit pained...
+[IM0010-0333] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ちょっぴり、↵つらい、気分なのかも…。
+EN: I might be feeling↵a tiny bit pained...
+[IM0010-0334] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: 何となく…、つらい気分なんです。
+EN: Somehow... I'm feeling pained.

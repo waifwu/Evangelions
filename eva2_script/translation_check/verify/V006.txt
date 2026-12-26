@@ -1,0 +1,419 @@
+=== FINDING 1 ===
+id: IM0002-0200c    kind: Conversation    scene: IM0002 話題をふる    speaker: Fuyutsuki -> Kensuke
+rows before it:
+    [IM0002-0200a] Fuyutsuki -> Shinji / Asuka / Rei / Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kaworu / Pen Pen | JP: …そういえば、友人の命日が↵近いんだ。$n↵…暇を取って会いに行きたいんだが。↵…今年は無理そうだな。 | EN: By the way, do you think it is↵absurd to try and find life in↵things other than organisms?$n↵Giving new life to objects↵is something that has$n↵been done continuously↵since ancient times...
+    [IM0002-0200b] Fuyutsuki -> Kaji | JP: …そういえば、友人の命日が↵近いんだ。$n↵…暇を取って会いに行きたいんだが。↵…今年は無理そうだな。 | EN: I'd like you to listen to me for↵a moment. You see, I often↵think to myself...$n↵I don't believe that organisms↵destined for extinction live↵empty lives for nothing.$n↵I think their failures become↵widely known and serve as a↵legacy for the natural order.
+THE ROW:
+    JP: …そういえば、友人の命日が↵近いんだ。$n↵…暇を取って会いに行きたいんだが。↵…今年は無理そうだな。
+    EN: This might be a bit boring, but↵I wonder if you're interested↵in this kind of talk...$n↵In order to seek out the correct↵possibilities, organisms can learn$nabout possibilities and move↵forward toward them,$n↵and that is something↵that cannot be avoided...
+rows after it:
+    [IM0002-0201] Fuyutsuki -> anyone | JP: ところで君は、生物以外のものに↵生命を見ようとするのは、↵荒唐無稽な事と思うかね。$n↵新しい生命をモノに与える事は、↵だいたい昔から連綿と↵続いている事でね…。 | EN: By the way, do you think it is↵absurd to try and find life in↵things other than organisms?$n↵Giving new life to objects↵is something that has$n↵been done continuously↵since ancient times...
+    [IM0002-0202a] Fuyutsuki -> Shinji / Asuka / Gendo / Fuyutsuki / Ritsuko / Hyuga / Aoba / Kaji / Kensuke / Kaworu / Pen Pen | JP: 少々退屈だろうが、↵こんな話は興味あるかな…。$n↵生物は正しい可能性を求めるため、↵可能性を学習し、それに向かって↵前進することが出来、$n↵そしてそれは、↵避けることが出来ないんだよ…。 | EN: This might be a bit boring, but↵would you be interested in a↵story like this...?$n↵In order to seek the right↵possibilities, living things learn↵from them and move forward,$n↵and that is something that↵cannot be avoided...
+first reviewer says (misaligned, confidence high): JP: a friend's death anniversary is near; I'd like to visit but can't this year. EN is the 'organisms seek possibilities' line.
+first reviewer's suggested English: ...By the way, the anniversary of↵a friend's death is near.$n↵...I'd like to take time off to↵visit. ...Not this year, it seems.
+
+=== FINDING 2 ===
+id: IM0002-0204b    kind: Conversation    scene: IM0002 話題をふる    speaker: Fuyutsuki -> Aoba
+rows before it:
+    [IM0002-0203b] Fuyutsuki -> Ritsuko / Hyuga / Pen Pen | JP: ちょっと話を聞いて欲しくてね。↵私はね、こう、いつも思う事が↵あるんだが、$n↵滅びを決定付けられた生物は、↵何もなく空しく生きているわけ↵ではないと思うんだよ。$n↵彼らの失敗は広くに知られ、↵自然の秩序の遺産となるのだと思う。 | EN: I'd like you to listen to me for↵a moment. You see, I often↵think to myself...$n↵I don't believe that organisms↵destined for extinction live↵empty lives for nothing.$n↵I think their failures become↵widely known and serve as a↵legacy for the natural order.
+    [IM0002-0204a] Fuyutsuki -> Shinji / Asuka / Rei / Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: そういえば、↵同窓会の葉書が来たが↵出席出来そうにないな。$n↵まあ行ったところで、↵面子も少ないだろうしな。 | EN: By the way, do you think it is↵absurd to try and find life in↵things other than organisms?$n↵Giving new life to objects↵is something that has$n↵been done continuously↵since ancient times...
+THE ROW:
+    JP: そういえば、↵同窓会の葉書が来たが↵出席出来そうにないな。$n↵まあ行ったところで、↵面子も少ないだろうしな。
+    EN: This might be a bit boring, but↵I wonder if you're interested↵in this kind of talk...$n↵In order to seek out the correct↵possibilities, organisms can learn$nabout possibilities and move↵forward toward them,$n↵and that is something↵that cannot be avoided...
+rows after it:
+    [IM0002-0205] Fuyutsuki -> anyone | JP: いや、この毎日の暑さには↵もう慣れたと思っていたが…。$n↵やはり心の中では、↵まだ秋を待ち望んでいるようだ。 | EN: By the way, do you think it is↵absurd to try and find life in↵things other than organisms?$n↵Giving new life to objects↵is something that has$n↵been done continuously↵since ancient times...
+    [IM0002-0206] Ritsuko -> Gendo / Fuyutsuki | JP: そういえば、隣に住んでいる人、↵めったに家に帰らないんですよ。$n↵よく人が尋ねてはくるんですけど…。 | EN: Come to think of it,↵the person living next door↵hardly ever comes home.$n↵People drop by looking for↵them quite a bit, though...
+first reviewer says (misaligned, confidence high): JP: a class reunion postcard came but I probably can't attend. EN is the 'organisms seek possibilities' line.
+first reviewer's suggested English: By the way, a postcard came for↵a class reunion, but I doubt↵I can attend.$n↵Not that many of the old faces↵would be there anyway.
+
+=== FINDING 3 ===
+id: IM0002-0207a    kind: Conversation    scene: IM0002 話題をふる    speaker: Ritsuko -> Shinji / Kensuke
+rows before it:
+    [IM0002-0205] Fuyutsuki -> anyone | JP: いや、この毎日の暑さには↵もう慣れたと思っていたが…。$n↵やはり心の中では、↵まだ秋を待ち望んでいるようだ。 | EN: By the way, do you think it is↵absurd to try and find life in↵things other than organisms?$n↵Giving new life to objects↵is something that has$n↵been done continuously↵since ancient times...
+    [IM0002-0206] Ritsuko -> Gendo / Fuyutsuki | JP: そういえば、隣に住んでいる人、↵めったに家に帰らないんですよ。$n↵よく人が尋ねてはくるんですけど…。 | EN: Come to think of it,↵the person living next door↵hardly ever comes home.$n↵People drop by looking for↵them quite a bit, though...
+THE ROW:
+    JP: …そういえば私ね、最近、↵目覚めが悪いと思っていたらね…、$n↵ベッドの背中が当たる場所に、↵本が挟まってたのよ。
+    EN: Are you from the generation that↵has actually eaten natural food?$n↵I hardly ever get to taste it↵anymore.
+rows after it:
+    [IM0002-0207b] Ritsuko -> Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kaworu / Pen Pen | JP: …そういえば私ね、最近、↵目覚めが悪いと思っていたらね…、$n↵ベッドの背中が当たる場所に、↵本が挟まってたのよ。 | EN: Are you of the generation that↵has eaten natural food before?$n↵We hardly ever eat it these days.
+    [IM0002-0208] Ritsuko -> Gendo / Fuyutsuki | JP: あぁ、眠い…。↵住んでいるところのゴミ収集が↵朝早くて…。 | EN: Ah, I'm so sleepy...↵The trash collection where I live↵is so early in the morning...
+first reviewer says (misaligned, confidence high): JP: I'd been waking badly and found a book wedged in the bed under my back. EN is the natural-food line.
+first reviewer's suggested English: ...You know, I'd been waking up↵feeling awful lately, and...$n↵there was a book stuck in the↵bed right under my back.
+
+=== FINDING 4 ===
+id: IM0002-0209b    kind: Conversation    scene: IM0002 話題をふる    speaker: Ritsuko -> Asuka / Misato / Aoba / Hikari / Toji
+rows before it:
+    [IM0002-0208] Ritsuko -> Gendo / Fuyutsuki | JP: あぁ、眠い…。↵住んでいるところのゴミ収集が↵朝早くて…。 | EN: Ah, I'm so sleepy...↵The trash collection where I live↵is so early in the morning...
+    [IM0002-0209a] Ritsuko -> Shinji / Rei / Maya / Hyuga / Kaji / Kensuke / Kaworu / Pen Pen | JP: あぁ、眠い…。↵住んでいるところのゴミ収集が↵朝早くて困るわ…。 | EN: Are you of the generation that↵has eaten natural food before?$n↵We hardly ever eat it these days.
+THE ROW:
+    JP: あぁ、眠い…。↵住んでいるところのゴミ収集が↵朝早くて困るわ…。
+    EN: Are you from the generation that↵has actually eaten natural food?$n↵I hardly ever get to taste it↵anymore.
+rows after it:
+    [IM0002-0210] Ritsuko -> Gendo / Fuyutsuki | JP: 天然物が食べられなくなって↵久しいですわね。$n↵確かお好きでしたわね。 | EN: It really has been a while since↵we've had fresh ingredients,↵hasn't it?$n↵You used to love that sort↵of thing, if I recall.
+    [IM0002-0211a] Ritsuko -> Shinji / Asuka / Misato / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Pen Pen | JP: あなたたちは、天然物を食べた↵ことのある世代かしら？$n↵最近とんと口にしなくなったわね。 | EN: Are you of the generation that↵has eaten natural food before?$n↵We hardly ever eat it these days.
+first reviewer says (misaligned, confidence high): JP: I'm sleepy; trash collection where I live is annoyingly early. EN is the natural-food line.
+first reviewer's suggested English: Ah, I'm so sleepy...↵The trash collection where I live↵is so early, it's a pain...
+
+=== FINDING 5 ===
+id: IM0002-0212b    kind: Conversation    scene: IM0002 話題をふる    speaker: Ritsuko -> Hyuga
+rows before it:
+    [IM0002-0211b] Ritsuko -> Rei / Kaji / Kaworu | JP: あなたたちは、天然物を食べた↵ことのある世代かしら？$n↵最近とんと口にしなくなったわね。 | EN: Are you from the generation that↵has actually eaten natural food?$n↵I hardly ever get to taste it↵anymore.
+    [IM0002-0212a] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: …ん、↵昨日は、寝酒を少し飲み過ぎて…。$n↵少し残ってるみたい…、↵うずくように頭が痛いわ…。 | EN: Are you of the generation that↵has eaten natural food before?$n↵We hardly ever eat it these days.
+THE ROW:
+    JP: …ん、↵昨日は、寝酒を少し飲み過ぎて…。$n↵少し残ってるみたい…、↵うずくように頭が痛いわ…。
+    EN: Are you from the generation that↵has actually eaten natural food?$n↵I hardly ever get to taste it↵anymore.
+rows after it:
+    [IM0002-0213] Ritsuko -> Gendo / Fuyutsuki | JP: …んん。↵昨日は寝酒を少し飲み過ぎて…。$n↵たしなむ程度だったんですが、↵匂いますか…？ | EN: ...Mmm.↵I drank a bit too much↵before bed last night...$n↵I only meant to drink↵in moderation, but...↵can you smell it on me...?
+    [IM0002-0214a] Ritsuko -> Shinji / Asuka / Rei / Misato / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu | JP: そう言えば、↵もう桜並木を歩く事は↵出来ないのかしら？$n↵昔は、毎年見ることができたのにね。 | EN: Are you of the generation that↵has eaten natural food before?$n↵We hardly ever eat it these days.
+first reviewer says (misaligned, confidence high): JP: Ritsuko drank too much nightcap last night and has a throbbing hangover headache. EN repeats the natural-food line from IM0002-0211b.
+first reviewer's suggested English: ...Mm, I had a little too much↵to drink before bed last night...$n↵I think it's still in me...↵My head is throbbing...
+
+=== FINDING 6 ===
+id: IM0002-0214b    kind: Conversation    scene: IM0002 話題をふる    speaker: Ritsuko -> Maya / Pen Pen
+rows before it:
+    [IM0002-0213] Ritsuko -> Gendo / Fuyutsuki | JP: …んん。↵昨日は寝酒を少し飲み過ぎて…。$n↵たしなむ程度だったんですが、↵匂いますか…？ | EN: ...Mmm.↵I drank a bit too much↵before bed last night...$n↵I only meant to drink↵in moderation, but...↵can you smell it on me...?
+    [IM0002-0214a] Ritsuko -> Shinji / Asuka / Rei / Misato / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu | JP: そう言えば、↵もう桜並木を歩く事は↵出来ないのかしら？$n↵昔は、毎年見ることができたのにね。 | EN: Are you of the generation that↵has eaten natural food before?$n↵We hardly ever eat it these days.
+THE ROW:
+    JP: そう言えば、↵もう桜並木を歩く事は↵出来ないのかしら？$n↵昔は、毎年見ることができたのにね。
+    EN: Are you from the generation that↵has actually eaten natural food?$n↵I hardly ever get to taste it↵anymore.
+rows after it:
+    [IM0002-0215] Ritsuko -> Gendo / Fuyutsuki | JP: そういえば、↵もう私達はこの先、桜並木を歩く↵事は出来ないんでしょうかね？$n↵いえ、昔がすこし懐かしくて。 | EN: Come to think of it, do you↵think we'll ever be able to walk↵along a path of cherry$nblossoms again?$n↵No reason, I just feel a↵little nostalgic for the past.
+    [IM0002-0216] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: …足がむくむわ。↵マッサージに行かないと…。 | EN: ...My legs are swollen.↵I need to get a massage...
+first reviewer says (misaligned, confidence high): JP: Ritsuko wonders if we can no longer walk along rows of cherry trees, which she used to see every year. EN repeats the natural-food line.
+first reviewer's suggested English: Come to think of it, I wonder↵if we'll never walk along a↵path of cherry blossoms again?$n↵We used to see them every year.
+
+=== FINDING 7 ===
+id: IM0002-0218a    kind: Conversation    scene: IM0002 話題をふる    speaker: Maya -> Shinji / Kensuke
+rows before it:
+    [IM0002-0217a] Maya -> Misato / Fuyutsuki / Ritsuko / Maya / Aoba / Kaji | JP: そういえば、今月の星占い、↵最悪だったんです。$n↵信じてはいないんですけど、↵悪いこと書いてあったら↵いい気分しませんよね。 | EN: Come to think of it, my horoscope↵for this month was the worst.$n↵I don't really believe in it, but↵it doesn't feel good to see↵bad things written, does it?
+    [IM0002-0217b] Maya -> Gendo / Hyuga | JP: そういえば、今月の星占い、↵最悪だったんです。$n↵信じてはいないんですけど、↵悪いこと書いてあったら↵いい気分しませんよね。 | EN: Come to think of it, my horoscope↵for this month was the worst.$n↵I don't really believe in it,↵but it doesn't feel good to see↵bad things written, does it?
+THE ROW:
+    JP: そういえば、今月の星占い、↵最悪だったの。$n↵信じてはいないんだけど、↵悪いこと書いてあったら↵いい気分しないよね。
+    EN: May I ask about what↵you did yesterday?
+rows after it:
+    [IM0002-0218b] Maya -> Asuka / Rei / Hikari / Toji / Kaworu / Pen Pen | JP: そういえば、今月の星占い、↵最悪だったの。$n↵信じてはいないんだけど、↵悪いこと書いてあったら↵いい気分しないよね。 | EN: Wait, there's something↵I want to ask.
+    [IM0002-0219a] Maya -> Misato | JP: ああ、そうだった…、↵仕事場の本を片づけないと…。$n↵放っておいたら、↵キリがないですからね。 | EN: Ah, that's right... I need to↵clean up the books at my↵workplace...$n↵If I just leave them, there'll↵be no end to it.
+first reviewer says (misaligned, confidence high): JP: Maya's horoscope for this month was the worst; she doesn't believe in it but it feels bad. EN is an unrelated question about yesterday.
+first reviewer's suggested English: Come to think of it, my horoscope↵for this month was the worst.$n↵I don't really believe in it,↵but it doesn't feel good to see↵bad things written, does it?
+
+=== FINDING 8 ===
+id: IM0002-0220b    kind: Conversation    scene: IM0002 話題をふる    speaker: Maya -> Asuka
+rows before it:
+    [IM0002-0219b] Maya -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: ああ、そうだった…、↵仕事場の本を片づけないと…。$n↵放っておいたら、↵キリがないですからね。 | EN: Ah, that's right... I need to tidy↵up the books at my workplace...$n↵If I leave them, there'll be no↵end to it.
+    [IM0002-0220a] Maya -> Shinji / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: ああ、そうだった…、↵仕事場の本を片づけないと…。$n↵放っておいたら、キリがないからね。 | EN: Wait, there's something↵I want to ask.
+THE ROW:
+    JP: ああ、そうだった…、↵仕事場の本を片づけないと…。$n↵放っておいたら、キリがないからね。
+    EN: May I ask about what↵you did yesterday?
+rows after it:
+    [IM0002-0221a] Maya -> Misato / Gendo / Ritsuko / Maya / Hyuga / Aoba | JP: あのですね、今読んでる本が↵すっごい泣けるんですよ。$n↵でも、すぐ涙が出るのは↵何とかしたいです。 | EN: You know, the book I'm reading↵right now is a real tearjerker.$n↵But I really wish I didn't↵cry so easily.
+    [IM0002-0221b] Maya -> Fuyutsuki / Kaji | JP: あのですね、今読んでる本が↵すっごい泣けるんですよ。$n↵でも、すぐ涙が出るのは↵何とかしたいです。 | EN: You know, the book I'm reading↵right now is a real tearjerker.$n↵But I really wish I didn't cry↵so easily.
+first reviewer says (misaligned, confidence high): JP: Maya remembers she needs to tidy the books at her workplace. EN is an unrelated question about yesterday.
+first reviewer's suggested English: Ah, that's right... I need to↵clean up the books at my↵workplace...$n↵If I just leave them, there'll↵be no end to it.
+
+=== FINDING 9 ===
+id: IM0002-0222b    kind: Conversation    scene: IM0002 話題をふる    speaker: Maya -> Rei / Hikari / Toji
+rows before it:
+    [IM0002-0221b] Maya -> Fuyutsuki / Kaji | JP: あのですね、今読んでる本が↵すっごい泣けるんですよ。$n↵でも、すぐ涙が出るのは↵何とかしたいです。 | EN: You know, the book I'm reading↵right now is a real tearjerker.$n↵But I really wish I didn't cry↵so easily.
+    [IM0002-0222a] Maya -> Shinji / Asuka / Kensuke / Kaworu / Pen Pen | JP: あのね、今読んでる本が↵すっごい泣けるのよ。$n↵でも、すぐ涙が出るのは↵何とかしたいわ。 | EN: Wait, there's something↵I want to ask.
+THE ROW:
+    JP: あのね、今読んでる本が↵すっごい泣けるのよ。$n↵でも、すぐ涙が出るのは↵何とかしたいわ。
+    EN: May I ask about what↵you did yesterday?
+rows after it:
+    [IM0002-0223] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: アイスクリームはお好きですか？↵アイスクリームにはまっちゃうと↵もう駄目です。$n↵…だって、やめられないから。 | EN: Do you like ice cream? Once you↵get hooked on ice cream, it's↵all over.$n↵...Because you just can't stop.
+    [IM0002-0224a] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu | JP: ねえ、アイスクリームは好き？↵アイスクリームにはまっちゃうと↵もう駄目よね。$n↵…だって、やめられないから。 | EN: Wait, there's something↵I want to ask.
+first reviewer says (misaligned, confidence high): JP: The book Maya is reading is a real tearjerker, but she wishes she didn't cry so easily. EN is an unrelated question about yesterday.
+first reviewer's suggested English: You know, the book I'm reading↵right now is a real tearjerker.$n↵But I really wish I didn't cry↵so easily.
+
+=== FINDING 10 ===
+id: IM0002-0224b    kind: Conversation    scene: IM0002 話題をふる    speaker: Maya -> Pen Pen
+rows before it:
+    [IM0002-0223] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: アイスクリームはお好きですか？↵アイスクリームにはまっちゃうと↵もう駄目です。$n↵…だって、やめられないから。 | EN: Do you like ice cream? Once you↵get hooked on ice cream, it's↵all over.$n↵...Because you just can't stop.
+    [IM0002-0224a] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu | JP: ねえ、アイスクリームは好き？↵アイスクリームにはまっちゃうと↵もう駄目よね。$n↵…だって、やめられないから。 | EN: Wait, there's something↵I want to ask.
+THE ROW:
+    JP: ねえ、アイスクリームは好き？↵アイスクリームにはまっちゃうと↵もう駄目よね。$n↵…だって、やめられないから。
+    EN: May I ask about what↵you did yesterday?
+rows after it:
+    [IM0002-0225] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 私、週に一度は、母から料理の↵レシピを書いたＦＡＸが来るんです。$n↵嬉しいけど、↵作る暇がなかなか無くって…。 | EN: Once a week, my mother faxes me↵a cooking recipe.$n↵I'm happy to get them, but I↵hardly have time to cook...
+    [IM0002-0226a] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Pen Pen | JP: 私ね、週に一度は、母から料理の↵レシピを書いたＦＡＸが来るの。$n↵嬉しいけど、↵作る暇がなかなか無くって…。 | EN: Wait, there's something↵I want to ask.
+first reviewer says (misaligned, confidence high): JP: Maya asks if Pen Pen likes ice cream; once hooked you can't stop. EN is an unrelated question about yesterday.
+first reviewer's suggested English: Hey, do you like ice cream?↵Once you get hooked on ice cream,↵it's all over.$n↵...Because you just can't stop.
+
+=== FINDING 11 ===
+id: IM0002-0226b    kind: Conversation    scene: IM0002 話題をふる    speaker: Maya -> Kaworu
+rows before it:
+    [IM0002-0225] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 私、週に一度は、母から料理の↵レシピを書いたＦＡＸが来るんです。$n↵嬉しいけど、↵作る暇がなかなか無くって…。 | EN: Once a week, my mother faxes me↵a cooking recipe.$n↵I'm happy to get them, but I↵hardly have time to cook...
+    [IM0002-0226a] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Pen Pen | JP: 私ね、週に一度は、母から料理の↵レシピを書いたＦＡＸが来るの。$n↵嬉しいけど、↵作る暇がなかなか無くって…。 | EN: Wait, there's something↵I want to ask.
+THE ROW:
+    JP: 私ね、週に一度は、母から料理の↵レシピを書いたＦＡＸが来るの。$n↵嬉しいけど、↵作る暇がなかなか無くって…。
+    EN: May I ask about what↵you did yesterday?
+rows after it:
+    [IM0002-0227] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: そうそう、私、サプリメントを↵色んな種類揃えたんです。$n↵でも、飲むの忘れちゃあ↵意味ないですよね…。 | EN: Oh right, I've gathered all sorts↵of different supplements.$n↵But there's no point if I forget↵to take them...
+    [IM0002-0228] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: そうそう、私、サプリメントを↵色んな種類揃えたのよ。$n↵でも、飲むの忘れちゃ、↵意味ないわよね…。 | EN: I have collected all sorts↵of supplements.$nBut forgetting to take them↵rather defeats the point...
+first reviewer says (misaligned, confidence high): JP: Once a week Maya's mother faxes her recipes; she's happy but rarely has time to cook. EN is an unrelated question about yesterday.
+first reviewer's suggested English: Once a week, my mom sends me↵a fax with a recipe on it.$n↵I'm glad, but I hardly↵ever have time to cook...
+
+=== FINDING 12 ===
+id: IM0002-0243a    kind: Conversation    scene: IM0002 話題をふる    speaker: Aoba -> Misato
+rows before it:
+    [IM0002-0241b] Aoba -> Kaji | JP: 最近、自分の部屋で寝てますか？$n↵職場に１週間、↵カンヅメさせられた時は↵さすがに家が恋しくなりましたよ。$n↵人間にも、↵帰巣本能が働くんですかね？ | EN: Have you been sleeping in your↵own room lately?$n↵When I was cooped up at work for↵a whole week, I definitely↵started missing home.$n↵I wonder if humans have a↵homing instinct too?
+    [IM0002-0242] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: ああ、そうそう。↵ちゃんと自分の部屋で寝てる？$n↵俺は、職場に１週間↵カンヅメさせられた時は↵さすがに家が恋しくなったよ。$n↵人間にも、↵帰巣本能が働くんだろうな…。 | EN: Oh, right. Are you sleeping↵properly in your own room?$n↵When I was cooped up at work for↵a whole week, I definitely↵started missing home.$n↵I guess humans have a homing↵instinct too...
+THE ROW:
+    JP: ああ、そうそう！↵マンションの下の住人が引っ越して↵家でギター弾き放題なんですよ。$n↵もう、生音出せるもんで、↵嬉しくて嬉しくて…。
+    EN: Have you been sleeping in your↵own room lately?$n↵When I was cooped up at work for↵a whole week, I definitely↵started missing home.$n↵I wonder if humans have a↵homing instinct too?
+rows after it:
+    [IM0002-0243b] Aoba -> Gendo / Fuyutsuki / Ritsuko / Kaji | JP: ああ、そうそう！↵マンションの下の住人が引っ越して↵家でギター弾き放題なんですよ。$n↵もう、生音出せるもんで、↵嬉しくて嬉しくて…。 | EN: Ah, it's a bit awkward to talk↵about this, but...$n↵I used to be in a band and thought↵about making a living with music.$n↵But you can't grow up through↵music... I realized that...
+    [IM0002-0244] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: ああ、そうそう！↵マンションの下の住人が引っ越して↵家でギター弾き放題なんだよ。$n↵もう、生音出せるから、↵嬉しくて嬉しくてさ…。 | EN: Ah, it's a bit awkward to talk↵about this, but...$n↵I used to be in a band and thought↵about making a living with music.$n↵But you can't grow up through↵music... I realized that...
+first reviewer says (misaligned, confidence high): JP: The tenant below Aoba's apartment moved out, so he can play guitar at home freely, unamplified, and is thrilled. EN repeats his homing-instinct line from IM0002-0241b.
+first reviewer's suggested English: Oh, right! The guy living below↵my apartment moved out, so I can↵play guitar at home all I want.$n↵I can play it loud now,↵I'm just so happy...
+
+=== FINDING 13 ===
+id: IM0003-0059    kind: Conversation    scene: IM0003 尋ねる    speaker: Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+rows before it:
+    [IM0003-0057] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 君の、昨日の事について↵聞きたいんだ。 | EN: I want to ask about what you did↵yesterday.
+    [IM0003-0058] Pen Pen -> anyone | JP: クゥァ～。$m↵ペンペンは、昨日の事について↵聞いているらしい。 | EN: Quaaa-.$m↵Pen-Pen seems to be asking about↵what happened yesterday.
+THE ROW:
+    JP: $oって、↵どんな人なんですか？
+    EN: Me?↵I'm angry right now.↵I just feel... irritated.
+rows after it:
+    [IM0003-0060] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: $oって、↵どんな人…？ | EN: About $o...↵What kind of person are they?
+    [IM0003-0061] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: $oって、↵どんな人なんですか？ | EN: Ugh, I'm just so frustrated!↵I'm in a bad mood right↵now, so please don't talk to me!
+first reviewer says (misaligned, confidence high): JP: Shinji asks what kind of person $o is. EN is a line about being angry and irritated.
+first reviewer's suggested English: What kind of person↵is $o?
+
+=== FINDING 14 ===
+id: IM0003-0061    kind: Conversation    scene: IM0003 尋ねる    speaker: Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+rows before it:
+    [IM0003-0059] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: $oって、↵どんな人なんですか？ | EN: Me?↵I'm angry right now.↵I just feel... irritated.
+    [IM0003-0060] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: $oって、↵どんな人…？ | EN: About $o...↵What kind of person are they?
+THE ROW:
+    JP: $oって、↵どんな人なんですか？
+    EN: Ugh, I'm just so frustrated!↵I'm in a bad mood right↵now, so please don't talk to me!
+rows after it:
+    [IM0003-0062a] Asuka -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu | JP: $oって、↵どんな人なの？ | EN: Me?↵I'm angry right now.↵I just feel... irritated.
+    [IM0003-0062b] Asuka -> Misato / Pen Pen | JP: $oって、↵どんな人なの？ | EN: Ugh, I'm just so frustrated!↵I'm in a terrible mood right↵now, so don't talk to me!
+first reviewer says (misaligned, confidence high): JP: Asuka asks what kind of person $o is. EN is a line about being frustrated and in a bad mood.
+first reviewer's suggested English: What kind of person↵is $o?
+
+=== FINDING 15 ===
+id: IM0003-0062a    kind: Conversation    scene: IM0003 尋ねる    speaker: Asuka -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu
+rows before it:
+    [IM0003-0060] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: $oって、↵どんな人…？ | EN: About $o...↵What kind of person are they?
+    [IM0003-0061] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: $oって、↵どんな人なんですか？ | EN: Ugh, I'm just so frustrated!↵I'm in a bad mood right↵now, so please don't talk to me!
+THE ROW:
+    JP: $oって、↵どんな人なの？
+    EN: Me?↵I'm angry right now.↵I just feel... irritated.
+rows after it:
+    [IM0003-0062b] Asuka -> Misato / Pen Pen | JP: $oって、↵どんな人なの？ | EN: Ugh, I'm just so frustrated!↵I'm in a terrible mood right↵now, so don't talk to me!
+    [IM0003-0063] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: $oは…、↵どんな人ですか？ | EN: What kind of↵person is $o?
+first reviewer says (misaligned, confidence high): JP: Asuka asks what kind of person $o is. EN is a line about being angry.
+first reviewer's suggested English: What kind of person↵is $o?
+
+=== FINDING 16 ===
+id: IM0003-0062b    kind: Conversation    scene: IM0003 尋ねる    speaker: Asuka -> Misato / Pen Pen
+rows before it:
+    [IM0003-0061] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: $oって、↵どんな人なんですか？ | EN: Ugh, I'm just so frustrated!↵I'm in a bad mood right↵now, so please don't talk to me!
+    [IM0003-0062a] Asuka -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu | JP: $oって、↵どんな人なの？ | EN: Me?↵I'm angry right now.↵I just feel... irritated.
+THE ROW:
+    JP: $oって、↵どんな人なの？
+    EN: Ugh, I'm just so frustrated!↵I'm in a terrible mood right↵now, so don't talk to me!
+rows after it:
+    [IM0003-0063] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: $oは…、↵どんな人ですか？ | EN: What kind of↵person is $o?
+    [IM0003-0064] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: $oは、↵どんな人なの？ | EN: What kind of↵person is $o?
+first reviewer says (misaligned, confidence high): JP: Asuka asks what kind of person $o is. EN is a line about being frustrated and in a terrible mood.
+first reviewer's suggested English: What kind of person↵is $o?
+
+=== FINDING 17 ===
+id: IM0003-0081    kind: Conversation    scene: IM0003 尋ねる    speaker: Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+rows before it:
+    [IM0003-0079] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: $oって、↵どういう人なんですか？ | EN: What kind of↵person is $o?
+    [IM0003-0080] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: $oって、↵どんな人だと思う？ | EN: What kind of person↵do you think $o is?
+THE ROW:
+    JP: $oって、↵どんな人なんですか？
+    EN: I'm really ticked off right now.
+rows after it:
+    [IM0003-0082] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: $oって、↵どんな人やと思う？ | EN: What kind of person↵do you reckon $o is?
+    [IM0003-0083] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: $oって、↵どういった人なんですか？ | EN: What kind of↵person is $o?
+first reviewer says (misaligned, confidence high): JP: Toji asks what kind of person $o is. EN says he is ticked off.
+first reviewer's suggested English: What kind of person↵is $o?
+
+=== FINDING 18 ===
+id: IM0003-0084    kind: Conversation    scene: IM0003 尋ねる    speaker: Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+rows before it:
+    [IM0003-0082] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: $oって、↵どんな人やと思う？ | EN: What kind of person↵do you reckon $o is?
+    [IM0003-0083] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: $oって、↵どういった人なんですか？ | EN: What kind of↵person is $o?
+THE ROW:
+    JP: $oって、↵どんな人なの？
+    EN: It's just... gah, enough!!↵I'm just angry right now!
+rows after it:
+    [IM0003-0085] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: $oですよ。↵どういった人なんですか？ | EN: It's $o.↵What kind of person are they?
+    [IM0003-0086] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: $o…、↵どんな人なの？ | EN: $o...↵What kind of person are they?
+first reviewer says (misaligned, confidence high): JP: Kensuke asks what kind of person $o is. EN is a line about being angry.
+first reviewer's suggested English: What kind of person↵is $o?
+
+=== FINDING 19 ===
+id: IM0003-0119    kind: Conversation    scene: IM0003 尋ねる    speaker: Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+rows before it:
+    [IM0003-0117] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 今の気分は、どうですか？ | EN: How are you feeling right now?
+    [IM0003-0118] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今の気分は？↵…どう？ | EN: How are you feeling?↵...Well?
+THE ROW:
+    JP: 今の気分はどうですか？
+    EN: Agony... true agony...↵That's the only way↵to describe it.
+rows after it:
+    [IM0003-0120] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今の気分は、どぉ？ | EN: How're you feeling?
+    [IM0003-0121] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 気分は、どうですか？ | EN: (He really is the lowest...)
+first reviewer says (misaligned, confidence high): JP: Asuka asks how the listener is feeling now. EN is a reply describing agony.
+first reviewer's suggested English: How are you feeling right now?
+
+=== FINDING 20 ===
+id: IM0003-0121    kind: Conversation    scene: IM0003 尋ねる    speaker: Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+rows before it:
+    [IM0003-0119] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 今の気分はどうですか？ | EN: Agony... true agony...↵That's the only way↵to describe it.
+    [IM0003-0120] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今の気分は、どぉ？ | EN: How're you feeling?
+THE ROW:
+    JP: 気分は、どうですか？
+    EN: (He really is the lowest...)
+rows after it:
+    [IM0003-0122] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今の気分、どう？ | EN: (He really is the lowest...)
+    [IM0003-0123] Misato -> Gendo / Fuyutsuki | JP: 今の気分について、↵教えていただけないでしょうか？ | EN: Could you tell me how↵you are feeling right now?
+first reviewer says (misaligned, confidence high): JP: Rei asks how the listener is feeling. EN is an unrelated aside, '(He really is the lowest...)'.
+first reviewer's suggested English: How are you feeling?
+
+=== FINDING 21 ===
+id: IM0003-0122    kind: Conversation    scene: IM0003 尋ねる    speaker: Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+rows before it:
+    [IM0003-0120] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今の気分は、どぉ？ | EN: How're you feeling?
+    [IM0003-0121] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 気分は、どうですか？ | EN: (He really is the lowest...)
+THE ROW:
+    JP: 今の気分、どう？
+    EN: (He really is the lowest...)
+rows after it:
+    [IM0003-0123] Misato -> Gendo / Fuyutsuki | JP: 今の気分について、↵教えていただけないでしょうか？ | EN: Could you tell me how↵you are feeling right now?
+    [IM0003-0124] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今の気分って、どう？ | EN: How're you feeling right now?
+first reviewer says (misaligned, confidence high): JP: Rei asks how the listener is feeling now. EN is the unrelated aside '(He really is the lowest...)'.
+first reviewer's suggested English: How are you feeling?
+
+=== FINDING 22 ===
+id: IM0003-0125    kind: Conversation    scene: IM0003 尋ねる    speaker: Gendo -> anyone
+rows before it:
+    [IM0003-0123] Misato -> Gendo / Fuyutsuki | JP: 今の気分について、↵教えていただけないでしょうか？ | EN: Could you tell me how↵you are feeling right now?
+    [IM0003-0124] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今の気分って、どう？ | EN: How're you feeling right now?
+THE ROW:
+    JP: 今の気分はどうだ？
+    EN: (He really is the lowest...)
+rows after it:
+    [IM0003-0126] Fuyutsuki -> anyone | JP: 今の気分はどうかね？ | EN: (He really is the lowest...)
+    [IM0003-0127] Ritsuko -> Gendo / Fuyutsuki | JP: 今の気分は、いかがでしょうか？ | EN: How are you feeling today?
+first reviewer says (misaligned, confidence high): JP: Gendo asks how the listener is feeling now. EN is the unrelated aside '(He really is the lowest...)'.
+first reviewer's suggested English: How are you feeling now?
+
+=== FINDING 23 ===
+id: IM0003-0126    kind: Conversation    scene: IM0003 尋ねる    speaker: Fuyutsuki -> anyone
+rows before it:
+    [IM0003-0124] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今の気分って、どう？ | EN: How're you feeling right now?
+    [IM0003-0125] Gendo -> anyone | JP: 今の気分はどうだ？ | EN: (He really is the lowest...)
+THE ROW:
+    JP: 今の気分はどうかね？
+    EN: (He really is the lowest...)
+rows after it:
+    [IM0003-0127] Ritsuko -> Gendo / Fuyutsuki | JP: 今の気分は、いかがでしょうか？ | EN: How are you feeling today?
+    [IM0003-0128] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今の気分はどうかしら？ | EN: I wonder how you're feeling?
+first reviewer says (misaligned, confidence high): JP: Fuyutsuki asks how the listener is feeling now. EN is the unrelated aside '(He really is the lowest...)'.
+first reviewer's suggested English: How are you feeling now?
+
+=== FINDING 24 ===
+id: IM0003-0129    kind: Conversation    scene: IM0003 尋ねる    speaker: Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+rows before it:
+    [IM0003-0127] Ritsuko -> Gendo / Fuyutsuki | JP: 今の気分は、いかがでしょうか？ | EN: How are you feeling today?
+    [IM0003-0128] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今の気分はどうかしら？ | EN: I wonder how you're feeling?
+THE ROW:
+    JP: 今の気分は、どうでしょうか？
+    EN: (He really is the lowest...)
+rows after it:
+    [IM0003-0130] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今の気分だけど、どう？ | EN: (He really is the lowest...)
+    [IM0003-0131] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji | JP: 今のご気分についてですが、↵どうでしょうか？ | EN: Regarding your current↵state of mind, how are you?
+first reviewer says (misaligned, confidence high): JP: Maya asks how the listener is feeling now. EN is the unrelated aside '(He really is the lowest...)'.
+first reviewer's suggested English: How are you feeling right now?
+
+=== FINDING 25 ===
+id: IM0003-0130    kind: Conversation    scene: IM0003 尋ねる    speaker: Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+rows before it:
+    [IM0003-0128] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今の気分はどうかしら？ | EN: I wonder how you're feeling?
+    [IM0003-0129] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 今の気分は、どうでしょうか？ | EN: (He really is the lowest...)
+THE ROW:
+    JP: 今の気分だけど、どう？
+    EN: (He really is the lowest...)
+rows after it:
+    [IM0003-0131] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji | JP: 今のご気分についてですが、↵どうでしょうか？ | EN: Regarding your current↵state of mind, how are you?
+    [IM0003-0132] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今の気分はどうだい？ | EN: It's like everything in this↵world hates me...↵I feel a terrible... agony.
+first reviewer says (misaligned, confidence high): JP: Maya asks how the listener is feeling now. EN is the unrelated aside '(He really is the lowest...)'.
+first reviewer's suggested English: So, how are you feeling right now?
+
+=== FINDING 26 ===
+id: IM0003-0132    kind: Conversation    scene: IM0003 尋ねる    speaker: Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+rows before it:
+    [IM0003-0130] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今の気分だけど、どう？ | EN: (He really is the lowest...)
+    [IM0003-0131] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji | JP: 今のご気分についてですが、↵どうでしょうか？ | EN: Regarding your current↵state of mind, how are you?
+THE ROW:
+    JP: 今の気分はどうだい？
+    EN: It's like everything in this↵world hates me...↵I feel a terrible... agony.
+rows after it:
+    [IM0003-0133] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji | JP: 今のご気分はいかがですか？ | EN: How are you feeling right now?
+    [IM0003-0134] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今の気分はどう？ | EN: It's agony...↵Ah, I feel like I'm being↵crushed by the weight$nof those words alone...
+first reviewer says (misaligned, confidence high): JP: Hyuga asks how the listener is feeling. EN is a reply about the whole world hating him and agony.
+first reviewer's suggested English: How are you feeling right now?
+
+=== FINDING 27 ===
+id: IM0003-0134    kind: Conversation    scene: IM0003 尋ねる    speaker: Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+rows before it:
+    [IM0003-0132] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今の気分はどうだい？ | EN: It's like everything in this↵world hates me...↵I feel a terrible... agony.
+    [IM0003-0133] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji | JP: 今のご気分はいかがですか？ | EN: How are you feeling right now?
+THE ROW:
+    JP: 今の気分はどう？
+    EN: It's agony...↵Ah, I feel like I'm being↵crushed by the weight$nof those words alone...
+rows after it:
+    [IM0003-0135] Kaji -> Gendo / Fuyutsuki | JP: 今のご気分について、↵聞かせていただけないでしょうか？ | EN: Could you tell me how↵you are feeling right now?
+    [IM0003-0136] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今の気分はどうなんだ？ | EN: (He really is the lowest...)
+first reviewer says (misaligned, confidence high): JP: Aoba asks how the listener is feeling. EN is a reply about agony and being crushed by words.
+first reviewer's suggested English: How are you feeling right now?
+
+=== FINDING 28 ===
+id: IM0003-0136    kind: Conversation    scene: IM0003 尋ねる    speaker: Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+rows before it:
+    [IM0003-0134] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今の気分はどう？ | EN: It's agony...↵Ah, I feel like I'm being↵crushed by the weight$nof those words alone...
+    [IM0003-0135] Kaji -> Gendo / Fuyutsuki | JP: 今のご気分について、↵聞かせていただけないでしょうか？ | EN: Could you tell me how↵you are feeling right now?
+THE ROW:
+    JP: 今の気分はどうなんだ？
+    EN: (He really is the lowest...)
+rows after it:
+    [IM0003-0137] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 今の気分はどうですか？ | EN: It's agonizing...↵I find myself wondering↵why it's this bad.
+    [IM0003-0138] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今の気分はどうなの？ | EN: (He really is the lowest...)
+first reviewer says (misaligned, confidence high): JP: Kaji asks how the listener is feeling. EN is the unrelated aside '(He really is the lowest...)'.
+first reviewer's suggested English: So how are you feeling right now?
+
+=== FINDING 29 ===
+id: IM0003-0137    kind: Conversation    scene: IM0003 尋ねる    speaker: Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+rows before it:
+    [IM0003-0135] Kaji -> Gendo / Fuyutsuki | JP: 今のご気分について、↵聞かせていただけないでしょうか？ | EN: Could you tell me how↵you are feeling right now?
+    [IM0003-0136] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今の気分はどうなんだ？ | EN: (He really is the lowest...)
+THE ROW:
+    JP: 今の気分はどうですか？
+    EN: It's agonizing...↵I find myself wondering↵why it's this bad.
+rows after it:
+    [IM0003-0138] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今の気分はどうなの？ | EN: (He really is the lowest...)
+    [IM0003-0139] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 今の気分は、どないですか？ | EN: (He really is the lowest...)
+first reviewer says (misaligned, confidence high): JP: Hikari asks how the listener is feeling. EN is a reply saying it is agonizing.
+first reviewer's suggested English: How are you feeling right now?
+
+=== FINDING 30 ===
+id: IM0003-0138    kind: Conversation    scene: IM0003 尋ねる    speaker: Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+rows before it:
+    [IM0003-0136] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今の気分はどうなんだ？ | EN: (He really is the lowest...)
+    [IM0003-0137] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 今の気分はどうですか？ | EN: It's agonizing...↵I find myself wondering↵why it's this bad.
+THE ROW:
+    JP: 今の気分はどうなの？
+    EN: (He really is the lowest...)
+rows after it:
+    [IM0003-0139] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 今の気分は、どないですか？ | EN: (He really is the lowest...)
+    [IM0003-0140] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今の気分、どないな感じ？ | EN: How're you feeling, what's↵it like?
+first reviewer says (misaligned, confidence high): JP: Hikari asks how the listener is feeling. EN is the unrelated aside '(He really is the lowest...)'.
+first reviewer's suggested English: How are you feeling right now?

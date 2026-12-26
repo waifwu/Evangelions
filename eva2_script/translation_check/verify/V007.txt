@@ -1,0 +1,419 @@
+=== FINDING 1 ===
+id: IM0003-0139    kind: Conversation    scene: IM0003 尋ねる    speaker: Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+rows before it:
+    [IM0003-0137] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 今の気分はどうですか？ | EN: It's agonizing...↵I find myself wondering↵why it's this bad.
+    [IM0003-0138] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今の気分はどうなの？ | EN: (He really is the lowest...)
+THE ROW:
+    JP: 今の気分は、どないですか？
+    EN: (He really is the lowest...)
+rows after it:
+    [IM0003-0140] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今の気分、どないな感じ？ | EN: How're you feeling, what's↵it like?
+    [IM0003-0141] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 今の気分はどうですか？ | EN: I feel despair... Pain...↵My head is full of pain...↵My body feels heavy...
+first reviewer says (misaligned, confidence high): JP: Toji asks how the listener is feeling. EN is the unrelated aside '(He really is the lowest...)'.
+first reviewer's suggested English: How're you feelin' right now?
+
+=== FINDING 2 ===
+id: IM0003-0141    kind: Conversation    scene: IM0003 尋ねる    speaker: Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+rows before it:
+    [IM0003-0139] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 今の気分は、どないですか？ | EN: (He really is the lowest...)
+    [IM0003-0140] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今の気分、どないな感じ？ | EN: How're you feeling, what's↵it like?
+THE ROW:
+    JP: 今の気分はどうですか？
+    EN: I feel despair... Pain...↵My head is full of pain...↵My body feels heavy...
+rows after it:
+    [IM0003-0142] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今の気分はどう？ | EN: ...Depressed, and in a state↵of despair... Pain...↵Yes, my head is full of pain,$nand my body feels heavy...
+    [IM0003-0143] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 今の気分はいかがですか？ | EN: (He really is the lowest...)
+first reviewer says (misaligned, confidence high): JP: Kensuke asks how the listener is feeling. EN is a reply about despair and pain.
+first reviewer's suggested English: How are you feeling right now?
+
+=== FINDING 3 ===
+id: IM0003-0142    kind: Conversation    scene: IM0003 尋ねる    speaker: Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+rows before it:
+    [IM0003-0140] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今の気分、どないな感じ？ | EN: How're you feeling, what's↵it like?
+    [IM0003-0141] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 今の気分はどうですか？ | EN: I feel despair... Pain...↵My head is full of pain...↵My body feels heavy...
+THE ROW:
+    JP: 今の気分はどう？
+    EN: ...Depressed, and in a state↵of despair... Pain...↵Yes, my head is full of pain,$nand my body feels heavy...
+rows after it:
+    [IM0003-0143] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 今の気分はいかがですか？ | EN: (He really is the lowest...)
+    [IM0003-0144] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今の気分はどうだい？ | EN: My heart is in such agony↵I can't stand it...↵It feels extremely painful...
+first reviewer says (misaligned, confidence high): JP: Kensuke asks how the listener is feeling. EN is a reply about depression and despair.
+first reviewer's suggested English: How are you feeling right now?
+
+=== FINDING 4 ===
+id: IM0003-0143    kind: Conversation    scene: IM0003 尋ねる    speaker: Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+rows before it:
+    [IM0003-0141] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 今の気分はどうですか？ | EN: I feel despair... Pain...↵My head is full of pain...↵My body feels heavy...
+    [IM0003-0142] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今の気分はどう？ | EN: ...Depressed, and in a state↵of despair... Pain...↵Yes, my head is full of pain,$nand my body feels heavy...
+THE ROW:
+    JP: 今の気分はいかがですか？
+    EN: (He really is the lowest...)
+rows after it:
+    [IM0003-0144] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今の気分はどうだい？ | EN: My heart is in such agony↵I can't stand it...↵It feels extremely painful...
+    [IM0003-0145] Pen Pen -> anyone | JP: クゥァ～。$m↵ペンペンは、$bの↵機嫌を伺っている。 | EN: Kwaaa!$m↵Pen Pen seems to be checking↵$b's mood.
+first reviewer says (misaligned, confidence high): JP: Kaworu asks how the listener is feeling. EN is the unrelated aside '(He really is the lowest...)'.
+first reviewer's suggested English: How are you feeling right now?
+
+=== FINDING 5 ===
+id: IM0003-0144    kind: Conversation    scene: IM0003 尋ねる    speaker: Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+rows before it:
+    [IM0003-0142] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今の気分はどう？ | EN: ...Depressed, and in a state↵of despair... Pain...↵Yes, my head is full of pain,$nand my body feels heavy...
+    [IM0003-0143] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 今の気分はいかがですか？ | EN: (He really is the lowest...)
+THE ROW:
+    JP: 今の気分はどうだい？
+    EN: My heart is in such agony↵I can't stand it...↵It feels extremely painful...
+rows after it:
+    [IM0003-0145] Pen Pen -> anyone | JP: クゥァ～。$m↵ペンペンは、$bの↵機嫌を伺っている。 | EN: Kwaaa!$m↵Pen Pen seems to be checking↵$b's mood.
+    [IM0003-0146] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 今の体調は、どうですか？ | EN: I'm nervous...↵I can't settle down,↵and I just find myself$nacting restless.
+first reviewer says (misaligned, confidence high): JP: Kaworu asks how the listener is feeling. EN is a reply about his heart being in agony.
+first reviewer's suggested English: How are you feeling right now?
+
+=== FINDING 6 ===
+id: IM0003-0146    kind: Conversation    scene: IM0003 尋ねる    speaker: Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+rows before it:
+    [IM0003-0144] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今の気分はどうだい？ | EN: My heart is in such agony↵I can't stand it...↵It feels extremely painful...
+    [IM0003-0145] Pen Pen -> anyone | JP: クゥァ～。$m↵ペンペンは、$bの↵機嫌を伺っている。 | EN: Kwaaa!$m↵Pen Pen seems to be checking↵$b's mood.
+THE ROW:
+    JP: 今の体調は、どうですか？
+    EN: I'm nervous...↵I can't settle down,↵and I just find myself$nacting restless.
+rows after it:
+    [IM0003-0147] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今の体調は、どう？ | EN: How is your physical↵condition right now?
+    [IM0003-0148] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 今の体調はどうですか？ | EN: (He really is the lowest...)
+first reviewer says (misaligned, confidence high): JP: Shinji asks about the listener's physical condition. EN is a reply about being nervous and restless.
+first reviewer's suggested English: How is your physical↵condition right now?
+
+=== FINDING 7 ===
+id: IM0003-0148    kind: Conversation    scene: IM0003 尋ねる    speaker: Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+rows before it:
+    [IM0003-0146] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 今の体調は、どうですか？ | EN: I'm nervous...↵I can't settle down,↵and I just find myself$nacting restless.
+    [IM0003-0147] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今の体調は、どう？ | EN: How is your physical↵condition right now?
+THE ROW:
+    JP: 今の体調はどうですか？
+    EN: (He really is the lowest...)
+rows after it:
+    [IM0003-0149] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今の体調は、どぉ？ | EN: How're you feeling?
+    [IM0003-0150] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 体調は、どうですか？ | EN: (He really is the lowest...)
+first reviewer says (misaligned, confidence high): JP: Asuka asks about the listener's physical condition. EN is the unrelated aside '(He really is the lowest...)'.
+first reviewer's suggested English: How is your health right now?
+
+=== FINDING 8 ===
+id: IM0003-0150    kind: Conversation    scene: IM0003 尋ねる    speaker: Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+rows before it:
+    [IM0003-0148] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 今の体調はどうですか？ | EN: (He really is the lowest...)
+    [IM0003-0149] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今の体調は、どぉ？ | EN: How're you feeling?
+THE ROW:
+    JP: 体調は、どうですか？
+    EN: (He really is the lowest...)
+rows after it:
+    [IM0003-0151] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今の体調、どう？ | EN: How's your condition?
+    [IM0003-0152] Misato -> Gendo / Fuyutsuki | JP: 今の体調について、↵教えていただけないでしょうか？ | EN: Could you tell me how↵you're feeling right now?
+first reviewer says (misaligned, confidence high): JP: Rei asks about the listener's physical condition. EN is the unrelated aside '(He really is the lowest...)'.
+first reviewer's suggested English: How is your condition?
+
+=== FINDING 9 ===
+id: IM0003-0154    kind: Conversation    scene: IM0003 尋ねる    speaker: Gendo -> anyone
+rows before it:
+    [IM0003-0152] Misato -> Gendo / Fuyutsuki | JP: 今の体調について、↵教えていただけないでしょうか？ | EN: Could you tell me how↵you're feeling right now?
+    [IM0003-0153] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今の体調って、どんな感じ？ | EN: How are you feeling right now?
+THE ROW:
+    JP: 今の体調はどうだ？
+    EN: (He really is the lowest...)
+rows after it:
+    [IM0003-0155] Fuyutsuki -> anyone | JP: 今の体調はどうかね？ | EN: (He really is the lowest...)
+    [IM0003-0156] Ritsuko -> Gendo / Fuyutsuki | JP: 今の体調は、いかがでしょうか？ | EN: (He really is the lowest...)
+first reviewer says (misaligned, confidence high): JP: Gendo asks about the listener's physical condition. EN is the unrelated aside '(He really is the lowest...)'.
+first reviewer's suggested English: How is your condition?
+
+=== FINDING 10 ===
+id: IM0003-0155    kind: Conversation    scene: IM0003 尋ねる    speaker: Fuyutsuki -> anyone
+rows before it:
+    [IM0003-0153] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今の体調って、どんな感じ？ | EN: How are you feeling right now?
+    [IM0003-0154] Gendo -> anyone | JP: 今の体調はどうだ？ | EN: (He really is the lowest...)
+THE ROW:
+    JP: 今の体調はどうかね？
+    EN: (He really is the lowest...)
+rows after it:
+    [IM0003-0156] Ritsuko -> Gendo / Fuyutsuki | JP: 今の体調は、いかがでしょうか？ | EN: (He really is the lowest...)
+    [IM0003-0157] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今の体調はどうかしら？ | EN: I wonder how you're feeling?
+first reviewer says (misaligned, confidence high): JP: Fuyutsuki asks about the listener's physical condition. EN is the unrelated aside '(He really is the lowest...)'.
+first reviewer's suggested English: How is your health these days?
+
+=== FINDING 11 ===
+id: IM0003-0156    kind: Conversation    scene: IM0003 尋ねる    speaker: Ritsuko -> Gendo / Fuyutsuki
+rows before it:
+    [IM0003-0154] Gendo -> anyone | JP: 今の体調はどうだ？ | EN: (He really is the lowest...)
+    [IM0003-0155] Fuyutsuki -> anyone | JP: 今の体調はどうかね？ | EN: (He really is the lowest...)
+THE ROW:
+    JP: 今の体調は、いかがでしょうか？
+    EN: (He really is the lowest...)
+rows after it:
+    [IM0003-0157] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今の体調はどうかしら？ | EN: I wonder how you're feeling?
+    [IM0003-0158] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 今の体調は、どうでしょうか？ | EN: (He really is the lowest...)
+first reviewer says (misaligned, confidence high): JP: Ritsuko politely asks about the listener's physical condition. EN is the unrelated aside '(He really is the lowest...)'.
+first reviewer's suggested English: How is your health, if I may ask?
+
+=== FINDING 12 ===
+id: IM0003-0158    kind: Conversation    scene: IM0003 尋ねる    speaker: Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+rows before it:
+    [IM0003-0156] Ritsuko -> Gendo / Fuyutsuki | JP: 今の体調は、いかがでしょうか？ | EN: (He really is the lowest...)
+    [IM0003-0157] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今の体調はどうかしら？ | EN: I wonder how you're feeling?
+THE ROW:
+    JP: 今の体調は、どうでしょうか？
+    EN: (He really is the lowest...)
+rows after it:
+    [IM0003-0159] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今の体調だけど、どう？ | EN: How's your health, well?
+    [IM0003-0160] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji | JP: 今の体調についてですが、↵どうでしょうか？ | EN: Regarding your health,↵how is it?
+first reviewer says (misaligned, confidence high): JP: Maya asks about the listener's physical condition. EN is the unrelated aside '(He really is the lowest...)'.
+first reviewer's suggested English: How is your health right now?
+
+=== FINDING 13 ===
+id: IM0003-0161    kind: Conversation    scene: IM0003 尋ねる    speaker: Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+rows before it:
+    [IM0003-0159] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今の体調だけど、どう？ | EN: How's your health, well?
+    [IM0003-0160] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji | JP: 今の体調についてですが、↵どうでしょうか？ | EN: Regarding your health,↵how is it?
+THE ROW:
+    JP: 今の体調はどうだい？
+    EN: The tension makes me↵feel like I can't breathe.
+rows after it:
+    [IM0003-0162] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji | JP: 今の体調はいかがですか？ | EN: How is your health?
+    [IM0003-0163] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今の体調はどう？ | EN: No, well, I...↵I'm just very nervous.
+first reviewer says (misaligned, confidence high): JP: Hyuga asks about the listener's physical condition. EN is a reply about tension making it hard to breathe.
+first reviewer's suggested English: How's your health?
+
+=== FINDING 14 ===
+id: IM0003-0163    kind: Conversation    scene: IM0003 尋ねる    speaker: Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+rows before it:
+    [IM0003-0161] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今の体調はどうだい？ | EN: The tension makes me↵feel like I can't breathe.
+    [IM0003-0162] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji | JP: 今の体調はいかがですか？ | EN: How is your health?
+THE ROW:
+    JP: 今の体調はどう？
+    EN: No, well, I...↵I'm just very nervous.
+rows after it:
+    [IM0003-0164] Kaji -> Gendo / Fuyutsuki | JP: 今の体調について、↵聞かせていただけないでしょうか？ | EN: Could you tell me how↵you're feeling right now?
+    [IM0003-0165] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今の体調はどうなんだ？ | EN: (He really is the lowest...)
+first reviewer says (misaligned, confidence high): JP: Aoba asks about the listener's physical condition. EN is a reply saying he is very nervous.
+first reviewer's suggested English: How's your health?
+
+=== FINDING 15 ===
+id: IM0003-0165    kind: Conversation    scene: IM0003 尋ねる    speaker: Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+rows before it:
+    [IM0003-0163] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今の体調はどう？ | EN: No, well, I...↵I'm just very nervous.
+    [IM0003-0164] Kaji -> Gendo / Fuyutsuki | JP: 今の体調について、↵聞かせていただけないでしょうか？ | EN: Could you tell me how↵you're feeling right now?
+THE ROW:
+    JP: 今の体調はどうなんだ？
+    EN: (He really is the lowest...)
+rows after it:
+    [IM0003-0166] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 今の体調はどうですか？ | EN: (He really is the lowest...)
+    [IM0003-0167] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今の体調は、どうなの？ | EN: How is your health?
+first reviewer says (misaligned, confidence high): JP: Kaji asks about the listener's physical condition. EN is the unrelated aside '(He really is the lowest...)'.
+first reviewer's suggested English: So how's your health?
+
+=== FINDING 16 ===
+id: IM0003-0170    kind: Conversation    scene: IM0003 尋ねる    speaker: Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+rows before it:
+    [IM0003-0168] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 今の体調は、どないですか？ | EN: How's your health?
+    [IM0003-0169] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今の体調、どないな感じ？ | EN: How's your health,↵what's it like?
+THE ROW:
+    JP: 今の体調は、どうですか？
+    EN: Um, I'm very...↵very nervous.
+rows after it:
+    [IM0003-0171] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今の体調はどう？ | EN: Um, I'm very...↵very nervous.
+    [IM0003-0172] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 今の体調はいかがですか？ | EN: How is your health?
+first reviewer says (misaligned, confidence high): JP: Kensuke asks about the listener's physical condition. EN is a reply saying he is very nervous.
+first reviewer's suggested English: How is your health right now?
+
+=== FINDING 17 ===
+id: IM0003-0171    kind: Conversation    scene: IM0003 尋ねる    speaker: Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+rows before it:
+    [IM0003-0169] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今の体調、どないな感じ？ | EN: How's your health,↵what's it like?
+    [IM0003-0170] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 今の体調は、どうですか？ | EN: Um, I'm very...↵very nervous.
+THE ROW:
+    JP: 今の体調はどう？
+    EN: Um, I'm very...↵very nervous.
+rows after it:
+    [IM0003-0172] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 今の体調はいかがですか？ | EN: How is your health?
+    [IM0003-0173] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今の体調はどうだい？ | EN: Somehow, I'm very nervous...
+first reviewer says (misaligned, confidence high): JP: Kensuke asks about the listener's physical condition. EN is a reply saying he is very nervous.
+first reviewer's suggested English: How's your health?
+
+=== FINDING 18 ===
+id: IM0003-0173    kind: Conversation    scene: IM0003 尋ねる    speaker: Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+rows before it:
+    [IM0003-0171] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今の体調はどう？ | EN: Um, I'm very...↵very nervous.
+    [IM0003-0172] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 今の体調はいかがですか？ | EN: How is your health?
+THE ROW:
+    JP: 今の体調はどうだい？
+    EN: Somehow, I'm very nervous...
+rows after it:
+    [IM0003-0174] Pen Pen -> anyone | JP: クゥァ～。$m↵ペンペンは、$bの↵体調を伺っている。 | EN: Kwaaa!$m↵Pen Pen seems to be checking↵$b's health.
+    [IM0003-0175] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 今、何をしたい気分なんですか？ | EN: My heart's pounding...↵Ah... what is this?↵I'm extremely excited...
+first reviewer says (misaligned, confidence high): JP: Kaworu asks about the listener's physical condition. EN is a reply saying he is very nervous.
+first reviewer's suggested English: How is your health right now?
+
+=== FINDING 19 ===
+id: IM0003-0175    kind: Conversation    scene: IM0003 尋ねる    speaker: Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+rows before it:
+    [IM0003-0173] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今の体調はどうだい？ | EN: Somehow, I'm very nervous...
+    [IM0003-0174] Pen Pen -> anyone | JP: クゥァ～。$m↵ペンペンは、$bの↵体調を伺っている。 | EN: Kwaaa!$m↵Pen Pen seems to be checking↵$b's health.
+THE ROW:
+    JP: 今、何をしたい気分なんですか？
+    EN: My heart's pounding...↵Ah... what is this?↵I'm extremely excited...
+rows after it:
+    [IM0003-0176] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何をしたい気分なの？ | EN: M-my heart's pounding...↵Ah... what is this?↵I'm extremely excited...
+    [IM0003-0177] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 今、何をしたい気分なんですか？ | EN: I... I might be feeling↵a little strange right now.$n↵It's embarrassing...
+first reviewer says (misaligned, confidence high): JP: Shinji asks what the listener feels like doing now. EN is a reply about a pounding heart and excitement.
+first reviewer's suggested English: What do you feel like↵doing right now?
+
+=== FINDING 20 ===
+id: IM0003-0176    kind: Conversation    scene: IM0003 尋ねる    speaker: Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+rows before it:
+    [IM0003-0174] Pen Pen -> anyone | JP: クゥァ～。$m↵ペンペンは、$bの↵体調を伺っている。 | EN: Kwaaa!$m↵Pen Pen seems to be checking↵$b's health.
+    [IM0003-0175] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 今、何をしたい気分なんですか？ | EN: My heart's pounding...↵Ah... what is this?↵I'm extremely excited...
+THE ROW:
+    JP: 今、何をしたい気分なの？
+    EN: M-my heart's pounding...↵Ah... what is this?↵I'm extremely excited...
+rows after it:
+    [IM0003-0177] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 今、何をしたい気分なんですか？ | EN: I... I might be feeling↵a little strange right now.$n↵It's embarrassing...
+    [IM0003-0178] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何をしたい気分？ | EN: What do you feel like↵doing right now?
+first reviewer says (misaligned, confidence high): JP: Shinji asks what the listener feels like doing now. EN is a reply about a pounding heart and excitement.
+first reviewer's suggested English: What do you feel like↵doing right now?
+
+=== FINDING 21 ===
+id: IM0003-0177    kind: Conversation    scene: IM0003 尋ねる    speaker: Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+rows before it:
+    [IM0003-0175] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 今、何をしたい気分なんですか？ | EN: My heart's pounding...↵Ah... what is this?↵I'm extremely excited...
+    [IM0003-0176] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何をしたい気分なの？ | EN: M-my heart's pounding...↵Ah... what is this?↵I'm extremely excited...
+THE ROW:
+    JP: 今、何をしたい気分なんですか？
+    EN: I... I might be feeling↵a little strange right now.$n↵It's embarrassing...
+rows after it:
+    [IM0003-0178] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何をしたい気分？ | EN: What do you feel like↵doing right now?
+    [IM0003-0179] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 今、何をしたい気分ですか？ | EN: Being stared at like that↵feels strange... I don't↵hate it, but I can't relax...
+first reviewer says (misaligned, confidence high): JP: Asuka asks what the listener feels like doing now. EN is a reply about feeling strange and embarrassed.
+first reviewer's suggested English: What do you feel like↵doing right now?
+
+=== FINDING 22 ===
+id: IM0003-0179    kind: Conversation    scene: IM0003 尋ねる    speaker: Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+rows before it:
+    [IM0003-0177] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 今、何をしたい気分なんですか？ | EN: I... I might be feeling↵a little strange right now.$n↵It's embarrassing...
+    [IM0003-0178] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何をしたい気分？ | EN: What do you feel like↵doing right now?
+THE ROW:
+    JP: 今、何をしたい気分ですか？
+    EN: Being stared at like that↵feels strange... I don't↵hate it, but I can't relax...
+rows after it:
+    [IM0003-0180] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何をしたい気分…？ | EN: What do you feel like↵doing right now...?
+    [IM0003-0181] Misato -> Gendo / Fuyutsuki | JP: 今、何をされたい気分ですか？ | EN: What do you feel like↵having done to you right now?
+first reviewer says (misaligned, confidence high): JP: Rei asks what the listener feels like doing now. EN is a reply about being stared at.
+first reviewer's suggested English: What do you feel like↵doing right now?
+
+=== FINDING 23 ===
+id: IM0003-0181    kind: Conversation    scene: IM0003 尋ねる    speaker: Misato -> Gendo / Fuyutsuki
+rows before it:
+    [IM0003-0179] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 今、何をしたい気分ですか？ | EN: Being stared at like that↵feels strange... I don't↵hate it, but I can't relax...
+    [IM0003-0180] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何をしたい気分…？ | EN: What do you feel like↵doing right now...?
+THE ROW:
+    JP: 今、何をされたい気分ですか？
+    EN: What do you feel like↵having done to you right now?
+rows after it:
+    [IM0003-0182] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何をしたい気分なの？ | EN: It's like... a feeling welling↵up from deep within my body.↵And yet, it feels so strange...
+    [IM0003-0183] Gendo -> anyone | JP: 今、何をしたい気分なのか？ | EN: What kind of mood are↵you in right now?
+first reviewer says (wrong_meaning, confidence high): JP 何をされたい気分ですか uses honorific される toward Gendo/Fuyutsuki: 'What do you feel like doing now?'. EN misreads it as passive: 'what do you feel like having done to you'.
+first reviewer's suggested English: What would you like↵to do right now?
+
+=== FINDING 24 ===
+id: IM0003-0182    kind: Conversation    scene: IM0003 尋ねる    speaker: Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+rows before it:
+    [IM0003-0180] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何をしたい気分…？ | EN: What do you feel like↵doing right now...?
+    [IM0003-0181] Misato -> Gendo / Fuyutsuki | JP: 今、何をされたい気分ですか？ | EN: What do you feel like↵having done to you right now?
+THE ROW:
+    JP: 今、何をしたい気分なの？
+    EN: It's like... a feeling welling↵up from deep within my body.↵And yet, it feels so strange...
+rows after it:
+    [IM0003-0183] Gendo -> anyone | JP: 今、何をしたい気分なのか？ | EN: What kind of mood are↵you in right now?
+    [IM0003-0184] Fuyutsuki -> anyone | JP: 今、何をしたい気分なのかな？ | EN: I feel excited and restless.↵It's as if my emotions are↵surging blindly.
+first reviewer says (misaligned, confidence high): JP: Misato asks what the listener feels like doing now. EN is a reply about a feeling welling up inside.
+first reviewer's suggested English: What do you feel like↵doing right now?
+
+=== FINDING 25 ===
+id: IM0003-0184    kind: Conversation    scene: IM0003 尋ねる    speaker: Fuyutsuki -> anyone
+rows before it:
+    [IM0003-0182] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何をしたい気分なの？ | EN: It's like... a feeling welling↵up from deep within my body.↵And yet, it feels so strange...
+    [IM0003-0183] Gendo -> anyone | JP: 今、何をしたい気分なのか？ | EN: What kind of mood are↵you in right now?
+THE ROW:
+    JP: 今、何をしたい気分なのかな？
+    EN: I feel excited and restless.↵It's as if my emotions are↵surging blindly.
+rows after it:
+    [IM0003-0185] Ritsuko -> Gendo / Fuyutsuki | JP: 今、何をされたい↵気分なのでしょうか？ | EN: What kind of thing do you↵feel like having done↵to you right now?
+    [IM0003-0186] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何をしたい気分なの？ | EN: I feel somewhat helpless.↵It's a feeling like I'm↵all stirred up...
+first reviewer says (misaligned, confidence high): JP: Fuyutsuki asks what the listener feels like doing now. EN is a reply about feeling excited and restless.
+first reviewer's suggested English: What do you feel like↵doing right now?
+
+=== FINDING 26 ===
+id: IM0003-0185    kind: Conversation    scene: IM0003 尋ねる    speaker: Ritsuko -> Gendo / Fuyutsuki
+rows before it:
+    [IM0003-0183] Gendo -> anyone | JP: 今、何をしたい気分なのか？ | EN: What kind of mood are↵you in right now?
+    [IM0003-0184] Fuyutsuki -> anyone | JP: 今、何をしたい気分なのかな？ | EN: I feel excited and restless.↵It's as if my emotions are↵surging blindly.
+THE ROW:
+    JP: 今、何をされたい↵気分なのでしょうか？
+    EN: What kind of thing do you↵feel like having done↵to you right now?
+rows after it:
+    [IM0003-0186] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何をしたい気分なの？ | EN: I feel somewhat helpless.↵It's a feeling like I'm↵all stirred up...
+    [IM0003-0187] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 今、何をされたい気分なので↵しょうか？ | EN: What kind of thing do you↵feel like having done to↵you right now?
+first reviewer says (wrong_meaning, confidence high): JP 何をされたい気分 is honorific される toward Gendo/Fuyutsuki: 'What would you like to do now?'. EN reads it as passive: 'what do you feel like having done to you'.
+first reviewer's suggested English: What would you like↵to do right now?
+
+=== FINDING 27 ===
+id: IM0003-0186    kind: Conversation    scene: IM0003 尋ねる    speaker: Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+rows before it:
+    [IM0003-0184] Fuyutsuki -> anyone | JP: 今、何をしたい気分なのかな？ | EN: I feel excited and restless.↵It's as if my emotions are↵surging blindly.
+    [IM0003-0185] Ritsuko -> Gendo / Fuyutsuki | JP: 今、何をされたい↵気分なのでしょうか？ | EN: What kind of thing do you↵feel like having done↵to you right now?
+THE ROW:
+    JP: 今、何をしたい気分なの？
+    EN: I feel somewhat helpless.↵It's a feeling like I'm↵all stirred up...
+rows after it:
+    [IM0003-0187] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 今、何をされたい気分なので↵しょうか？ | EN: What kind of thing do you↵feel like having done to↵you right now?
+    [IM0003-0188a] Maya -> Shinji / Asuka | JP: 今、何をしたい気分なの？ | EN: I feel wonderful.↵But I'm nervous too...↵Somehow, it's very exciting.
+first reviewer says (misaligned, confidence high): JP: Ritsuko asks what the listener feels like doing now. EN is a reply about feeling helpless and stirred up.
+first reviewer's suggested English: What do you feel like↵doing right now?
+
+=== FINDING 28 ===
+id: IM0003-0187    kind: Conversation    scene: IM0003 尋ねる    speaker: Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+rows before it:
+    [IM0003-0185] Ritsuko -> Gendo / Fuyutsuki | JP: 今、何をされたい↵気分なのでしょうか？ | EN: What kind of thing do you↵feel like having done↵to you right now?
+    [IM0003-0186] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何をしたい気分なの？ | EN: I feel somewhat helpless.↵It's a feeling like I'm↵all stirred up...
+THE ROW:
+    JP: 今、何をされたい気分なので↵しょうか？
+    EN: What kind of thing do you↵feel like having done to↵you right now?
+rows after it:
+    [IM0003-0188a] Maya -> Shinji / Asuka | JP: 今、何をしたい気分なの？ | EN: I feel wonderful.↵But I'm nervous too...↵Somehow, it's very exciting.
+    [IM0003-0188b] Maya -> Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何をしたい気分なの？ | EN: I feel wonderful.↵But I'm nervous, too...↵It's all so exciting.
+first reviewer says (wrong_meaning, confidence high): JP 何をされたい気分 is honorific される: 'What would you like to do now?'. EN reads it as passive: 'what do you feel like having done to you'.
+first reviewer's suggested English: What would you like↵to do right now?
+
+=== FINDING 29 ===
+id: IM0003-0188a    kind: Conversation    scene: IM0003 尋ねる    speaker: Maya -> Shinji / Asuka
+rows before it:
+    [IM0003-0186] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何をしたい気分なの？ | EN: I feel somewhat helpless.↵It's a feeling like I'm↵all stirred up...
+    [IM0003-0187] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 今、何をされたい気分なので↵しょうか？ | EN: What kind of thing do you↵feel like having done to↵you right now?
+THE ROW:
+    JP: 今、何をしたい気分なの？
+    EN: I feel wonderful.↵But I'm nervous too...↵Somehow, it's very exciting.
+rows after it:
+    [IM0003-0188b] Maya -> Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何をしたい気分なの？ | EN: I feel wonderful.↵But I'm nervous, too...↵It's all so exciting.
+    [IM0003-0189] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji | JP: 今、何をされたい気分なので↵しょうか？ | EN: What kind of thing do you↵feel like having done to↵you right now?
+first reviewer says (misaligned, confidence high): JP: Maya asks what the listener feels like doing now. EN is a reply about feeling wonderful and nervous.
+first reviewer's suggested English: What do you feel like↵doing right now?
+
+=== FINDING 30 ===
+id: IM0003-0188b    kind: Conversation    scene: IM0003 尋ねる    speaker: Maya -> Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+rows before it:
+    [IM0003-0187] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 今、何をされたい気分なので↵しょうか？ | EN: What kind of thing do you↵feel like having done to↵you right now?
+    [IM0003-0188a] Maya -> Shinji / Asuka | JP: 今、何をしたい気分なの？ | EN: I feel wonderful.↵But I'm nervous too...↵Somehow, it's very exciting.
+THE ROW:
+    JP: 今、何をしたい気分なの？
+    EN: I feel wonderful.↵But I'm nervous, too...↵It's all so exciting.
+rows after it:
+    [IM0003-0189] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji | JP: 今、何をされたい気分なので↵しょうか？ | EN: What kind of thing do you↵feel like having done to↵you right now?
+    [IM0003-0190] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何をしたい気分なのかな？ | EN: I feel like I'm about to let↵my true feelings slip out.
+first reviewer says (misaligned, confidence high): JP: Maya asks what the listener feels like doing now. EN is a reply about feeling wonderful and nervous.
+first reviewer's suggested English: What do you feel like↵doing right now?

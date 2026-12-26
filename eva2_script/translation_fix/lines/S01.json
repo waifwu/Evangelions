@@ -1,0 +1,209 @@
+{
+ "batch": "S01",
+ "lines": [
+  {
+   "id": "S007-0035",
+   "action": "replace",
+   "english": "Unit-01 pilot Shinji Ikari↵and Unit-03 pilot Toji↵Suzuhara pursued the target.",
+   "note": "Unit 1/Unit 3 changed to the established Unit-01/Unit-03."
+  },
+  {
+   "id": "S009-0022",
+   "action": "replace",
+   "english": "Long time no see. If you've got↵business, I'll handle it.",
+   "note": "Misato now offers to handle his business instead of the odd past conditional."
+  },
+  {
+   "id": "S009-0027",
+   "action": "replace",
+   "english": "I'll go greet Commander Ikari.▽↵Once things settle,↵have a drink with me!",
+   "note": "Asks her to join him for a drink rather than pay for one."
+  },
+  {
+   "id": "S011-0012",
+   "action": "replace",
+   "english": "Indeed. Even Eva's existence↵is now public knowledge.▽↵Some of NERV's hidden operations↵must now be made public too.",
+   "note": "Restored the 'to some extent' qualifier."
+  },
+  {
+   "id": "F001-0062",
+   "action": "replace",
+   "english": "Pen Pen, don't come crying to me↵if you drink too much beer↵and get a stomach ache.",
+   "note": "Rendered the 'don't blame me' warning idiom."
+  },
+  {
+   "id": "F001-0065",
+   "action": "replace",
+   "english": "Yo, Pen-ko. You're a good↵drinker. You really are↵just like your master.",
+   "note": "Nickname Pen-bou changed to Pen-ko, matching Toji's usage."
+  },
+  {
+   "id": "F001-0102",
+   "action": "replace",
+   "english": "I guess it's time to go home...↵Won't your family be worried↵about you, Aida-kun?",
+   "note": "Hikari now asks Kensuke whether his family will worry about him."
+  },
+  {
+   "id": "F001-0105",
+   "action": "replace",
+   "english": "I just buy whatever and make do.↵But, today is fun. Eating↵like this with everyone.",
+   "note": "'Something suitable' changed to 'whatever and make do'."
+  },
+  {
+   "id": "F002-0036",
+   "action": "replace",
+   "english": "Pen Pen... now you look sad.↵Weird, what's wrong...?",
+   "note": "Removed 'again'; he looks sad now after a different mood."
+  },
+  {
+   "id": "F003-0045",
+   "action": "replace",
+   "english": "The target has currently↵lost 20％ of its tissue↵due to the UN N-mines.▽↵However, we don't expect it to↵take long to resume activity.",
+   "note": "'organization' changed to 'tissue'; kept full-width percent."
+  },
+  {
+   "id": "F003-0046",
+   "action": "replace",
+   "english": "The target has currently↵lost 20％ of its tissue↵due to the UN N-mines.▽↵However, we don't expect it to↵take long to resume activity.",
+   "note": "'organization' changed to 'tissue'; kept full-width percent."
+  },
+  {
+   "id": "F003-0047",
+   "action": "replace",
+   "english": "The target has currently↵lost 20％ of its tissue↵due to the UN N-mines.▽↵However, we don't expect it to↵take long to resume activity.",
+   "note": "'organization' changed to 'tissue'; kept full-width percent."
+  },
+  {
+   "id": "F003-0071",
+   "action": "replace",
+   "english": "...We can't have you acting↵like this next time,↵so listen well.▽↵You must raise your A.T.s↵before the next sortie.↵We will annihilate▽↵the target using a simultaneous↵load attack by two pilots↵with high A.T.s. Dismissed!",
+   "note": "Fixed the ungrammatical opening sentence."
+  },
+  {
+   "id": "F005-0018",
+   "action": "replace",
+   "english": "It's about time. I've got↵all the necessary documents...▽↵I have to do various procedures,↵and I've got the beer.",
+   "note": "Misato checks her own documents instead of asking someone."
+  },
+  {
+   "id": "F005-0025",
+   "action": "replace",
+   "english": "Leave things here to us↵while you're away.",
+   "note": "'Leave the house' changed to holding things down while she is away."
+  },
+  {
+   "id": "F007-0105",
+   "action": "replace",
+   "english": "It's a machine they hurriedly↵sent over. I doubt it'll↵be easy to handle.",
+   "note": "Made it a clear prediction that the unit will be hard to handle."
+  },
+  {
+   "id": "F008-0122",
+   "action": "replace",
+   "english": "Parasitized by an Angel, Eva↵Unit-03 went berserk during↵the activation experiment.▽↵Unit-03 is currently↵ejected to the surface.▽↵We will now prepare to intercept.↵Please get to combat stations!",
+   "note": "Added the cause: parasitized by an Angel."
+  },
+  {
+   "id": "F009-0079",
+   "action": "replace",
+   "english": "Was it interesting? Yes,↵this is Eva Unit-04 that↵vanished into the Dirac▽↵Sea with the American 2nd↵Branch. We always called to↵each other... So, I called him.",
+   "note": "Added 'Second' Branch and made the calling mutual."
+  },
+  {
+   "id": "F013-0041",
+   "action": "replace",
+   "english": "According to the distributed↵documents, it has an↵internal combustion engine.▽↵Installing a reactor in a↵land weapon designed for↵close-quarters combat...▽↵This seems too high↵risk in terms of safety.",
+   "note": "Fixed 'premise on' to 'designed for' without splitting a word."
+  },
+  {
+   "id": "F013-0043",
+   "action": "replace",
+   "english": "Well, this is a major feature,↵and 150 days of continuous↵operation are guaranteed.▽↵I think it's more useful↵than a weapon that can't↵run for even 5 minutes...",
+   "note": "'can't move for 5 minutes' changed to 'can't run for even 5 minutes'."
+  },
+  {
+   "id": "F014-0057",
+   "action": "replace",
+   "english": "Finally can sit down. Ah, hey you.",
+   "note": "'hey kid' changed to 'hey you'."
+  },
+  {
+   "id": "F016-0006",
+   "action": "replace",
+   "english": "Spear of Longinus arrived↵from Matsushiro. Transferring↵inside the Geofront.",
+   "note": "Arrived from Matsushiro, not at it."
+  },
+  {
+   "id": "F016-0034",
+   "action": "replace",
+   "english": "Spear of Longinus arrived↵from Matsushiro. Transferring↵inside the Geofront.",
+   "note": "Arrived from Matsushiro, not at it."
+  },
+  {
+   "id": "F016-0061",
+   "action": "replace",
+   "english": "Spear of Longinus arrived↵from Matsushiro. Transferring↵inside the Geofront.",
+   "note": "Arrived from Matsushiro, not at it."
+  },
+  {
+   "id": "F016-0088",
+   "action": "replace",
+   "english": "Spear of Longinus arrived↵from Matsushiro. Transferring↵inside the Geofront.",
+   "note": "Arrived from Matsushiro, not at it."
+  },
+  {
+   "id": "F017-0006",
+   "action": "replace",
+   "english": "Ikari, looks like the 2nd↵production plan up to Unit-13↵has started...",
+   "note": "'maintenance plan' changed to 'production plan', rebroken to fit."
+  },
+  {
+   "id": "F017-0018",
+   "action": "replace",
+   "english": "2nd production plan up to↵Unit-13 has reportedly started.",
+   "note": "'maintenance' changed to 'production'."
+  },
+  {
+   "id": "F017-0030",
+   "action": "replace",
+   "english": "2nd production plan up to↵Unit-13 has reportedly started.",
+   "note": "'maintenance' changed to 'production'."
+  },
+  {
+   "id": "F023-0007",
+   "action": "replace",
+   "english": "Hey, wanna watch↵stars on the roof?▽↵Teacher said we could see↵shooting stars.▽↵We might see some today, right?",
+   "note": "Teacher said shooting stars would be visible."
+  },
+  {
+   "id": "F025-0117",
+   "action": "replace",
+   "english": "We'll run over there.",
+   "note": "Rei runs together with the listener."
+  },
+  {
+   "id": "F026-0018",
+   "action": "replace",
+   "english": "How many came this↵time...? I guess I've given↵you plenty of trouble.",
+   "note": "Kaji gave them the trouble, not the reverse."
+  },
+  {
+   "id": "F027-0103",
+   "action": "replace",
+   "english": "They'll be killed at this rate.↵Should I head them off?",
+   "note": "The target, not Kaji, will be killed."
+  },
+  {
+   "id": "F027-0126",
+   "action": "replace",
+   "english": "You've been tailed for a↵while!! Run and escape!!",
+   "note": "The listener is being tailed, not Toji."
+  },
+  {
+   "id": "F028-0116",
+   "action": "replace",
+   "english": "Following the man in black, it↵seemed he was tailing $a.▽↵Sensing danger, they↵rushed over to $a.",
+   "note": "Made clear the man in black is the one tailing $a."
+  }
+ ]
+}

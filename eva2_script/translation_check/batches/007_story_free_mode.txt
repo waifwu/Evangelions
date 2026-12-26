@@ -1,0 +1,1029 @@
+### F001  ミサトの昇進   [Free mode event]
+[F001-0004] Narration
+JP: ミサトの生前の功績を称えて↵二階級特進となった。▽↵授与された階級章をミサトの↵遺影の前に置く。
+EN: To honor Misato's life,↵she was promoted two ranks.▽↵I place the rank↵insignia by her photo.
+[F001-0006] Shinji
+JP: おめでとう、ミサトさん。↵三佐に昇進だって。
+EN: Congratulations, Misato-san.↵You've been promoted to Major.
+[F001-0007] Asuka
+JP: 馬鹿な女。↵死んでから認められて↵何の意味があるのよ。
+EN: Foolish woman. What meaning↵does recognition have↵after you are already dead?
+[F001-0008] Rei
+JP: …。
+EN: ...
+[F001-0009] Ritsuko
+JP: ミサト…。
+EN: Misato...
+[F001-0010] Kaji
+JP: 葛城…、こんな昇進よりも↵お前に生きていて欲しかったな。
+EN: Katsuragi... I would have↵rather you lived than have↵this kind of promotion.
+[F001-0011] Toji
+JP: ええ人やったな。↵綺麗で、強くて、凛々しくて。↵もう、会えへんのか…。
+EN: She was a good person. Pretty,↵strong, and dignified. Can I↵really not meet her anymore...
+[F001-0012] Hikari
+JP: ミサトさん…。
+EN: Misato-san...
+[F001-0013] Kensuke
+JP: うぅぅー…、↵何でミサトさんが↵死ななきゃなんなかったんだ…。
+EN: Uuu... why did↵Misato-san have to die...
+[F001-0014] Narration
+JP: 遺影に、ビールを供え、↵手を合わせた。▽↵遺影のミサトは↵何もなかったように笑っている。▽↵その日は、ミサトを偲んで↵食事会を開いた。
+EN: I offered beer to the↵photo and folded my hands.▽↵Misato in the photo is smiling↵as if nothing happened.▽↵That day, we held a↵party to remember Misato.
+[F001-0022] Shinji
+JP: ねぇ、ミサトさんの襟章、↵いつもと違いますよ。↵ひょっとして昇進ですか？
+EN: Hey, Misato-san, your collar↵insignia is different. By any↵chance, did you get promoted?
+[F001-0023] Asuka
+JP: ミサトもとうとう昇進か。↵若くして昇進する女は婚期を↵逃すらしいわよ～。
+EN: So Misato finally got promoted.↵Women who get promoted young↵miss their marriage window~.
+[F001-0024] Rei
+JP: 話、聞きました。↵昇進したんですね…。
+EN: I heard. You got↵promoted, didn't you...
+[F001-0025] Ritsuko
+JP: 昇進おめでとう、ミサト。
+EN: Congratulations on↵your promotion, Misato.
+[F001-0026] Kaji
+JP: よぉ、昇進したんだって？↵こりゃ、ますます頭があがらなく↵なるな。
+EN: Yo, I heard you got promoted?↵I'll never be able to↵look you in the eye now.
+[F001-0027] Toji
+JP: そないいえば、ミサトさん、↵昇進したんですか？
+EN: Come to think of it, Misato-san,↵did you get promoted?
+[F001-0028] Hikari
+JP: ミサトさん、昇進したんですね。↵おめでとうございます。
+EN: Misato-san, you got promoted,↵didn't you? Congratulations.
+[F001-0029] Kensuke
+JP: このたびは、ご昇進↵おめでとうございます！！
+EN: Congratulations on↵your promotion!!
+[F001-0031] Misato
+JP: ありがとう…。↵でも、ナンかおめでたいんだか、↵おめでたくないのか…。
+EN: Thanks... But, I don't know if↵this is a happy thing or not...
+[F001-0033] Shinji
+JP: でも、昇進って事は、↵それだけミサトさんが↵認められたって事でしょう？
+EN: But, promotion means Misato-san↵was recognized, right?
+[F001-0034] Asuka
+JP: 嬉しくないの？↵自分の働きがそれだけ↵認められたって事じゃない。
+EN: Are you not happy? Isn't it↵proof your work was recognized?
+[F001-0035] Rei
+JP: あまり嬉しそうじゃ、ない。
+EN: You don't look very happy.
+[F001-0036] Ritsuko
+JP: あら、嬉しくないの？
+EN: Oh, are you not happy?
+[F001-0037] Kaji
+JP: あんまり嬉しくなさそうだな。↵どうした？
+EN: You don't look very↵happy. What's wrong?
+[F001-0038] Toji
+JP: あれ？↵昇進、そない嬉しないんですか？
+EN: Huh? You don't seem very↵happy about the promotion?
+[F001-0039] Hikari
+JP: 昇進、あまり嬉しくないんですか？
+EN: Are you not very happy↵about the promotion?
+[F001-0040] Kensuke
+JP: そんなに嬉しくないんですか？↵せっかく昇進したのに…。
+EN: Are you not that happy? Even↵though you got promoted...
+[F001-0041] Misato
+JP: 全然嬉しくないって事はないのよ。
+EN: It's not that I'm↵not happy at all.
+[F001-0042] Misato
+JP: ただね、これから仕事も増える↵だろうし、責任も重くなるからね。↵チョッチ、プレッシャーよ。
+EN: It's just, work will increase↵and responsibility will grow.↵It's a little pressure.
+[F001-0044] Kensuke
+JP: よっしゃあ！↵昇進を祝って、パーッと↵祝賀パーティをしましょう！
+EN: Alright! Let's celebrate↵the promotion with a party!
+[F001-0045] Toji
+JP: せや！↵祝賀パーティしましょうよ！↵ワシ、お好み焼き、焼きますわ！
+EN: Yeah! Let's have a party!↵I'll make okonomiyaki!
+[F001-0046] Kaji
+JP: まぁ、せっかくなんだ。↵お祝いのパーティでもしよう。↵俺、ビール買って来るわ。
+EN: Well, it's a special↵occasion. Let's have a party.↵I'll go buy some beer.
+[F001-0047] Ritsuko
+JP: どっちにしろ、おめでたい事よ。↵久しぶりに飲まない？↵お祝いのパーティなんて、どう？
+EN: Either way, it's a happy↵occasion. Want to drink after↵a long time? How about a party?
+[F001-0048] Asuka
+JP: いいじゃん、いいじゃん。↵せっかくだし、パーティしない？↵昇進祝いパーティよ。
+EN: That's great. Since it's a↵special day, let's party. A↵promotion celebration party.
+[F001-0049] Shinji
+JP: じゃ、今夜はパーティしましょう。↵大した物は作れませんけど、僕が↵料理します。
+EN: Then, let's party tonight.↵I can't make anything fancy,↵but I'll do the cooking.
+[F001-0050] Hikari
+JP: そうだ！お祝いしましょう。↵せっかくですもの、パーッと↵ミサトさんの昇進を祝いましょうよ。
+EN: That's it! Let's celebrate.↵It's a special occasion, let's↵celebrate Misato-san's promotion.
+[F001-0051] Rei
+JP: それじゃ、私からもお祝い。↵何か出来る事をやらせて下さい。
+EN: Then, my congratulations↵too. Please let me↵do something to help.
+[F001-0055] Narration
+JP: １時間後…。
+EN: One hour later...
+[F001-0057] Pen Pen
+JP: クゥ～～～～～～～～～、↵………………ゲフゥッ。
+EN: Kuuu~~~~... gefu.
+[F001-0061] Shinji
+JP: ペンペン、ビールばっかり飲んじゃ↵お腹壊すぞ。
+EN: Pen Pen, you'll get a stomach↵ache if you keep drinking beer.
+[F001-0062] Asuka
+JP: ペンペン、ビール飲み過ぎで↵お腹壊してもしらないわよ。
+EN: Pen Pen, I won't know what↵to do if you drink too much↵beer and get a stomach ache.
+[F001-0063] Rei
+JP: あなた、ビール飲むのね。
+EN: You drink beer, don't you?
+[F001-0064] Ritsuko
+JP: ペンギンがビール飲んで↵大丈夫なのかしら。
+EN: I wonder if it's okay for↵a penguin to drink beer.
+[F001-0065] Kaji
+JP: よぅ、ペン公。↵いい飲みっぷりだな。↵ホント、ご主人様そっくりだ。
+EN: Yo, Pen-bou. You're a good↵drinker. You really are↵just like your master.
+[F001-0066] Toji
+JP: うへぇ～、ペンギンがビール↵飲むんかいな…。
+EN: Uhee~, a penguin drinking beer...
+[F001-0067] Hikari
+JP: ペンペン、ビールなんか飲んで↵大丈夫かしら？
+EN: Pen Pen, I wonder if it's okay↵for you to be drinking beer?
+[F001-0068] Kensuke
+JP: あっという間にビールのイッキ飲み。↵ペンギンなのに、威勢のいい奴…。
+EN: He chugged the beer in a↵flash. Even though he's a↵penguin, he's a spirited one...
+[F001-0069] Misato
+JP: この子は私の晩酌相手なの。↵ね～、ペンペン。
+EN: This child is my drinking↵partner. Right, Pen Pen?
+[F001-0070] Pen Pen
+JP: ギャ！
+EN: Gya!
+[F001-0072] Toji
+JP: よっしゃー、鈴原トウジ、↵隠し芸しまーす！！
+EN: Alright, Toji Suzuhara will↵perform a special talent!!
+[F001-0073] Asuka
+JP: どーせ、腹芸でしょ。
+EN: Probably just belly dancing.
+[F001-0074] Toji
+JP: な、何でわかるんや…？
+EN: H-how did you know...?
+[F001-0075] Asuka
+JP: アンタ、掃除の時間にいっつも↵やってるからよ。↵ホント、ガキね。見飽きたわ。
+EN: You always do that during↵cleaning time. You're such a↵kid. I'm sick of seeing it.
+[F001-0076] Toji
+JP: 腹だけやないぞ、本日大サービス！↵尻も使うで～～～～！！
+EN: It's not just the belly,↵today is a big service!↵I'll use my butt too~~!!
+[F001-0077] Asuka
+JP: ギャーーーーーーーーーーー！！↵この、ヘンターーーーーーイ！！
+EN: Gya--!! You, perve--ert!!
+[F001-0079] Ritsuko
+JP: こんなざっくばらんなパーティは↵大学時代以来ね。
+EN: It's been since college since↵we've had such a frank party.
+[F001-0080] Kaji
+JP: そうだったな…。↵でも、コンパにはあまり顔を↵出したりしなかったじゃないか。
+EN: That's true... But, you↵didn't show your face at↵parties that often, did you?
+[F001-0081] Ritsuko
+JP: あの頃はね、飲んで騒ぐというのが↵好きになれなかったの。↵バカみたいって思って。
+EN: Back then, I didn't like↵drinking and getting rowdy.↵I thought it was stupid.
+[F001-0082] Kaji
+JP: そう？↵お喋りになるのが↵怖かったんじゃないか？
+EN: Really? Weren't you afraid↵of becoming talkative?
+[F001-0083] Ritsuko
+JP: あなたのそういうところも↵好きになれなかったわ。
+EN: I didn't like that↵part of you either.
+[F001-0084] Kaji
+JP: じゃ、今は…？
+EN: So, what about now...?
+[F001-0085] Ritsuko
+JP: 馬鹿ね…。
+EN: You idiot...
+[F001-0086] Kaji
+JP: イテテテテッ！？↵そう、つねるなよ…。
+EN: Ouch ouch ouch!? Don't↵pinch me like that...
+[F001-0088] Ritsuko
+JP: ミサト、飲んでる…？
+EN: Misato, are you drinking...?
+[F001-0089] Misato
+JP: あ、うん…。
+EN: Ah, yeah...
+[F001-0090] Ritsuko
+JP: これからタイヘンね。
+EN: It will be tough from now on.
+[F001-0091] Misato
+JP: わかってるわよ…。
+EN: I know that...
+[F001-0092] Ritsuko
+JP: 今日はお喋りじゃないのね。
+EN: You're not talkative↵today, are you?
+[F001-0093] Misato
+JP: そうかもね。↵かなり飲んでるからかしら。
+EN: Maybe so. I wonder if it's↵because I've been drinking a lot.
+[F001-0094] Ritsuko
+JP: 安心したわ。↵あなた、何かあると無理に↵はしゃごうとするから。
+EN: I'm relieved. Whenever↵something happens, you↵try to act cheerfully.
+[F001-0095] Misato
+JP: へいへい、よくご存知で。↵それよか、今日はアンタの方が↵お喋りね。
+EN: Hey hey, you know me well.↵More than that, you're the↵one who's talkative today.
+[F001-0097] Shinji
+JP: 綾波、食べてる？
+EN: Ayanami, are you eating?
+[F001-0098] Rei
+JP: ええ。
+EN: Yes.
+[F001-0099] Shinji
+JP: フライドポテトばかり食べてるね。↵他にも取ろうか？
+EN: You're only eating French fries.↵Shall I get you something else?
+[F001-0100] Rei
+JP: いいの、これで。
+EN: It's fine, this is enough.
+[F001-0102] Hikari
+JP: そろそろ帰る時間かな…。↵相田君も、家で心配してるんじゃ↵ない？
+EN: I guess it's time to go home...↵Isn't Aida-kun worried at home?
+[F001-0103] Kensuke
+JP: いや、今夜は俺一人なの。↵いつもの事さ。↵大概、家にいても一人なんだ。
+EN: No, I'm alone tonight.↵It's the usual. I'm usually↵alone when I'm home.
+[F001-0104] Hikari
+JP: ご飯とかは？
+EN: What about your meals?
+[F001-0105] Kensuke
+JP: 適当に買ってすませるよ。↵だけど、今日は楽しいな。↵こんな風にみんなで食事ってのが。
+EN: I just buy something suitable.↵But, today is fun. Eating↵like this with everyone.
+[F001-0107] Asuka
+JP: シンジ、↵ジュースなくなっちゃったわよ。↵買ってきて！
+EN: Shinji, we're out of↵juice. Go buy some!
+[F001-0108] Shinji
+JP: 自分で行けよ…。
+EN: Go yourself...
+[F001-0109] Asuka
+JP: だって、今日はアンタが↵厨房担当でしょ？▽↵客の飲み物まで気を配るのも↵アンタの仕事。
+EN: Because, you're in charge↵of the kitchen today, right?▽↵Taking care of guests'↵drinks is your job too.
+[F001-0110] Shinji
+JP: アスカは客じゃないだろ…。
+EN: Asuka isn't a guest, is she...
+[F001-0111] Narration
+JP: その日は夜遅くまで↵パーティは続いた。▽↵主役のミサトは先につぶれて↵リビングで大の字になって↵眠っていた。▽↵起こさないように、↵静かに後片付けをして、↵それからお開きになった。
+EN: The party continued↵until late that night.▽↵The star Misato fell asleep first,↵sprawled out in the living room.▽↵We tidied up quietly so↵as not to wake her, and↵then the party broke up.
+
+### F002  ペンペンの発情   [Free mode event]
+[F002-0003] Narration
+JP: ペンペンがテレビを食い入るように↵見ている。▽↵ブラウン管の中には艶っぽい顔の↵ヨークシャーテリアが荷物を↵引っ張っている。▽↵引越しのＣＭのようだ…。
+EN: Pen Pen is staring↵intently at the television.▽↵Inside the CRT, a↵glamorous-looking Yorkshire↵Terrier is pulling some luggage.▽↵Looks like a moving commercial...
+[F002-0007] Pen Pen
+JP: ギャギャッ、ギャギャギャッ！！
+EN: Gya-gya, gyagya-gya!!
+[F002-0010] Shinji
+JP: ペンペン…。↵テレビがどうしたの…？
+EN: Pen Pen... What's with the TV?
+[F002-0011] Asuka
+JP: どしたの、ペンペン。↵騒がしーわね。
+EN: What's wrong, Pen Pen?↵You're being noisy.
+[F002-0012] Rei
+JP: 喜んでるの…。
+EN: He looks happy...
+[F002-0013] Misato
+JP: ペンペンったら、↵はしゃいじゃってどうしたの？
+EN: Pen Pen, what's with↵you getting so excited?
+[F002-0014] Ritsuko
+JP: あら、あなたどうしたの？↵ずいぶん嬉しそうね…。
+EN: Oh, what's wrong? You↵seem very happy...
+[F002-0015] Kaji
+JP: こら、テレビにしがみついて↵何してんだ、ペンペン。
+EN: Hey, stop clinging↵to the TV, Pen Pen.
+[F002-0016] Toji
+JP: ペン公、何を興奮しとるんや。
+EN: Pen-ko, why are you so excited?
+[F002-0017] Hikari
+JP: ペンペンったら、↵何を興奮してるの？
+EN: Pen Pen, what are↵you so excited about?
+[F002-0018] Kensuke
+JP: 引越しのＣＭじゃん。↵これがどうしたの、ペンペン。
+EN: It's just a moving commercial.↵What's the big deal, Pen Pen?
+[F002-0019] Pen Pen
+JP: ギャーーーーーーーーーーー！
+EN: Gya--!
+[F002-0027] Pen Pen
+JP: クゥゥゥゥ…。
+EN: Kuuu...
+[F002-0029] Shinji
+JP: 今度は元気なくなっちゃって。↵どうしたんだよ、ペンペン。
+EN: Now you're all down.↵What's the matter, Pen Pen?
+[F002-0030] Asuka
+JP: 変な子。↵今度はがっくり肩を↵落としちゃって…。
+EN: What a weird kid. Now you've↵got your head hung low...
+[F002-0031] Rei
+JP: 今度は何…？↵悲しいの…？
+EN: What now...? Are you sad...?
+[F002-0032] Misato
+JP: 今度は、目一杯ヘコんじゃって↵どうしたの…？
+EN: And now you're totally↵bummed out. What's wrong...?
+[F002-0033] Ritsuko
+JP: アララ、今度は悲しそう…。
+EN: Oh my, now you look sad...
+[F002-0034] Kaji
+JP: 今度は悲しそーな顔して…。↵何か悪いもの食ったか？
+EN: You've got a sad look now...↵Did you eat something bad?
+[F002-0035] Toji
+JP: あん？↵何や何や、今度はガッカリして…。
+EN: Huh? What's this, now↵you're disappointed...
+[F002-0036] Hikari
+JP: ペンペン…、今度は悲しそう。↵変ね、どうしたの…？
+EN: Pen Pen... looking sad again.↵Weird, what's wrong...?
+[F002-0037] Kensuke
+JP: おいおい…。↵ガッカリしてどうしたんだよ。
+EN: Hey, hey... Why are↵you so disappointed?
+[F002-0038] Pen Pen
+JP: ………。
+EN: ......
+[F002-0039] Narration
+JP: ペンペンは、何か思い立ったように↵ゴミや、脱ぎ捨てた服を持って↵走った。▽↵ペンペンの後をついていくと、↵ゴミと衣類で作られた巣が↵出来ていた。
+EN: As if he'd made up his mind,↵Pen Pen ran off with some↵trash and discarded clothes.▽↵Following Pen Pen, I found a↵nest made of trash and clothing.
+[F002-0041] Shinji
+JP: あっ…、ペンペン！？
+EN: Huh... Pen Pen!?
+[F002-0042] Asuka
+JP: わっ！！↵ペンペン…、アンタ…。
+EN: Whoa!! Pen Pen... you...
+[F002-0043] Rei
+JP: これ…、あなたが？
+EN: Did... you make this?
+[F002-0044] Misato
+JP: わぁっ！？↵いつの間にこんな…。
+EN: Whoa!? When did you do all this...
+[F002-0045] Ritsuko
+JP: これは、まさか…。
+EN: This is, could it be...
+[F002-0046] Kaji
+JP: おぉっ！！↵何だこりゃ！？
+EN: Oh!! What is this!?
+[F002-0047] Toji
+JP: だぁぁ、何やコレ！？
+EN: Daa, what the heck is this!?
+[F002-0048] Hikari
+JP: ペンペン…、何よコレ！？
+EN: Pen Pen... what is this!?
+[F002-0049] Kensuke
+JP: わっ！！↵何だ、何だコレ！？
+EN: Whoa!! What, what is this!?
+[F002-0050] Pen Pen
+JP: クェーーー。
+EN: Kue-.
+[F002-0052] Pen Pen
+JP: ギャッ、ギャギャッ！！
+EN: Gya, gyagya!!
+[F002-0054] Narration
+JP: テレビからさっきと↵同じＣＭが流れてきた。↵ペンペンが素早くテレビまで走る。
+EN: The same commercial from before↵started playing on TV. Pen↵Pen runs to the TV quickly.
+[F002-0056] Shinji
+JP: あれ、↵さっきのＣＭに反応してる。
+EN: Huh, he's reacting to that↵commercial from before.
+[F002-0057] Shinji
+JP: この巣作り…、↵まさか、ペンペンの奴…、発情期？
+EN: This nest-making... could it↵be, Pen Pen is in... heat?
+[F002-0058] Asuka
+JP: さっきのＣＭじゃない。↵それにしても、こんな巣作って…。▽↵きっと発情期ね。
+EN: It's the same commercial. Still,↵building a nest like this...▽↵It must be heat.
+[F002-0059] Rei
+JP: 発情期ね。↵それに、さっきのＣＭに↵反応するなんて…。
+EN: Heat, huh. And reacting↵to that commercial...
+[F002-0060] Misato
+JP: この巣作り…。↵ひょっとして、発情期？
+EN: This nest-making...↵Could it be heat?
+[F002-0061] Ritsuko
+JP: 発情期…？
+EN: Heat...?
+[F002-0062] Ritsuko
+JP: まさか、いいえ…、↵そんな事、信じられないわ。
+EN: No way, I... I can't believe it.
+[F002-0063] Kaji
+JP: ひょっとして、アイツ…。↵恋の季節かな？
+EN: Could he be... in↵the season of love?
+[F002-0064] Toji
+JP: あいつ、もしかして↵ヨメはん迎える用意しとんの↵ちゃうか？
+EN: Could he be preparing↵to take in a wife?
+[F002-0065] Hikari
+JP: ペンペンったら、↵発情期なのね…。
+EN: Pen Pen, you're in heat, huh...
+[F002-0066] Kensuke
+JP: ややっ、あの巣はまさか…。↵発情期が来たんだな…。
+EN: Oh my, could that nest be...↵He's entered the heat cycle...
+[F002-0067] Pen Pen
+JP: ギャーーーーーーーーーーー！
+EN: Gya--!
+[F002-0068] Narration
+JP: ペンペンは、↵どうやらブラウン管の中の犬に↵恋をしているようだ。
+EN: It seems Pen Pen has fallen in↵love with the dog on the TV.
+[F002-0070] Shinji
+JP: そっか、恋のお相手は、↵あの犬なんだな…。
+EN: I see, so that dog is↵his love interest...
+[F002-0071] Asuka
+JP: ちょっと、ちょっと～。↵アレは犬でしょ、アンタはペンギン。
+EN: Hey, hey. That's a↵dog, you're a penguin.
+[F002-0072] Rei
+JP: あの犬が、好きなの…？
+EN: Is that dog the one you like...?
+[F002-0073] Misato
+JP: ペンペン、あのね…。↵あれはワンちゃんなの。↵そしてあなたはペンギン。▽↵結ばれない恋なのよ…。
+EN: Pen Pen, you know... That's a↵doggie. And you're a penguin.▽↵It's an impossible love...
+[F002-0074] Ritsuko
+JP: 犬に恋心を抱くなんて…。↵ペンペン、自分の事を↵犬だと思っているの…？
+EN: To fall in love with a dog... Pen↵Pen, do you think you're a dog...?
+[F002-0075] Kaji
+JP: いぃっ！？↵お前の恋の相手、犬なのかよッ！！
+EN: Eee!? The object of↵your love is a dog!!
+[F002-0076] Toji
+JP: どっひぇぇーーーーー！？↵ペンギンが、犬に惚れて↵どないすんじゃ！！
+EN: Doh-ee!? A penguin falling for↵a dog, what are you doing!!
+[F002-0077] Hikari
+JP: やだ…、↵しかも相手が犬だなんて…。
+EN: No... and the partner↵is a dog, too...
+[F002-0078] Kensuke
+JP: マジ！？↵犬に惚れて巣作りしてんのかよ！！
+EN: Seriously!? You fell for a dog↵and you're building a nest!!
+[F002-0079] Pen Pen
+JP: クーゥ。
+EN: Kuu-.
+[F002-0080] Narration
+JP: ペンペンは、↵切なそうに溜息をついた。↵恋わずらいだろうか、元気がない。
+EN: Pen Pen sighed painfully. He↵seems lovelorn and has no energy.
+[F002-0082] Shinji
+JP: かわいそうに…。↵せめて同じ種類の犬に↵会わせてみようかな…。
+EN: Poor thing... Maybe I should↵try introducing him to a↵dog of the same kind...
+[F002-0083] Asuka
+JP: よっぽど思いつめてんのね。↵まー、ちょっと複雑だけど↵何とかしてあげたいかも…。
+EN: He's really set on this.↵Well, it's complicated,↵but I want to help him...
+[F002-0084] Rei
+JP: 真剣なのね。↵何とか力になりたいわ。
+EN: He's serious. I want↵to try to help him.
+[F002-0085] Misato
+JP: まあ、あんただって↵恋くらいはするわよね。↵うーん、犬飼うか…。
+EN: Well, even you would fall in↵love. Hmm, should I get a dog...
+[F002-0086] Ritsuko
+JP: ここまで特殊なペンギンとはね。↵そうね、何とかしてあげられたら↵いいのだけれど…。
+EN: To think he's such a unique↵penguin. Yeah, I hope↵we can help him out...
+[F002-0087] Kaji
+JP: よしよし、お前のその気持ちは↵純粋なんだな。↵応援するよ、ペンペン。
+EN: There, there, your feelings are↵pure. I'll support you, Pen Pen.
+[F002-0088] Toji
+JP: せやなー…、ほな、↵あのテリアっちゅう犬、↵いっちょ会わせたろか。
+EN: I see... well, should I introduce↵him to that Terrier dog?
+[F002-0089] Hikari
+JP: ペンペンも恋してるんだね。↵ちょっと、変だけど、↵恋が叶うといいよね…。
+EN: Pen Pen is in love, too.↵It's a little weird, but I↵hope his love comes true...
+[F002-0090] Kensuke
+JP: へぇ、そういえば↵犬の真似してるなぁ。▽↵何とか結ばれればいいよな。
+EN: Heh, come to think of it,↵he's imitating a dog.▽↵I hope they get together somehow.
+[F002-0091] Narration
+JP: しばらくペンペンの身の上を↵案じながらテレビを眺めていた↵その時…。
+EN: While I was worrying about↵Pen Pen's situation, I↵was watching TV when...
+[F002-0092] TV announcer (female)
+JP: さぁ、今日はＣＭやドラマで↵大活躍のカリスマワンちゃん↵モカ君の登場です！！
+EN: Now, appearing today is the↵charismatic doggie Moca-kun, who↵stars in commercials and dramas!!
+[F002-0094] Pen Pen
+JP: ギャッ！！
+EN: Gya!!
+[F002-0096] Shinji
+JP: あ、あの犬…！！
+EN: That dog...!!
+[F002-0097] Asuka
+JP: あっ、さっきの犬！
+EN: Ah, the dog from before!
+[F002-0098] Rei
+JP: …あ、今の犬は。
+EN: ...Ah, that dog is...
+[F002-0099] Misato
+JP: ちょっ、これさっきの↵犬じゃないの！？
+EN: Wait, isn't this the↵dog from before!?
+[F002-0100] Ritsuko
+JP: さっきの犬だわ…。
+EN: It's the dog from before...
+[F002-0101] Kaji
+JP: お、おい。↵あの犬だぞ、ペンペン！！
+EN: H, hey. That's the dog, Pen Pen!!
+[F002-0102] Toji
+JP: おい、さっきの犬やんけ！！
+EN: Hey, that's the dog from before!!
+[F002-0103] Hikari
+JP: ああっ、この犬！！
+EN: Ah, this dog!!
+[F002-0104] Kensuke
+JP: タイムリー！！↵さっきの犬だぞ！！
+EN: Timely!! It's the↵dog from before!!
+[F002-0105] Pen Pen
+JP: クゥエ～～～～～～。
+EN: Kue--.
+[F002-0106] TV announcer (female)
+JP: モカ君は３歳のオス。↵とってもお利口で様々な演技を↵披露してくれます。
+EN: Moca-kun is a three-year-old↵male. He's very smart and↵performs all kinds of tricks.
+[F002-0109] Pen Pen
+JP: クェ！？
+EN: Kue!?
+[F002-0111] Shinji
+JP: …オス？
+EN: ...Male?
+[F002-0112] Asuka
+JP: …オス？
+EN: ...Male?
+[F002-0113] Rei
+JP: …オス？
+EN: ...Male?
+[F002-0114] Misato
+JP: …オス？
+EN: ...Male?
+[F002-0115] Ritsuko
+JP: …オス？
+EN: ...Male?
+[F002-0116] Kaji
+JP: …オス？
+EN: ...Male?
+[F002-0117] Toji
+JP: …オス？
+EN: ...Male?
+[F002-0118] Hikari
+JP: …オス？
+EN: ...Male?
+[F002-0119] Kensuke
+JP: …オス？
+EN: ...Male?
+[F002-0121] TV announcer (female)
+JP: しかも、驚くべき事に↵この毛皮を脱ぐと…、
+EN: And surprisingly, when↵you take off this fur...
+[F002-0123] TV announcer (female)
+JP: モカ君の正体は猫！！↵だったのでーす！！
+EN: Moca-kun's true identity is↵a cat!! That's what it was!!
+[F002-0126] Pen Pen
+JP: ！！！！！！！！！！！！！
+EN: !!!!!!!!!!!!!!!!!
+[F002-0127] Narration
+JP: ペンペンの中で、何かが↵音を立てて崩れていった…。
+EN: Something inside Pen Pen↵collapsed with a sound...
+[F002-0132] Pen Pen
+JP: …クゥゥゥゥゥゥゥ！！！！
+EN: ...Kuuuuuuuuuuu!!!!
+[F002-0134] Shinji
+JP: や、やめろよ。↵ペンペン～！！
+EN: H, hey, stop it. Pen Pen-!!
+[F002-0135] Asuka
+JP: ぎゃー、何すんの！？↵よしてよ、ペンペン。
+EN: Gya, what are you doing!?↵Stop it, Pen Pen.
+[F002-0136] Rei
+JP: 落ち着いて…。
+EN: Calm down...
+[F002-0137] Misato
+JP: コラ！！↵ペンペンったら、やめなさい！！
+EN: Hey!! Pen Pen, stop it!!
+[F002-0138] Ritsuko
+JP: ペンペン、何をするの！↵おやめなさい！！
+EN: Pen Pen, what are↵you doing! Stop it!!
+[F002-0139] Kaji
+JP: わーっ、バカ！！↵何してるんだ、やめろって！
+EN: Whoa, idiot!! What are↵you doing, stop it!
+[F002-0140] Toji
+JP: アカン、アカンて！！↵何さらすんじゃ、やめい！！
+EN: No, no!! What are↵you doing, stop it!!
+[F002-0141] Hikari
+JP: 駄目っ！↵ショックだろうけど↵乱暴は駄目よ！！
+EN: No! It's a shock, but↵don't get violent!!
+[F002-0142] Kensuke
+JP: いてーっ！↵八つ当たりすんなよ！！↵いてぇー、いててててて！！
+EN: It hurts! Don't take it out↵on me!! Ouch, ouch, ouch!!
+[F002-0143] Pen Pen
+JP: グギャアアアアアアアア！！！
+EN: Gugyaaaaaaaaaaaa!!!
+[F002-0148] Narration
+JP: よっぽどショックだったのか、↵ペンペンは作った巣を荒らし、↵自分の部屋に走って行った…。
+EN: Perhaps deeply shocked, Pen↵Pen messed up the nest he↵made and ran to his room...
+
+### F003  イスラフェル登場、一回目   [Free mode event]
+[F003-0003] Maya
+JP: 本日未明、紀伊半島沖に↵使徒を確認。
+EN: Early this morning, an Angel was↵confirmed off the Kii Peninsula.
+[F003-0004] Hyuga
+JP: 本日未明、紀伊半島沖に↵使徒を確認。
+EN: Early this morning, an Angel was↵confirmed off the Kii Peninsula.
+[F003-0005] Staff (female)
+JP: 本日未明、紀伊半島沖に↵使徒を確認。
+EN: Early this morning, an Angel was↵confirmed off the Kii Peninsula.
+[F003-0009] Maya
+JP: 同時刻、エヴァでこれを上陸地点にて↵阻止する作戦を立案、実行。
+EN: At the same time, we planned↵and executed an operation to↵stop it at the landing point.
+[F003-0010] Hyuga
+JP: 同時刻、エヴァでこれを上陸地点にて↵阻止する作戦を立案、実行。
+EN: At the same time, we planned↵and executed an operation to↵stop it at the landing point.
+[F003-0011] Staff (female)
+JP: 同時刻、エヴァでこれを上陸地点にて↵阻止する作戦を立案、実行。
+EN: At the same time, we planned↵and executed an operation to↵stop it at the landing point.
+[F003-0014] Maya
+JP: それと並行して、初号機の凍結を↵解除。
+EN: In parallel, we unfroze Unit-01.
+[F003-0015] Hyuga
+JP: それと並行して、初号機の凍結を↵解除。
+EN: In parallel, we unfroze Unit-01.
+[F003-0016] Staff (female)
+JP: それと並行して、初号機の凍結を↵解除。
+EN: In parallel, we unfroze Unit-01.
+[F003-0021] Maya
+JP: 予定時刻、目標と戦闘開始。
+EN: At the scheduled time,↵combat with the target began.
+[F003-0022] Hyuga
+JP: 予定時刻、目標と戦闘開始。
+EN: At the scheduled time,↵combat with the target began.
+[F003-0023] Staff (female)
+JP: 予定時刻、目標と戦闘開始。
+EN: At the scheduled time,↵combat with the target began.
+[F003-0027] Maya
+JP: しかし、目標の分離攻撃により↵エヴァ二体の連携は崩れ、
+EN: However, the target's↵split attack broke the↵coordination of the two Evas.
+[F003-0028] Hyuga
+JP: しかし、目標の分離攻撃により↵エヴァ二体の連携は崩れ、
+EN: However, the target's↵split attack broke the↵coordination of the two Evas.
+[F003-9024] Hyuga
+JP: しかし、目標の分離攻撃により↵エヴァ二体の連携は崩れ、
+EN: If I could pull it together↵I'd have done so already!!↵What, mocking… mocking me…
+[F003-0029] Staff (female)
+JP: しかし、目標の分離攻撃により↵エヴァ二体の連携は崩れ、
+EN: However, the target's↵split attack broke the↵coordination of the two Evas.
+[F003-0033] Maya
+JP: エヴァ初号機、敗退…。
+EN: Eva Unit-01, defeated...
+[F003-0034] Hyuga
+JP: エヴァ初号機、敗退…。
+EN: Eva Unit-01, defeated...
+[F003-0035] Staff (female)
+JP: エヴァ初号機、敗退…。
+EN: Eva Unit-01, defeated...
+[F003-0039] Maya
+JP: エヴァ弐号機、同じく敗退…。
+EN: Eva Unit-02, likewise defeated...
+[F003-0040] Hyuga
+JP: エヴァ弐号機、同じく敗退…。
+EN: Eva Unit-02, likewise defeated...
+[F003-0041] Staff (female)
+JP: エヴァ弐号機、同じく敗退…。
+EN: Eva Unit-02, likewise defeated...
+[F003-0045] Maya
+JP: 現在目標は、↵国連軍のΝ地雷によって↵組織の２０％を損失。▽↵しかし活動再開まで、そう時間は↵かからないと考えられます。
+EN: The target has currently↵lost 20% of its organization↵due to the UN N-mines.▽↵However, we don't expect it to↵take long to resume activity.
+[F003-0046] Hyuga
+JP: 現在目標は、↵国連軍のΝ地雷によって↵組織の２０％を損失。▽↵しかし活動再開まで、そう時間は↵かからないと考えられます。
+EN: The target has currently↵lost 20% of its organization↵due to the UN N-mines.▽↵However, we don't expect it to↵take long to resume activity.
+[F003-0047] Staff (female)
+JP: 現在目標は、↵国連軍のΝ地雷によって↵組織の２０％を損失。▽↵しかし活動再開まで、そう時間は↵かからないと考えられます。
+EN: The target has currently↵lost 20% of its organization↵due to the UN N-mines.▽↵However, we don't expect it to↵take long to resume activity.
+[F003-0052] Fuyutsuki
+JP: 情けない…。
+EN: Pathetic...
+[F003-0053] Ritsuko
+JP: ブザマね。
+EN: How disgraceful.
+[F003-0054] Aoba
+JP: 散々な結果だな。
+EN: A disastrous result.
+[F003-0055] Hyuga
+JP: 完敗ですね…。
+EN: A total defeat...
+[F003-0056] Maya
+JP: いいとこなしですね。
+EN: That was a complete failure.
+[F003-0057] Staff (male)
+JP: それにしても、↵派手にやられましたね…。
+EN: Still, we were beaten↵pretty badly...
+[F003-0058] Asuka
+JP: 私のせいじゃないわ！！↵バカシンジさえ、私の足を↵引っ張らなければ勝ててたのよ！
+EN: It's not my fault!! If↵stupid Shinji hadn't gotten↵in my way, I could've won!
+[F003-0059] Shinji
+JP: なっ…、アスカだって作戦を↵無視して僕のせいにするなんて↵ずるいじゃないか！！
+EN: What... Asuka ignored the↵strategy too, so blaming↵it all on me is unfair!!
+[F003-0060] Asuka
+JP: 結局、アンタ邪魔なんだもん。↵私は悪くないわ。
+EN: In the end, you're just in↵my way. I'm not in the wrong.
+[F003-0061] Shinji
+JP: そんな事言ったって、↵一人で出ても負けてたよ。↵きっと。
+EN: Even if you say that, you↵would've lost even if you↵went out alone. Probably.
+[F003-0062] Asuka
+JP: うるさいわねっっ！！
+EN: Shut up!!
+[F003-0064] Misato
+JP: 黙らっしゃーーーい！！
+EN: Shut uuuuuuuuuup!!
+[F003-0065] Maya
+JP: 二人とも、やめなさい！！
+EN: Both of you, stop it!!
+[F003-0066] Hyuga
+JP: 静かにしないか！！
+EN: Quiet!!
+[F003-0067] Staff (male)
+JP: 静かに！！
+EN: Quiet!!
+[F003-0069] Misato
+JP: …アンタ達、いいわね、↵よく聞いて。▽↵あなた達パイロットは、↵次の出撃までにΑΤを↵上げておくこと。▽↵ΑΤが高いパイロット二人による、↵同時荷重攻撃により、↵目標を殲滅します。▽↵以上解散！
+EN: ...You two, listen well. You↵pilots must raise your A.T.s↵before the next sortie. We▽↵will annihilate the target using↵a simultaneous load attack by two↵pilots with high A.T.s. Dismissed!
+[F003-0070] Maya
+JP: …大事な話なんだから、↵よく聞いて。▽↵あなた達は次の出撃までに↵ΑΤを上げておくこと。▽↵ΑΤが高いパイロット二人による、↵同時荷重攻撃により、↵目標を殲滅します。▽↵以上解散！
+EN: ...Listen well, this is important.↵You must raise your A.T.s↵before the next sortie. We▽↵will annihilate the target using↵a simultaneous load attack by two↵pilots with high A.T.s. Dismissed!
+[F003-0071] Hyuga
+JP: …次にこんな調子じゃ困るからね、↵よく聞いておいてくれよ。▽↵君達は次の出撃までに↵ΑΤを上げておくこと。▽↵ΑΤが高いパイロット二人による、↵同時荷重攻撃により、↵目標を殲滅させます。▽↵以上解散！
+EN: ...I'm having trouble↵with you acting like this↵next time, so listen well.▽↵You must raise your A.T.s↵before the next sortie.↵We will annihilate▽↵the target using a simultaneous↵load attack by two pilots↵with high A.T.s. Dismissed!
+[F003-0072] Staff (male)
+JP: いいかい？↵真剣にやってもらわないと↵困るんだよ。▽↵君達は次の出撃までに↵ΑΤを上げておくこと。▽↵ΑΤが高いパイロット二人による、↵同時荷重攻撃により、↵目標を殲滅させます。▽↵以上解散！
+EN: Are you listening? I have↵a problem with you not↵taking this seriously.▽↵You must raise your A.T.s↵before the next sortie.↵We will annihilate▽↵the target using a simultaneous↵load attack by two pilots↵with high A.T.s. Dismissed!
+
+### F004  温泉   [Free mode event]
+[F004-0003] Shinji
+JP: あれ？↵出かけるんですか？
+EN: Huh? Are you going out?
+[F004-0004] Asuka
+JP: アラ、お出かけ？
+EN: Oh, going out?
+[F004-0005] Rei
+JP: 今から、出張ですか？
+EN: Are you going on a↵business trip now?
+[F004-0006] Toji (pilot slot)
+JP: あれ、↵どっか行きはるんですか？
+EN: Huh, are you going somewhere?
+[F004-0007] Kaworu
+JP: お出かけですか？
+EN: Going out?
+[F004-0009] Misato
+JP: そうなのよ。↵浅間山の地震研究所に↵チョッチね。
+EN: That's right. Just a little↵trip to the Asama Volcano↵Seismological Observatory.
+[F004-0010] Ritsuko
+JP: この間の浅間山地震研究所よ。
+EN: The Asama Volcano Seismological↵Observatory from the other day.
+[F004-0011] Maya
+JP: ほら、↵この間の浅間山地震研究所よ。
+EN: You know, the Asama Volcano↵Seismological Observatory↵from the other day.
+[F004-0012] Staff (female)
+JP: はい。↵先日、使徒が現れた浅間山まで。
+EN: Yes. To Mt. Asama, where the↵Angel appeared the other day.
+[F004-0014] Asuka
+JP: 何しに？
+EN: What for?
+[F004-0015] Toji (pilot slot)
+JP: はー、何しにですか？
+EN: Haa, what for?
+[F004-0016] Shinji
+JP: 何しに行くんですか？
+EN: What are you going there to do?
+[F004-0017] Rei
+JP: あそこへ何を？
+EN: What for, over there?
+[F004-0018] Kaworu
+JP: へぇ、何をしに行くんですか？
+EN: Gee, what are you↵going there to do?
+[F004-0020] Misato
+JP: 向こうから被害報告が来てんの。↵一応、弁償しなきゃいけないし↵その打ち合わせってトコ。
+EN: We got a damage report from↵them. We have to compensate↵them, so it's to discuss that.
+[F004-0021] Ritsuko
+JP: 研究所から、観測機やその他多くの↵被害報告が来てるのよ。▽↵修理費用はこっち持ちだから↵手続きをしに行くのよ。
+EN: The lab sent a report about damage↵to observation equipment and more.▽↵We're paying for repairs,↵so I'm going to sort it out.
+[F004-9023] Ritsuko
+JP: 研究所から、観測機やその他多くの↵被害報告が来てるのよ。▽↵修理費用はこっち持ちだから↵手続きをしに行くのよ。
+EN: No, I want money.↵...Money.
+[F004-0022] Maya
+JP: 使徒を探す時に使った観測機とか↵いろいろ弁償しなくちゃいけない↵のよ。▽↵向こうが請求金額のメドが付いた↵そうだから、ちょっと行かなくちゃ↵いけなくってね。
+EN: We have to compensate them↵for observation equipment used↵when searching for the Angel.▽↵They said they have an estimate↵ready, so I have to go.
+[F004-0023] Staff (female)
+JP: 金銭的な後始末ですよ。↵協力してもらったついでに、↵色々壊してしまいましたからね。
+EN: It's just financial↵settlements. We broke quite↵a bit while they cooperated.
+[F004-0025] Kaworu
+JP: ふーん…、↵さっき、温泉のパンフレットを↵見てませんでしたか？
+EN: Hmm... Weren't you looking at↵a hot spring pamphlet earlier?
+[F004-0026] Asuka
+JP: ってゆーか、そのカバン。↵こっそり温泉行くつもり↵なんでしょ？
+EN: I mean, that bag. You're↵secretly planning to go to↵a hot spring, aren't you?
+[F004-0027] Shinji
+JP: で、そんなカバン持って…。↵温泉ですか？
+EN: So, with that bag... are↵you going to a hot spring?
+[F004-0028] Toji (pilot slot)
+JP: ホンマにそれだけですかぁ？↵温泉、行くんちゃいますのん？
+EN: Is that really all there is to it?↵Aren't you going to a hot spring?
+[F004-0029] Rei
+JP: それじゃあ、そのカバンは温泉に↵行くってわけじゃないんですね。
+EN: Then that bag doesn't mean you are↵going to a hot spring, does it.
+[F004-0031] Misato
+JP: ぎく！！
+EN: Eek!!
+[F004-0032] Ritsuko
+JP: …！？
+EN: ...!?
+[F004-0033] Maya
+JP: ちょ、ちょっと、シーッ！！
+EN: Sh-shh!!
+[F004-0034] Staff (female)
+JP: そ、そんな事は…。
+EN: Th-that's not true...
+[F004-0036] Shinji
+JP: …やっぱり。
+EN: ...As I thought.
+[F004-0037] Asuka
+JP: ビンゴ！
+EN: Bingo!
+[F004-0038] Kaworu
+JP: やっぱり温泉ですか。
+EN: So it is a hot spring after all.
+[F004-0039] Toji (pilot slot)
+JP: うわー、仕事より温泉が↵メインなんやないですか。
+EN: Wow, isn't the hot spring↵the main point over work?
+[F004-0040] Rei
+JP: 職権乱用…。
+EN: Abuse of authority...
+[F004-0042] Misato
+JP: とにかくこれは仕事なのよ。↵ったくう！↵付いて来たかったら用意なさい！！
+EN: Anyway, this is work! Jeez! If you↵want to come along, get ready!!
+[F004-0043] Ritsuko
+JP: …ば、馬鹿言わないの。↵もう…、何なら付いてくる？
+EN: ...D-don't be stupid. Jeez...↵Do you want to come along?
+[F004-0044] Maya
+JP: しーっ！！▽↵…いいじゃないのォ、私だって↵こんな時でしか温泉なんて↵いけないんだから…。
+EN: Shhh!!▽↵...It's fine, isn't it?↵Even I can only go to a hot↵spring at a time like this...
+[F004-0045] Maya
+JP: 連れてってあげるから…、↵内緒にしてよ…。
+EN: I'll take you with me...↵so keep it a secret...
+[F004-0046] Staff (female)
+JP: ………わかりました。↵同行しますか？
+EN: .........Understood.↵Will you accompany me?
+[F004-0048] Shinji
+JP: やった！　温泉か。
+EN: Yes! Hot spring, huh.
+[F004-0049] Asuka
+JP: ワーイ、ワーイ！↵温泉、温泉～！！
+EN: Yay, yay! Hot spring, hot spring!!
+[F004-0050] Rei
+JP: じゃあ、用意します。
+EN: Then, I'll get ready.
+[F004-0051] Toji (pilot slot)
+JP: ウヒョー、もうけた！！↵ほな、行きまひょ、行きまひょ！！
+EN: Whoo-hoo, I hit the jackpot!!↵Alright, let's go, let's go!!
+[F004-9022] Toji (pilot slot)
+JP: ウヒョー、もうけた！！↵ほな、行きまひょ、行きまひょ！！
+EN: I respect them so much. 
+[F004-0052] Kaworu
+JP: じゃ、用意しようかな。
+EN: Alright, maybe I'll get ready.
+[F004-0057] Shinji
+JP: そういえば、温泉なんて初めてだ。
+EN: Come to think of it, it's my↵first time at a hot spring.
+[F004-0058] Kaworu
+JP: ここから夕日が見えるね。↵いい眺めだ。
+EN: You can see the sunset from↵here. What a great view.
+[F004-0059] Toji (pilot slot)
+JP: そういや、隣は女湯や。↵くそー、↵どっか見えるとこないんか？
+EN: Come to think of it, the women's↵bath is next door. Damn, isn't↵there anywhere I can see?
+[F004-0062] Asuka
+JP: うう～ん、↵泳げちゃうくらい広いわ～。
+EN: Hmm, it's so wide, you↵could even swim in it~.
+[F004-0063] Rei
+JP: 気持ちいい…。
+EN: Feels good...
+[F004-0066] Misato
+JP: あがったら、ビールが楽しみね。↵あン、もう、しあわせ～。
+EN: After getting out, I'm↵looking forward to a↵beer. Ahh, happiness~.
+[F004-0067] Ritsuko
+JP: ほんと、いい気持ち。↵疲れが取れるわ。
+EN: Really, it feels so good.↵My fatigue is melting away.
+[F004-0068] Maya
+JP: 極楽気分だわ…。↵幸せ、もうサイコー。
+EN: Feeling like heaven...↵So happy, it's the best.
+[F004-0069] Staff (female)
+JP: さすがにパイロットの分は↵公費じゃ出せないわね…。
+EN: As expected, I can't put the↵pilots' share on public funds...
+[F004-0071] Toji (pilot slot)
+JP: お、お、女の声や…。↵ぎょうさん入っとるようやな。
+EN: O, o, women's voices...↵It sounds like there's↵a lot of them in there.
+[F004-0072] Shinji
+JP: 女の人っていつでも↵にぎやかなんだな。↵お風呂の中でも。
+EN: Women are always so↵lively. Even in the bath.
+[F004-0073] Kaworu
+JP: 向こうも羽を↵伸ばしているんだろうね。
+EN: They're probably letting their↵hair down on the other side too.
+[F004-0076] Toji (pilot slot)
+JP: 何か、聞こえへんか？
+EN: Hey, can you hear something?
+[F004-0077] Shinji
+JP: …え？
+EN: ...Eh?
+[F004-0078] Toji (pilot slot)
+JP: だぁー！！↵さわりっこしとるんや…。↵くっそ～、ええのう！！
+EN: Daa-!! They're touching↵each other... Damn, lucky!!
+[F004-0079] Shinji
+JP: さ、さわりあい………！？
+EN: T-touching each other...!?
+[F004-0082] Kaworu
+JP: シンジくん、↵少しのぼせたんじゃないかい？
+EN: Shinji-kun, you look a↵little overheated, don't you?
+[F004-0083] Shinji
+JP: え、いや…。
+EN: Eh, no...
+[F004-0084] Kaworu
+JP: 少し上がって、↵風にあたるといいよ。
+EN: You should get out for a↵bit and catch some breeze.
+[F004-0085] Shinji
+JP: うん、ありがとう…。
+EN: Yeah, thanks...
+[F004-0088] Toji (pilot slot)
+JP: 風呂上がりっちゅーたら、↵やっぱコーヒー牛乳やろ。
+EN: After a bath, you've gotta↵have coffee milk, right?
+[F004-0089] Kaworu
+JP: どうして？
+EN: Why?
+[F004-0090] Toji (pilot slot)
+JP: どうしてって、↵昔からそう決まってるやんか。
+EN: What do you mean why? It's been↵decided like that since way back.
+[F004-0091] Kaworu
+JP: 聞いた事ないよ。
+EN: I've never heard that.
+[F004-0093] Toji (pilot slot)
+JP: こう腰に手ェやってな、↵ギューってイッキ飲みするんや。↵サイコーやがな！
+EN: You put your hands on your↵hips like this, and chug↵it down! It's the best!
+[F004-0094] Kaworu
+JP: …僕はいいよ。
+EN: ...I'm fine.
+[F004-0096] Misato
+JP: アスカったら、発育いいわね～。
+EN: Asuka, you're developing well~.
+[F004-0098] Asuka
+JP: あン、くすぐったいってば。
+EN: Ah, it's ticklish, I told you.
+[F004-0099] Asuka
+JP: ミサトこそ、お腹はともかく↵ここがたるんできたのは↵ちょっと問題なんじゃない？
+EN: Misato, putting the stomach↵aside, isn't it a problem↵that it's getting saggy here?
+[F004-0101] Misato
+JP: いた～っ！↵あ、引っ張らないでよ。
+EN: Ouch-! Ah, don't pull!
+[F004-0103] Ritsuko
+JP: それにしてもいい身体ね。↵肌年齢が若いって、↵本当にうらやましいわ。
+EN: Still, what a great body.↵I'm so jealous that your↵skin age is so young.
+[F004-0105] Asuka
+JP: キャ！？↵ゾクッってした…。
+EN: Eek!? That gave me the chills...
+[F004-0107] Asuka
+JP: もう、どこ触ってんですか。
+EN: Jeez, where are you touching?
+[F004-0108] Ritsuko
+JP: フフフ、かわいいのね。
+EN: Fufufu, you're cute.
+[F004-0109] Narration
+JP: 例の研究所での仕事は↵ほんの数分で済んだ。▽↵ほんの短い時間だったけど、↵今日はちょっとした旅行を楽しんだ。
+EN: The work at the lab was↵finished in just a few minutes.▽↵It was only a short time, but↵I enjoyed a little trip today.
+
+### F005  アスカ登場   [Free mode event]
+[F005-0002] Misato
+JP: さてと…、▽↵今日は新しいパイロットと↵エヴァのお迎えだわ。
+EN: Well then... Today is the day we↵go pick up the new pilot and Eva.
+[F005-0003] Ritsuko
+JP: 今日はセカンドを迎えに行く日ね。
+EN: Today is the day we go↵pick up the Second, right.
+[F005-0004] Staff (female)
+JP: 今日はセカンドを↵迎えに行く日だわ。
+EN: Today is the day we go↵pick up the Second, right.
+[F005-0006] Shinji
+JP: 迎えにって、↵どこに行くんですか？
+EN: Pick up? Where are we going?
+[F005-0007] Rei
+JP: セカンド・チルドレン…、↵弐号機が実戦配備されるのね。↵今は…？
+EN: Second Child... Unit-02↵will be deployed to the front,↵won't it. Where now...?
+[F005-0008] Maya
+JP: カワイイ女の子だそうじゃ↵ないですか。↵今、どこなんですか？
+EN: I hear it's a cute girl,↵isn't it. Where is she now?
+[F005-0009] Toji
+JP: ほーぉ。↵まだパイロットっておったんや。↵迎えにって、駅かなんかですか？
+EN: Hoo. So there was still a↵pilot left. Pick up? Like↵at the station or something?
+[F005-0010] Kaworu
+JP: 今は、どこへ？↵搬送中なんでしょう？
+EN: Where is she now? Being↵transported, right?
+[F005-0012] Misato
+JP: 横須賀沖の太平洋上、国連艦隊↵オーバー・ザ・レインボウよ。
+EN: Pacific Ocean off Yokosuka,↵the UN fleet Over the Rainbow.
+[F005-0013] Ritsuko
+JP: 太平洋上の国連艦隊よ。
+EN: The UN fleet on the Pacific.
+[F005-0014] Staff (female)
+JP: 太平洋上の国連艦隊です。↵ここからＶＴＯＬで↵移動する事になります。
+EN: The UN fleet on the Pacific. We↵will move there by VTOL from here.
+[F005-0016] Shinji
+JP: 新しい仲間が増えるのか…。↵やっぱり僕と同じ子供なのかな？
+EN: A new comrade is coming...↵I wonder if she's a↵child just like me?
+[F005-0017] Rei
+JP: 私はここで待機ね。
+EN: I'll be on standby here.
+[F005-0018] Misato
+JP: そろそろ時間だわ。▽↵必要な書類は全部あるわね…。↵色々手続きしないといけないし、↵ビールも持ったし。
+EN: It's about time. Do you have↵all the necessary documents...?▽↵I have to do various procedures,↵and I've got the beer.
+[F005-0019] Misato
+JP: んじゃ、行ってまいりま～す。
+EN: Alright, I'm heading out.
+[F005-0020] Gendo
+JP: では、エヴァ弐号機の引継ぎ、↵頼んだぞ。
+EN: Then, I'm counting on you for↵the handover of Eva Unit-02.
+[F005-0021] Fuyutsuki
+JP: 国連艦隊の軍人には↵失礼のないようにな。▽↵奴等は頭の硬い連中だからな。
+EN: Don't be rude to the↵UN fleet soldiers.▽↵They're a stubborn bunch.
+[F005-0022] Ritsuko
+JP: みんな、留守番頼んだわよ。
+EN: Everyone, I'm counting on↵you to hold down the fort.
+[F005-0023] Maya
+JP: では、いってらっしゃい。
+EN: Well then, have a safe trip.
+[F005-0024] Hyuga
+JP: あとは、ご心配なく。
+EN: Don't worry about the rest.
+[F005-0025] Aoba
+JP: 留守は僕らに任せて下さい。
+EN: Please leave the house to us.
+[F005-0026] Kaji
+JP: じゃ、アスカによろしく↵伝えといてくれ。
+EN: Well then, please say↵hello to Asuka for me.
+[F005-0027] Toji
+JP: あ～ぁ、ワイは待機かぁ。↵つまらんのー…。
+EN: Ah~, I'm on standby,↵huh. How boring...
+[F005-0028] Kaworu
+JP: いってらっしゃい。
+EN: Have a safe trip.

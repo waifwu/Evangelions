@@ -1,0 +1,2619 @@
+======================================================================
+N000  Sachiel Appears general
+======================================================================
+
+#0000  --- IF [cmd 73] go to #0001, else go to #0142
+
+#0004  --- one of the next 2 lines plays  [cmd 5]
+
+#0005  Misato ミサト  [voice 29825]
+        Now beginning the battle report.
+
+#0006  Staff (female) ダミーさん  [voice 29859]
+        Now beginning the battle report.
+
+#0010  --- one of the next 2 lines plays  [cmd 5]
+
+#0011  Misato ミサト
+        Angel $d
+
+#0012  Staff (female) ダミーさん
+        Angel $d
+
+#0017  --- one of the next 2 lines plays  [cmd 5]
+
+#0018  Misato ミサト  [voice 29841]
+        Sachiel
+
+#0019  Staff (female) ダミーさん  [voice 29875]
+        Sachiel
+
+#0023  --- one of the next 2 lines plays  [cmd 5]
+
+#0024  Misato ミサト  [voice 29842]
+        Attacked Tokyo-3.
+
+#0025  Staff (female) ダミーさん  [voice 29876]
+        Attacked Tokyo-3.
+
+#0029  --- one of the next 2 lines plays  [cmd 5]
+
+#0030  Misato ミサト  [voice 29843]
+        Commenced engagement in the city.
+
+#0031  Staff (female) ダミーさん  [voice 29877]
+        Commenced engagement in the city.
+
+#0037  --- one of the next 2 lines plays  [cmd 5]
+
+#0038  Misato ミサト  [voice 29844]
+        The UN Forces used Ｎ２ Mines.
+
+#0039  Staff (female) ダミーさん  [voice 29878]
+        The UN Forces used Ｎ２ Mines.
+
+#0044  --- one of the next 2 lines plays  [cmd 5]
+
+#0045  Misato ミサト  [voice 29845]
+        However, it only resulted in slight damage.
+
+#0046  Staff (female) ダミーさん  [voice 29879]
+        However, it only resulted in slight damage.
+
+#0050  --- one of the next 2 lines plays  [cmd 5]
+
+#0051  Misato ミサト  [voice 29846]
+        At this time, self-repair and evolution were confirmed.
+
+#0052  Staff (female) ダミーさん  [voice 29880]
+        At this time, self-repair and evolution were confirmed.
+
+#0056  --- one of the next 2 lines plays  [cmd 5]
+
+#0057  Misato ミサト  [voice 29847]
+        Simultaneously, Eva activation.
+        The participating units were...
+
+#0058  Staff (female) ダミーさん  [voice 29881]
+        Simultaneously, Eva activation.
+        The participating units were...
+
+#0060  --- IF [cmd 53: 2] go to #0061, else go to #0067
+
+#0064  --- one of the next 2 lines plays  [cmd 5]
+
+#0065  Misato ミサト  [voice 29848]
+        Unit-01
+
+#0066  Staff (female) ダミーさん  [voice 29882]
+        Unit-01
+
+#0067  --- IF [cmd 53: 36] go to #0068, else go to #0074
+
+#0071  --- one of the next 2 lines plays  [cmd 5]
+
+#0072  Misato ミサト  [voice 29848]
+        Unit-01
+
+#0073  Staff (female) ダミーさん  [voice 29882]
+        Unit-01
+
+#0074  --- IF [cmd 53: 3] go to #0075, else go to #0081
+
+#0078  --- one of the next 2 lines plays  [cmd 5]
+
+#0079  Misato ミサト  [voice 29849]
+        Unit-02
+
+#0080  Staff (female) ダミーさん  [voice 29883]
+        Unit-02
+
+#0081  --- IF [cmd 53: 1] go to #0082, else go to #0088
+
+#0085  --- one of the next 2 lines plays  [cmd 5]
+
+#0086  Misato ミサト  [voice 29850]
+        Unit-00
+
+#0087  Staff (female) ダミーさん  [voice 29884]
+        Unit-00
+
+#0088  --- IF [cmd 53: 4] go to #0089, else go to #0095
+
+#0092  --- one of the next 2 lines plays  [cmd 5]
+
+#0093  Misato ミサト  [voice 29851]
+        Unit-03
+
+#0094  Staff (female) ダミーさん  [voice 29885]
+        Unit-03
+
+#0095  --- IF [cmd 53: 5] go to #0096, else go to #0102
+
+#0099  --- one of the next 2 lines plays  [cmd 5]
+
+#0100  Misato ミサト  [voice 29852]
+        Unit-04
+
+#0101  Staff (female) ダミーさん  [voice 29886]
+        Unit-04
+
+#0102  --- IF [cmd 68] go to #0103, else go to #0116
+
+#0106  --- one of the next 2 lines plays  [cmd 5]
+
+#0107  Misato ミサト  [voice 29853]
+        Due to the pilot's performance...
+
+#0108  Staff (female) ダミーさん  [voice 29887]
+        Due to the pilot's performance...
+
+#0113  --- one of the next 2 lines plays  [cmd 5]
+
+#0114  Misato ミサト  [voice 29854]
+        The Angel was successfully annihilated.
+
+#0115  Staff (female) ダミーさん  [voice 29888]
+        The Angel was successfully annihilated.
+
+#0116  --- IF [cmd 69] go to #0117, else go to #0136
+
+#0120  --- one of the next 2 lines plays  [cmd 5]
+
+#0121  Misato ミサト  [voice 29855]
+        The pilots were forced into a difficult
+        battle by the Angel's aggressive attack...
+
+#0122  Staff (female) ダミーさん  [voice 29889]
+        The pilots were forced into a difficult
+        battle by the Angel's aggressive attack...
+
+#0127  --- one of the next 2 lines plays  [cmd 5]
+
+#0128  Misato ミサト  [voice 29856]
+        They barely succeeded in annihilating the Angel.
+
+#0129  Staff (female) ダミーさん  [voice 29890]
+        They barely succeeded in annihilating the Angel.
+
+#0133  --- one of the next 2 lines plays  [cmd 5]
+
+#0134  Misato ミサト  [voice 29857]
+        However, we suffered the fatal loss of a pilot.
+
+#0135  Staff (female) ダミーさん  [voice 29891]
+        However, we suffered the fatal loss of a pilot.
+
+#0138  --- one of the next 2 lines plays  [cmd 5]
+
+#0139  Misato ミサト  [voice 29858]
+        This concludes the report.
+
+#0140  Staff (female) ダミーさん  [voice 29892]
+        This concludes the report.
+
+#0142  --- IF [cmd 70] go to #0143, else go to #0157
+
+======================================================================
+N001  Shamshel Appears general
+======================================================================
+
+#0000  --- IF [cmd 73] go to #0001, else go to #0134
+
+#0004  --- one of the next 2 lines plays  [cmd 5]
+
+#0005  Misato ミサト  [voice 29893]
+        Now beginning the battle report.
+
+#0006  Staff (female) ダミーさん  [voice 29926]
+        Now beginning the battle report.
+
+#0010  --- one of the next 2 lines plays  [cmd 5]
+
+#0011  Misato ミサト
+        Angel $d
+
+#0012  Staff (female) ダミーさん
+        Angel $d
+
+#0015  --- one of the next 2 lines plays  [cmd 5]
+
+#0016  Misato ミサト  [voice 29909]
+        Shamshel
+
+#0017  Staff (female) ダミーさん  [voice 29942]
+        Shamshel
+
+#0023  --- one of the next 2 lines plays  [cmd 5]
+
+#0024  Misato ミサト  [voice 29910]
+        Attacked Tokyo-3.
+
+#0025  Staff (female) ダミーさん  [voice 29943]
+        Attacked Tokyo-3.
+
+#0029  --- one of the next 2 lines plays  [cmd 5]
+
+#0030  Misato ミサト  [voice 29911]
+        The Angel attacked the city.
+
+#0031  Staff (female) ダミーさん  [voice 29944]
+        The Angel attacked the city.
+
+#0035  --- one of the next 2 lines plays  [cmd 5]
+
+#0036  Misato ミサト  [voice 29912]
+        Following the Committee's request to deploy the Evas,
+
+#0037  Staff (female) ダミーさん  [voice 29945]
+        Following the Committee's request to deploy the Evas,
+
+#0041  --- one of the next 2 lines plays  [cmd 5]
+
+#0042  Misato ミサト  [voice 29913]
+        Evangelion activation. The participating units were...
+
+#0043  Staff (female) ダミーさん  [voice 29946]
+        Evangelion activation. The participating units were...
+
+#0045  --- IF [cmd 53: 2] go to #0046, else go to #0052
+
+#0049  --- one of the next 2 lines plays  [cmd 5]
+
+#0050  Misato ミサト  [voice 29914]
+        Unit-01
+
+#0051  Staff (female) ダミーさん  [voice 29947]
+        Unit-01
+
+#0052  --- IF [cmd 53: 36] go to #0053, else go to #0059
+
+#0056  --- one of the next 2 lines plays  [cmd 5]
+
+#0057  Misato ミサト  [voice 29914]
+        Unit-01
+
+#0058  Staff (female) ダミーさん  [voice 29947]
+        Unit-01
+
+#0059  --- IF [cmd 53: 3] go to #0060, else go to #0066
+
+#0063  --- one of the next 2 lines plays  [cmd 5]
+
+#0064  Misato ミサト  [voice 29915]
+        Unit-02
+
+#0065  Staff (female) ダミーさん  [voice 29948]
+        Unit-02
+
+#0066  --- IF [cmd 53: 1] go to #0067, else go to #0073
+
+#0070  --- one of the next 2 lines plays  [cmd 5]
+
+#0071  Misato ミサト  [voice 29916]
+        Unit-00
+
+#0072  Staff (female) ダミーさん  [voice 29949]
+        Unit-00
+
+#0073  --- IF [cmd 53: 4] go to #0074, else go to #0080
+
+#0077  --- one of the next 2 lines plays  [cmd 5]
+
+#0078  Misato ミサト  [voice 29917]
+        Unit-03
+
+#0079  Staff (female) ダミーさん  [voice 29950]
+        Unit-03
+
+#0080  --- IF [cmd 53: 5] go to #0081, else go to #0087
+
+#0084  --- one of the next 2 lines plays  [cmd 5]
+
+#0085  Misato ミサト  [voice 29918]
+        Unit-04
+
+#0086  Staff (female) ダミーさん  [voice 29951]
+        Unit-04
+
+#0091  --- one of the next 2 lines plays  [cmd 5]
+
+#0092  Misato ミサト  [voice 29919]
+        Commenced engagement in the city.
+
+#0093  Staff (female) ダミーさん  [voice 29952]
+        Commenced engagement in the city.
+
+#0094  --- IF [cmd 68] go to #0095, else go to #0108
+
+#0098  --- one of the next 2 lines plays  [cmd 5]
+
+#0099  Misato ミサト  [voice 29920]
+        Due to the pilot's performance...
+
+#0100  Staff (female) ダミーさん  [voice 29953]
+        Due to the pilot's performance...
+
+#0105  --- one of the next 2 lines plays  [cmd 5]
+
+#0106  Misato ミサト  [voice 29921]
+        The Angel was successfully annihilated.
+
+#0107  Staff (female) ダミーさん  [voice 29954]
+        The Angel was successfully annihilated.
+
+#0108  --- IF [cmd 69] go to #0109, else go to #0128
+
+#0112  --- one of the next 2 lines plays  [cmd 5]
+
+#0113  Misato ミサト  [voice 29922]
+        The pilots were forced into a difficult
+        battle by the Angel's aggressive attack...
+
+#0114  Staff (female) ダミーさん  [voice 29955]
+        The pilots were forced into a difficult
+        battle by the Angel's aggressive attack...
+
+#0119  --- one of the next 2 lines plays  [cmd 5]
+
+#0120  Misato ミサト  [voice 29923]
+        They barely succeeded in annihilating the Angel.
+
+#0121  Staff (female) ダミーさん  [voice 29956]
+        They barely succeeded in annihilating the Angel.
+
+#0125  --- one of the next 2 lines plays  [cmd 5]
+
+#0126  Misato ミサト  [voice 29924]
+        However, we suffered the fatal loss of a pilot.
+
+#0127  Staff (female) ダミーさん  [voice 29957]
+        However, we suffered the fatal loss of a pilot.
+
+#0130  --- one of the next 2 lines plays  [cmd 5]
+
+#0131  Misato ミサト  [voice 29925]
+        This concludes the report.
+
+#0132  Staff (female) ダミーさん  [voice 29958]
+        This concludes the report.
+
+#0134  --- IF [cmd 70] go to #0135, else go to #0149
+
+======================================================================
+N002  Ramiel Appears general
+======================================================================
+
+#0000  --- IF [cmd 73] go to #0001, else go to #0137
+
+#0004  --- one of the next 2 lines plays  [cmd 5]
+
+#0005  Misato ミサト  [voice 29959]
+        Now beginning the battle report.
+
+#0006  Staff (female) ダミーさん  [voice 29992]
+        Now beginning the battle report.
+
+#0010  --- one of the next 2 lines plays  [cmd 5]
+
+#0011  Misato ミサト
+        Angel $d
+
+#0012  Staff (female) ダミーさん
+        Angel $d
+
+#0018  --- one of the next 2 lines plays  [cmd 5]
+
+#0019  Misato ミサト  [voice 29975]
+        Ramiel
+
+#0020  Staff (female) ダミーさん  [voice 30008]
+        Ramiel
+
+#0024  --- one of the next 2 lines plays  [cmd 5]
+
+#0025  Misato ミサト  [voice 29976]
+        While the UN fleet was transporting parts for a new Eva
+        over the Pacific, an Angel suddenly appeared and attacked.
+
+#0026  Staff (female) ダミーさん  [voice 30009]
+        While the UN fleet was transporting parts for a new Eva
+        over the Pacific, an Angel suddenly appeared and attacked.
+
+#0036  --- one of the next 2 lines plays  [cmd 5]
+
+#0037  Misato ミサト  [voice 29977]
+        UN fleet combat records show that
+        the target automatically eliminates
+        ▽
+        enemies within a set range with a particle
+        cannon and has an A.T. Field strong enough to be seen.
+
+#0038  Staff (female) ダミーさん  [voice 30010]
+        UN fleet combat records show that
+        the target automatically eliminates
+        ▽
+        enemies within a set range with a particle
+        cannon and has an A.T. Field strong enough to be seen.
+
+#0042  --- one of the next 2 lines plays  [cmd 5]
+
+#0043  Misato ミサト  [voice 29978]
+        Based on this, an operation was held to snipe it
+        from long range using the Positron Sniper Rifle.
+
+#0044  Staff (female) ダミーさん  [voice 30011]
+        Based on this, an operation was held to snipe it
+        from long range using the Positron Sniper Rifle.
+
+#0046  --- one of the next 2 lines plays  [cmd 5]
+
+#0047  Misato ミサト  [voice 29979]
+        The units participating in this operation were...
+
+#0048  Staff (female) ダミーさん  [voice 30012]
+        The units participating in this operation were...
+
+#0049  --- IF [cmd 53: 2] go to #0050, else go to #0056
+
+#0053  --- one of the next 2 lines plays  [cmd 5]
+
+#0054  Misato ミサト  [voice 29980]
+        Unit-01
+
+#0055  Staff (female) ダミーさん  [voice 30013]
+        Unit-01
+
+#0056  --- IF [cmd 53: 36] go to #0057, else go to #0063
+
+#0060  --- one of the next 2 lines plays  [cmd 5]
+
+#0061  Misato ミサト  [voice 29980]
+        Unit-01
+
+#0062  Staff (female) ダミーさん  [voice 30013]
+        Unit-01
+
+#0063  --- IF [cmd 53: 3] go to #0064, else go to #0070
+
+#0067  --- one of the next 2 lines plays  [cmd 5]
+
+#0068  Misato ミサト  [voice 29981]
+        Unit-02
+
+#0069  Staff (female) ダミーさん  [voice 30014]
+        Unit-02
+
+#0070  --- IF [cmd 53: 1] go to #0071, else go to #0077
+
+#0074  --- one of the next 2 lines plays  [cmd 5]
+
+#0075  Misato ミサト  [voice 29982]
+        Unit-00
+
+#0076  Staff (female) ダミーさん  [voice 30015]
+        Unit-00
+
+#0077  --- IF [cmd 53: 4] go to #0078, else go to #0084
+
+#0081  --- one of the next 2 lines plays  [cmd 5]
+
+#0082  Misato ミサト  [voice 29983]
+        Unit-03
+
+#0083  Staff (female) ダミーさん  [voice 30016]
+        Unit-03
+
+#0084  --- IF [cmd 53: 5] go to #0085, else go to #0091
+
+#0088  --- one of the next 2 lines plays  [cmd 5]
+
+#0089  Misato ミサト  [voice 29984]
+        Unit-04
+
+#0090  Staff (female) ダミーさん  [voice 30017]
+        Unit-04
+
+#0094  --- one of the next 2 lines plays  [cmd 5]
+
+#0095  Misato ミサト  [voice 29985]
+        As a result, the target was intercepted in Tokyo-3.
+
+#0096  Staff (female) ダミーさん  [voice 30018]
+        As a result, the target was intercepted in Tokyo-3.
+
+#0097  --- IF [cmd 68] go to #0098, else go to #0111
+
+#0101  --- one of the next 2 lines plays  [cmd 5]
+
+#0102  Misato ミサト  [voice 29986]
+        Due to the pilot's performance...
+
+#0103  Staff (female) ダミーさん  [voice 30019]
+        Due to the pilot's performance...
+
+#0108  --- one of the next 2 lines plays  [cmd 5]
+
+#0109  Misato ミサト  [voice 29987]
+        The Angel was successfully annihilated.
+
+#0110  Staff (female) ダミーさん  [voice 30020]
+        The Angel was successfully annihilated.
+
+#0111  --- IF [cmd 69] go to #0112, else go to #0131
+
+#0115  --- one of the next 2 lines plays  [cmd 5]
+
+#0116  Misato ミサト  [voice 29988]
+        The pilots were forced into a difficult
+        battle by the Angel's aggressive attack...
+
+#0117  Staff (female) ダミーさん  [voice 30021]
+        The pilots were forced into a difficult
+        battle by the Angel's aggressive attack...
+
+#0122  --- one of the next 2 lines plays  [cmd 5]
+
+#0123  Misato ミサト  [voice 29989]
+        They barely succeeded in annihilating the Angel.
+
+#0124  Staff (female) ダミーさん  [voice 30022]
+        They barely succeeded in annihilating the Angel.
+
+#0128  --- one of the next 2 lines plays  [cmd 5]
+
+#0129  Misato ミサト  [voice 29990]
+        However, we suffered the fatal loss of a pilot.
+
+#0130  Staff (female) ダミーさん  [voice 30023]
+        However, we suffered the fatal loss of a pilot.
+
+#0133  --- one of the next 2 lines plays  [cmd 5]
+
+#0134  Misato ミサト  [voice 29991]
+        This concludes the report.
+
+#0135  Staff (female) ダミーさん  [voice 30024]
+        This concludes the report.
+
+#0137  --- IF [cmd 70] go to #0138, else go to #0152
+
+======================================================================
+N003  Israfel Appears 2nd general
+======================================================================
+
+#0000  --- IF [cmd 68] go to #0001, else go to #0142
+
+#0004  --- one of the next 2 lines plays  [cmd 5]
+
+#0005  Misato ミサト  [voice 30025]
+        We will now present the combat result report.
+
+#0006  Staff (female) ダミーさん  [voice 30059]
+        We will now present the combat result report.
+
+#0010  --- one of the next 2 lines plays  [cmd 5]
+
+#0011  Misato ミサト
+        Angel $d
+
+#0012  Staff (female) ダミーさん
+        Angel $d
+
+#0016  --- one of the next 2 lines plays  [cmd 5]
+
+#0017  Misato ミサト  [voice 30041]
+        Israfel
+
+#0018  Staff (female) ダミーさん  [voice 30075]
+        Israfel
+
+#0024  --- one of the next 2 lines plays  [cmd 5]
+
+#0025  Misato ミサト  [voice 30042]
+        At the same time, we planned and executed an
+        operation to stop it at the landing point.
+
+#0026  Staff (female) ダミーさん  [voice 30076]
+        At the same time, we planned and executed an
+        operation to stop it at the landing point.
+
+#0031  --- one of the next 2 lines plays  [cmd 5]
+
+#0032  Misato ミサト  [voice 30043]
+        At the scheduled time, combat with the target began.
+
+#0033  Staff (female) ダミーさん  [voice 30077]
+        At the scheduled time, combat with the target began.
+
+#0038  --- one of the next 2 lines plays  [cmd 5]
+
+#0039  Misato ミサト  [voice 30044]
+        However, the target's split attack
+        broke the coordination of the two Evas.
+
+#0040  Staff (female) ダミーさん  [voice 30078]
+        However, the target's split attack
+        broke the coordination of the two Evas.
+
+#0045  --- one of the next 2 lines plays  [cmd 5]
+
+#0046  Misato ミサト  [voice 30045]
+        Eva Unit-01, defeated...
+
+#0047  Staff (female) ダミーさん  [voice 30079]
+        Eva Unit-01, defeated...
+
+#0052  --- one of the next 2 lines plays  [cmd 5]
+
+#0053  Misato ミサト  [voice 30046]
+        Eva Unit-02, likewise defeated...
+
+#0054  Staff (female) ダミーさん  [voice 30080]
+        Eva Unit-02, likewise defeated...
+
+#0059  --- one of the next 2 lines plays  [cmd 5]
+
+#0060  Misato ミサト  [voice 30047]
+        At this time, the target lost 20％ of its body due to
+        the UN Ｎ２ mines, temporarily halting its invasion.
+
+#0061  Staff (female) ダミーさん  [voice 30081]
+        At this time, the target lost 20％ of its body due to
+        the UN Ｎ２ mines, temporarily halting its invasion.
+
+#0065  --- one of the next 2 lines plays  [cmd 5]
+
+#0066  Misato ミサト  [voice 30048]
+        During that time, we planned a simultaneous
+        load attack operation using two Evas.
+        ▽
+        The units used in the operation were...
+
+#0067  Staff (female) ダミーさん  [voice 30082]
+        During that time, we planned a simultaneous
+        load attack operation using two Evas.
+        ▽
+        The units used in the operation were...
+
+#0069  --- IF [cmd 53: 2] go to #0070, else go to #0076
+
+#0073  --- one of the next 2 lines plays  [cmd 5]
+
+#0074  Misato ミサト  [voice 30049]
+        Unit-01
+
+#0075  Staff (female) ダミーさん  [voice 30083]
+        Unit-01
+
+#0076  --- IF [cmd 53: 3] go to #0077, else go to #0083
+
+#0080  --- one of the next 2 lines plays  [cmd 5]
+
+#0081  Misato ミサト  [voice 30050]
+        Unit-02
+
+#0082  Staff (female) ダミーさん  [voice 30084]
+        Unit-02
+
+#0083  --- IF [cmd 53: 1] go to #0084, else go to #0090
+
+#0087  --- one of the next 2 lines plays  [cmd 5]
+
+#0088  Misato ミサト  [voice 30051]
+        Unit-00
+
+#0089  Staff (female) ダミーさん  [voice 30085]
+        Unit-00
+
+#0090  --- IF [cmd 53: 4] go to #0091, else go to #0097
+
+#0094  --- one of the next 2 lines plays  [cmd 5]
+
+#0095  Misato ミサト  [voice 30052]
+        Unit-03
+
+#0096  Staff (female) ダミーさん  [voice 30086]
+        Unit-03
+
+#0097  --- IF [cmd 53: 5] go to #0098, else go to #0104
+
+#0101  --- one of the next 2 lines plays  [cmd 5]
+
+#0102  Misato ミサト  [voice 30053]
+        Unit-04
+
+#0103  Staff (female) ダミーさん  [voice 30087]
+        Unit-04
+
+#0109  --- one of the next 2 lines plays  [cmd 5]
+
+#0110  Misato ミサト  [voice 30054]
+        The target re-invaded Tokyo-3, and
+
+#0111  Staff (female) ダミーさん  [voice 30088]
+        The target re-invaded Tokyo-3, and
+
+#0117  --- one of the next 2 lines plays  [cmd 5]
+
+#0118  Misato ミサト  [voice 30055]
+        fused back into one after the operation began.
+
+#0119  Staff (female) ダミーさん  [voice 30089]
+        fused back into one after the operation began.
+
+#0125  --- one of the next 2 lines plays  [cmd 5]
+
+#0126  Misato ミサト  [voice 30056]
+        By the pilots' simultaneous load attack...
+
+#0127  Staff (female) ダミーさん  [voice 30090]
+        By the pilots' simultaneous load attack...
+
+#0133  --- one of the next 2 lines plays  [cmd 5]
+
+#0134  Misato ミサト  [voice 30057]
+        we successfully annihilated the Angel.
+
+#0135  Staff (female) ダミーさん  [voice 30091]
+        we successfully annihilated the Angel.
+
+#0138  --- one of the next 2 lines plays  [cmd 5]
+
+#0139  Misato ミサト  [voice 30058]
+        That is all for the report.
+
+#0140  Staff (female) ダミーさん  [voice 30092]
+        That is all for the report.
+
+#0142  --- IF [cmd 70] go to #0143, else go to #0157
+
+======================================================================
+N004  Matarael Appears general
+======================================================================
+
+#0000  --- IF [cmd 73] go to #0001, else go to #0122
+
+#0004  --- one of the next 2 lines plays  [cmd 5]
+
+#0005  Misato ミサト  [voice 30093]
+        We will now present the combat result report.
+
+#0006  Staff (female) ダミーさん  [voice 30124]
+        We will now present the combat result report.
+
+#0010  --- one of the next 2 lines plays  [cmd 5]
+
+#0011  Misato ミサト
+        Angel $d
+
+#0012  Staff (female) ダミーさん
+        Angel $d
+
+#0018  --- one of the next 2 lines plays  [cmd 5]
+
+#0019  Misato ミサト  [voice 30109]
+        Matarael
+
+#0020  Staff (female) ダミーさん  [voice 30140]
+        Matarael
+
+#0024  --- one of the next 2 lines plays  [cmd 5]
+
+#0025  Misato ミサト  [voice 30110]
+        Invaded Tokyo-3.
+
+#0026  Staff (female) ダミーさん  [voice 30141]
+        Invaded Tokyo-3.
+
+#0032  --- one of the next 2 lines plays  [cmd 5]
+
+#0033  Misato ミサト  [voice 30111]
+        The target invaded the city using powerful acid as its weapon.
+
+#0034  Staff (female) ダミーさん  [voice 30142]
+        The target invaded the city using powerful acid as its weapon.
+
+#0036  --- one of the next 2 lines plays  [cmd 5]
+
+#0037  Misato ミサト  [voice 30112]
+        To defeat it, the Evangelions deployed.
+        Those who participated in the battle were...
+
+#0038  Staff (female) ダミーさん  [voice 30143]
+        To defeat it, the Evangelions deployed.
+        Those who participated in the battle were...
+
+#0040  --- IF [cmd 53: 2] go to #0041, else go to #0047
+
+#0044  --- one of the next 2 lines plays  [cmd 5]
+
+#0045  Misato ミサト  [voice 30113]
+        Unit-01
+
+#0046  Staff (female) ダミーさん  [voice 30144]
+        Unit-01
+
+#0047  --- IF [cmd 53: 36] go to #0048, else go to #0054
+
+#0051  --- one of the next 2 lines plays  [cmd 5]
+
+#0052  Misato ミサト  [voice 30113]
+        Unit-01
+
+#0053  Staff (female) ダミーさん  [voice 30144]
+        Unit-01
+
+#0054  --- IF [cmd 53: 3] go to #0055, else go to #0061
+
+#0058  --- one of the next 2 lines plays  [cmd 5]
+
+#0059  Misato ミサト  [voice 30114]
+        Unit-02
+
+#0060  Staff (female) ダミーさん  [voice 30145]
+        Unit-02
+
+#0061  --- IF [cmd 53: 1] go to #0062, else go to #0068
+
+#0065  --- one of the next 2 lines plays  [cmd 5]
+
+#0066  Misato ミサト  [voice 30115]
+        Unit-00
+
+#0067  Staff (female) ダミーさん  [voice 30146]
+        Unit-00
+
+#0068  --- IF [cmd 53: 4] go to #0069, else go to #0075
+
+#0072  --- one of the next 2 lines plays  [cmd 5]
+
+#0073  Misato ミサト  [voice 30116]
+        Unit-03
+
+#0074  Staff (female) ダミーさん  [voice 30147]
+        Unit-03
+
+#0075  --- IF [cmd 53: 5] go to #0076, else go to #0082
+
+#0079  --- one of the next 2 lines plays  [cmd 5]
+
+#0080  Misato ミサト  [voice 30117]
+        Unit-04
+
+#0081  Staff (female) ダミーさん  [voice 30148]
+        Unit-04
+
+#0082  --- IF [cmd 68] go to #0083, else go to #0096
+
+#0086  --- one of the next 2 lines plays  [cmd 5]
+
+#0087  Misato ミサト  [voice 30118]
+        Thanks to the efforts of the pilots...
+
+#0088  Staff (female) ダミーさん  [voice 30149]
+        Thanks to the efforts of the pilots...
+
+#0093  --- one of the next 2 lines plays  [cmd 5]
+
+#0094  Misato ミサト  [voice 30119]
+        we successfully annihilated the Angel.
+
+#0095  Staff (female) ダミーさん  [voice 30150]
+        we successfully annihilated the Angel.
+
+#0096  --- IF [cmd 69] go to #0097, else go to #0116
+
+#0100  --- one of the next 2 lines plays  [cmd 5]
+
+#0101  Misato ミサト  [voice 30120]
+        Although the pilots were forced into a hard
+        fight due to the Angel's aggressive attack,
+
+#0102  Staff (female) ダミーさん  [voice 30151]
+        Although the pilots were forced into a hard
+        fight due to the Angel's aggressive attack,
+
+#0107  --- one of the next 2 lines plays  [cmd 5]
+
+#0108  Misato ミサト  [voice 30121]
+        we barely succeeded in annihilating the Angel.
+
+#0109  Staff (female) ダミーさん  [voice 30152]
+        we barely succeeded in annihilating the Angel.
+
+#0113  --- one of the next 2 lines plays  [cmd 5]
+
+#0114  Misato ミサト  [voice 30122]
+        However, we suffered a fatal loss, losing a pilot.
+
+#0115  Staff (female) ダミーさん  [voice 30153]
+        However, we suffered a fatal loss, losing a pilot.
+
+#0118  --- one of the next 2 lines plays  [cmd 5]
+
+#0119  Misato ミサト  [voice 30123]
+        That is all for the report.
+
+#0120  Staff (female) ダミーさん  [voice 30154]
+        That is all for the report.
+
+#0122  --- IF [cmd 70] go to #0123, else go to #0137
+
+======================================================================
+N005  Zeruel Appears general
+======================================================================
+
+#0000  --- IF [cmd 73] go to #0001, else go to #0127
+
+#0004  --- one of the next 2 lines plays  [cmd 5]
+
+#0005  Misato ミサト  [voice 30155]
+        We will now present the combat result report.
+
+#0006  Staff (female) ダミーさん  [voice 30186]
+        We will now present the combat result report.
+
+#0010  --- one of the next 2 lines plays  [cmd 5]
+
+#0011  Misato ミサト
+        Angel $d
+
+#0012  Staff (female) ダミーさん
+        Angel $d
+
+#0016  --- one of the next 2 lines plays  [cmd 5]
+
+#0017  Misato ミサト  [voice 30171]
+        Zeruel
+
+#0018  Staff (female) ダミーさん  [voice 30202]
+        Zeruel
+
+#0022  --- one of the next 2 lines plays  [cmd 5]
+
+#0023  Misato ミサト  [voice 30172]
+        Invaded Tokyo-3.
+
+#0024  Staff (female) ダミーさん  [voice 30203]
+        Invaded Tokyo-3.
+
+#0032  --- one of the next 2 lines plays  [cmd 5]
+
+#0033  Misato ミサト  [voice 30173]
+        We engaged it using the defense
+        line's interception systems, but
+
+#0034  Staff (female) ダミーさん  [voice 30204]
+        We engaged it using the defense
+        line's interception systems, but
+
+#0039  --- one of the next 2 lines plays  [cmd 5]
+
+#0040  Misato ミサト  [voice 30174]
+        the target wiped them out with
+        its terrifying destructive power,
+
+#0041  Staff (female) ダミーさん  [voice 30205]
+        the target wiped them out with
+        its terrifying destructive power,
+
+#0045  --- one of the next 2 lines plays  [cmd 5]
+
+#0046  Misato ミサト  [voice 30175]
+        We immediately deployed the Evas and engaged the
+        target in the city. The Evas deployed were...
+
+#0047  Staff (female) ダミーさん  [voice 30206]
+        We immediately deployed the Evas and engaged the
+        target in the city. The Evas deployed were...
+
+#0048  --- IF [cmd 53: 2] go to #0049, else go to #0056
+
+#0053  --- one of the next 2 lines plays  [cmd 5]
+
+#0054  Misato ミサト  [voice 30176]
+        Unit-01
+
+#0055  Staff (female) ダミーさん  [voice 30207]
+        Unit-01
+
+#0056  --- IF [cmd 53: 36] go to #0057, else go to #0063
+
+#0060  --- one of the next 2 lines plays  [cmd 5]
+
+#0061  Misato ミサト  [voice 30176]
+        Unit-01
+
+#0062  Staff (female) ダミーさん  [voice 30207]
+        Unit-01
+
+#0063  --- IF [cmd 53: 3] go to #0064, else go to #0070
+
+#0067  --- one of the next 2 lines plays  [cmd 5]
+
+#0068  Misato ミサト  [voice 30177]
+        Unit-02
+
+#0069  Staff (female) ダミーさん  [voice 30208]
+        Unit-02
+
+#0070  --- IF [cmd 53: 1] go to #0071, else go to #0077
+
+#0074  --- one of the next 2 lines plays  [cmd 5]
+
+#0075  Misato ミサト  [voice 30178]
+        Unit-00
+
+#0076  Staff (female) ダミーさん  [voice 30209]
+        Unit-00
+
+#0077  --- IF [cmd 53: 4] go to #0078, else go to #0084
+
+#0081  --- one of the next 2 lines plays  [cmd 5]
+
+#0082  Misato ミサト  [voice 30179]
+        Unit-03
+
+#0083  Staff (female) ダミーさん  [voice 30210]
+        Unit-03
+
+#0084  --- IF [cmd 53: 5] go to #0085, else go to #0091
+
+#0088  --- one of the next 2 lines plays  [cmd 5]
+
+#0089  Misato ミサト  [voice 30180]
+        Unit-04
+
+#0090  Staff (female) ダミーさん  [voice 30211]
+        Unit-04
+
+#0091  --- IF [cmd 68] go to #0092, else go to #8979
+
+#0097  --- one of the next 2 lines plays  [cmd 5]
+
+#0098  Misato ミサト  [voice 30181]
+        We put up a desperate fight against the
+        Angel's terrifying attack power, and
+
+#0099  Staff (female) ダミーさん  [voice 30212]
+        We put up a desperate fight against the
+        Angel's terrifying attack power, and
+
+#0103  --- IF [cmd 68] go to #0104, else go to #0109
+
+#0106  --- one of the next 2 lines plays  [cmd 5]
+
+#0107  Misato ミサト  [voice 30182]
+        successfully annihilated the Angel.
+
+#0108  Staff (female) ダミーさん  [voice 30213]
+        successfully annihilated the Angel.
+
+#0109  --- IF [cmd 69] go to #0110, else go to #0121
+
+#0112  --- one of the next 2 lines plays  [cmd 5]
+
+#0113  Misato ミサト  [voice 30183]
+        We barely succeeded in annihilating the Angel.
+
+#0114  Staff (female) ダミーさん  [voice 30214]
+        We barely succeeded in annihilating the Angel.
+
+#0118  --- one of the next 2 lines plays  [cmd 5]
+
+#0119  Misato ミサト  [voice 30184]
+        However, we suffered a fatal loss, losing a pilot.
+
+#0120  Staff (female) ダミーさん  [voice 30215]
+        However, we suffered a fatal loss, losing a pilot.
+
+#0123  --- one of the next 2 lines plays  [cmd 5]
+
+#0124  Misato ミサト  [voice 30185]
+        That is all for the report.
+
+#0125  Staff (female) ダミーさん  [voice 30216]
+        That is all for the report.
+
+#0127  --- IF [cmd 70] go to #0128, else go to #0143
+
+======================================================================
+N006  Armisael Appears general
+======================================================================
+
+#0000  --- IF [cmd 73] go to #0001, else go to #0167
+
+#0004  --- one of the next 2 lines plays  [cmd 5]
+
+#0005  Misato ミサト  [voice 30217]
+        We will now present the combat result report.
+
+#0006  Staff (female) ダミーさん  [voice 30254]
+        We will now present the combat result report.
+
+#0010  --- one of the next 2 lines plays  [cmd 5]
+
+#0011  Misato ミサト
+        Angel $d
+
+#0012  Staff (female) ダミーさん
+        Angel $d
+
+#0016  --- one of the next 2 lines plays  [cmd 5]
+
+#0017  Misato ミサト  [voice 30233]
+        Armisael
+
+#0018  Staff (female) ダミーさん  [voice 30270]
+        Armisael
+
+#0024  --- one of the next 2 lines plays  [cmd 5]
+
+#0025  Misato ミサト  [voice 30234]
+        Invaded Tokyo-3.
+
+#0026  Staff (female) ダミーさん  [voice 30271]
+        Invaded Tokyo-3.
+
+#0030  --- one of the next 2 lines plays  [cmd 5]
+
+#0031  Misato ミサト  [voice 30235]
+        Although the target showed an A.T.
+        ▽
+        Field response, pattern changes from blue
+        to orange were periodically observed, and
+
+#0032  Staff (female) ダミーさん  [voice 30272]
+        Although the target showed an A.T.
+        ▽
+        Field response, pattern changes from blue
+        to orange were periodically observed, and
+
+#0036  --- one of the next 2 lines plays  [cmd 5]
+
+#0037  Misato ミサト  [voice 30236]
+        the MAGI returned an unresolvable response...
+
+#0038  Staff (female) ダミーさん  [voice 30273]
+        the MAGI returned an unresolvable response...
+
+#0042  --- one of the next 2 lines plays  [cmd 5]
+
+#0043  Misato ミサト  [voice 30237]
+        Due to little data on the target and many unknown
+        points, plus no movement, a stalemate continued.
+
+#0044  Staff (female) ダミーさん  [voice 30274]
+        Due to little data on the target and many unknown
+        points, plus no movement, a stalemate continued.
+
+#0048  --- one of the next 2 lines plays  [cmd 5]
+
+#0049  Misato ミサト  [voice 30238]
+        However, the target changed its form.
+        Thereafter, it slowly began to move.
+
+#0050  Staff (female) ダミーさん  [voice 30275]
+        However, the target changed its form.
+        Thereafter, it slowly began to move.
+
+#0054  --- one of the next 2 lines plays  [cmd 5]
+
+#0055  Misato ミサト  [voice 30239]
+        Simultaneously, the Evangelions
+        deployed. Those who participated were...
+
+#0056  Staff (female) ダミーさん  [voice 30276]
+        Simultaneously, the Evangelions
+        deployed. Those who participated were...
+
+#0058  --- IF [cmd 53: 2] go to #0059, else go to #0065
+
+#0062  --- one of the next 2 lines plays  [cmd 5]
+
+#0063  Misato ミサト  [voice 30240]
+        Unit-01
+
+#0064  Staff (female) ダミーさん  [voice 30277]
+        Unit-01
+
+#0065  --- IF [cmd 53: 36] go to #0066, else go to #0072
+
+#0069  --- one of the next 2 lines plays  [cmd 5]
+
+#0070  Misato ミサト  [voice 30240]
+        Unit-01
+
+#0071  Staff (female) ダミーさん  [voice 30277]
+        Unit-01
+
+#0072  --- IF [cmd 53: 3] go to #0073, else go to #0079
+
+#0076  --- one of the next 2 lines plays  [cmd 5]
+
+#0077  Misato ミサト  [voice 30241]
+        Unit-02
+
+#0078  Staff (female) ダミーさん  [voice 30278]
+        Unit-02
+
+#0079  --- IF [cmd 53: 1] go to #0080, else go to #0086
+
+#0083  --- one of the next 2 lines plays  [cmd 5]
+
+#0084  Misato ミサト  [voice 30242]
+        Unit-00
+
+#0085  Staff (female) ダミーさん  [voice 30279]
+        Unit-00
+
+#0086  --- IF [cmd 53: 4] go to #0087, else go to #0093
+
+#0090  --- one of the next 2 lines plays  [cmd 5]
+
+#0091  Misato ミサト  [voice 30243]
+        Unit-03
+
+#0092  Staff (female) ダミーさん  [voice 30280]
+        Unit-03
+
+#0093  --- IF [cmd 53: 5] go to #0094, else go to #0100
+
+#0097  --- one of the next 2 lines plays  [cmd 5]
+
+#0098  Misato ミサト  [voice 30244]
+        Unit-04
+
+#0099  Staff (female) ダミーさん  [voice 30281]
+        Unit-04
+
+#0102  --- one of the next 2 lines plays  [cmd 5]
+
+#0103  Misato ミサト  [voice 30245]
+        We deployed with the enemy's attack method still
+        unknown, engaging while avoiding close combat.
+
+#0104  Staff (female) ダミーさん  [voice 30282]
+        We deployed with the enemy's attack method still
+        unknown, engaging while avoiding close combat.
+
+#0105  --- IF [cmd 68] go to #0106, else go to #0123
+
+#0111  --- one of the next 2 lines plays  [cmd 5]
+
+#0112  Misato ミサト  [voice 30246]
+        This operation became a long battle,
+        forcing a hard fight on the pilot, but
+
+#0113  Staff (female) ダミーさん  [voice 30283]
+        This operation became a long battle,
+        forcing a hard fight on the pilot, but
+
+#0120  --- one of the next 2 lines plays  [cmd 5]
+
+#0121  Misato ミサト  [voice 30247]
+        the operation was successfully completed,
+        and the Angel was annihilated.
+
+#0122  Staff (female) ダミーさん  [voice 30284]
+        the operation was successfully completed,
+        and the Angel was annihilated.
+
+#0123  --- IF [cmd 69] go to #0124, else go to #0161
+
+#0129  --- one of the next 2 lines plays  [cmd 5]
+
+#0130  Misato ミサト  [voice 30248]
+        However, the target suddenly made contact
+        with the Eva, and began eroding the unit.
+
+#0131  Staff (female) ダミーさん  [voice 30285]
+        However, the target suddenly made contact
+        with the Eva, and began eroding the unit.
+
+#0138  --- one of the next 2 lines plays  [cmd 5]
+
+#0139  Misato ミサト  [voice 30249]
+        The target achieved biological fusion with
+        the Eva and pilot, and was deemed inseparable.
+
+#0140  Staff (female) ダミーさん  [voice 30286]
+        The target achieved biological fusion with
+        the Eva and pilot, and was deemed inseparable.
+
+#0144  --- one of the next 2 lines plays  [cmd 5]
+
+#0145  Misato ミサト  [voice 30250]
+        As a result, the unit was abandoned, and the self-destruct
+        device was activated to annihilate the Angel.
+
+#0146  Staff (female) ダミーさん  [voice 30287]
+        As a result, the unit was abandoned, and the self-destruct
+        device was activated to annihilate the Angel.
+
+#0152  --- one of the next 2 lines plays  [cmd 5]
+
+#0153  Misato ミサト  [voice 30251]
+        The target was annihilated along with the unit...
+
+#0154  Staff (female) ダミーさん  [voice 30288]
+        The target was annihilated along with the unit...
+
+#0158  --- one of the next 2 lines plays  [cmd 5]
+
+#0159  Misato ミサト  [voice 30252]
+        Subsequently, the pilot's death was also confirmed...
+
+#0160  Staff (female) ダミーさん  [voice 30289]
+        Subsequently, the pilot's death was also confirmed...
+
+#0163  --- one of the next 2 lines plays  [cmd 5]
+
+#0164  Misato ミサト  [voice 30253]
+        That is all for the report.
+
+#0165  Staff (female) ダミーさん  [voice 30290]
+        That is all for the report.
+
+#0167  --- IF [cmd 70] go to #0168, else go to #0182
+
+======================================================================
+N007  Tabris Appears special
+======================================================================
+
+#0000  --- IF [cmd 74] go to #0001, else go to #0101
+
+#0004  --- one of the next 2 lines plays  [cmd 5]
+
+#0005  Misato ミサト  [voice 30291]
+        We will now present the combat result report.
+
+#0006  Staff (female) ダミーさん  [voice 30319]
+        We will now present the combat result report.
+
+#0010  --- one of the next 2 lines plays  [cmd 5]
+
+#0011  Misato ミサト
+        Angel $d
+
+#0012  Staff (female) ダミーさん
+        Angel $d
+
+#0016  --- one of the next 2 lines plays  [cmd 5]
+
+#0017  Misato ミサト  [voice 30307]
+        Tabris
+
+#0018  Staff (female) ダミーさん  [voice 30335]
+        Tabris
+
+#0022  --- one of the next 2 lines plays  [cmd 5]
+
+#0023  Misato ミサト  [voice 30308]
+        The true identity of the Angel that
+        suddenly appeared in Central Dogma
+
+#0024  Staff (female) ダミーさん  [voice 30336]
+        The true identity of the Angel that
+        suddenly appeared in Central Dogma
+
+#0030  --- one of the next 2 lines plays  [cmd 5]
+
+#0031  Misato ミサト  [voice 30309]
+        was revealed to be the Fifth Child, Kaworu Nagisa.
+
+#0032  Staff (female) ダミーさん  [voice 30337]
+        was revealed to be the Fifth Child, Kaworu Nagisa.
+
+#0038  --- one of the next 2 lines plays  [cmd 5]
+
+#0039  Misato ミサト  [voice 30310]
+        The target controlled Unit-02 and
+        advanced, aiming for Terminal Dogma.
+
+#0040  Staff (female) ダミーさん  [voice 30338]
+        The target controlled Unit-02 and
+        advanced, aiming for Terminal Dogma.
+
+#0046  --- one of the next 2 lines plays  [cmd 5]
+
+#0047  Misato ミサト  [voice 30311]
+        The Unit-01 pilot, Shinji Ikari, pursued the target.
+
+#0048  Staff (female) ダミーさん  [voice 30339]
+        The Unit-01 pilot, Shinji Ikari, pursued the target.
+
+#0052  --- one of the next 2 lines plays  [cmd 5]
+
+#0053  Misato ミサト  [voice 30312]
+        He succeeded in making contact and
+        attempted to persuade the target.
+
+#0054  Staff (female) ダミーさん  [voice 30340]
+        He succeeded in making contact and
+        attempted to persuade the target.
+
+#0055  --- IF [cmd 71] go to #0056, else go to #0078
+
+#0061  --- one of the next 2 lines plays  [cmd 5]
+
+#0062  Misato ミサト  [voice 30313]
+        As a result, Shinji Ikari successfully persuaded the target.
+
+#0063  Staff (female) ダミーさん  [voice 30341]
+        As a result, Shinji Ikari successfully persuaded the target.
+
+#0069  --- one of the next 2 lines plays  [cmd 5]
+
+#0070  Misato ミサト  [voice 30314]
+        Thereafter, Kaworu Nagisa will continue, as before, to
+
+#0071  Staff (female) ダミーさん  [voice 30342]
+        Thereafter, Kaworu Nagisa will continue, as before, to
+
+#0075  --- one of the next 2 lines plays  [cmd 5]
+
+#0076  Misato ミサト  [voice 30315]
+        remain active as the Fifth Child and an Eva pilot.
+
+#0077  Staff (female) ダミーさん  [voice 30343]
+        remain active as the Fifth Child and an Eva pilot.
+
+#0078  --- IF [cmd 72] go to #0079, else go to #0095
+
+#0084  --- one of the next 2 lines plays  [cmd 5]
+
+#0085  Misato ミサト  [voice 30316]
+        However, the attempt to persuade the target failed, and
+
+#0086  Staff (female) ダミーさん  [voice 30344]
+        However, the attempt to persuade the target failed, and
+
+#0092  --- one of the next 2 lines plays  [cmd 5]
+
+#0093  Misato ミサト  [voice 30317]
+        the target was annihilated by Unit-01...
+
+#0094  Staff (female) ダミーさん  [voice 30345]
+        the target was annihilated by Unit-01.
+
+#0097  --- one of the next 2 lines plays  [cmd 5]
+
+#0098  Misato ミサト  [voice 30318]
+        That is all for the report.
+
+#0099  Staff (female) ダミーさん  [voice 30346]
+        That is all for the report.
+
+#0101  --- IF [cmd 70] go to #0102, else go to #0126
+
+======================================================================
+N008  Gaghiel Appears special
+======================================================================
+
+#0000  --- IF [cmd 68] go to #0001, else go to #0094
+
+#0004  --- one of the next 2 lines plays  [cmd 5]
+
+#0005  Misato ミサト  [voice 30347]
+        We will now present the combat result report.
+
+#0006  Staff (female) ダミーさん  [voice 30373]
+        We will now present the combat result report.
+
+#0010  --- one of the next 2 lines plays  [cmd 5]
+
+#0011  Misato ミサト
+        Angel $d
+
+#0012  Staff (female) ダミーさん
+        Angel $d
+
+#0018  --- one of the next 2 lines plays  [cmd 5]
+
+#0019  Misato ミサト  [voice 30363]
+        Gaghiel
+
+#0020  Staff (female) ダミーさん  [voice 30389]
+        Gaghiel
+
+#0026  --- one of the next 2 lines plays  [cmd 5]
+
+#0027  Misato ミサト  [voice 30364]
+        The target attacked the Pacific UN Fleet,
+        which was transporting Eva Unit-02.
+
+#0028  Staff (female) ダミーさん  [voice 30390]
+        The target attacked the Pacific UN Fleet,
+        which was transporting Eva Unit-02.
+
+#0030  --- IF [cmd 22: Shinji] go to #0031, else go to #0033
+
+#0033  --- IF [cmd 22: Shinji] go to #0036, else go to #0034
+
+#0038  --- one of the next 2 lines plays  [cmd 5]
+
+#0039  Misato ミサト  [voice 30365]
+        In response to this, the Second Child, Soryu Asuka Langley,
+
+#0040  Staff (female) ダミーさん  [voice 30391]
+        In response to this, the Second Child, Soryu Asuka Langley,
+
+#0046  --- one of the next 2 lines plays  [cmd 5]
+
+#0047  Misato ミサト  [voice 30366]
+        activated Eva Unit-02 and fought back.
+
+#0048  Staff (female) ダミーさん  [voice 30392]
+        activated Eva Unit-02 and fought back.
+
+#0054  --- one of the next 2 lines plays  [cmd 5]
+
+#0055  Misato ミサト  [voice 30367]
+        However, because of the Type-B equipment, we were
+        forced into the worst kind of underwater battle.
+
+#0056  Staff (female) ダミーさん  [voice 30393]
+        However, because of the Type-B equipment, we were
+        forced into the worst kind of underwater battle.
+
+#0061  --- one of the next 2 lines plays  [cmd 5]
+
+#0062  Misato ミサト  [voice 30368]
+        To break through this critical situation,
+
+#0063  Staff (female) ダミーさん  [voice 30394]
+        To break through this critical situation,
+
+#0069  --- one of the next 2 lines plays  [cmd 5]
+
+#0070  Misato ミサト  [voice 30369]
+        we attempted a point-blank firing operation
+        using two remaining UN battleships.
+
+#0071  Staff (female) ダミーさん  [voice 30395]
+        we attempted a point-blank firing operation
+        using two remaining UN battleships.
+
+#0077  --- one of the next 2 lines plays  [cmd 5]
+
+#0078  Misato ミサト  [voice 30370]
+        The operation required Unit-02 to
+        pry open the target's mouth, have
+        ▽
+        the ships charge inside, conduct direct
+        main turret fire, and then self-destruct.
+
+#0079  Staff (female) ダミーさん  [voice 30396]
+        The operation required Unit-02 to
+        pry open the target's mouth, have
+        ▽
+        the ships charge inside, conduct direct
+        main turret fire, and then self-destruct.
+
+#0085  --- one of the next 2 lines plays  [cmd 5]
+
+#0086  Misato ミサト  [voice 30371]
+        While obtaining cooperation from the UN Forces,
+        we barely succeeded in destroying the Angel.
+
+#0087  Staff (female) ダミーさん  [voice 30397]
+        While obtaining cooperation from the UN Forces,
+        we barely succeeded in intercepting the Angel.
+
+#0090  --- one of the next 2 lines plays  [cmd 5]
+
+#0091  Misato ミサト  [voice 30372]
+        That is all for the report.
+
+#0092  Staff (female) ダミーさん  [voice 30398]
+        That is all for the report.
+
+#0094  --- IF [cmd 70] go to #0095, else go to #0139
+
+#0104  --- IF [cmd 22: Shinji] go to #0105, else go to #0107
+
+#0107  --- IF [cmd 22: Shinji] go to #0110, else go to #0108
+
+======================================================================
+N009  Sandalphon Appears special
+======================================================================
+
+#0000  --- IF [cmd 68] go to #0001, else go to #0087
+
+#0004  --- one of the next 2 lines plays  [cmd 5]
+
+#0005  Misato ミサト  [voice 30399]
+        We will now present the result report
+        of the A-17 Angel capture operation.
+
+#0006  Staff (female) ダミーさん  [voice 30425]
+        We will now present the result report
+        of the A-17 Angel capture operation.
+
+#0010  --- one of the next 2 lines plays  [cmd 5]
+
+#0011  Misato ミサト  [voice 30400]
+        In order to capture the Angel
+        discovered inside Mt. Asama's crater,
+
+#0012  Staff (female) ダミーさん  [voice 30426]
+        In order to capture the Angel
+        discovered inside Mt. Asama's crater,
+
+#0016  --- one of the next 2 lines plays  [cmd 5]
+
+#0017  Misato ミサト  [voice 30401]
+        Eva Unit-02 descended into the crater and
+        attempted to make contact with the target.
+
+#0018  Staff (female) ダミーさん  [voice 30427]
+        Eva Unit-02 descended into the crater and
+        attempted to make contact with the target.
+
+#0024  --- one of the next 2 lines plays  [cmd 5]
+
+#0025  Misato ミサト
+        Angel $d
+
+#0026  Staff (female) ダミーさん
+        Angel $d
+
+#0030  --- one of the next 2 lines plays  [cmd 5]
+
+#0031  Misato ミサト  [voice 30417]
+        Sandalphon
+
+#0032  Staff (female) ダミーさん  [voice 30443]
+        Sandalphon
+
+#0036  --- one of the next 2 lines plays  [cmd 5]
+
+#0037  Misato ミサト  [voice 30418]
+        At a depth of 1780m, we discovered the target.
+
+#0038  Staff (female) ダミーさん  [voice 30444]
+        At a depth of 1780m, we discovered the target.
+
+#0044  --- one of the next 2 lines plays  [cmd 5]
+
+#0045  Misato ミサト  [voice 30419]
+        We attempted to capture it, but the hatching
+        occurred faster than expected, and we failed,
+
+#0046  Staff (female) ダミーさん  [voice 30445]
+        We attempted to capture it, but the hatching
+        occurred faster than expected, and we failed,
+
+#0056  --- one of the next 2 lines plays  [cmd 5]
+
+#0057  Misato ミサト  [voice 30420]
+        so we changed the operation to Angel annihilation.
+
+#0058  Staff (female) ダミーさん  [voice 30446]
+        so we changed the operation to Angel annihilation.
+
+#0064  --- one of the next 2 lines plays  [cmd 5]
+
+#0065  Misato ミサト  [voice 30421]
+        Though we were forced into a hard battle under the
+        disadvantage of high temperature and high pressure,
+
+#0066  Staff (female) ダミーさん  [voice 30447]
+        Though we were forced into a hard battle under the
+        disadvantage of high temperature and high pressure,
+
+#0070  --- one of the next 2 lines plays  [cmd 5]
+
+#0071  Misato ミサト  [voice 30422]
+        we executed an attack utilizing
+        the thermal expansion from coolant,
+
+#0072  Staff (female) ダミーさん  [voice 30448]
+        we executed an attack utilizing
+        the thermal expansion from coolant,
+
+#0078  --- one of the next 2 lines plays  [cmd 5]
+
+#0079  Misato ミサト  [voice 30423]
+        and succeeded in annihilating the Angel.
+
+#0080  Staff (female) ダミーさん  [voice 30449]
+        and succeeded in annihilating the Angel.
+
+#0083  --- one of the next 2 lines plays  [cmd 5]
+
+#0084  Misato ミサト  [voice 30424]
+        That is all for the report.
+
+#0085  Staff (female) ダミーさん  [voice 30450]
+        That is all for the report.
+
+#0087  --- IF [cmd 70] go to #0088, else go to #0122
+
+======================================================================
+N010  Sahaquiel Appears special
+======================================================================
+
+#0000  --- IF [cmd 73] go to #0001, else go to #0109
+
+#0004  --- one of the next 2 lines plays  [cmd 5]
+
+#0005  Misato ミサト  [voice 30451]
+        We will now present the combat result report.
+
+#0006  Staff (female) ダミーさん  [voice 30488]
+        We will now present the combat result report.
+
+#0010  --- one of the next 2 lines plays  [cmd 5]
+
+#0011  Misato ミサト
+        Angel $d
+
+#0012  Staff (female) ダミーさん
+        Angel $d
+
+#0016  --- one of the next 2 lines plays  [cmd 5]
+
+#0017  Misato ミサト  [voice 30467]
+        Sahaquiel
+
+#0018  Staff (female) ダミーさん  [voice 30504]
+        Sahaquiel
+
+#0024  --- one of the next 2 lines plays  [cmd 5]
+
+#0025  Misato ミサト  [voice 30468]
+        Target detected in satellite orbit above the Indian Ocean.
+
+#0026  Staff (female) ダミーさん  [voice 30505]
+        Target detected in satellite orbit above the Indian Ocean.
+
+#0030  --- one of the next 2 lines plays  [cmd 5]
+
+#0031  Misato ミサト  [voice 30469]
+        Despite the use of Ｎ２ aerial depth charges,
+
+#0032  Staff (female) ダミーさん  [voice 30506]
+        Despite the use of Ｎ２ aerial depth charges,
+
+#0038  --- one of the next 2 lines plays  [cmd 5]
+
+#0039  Misato ミサト  [voice 30470]
+        the target corrected its course and began
+        attacking by dropping parts of its own body.
+
+#0040  Staff (female) ダミーさん  [voice 30507]
+        the target corrected its course and began
+        attacking by dropping parts of its own body.
+
+#0046  --- one of the next 2 lines plays  [cmd 5]
+
+#0047  Misato ミサト  [voice 30471]
+        We issued Special Declaration D-17 under NERV's authority,
+        evacuating all citizens within a 50-kilometer radius.
+
+#0048  Staff (female) ダミーさん  [voice 30508]
+        We issued Special Declaration D-17 under NERV's authority,
+        evacuating all citizens within a 50-kilometer radius.
+
+#0054  --- one of the next 2 lines plays  [cmd 5]
+
+#0055  Misato ミサト  [voice 30472]
+        As predicted, the target descended
+        directly toward Tokyo-3.
+
+#0056  Staff (female) ダミーさん  [voice 30509]
+        As predicted, the target descended
+        directly toward Tokyo-3.
+
+#0060  --- one of the next 2 lines plays  [cmd 5]
+
+#0061  Misato ミサト  [voice 30473]
+        Against the target flying in from the stratosphere,
+
+#0062  Staff (female) ダミーさん  [voice 30510]
+        Against the target flying in from the stratosphere,
+
+#0066  --- one of the next 2 lines plays  [cmd 5]
+
+#0067  Misato ミサト  [voice 30474]
+        we attempted a direct interception using the Evas.
+
+#0068  Staff (female) ダミーさん  [voice 30511]
+        we attempted a direct interception using the Evas.
+
+#0069  --- IF [cmd 68] go to #0070, else go to #0086
+
+#0075  --- one of the next 2 lines plays  [cmd 5]
+
+#0076  Misato ミサト  [voice 30475]
+        The Evas successfully caught the Angel,
+
+#0077  Staff (female) ダミーさん  [voice 30512]
+        The Evas successfully caught the Angel,
+
+#0083  --- one of the next 2 lines plays  [cmd 5]
+
+#0084  Misato ミサト  [voice 30476]
+        and succeeded in annihilating the Angel.
+
+#0085  Staff (female) ダミーさん  [voice 30513]
+        and succeeded in annihilating the Angel.
+
+#0086  --- IF [cmd 69] go to #0087, else go to #0103
+
+#0094  --- one of the next 2 lines plays  [cmd 5]
+
+#0095  Misato ミサト  [voice 30477]
+        The Evas successfully caught the Angel and annihilated it, but
+
+#0096  Staff (female) ダミーさん  [voice 30514]
+        The Evas successfully caught the Angel and annihilated it, but
+
+#0100  --- one of the next 2 lines plays  [cmd 5]
+
+#0101  Misato ミサト  [voice 30478]
+        we suffered a fatal loss, losing a pilot.
+
+#0102  Staff (female) ダミーさん  [voice 30515]
+        we suffered a fatal loss, losing a pilot.
+
+#0105  --- one of the next 2 lines plays  [cmd 5]
+
+#0106  Misato ミサト  [voice 30479]
+        That is all for the report.
+
+#0107  Staff (female) ダミーさん  [voice 30516]
+        That is all for the report.
+
+#0109  --- IF [cmd 70] go to #0110, else go to #0171
+
+#0147  --- one of the next 2 lines plays  [cmd 5]
+
+#0148  Aoba 青葉  [voice 30484]
+        The Eva interception point is deviating
+        greatly from the predicted impact zone.
+
+#0149  Staff (male) ダミーくん  [voice 30486]
+        The Eva interception point is deviating
+        greatly from the predicted impact zone.
+
+#0151  --- one of the next 2 lines plays  [cmd 5]
+
+#0152  Misato ミサト  [voice 30480]
+        No way...!? Hurry, have the MAGI
+        correct the interception point!
+
+#0153  Staff (female) ダミーさん  [voice 30517]
+        Please have the MAGI correct the
+        interception point immediately!
+
+#0156  --- one of the next 2 lines plays  [cmd 5]
+
+#0157  Hyuga 日向  [voice 30482]
+        It's no use, we won't make it
+        from the Evas' current positions!
+
+#0158  Staff (male) ダミーくん  [voice 30487]
+        It's no use, we won't make it
+        from the Evas' current positions!
+
+#0160  --- one of the next 4 lines plays  [cmd 5]
+
+#0161  Misato ミサト  [voice 30481]
+        I'm not giving up... I won't give up!!
+
+#0162  Aoba 青葉  [voice 30485]
+        Damn it, is this how it ends!? Is everything going to end!?
+
+#0163  Hyuga 日向  [voice 30483]
+        Is this the end...? If only the pilot is safe...
+
+#0164  Staff (female) ダミーさん  [voice 30518]
+        Is there really nothing left we can do...
+
+#0167  --- [cmd 135: 509]
+
+#0168  --- [cmd 135: 502]
+
+======================================================================
+N011  Leliel Appears special
+======================================================================
+
+#0000  --- IF [cmd 73] go to #0001, else go to #0174
+
+#0004  --- one of the next 2 lines plays  [cmd 5]
+
+#0005  Misato ミサト  [voice 30519]
+        We will now present the combat result report.
+
+#0006  Staff (female) ダミーさん  [voice 30551]
+        We will now present the combat result report.
+
+#0010  --- one of the next 2 lines plays  [cmd 5]
+
+#0011  Misato ミサト
+        Angel $d
+
+#0012  Staff (female) ダミーさん
+        Angel $d
+
+#0018  --- one of the next 2 lines plays  [cmd 5]
+
+#0019  Misato ミサト  [voice 30535]
+        Leliel
+
+#0020  Staff (female) ダミーさん  [voice 30567]
+        Leliel
+
+#0024  --- one of the next 2 lines plays  [cmd 5]
+
+#0025  Misato ミサト  [voice 30536]
+        The target suddenly appeared directly above Tokyo-3.
+
+#0026  Staff (female) ダミーさん  [voice 30568]
+        The target suddenly appeared directly above Tokyo-3.
+
+#0028  --- one of the next 2 lines plays  [cmd 5]
+
+#0029  Misato ミサト  [voice 30112]
+        To defeat it, the Evangelions deployed.
+        Those who participated in the battle were...
+
+#0030  Staff (female) ダミーさん  [voice 30143]
+        To defeat it, the Evangelions deployed.
+        Those who participated in the battle were...
+
+#0032  --- IF [cmd 53: 2] go to #0033, else go to #0039
+
+#0036  --- one of the next 2 lines plays  [cmd 5]
+
+#0037  Misato ミサト  [voice 30113]
+        Unit-01
+
+#0038  Staff (female) ダミーさん  [voice 30144]
+        Unit-01
+
+#0039  --- IF [cmd 53: 36] go to #0040, else go to #0046
+
+#0043  --- one of the next 2 lines plays  [cmd 5]
+
+#0044  Misato ミサト  [voice 30113]
+        Unit-01
+
+#0045  Staff (female) ダミーさん  [voice 30144]
+        Unit-01
+
+#0046  --- IF [cmd 53: 3] go to #0047, else go to #0053
+
+#0050  --- one of the next 2 lines plays  [cmd 5]
+
+#0051  Misato ミサト  [voice 30114]
+        Unit-02
+
+#0052  Staff (female) ダミーさん  [voice 30145]
+        Unit-02
+
+#0053  --- IF [cmd 53: 1] go to #0054, else go to #0060
+
+#0057  --- one of the next 2 lines plays  [cmd 5]
+
+#0058  Misato ミサト  [voice 30115]
+        Unit-00
+
+#0059  Staff (female) ダミーさん  [voice 30146]
+        Unit-00
+
+#0060  --- IF [cmd 53: 4] go to #0061, else go to #0067
+
+#0064  --- one of the next 2 lines plays  [cmd 5]
+
+#0065  Misato ミサト  [voice 30116]
+        Unit-03
+
+#0066  Staff (female) ダミーさん  [voice 30147]
+        Unit-03
+
+#0067  --- IF [cmd 53: 5] go to #0068, else go to #0074
+
+#0071  --- one of the next 2 lines plays  [cmd 5]
+
+#0072  Misato ミサト  [voice 30117]
+        Unit-04
+
+#0073  Staff (female) ダミーさん  [voice 30148]
+        Unit-04
+
+#0077  --- one of the next 2 lines plays  [cmd 5]
+
+#0078  Misato ミサト  [voice 30537]
+        Eva Unit-01 conducted a diversionary attack, but
+
+#0079  Staff (female) ダミーさん  [voice 30569]
+        Eva Unit-01 conducted a diversionary attack, but
+
+#0087  --- one of the next 2 lines plays  [cmd 5]
+
+#0088  Misato ミサト  [voice 30538]
+        it was swallowed by the Dirac Sea, which
+        could be called the target's true body,
+
+#0089  Staff (female) ダミーさん  [voice 30570]
+        it was swallowed by the Dirac Sea, which
+        could be called the target's true body,
+
+#0093  --- one of the next 2 lines plays  [cmd 5]
+
+#0094  Misato ミサト  [voice 30539]
+        and Unit-01 vanished.
+
+#0095  Staff (female) ダミーさん  [voice 30571]
+        and Unit-01 vanished.
+
+#0096  --- IF [cmd 68] go to #0097, else go to #0133
+
+#0102  --- one of the next 2 lines plays  [cmd 5]
+
+#0103  Misato ミサト  [voice 30540]
+        To rescue Eva Unit-01, we executed a forced salvage operation.
+
+#0104  Staff (female) ダミーさん  [voice 30572]
+        To rescue Eva Unit-01, we executed a forced salvage operation.
+
+#0108  --- one of the next 2 lines plays  [cmd 5]
+
+#0109  Misato ミサト  [voice 30541]
+        However, just before the start of the salvage operation,
+
+#0110  Staff (female) ダミーさん  [voice 30573]
+        However, just before the start of the salvage operation,
+
+#0116  --- one of the next 2 lines plays  [cmd 5]
+
+#0117  Misato ミサト  [voice 30542]
+        Eva Unit-01 tore the target apart on its own and escaped.
+
+#0118  Staff (female) ダミーさん  [voice 30574]
+        Eva Unit-01 tore the target apart on its own and escaped.
+
+#0124  --- one of the next 2 lines plays  [cmd 5]
+
+#0125  Misato ミサト  [voice 30543]
+        However, by what method was Unit-01 able to escape?
+
+#0126  Staff (female) ダミーさん  [voice 30575]
+        However, by what method was Unit-01 able to escape?
+
+#0130  --- one of the next 2 lines plays  [cmd 5]
+
+#0131  Misato ミサト  [voice 30544]
+        The details are unknown, and it is
+        currently under further investigation.
+
+#0132  Staff (female) ダミーさん  [voice 30576]
+        The details are unknown, and it is
+        currently under further investigation.
+
+#0133  --- IF [cmd 69] go to #0134, else go to #0168
+
+#0137  --- one of the next 2 lines plays  [cmd 5]
+
+#0138  Misato ミサト  [voice 30545]
+        To rescue Eva Unit-01, we planned a forced salvage operation.
+
+#0139  Staff (female) ダミーさん  [voice 30577]
+        To rescue Eva Unit-01, we planned a forced salvage operation.
+
+#0145  --- one of the next 2 lines plays  [cmd 5]
+
+#0146  Misato ミサト  [voice 30546]
+        Although it was only a theoretical
+        plan, the operation was executed.
+
+#0147  Staff (female) ダミーさん  [voice 30578]
+        Although it was only a theoretical
+        plan, the operation was executed.
+
+#0151  --- one of the next 2 lines plays  [cmd 5]
+
+#0152  Misato ミサト  [voice 30547]
+        As a result of the operation, we
+        successfully salvaged Eva Unit-01.
+
+#0153  Staff (female) ダミーさん  [voice 30579]
+        As a result of the operation, we
+        successfully salvaged Eva Unit-01.
+
+#0159  --- one of the next 2 lines plays  [cmd 5]
+
+#0160  Misato ミサト  [voice 30548]
+        However, due to an incomplete
+        interference with the imaginary space,
+
+#0161  Staff (female) ダミーさん  [voice 30580]
+        However, due to an incomplete
+        interference with the imaginary space,
+
+#0165  --- one of the next 2 lines plays  [cmd 5]
+
+#0166  Misato ミサト  [voice 30549]
+        we suffered fatal damage, losing another pilot.
+
+#0167  Staff (female) ダミーさん  [voice 30581]
+        we suffered fatal damage, losing another pilot.
+
+#0170  --- one of the next 2 lines plays  [cmd 5]
+
+#0171  Misato ミサト  [voice 30550]
+        That is all for the report.
+
+#0172  Staff (female) ダミーさん  [voice 30582]
+        That is all for the report.
+
+#0174  --- IF [cmd 70] go to #0175, else go to #0202
+
+======================================================================
+N012  Arael Appears special
+======================================================================
+
+#0003  --- one of the next 2 lines plays  [cmd 5]
+
+#0004  Misato ミサト  [voice 30583]
+        We will now present the combat result report.
+
+#0005  Staff (female) ダミーさん  [voice 30613]
+        We will now present the combat result report.
+
+#0009  --- one of the next 2 lines plays  [cmd 5]
+
+#0010  Misato ミサト
+        Angel $d
+
+#0011  Staff (female) ダミーさん
+        Angel $d
+
+#0017  --- one of the next 2 lines plays  [cmd 5]
+
+#0018  Misato ミサト  [voice 30599]
+        Arael
+
+#0019  Staff (female) ダミーさん  [voice 30629]
+        Arael
+
+#0023  --- one of the next 2 lines plays  [cmd 5]
+
+#0024  Misato ミサト  [voice 30600]
+        The target suddenly appeared in satellite orbit.
+
+#0025  Staff (female) ダミーさん  [voice 30630]
+        The target suddenly appeared in satellite orbit.
+
+#0029  --- one of the next 2 lines plays  [cmd 5]
+
+#0030  Misato ミサト  [voice 30601]
+        We attempted an anti-air interception
+        using ultra-long-range fire, but
+
+#0031  Staff (female) ダミーさん  [voice 30631]
+        We attempted an anti-air interception
+        using ultra-long-range fire, but
+
+#0037  --- one of the next 2 lines plays  [cmd 5]
+
+#0038  Misato ミサト  [voice 30602]
+        due to insufficient output, it was
+        impossible to break through the A.T. Field.
+
+#0039  Staff (female) ダミーさん  [voice 30632]
+        due to insufficient output, it was
+        impossible to break through the A.T. Field.
+
+#0046  --- one of the next 2 lines plays  [cmd 5]
+
+#0047  Misato ミサト  [voice 30603]
+        After this, the target launched a psychological attack.
+
+#0048  Staff (female) ダミーさん  [voice 30633]
+        After this, the target launched a psychological attack.
+
+#0054  --- one of the next 2 lines plays  [cmd 5]
+
+#0055  Misato ミサト  [voice 30604]
+        The pilot was tortured by the target's psychological attack.
+
+#0056  Staff (female) ダミーさん  [voice 30634]
+        The pilot was tortured by the target's psychological attack.
+
+#0060  --- one of the next 2 lines plays  [cmd 5]
+
+#0061  Misato ミサト  [voice 30605]
+        To break this situation,
+
+#0062  Staff (female) ダミーさん  [voice 30635]
+        To break this situation,
+
+#0068  --- one of the next 2 lines plays  [cmd 5]
+
+#0069  Misato ミサト  [voice 30606]
+        the decision was made to use the "Spear of Longinus".
+
+#0070  Staff (female) ダミーさん  [voice 30636]
+        the decision was made to use the "Spear of Longinus".
+
+#0076  --- one of the next 2 lines plays  [cmd 5]
+
+#0077  Misato ミサト  [voice 30607]
+        As a result, we succeeded in annihilating
+        the Angel with the Spear of Longinus, but
+
+#0078  Staff (female) ダミーさん  [voice 30637]
+        As a result, we succeeded in annihilating
+        the Angel with the Spear of Longinus, but
+
+#0084  --- one of the next 2 lines plays  [cmd 5]
+
+#0085  Misato ミサト  [voice 30608]
+        the Spear exceeded orbital velocity and entered lunar orbit.
+
+#0086  Staff (female) ダミーさん  [voice 30638]
+        the Spear exceeded orbital velocity and entered lunar orbit.
+
+#0090  --- one of the next 2 lines plays  [cmd 5]
+
+#0091  Misato ミサト  [voice 30609]
+        The Spear of Longinus became unrecoverable.
+
+#0092  Staff (female) ダミーさん  [voice 30639]
+        The Spear of Longinus became unrecoverable.
+
+#0093  --- IF [cmd 69] go to #0094, else go to #0106
+
+#0097  --- one of the next 2 lines plays  [cmd 5]
+
+#0098  Misato ミサト  [voice 30610]
+        Also, due to the target's psychological attack,
+
+#0099  Staff (female) ダミーさん  [voice 30640]
+        Also, due to the target's psychological attack,
+
+#0103  --- one of the next 2 lines plays  [cmd 5]
+
+#0104  Misato ミサト  [voice 30611]
+        the pilot died after the operation
+        ended, sustaining fatal damage.
+
+#0105  Staff (female) ダミーさん  [voice 30641]
+        the pilot died after the operation
+        ended, sustaining fatal damage.
+
+#0108  --- one of the next 2 lines plays  [cmd 5]
+
+#0109  Misato ミサト  [voice 30612]
+        That is all for the report.
+
+#0110  Staff (female) ダミーさん  [voice 30642]
+        That is all for the report.
+
+======================================================================
+N013  JA enters special
+======================================================================
+
+#0000  --- IF [cmd 68] go to #0001, else go to #0066
+
+#0004  Misato ミサト  [voice 30643]
+        We will now present the report on
+        the Jet Alone runaway incident.
+
+#0009  Misato ミサト  [voice 30644]
+        The Angel interception robot, Jet Alone, namely ＪＡ,
+        developed by the Japan Heavy Chemical Industries Consortium,
+
+#0010  Misato ミサト  [voice 30645]
+        suddenly fell out of control and went berserk
+        during a startup test at the demonstration venue.
+
+#0020  Misato ミサト  [voice 30646]
+        With control rods inoperable, there was a risk of
+        meltdown, and automatic shutdown probability was 0.00002％.
+
+#0023  --- IF [cmd 53: 2] go to #0024, else go to #0025
+
+#0025  --- IF [cmd 53: 36] go to #0026, else go to #0027
+
+#0029  Misato ミサト  [voice 30647]
+        Due to the above, I took the initiative to enter
+        the interior directly to stop the ＪＡ, and
+
+#0033  Misato ミサト  [voice 30648]
+        executed an operation to delete the entire program.
+
+#0039  Misato ミサト  [voice 30649]
+        However, the program had been altered, and
+
+#0045  Misato ミサト  [voice 30650]
+        the program deletion password was rejected.
+
+#0051  Misato ミサト  [voice 30651]
+        We changed the operation and
+        forcibly moved the control rods, but
+
+#0055  Misato ミサト  [voice 30652]
+        regardless of that, the ＪＡ stopped its activity.
+
+#0061  Misato ミサト  [voice 30653]
+        There is a high possibility that this
+        incident was staged by someone's hands.
+
+#0064  Misato ミサト  [voice 30654]
+        That is all for the report.
+
+#0070  Misato ミサト  [voice 30643]
+        We will now present the report on
+        the Jet Alone runaway incident.
+
+#0074  Misato ミサト  [voice 30644]
+        The Angel interception robot, Jet Alone, namely ＪＡ,
+        developed by the Japan Heavy Chemical Industries Consortium,
+
+#0075  Misato ミサト  [voice 30645]
+        suddenly fell out of control and went berserk
+        during a startup test at the demonstration venue.
+
+#0080  Misato ミサト  [voice 30646]
+        With control rods inoperable, there was a risk of
+        meltdown, and automatic shutdown probability was 0.00002％.
+
+#0083  Misato ミサト  [voice 30655]
+        However, the ＪＡ shut down automatically.
+
+#0088  Misato ミサト  [voice 30653]
+        There is a high possibility that this
+        incident was staged by someone's hands.
+
+#0091  Misato ミサト  [voice 30654]
+        That is all for the report.
+
+======================================================================
+N014  Bardiel Appears special
+======================================================================
+
+#0000  --- IF [cmd 68] go to #0001, else go to #0114
+
+#0004  --- one of the next 2 lines plays  [cmd 5]
+
+#0005  Misato ミサト  [voice 30656]
+        We will now present the combat result report.
+
+#0006  Staff (female) ダミーさん  [voice 30700]
+        We will now present the combat result report.
+
+#0010  --- one of the next 2 lines plays  [cmd 5]
+
+#0011  Misato ミサト
+        Angel $d
+
+#0012  Staff (female) ダミーさん
+        Angel $d
+
+#0016  --- one of the next 2 lines plays  [cmd 5]
+
+#0017  Misato ミサト  [voice 30672]
+        Bardiel
+
+#0018  Staff (female) ダミーさん  [voice 30716]
+        Bardiel
+
+#0024  --- one of the next 2 lines plays  [cmd 5]
+
+#0025  Misato ミサト  [voice 30673]
+        The target hid inside the body of Eva Unit-03, and its
+        presence was confirmed during the activation experiment.
+
+#0026  Staff (female) ダミーさん  [voice 30717]
+        The target hid inside the body of Eva Unit-03, and its
+        presence was confirmed during the activation experiment.
+
+#0034  --- one of the next 2 lines plays  [cmd 5]
+
+#0035  Misato ミサト  [voice 30674]
+        With the Fourth Child, Toji Suzuhara still on board,
+        Unit-03 was identified as an Angel, and combat began.
+
+#0036  Staff (female) ダミーさん  [voice 30718]
+        With the Fourth Child, Toji Suzuhara still on board,
+        Unit-03 was identified as an Angel, and combat began.
+
+#0038  --- one of the next 2 lines plays  [cmd 5]
+
+#0039  Misato ミサト  [voice 30675]
+        Those who participated in the battle were...
+
+#0040  Staff (female) ダミーさん  [voice 30719]
+        Those who participated in the battle were...
+
+#0042  --- IF [cmd 53: 2] go to #0043, else go to #0049
+
+#0046  --- one of the next 2 lines plays  [cmd 5]
+
+#0047  Misato ミサト  [voice 30676]
+        Unit-01
+
+#0048  Staff (female) ダミーさん  [voice 30720]
+        Unit-01
+
+#0049  --- IF [cmd 53: 36] go to #0050, else go to #0056
+
+#0053  --- one of the next 2 lines plays  [cmd 5]
+
+#0054  Misato ミサト  [voice 30676]
+        Unit-01
+
+#0055  Staff (female) ダミーさん  [voice 30720]
+        Unit-01
+
+#0056  --- IF [cmd 53: 3] go to #0057, else go to #0063
+
+#0060  --- one of the next 2 lines plays  [cmd 5]
+
+#0061  Misato ミサト  [voice 30677]
+        Unit-02
+
+#0062  Staff (female) ダミーさん  [voice 30721]
+        Unit-02
+
+#0063  --- IF [cmd 53: 1] go to #0064, else go to #0070
+
+#0067  --- one of the next 2 lines plays  [cmd 5]
+
+#0068  Misato ミサト  [voice 30678]
+        Unit-00
+
+#0069  Staff (female) ダミーさん  [voice 30722]
+        Unit-00
+
+#0070  --- IF [cmd 53: 4] go to #0071, else go to #0077
+
+#0074  --- one of the next 2 lines plays  [cmd 5]
+
+#0075  Misato ミサト  [voice 30679]
+        Unit-03
+
+#0076  Staff (female) ダミーさん  [voice 30723]
+        Unit-03
+
+#0077  --- IF [cmd 53: 5] go to #0078, else go to #0084
+
+#0081  --- one of the next 2 lines plays  [cmd 5]
+
+#0082  Misato ミサト  [voice 30680]
+        Unit-04
+
+#0083  Staff (female) ダミーさん  [voice 30724]
+        Unit-04
+
+#0089  --- one of the next 2 lines plays  [cmd 5]
+
+#0090  Misato ミサト  [voice 30681]
+        The target controlled the Eva, showing off
+        its power with overwhelming strength, but...
+
+#0091  Staff (female) ダミーさん  [voice 30725]
+        The target controlled the Eva, showing off
+        its power with overwhelming strength, but...
+
+#0095  --- one of the next 2 lines plays  [cmd 5]
+
+#0096  Misato ミサト  [voice 30682]
+        We barely succeeded in annihilating the Angel.
+
+#0097  Staff (female) ダミーさん  [voice 30726]
+        We barely succeeded in annihilating the Angel.
+
+#0103  --- one of the next 2 lines plays  [cmd 5]
+
+#0104  Misato ミサト  [voice 30683]
+        However, the pilot of Unit-03, Toji Suzuhara, has died.
+        ▽
+        It was a bitter result, losing a precious
+        pilot who had just been selected.
+
+#0105  Staff (female) ダミーさん  [voice 30727]
+        However, the pilot of Unit-03, Toji Suzuhara, has died.
+        ▽
+        It was a bitter result, losing a precious
+        pilot who had just been selected.
+
+#0106  --- IF [cmd 21: 13] go to #0107, else go to #0108
+
+#0110  --- one of the next 2 lines plays  [cmd 5]
+
+#0111  Misato ミサト  [voice 30684]
+        That is all for the report.
+
+#0112  Staff (female) ダミーさん  [voice 30728]
+        That is all for the report.
+
+#0114  --- IF [cmd 70] go to #0115, else go to #0180
+
+#0139  --- one of the next 2 lines plays  [cmd 5]
+
+#0140  Misato ミサト  [voice 30685]
+        Inactive...!? Any response from the pilot?
+
+#0141  Staff (female) ダミーさん  [voice 30729]
+        There is no response from the pilot!!
+
+#0142  --- one of the next 2 lines plays  [cmd 5]
+
+#0143  Aoba 青葉  [voice 30693]
+        It's no use, Eva inactive!!
+        ▽
+        There is also no response from the pilot.
+
+#0144  Staff (male) ダミーくん  [voice 30696]
+        It's no use, Eva inactive!!
+        ▽
+        There is also no response from the pilot.
+
+#0145  --- one of the next 2 lines plays  [cmd 5]
+
+#0146  Misato ミサト  [voice 30686]
+        Then... the pilot is...
+
+#0147  Staff (female) ダミーさん  [voice 30730]
+        Then... the pilot is...
+
+#0148  --- one of the next 2 lines plays  [cmd 5]
+
+#0149  Hyuga 日向  [voice 30691]
+        The target is aiming for this place! Still advancing!
+
+#0150  Staff (male) ダミーくん  [voice 30698]
+        The target is aiming for this place! Still advancing!
+
+#0151  --- one of the next 3 lines plays  [cmd 5]
+
+#0152  Misato ミサト  [voice 30687]
+        It's dangerous here. All personnel, retreat!!
+
+#0153  Fuyutsuki 冬月  [voice 30689]
+        All personnel, retreat! Retreat!!
+
+#0154  Staff (female) ダミーさん  [voice 30731]
+        All personnel, please retreat. I
+        repeat, all personnel, please retreat!!
+
+#0156  --- [cmd 135: 510]
+
+#0157  --- [cmd 135: 509]
+
+#0158  --- [cmd 135: 508]
+
+#0164  --- one of the next 2 lines plays  [cmd 5]
+
+#0165  Hyuga 日向  [voice 30692]
+        Wah, it's no use!! W-we won't make it in time.
+
+#0166  Staff (male) ダミーくん  [voice 30699]
+        N-no good... We won't make it...!! It's coming right here!
+
+#0168  --- one of the next 4 lines plays  [cmd 5]
+
+#0169  Misato ミサト  [voice 30688]
+        Hurry, everyone run!!
+
+#0170  Fuyutsuki 冬月  [voice 30690]
+        To think it has invaded all the way here...
+
+#0171  Aoba 青葉  [voice 30695]
+        It's here... That sound, there's no doubt... it's him.
+
+#0172  Staff (female) ダミーさん  [voice 30732]
+        Unbelievable, even though we did everything we could...
+
+#0175  --- [cmd 135: 509]
+
+#0177  --- [cmd 135: 502]
+

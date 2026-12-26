@@ -1,0 +1,1120 @@
+### IM0389  捨て台詞   [Conversation]
+[IM0389-0001] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: …そうですよね。↵パイロットじゃない僕は↵必要じゃないんですよね。
+EN: ...Right.↵A me who isn't a pilot↵isn't needed, huh.
+[IM0389-0002] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 成績なんてあんまり↵興味がないみたいだね。↵もういいよ。
+EN: You don't seem very interested↵in grades.↵Forget it.
+[IM0389-0003] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: もういいです。↵大体、何で中学生なんて↵やんなくちゃいけないのかしら。
+EN: Forget it.↵Honestly, why do I even have to↵do middle-school stuff.
+[IM0389-0004] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あー、もぉ！↵何で今さら中学生の勉強なんて↵しなくちゃなんないのよ！！
+EN: Ahh, ugh! Why do I have↵to study middle-school↵stuff now of all times!!
+[IM0389-0005] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 用はそれだけです。↵検討、よろしくお願いします。
+EN: That's all I needed.↵Please consider it, thank you.
+[IM0389-0006] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: …もういいわ。↵あなたには、わかりっこないもの。
+EN: ...Forget it.↵There's no way you'd understand.
+[IM0389-0007] Misato -> Gendo
+JP: 司令はお気楽そうで結構ですね。
+EN: The Commander seems carefree.
+[IM0389-0008] Misato -> Fuyutsuki
+JP: 副司令はお気楽そうで結構ですね。
+EN: The Vice Commander seems carefree.
+[IM0389-0009] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: …なんて、言っても、↵あなたにわかるわけないわよね…。
+EN: ...Though even if I say all that,↵there's no way you'd understand...
+[IM0389-0010] Gendo -> anyone
+JP: …つまらん事を言った。
+EN: …I said something trivial.
+[IM0389-0011] Fuyutsuki -> anyone
+JP: もういい、今のは忘れろ。
+EN: Enough, forget that.
+[IM0389-0012] Ritsuko -> Gendo / Fuyutsuki
+JP: それでも、私に責任があると。↵そうおっしゃりたいようですね。
+EN: So the responsibility is mine↵after all. That's what you↵seem to want to say.
+[IM0389-0013] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 何、ぽかんとしてるのよ。↵私だって、愚痴ぐらい言うわよ。
+EN: Why the blank look?↵Even I gripe now and then.
+[IM0389-0014] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: それは出来ない、と言う事ですか？↵もういいです！
+EN: Are you saying you can't do it?↵Forget it!
+[IM0389-0015] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 人事だと思ってるの？↵もういいわよ。↵こんな事、言うんじゃなかった。
+EN: You think it's not your concern?↵Forget it.↵I shouldn't have said anything.
+[IM0389-0016] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: 何で黙っているんですか！↵僕に、過失があるとでも…？
+EN: Why are you silent!↵Are you saying I'm at fault...?
+[IM0389-0017] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 話、聞いてなかったんだろ？↵どうせ関係ないもんな。
+EN: You weren't listening,↵were you? It's got nothing↵to do with you anyway.
+[IM0389-0018] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: こんなんじゃ、みんなの士気も↵下がる一方ですよ。
+EN: At this rate, everyone's morale↵just keeps dropping.
+[IM0389-0019] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 作業を行う者の身にもなってくれよ。
+EN: Spare a thought for the↵one who has to do the work.
+[IM0389-0020] Kaji -> Gendo / Fuyutsuki
+JP: 情報の漏洩が発生しているようだ。↵情報秘匿をもっと徹底するべき↵ですよ。$n↵このままでは、ダミー情報の漏洩も↵効果が薄れる。
+EN: Info leakage seems to be↵occurring. You should be more↵thorough about info concealment.$n↵At this rate, the dummy info↵leak's effect will fade too.
+[IM0389-0021] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そう、うんざりした顔をするなよ。
+EN: Come on, don't make↵such a fed-up face.
+[IM0389-0022] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 他人事と思いますか？↵でも、いつか廻ってくると↵思いますよ！
+EN: You think it's not your concern?↵But I think it'll come around↵to you someday!
+[IM0389-0023] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そのうち当番廻って来るわよ！
+EN: Your turn will come↵around eventually!
+[IM0389-0024] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: …。$n↵エヴァさえなかったら…、妹は、↵怪我なんかしてへんやったろうな…。
+EN: ...$n↵If only there were no↵Eva... my sister wouldn't↵have gotten hurt...
+[IM0389-0025] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: やっぱええわ。↵お前なんかに言うても↵わからへんやろ。
+EN: Forget it after all.↵Telling someone like you↵wouldn't get through anyway.
+[IM0389-0026] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: …もう、↵子供が駄々こねてるってしか↵思ってないんでしょ？
+EN: ...Come on, you just think it's a↵kid throwing a tantrum, don't you?
+[IM0389-0027] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 冷たいなぁ。↵俺だったら、アドバイスなり何なり↵するってのに。
+EN: So cold.↵If it were me, I'd give advice↵or something.
+[IM0389-0028] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そう言う事も↵許されないんでしたね…。↵わかりました、黙りますよ。
+EN: So I'm not even allowed to say↵that, huh...↵Understood, I'll be quiet.
+[IM0389-0029] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 楽観的な君にはこんな悩み、↵わからないよね。
+EN: An optimist like you wouldn't↵understand a worry like this.
+[IM0389-0030] Pen Pen -> anyone
+JP: グェ！！　グァ！！$m↵ペンペンは、↵吐き捨てるように鳴いた。
+EN: Gweh!! Gwah!!$m↵Pen Pen cried as if↵spitting the words out.
+
+### IM0390  君は真実が知りたいのかい？   [Conversation]
+[IM0390-0001] Kaji -> Gendo / Fuyutsuki
+JP: 私の知っている真実を↵教えましょうか？$n↵ま、ご存知の様ですがね。
+EN: Shall I tell you the truth↵I know?$n↵Well, you seem to know it, though.
+[IM0390-0002] Kaji -> Misato
+JP: 葛城…。↵君が追っている真実を知りたいか？
+EN: Katsuragi…. Do you want to↵know the truth you're chasing?
+[IM0390-0003] Kaji -> Ritsuko
+JP: 君は、真実の全てを知りたいかい？
+EN: Do you want to know↵the whole truth?
+[IM0390-0004] Kaji -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 真実を、君達の背後で何が動いて↵いるのかを知りたいかい？
+EN: The truth. Do you want to know↵what moves behind your backs?
+
+### IM0391  はい   [Conversation]
+[IM0391-0001] Shinji -> Kaji
+JP: はい。↵教えて下さい。
+EN: Yes.↵Please tell me.
+[IM0391-0002] Asuka -> Kaji
+JP: ええ、知りたいの。↵加持さん、知ってるんでしょ？
+EN: Yes, I want to know.↵You know, don't you, Kaji?
+[IM0391-0003] Rei -> Kaji
+JP: ………。$n↵はい。
+EN: ……….$n↵Yes.
+[IM0391-0004] Misato -> Kaji
+JP: 何か、知っているのね…。↵話してもらいましょうか。
+EN: You know something, don't you…↵Shall I have you tell me.
+[IM0391-0005] Gendo -> Kaji
+JP: …話を聞こうか。
+EN: …Shall I hear you out.
+[IM0391-0006] Fuyutsuki -> Kaji
+JP: 話してみたまえ…。↵君の知っている真実とやらを。
+EN: Go ahead and tell me…↵this truth you claim to know.
+[IM0391-0007] Ritsuko -> Kaji
+JP: そう、知っているの。↵いいわ、あなたが何を見たのか↵話してちょうだい。
+EN: So, you know.↵Fine, tell me what it is you saw.
+[IM0391-0008] Maya -> Kaji
+JP: はい。↵私、知っておきたいんです。
+EN: Yes.↵I want to know.
+[IM0391-0009] Hyuga -> Kaji
+JP: 教えて下さい…。
+EN: Please tell me….
+[IM0391-0010] Aoba -> Kaji
+JP: 真実を、教えて下さい。
+EN: Please, tell me the truth.
+[IM0391-0011] Hikari -> Kaji
+JP: 私…、私、↵本当の事が知りたい。
+EN: I… I↵want to know the truth.
+[IM0391-0012] Toji -> Kaji
+JP: ………。$n↵はい。$n↵…ワシに、↵その真実を話してくれませんか？
+EN: ……….$n↵Yes.$n↵…Won't you tell me↵that truth?
+[IM0391-0013] Kensuke -> Kaji
+JP: お、俺、↵知りたいです。
+EN: I-I,↵want to know.
+[IM0391-0014] Kaworu -> Kaji
+JP: 僕の事も、知っているんですね。$n↵あなたに興味が出てきました。↵話してもらいましょうか？
+EN: So you know about me too.$n↵I've become interested in you.↵Shall I have you tell me?
+[IM0391-0015] Pen Pen -> Kaji
+JP: クァゥ、クァックァ。$m↵ペンペンは、うなずいている。
+EN: Kwaa, kwakwaa.$m↵Pen Pen is nodding.
+
+### IM0392  いいえ   [Conversation]
+[IM0392-0001] Shinji -> Kaji
+JP: いいです。↵真実なんていらない…。
+EN: It's fine.↵I don't need the truth….
+[IM0392-0002] Asuka -> Kaji
+JP: 私には、必要ないわ…。
+EN: I don't need it….
+[IM0392-0003] Rei -> Kaji
+JP: ………。$n↵いいえ。↵私には、知る必要がないもの。
+EN: ……….$n↵No.↵I have no need to know.
+[IM0392-0004] Misato -> Kaji
+JP: 結構よ。↵真実は自分で見つけるわ。
+EN: No thanks.↵I'll find the truth myself.
+[IM0392-0005] Gendo -> Kaji
+JP: …そこまでにしておけ。↵それ以上言うと、↵君を泳がせておく訳にはいかない。
+EN: …Leave it at that. If you↵say any more, I can't very↵well let you roam free.
+[IM0392-0006] Fuyutsuki -> Kaji
+JP: 言うな。↵君の命取りになるぞ。
+EN: Don't say it.↵It'll be the death of you.
+[IM0392-0007] Ritsuko -> Kaji
+JP: おしゃべりはそこまでにした方が↵いいわよ。$n↵いい、友人からのアドバイスよ。↵変な詮索はそこまでに↵しておきなさい。
+EN: You'd better stop↵the chatter there.$n↵Here, advice from a friend.↵Quit poking around↵where you shouldn't.
+[IM0392-0008] Maya -> Kaji
+JP: …。$n↵いいえ…私は、結構です。
+EN: ….$n↵No… I'm fine, thank you.
+[IM0392-0009] Hyuga -> Kaji
+JP: いえ、私は…。↵結構です。
+EN: No, I….↵I'm fine, thank you.
+[IM0392-0010] Aoba -> Kaji
+JP: いいえ。↵そこまで知る権利が、↵私にはありませんから…。
+EN: No.↵I don't have the right↵to know that much….
+[IM0392-0011] Hikari -> Kaji
+JP: 私は…、↵嫌、そんなもの知りたくない。
+EN: I…↵no, I don't want to know that.
+[IM0392-0012] Toji -> Kaji
+JP: いいです。↵知らない方がええと思うし。
+EN: It's fine.↵I think it's better not to know.
+[IM0392-0013] Kensuke -> Kaji
+JP: きっと、俺のパパも↵知らない事なんでしょ？$n↵…やっぱ、いいです。↵何だか俺だけじゃなく、↵パパにも危険が及びそうですし。
+EN: It's surely something even my dad↵doesn't know, right?$n↵…Never mind, actually.↵Somehow it seems it'd bring danger↵not just to me, but to my dad too.
+[IM0392-0014] Kaworu -> Kaji
+JP: …それ以上は、↵言わない方がいいと思います。
+EN: …I think you'd better↵not say any more than that.
+[IM0392-0015] Pen Pen -> Kaji
+JP: クェ…。$m↵ペンペンは、興味がなさそうだ。
+EN: Kweh….$m↵Pen Pen doesn't seem interested.
+
+### IM0393  どうしても？   [Conversation]
+[IM0393-0001] Kaji -> Gendo / Fuyutsuki
+JP: お聞きになりますか？↵…どうしても…？
+EN: Will you listen?↵...No matter what...?
+[IM0393-0002] Kaji -> Misato
+JP: もう一度、気持ちを聞かせてくれ。↵どうしても、君は知りたいのかい？
+EN: Let me hear your feelings once↵more. Do you really want to know?
+[IM0393-0003] Kaji -> Ritsuko
+JP: どうしても…かい？↵聞いておきたい？
+EN: You really… want to?↵You want to hear it?
+[IM0393-0004] Kaji -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: どうしても？
+EN: You really want to?
+
+### IM0394  冗談めかしてごまかす   [Conversation]
+[IM0394-0001] Shinji -> Kaji
+JP: あ、やっぱりいいです。↵ミサトさんの昔話…でしょ？↵ちょっと、怖い気もするし…。
+EN: Ah, never mind actually.↵It's Misato's old story… right?↵It seems a little scary too….
+[IM0394-0002] Asuka -> Kaji
+JP: やっぱやーめた。↵ミサトとのノロケだったら↵結構です！！
+EN: Never mind, forget it.↵If it's sappy talk about Misato,↵I'll pass!!
+[IM0394-0003] Rei -> Kaji
+JP: やっぱりいいです。↵本当は、知らないんでしょう？
+EN: Never mind actually. The truth↵is, you don't know, do you?
+[IM0394-0004] Misato -> Kaji
+JP: 何かヤな事企んでるわね…。↵真実とか言って、別の事でしょ！
+EN: You're scheming something↵nasty… Calling it the truth,↵but it's something else!
+[IM0394-0005] Gendo -> Kaji
+JP: もういい…。
+EN: That's enough….
+[IM0394-0006] Fuyutsuki -> Kaji
+JP: もういい、↵君は私を試しているのか？
+EN: That's enough,↵are you testing me?
+[IM0394-0007] Ritsuko -> Kaji
+JP: そういう事だったらいいわ。↵それ、新しい口説き文句でしょ？
+EN: If that's what this is,↵forget it. That's a new↵pickup line, isn't it?
+[IM0394-9192] Ritsuko -> Kaji
+JP: そういう事だったらいいわ。↵それ、新しい口説き文句でしょ？
+EN: said truth does interest me 
+[IM0394-0008] Maya -> Kaji
+JP: い、いえっ！↵そのうち上から聞く話だろうし、↵今聞かなくてもいいです。
+EN: N-no! It's probably something↵I'll hear from above eventually,↵so I don't need to hear it now.
+[IM0394-0009] Hyuga -> Kaji
+JP: 冗談ですよ…。↵加持さんだって、その話、↵冗談なんでしょ？
+EN: It's a joke….↵That story of yours is a joke↵too, right, Kaji?
+[IM0394-0010] Aoba -> Kaji
+JP: あのー、以前言ってた↵Ｂ級映画のことだったらいいです。↵もう借りて見たんで…。
+EN: Um, if it's about that B-movie↵you mentioned before, never mind.↵I already rented and watched it….
+[IM0394-0011] Kaji -> Gendo / Fuyutsuki
+JP: …わかりましたよ。↵口添え、ありがとうございます。
+EN: ...Understood.↵Thank you for putting in a word.
+[IM0394-0012] Kaji -> Misato
+JP: そうか、君らしいな。↵だったらこの話は忘れてくれ。
+EN: I see, that's like you. Then↵forget about this conversation.
+[IM0394-0013] Kaji -> Ritsuko
+JP: そうか、じゃあよすよ。↵アドバイスは素直に↵聞かなくっちゃな。
+EN: I see, then I'll stop.↵I'd better take the advice↵honestly.
+[IM0394-0014] Kaji -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: わかった。↵拒否する権利も君にある。↵この話はなかった事にしてくれ。
+EN: Got it. You have the right↵to refuse too. Forget this↵conversation ever happened.
+[IM0394-0015] Hikari -> Kaji
+JP: や、やっぱりいいです。↵後悔しそう…。
+EN: O-on second thought, never mind.↵I feel like I'd regret it….
+[IM0394-0016] Toji -> Kaji
+JP: あのー、やっぱええですわ。
+EN: Um, never mind after all.
+[IM0394-0017] Kensuke -> Kaji
+JP: 真実って…大人の自慢話とかじゃ↵ないですかぁ？↵だったら、別にいいですよ…。
+EN: The truth… isn't it just adults'↵bragging or something?↵If so, then never mind….
+[IM0394-0018] Kaworu -> Kaji
+JP: なんてね…。↵僕に話しても何も得られませんよ。
+EN: Just kidding… You wouldn't↵gain anything by telling me.
+[IM0394-0019] Pen Pen -> Kaji
+JP: グワッ。$m↵ペンペンは、首を何度も傾げている。
+EN: Gwah.$m↵Pen Pen keeps tilting his head.
+
+### IM0395  必ず   [Conversation]
+[IM0395-0001] Shinji -> Kaji
+JP: 僕、知りたいんです。↵知っておく必要があるんです。
+EN: I want to know.↵I need to know.
+[IM0395-0002] Asuka -> Kaji
+JP: 私、知っておきたいの…。↵今までの事、これからの事も。
+EN: I want to know…↵The past, and the future too.
+[IM0395-0003] Rei -> Kaji
+JP: ………。$n↵教えて下さい。
+EN: ……….$n↵Please tell me.
+[IM0395-0004] Misato -> Kaji
+JP: 危ない事をしているのね…。↵それほどまでに隠された秘密、↵話してもらえるかしら。
+EN: You're playing a dangerous↵game... A secret buried that↵deep. Will you tell me of it?
+[IM0395-0005] Gendo -> Kaji
+JP: どうやら君を甘く見ていたようだ。↵…話したまえ。
+EN: It seems I underestimated you.↵…Speak.
+[IM0395-0006] Fuyutsuki -> Kaji
+JP: ああ、どうしてもだ。↵これは命令だよ、↵君を思う上司としてね。
+EN: Yes, absolutely.↵This is an order,↵as a superior who cares about you.
+[IM0395-0007] Ritsuko -> Kaji
+JP: あなたがどこまで知っているのか、↵私には知る義務があるわ。
+EN: I have an obligation to know↵how much you know.
+[IM0395-0008] Maya -> Kaji
+JP: 覚悟は出来ています。↵話して下さい。
+EN: I'm prepared.↵Please tell me.
+[IM0395-0009] Hyuga -> Kaji
+JP: 教えて下さい！↵僕は、真実に近づきたい。
+EN: Please tell me!↵I want to get closer to the truth.
+[IM0395-0010] Aoba -> Kaji
+JP: どうしても、です。↵俺、この裏に何があるのか↵知っておきたいんです。
+EN: Absolutely, yes.↵I want to know what's↵behind this.
+[IM0395-0011] Hikari -> Kaji
+JP: 教えて下さい。
+EN: Please tell me.
+[IM0395-0012] Toji -> Kaji
+JP: お願いです！↵ワシに、本当の事を教えて下さい。
+EN: Please!↵Tell me the truth.
+[IM0395-0013] Kensuke -> Kaji
+JP: そこまで言っといて、↵教えないなんてナシですよ。
+EN: You can't say all that↵and then not tell me.
+[IM0395-0014] Kaworu -> Kaji
+JP: ええ、聞かせて下さい。
+EN: Yes, please tell me.
+[IM0395-0015] Pen Pen -> Kaji
+JP: グワッ。$m↵ペンペンは、うなずいている。
+EN: Gwah.$m↵Pen Pen is nodding.
+
+### IM0396  そうか   [Conversation]
+[IM0396-0001] Kaji -> Gendo / Fuyutsuki
+JP: わかりました。$n↵セントラルドグマ…。↵ここにあるモノ…ですよ。
+EN: Understood.$n↵Central Dogma...↵The thing that's here...you see.
+[IM0396-0002] Kaji -> Misato
+JP: わかった、葛城。↵セントラルドグマに行くんだ。
+EN: Understood, Katsuragi.↵Go to Central Dogma.
+[IM0396-0003] Kaji -> Ritsuko
+JP: セントラルドグマだな？↵そこにあるモノの事さ。
+EN: Central Dogma, right?↵It's about what's there.
+[IM0396-0004] Kaji -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: わかった。↵君の目で事実を見るんだ。
+EN: Got it.↵See the facts with your own eyes.
+[IM0396-0005] Narration
+JP: 加持は$bに、↵セントラルドグマへの↵潜入方法を教えた。
+EN: Kaji taught $b↵the method of infiltrating↵Central Dogma.
+
+### IM0400  受動者に意見書を渡す   [Conversation]
+[IM0400-0001] Misato -> Gendo / Fuyutsuki
+JP: これは意見書です。↵目を通されて下さい。
+EN: This is an opinion paper.↵Look it over, please.
+[IM0400-0002] Ritsuko -> Gendo / Fuyutsuki
+JP: 意見書です。↵ご覧になって下さい。
+EN: It's an opinion paper.↵Look it over, please.
+[IM0400-0003] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko
+JP: 意見書です。↵量が多いですが、↵全てご覧になって下さい。
+EN: It's an opinion paper.↵It's a lot, but please look↵at all of it.
+[IM0400-0004] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko
+JP: 意見書になります。↵一通り目を通していただけますか？
+EN: It's an opinion paper.↵Could you look it over?
+[IM0400-0005] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko
+JP: あの、意見書です。↵こちら、ご覧になっておいて下さい。
+EN: Um, it's an opinion paper.↵Here, please look it over.
+
+### IM0401  目を通しておきます   [Conversation]
+[IM0401-0001] Misato -> Maya / Hyuga / Aoba
+JP: そう、目を通しておくわ。
+EN: Right, I'll look it over.
+[IM0401-0003] Fuyutsuki -> Misato / Ritsuko / Maya / Hyuga / Aoba
+JP: ご苦労。↵目を通しておくよ。
+EN: Good work.↵I'll look it over.
+[IM0401-0004] Ritsuko -> Maya / Hyuga / Aoba
+JP: そう、じゃあ読んでおくわ。
+EN: Right, then I'll read it.
+
+### IM0402  言下に破り捨てる   [Conversation]
+[IM0402-0001] Narration
+JP: $aは意見書を破り捨てた！
+EN: $a tore up the↵proposal and threw it away!
+[IM0402-0002] Misato -> Maya / Hyuga / Aoba
+JP: 回りくどい事、書かなくてもいいの。↵要点だけを書いてらっしゃい。
+EN: You don't need to write↵in a roundabout way.↵Write just the key points.
+[IM0402-0003] Gendo -> Misato / Ritsuko / Maya / Hyuga / Aoba
+JP: …却下だ。
+EN: ...Rejected.
+[IM0402-0004] Fuyutsuki -> Misato / Ritsuko / Maya / Hyuga / Aoba
+JP: 書き直しだ。↵結論から書きたまえ。
+EN: Rewrite it.↵Start with the conclusion.
+[IM0402-0005] Ritsuko -> Maya / Hyuga / Aoba
+JP: いきなり誤字は困るわね。↵書き直し。↵あと、箇条書きでお願いね。
+EN: A typo right off the bat is↵a problem. Rewrite. Also,↵in bullet points, please.
+
+### IM0403  冗談めかして言う   [Conversation]
+[IM0403-0001] Misato -> Maya / Hyuga / Aoba
+JP: 駄～目！↵こんなに多くちゃ無理。↵頭に入らないわ。
+EN: No good!↵With this much, it's impossible.↵It won't stick in my head.
+[IM0403-0002] Gendo -> Misato / Ritsuko / Maya / Hyuga / Aoba
+JP: 他を当たれ…。↵私は忙しい。
+EN: Ask someone else...↵I'm busy.
+[IM0403-0003] Fuyutsuki -> Misato / Ritsuko / Maya / Hyuga / Aoba
+JP: すまんが、↵意見書どころじゃないんだよ。↵こっちは忙しいんだ。
+EN: Sorry, but I'm in no position for↵opinion papers.↵I'm busy over here.
+[IM0403-0004] Ritsuko -> Maya / Hyuga / Aoba
+JP: 今度にしてもらえるかしら？↵それまでに、もっと要約した形で↵持ってきてくれる？
+EN: Could you make it another time?↵By then, could you bring it in↵a more summarized form?
+
+### IM0404  お願いします   [Conversation]
+[IM0404-0002] Ritsuko -> Gendo / Fuyutsuki
+JP: お願いします。
+EN: Please.
+[IM0404-0003] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko
+JP: はい。↵では、お願いします。
+EN: Yes.↵Then, I'm counting on you.
+
+### IM0405  お願いします   [Conversation]
+[IM0405-0001] Misato -> Gendo / Fuyutsuki
+JP: ちゃんと目を通して下さい。↵重要な事項が書いてあるんですから。
+EN: Look it over properly,↵please. Important matters↵are written in it.
+[IM0405-0002] Ritsuko -> Gendo / Fuyutsuki
+JP: お忙しいとは思いますが、↵よろしくお願いします。
+EN: I know you're busy, but↵I'm counting on you.
+[IM0405-0003] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko
+JP: ちゃんとご覧になって下さい。↵これでも、量は少なくした方↵なんですから。
+EN: Look it over properly, please.↵Even this is the trimmed-down↵version.
+[IM0405-0004] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko
+JP: 多いですが、↵目を通しておいて下さい。↵お願いします。
+EN: It's a lot, but look it over,↵please.↵Thank you.
+[IM0405-0005] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko
+JP: 図の解説のところや、↵細かい字のところも見ておいて↵下さい。$n↵よろしくお願いします。
+EN: The figure explanations and↵the parts in fine print,↵look at those too, please.$n↵Thank you.
+
+### IM0406  わかった頑張ってみる   [Conversation]
+[IM0406-0001] Misato -> Maya / Hyuga / Aoba
+JP: もぉお～…。↵わかったわよ、↵目を通しておくわ。
+EN: Geez...↵Fine, I get it,↵I'll look it over.
+[IM0406-0002] Gendo -> Misato / Ritsuko / Maya / Hyuga / Aoba
+JP: まあいい。↵読んでおこう。
+EN: Fine.↵I'll read it.
+[IM0406-0003] Fuyutsuki -> Misato / Ritsuko / Maya / Hyuga / Aoba
+JP: とりあえず、全部読んでおくよ。
+EN: For now, I'll read it all.
+[IM0406-0004] Ritsuko -> Maya / Hyuga / Aoba
+JP: 仕方ないわね…。↵読んでおくわ。
+EN: Can't be helped...↵I'll read it.
+
+### IM0407  だめよ   [Conversation]
+[IM0407-0001] Misato -> Maya / Hyuga / Aoba
+JP: とにかく、今度ね！↵今はダーメ。
+EN: Anyway, another time!↵Not now.
+[IM0407-0002] Gendo -> Misato / Ritsuko / Maya / Hyuga / Aoba
+JP: まだわからんか。↵私は忙しいんだ。
+EN: Still don't get it?↵I'm busy.
+[IM0407-0003] Fuyutsuki -> Misato / Ritsuko / Maya / Hyuga / Aoba
+JP: 駄目だ。↵今度にしてくれ。
+EN: No good.↵Make it another time.
+[IM0407-0004] Ritsuko -> Maya / Hyuga / Aoba
+JP: だから、今度っていってるでしょ？↵今持ってきても駄目よ。
+EN: I keep saying another time, right?↵Bringing it now is no good.
+
+### IM0411  あやまる   [Conversation]
+[IM0411-0001] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: すいません、僕…。
+EN: Sorry, I...
+[IM0411-0002] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あ…ごめん。
+EN: Ah...sorry.
+[IM0411-0004] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: うん、ごめん…。
+EN: Yeah, sorry...
+[IM0411-0005] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 申し訳ありません…。
+EN: I'm terribly sorry...
+[IM0411-0006] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: …。$n↵ごめんなさい。
+EN: ...$n↵I'm sorry.
+[IM0411-0007] Misato -> Gendo / Fuyutsuki
+JP: …。$n↵申し訳ありません。
+EN: ...$n↵My apologies.
+[IM0411-0008] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ごめんね、私…。
+EN: Sorry, I...
+[IM0411-0009] Gendo -> anyone
+JP: あ、ああ、↵すまない…。
+EN: A-ah,↵sorry…
+[IM0411-0010] Fuyutsuki -> anyone
+JP: すまん、↵君に心配されるとは…。
+EN: Sorry, to be worried↵over by you…
+[IM0411-0011] Ritsuko -> Gendo / Fuyutsuki
+JP: あの…、↵申し訳ありません。
+EN: Um...↵my apologies.
+[IM0411-0012] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ごめんなさい。↵私ったらまた…。
+EN: I'm sorry.↵There I go again...
+[IM0411-0013] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: も、申し訳ありません…。
+EN: I-I'm terribly sorry...
+[IM0411-0014] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: …あ、↵ごめんなさい。↵どうかしてるね、私…。
+EN: ...Ah,↵I'm sorry.↵Something's off with me...
+[IM0411-0016] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: わかってる…。↵すまない…。
+EN: I know...↵Sorry...
+[IM0411-0017] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: そう…ですね。↵申し訳ありません。
+EN: I...see.↵I'm sorry.
+[IM0411-0018] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: だって、俺…、$n↵いや…、ごめん。↵どうかしてるんだよ。
+EN: It's just, I...$n↵no...sorry.↵Something's off with me.
+[IM0411-0019] Kaji -> Gendo / Fuyutsuki
+JP: はぁ…、↵…申し訳ありません。
+EN: Haah...↵...my apologies.
+[IM0411-0020] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ん、ああ…。↵みっともないな…。↵すまない…。
+EN: Hm, ah...↵How unseemly of me...↵Sorry...
+[IM0411-0021] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: はい…。↵すみません。
+EN: Yes...↵Sorry.
+[IM0411-0024] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そうは言うけどやなぁ…。↵いや、スマンな…。↵ワシがアカンねんな。
+EN: I know you're right, but...↵No, sorry...↵I'm the one who's no good.
+[IM0411-0025] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 不快なんでしょう？↵ごめんなさい。
+EN: It's unpleasant, isn't it?↵I'm sorry.
+[IM0411-0026] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あ、…ごめん。
+EN: Ah... sorry.
+[IM0411-0027] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そうですね、すみません。
+EN: You're right, I'm sorry.
+[IM0411-0028] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ごめん。↵君の言う通りだよ。
+EN: Sorry.↵You're right.
+[IM0411-0029] Pen Pen -> anyone
+JP: クェ～エ～…。$m↵ペンペンは、謝っているようだ。
+EN: Que-e-...$m↵Pen-Pen seems to be apologizing.
+
+### IM0412  アドバイスする   [Conversation]
+[IM0412-0001] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: …じゃあ、↵ΑΤとか体力とかを↵回復するのはどうですか…？
+EN: ...Then, how about recovering↵your AT and stamina...?
+[IM0412-0002] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: じゃあさ、↵ΑΤとか体力とかを回復してみてよ。↵それだけでも、違うと思うけど…。
+EN: Then, try recovering your AT↵and stamina. I think even just↵that would make a difference...
+[IM0412-0003] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: まず体力、それからΑΤ！↵回復させないと、もっとダラしなく↵なりますよ！
+EN: First stamina, then AT!↵If you don't recover, you'll get↵even more sloppy!
+[IM0412-0004] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: まず体力、それからΑΤ！↵回復させないと、もっとダラしなく↵なるわよ！
+EN: First stamina, then AT!↵If you don't recover, you'll get↵even more sloppy!
+[IM0412-0005] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 体力か、ΑΤを↵回復する事をすすめます。
+EN: I recommend recovering your↵stamina or AT.
+[IM0412-0006] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 体力か、ΑΤを↵回復する事をすすめるわ。
+EN: I recommend recovering your↵stamina or AT.
+[IM0412-0007] Misato -> Gendo / Fuyutsuki
+JP: …しょうがないですねー。↵今は、体力回復とΑΤを上げる事に↵専念して下さい。
+EN: ...Can't be helped, huh. For↵now, focus on recovering stamina↵and raising your AT, please.
+[IM0412-0008] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: …体力とΑΤを回復しなさい。↵そんな状態じゃ↵何も出来ないでしょ？
+EN: ...Recover your stamina and AT.↵You can't do anything↵in that state, right?
+[IM0412-0009] Gendo -> anyone
+JP: さっさと、体力とΑΤを↵回復するんだな。
+EN: Hurry and recover your↵stamina and AT.
+[IM0412-0010] Fuyutsuki -> anyone
+JP: もう休んで、体力とΑΤを↵回復させたらどうだ？
+EN: Why not rest and recover↵your stamina and AT?
+[IM0412-0011] Ritsuko -> Gendo / Fuyutsuki
+JP: 今日は、体力を回復されて、↵ΑΤを上げるようにしたら↵どうですか？
+EN: Today, how about recovering your↵stamina and working on raising↵your AT?
+[IM0412-0012] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 今日は体力を回復して、↵ΑΤを上げるようにしたらどう？
+EN: How about recovering your stamina↵and raising your AT today?
+[IM0412-0013] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: ああ、もう見てられませんよ。↵体力とΑΤくらい、↵ちゃんと回復しましょうよ。
+EN: Ah, I can't watch this.↵At least recover your stamina↵and AT properly.
+[IM0412-0014] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ああ、もう見てられない。↵体力とΑΤくらいは、↵ちゃんと回復しましょうよ。
+EN: Ah, I can't watch this.↵At least recover your stamina↵and AT properly.
+[IM0412-0015] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: 僕は、体力を回復させれば↵ずいぶんいいと思うんですけど。$n↵それからΑΤを回復したら↵いいですよ。
+EN: I think recovering your stamina↵would help a lot.$n↵Then recover your AT,↵that'd be good.
+[IM0412-0016] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 僕は、体力を回復させれば、↵ずいぶんいいと思うけどな…。$n↵それからΑΤを回復したらいいよ。
+EN: I think recovering your stamina↵would do you a lot of good...$n↵Then recover your AT after that.
+[IM0412-0017] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: あのー、やっぱり体力とΑΤは↵回復した方がいいですよ。$n↵そんな状態を続けるわけには↵いかないでしょう？
+EN: Um, you really should recover your↵stamina and AT.$n↵You can't keep going in↵that state, right?
+[IM0412-0018] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あのさ、やっぱり体力とΑΤは↵回復した方がいいよ。$n↵いつまでもそんな状態を続ける↵わけにはいかないだろ？
+EN: You know, you really should↵recover your stamina and AT.$n↵You can't keep going in that↵state forever, right?
+[IM0412-0019] Kaji -> Gendo / Fuyutsuki
+JP: ΑΤを回復させましょう。↵それから、体力も…。↵もっとしっかりしましょうよ。
+EN: Let's recover your AT.↵Then, your stamina too...↵Let's pull it together more.
+[IM0412-0020] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ΑΤを回復させるんだ。↵それから体力も…。↵もっとしっかりしてくれよ。
+EN: Recover your AT.↵And your stamina too...↵Get it together, would you.
+[IM0412-0021] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 体力とΑΤが低いから、↵そんなになるんですよ…。↵ほら、回復させましょうよ！
+EN: You're like that because your↵stamina and AT are low...↵Come on, let's recover them!
+[IM0412-0022] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 体力とΑΤが低いから↵そんなになるのよ…。↵ほら、さっさと回復させましょう！
+EN: You're like that because your↵stamina and AT are low... Come↵on, let's recover them quick!
+[IM0412-0023] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あー…、こりゃあ、体力とΑΤを↵回復させんといけませんな。↵早いトコ、どうにかしましょうよ。
+EN: Ah... you've got to recover your↵stamina and AT.↵Let's sort it out quick.
+[IM0412-0024] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あー…、こりゃあ、体力とΑΤを↵回復させんとアカンな。↵早いトコ、どうにかせえよ。
+EN: Ah... you've got to recover your↵stamina and AT.↵Sort it out quick.
+[IM0412-0025] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: まったく、自分のΑΤと体力くらい、↵管理して下さいよ。
+EN: Honestly, at least manage your↵own AT and stamina, please.
+[IM0412-0026] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: まったく、自分のΑΤと体力くらい、↵管理しろよ。
+EN: Honestly, at least manage your↵own AT and stamina.
+[IM0412-0027] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: とにかく、回復しましょう。↵体力とΑΤと、↵回復させた方がいいですよ。
+EN: Anyway, let's recover.↵Better to recover your↵stamina and AT.
+[IM0412-0028] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: とにかく、回復しよう。↵体力とΑΤと、↵回復させた方がいいよ。
+EN: Anyway, let's recover.↵Better to recover your↵stamina and AT.
+[IM0412-0029] Pen Pen -> anyone
+JP: グワァ～ァ、↵グァッグァッグァッ。$m↵ペンペンは、↵何かアドバイスをしているようだ。
+EN: Gwaa~,↵gwack gwack gwack.$m↵Pen Pen seems to give↵advice.
+
+### IM0413  反省だけならサルでも出来る   [Conversation]
+[IM0413-0001] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そうじゃなくって…。↵だから、もっと↵ピシッとして下さいよ。
+EN: That's not it...↵So, please pull yourself↵together more.
+[IM0413-0002] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 今の自分の事、↵本当にわかってるの？
+EN: Do you really understand↵your current self?
+[IM0413-0003] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 謝らなくってもいいですよ！↵どうせ口だけなんでしょう？
+EN: You don't have to apologize!↵It's all just talk anyway, right?
+[IM0413-0004] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 謝らなくてもいいわよ！↵今の口調じゃ、↵全然わかってないみたいね。
+EN: You don't have to apologize!↵From that tone, it seems↵you don't get it at all.
+[IM0413-0005] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 謝って欲しいなんて言ってません。$n↵自分の仕事をしっかりして下さい、↵と言ったんです。
+EN: I didn't say I want an apology.$n↵I said do your job properly.
+[IM0413-0006] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 口だけね…。
+EN: All talk, huh...
+[IM0413-0007] Misato -> Gendo / Fuyutsuki
+JP: だったら早く、だらしない様を↵どうにかして下さい。
+EN: Then hurry and do something about↵that sloppy state, please.
+[IM0413-0008] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あのねぇ、↵口では何とでも言えるの。↵しっかりしなさいよ、もう！
+EN: Look, talk is cheap.↵Pull yourself together, honestly!
+[IM0413-0009] Gendo -> anyone
+JP: 反省はいい。↵行動で示せ。
+EN: Enough regret.↵Show it through action.
+[IM0413-0010] Fuyutsuki -> anyone
+JP: まだ、わかっていないようだな。$n↵謝る以外に、態度で示したら↵どうなんだ。
+EN: You still don't get it.$n↵Besides apologizing, why↵not show it in your manner.
+[IM0413-0011] Ritsuko -> Gendo / Fuyutsuki
+JP: 反省でなく、行動で示して下さい。
+EN: Show it with action,↵not reflection, please.
+[IM0413-0012] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 何謝ってるのよ…。↵だったらもっとしっかりしなさいよ。
+EN: What are you apologizing for...↵If anything, get it together more.
+[IM0413-0013] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 自分を可愛がるのも、そのくらいに↵したらどうなんですか？$n↵謝ったって、↵解決にならないじゃないですか！
+EN: How about you ease up on↵coddling yourself?$n↵Apologizing doesn't↵solve anything!
+[IM0413-0014] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 見ていて危なっかしいのよ。↵ね、しっかりしなさい！
+EN: It's nerve-wracking to watch.↵Hey, get it together!
+[IM0413-0015] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: それから、こんなところを↵あんまり他の人に見られない↵ようにして下さいよ。
+EN: And, try not to let other people↵see this kind of thing↵too much, please.
+[IM0413-0016] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 全く、何て力のない返事なんだ。↵しっかりしてくれよ。
+EN: Honestly, what a spineless reply.↵Get it together.
+[IM0413-0017] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: 本当に聞いておられるのですか？↵じゃあ、意志を強く持って下さい！
+EN: Are you really listening?↵Then, hold a strong will, please!
+[IM0413-0018] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そうじゃないだろぉ…。↵謝るくらいならしっかりしろよ…。
+EN: That's not it... If you've↵got time to apologize,↵get it together...
+[IM0413-0019] Kaji -> Gendo / Fuyutsuki
+JP: 謝られてもね…。↵いいですか、部下にそういう姿は↵見せないよう、お願いしますよ。
+EN: Being apologized to, well...↵Listen, please make sure$n↵not to show subordinates↵that kind of look.
+[IM0413-0020] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 俺に謝る必要はないよ。↵まずはそのダラダラするのを↵やめるんだ。
+EN: No need to apologize to me.↵First, cut out↵all the slacking.
+[IM0413-0021] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 反省だけなら誰でも出来ます。↵もっとしっかりして下さい！
+EN: Anyone can just reflect on it.↵Get it together more!
+[IM0413-0022] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: だったら、もっとしっかり↵しなさいよ！！
+EN: Then get it together↵more!!
+[IM0413-0023] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 大人のそういう姿って、↵ごっつ嫌いですわ。$n↵きっちり態度でも見せてもらわな↵困りますわ。
+EN: That side of adults,↵I really hate it.$n↵You'd better show a proper↵attitude, or it's a problem.
+[IM0413-0024] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ええ加減にせーよ！↵何やねんその態度…。$n↵謝るくらいやったら↵もっと、ビシッとせぇや！
+EN: Give it a rest!↵What's with that attitude...$n↵If you've got time to apologize,↵sharpen up more!
+[IM0413-0025] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 謝るくらいなら、↵態度で示して下さいよ。
+EN: Rather than apologize,↵show it through your actions.
+[IM0413-0026] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そうじゃないんだ。↵謝って欲しくなんかないよ。
+EN: That's not it.↵I don't want you to apologize.
+[IM0413-0027] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 謝ったって、↵何の解決にもならないでしょう…。
+EN: Apologizing doesn't↵solve anything, does it...
+[IM0413-0028] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 謝ったって、↵何の解決にもならないよ…。
+EN: Apologizing doesn't↵solve anything...
+
+### IM0414  逆ギレ   [Conversation]
+[IM0414-0001] Shinji -> anyone
+JP: うるさい！！↵僕だって、好きで↵こうなってるんじゃないんだ！！
+EN: Shut up!!↵I didn't choose to↵end up like this!!
+[IM0414-0002] Asuka -> anyone
+JP: しっかり出来るくらいなら、↵最初からしてるわよ！！↵何よ、バカに…バカにして…。
+EN: If I could pull it together↵I'd have done so already!!↵What, mocking… mocking me…
+[IM0414-0003] Rei -> anyone
+JP: ………。$n↵そうやって、↵私を追いつめないで！！
+EN: ……$n↵Don't corner me↵like that!!
+[IM0414-0004] Misato -> Gendo / Fuyutsuki
+JP: 言われなくてもわかってます！↵でも、どうしようもないんです！！
+EN: I know without being told!↵But, there's nothing I can do!!
+[IM0414-0005] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 無理言わないでよ！！↵こっちはねぇ、逃げていない分↵精一杯やってんのよ！！
+EN: Don't ask the impossible!!↵I'm not running from it, and↵I'm giving it everything!!
+[IM0414-0006] Gendo -> anyone
+JP: 黙れ！！
+EN: Shut up!!
+[IM0414-0007] Fuyutsuki -> anyone
+JP: うるさい！↵気安く話しかけるな！！
+EN: Shut up!↵Don't talk to me so↵casually!!
+[IM0414-0008] Ritsuko -> Gendo / Fuyutsuki
+JP: 責めないで下さい！↵自分でもどうにも↵出来ないんですから！！
+EN: Don't blame me, please!↵Because I can't do anything↵about it myself either!!
+[IM0414-0009] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 簡単に言ってくれるじゃない？↵自分でコントロール出来たら、↵こうはしてないわよ！
+EN: Easy for you to say, huh?↵If I could control it myself,↵I wouldn't be like this!
+[IM0414-0010] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 普通に振る舞えって↵言うんですか！？↵私、もう限界なんです！！
+EN: Are you telling me to just act↵normal!? I'm already at my limit!!
+[IM0414-0011] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あなたなんかにわかるもんですか！↵生意気言わないでよっ！
+EN: As if someone like you would↵understand! Don't get cheeky!
+[IM0414-0012] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: こっちは表に出さないように↵努力しているんですよ。↵無理言わないで下さい！！
+EN: I'm making an effort not to↵show it on the outside. Don't↵ask the impossible, please!!
+[IM0414-0013] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: わかってるよ！！↵自分でも顔に出さないように↵してるつもりなんだよ！！
+EN: I know!!↵I'm trying not to let it↵show on my face!!
+[IM0414-0014] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: 好きでだらしなくしてるんじゃ↵ないですよ！！
+EN: It's not like I'm being sloppy↵because I want to!!
+[IM0414-0015] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: うるさい！！↵どうにも出来ないから↵こうなってるんだよ！！
+EN: Shut up!!↵I'm like this because there's↵nothing I can do about it!!
+[IM0414-0016] Kaji -> Gendo / Fuyutsuki
+JP: 言われた事は承知していますよ。↵ですから、↵黙っていてもらえませんか！
+EN: I'm aware of what I was told.↵So, could you please↵stay quiet!
+[IM0414-0017] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 黙れ！↵黙ってろ！！
+EN: Shut up!↵Just be quiet!!
+[IM0414-0018] Hikari -> anyone
+JP: 私だって、こんな状態で↵いたくないのよ！！↵どうにかしたいの！！
+EN: I don't want to be like↵this either!!↵I want to fix it!!
+[IM0414-0019] Toji -> anyone
+JP: こっちはそれどこやないんや！！↵なのに、しゃんとせえってか？↵何やっちゅうねん！！
+EN: I'm in no state for that!!↵And you say pull it↵together? What is this!!
+[IM0414-0020] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そんな事言ったって…！！↵大人みたいに、急に笑ったり↵立ち直ったり出来ませんよ！！
+EN: Even if you say that...!!↵I can't suddenly laugh and bounce↵back like an adult!!
+[IM0414-0021] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 俺だって、こんな気持ちで↵いたくはないよ！！$n↵でも、無理なんだよ！↵そっとしてくれよ！！
+EN: I don't want to feel this way↵either!!$n↵But I can't help it!↵Just leave me alone!!
+[IM0414-0022] Kaworu -> anyone
+JP: そうやって優位な立場に立つのが↵好きなんだね。↵僕を見下して！！
+EN: You love standing above↵me like that, don't you.↵Looking down on me!!
+[IM0414-0023] Pen Pen -> anyone
+JP: グワァァァ！↵グァッグァッグァ！！$m↵ペンペンは、↵激しく怒っているようだ。
+EN: Gwaaa!↵gwack gwack gwa!!$m↵Pen Pen seems furious.
+
+### IM0415  なだめる   [Conversation]
+[IM0415-0001] Shinji -> anyone
+JP: こんな僕が言う事じゃないけど…。↵僕は…、いつものように↵なってもらいたくて…。
+EN: Not my place to say, but…↵I just… want you back↵to your usual self…
+[IM0415-0002] Asuka -> anyone
+JP: 怒ってるわけじゃないです。↵…早く立ち直ってもらいたいから…。
+EN: I'm not angry.↵…I just want you to↵recover soon…
+[IM0415-0003] Rei -> anyone
+JP: 私は、いつものあなたに↵戻って欲しいだけ…。
+EN: I only want you back↵to your usual self…
+[IM0415-0004] Misato -> Gendo / Fuyutsuki
+JP: 心配なんですよ。$n↵それに、そうなるのは↵自分に厳しすぎるからじゃ↵ないですか？
+EN: I'm worried.$n↵And, isn't that happening because↵you're too hard on yourself?
+[IM0415-0005] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 怒ってるわけじゃないわ。↵自分の気持ちに押しつぶされそう↵なのね。$n↵もっと自分を可愛がっても↵いいんじゃないの？
+EN: It's not that I'm angry.↵You look about to be crushed↵by your own feelings.$n↵Why not be a little↵kinder to yourself?
+[IM0415-0006] Gendo -> anyone
+JP: お前にその辛さを与えたのは↵お前自身だ。$n↵私はそれに気付くように↵言っただけだ。
+EN: You brought that pain on↵yourself.$n↵I only said it so you'd↵realize.
+[IM0415-0007] Fuyutsuki -> anyone
+JP: まあいい…。↵怒っているわけではない。↵君の心配くらいは、させてくれ。
+EN: Never mind… I'm not↵angry. Let me at least↵worry about you.
+[IM0415-0008] Ritsuko -> Gendo / Fuyutsuki
+JP: 心配だったので申し上げた事です。↵ご理解下さい。
+EN: I said it because I was worried.↵Please understand.
+[IM0415-0009] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あなたの事、心配だから言ったのよ。
+EN: I said it because I'm↵worried about you.
+[IM0415-9191] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あなたの事、心配だから言ったのよ。
+EN: Not high, but not low.
+[IM0415-0010] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 言い方が、悪かったですね…。↵それは謝ります。↵でも、立ち直って欲しかったんです。
+EN: My phrasing was bad...↵I apologize for that.↵But I wanted you to recover.
+[IM0415-0011] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: キツイ言い方してゴメン…。↵でも、怒ってるんじゃないの。↵立ち直って欲しくて、言ったの。
+EN: Sorry for the harsh way I put↵it... But I'm not angry. I said↵it because I want you to recover.
+[IM0415-0012] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: 怒ってるわけじゃないですよ。↵ただ、自覚をしてもらいたかった↵だけです。$n↵早く、いつもの調子を取り戻して↵もらえるように…。
+EN: It's not that I'm angry.↵I just wanted you to be↵aware of it.$n↵So you'd get back to your↵usual self soon...
+[IM0415-0013] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 怒ってるわけじゃないよ。↵そんな事しても君は変わらないし、↵誤解を受けたのなら謝るよ。$n↵僕は、立ち直るきっかけになればと↵思って言ったんだ。
+EN: I'm not angry. Doing that won't↵change you, and if you took↵it the wrong way, I'm sorry.$n↵I said it hoping it'd be a↵chance for you to bounce back.
+[IM0415-0014] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: いや、あの…。↵あなた…には、もっとこう、↵自信を持っていて欲しいんです。$n↵見ていて心配だったんで…、↵意見させてもらいました。
+EN: No, um...↵I...want you to have more,↵like, confidence.$n↵I was worried watching you...↵so I spoke up.
+[IM0415-0015] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 何があったのか知らないけど、↵心配だったから言ったんだ。$n↵俺もそういう時あるから、↵わかるよ…。↵早く元気になれればいいな…。
+EN: I don't know what happened, but↵I said it because I was worried.$n↵I have times like that too,↵so I understand...↵I hope you feel better soon...
+[IM0415-0016] Kaji -> Gendo / Fuyutsuki
+JP: ………。$n↵少し、休まれた方がいいと思います。↵早く立ち直って下さい。
+EN: .........$n↵I think you'd better rest a bit.↵Recover soon, please.
+[IM0415-0017] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 怒ってるわけじゃない、↵しっかりしろって言ってるんだ。$n↵身も心も守るのは大事な事だ。↵今のお前は、それすら見失ってる。
+EN: I'm not angry with you. I'm↵telling you to pull yourself↵together.$n↵Guarding body and mind matters.↵Right now you've lost sight of↵even that.
+[IM0415-0018] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 私は、…あなたが心配なんです。
+EN: I'm...worried about you.
+[IM0415-0019] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 心配なのよ。↵このまま、自暴自棄になったり↵しないかって…。
+EN: I'm worried.↵That you might become↵self-destructive like this...
+[IM0415-0020] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 少し、休んだらええんと↵ちゃいますか？
+EN: Wouldn't it be good to↵rest a little?
+[IM0415-0021] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 心配したってんのに…。↵いつもはそんなんちゃうやろ？↵立ち直って欲しいんや。
+EN: And here I was worried... You're↵not usually like this, right?↵I want you to bounce back.
+[IM0415-0022] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 別に責めてるわけじゃないですよ。↵それに、自信持って下さい。
+EN: I'm not blaming you or anything.↵And, have some confidence.
+[IM0415-0023] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あのさ…、↵怒らないで聞いてよ。$n↵心配なんだよ…。↵俺、お前にいつもみたいに↵立ち直ってもらいたいんだ。
+EN: Hey...↵listen without getting angry.$n↵I'm worried...↵I want you to bounce back↵like you always do.
+[IM0415-0024] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: まずは気を確かに持って。$n↵それから、自分に寛大になったら↵いいんですよ。
+EN: First, keep your wits about you.$n↵Then, it'd be good to be↵generous with yourself.
+[IM0415-0025] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 君を心配して言っているんだ。↵僕の知っている君は↵そんなんじゃない。
+EN: I'm saying it because I'm worried.↵The you I know↵isn't like this.
+[IM0415-0026] Pen Pen -> anyone
+JP: クェエ～、クックァァ、クァ。$m↵ペンペンは、↵心配そうに見つめている。
+EN: Kweee~, kukwaa, kwa.$m↵Pen Pen watches with↵concern.
+
+### IM0416  やってらんない   [Conversation]
+[IM0416-0001] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: じゃあ、↵そうしていればいいじゃないですか。
+EN: Then, why don't you just↵stay that way.
+[IM0416-0002] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 心配してるのに…。↵もう、知らないよ。
+EN: I'm worried about you...↵Ugh, forget it.
+[IM0416-0003] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 私は心配してるのに…。$n↵…もういいです！
+EN: And here I'm worried...$n↵...Forget it!
+[IM0416-0004] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 心配してんのよ！↵ったく、勝手にしたら！！
+EN: I'm worried about you!↵Sheesh, do as you like!!
+[IM0416-0006] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 余計な心配だったようね。↵…もういいわ。
+EN: Seems my worry was unnecessary.↵...Forget it.
+[IM0416-0007] Misato -> Gendo / Fuyutsuki
+JP: そうですか…。↵じゃ、早く状態を回復なさって↵下さい。
+EN: I see...↵Then, recover your condition↵soon, please.
+[IM0416-0008] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そう、↵じゃあ、そうやってなさい。
+EN: Fine,↵then go ahead and stay like that.
+[IM0416-0009] Gendo -> anyone
+JP: そうか、↵では好きにしろ。
+EN: I see,↵then do as you like.
+[IM0416-0010] Fuyutsuki -> anyone
+JP: 何を言っても、無駄なようだな…。
+EN: Seems nothing I say↵gets through…
+[IM0416-0011] Ritsuko -> Gendo / Fuyutsuki
+JP: …。$n↵とにかく、今日はもう休んで↵少し頭を冷やして下さい。
+EN: ...$n↵Anyway, rest for today and↵cool your head a bit, please.
+[IM0416-0012] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そう。…でも、↵いつまでもそういう状態じゃ↵困るわよ。…あなた自身がね。
+EN: I see. ...But, you can't↵stay in that state forever.↵For your own sake, I mean.
+[IM0416-0013] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そうですか。↵余計な事を言って、↵申し訳ありませんでした。
+EN: I see.↵I'm sorry for saying↵unnecessary things.
+[IM0416-0014] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 心配しているのに…。↵もういいわ…。
+EN: And here I'm worried...↵Forget it...
+[IM0416-0015] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: …わかりました。$n↵一刻も早く回復される事を↵望んでおります。
+EN: ...Understood.$n↵I hope you recover as↵soon as possible.
+[IM0416-0016] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ったく…。↵いつまでそうしてるつもりなんだよ。
+EN: Sheesh... How long do you↵intend to stay like that.
+[IM0416-0017] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: そうですか…。↵でしたら、もう何も言いません。
+EN: I see...↵Then, I won't say anything more.
+[IM0416-0018] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: じゃ、そうしてろ。
+EN: Fine, stay that way then.
+[IM0416-0019] Kaji -> Gendo / Fuyutsuki
+JP: ………。↵じゃあ、気が済まれるまで↵どうぞご自由に。
+EN: .........↵Then, do as you like until↵you're satisfied.
+[IM0416-0020] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ………。$n↵そうか…。↵少し頭を冷やした方がいいかもな。
+EN: ..........$n↵I see... Maybe you should↵cool your head a bit.
+[IM0416-0021] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 何で怒るんですか！↵…心配しているんですよ！
+EN: Why are you angry!↵...I'm worried about you!
+[IM0416-0022] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 怒るくらい気力があるなら↵ビシッとしなさいよ。↵もう、いいわ！！
+EN: If you've got the energy to be↵angry, sharpen up. Forget it!!
+[IM0416-0023] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: ………。$n↵もう何も言いませんよ。↵好きにしとったらええやないですか。
+EN: ..........$n↵I won't say anything more.↵Do as you like.
+[IM0416-0024] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ほなら、ずうっとそうやっとけ！！↵知るか！！
+EN: Then stay like that forever!!↵See if I care!!
+[IM0416-0025] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そう怒られちゃ、↵話にならないですよ…。↵もう、いいです！
+EN: If you get that angry,↵there's no talking to you...↵Forget it!
+[IM0416-0026] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 怒るなよ。↵心配して言ったんだぜ。↵ったく、もういいよ！
+EN: Don't be angry.↵I said it out of concern.↵Honestly, forget it!
+[IM0416-0027] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 心配しているのに。↵相手になりませんね…。
+EN: And here I'm worried.↵You're impossible to deal with...
+[IM0416-9190] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 心配しているのに。↵相手になりませんね…。
+EN: That has↵nothing to do.
+[IM0416-0028] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: …。$n↵じゃあ、いつまでも↵そうしていたらいいさ。↵同情の必要も無いみたいだしね。
+EN: ...$n↵Then stay like that as↵long as you want. Seems you↵don't need sympathy either.
+
+### IM0418  放って離れる   [Conversation]
+[IM0418-0001] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: ………。$n↵じゃあ、僕、↵もう行きますから。
+EN: .........$n↵Then, I'm going now.
+[IM0418-0002] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ………。$n↵僕、もう行くよ。
+EN: ..........$n↵I'm going now.
+[IM0418-0003] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: ………。$n↵私、もう行きますから。
+EN: ……$n↵I'll be going now.
+[IM0418-0004] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ………。$n↵私、もう行くわね。
+EN: ..........$n↵I'll be going now.
+[IM0418-0006] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ………。$n↵私、もう行くから。
+EN: ..........$n↵I'm going now.
+[IM0418-0007] Misato -> Gendo / Fuyutsuki
+JP: ………。$n↵私、もう行きます。
+EN: ..........$n↵I'll be going now.
+[IM0418-0008] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ………。$n↵もう行くわ。
+EN: ..........$n↵I'm going now.
+[IM0418-0009] Gendo -> anyone
+JP: ………。$n↵そうか、その態度が答か。↵私はもう行く。
+EN: ……$n↵I see, that manner is your↵answer. I'm leaving.
+[IM0418-0010] Fuyutsuki -> anyone
+JP: ………。$n↵少し、考えたまえ。
+EN: ……$n↵Think it over a little.
+[IM0418-0011] Ritsuko -> Gendo / Fuyutsuki
+JP: ………。$n↵いいわ、↵私、もう行くから…。
+EN: .........$n↵Fine,↵I'm going now...
+[IM0418-0012] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ………。$n↵私、もう行くわね…。
+EN: ..........$n↵I'll be going now...
+[IM0418-0014] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ………。$n↵じゃあ、私は行くわ。
+EN: ..........$n↵Well, I'll go.
+[IM0418-0015] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: ………。$n↵…じゃ、僕はこれで。
+EN: .........$n↵...Then, I'll be off.
+[IM0418-0016] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ………。$n↵いつまでもそうしてないで…。↵僕はもう、行くからね。
+EN: ..........$n↵Don't stay like that forever...↵I'm going now.
+[IM0418-0017] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: ………。$n↵じゃあ、↵自分はもう行きますので…。
+EN: .........$n↵Then,↵I'll be going now...
+[IM0418-0018] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ………。$n↵俺、もう行くよ。
+EN: ..........$n↵I'm going now.
+[IM0418-0019] Kaji -> Gendo / Fuyutsuki
+JP: ………。$n↵少し、お考え下さい。↵私はもう行きますので。
+EN: .........$n↵Think about it a bit, please.↵I'm going now.
+[IM0418-0020] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ………。$n↵じゃあな、しっかりしろよ。
+EN: ..........$n↵See you. Keep it together.
+[IM0418-0021] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: ………。$n↵それじゃ私、行きますから。
+EN: ..........$n↵Well then, I'm going.
+[IM0418-0022] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ………。$n↵私、もう行くけど、↵ホント、しっかりしてよ。
+EN: ..........$n↵I'm going now, but↵seriously, get it together.
+[IM0418-0023] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: ………。$n↵黙るって、卑怯ちゃいます？↵ほなもう行きますわ。
+EN: ..........$n↵Going quiet is a bit cowardly,↵isn't it? Right, I'm off.
+[IM0418-0024] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ………。$n↵ほなワシ、もう行くわ。↵黙られたら何も出来へんしな。
+EN: ..........$n↵Well, I'm going now. With you↵silent, there's nothing I can do.
+[IM0418-0025] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: ………。$n↵もういいですよ。↵すみませんでした。↵俺、もう行きますから。
+EN: ..........$n↵Forget it.↵I'm sorry.↵I'm going now.
+[IM0418-0026] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ………。$n↵俺、もう行くけど…、↵立ち直ってくれよ…な？
+EN: ..........$n↵I'm going now, but...↵bounce back, okay...?
+[IM0418-0027] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: ………。$n↵じゃあ、僕、もう行きます…。
+EN: ..........$n↵Well, I'm going now...
+[IM0418-0028] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ………。$n↵君に立ち直って↵欲しかったんだけど…。↵いいよ、僕、もう行くから。
+EN: ..........$n↵I wanted you to bounce↵back, but...↵It's fine, I'm going now.
+[IM0418-0029] Pen Pen -> anyone
+JP: ………。$m↵ペンペンは、ため息を吐いている。
+EN: ……$m↵Pen Pen is sighing.
+
+### IM0419  怒る   [Conversation]
+[IM0419-0001] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 言っておきますけど、↵不愉快なのはこっちですからね！
+EN: Just so you know,↵I'm the one who's displeased!
+[IM0419-0002] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 言っとくけど、↵不愉快なのはこっちだからね！
+EN: Just so you know,↵I'm the one who's displeased!
+[IM0419-0003] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あぁ？そっちに非がないと↵言い切れるんですか？
+EN: Huh? Can you say for certain↵you're not in the wrong?
+[IM0419-0004] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あぁ？↵何よ、そっちが悪くないって↵言い切れるっての？
+EN: Huh?↵What, can you say for certain↵that you're not in the wrong?
+[IM0419-0005] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: …悪いのは、そっちでしょ？
+EN: ...The one at fault is you, right?
+[IM0419-0006] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 悪いのは、あなたよ。
+EN: The one at fault is you.
+[IM0419-0007] Misato -> Gendo / Fuyutsuki
+JP: 謝るのは、↵そちらの方ですからね！！
+EN: The one who should apologize↵is you!!
+[IM0419-0008] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ちょっと、↵謝るのはそっちの方だからね！！
+EN: Hey, you're the one↵who should apologize!!
+[IM0419-0009] Gendo -> anyone
+JP: 黙れ！↵こっちが不愉快だ！！
+EN: Shut up!↵You're annoying me!!
+[IM0419-0010] Fuyutsuki -> anyone
+JP: やかましい！↵もう、下がれ！！
+EN: Quiet!↵Now, step back!!
+[IM0419-0011] Ritsuko -> Gendo / Fuyutsuki
+JP: 言わせてもらいますけど、↵つまらない事で↵近づかないで下さい！
+EN: Let me say this, don't come near↵me over trivial things, please!
+[IM0419-0012] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 言わせてもらうけど、↵つまらない事で↵近づかないでくれる！
+EN: Let me just say it:↵don't come near me↵over trivial things!
+[IM0419-0013] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そっちが失礼なんですよ！！↵わからないんですか！？
+EN: You're the rude one!!↵Don't you get it!?
+[IM0419-0014] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そっちが失礼なのよ！！↵わからないの！？
+EN: You're the rude one!!↵Don't you get it!?
+[IM0419-0015] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: ああ、気分が悪くなった…。↵どうしてくれるんですか？
+EN: Ah, I've gotten sick...↵What are you going to do about it?
+[IM0419-0016] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ああ、気分が悪くなった…。↵どうしてくれるんだよっ！
+EN: Ah, I feel sick now...↵What are you going to do about it!
+[IM0419-0017] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: ああ、だからそんな馬鹿らしい話、↵したくないですよ。
+EN: Ah, that's why I don't want to↵talk such nonsense.
+[IM0419-0018] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ああ、だからそんな馬鹿らしい話、↵したくないんだよ。
+EN: Ah, that's why I didn't want to↵talk about such a stupid thing.
+[IM0419-0019] Kaji -> Gendo / Fuyutsuki
+JP: まだ何かあるんですか！？↵いい加減にして下さいよ！！
+EN: Is there still something!?↵Enough already, please!!
+[IM0419-0020] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: まだ何かあるのか！？↵いい加減にしてくれよ！！
+EN: There's still more!?↵Give it a rest already!!
+[IM0419-0021] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そんな事より、↵邪魔なんですけど！！
+EN: Never mind that,↵you're in the way!!
+[IM0419-0022] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そんな事より、↵そこ邪魔なのよ！！
+EN: Never mind that,↵you're in the way there!!
+[IM0419-0023] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: ごちゃごちゃうるさいですわ！↵文句なら、穴掘って穴ン中ンでも↵叫んどったらええやないですか。
+EN: Stop your yammering! If you've↵got complaints, dig a hole and↵shout them down in the hole.
+[IM0419-0024] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ごちゃごちゃうるさいわ！↵文句なら、穴掘って、穴ン中ンでも↵叫んどれっちゅうねん！！
+EN: Stop your yammering! If you've↵got complaints, dig a hole and↵shout them down in the hole!!
+[IM0419-0025] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 俺はね、思った事を↵言っただけです！！↵大体、そっちが悪いってのに！
+EN: I just said what I↵thought!!↵Anyway, you're the one at fault!
+[IM0419-0026] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 俺はね、思った事を言っただけ！！↵大体そっちが悪いってのに、↵なに噛み付いてるんだよ！
+EN: I just said what I thought!!↵Anyway, you're the one$n↵at fault, so what are↵you snapping at me for!
+[IM0419-0027] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: ほら、そこどいて下さい。↵付き合っていられませんよ！↵…どいて下さいよ！！
+EN: Come on, move aside, please.↵I can't deal with this!↵...Move, please!!
+[IM0419-0028] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ほら、そこどいて。↵付き合っていられないよ！↵…どいてって言ってるだろ！！
+EN: Come on, move aside.↵I can't deal with this!↵...I said move!!
+[IM0419-0029] Pen Pen -> anyone
+JP: クワァ～ゥ、クァックァ。$m↵ペンペンは、↵何か言い返しているようだ。
+EN: Kwaa~u, kwack kwa.$m↵Pen Pen seems to talk↵back.
+
+### IM0420  無視して離れる   [Conversation]
+[IM0420-0001] Shinji / Asuka / Rei / Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen -> anyone
+JP: ………。$m↵$aは、無視して離れた。
+EN: .........$m↵$a ignores you and walks off.

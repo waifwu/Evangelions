@@ -1,0 +1,189 @@
+:root {
+  color-scheme:dark;
+  --ink:#020719;
+  --gold:#ffdd6a;
+  --line:#334974;
+  --serif:"Times New Roman",Times,serif;
+  font-family:"Helvetica Neue",Arial,sans-serif;
+  color:#fff;
+  background:var(--ink)
+}
+*{box-sizing:border-box}
+body,h1,h2,h3,p,figure{margin:0}
+[hidden]{display:none!important}
+.sr,.symbols{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(100%)}
+button,input{color:inherit;font:inherit}
+button{background:none;border:0;padding:0;cursor:pointer;touch-action:manipulation}
+button:disabled{opacity:.45;cursor:default}
+button:active:not(:disabled){filter:brightness(.8)}
+:focus-visible{outline:2px solid #99eeff;outline-offset:-3px}
+button svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round}
+
+/* The PS2 title screen. --u and --v are the width and height of one of its 512 x 448 pixels on a 4:3 picture that
+   fits the window; title.js puts everything in its place with them. */
+#gate{
+  --u:min(100vw/512,100dvh/384);
+  --v:calc(var(--u)*6/7);
+  --size:1;
+  position:relative;isolation:isolate;height:100dvh;overflow:hidden;cursor:default;
+  background:linear-gradient(125deg,#000 12%,#00113f 45%,#0036d8)
+}
+#smoke{position:absolute;inset:0;width:100%;height:100%;visibility:hidden}
+#smoke.ready{visibility:visible}
+#stage{
+  position:absolute;left:50%;top:50%;translate:-50% -50%;
+  width:calc(var(--u)*512);height:calc(var(--v)*448)
+}
+/* In a window taller than it is wide the words are larger, and the places are in title.js. */
+@media(max-aspect-ratio:4/5){
+  #gate{--u:min(100vw/320,100dvh/480);--size:1.4}
+  #stage{width:calc(var(--u)*320);height:calc(var(--v)*560)}
+}
+#stage>:not(canvas),.option,#any,h1 img{position:absolute;left:0;top:0;transform-origin:0 0}
+#stage svg{display:block;width:100%;height:100%;overflow:visible;fill:#fff;stroke:none;font:bold 16px var(--serif)}
+#any{width:calc(var(--u)*174*var(--size));height:calc(var(--v)*20*var(--size))}
+#any:before{content:"";position:absolute;inset:calc(var(--v)*-16) 0}
+#credits{width:calc(var(--u)*280);height:calc(var(--v)*60)}
+#credits svg{paint-order:stroke;stroke:#000;stroke-width:2.6;stroke-linejoin:round}
+.tall #credits{width:calc(var(--u)*308);height:calc(var(--v)*66)}
+.option{
+  width:calc(var(--u)*150*var(--size));height:calc(var(--v)*40*var(--size));visibility:hidden
+}
+/* The commands are 60 apart, and each can be hit over all of its 60. */
+.option:before{content:"";position:absolute;inset:calc(var(--v)*-10*var(--size)) 0}
+/* Half on the PS2, where the brightest smoke leaves them too faint to read. */
+.option svg{opacity:.6}
+.option.selected svg{opacity:1}
+.option:focus-visible{outline:none}
+#ring{position:fixed;left:50%;top:50%;translate:-50% -50%;width:100vw;height:100dvh;pointer-events:none}
+h1{pointer-events:none}
+h1 img{width:calc(var(--u)*480);height:calc(var(--v)*168);max-width:none}
+h1 img[alt=""]{opacity:.25}
+.tools{position:absolute;right:max(1%,env(safe-area-inset-right));top:max(1%,env(safe-area-inset-top));display:flex}
+.tool{width:44px;height:44px;display:grid;place-items:center;color:#cee3ff}
+.tools .tool{color:#ffffffa6}
+.tool:hover,.tools .tool:hover,.tools .tool:focus-visible{color:#fff}
+.tool:not(.tools *):hover,.tool:not(.tools *):focus-visible{background:#3465ad66}
+#curtain{position:absolute;inset:0;background:#000;pointer-events:none}
+noscript{position:absolute;inset:auto 0 12%;text-align:center}
+@media(prefers-reduced-motion:reduce){
+  #motion{display:none}
+}
+
+/* Opened from an iPhone's Home Screen, a page that is lower than the screen gets a screen lower by the status bar, even
+   where there is none: with the title hidden, the film and the game ended above a strip of nothing. */
+@media(display-mode:standalone),(display-mode:fullscreen){html{min-height:100lvh}}
+#cinema{position:fixed;inset:0;background:black;display:grid;place-items:center}
+#cinema.idle{cursor:none}
+#screen{position:relative;width:min(100vw,133.333dvh);aspect-ratio:4/3;container-type:size}
+video{display:block;width:100%;height:100%;object-fit:fill}
+/* Karaoke.  The two copies of a line lie on each other: the dark edge below, the letters above, light blue
+   until they are sung and then blue. */
+#words{
+  position:absolute;inset:auto 0 6cqh;display:grid;grid-template-columns:100%;text-align:center;
+  font:400 5cqh/1.3 "Hoefler Text","EB Garamond",Garamond,Georgia,"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;
+  letter-spacing:.015em
+}
+#words p{grid-area:1/1;padding:0 5%;text-wrap:balance}
+#words i{font-style:normal;white-space:pre-wrap}
+.edge{color:#021038;-webkit-text-stroke:.12em #021038;stroke-linejoin:round;text-shadow:0 0 .22em #021038,0 .04em .1em #021038}
+.ink i{
+  color:transparent;-webkit-background-clip:text;background-clip:text;
+  background-image:linear-gradient(#58b4ff 25%,#2f88ff 60%,#1d69f2 85%),linear-gradient(#c2e7ff,#c2e7ff);
+  background-size:0 100%,100% 100%;background-repeat:no-repeat
+}
+#skip{position:absolute;right:max(20px,env(safe-area-inset-right));top:max(20px,env(safe-area-inset-top));height:44px;display:flex;align-items:center;gap:10px;padding:0 15px;background:#080809db;border:1px solid #fff9}
+#skip svg{width:18px}
+#skip{transition:opacity .3s}
+.idle #skip{opacity:0}
+#loading{position:absolute;background:var(--ink);padding:18px;text-align:center;max-width:90vw}
+#game{position:fixed;inset:0;width:100%;height:100%;border:0;background:#000}
+#game[data-wait]{visibility:hidden}
+
+/* Gold rules and navy panels follow the in-game system menu. */
+body:has(dialog[open]){overflow:hidden}
+dialog{
+  padding:0;max-width:none;max-height:none;width:min(1120px,94vw);height:min(850px,94dvh);
+  color:white;border:1px solid #b39446;background:#040e29
+}
+dialog[open]{display:flex;flex-direction:column}
+dialog::backdrop{background:#000418bc}
+dialog header,.modes,.paging{display:flex;align-items:center}
+dialog header{flex:none;gap:20px;background:#020719;padding:6px 10px 6px 24px;border-bottom:2px solid var(--gold)}
+h2{font:italic bold 30px/1 var(--serif);color:var(--gold);margin-right:auto}
+.modes button,.paging button,#contents{min-height:44px;padding:0 16px;font-size:16px;font-weight:bold}
+.modes button{color:#b5c5e1}
+.modes [aria-pressed=true]{color:white;box-shadow:inset 0 -3px #77eeff}
+.modes button:hover,.paging button:enabled:hover,#contents:hover,.index button:hover{background:#1d3867}
+.reader{display:grid;grid-template-columns:26% 1fr;min-height:0;flex:1}
+.library,.chapter{display:flex;flex-direction:column;min-height:0;min-width:0}
+.library{border-right:1px solid var(--line);background:#02091b}
+input{margin:18px 16px 4px;min-width:0;min-height:44px;padding:0 10px;background:#111f40;border:1px solid #657da7;border-radius:0}
+input::placeholder{color:#b7c6e5}
+.index,article{overflow-y:auto;overscroll-behavior:contain;scrollbar-color:#647ca9 #020719;scrollbar-width:thin}
+.index{padding-bottom:16px}
+.index h3{color:var(--gold);margin:17px 17px 5px;font:italic bold 21px var(--serif)}
+.index button{display:flex;width:100%;align-items:baseline;min-height:44px;padding:11px 17px;gap:12px;font-size:16px;line-height:1.35;text-align:left}
+.index button span{font:14px monospace;color:#9cb6dc}
+.index button[aria-current]{background:#163b72;color:white;box-shadow:inset 0 0 0 1px #77eeff}
+.index button[aria-current] span{color:#8bf9ff}
+.index p{padding:16px;line-height:1.5}
+article{flex:1;padding:18px clamp(14px,2.4vw,36px)}
+article:focus-visible{outline:0}
+article:focus-visible #topic-title{color:#c8f6ff}
+#topic-title{font:bold clamp(26px,2.6vw,40px)/1.05 var(--serif);margin:0 auto 14px;letter-spacing:-.025em}
+#scene,#guide:not(.reference) #topic-title,#guide:not(.reference) #copy{width:min(100%,max(490px,calc((94dvh - 330px)*1.766)));margin-inline:auto}
+#scene{position:relative;aspect-ratio:480/272;background:black;outline:1px solid #6889af}
+/* Some of the pictures were cut out of the page with the round corners of a window; what shone through there is cut off. */
+#scene img{display:block;width:100%;height:100%;clip-path:inset(0 round .8%)}
+.pin{
+  display:inline-grid;place-items:center;flex:none;width:1.55em;height:1.55em;border-radius:50%;
+  font:bold 16px/1 Arial,sans-serif;background:#ffdf63;color:#150c01
+}
+#markers .pin{position:absolute;transform:translate(-50%,-50%);box-shadow:0 0 0 2px #00091a,0 0 0 3px #ffe}
+#copy p{font-size:clamp(16px,1.25vw,19px);line-height:1.48;margin-top:.8em;color:#eaf2ff}
+#guide:not(.reference) #copy p{display:flex;align-items:baseline;gap:12px}
+kbd{display:inline-block;min-width:1.6em;text-align:center;background:#d7f6ff;border-bottom:2px solid #6dafe0;color:#051233;font:bold .92em/1.38 Arial,sans-serif;padding-inline:.32em;border-radius:3px}
+.reference article{padding:clamp(25px,4vw,54px)}
+.reference #copy p{line-height:1.6;font-size:clamp(17px,1.5vw,21px)}
+.reference #copy{container-type:inline-size}
+table{width:100%;margin-top:1.2em;border-collapse:collapse;font-size:clamp(16px,1.3vw,19px);line-height:1.45;color:#eaf2ff}
+thead th{color:var(--gold);font:italic bold 1.1em var(--serif)}
+th,td{text-align:left;vertical-align:baseline;border-bottom:1px solid var(--line);padding:9px 18px 9px 0}
+tbody th{font-weight:bold}
+@container (width < 560px){
+  /* Three columns are too many here: each row becomes a block headed by its first cell. */
+  table:has(th:nth-child(3)) :is(tbody,tr,th,td){display:block;border:none;padding:0}
+  table:has(th:nth-child(3)) thead{display:none}
+  table:has(th:nth-child(3)) tr{border-bottom:1px solid var(--line);padding:12px 0}
+  table:has(th:nth-child(3)) tr :nth-child(2)::before{content:attr(data-column) " "}
+}
+.paging{border-top:1px solid var(--line);padding:4px 12px;justify-content:space-between}
+.paging button,#contents{color:var(--gold)}
+#count{color:#d6e7ff;font-variant-numeric:tabular-nums}
+#contents{display:none}
+@media(max-width:700px){
+  #guide{width:100%;height:100dvh;border:none}
+  .reader{display:flex}
+  .library,.chapter{flex:1}
+  #guide:not(.reading) .chapter,#guide.reading .library{display:none}
+  #contents{display:block;align-self:flex-start}
+  article,.reference article{padding:4px 16px 18px}
+  dialog header{padding:4px 6px 4px 16px;gap:0}
+  #guide h2{position:absolute;clip-path:inset(100%)}
+  .modes{margin-right:auto}
+  .modes button,.paging button{font-size:15px;padding:0 10px}
+  .paging{padding:4px 6px max(4px,env(safe-area-inset-bottom))}
+  #markers .pin{font-size:clamp(11px,3vw,15px)}
+}
+@media(max-height:540px){
+  dialog header{padding-block:0}
+  .paging{padding-block:0}
+  #guide{width:100%;height:100dvh}
+  #guide:not(.reference) article{padding-top:6px}
+}
+@media(max-width:420px) and (max-height:660px){
+  #copy p{font-size:15px;line-height:1.35;margin-top:10px}
+  #guide:not(.reference) #copy p{gap:8px}
+  #topic-title{margin-bottom:9px;font-size:23px}
+}

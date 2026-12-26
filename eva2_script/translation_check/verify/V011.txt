@@ -1,0 +1,418 @@
+=== FINDING 1 ===
+id: IM0209-0006    kind: Conversation    scene: IM0209 勉強の邪魔をする    speaker: Asuka -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+rows before it:
+    [IM0209-0004] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: お勉強ですか？↵私、わかるかも。↵見てあげましょうか？ | EN: Studying?↵I might understand it.↵Shall I take a look?
+    [IM0209-0005] Asuka -> Misato | JP: ふうん、勉強なの。↵確かにミサトには必要だわね。$n↵頭に入れても、すぐ知恵が↵出ていってしまいそうだし。 | EN: Hmm, studying, huh.↵Misato does certainly need it.$n↵Even if she gets it into↵her head, the knowledge↵seems to slip right out.
+THE ROW:
+    JP: 勉強？↵セコイことやってるわねー。↵そんなの簡単じゃない。
+    EN: Are you studying?↵Doesn't seem to be going well.
+rows after it:
+    [IM0209-0007] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 仕事ですか？ | EN: Hmm, you're doing↵this kind of thing?
+    [IM0209-0008] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 勉強してるの？↵進んでないみたいね。 | EN: Is it work?
+first reviewer says (misaligned, confidence high): JP: 'Studying? What a petty thing to be doing. That stuff's easy.' EN is Rei's IM0209-0008 line ('Are you studying? Doesn't seem to be going well.').
+first reviewer's suggested English: Studying?↵Doing something so tedious.↵That's easy, isn't it.
+
+=== FINDING 2 ===
+id: IM0209-0007    kind: Conversation    scene: IM0209 勉強の邪魔をする    speaker: Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+rows before it:
+    [IM0209-0005] Asuka -> Misato | JP: ふうん、勉強なの。↵確かにミサトには必要だわね。$n↵頭に入れても、すぐ知恵が↵出ていってしまいそうだし。 | EN: Hmm, studying, huh.↵Misato does certainly need it.$n↵Even if she gets it into↵her head, the knowledge↵seems to slip right out.
+    [IM0209-0006] Asuka -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 勉強？↵セコイことやってるわねー。↵そんなの簡単じゃない。 | EN: Are you studying?↵Doesn't seem to be going well.
+THE ROW:
+    JP: 仕事ですか？
+    EN: Hmm, you're doing↵this kind of thing?
+rows after it:
+    [IM0209-0008] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 勉強してるの？↵進んでないみたいね。 | EN: Is it work?
+    [IM0209-0009] Misato -> Gendo / Fuyutsuki | JP: あら、調べ物ですか？ | EN: Oh, looking something up?
+first reviewer says (misaligned, confidence high): JP: 'Is it work?' EN 'Hmm, you're doing this kind of thing?' is Maya's IM0209-0016 line.
+first reviewer's suggested English: Is it work?
+
+=== FINDING 3 ===
+id: IM0209-0008    kind: Conversation    scene: IM0209 勉強の邪魔をする    speaker: Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+rows before it:
+    [IM0209-0006] Asuka -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 勉強？↵セコイことやってるわねー。↵そんなの簡単じゃない。 | EN: Are you studying?↵Doesn't seem to be going well.
+    [IM0209-0007] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 仕事ですか？ | EN: Hmm, you're doing↵this kind of thing?
+THE ROW:
+    JP: 勉強してるの？↵進んでないみたいね。
+    EN: Is it work?
+rows after it:
+    [IM0209-0009] Misato -> Gendo / Fuyutsuki | JP: あら、調べ物ですか？ | EN: Oh, looking something up?
+    [IM0209-0010] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: あら、オベンキョ中？↵見せて、見せて～。 | EN: Oh, studying?↵Let me see, let me see~.
+first reviewer says (misaligned, confidence high): JP: 'Are you studying? Doesn't seem to be going well.' EN 'Is it work?' is the translation of IM0209-0007.
+first reviewer's suggested English: Are you studying?↵Doesn't seem to be going well.
+
+=== FINDING 4 ===
+id: IM0209-0015    kind: Conversation    scene: IM0209 勉強の邪魔をする    speaker: Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+rows before it:
+    [IM0209-0013] Ritsuko -> Gendo / Fuyutsuki | JP: あら、調べもの…。↵お仕事中ですか？ | EN: Oh, looking something up...↵Are you working?
+    [IM0209-0014] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 勉強中かしら？↵大変ね。 | EN: Studying, are you?↵Sounds rough.
+THE ROW:
+    JP: 調べ物ですか？
+    EN: Oh, studying? Tell me if↵there's anything you don't get.
+rows after it:
+    [IM0209-0016] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: ふうん、こんなのやってるの？ | EN: Looking something up?
+    [IM0209-0017] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji | JP: 調べ物ですか？↵お手伝いしましょうか？ | EN: Looking something up?↵Shall I help?
+first reviewer says (misaligned, confidence high): JP: 'Looking something up?' EN 'Oh, studying? Tell me if there's anything you don't get.' is Hikari's IM0209-0024 line.
+first reviewer's suggested English: Looking something up?
+
+=== FINDING 5 ===
+id: IM0209-0016    kind: Conversation    scene: IM0209 勉強の邪魔をする    speaker: Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+rows before it:
+    [IM0209-0014] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 勉強中かしら？↵大変ね。 | EN: Studying, are you?↵Sounds rough.
+    [IM0209-0015] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 調べ物ですか？ | EN: Oh, studying? Tell me if↵there's anything you don't get.
+THE ROW:
+    JP: ふうん、こんなのやってるの？
+    EN: Looking something up?
+rows after it:
+    [IM0209-0017] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji | JP: 調べ物ですか？↵お手伝いしましょうか？ | EN: Looking something up?↵Shall I help?
+    [IM0209-0018] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 勉強かい？↵マンガ読んでるんじゃないか？ | EN: Studying?↵Aren't you reading manga?
+first reviewer says (misaligned, confidence high): JP: 'Hmm, you're doing this kind of thing?' EN 'Looking something up?' is the translation of IM0209-0015.
+first reviewer's suggested English: Hmm, you're doing↵this kind of thing?
+
+=== FINDING 6 ===
+id: IM0209-0023    kind: Conversation    scene: IM0209 勉強の邪魔をする    speaker: Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+rows before it:
+    [IM0209-0021] Kaji -> Gendo / Fuyutsuki | JP: お勉強の時間でしたか。↵それとも、将棋の研究ですかな？ | EN: Was it study time?↵Or shogi research, perhaps?
+    [IM0209-0022] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: お、勉強か。↵いい心がけだ、ハハハハハ…。 | EN: Oh, hitting the books?↵Good attitude, hahahaha...
+THE ROW:
+    JP: ふうん、大人になっても↵勉強って終わらないんですね。↵すごーい。
+    EN: Why are you studying so seriously?
+rows after it:
+    [IM0209-0024] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: あら、勉強中？↵わからないことがあったら言ってよ。 | EN: Hmm, so studying doesn't end↵even when you become an adult.↵Amazing~.
+    [IM0209-0025] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 勉強ですか？↵何か難しそうですねえ。↵ワシにはさっぱりわかりまへんわ。 | EN: Studying?↵Show me a little too.
+first reviewer says (misaligned, confidence high): JP: 'Hmm, so studying doesn't end even when you're an adult. Amazing.' EN 'Why are you studying so seriously?' is Toji's IM0209-0026 line.
+first reviewer's suggested English: Hmm, so studying doesn't end↵even when you become an adult.↵Amazing~.
+
+=== FINDING 7 ===
+id: IM0209-0024    kind: Conversation    scene: IM0209 勉強の邪魔をする    speaker: Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+rows before it:
+    [IM0209-0022] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: お、勉強か。↵いい心がけだ、ハハハハハ…。 | EN: Oh, hitting the books?↵Good attitude, hahahaha...
+    [IM0209-0023] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: ふうん、大人になっても↵勉強って終わらないんですね。↵すごーい。 | EN: Why are you studying so seriously?
+THE ROW:
+    JP: あら、勉強中？↵わからないことがあったら言ってよ。
+    EN: Hmm, so studying doesn't end↵even when you become an adult.↵Amazing~.
+rows after it:
+    [IM0209-0025] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 勉強ですか？↵何か難しそうですねえ。↵ワシにはさっぱりわかりまへんわ。 | EN: Studying?↵Show me a little too.
+    [IM0209-0026] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 何マジメに勉強なんかしてんねや？ | EN: Studying?↵Looks pretty hard.↵I don't get any of it.
+first reviewer says (misaligned, confidence high): JP: 'Oh, studying? Tell me if there's anything you don't get.' EN is the translation of IM0209-0023 (adults still studying), which makes no sense addressed to children.
+first reviewer's suggested English: Oh, studying? Tell me if↵there's anything you don't get.
+
+=== FINDING 8 ===
+id: IM0209-0025    kind: Conversation    scene: IM0209 勉強の邪魔をする    speaker: Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+rows before it:
+    [IM0209-0023] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: ふうん、大人になっても↵勉強って終わらないんですね。↵すごーい。 | EN: Why are you studying so seriously?
+    [IM0209-0024] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: あら、勉強中？↵わからないことがあったら言ってよ。 | EN: Hmm, so studying doesn't end↵even when you become an adult.↵Amazing~.
+THE ROW:
+    JP: 勉強ですか？↵何か難しそうですねえ。↵ワシにはさっぱりわかりまへんわ。
+    EN: Studying?↵Show me a little too.
+rows after it:
+    [IM0209-0026] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 何マジメに勉強なんかしてんねや？ | EN: Studying?↵Looks pretty hard.↵I don't get any of it.
+    [IM0209-0027] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: うわー、何語だろう？↵読めない字の方が多い…。↵勉強中ですか？ | EN: Ah, that...↵is it that hard?
+first reviewer says (misaligned, confidence high): JP: 'Studying? Looks pretty hard. I can't make heads or tails of it.' EN 'Studying? Show me a little too.' is Kensuke's IM0209-0028 line.
+first reviewer's suggested English: Studying?↵Looks pretty hard.↵I don't get any of it.
+
+=== FINDING 9 ===
+id: IM0209-0026    kind: Conversation    scene: IM0209 勉強の邪魔をする    speaker: Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+rows before it:
+    [IM0209-0024] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: あら、勉強中？↵わからないことがあったら言ってよ。 | EN: Hmm, so studying doesn't end↵even when you become an adult.↵Amazing~.
+    [IM0209-0025] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 勉強ですか？↵何か難しそうですねえ。↵ワシにはさっぱりわかりまへんわ。 | EN: Studying?↵Show me a little too.
+THE ROW:
+    JP: 何マジメに勉強なんかしてんねや？
+    EN: Studying?↵Looks pretty hard.↵I don't get any of it.
+rows after it:
+    [IM0209-0027] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: うわー、何語だろう？↵読めない字の方が多い…。↵勉強中ですか？ | EN: Ah, that...↵is it that hard?
+    [IM0209-0028] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 勉強？↵俺にもちょこっと見せてよ。 | EN: Whoa, what language is this?↵More letters I can't read↵than can... Are you studying?
+first reviewer says (misaligned, confidence high): JP: 'Why are you studying so seriously?' EN is the translation of IM0209-0025 ('Looks pretty hard. I don't get any of it.').
+first reviewer's suggested English: Why are you studying↵so seriously?
+
+=== FINDING 10 ===
+id: IM0209-0027    kind: Conversation    scene: IM0209 勉強の邪魔をする    speaker: Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+rows before it:
+    [IM0209-0025] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 勉強ですか？↵何か難しそうですねえ。↵ワシにはさっぱりわかりまへんわ。 | EN: Studying?↵Show me a little too.
+    [IM0209-0026] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 何マジメに勉強なんかしてんねや？ | EN: Studying?↵Looks pretty hard.↵I don't get any of it.
+THE ROW:
+    JP: うわー、何語だろう？↵読めない字の方が多い…。↵勉強中ですか？
+    EN: Ah, that...↵is it that hard?
+rows after it:
+    [IM0209-0028] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 勉強？↵俺にもちょこっと見せてよ。 | EN: Whoa, what language is this?↵More letters I can't read↵than can... Are you studying?
+    [IM0209-0029] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 勉強中ですか？↵ああ、これなら僕にもわかるかも↵しれない…。 | EN: Could you be quiet?
+first reviewer says (misaligned, confidence high): JP: 'Whoa, what language is this? More letters I can't read than I can... Are you studying?' EN 'Ah, that... is it that hard?' is Kaworu's IM0209-0030 line.
+first reviewer's suggested English: Whoa, what language is this?↵More letters I can't read↵than can... Are you studying?
+
+=== FINDING 11 ===
+id: IM0209-0028    kind: Conversation    scene: IM0209 勉強の邪魔をする    speaker: Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+rows before it:
+    [IM0209-0026] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 何マジメに勉強なんかしてんねや？ | EN: Studying?↵Looks pretty hard.↵I don't get any of it.
+    [IM0209-0027] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: うわー、何語だろう？↵読めない字の方が多い…。↵勉強中ですか？ | EN: Ah, that...↵is it that hard?
+THE ROW:
+    JP: 勉強？↵俺にもちょこっと見せてよ。
+    EN: Whoa, what language is this?↵More letters I can't read↵than can... Are you studying?
+rows after it:
+    [IM0209-0029] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 勉強中ですか？↵ああ、これなら僕にもわかるかも↵しれない…。 | EN: Could you be quiet?
+    [IM0209-0030] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: ああ、それ…↵そんなに難しいかな？ | EN: Are you studying?↵Ah, this I might be able to↵understand too...
+first reviewer says (misaligned, confidence high): JP: 'Studying? Show me a bit too.' EN is the translation of IM0209-0027 ('Whoa, what language is this?...').
+first reviewer's suggested English: Studying?↵Show me a little too.
+
+=== FINDING 12 ===
+id: IM0209-0029    kind: Conversation    scene: IM0209 勉強の邪魔をする    speaker: Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+rows before it:
+    [IM0209-0027] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: うわー、何語だろう？↵読めない字の方が多い…。↵勉強中ですか？ | EN: Ah, that...↵is it that hard?
+    [IM0209-0028] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 勉強？↵俺にもちょこっと見せてよ。 | EN: Whoa, what language is this?↵More letters I can't read↵than can... Are you studying?
+THE ROW:
+    JP: 勉強中ですか？↵ああ、これなら僕にもわかるかも↵しれない…。
+    EN: Could you be quiet?
+rows after it:
+    [IM0209-0030] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: ああ、それ…↵そんなに難しいかな？ | EN: Are you studying?↵Ah, this I might be able to↵understand too...
+    [IM0209-0031] Pen Pen -> anyone | JP: クワァ～、クワァ～↵クァクァクァ！$m↵ペンペンは、勉強の邪魔をしている。 | EN: Kwaa~, kwaa~↵kwa kwa kwa!$m↵Pen Pen disrupts your↵studying.
+first reviewer says (misaligned, confidence high): JP: 'Are you studying? Ah, I might be able to understand this too...' EN 'Could you be quiet?' is Rei's IM0210-0006 line from another conversation.
+first reviewer's suggested English: Are you studying?↵Ah, this I might be able to↵understand too...
+
+=== FINDING 13 ===
+id: IM0209-0030    kind: Conversation    scene: IM0209 勉強の邪魔をする    speaker: Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+rows before it:
+    [IM0209-0028] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 勉強？↵俺にもちょこっと見せてよ。 | EN: Whoa, what language is this?↵More letters I can't read↵than can... Are you studying?
+    [IM0209-0029] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 勉強中ですか？↵ああ、これなら僕にもわかるかも↵しれない…。 | EN: Could you be quiet?
+THE ROW:
+    JP: ああ、それ…↵そんなに難しいかな？
+    EN: Are you studying?↵Ah, this I might be able to↵understand too...
+rows after it:
+    [IM0209-0031] Pen Pen -> anyone | JP: クワァ～、クワァ～↵クァクァクァ！$m↵ペンペンは、勉強の邪魔をしている。 | EN: Kwaa~, kwaa~↵kwa kwa kwa!$m↵Pen Pen disrupts your↵studying.
+first reviewer says (misaligned, confidence high): JP: 'Ah, that... is it really that hard?' EN is the translation of IM0209-0029 ('Are you studying? Ah, this I might be able to understand too...').
+first reviewer's suggested English: Ah, that...↵is it that hard?
+
+=== FINDING 14 ===
+id: IM0521-0003    kind: Conversation    scene: IM0521 さらにおだてる    speaker: Shinji -> Asuka / Rei / Hikari
+rows before it:
+    [IM0521-0001] Shinji -> Fuyutsuki / Hyuga / Aoba / Kaji | JP: 本当ですよ。↵男が惚れる男って言うのかな、↵すごく、好感持てます。 | EN: It's true. A man other men↵admire, I suppose. I think↵very highly of him.
+    [IM0521-0002] Shinji -> Misato / Ritsuko / Maya | JP: でも、今日は何だか↵見とれちゃって…。↵本当に綺麗だって、思ったんです。 | EN: But today I somehow got↵captivated... I thought↵you were really beautiful.
+THE ROW:
+    JP: ねぇ、街に出たら↵モデルにならない？　…って↵スカウトされるかもしんないよ。
+    EN: Hey, if I went into town I↵might get scouted. "Won't you↵model for us?" and all that.
+rows after it:
+    [IM0521-0004] Shinji -> Gendo / Toji / Kensuke / Kaworu / Pen Pen | JP: 本当だよ。↵僕なんて引き立て役みたいで、↵一緒にいるのが、辛いくらいさ。 | EN: It's true. I'm like a↵mere foil, it's almost↵painful being next to you.
+    [IM0521-0005] Asuka -> Fuyutsuki / Hyuga / Aoba / Kaji | JP: それに、そんな目で見たら、↵女性はみ～んなメロメロですよぉ。 | EN: And, if you look with eyes↵like that, all the women↵will be head over heels.
+first reviewer says (wrong_meaning, confidence high): Shinji is complimenting the girl he is speaking to: if YOU went into town you might get scouted as a model. The English makes Shinji say that he himself might get scouted.
+first reviewer's suggested English: Hey, if you went into town you↵might get scouted. "Won't you↵model for us?" and all that.
+
+=== FINDING 15 ===
+id: IM0612-0005    kind: Conversation    scene: IM0612 そんなこと言わずにあけてくれ    speaker: Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+rows before it:
+    [IM0612-0003] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: でも、すぐ帰るから…。↵開けてもらえませんか？ | EN: But, I'll go right away...↵Could you open up?
+    [IM0612-0004] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: すぐ帰るわ…。↵開けてもらえないの？ | EN: I'll go right away...↵Won't you open up?
+THE ROW:
+    JP: ケッチー！！↵長居するわけじゃないから↵開けなさいよー！
+    EN: Kaji!!↵I'm not staying long,↵so open up!
+rows after it:
+    [IM0612-0006] Gendo -> anyone | JP: …そう言うな、↵ここを開けてくれ。 | EN: …Don't say that,↵open up here.
+    [IM0612-0007] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: せっかく来たんだもの、↵ちょっと入れてくれない？ | EN: I came all this way,↵so won't you let me in for a bit?
+first reviewer says (wrong_meaning, confidence high): ケッチー is Misato calling the listener stingy ('Cheapskate!'). The English renders it as 'Kaji!!', naming Kaji, although this line is said to many different listeners.
+first reviewer's suggested English: Cheapskate!!↵I'm not staying long,↵so open up!
+
+=== FINDING 16 ===
+id: IM0673-0010    kind: Conversation    scene: IM0673 退院した受動者を気遣うセリフ    speaker: Aoba -> Shinji / Asuka / Rei / Toji / Kaworu
+rows before it:
+    [IM0673-0008] Maya -> Shinji / Asuka / Rei / Toji / Kaworu | JP: あらっ、もう大丈夫なの？ | EN: Oh, are you alright already?
+    [IM0673-0009] Hyuga -> Shinji / Asuka / Rei / Toji / Kaworu | JP: 退院おめでとう。↵でも、本当にもう大丈夫なのかい？ | EN: Congratulations on being↵discharged. But are↵you really okay now?
+THE ROW:
+    JP: もう、治ったんだ。↵でも、しばらくは無理しない方が↵いいよ。
+    EN: I'm all better now.↵But you'd better not overdo↵it for a while.
+rows after it:
+    [IM0673-0011] Kaji -> Shinji / Asuka / Rei / Toji / Kaworu | JP: よう、もういいのかい？↵心配したぞ。 | EN: Yo, are you better now?↵I was worried.
+    [IM0673-0012] Hikari -> Shinji / Asuka / Rei / Toji / Kaworu | JP: 少し、顔色悪くない？↵退院って、本当に大丈夫なの？ | EN: You look a little pale. Being↵discharged, are you really all↵right?
+first reviewer says (wrong_meaning, confidence high): Aoba is speaking to a pilot just discharged from hospital: もう、治ったんだ means "So you're better now" (about the listener). The English "I'm all better now" makes Aoba the one who recovered.
+first reviewer's suggested English: So you're all better now.↵But you'd better not overdo↵it for a while.
+
+=== FINDING 17 ===
+id: IM0803-0017    kind: Conversation    scene: IM0803 受動者に伝言を伝える    speaker: Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+rows before it:
+    [IM0803-0015] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji | JP: $oから、↵伝言を預かってますよ。 | EN: I've got a message↵from $o.
+    [IM0803-0016] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: $oから、↵伝言があるよ。 | EN: There's a message↵from $o.
+THE ROW:
+    JP: $oに、↵伝言を頼まれているのですが。
+    EN: I've been asked to pass a↵message to $o.
+rows after it:
+    [IM0803-0018] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: $oから、↵伝言があるんだけど。 | EN: There's a message↵from $o.
+    [IM0803-0019] Kaji -> Gendo / Fuyutsuki | JP: $oから、↵伝言を頼まれましてね。 | EN: I was asked to pass a message↵from $o.
+first reviewer says (wrong_meaning, confidence high): $oに伝言を頼まれている means Aoba was asked BY $o to deliver a message (to the listener); the English says he was asked to pass a message TO $o, reversing who the message is from.
+first reviewer's suggested English: $o asked me to pass↵along a message.
+
+=== FINDING 18 ===
+id: IM0805-0154    kind: Conversation    scene: IM0805 伝言の内容を伝える    speaker: Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+rows before it:
+    [IM0805-0152] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 言いにくいんですけど、↵あなたの事が嫌いだと言ってました。 | EN: It's hard to say, but↵they said they hate you.
+    [IM0805-0153] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 言いにくいんだけど、↵あなたの事が嫌いだと言ってたわ。 | EN: It's hard to say, but↵they said they hate you.
+THE ROW:
+    JP: そのまま伝えますけど…。↵何か嫌いやー、↵とか言うてましたよ。
+    EN: I'll pass it along as-is...↵'I just hate them,'↵is what they said.
+rows after it:
+    [IM0805-0155] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: そのまま伝えるけど…。↵何か嫌いやー！↵とか言うてたわ。 | EN: I'll pass it along as-is...↵'I just hate them!'↵is what they said.
+    [IM0805-0156] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: あなたが嫌い。↵それを伝えるようにって↵言われたんです。 | EN: They hate you.↵They asked me to↵pass that along.
+first reviewer says (wrong_meaning, confidence medium): The quoted message 何か嫌いやー is the sender saying they hate the listener; 'I just hate them' makes the sender hate some third party instead of the person being addressed.
+first reviewer's suggested English: I'll pass it along as-is...↵'I just hate you,'↵is what they said.
+
+=== FINDING 19 ===
+id: IM0805-0155    kind: Conversation    scene: IM0805 伝言の内容を伝える    speaker: Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+rows before it:
+    [IM0805-0153] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 言いにくいんだけど、↵あなたの事が嫌いだと言ってたわ。 | EN: It's hard to say, but↵they said they hate you.
+    [IM0805-0154] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: そのまま伝えますけど…。↵何か嫌いやー、↵とか言うてましたよ。 | EN: I'll pass it along as-is...↵'I just hate them,'↵is what they said.
+THE ROW:
+    JP: そのまま伝えるけど…。↵何か嫌いやー！↵とか言うてたわ。
+    EN: I'll pass it along as-is...↵'I just hate them!'↵is what they said.
+rows after it:
+    [IM0805-0156] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: あなたが嫌い。↵それを伝えるようにって↵言われたんです。 | EN: They hate you.↵They asked me to↵pass that along.
+    [IM0805-0157] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: あなたが嫌い。↵それを伝えるようにって↵言われたんだ。 | EN: They hate you.↵They asked me to↵pass that along.
+first reviewer says (wrong_meaning, confidence medium): The quoted message 何か嫌いやー！ is the sender saying they hate the listener; 'I just hate them!' points the hatred at a third party.
+first reviewer's suggested English: I'll pass it along as-is...↵'I just hate you!'↵is what they said.
+
+=== FINDING 20 ===
+id: IM0810-0018    kind: Conversation    scene: IM0810 資料、ありがとう    speaker: Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+rows before it:
+    [IM0810-0016] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 危険な事をさせたね…。↵でも、ありがとう。↵本当にありがとう…。 | EN: I made you do something↵dangerous... But, thank↵you. Thank you so much...
+    [IM0810-0017] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji | JP: 手に入ったんですね…。↵すごい…、↵ありがとうございます！ | EN: You got hold of it...↵Amazing...↵thank you!
+THE ROW:
+    JP: 手に入れたんだ…。↵君、すごいね。↵…ありがとう！
+    EN: I got it...↵You're amazing.↵...Thank you!
+rows after it:
+    [IM0810-0019] Kaji -> Gendo / Fuyutsuki | JP: ああ、感謝します…。 | EN: Ah, I'm grateful...
+    [IM0810-0020] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: すまない…、助かったよ。 | EN: Thanks...you were a big help.
+first reviewer says (wrong_meaning, confidence high): 手に入れたんだ…。君、すごいね。 means 'You got it... you're amazing' (the listener obtained it); the English says 'I got it', reversing who obtained the material.
+first reviewer's suggested English: You got it...↵You're amazing.↵...Thank you!
+
+=== FINDING 21 ===
+id: IM0902-0132    kind: Conversation    scene: IM0902 受動者に尋ねる    speaker: Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+rows before it:
+    [IM0902-0130] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今の気分だけど、どう？ | EN: (He really is the lowest...)
+    [IM0902-0131] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji | JP: 今のご気分についてですが、↵どうでしょうか？ | EN: Regarding your current↵state of mind, how are you?
+THE ROW:
+    JP: 今の気分はどうだい？
+    EN: Agony... true agony...↵That's the only way↵to describe it.
+rows after it:
+    [IM0902-0133] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji | JP: 今のご気分はいかがですか？ | EN: How are you feeling right now?
+    [IM0902-0134] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今の気分はどう？ | EN: Agony... true agony...↵That's the only way↵to describe it.
+first reviewer says (misaligned, confidence high): The Japanese is Hyuga asking how the listener is feeling right now. The English is an answer line ("Agony... true agony...") from a mood-reply row.
+first reviewer's suggested English: How are you feeling right now?
+
+=== FINDING 22 ===
+id: IM0902-0134    kind: Conversation    scene: IM0902 受動者に尋ねる    speaker: Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+rows before it:
+    [IM0902-0132] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今の気分はどうだい？ | EN: Agony... true agony...↵That's the only way↵to describe it.
+    [IM0902-0133] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji | JP: 今のご気分はいかがですか？ | EN: How are you feeling right now?
+THE ROW:
+    JP: 今の気分はどう？
+    EN: Agony... true agony...↵That's the only way↵to describe it.
+rows after it:
+    [IM0902-0135] Kaji -> Gendo / Fuyutsuki | JP: 今のご気分について、↵聞かせていただけないでしょうか？ | EN: Could you tell me how↵you are feeling right now?
+    [IM0902-0136] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今の気分はどうなんだ？ | EN: (He really is the lowest...)
+first reviewer says (misaligned, confidence high): The Japanese is Aoba asking how the listener is feeling now. The English is an answer line ("Agony... true agony...") from a mood-reply row.
+first reviewer's suggested English: How are you feeling now?
+
+=== FINDING 23 ===
+id: IM0902-0161    kind: Conversation    scene: IM0902 受動者に尋ねる    speaker: Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+rows before it:
+    [IM0902-0159] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今の体調だけど、どう？ | EN: How's your health, well?
+    [IM0902-0160] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji | JP: 今のご体調についてですが、↵どうでしょうか？ | EN: About your current physical↵condition, how is it?
+THE ROW:
+    JP: 今の体調はどうだい？
+    EN: I'm nervous...↵I can't settle down,↵and I just find myself$nacting restless.
+rows after it:
+    [IM0902-0162] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji | JP: 今の体調はいかがですか？ | EN: How is your health?
+    [IM0902-0163] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今の体調はどう？ | EN: I'm nervous...↵I can't settle down,↵and I just find myself$nacting restless.
+first reviewer says (misaligned, confidence high): The Japanese is Hyuga asking how the listener's physical condition is now. The English is an answer line about being nervous and restless.
+first reviewer's suggested English: How's your physical↵condition now?
+
+=== FINDING 24 ===
+id: IM0902-0163    kind: Conversation    scene: IM0902 受動者に尋ねる    speaker: Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+rows before it:
+    [IM0902-0161] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今の体調はどうだい？ | EN: I'm nervous...↵I can't settle down,↵and I just find myself$nacting restless.
+    [IM0902-0162] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji | JP: 今の体調はいかがですか？ | EN: How is your health?
+THE ROW:
+    JP: 今の体調はどう？
+    EN: I'm nervous...↵I can't settle down,↵and I just find myself$nacting restless.
+rows after it:
+    [IM0902-0164] Kaji -> Gendo / Fuyutsuki | JP: 今のご体調について、↵聞かせていただけないでしょうか？ | EN: Could you tell me about your↵current physical condition?
+    [IM0902-0165] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今の体調はどうなんだ？ | EN: (He really is the lowest...)
+first reviewer says (misaligned, confidence high): The Japanese is Aoba asking how the listener's physical condition is now. The English is an answer line about being nervous and restless.
+first reviewer's suggested English: How's your physical↵condition now?
+
+=== FINDING 25 ===
+id: IM0902-0179    kind: Conversation    scene: IM0902 受動者に尋ねる    speaker: Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+rows before it:
+    [IM0902-0177] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 今、何をしたい気分なんですか？ | EN: My heart's pounding...↵Ah... what is this?↵I'm extremely excited...
+    [IM0902-0178] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何をしたい気分？ | EN: What do you feel like↵doing right now?
+THE ROW:
+    JP: 今、何をしたい気分ですか？
+    EN: M-my heart's pounding...↵Ah... what is this?↵I'm extremely excited...
+rows after it:
+    [IM0902-0180] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何をしたい気分…？ | EN: What do you feel like↵doing right now...?
+    [IM0902-0181] Misato -> Gendo / Fuyutsuki | JP: 今、何をされたい気分ですか？ | EN: What do you feel like↵having done to you right now?
+first reviewer says (misaligned, confidence high): The Japanese is Rei politely asking what the listener feels like doing now. The English is an answer line about a pounding heart and excitement.
+first reviewer's suggested English: What do you feel↵like doing now?
+
+=== FINDING 26 ===
+id: IM0902-0184    kind: Conversation    scene: IM0902 受動者に尋ねる    speaker: Fuyutsuki -> anyone
+rows before it:
+    [IM0902-0182] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何をしたい気分なの？ | EN: M-my heart's pounding...↵Ah... what is this?↵I'm extremely excited...
+    [IM0902-0183] Gendo -> anyone | JP: 今、何をしたい気分なのか？ | EN: What kind of mood are↵you in right now?
+THE ROW:
+    JP: 今、何をしたい気分なのかな？
+    EN: My heart's pounding...↵Ah... what is this?↵I'm extremely excited...
+rows after it:
+    [IM0902-0185] Ritsuko -> Gendo / Fuyutsuki | JP: 今、何をされたい気分なので↵しょうか？ | EN: What kind of thing do you↵feel like having done to↵you right now?
+    [IM0902-0186] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何をしたい気分なの？ | EN: M-my heart's pounding...↵Ah... what is this?↵I'm extremely excited...
+first reviewer says (misaligned, confidence high): The Japanese is Fuyutsuki asking what the listener feels like doing now. The English is an answer line about a pounding heart and excitement.
+first reviewer's suggested English: What do you feel↵like doing now?
+
+=== FINDING 27 ===
+id: IM0905-0010    kind: Conversation    scene: IM0905 退院した受動者を気遣うセリフ    speaker: Aoba -> Shinji / Asuka / Rei / Toji / Kaworu
+rows before it:
+    [IM0905-0008] Maya -> Shinji / Asuka / Rei / Toji / Kaworu | JP: あらっ、もう大丈夫なの？ | EN: Oh, are you alright already?
+    [IM0905-0009] Hyuga -> Shinji / Asuka / Rei / Toji / Kaworu | JP: 退院おめでとう。↵でも、本当にもう大丈夫なのかい？ | EN: Congratulations on being↵discharged. But are↵you really okay now?
+THE ROW:
+    JP: もう、治ったんだ。↵でも、しばらくは↵無理しない方がいいよ。
+    EN: I'm all better now.↵But you'd better not↵overdo it for a while.
+rows after it:
+    [IM0905-0011] Kaji -> Shinji / Asuka / Rei / Toji / Kaworu | JP: よう、もういいのかい？↵心配したぞ。 | EN: Yo, are you better now?↵I was worried.
+    [IM0905-0012] Hikari -> Shinji / Asuka / Rei / Toji / Kaworu | JP: 少し、顔色悪くない？↵退院って、本当に大丈夫なの？ | EN: You look a little pale. Being↵discharged, are you really all↵right?
+first reviewer says (wrong_meaning, confidence high): In this block Aoba is checking on a pilot just discharged from hospital: もう、治ったんだ means 'So you're better now.' The English 'I'm all better now' makes Aoba the one who recovered.
+first reviewer's suggested English: So you're all better now.↵But you'd better not↵overdo it for a while.
+
+=== FINDING 28 ===
+id: IM1016-0004    kind: Conversation    scene: IM1016     speaker: Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+rows before it:
+    [IM1016-0002] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: それにしても、↵ファーストって大事にされてますね。↵あの子に何があるんですか？ | EN: But still, the First sure↵is treasured, huh. What's↵so special about that kid?
+    [IM1016-0003] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: ファーストって↵ひいきされてるわね。 | EN: The First sure gets↵favored.
+THE ROW:
+    JP: そういえば、何か任務を↵言い渡されると聞いていますが。↵まだ、いいんですか？
+    EN: Come to think of it, I heard↵you'll be handed some mission.↵Is it still not time yet?
+rows after it:
+    [IM1016-0005] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 私、明日か明後日、↵何か…任務があるみたいなの。 | EN: Tomorrow or the day after, I↵seem to have some...mission.
+    [IM1016-0006] Misato -> Gendo / Fuyutsuki | JP: そういえば、専用ゲートの準備は↵済んでおりますが…。↵まだ荷物は到着しないんですか？ | EN: Come to think of it, the↵dedicated gate preparations$n↵are complete, but… Has the↵cargo still not arrived?
+first reviewer says (wrong_meaning, confidence high): Rei says she has heard that she will be given a mission and asks whether she is still not needed yet (compare IM1016-0005). The English says the listener ("you") will be handed the mission.
+first reviewer's suggested English: Come to think of it, I heard↵I'll be handed some mission.↵Is it still not time yet?
+
+=== FINDING 29 ===
+id: MW-08-01812    kind: Diary phrase    scene: MW section 8     speaker: all
+rows before it:
+    [MW-08-01810] all | JP: をゲヒルンに連れてきた | EN: brought to Gehirn 
+    [MW-08-01811] all | JP: ＭＡＧＩシステムを完成させた | EN: completed MAGI system 
+THE ROW:
+    JP: に殺された
+    EN: was killed
+rows after it:
+    [MW-08-01813] all | JP: 自殺した | EN: suicide 
+    [MW-08-01814] all | JP: ゲヒルンが解体された | EN: Gehirn dissolved 
+first reviewer says (wrong_meaning, confidence medium): に殺された means the diarist was killed BY the named person. Joined to the name, the English 'was killed' says the named person was the one killed.
+first reviewer's suggested English: killed me
+
+=== FINDING 30 ===
+id: MW-08-01827    kind: Diary phrase    scene: MW section 8     speaker: all
+rows before it:
+    [MW-08-01825] all | JP: を呼び出した | EN: summoned 
+    [MW-08-01826] all | JP: 特別非常事態宣言を発令した | EN: declared emergency 
+THE ROW:
+    JP: から“先生”の所に預けられた
+    EN: was left with Sensei 
+rows after it:
+    [MW-08-01828] all | JP: チェロを始めた | EN: took up cello 
+    [MW-08-01829] all | JP: にチェロを褒められた | EN: praised my cello 
+first reviewer says (wrong_meaning, confidence medium): から“先生”の所に預けられた means the diarist was left with Sensei BY the named person. 'was left with Sensei' after the name says the named person was the one left there.
+first reviewer's suggested English: left me with Sensei

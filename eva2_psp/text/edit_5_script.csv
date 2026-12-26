@@ -1,0 +1,164 @@
+﻿jp,was,en,where
+"３
+様々な生活行動
+このゲームでは、様々な行動を生活の中で実行することが
+できます。
+行動は大きく分けると、他の人物とのコミュニケーション、
+特定場所での行動、一人で完結する行動に分けられます。$n
+行動によっては、ΑΤの条件（ΑΤが低すぎる／高すぎる）
+や、消費するインパルスが設定されており、その内容は行
+動選択肢に表示され、実行できない行動は灰色表示となり
+ます。$n
+また、そのときの時間や場所、感情や相手との人間関係な
+ど、様々なシチュエーションによっても実行可能な行動は
+変化します。
+いろんな場所で○ボタンを押して、いろんな行動を試して
+みましょう。
+","3
+Daily Actions
+In this game, you can perform many actions in daily life.
+Broadly, they divide into communication with others, actions at
+specific places, and actions done alone.$n
+Some actions have an AT condition (AT too low / too high) or
+an Impulse cost.
+These are shown in the action choices; actions you cannot
+perform are grayed out.$n
+The time, place, emotions, your relationship with others and
+many other situations also change what you can do.
+Press the ○ button in all sorts of places and try all sorts
+of actions.
+","3
+Daily Actions
+In this game, you can perform many actions in daily life.
+Broadly, they divide into communication with others, actions at
+specific places, and actions done alone.$n
+Some actions have an AT condition (AT too low / too high) or
+an Impulse cost.
+These are shown in the action choices; actions you cannot
+perform are grayed out.$n
+The time, place, emotions, your relationship with others and
+many other situations also change what you can do.
+Press the %1i button in all sorts of places and try all sorts
+of actions.
+",
+"４
+人間関係
+人間関係は、△ボタンでのシステムメニューの「人間関係」
+にて確認できます。
+人間関係は、相手への関心（横軸）と、相手への好意（縦
+軸）で表現されます。$n
+関心と好意は、相手へ何かしら行動を行うことで、その行
+動に応じて変化します。
+変化の様子は、人間関係の変化履歴としてポイントとして
+残ります。$n
+関心と好意は変化後、元の場所に戻ろうとします。
+これは、人間関係の表に表示されている透明の楕円が、円
+の形に戻ろうとするのにひきづられるためです。
+人間関係はすぐに変化させることはできませんので、長い
+スパンで仲良くなってください。$n
+また関心と好意は、関心は無し、好意は普通のポイントへ
+とゆっくり変化しています。
+長いことコミュニケーションを行わないキャラとは疎遠に
+なってしまうので注意してください。
+","4
+Relationships
+You can check relationships under ""Relations"" in the
+system menu (the △ button).
+A relationship is shown as interest (horizontal) and liking
+(vertical).$n
+Interest and liking change according to the actions you take
+toward someone.
+Each change is kept as a point in the relationship change
+history.$n
+After changing, interest and liking try to return to where they
+were.
+This is because they are dragged along as the clear ellipse
+on the chart tries to return to a circle.
+Relationships cannot change quickly, so get close over the long
+term.$n
+Interest and liking also drift slowly toward the point of no
+interest and neutral liking.
+Beware: you will drift apart from those you do not talk to for
+long.
+","4
+Relationships
+You can check relationships under ""Relations"" in the
+system menu (the %4i button).
+A relationship is shown as interest (horizontal) and liking
+(vertical).$n
+Interest and liking change according to the actions you take
+toward someone.
+Each change is kept as a point in the relationship change
+history.$n
+After changing, interest and liking try to return to where they
+were.
+This is because they are dragged along as the clear ellipse
+on the chart tries to return to a circle.
+Relationships cannot change quickly, so get close over the long
+term.$n
+Interest and liking also drift slowly toward the point of no
+interest and neutral liking.
+Beware: you will drift apart from those you do not talk to for
+long.
+",
+"４
+使徒への攻撃
+使徒への攻撃は、エヴァの射程範囲に使徒が入った状態で
+○ボタンを押し、攻撃コマンドを実行することで行われま
+す。$n
+エヴァの射程範囲は、エヴァ周囲にある半透明な扇状の範
+囲です。
+装備武器によりエヴァ前方にも半透明な範囲が発生し、こ
+れもエヴァの射程範囲となります。$n
+使徒への攻撃コマンドは、エヴァと使徒との位置によって
+も変化します。
+使徒を正面に位置しているならば、「プログナイフで突く」
+が行え、使徒が横に位置しているならば、「ミドルキック」
+が行えます。$n
+使徒からの攻撃もエヴァ同様、使徒の射程範囲にエヴァが
+入った状態で行われます。
+","4
+Attacking Angels
+To attack an Angel, press the ○ button while it
+is within the Eva's range and execute an attack command.$n
+An Eva's range is the translucent fan-shaped area
+around it.
+Depending on its weapon, a translucent area may also
+appear in front of the Eva; this is part of its range too.$n
+Attack commands also change with the positions of
+the Eva and the Angel.
+With the Angel in front, you can ""Stab w/ Prog Knife"";
+with the Angel to the side, ""Middle Kick.""$n
+Like Evas, Angels attack when an Eva is within the
+Angel's range.
+","4
+Attacking Angels
+To attack an Angel, press the %1i button while it
+is within the Eva's range and execute an attack command.$n
+An Eva's range is the translucent fan-shaped area
+around it.
+Depending on its weapon, a translucent area may also
+appear in front of the Eva; this is part of its range too.$n
+Attack commands also change with the positions of
+the Eva and the Angel.
+With the Angel in front, you can ""Stab w/ Prog Knife"";
+with the Angel to the side, ""Middle Kick.""$n
+Like Evas, Angels attack when an Eva is within the
+Angel's range.
+",
+"ああ。
+","No.
+","Right.
+",tev0101.har TEV0101 #0141
+"ああ。
+","No.
+","Yeah.
+",cev1013.har CEV1013 #0096
+"ああ。
+","No.
+","Yeah.
+",cev1107.har CEV1107 #0024
+"ああ。
+","No.
+","Yeah.
+",imtext.bin IM1572 string 18

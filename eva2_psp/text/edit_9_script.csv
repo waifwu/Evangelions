@@ -1,0 +1,1725 @@
+﻿jp,was,en,where,note
+"$fエリア、兵装ビル、攻撃！
+使徒に$jのダメージ！
+","Area $f, Armament Building,
+attack! $j damage to Angel!
+","Area $f, Weapon Building,
+attack! $j damage to Angel!
+",,兵装ビル is Weapon Building
+"$fエリア兵装ビル、
+使徒の攻撃により、$jのダメージ！
+","Area $f Armament Building took
+$j damage from the Angel!
+","Area $f Weapon Building took
+$j damage from the Angel!
+",,兵装ビル is Weapon Building
+"$fエリア兵装ビル、
+破壊されました！
+","Area $f Armament Building
+destroyed!
+","Area $f Weapon Building
+destroyed!
+",,兵装ビル is Weapon Building
+"兵装ビル、攻撃！
+$jのダメージ！
+","Armament Building,
+attack! $j damage!
+","Weapon Building,
+attack! $j damage!
+",,兵装ビル is Weapon Building
+"兵装ビル、
+$jのダメージ！
+","Armament Building
+takes $j damage!
+","Weapon Building
+takes $j damage!
+",,兵装ビル is Weapon Building
+"兵装ビル、エヴァシリーズの
+攻撃により、破壊されました！
+","Armament Building destroyed
+by the Eva Series' attack!
+","Weapon Building destroyed
+by the Eva series' attack!
+",,兵装ビル is Weapon Building
+"兵装ビル、攻撃！
+使徒に$jのダメージ！
+","Armament Building strikes!
+Dealt $j damage to the Angel!
+","Weapon Building strikes!
+Dealt $j damage to the Angel!
+",,兵装ビル is Weapon Building
+"兵装ビル、破壊されました！
+","Armament Building
+has been destroyed!
+","Weapon Building
+has been destroyed!
+",,兵装ビル is Weapon Building
+"兵装ビル、破壊されました！
+","Armament Building destroyed!
+","Weapon Building destroyed!
+",,兵装ビル is Weapon Building
+"嘘だよね。
+カヲル君が使徒だったなんて、
+嘘だよね…。
+","It's a lie, right? That
+Kaworu-kun is an Angel...
+it's a lie, right...?
+","It's a lie, right?
+You being an Angel, Kaworu-kun...
+it's a lie, right...?
+",,said to Kaworu himself
+"どうして？
+カヲル君が使徒なの？
+","Why? Why is Kaworu-kun an Angel?
+","Why?
+Why are you an Angel, Kaworu-kun?
+",,said to Kaworu himself
+"国連艦隊より緊急入電！
+太平洋上にて新型エヴァの部品を
+搬送中、突如使徒が出現。▽
+襲撃を受けた模様です！
+","Priority dispatch
+from the UN Fleet!▽
+An Angel appeared while they were
+hauling new Eva parts over the
+Pacific! It apparently attacked them!
+","Urgent message from the UN Fleet!
+An Angel appeared as they shipped
+new Eva parts across the Pacific!▽
+It seems they were attacked!
+",,page 1 already tells of the Angel
+"そうよ。▽
+加粒子砲を受けずに攻撃するには、
+目標のΑΤフィールドを中和せず、
+レンジ外からの一点狙撃しかないわ。
+","Right. The only way to
+attack without being hit
+by the particle beam▽
+is to snipe from outside
+its range without
+neutralizing its A.T. Field.
+","Right.▽
+The only way to avoid its beam is
+to snipe it from beyond its range,
+without neutralizing its A.T. Field.
+",,page 1 is only そうよ
+"エヴァの初期配置を
+外した時点でアウト。▽
+当たる確率はざっと計算して………、
+万に一つもありません。
+どうなさるおつもりですか？
+","If the Eva is placed wrong, it's
+over. By rough estimate, the odds
+are not even one in ten thousand.▽
+What do you intend to do?
+","If the Eva is placed wrong,
+it's over.▽
+By rough estimate, the odds are
+not even one in ten thousand.
+What do you intend to do?
+",,the odds belong to page 2
+"使徒、ゼロエリア到達！
+","The Angel has reached Area Zero!
+","The Angel has reached Zero Area!
+",,ゼロエリア is Zero Area
+"作戦立案のコマンドでは
+エヴァに対して初期配置場所と
+装備武装の設定が行える。▽
+まずは初号機を配置したい場所で
+「初号機を配置する」を
+選んでみたまえ。▽
+次に武装を設定するといいだろう。
+「初号機に武装する」で
+選択した武器を初号機に装備できる。▽
+国連軍の攻撃機も配置できる。
+使徒の移動経路となるような場所に
+配備して、使徒索敵に役立ててくれ。▽
+作戦立案が終了したら
+「作戦立案終了、次に進む」だ。▽
+作戦内容がパイロットに伝達され、
+作戦が開始される。
+","The planning commands let you set
+each Eva's starting position
+and armament.▽
+First, pick the spot where you want
+Unit-01 and choose
+""Deploy Unit-01"".▽
+Then you should set its weapons.
+""Arm Unit-01"" equips Unit-01
+with the weapon you select.▽
+You can also deploy UN attack
+aircraft. Place them along the
+Angel's likely path to help find it.▽
+When planning is done, choose
+""End Planning, Proceed"".▽
+The plan is relayed to the pilots
+and the operation begins.
+","The planning commands let you set
+each Eva's starting position
+and armament.▽
+First, pick the spot where you want
+Unit-01 and choose
+""Deploy Unit-01"".▽
+Then you should set its weapons.
+""Arm Unit-01"" equips Unit-01
+with the weapon you select.▽
+You can also deploy UN attack
+aircraft. Place them along the
+Angel's likely path to help find it.▽
+When planning is done, choose
+""Plan Done, Proceed"".▽
+The plan is relayed to the pilots
+and the operation begins.
+",,"the menu says Plan Done, Proceed"
+"…怖いよ、…もう嫌だ。
+死んじゃうよ…。▽
+誰か、誰か助けてよ…、
+誰かぁぁぁぁぁぁぁぁぁぁぁ！！
+","...I'm scared... I can't take
+it anymore. I'm going to die...
+Somebody, please help me...▽
+Somebody!!
+","...I'm scared... I can't take it
+anymore. I'm going to die...▽
+Somebody, somebody help me...
+Somebodyyyy!!
+",,the cry for help opens page 2
+"目標、ゼロエリアを突破！
+ジオフロントに向かっています！
+","Target has broken
+through Area Zero! It's
+heading for the Geofront!
+","Target has broken through
+Zero Area! It's heading
+for the Geofront!
+",,ゼロエリア is Zero Area
+"そう。
+だから、本当にイザという時にしか
+使えないの。▽
+もし、ケーブルの残りが
+無くなったら、…その時の判断は
+あなたに任せるわ。
+","Exactly. That's why it can only
+be used in an absolute emergency.
+If you run out of cable length...▽
+I'll leave the decision up to you.
+","Exactly. That's why it can only
+be used in an absolute emergency.▽
+If you do run out of cable...
+I'll leave the decision up to you.
+",,もし opens page 2
+"………………………………。▽
+射程に入れて、%1iボタン…。
+射程に入れて、%1iボタン…。
+射程に入れて、%1iボタン…。
+","..................................
+... Get it in range,
+press %1i button...▽
+Get it in range, press
+%1i button... Get it in
+range, press %1i button...
+","..................................▽
+Get it in range, press %1i...
+Get it in range, press %1i...
+Get it in range, press %1i...
+",,"page 1 is silence, all three repeats are on page 2"
+"そんな頼りない事を言われては
+この先困るな。まあいい。▽
+一つだけ、移動指示について
+補足させてもらう。▽
+移動指示は、エヴァを指定ポイント
+に誘導出来る事を利用して、防御
+施設の上で、迎撃する事も出来る。▽
+今後はそういった応用も考慮
+しながら、指揮をとってくれたまえ。
+","Such a lack of confidence won't do
+from here on. But no matter.▽
+Let me add one point about
+movement orders. Since they
+guide an Eva to a set point,▽
+you can use them to intercept
+the Angel from atop a
+defense facility.▽
+Keep such applications in mind
+as you take command.
+","Such a lack of confidence won't do
+from here on. But no matter.▽
+Let me add just one point
+about movement orders.▽
+They guide an Eva to a set point, so
+you can also have it intercept the
+Angel from atop a defense facility.▽
+Keep such applications in mind
+as you take command.
+",,the explanation is page 3
+"…こ、こちら初号機。
+エヴァ三号機を肉眼で確認しました。▽
+まさか、敵の使徒って…。
+あの、三号機…！？
+","...Th-this is Unit-01. Eva
+Unit-03 visually confirmed.
+No way, the enemy Angel is...▽
+that Unit-03...?!
+","...Th-this is Unit-01. Eva
+Unit-03 visually confirmed.▽
+No way, the enemy Angel is...
+that Unit-03...?!
+",,まさか opens page 2
+"パイロットのシンクロ率が
+低すぎます！▽
+…これでは、同時荷重攻撃は
+不可能です！
+","The pilots' sync rates
+are too low!▽
+...Like this, a simultaneous
+weighted attack is impossible!
+","The pilots' sync rates
+are too low!▽
+...At this rate, a simultaneous
+attack is impossible!
+",,no weighted attack exists
+"相手の攻撃パターンが
+わからぬ以上、接近戦は危険だ。▽
+相手の攻撃を避けるため、
+後ろに回り込み、
+遠距離攻撃を仕掛けるんだ。
+","Since we don't know the
+attack pattern, close
+combat is dangerous.▽
+To avoid attacks, get behind
+them and use long-range attacks.
+","Since we don't know its
+attack pattern, close
+combat is dangerous.▽
+To avoid its attacks, get behind
+it and strike from long range.
+",,相手 is the one Angel
+"…ああ、これ済んだら、
+妹の見舞い行かなアカンのに…。
+早う…、待っとんのに…。
+","...Aah, once this is done,
+I gotta go visit my sister...
+Hurry... I'm waitin'...
+","...Aah, once this is done,
+I gotta go visit my sister...
+Hurry... she's waitin'...
+",,the sister is waiting
+"迎撃ポイントの設定は、作戦設定に
+おいて、一番重要な要素だ。▽
+使徒の出現位置や兵装ビルの位置を
+見ながら、どこで、どう使徒を迎撃
+するか想定し、配置する必要がある。▽
+エヴァ以外にも国連軍の配置も行う
+事が出来るから、それらを踏まえ、
+最もよい配置を行ってくれ。
+","Setting interception points is
+the most important part
+of operation planning.▽
+Watch where the Angel appears
+and where the armament
+buildings are,▽
+then predict where and how to
+intercept the Angel, and deploy
+accordingly.▽
+Besides the Evas, you can also
+deploy UN forces. Take that into
+account and find the best layout.
+","Setting interception points is
+the most important part
+of operation planning.▽
+Check where the Angel appears and
+where Weapon Buildings are, decide
+how and where to meet it, and deploy.▽
+Besides the Evas, you can also
+deploy UN forces. Take that into
+account and find the best layout.
+",,兵装ビル is Weapon Building; three pages as in the Japanese
+"迎撃ポイントの設定は、作戦設定に
+おいて、一番重要な要素です。▽
+使徒の出現位置や兵装ビルの位置を
+見ながら、どこで、どう使徒を迎撃
+するか想定し、配置を行います。▽
+エヴァ以外にも国連軍の配置も行う
+事が出来ますので、それらを踏まえ、
+最もよい配置を行って下さい。
+","Setting interception points is
+the most important part
+of operation planning.▽
+Watch where the Angel appears
+and where the armament
+buildings are,▽
+then predict where and how to
+intercept the Angel, and deploy
+accordingly.▽
+Besides the Evas, you can also
+deploy UN forces. Take that into
+account and find the best layout.
+","Setting interception points is
+the most important part
+of operation planning.▽
+Check where the Angel appears and
+where Weapon Buildings are, decide
+how and where to meet it, and deploy.▽
+Besides the Evas, you can also
+deploy UN forces. Take that into
+account and find the best layout.
+",,兵装ビル is Weapon Building; three pages as in the Japanese
+"僕は今でも…、信じたいんだ。
+カヲル君を…。
+","Even now... I want to
+believe. In Kaworu-kun...
+","Even now... I want to
+believe in you, Kaworu-kun...
+",,said to Kaworu himself
+"カヲル君も、父さんと同じだ。
+僕を捨てて、利用して！
+","Kaworu-kun is the same as Father.
+Abandoning me and using me!
+","Kaworu-kun, you're the same
+as Father. Abandoning me
+and using me!
+",,said to Kaworu himself
+"捨てた、捨てたんだ！
+みんな僕を！！
+君も！！
+","You abandoned me! Everyone
+abandoned me!! You too!!
+","They abandoned me! Everyone
+abandoned me!! You too!!
+",,みんな is the subject
+"…なぜ、そこまで
+僕と戦いたくないんだい？
+","...Why don't you want to
+fight me that badly?
+","...Why are you so unwilling
+to fight me?
+",,そこまで goes with not wanting to
+"これが………アダム………。
+…いや、…これは、リリス！？
+","This is......... Adam.........
+...No... is this, Lilith!?
+","This is......... Adam.........
+...No... this is... Lilith!?
+",,a comma between verb and name
+"…誰に！？
+","...By who?!
+","...Who did?!
+",,"answers ""someone always used to do it"""
+"碇君の、お母さん…。
+","By your mother, Ikari-kun...
+","Your mother, Ikari-kun...
+",,"answers ""Who did?!"""
+"…しまった、…つい。▽
+一斉にクラスメイトや父兄の視線が
+僕に集中する。▽
+針のムシロっていうのは、この事だ。
+","...Oops... I let it slip.▽
+All my classmates and their
+parents turn to stare at me.▽
+So this is what being on
+pins and needles means.
+","...Oops... I let it slip.▽
+All my classmates and their
+parents turn to stare at me.▽
+So this is what they mean
+by a bed of nails.
+",,"針のムシロ is torment under all eyes, not anxious waiting"
+"ああ、音階はチェロと同じだ。
+何となくわかるだろ？
+","Yeah. It's tuned like a cello.
+You kinda get it, right?
+","Yeah, the scale's the same as on
+a cello. You kinda get it, right?
+",,"音階 is the scale, not the tuning"
+"ママに会ったような気がする。
+柔らかくて暖かいママの腕の中。▽
+知らないのに。
+抱きしめられた事なんて
+一度もないのに。▽
+確かに残るママの腕の感触。
+","I feel like I met Mama.
+Soft and warm in Mama's arms.▽
+Even though I don't know that.
+Even though I was never
+once held by her.▽
+But the feel of Mama's arms
+is still there.
+","I feel like I met Mama.
+Soft and warm in Mama's arms.▽
+Even though I never knew them.
+Even though I was never
+once held by her.▽
+But the feel of Mama's arms
+is still there.
+",,知らない: she never knew those arms
+"ターミナルドグマより
+高エネルギー体が上昇中！
+人の影なのか、これは？
+","High energy signal rising
+from Terminal Dogma! Is
+this... a human shadow?
+","High energy signal rising
+from Terminal Dogma! Is
+this... a human figure?
+",,影 is a shape here
+"ターミナルドグマより
+高エネルギー体が上昇中！
+何これ…、人の影？
+","High energy signal rising
+from Terminal Dogma! What
+is this... a human shadow?
+","High energy signal rising
+from Terminal Dogma! What
+is this... a human figure?
+",,影 is a shape here
+"ターミナルドグマより
+高エネルギー体が上昇中！
+人の影か、何だこいつは？
+","High energy signal rising from
+Terminal Dogma! Is it a human
+shadow? What is this thing?
+","High energy signal rising from
+Terminal Dogma! Is it a human
+figure? What is this thing?
+",,影 is a shape here
+"ターミナルドグマより
+高エネルギー体が上昇中！
+人の影のようですが…。
+","High energy signal rising
+from Terminal Dogma! It looks
+like a human shadow, but...
+","High energy signal rising
+from Terminal Dogma! It looks
+like a human figure, but...
+",,影 is a shape here
+"綾波君…？
+大丈夫かね、綾波君…。
+保健室…、いや救急車だ。
+","Ayanami...?
+Are you all right, Ayanami...?
+The nurse's office... no, an ambulance!
+","Ayanami-kun...?
+Are you all right, Ayanami-kun...?
+The nurse's office... no, an ambulance!
+",,綾波君
+"俺が、大人になれねーしな。
+","I'll never be able to grow up.
+","I'd never be able to grow up.
+",,ends the if-sentence of the line before
+"ケン坊…。
+どうしたんだ…？
+","Ken...
+What's wrong...?
+","Ken-bo...
+What's wrong...?
+",,ケン坊 is Ken-bo in the other scenes
+"…………………。▽
+ケン坊はパパが絶対守ってやる。
+絶対に…。▽
+例え何もかもを敵に回しても。
+それがママとの約束だったから。▽
+……………………。
+",".........▽
+I'll protect you, Ken,
+no matter what.▽
+Even if I have to make an
+enemy of everything. That's
+what I promised your mom.▽
+.........
+",".........▽
+I'll protect you, Ken-bo,
+no matter what.▽
+Even if I have to make an
+enemy of everything. That's
+what I promised your mom.▽
+.........
+",,ケン坊 is Ken-bo in the other scenes
+"…冬月先生。
+","...Fuyutsuki-sensei.
+","...Professor Fuyutsuki.
+",,Yui calls him Professor
+"（誰も敵ではなかった。）▽
+（他人を隔てていたものが、
+　本当は互いを強く結び付ける
+　ものだと…。）
+","(No one was an enemy.)▽
+(The things that separated
+others... were actually
+what bound us together...)
+","(No one was an enemy.)▽
+(What kept people apart...
+was really what bound them
+tightly together...)
+",,他人を隔てていたもの: what kept people from one another
+"それは理論上は無限に稼動する、
+半永久機関を手に入れた事と同義だ。
+","In theory, it's equivalent to
+getting a semi-permanent engine.
+","That is equivalent to gaining a
+semi-permanent engine, one that
+in theory runs indefinitely.
+",,無限に稼動する was missing
+"ほんとだ…。
+あれ、流星痕だね。
+","Really... That's a meteor trail.
+","You're right...
+That's a meteor trail.
+",,ほんとだ agrees
+"自分を狙っているであろう、
+あちこちから怪しい気配がする。
+立ち止まって、辺りを見回す。
+","Sensing someone lurking all around,
+probably targeting them, they
+stopped and looked around.
+","I sensed people lurking all
+around, probably after me.
+I stopped and looked around.
+",,自分 is the player's character
+"危険な気配を感じ、
+その場を離れた…。
+","Sensing danger, they
+left the area...
+","Sensing danger, I left the area...
+",,"the narrator is ""I"", as in f024 to f027"
+"黒服の男を追うと、
+$aをつけているようだった。▽
+危険を察知し、
+急いで$aに駆け寄った。
+","Following the man in black, they
+saw he was tailing $a.▽
+Sensing danger, they
+rushed over to $a.
+","Following the man in black, I saw
+he seemed to be tailing $a.▽
+Sensing danger, I hurried
+over to $a.
+",,"the narrator is ""I"", as in f024 to f027"
+"い～い機会だわ。
+本部で勉強合宿でもしましょうか？▽
+ここには、腕のいい家庭教師が
+たっくさんいるわよ～ン。▽
+学校の勉強、遅れてるんでしょう？
+オホホホホ…、よかったわね～。
+","This is a greeat opportunity!▽
+Why don't we hold a study camp
+at HQ? There are aaall kinds of
+skilled tutors right here for you!▽
+You're falling behind
+on schoolwork, right?
+Ohohoho... Isn't that great~?
+","This is a greeat opportunity!
+How about a study camp at HQ?▽
+There are aaall kinds of skilled
+tutors right here for you!▽
+You're falling behind
+on schoolwork, right?
+Ohohoho... Isn't that great~?
+",,the study camp is said on page 1
+"それじゃ、
+１０年近く続けてたって事。▽
+それだけでもすごいじゃない。
+アンタさ、もっと自分に
+自信を持ったら？▽
+そしたら、きっと音が変わるわ。
+せっかく続けてんなら、
+もっと向上心持ちなさいよ。
+","So you've been playing
+for almost 10 years! That
+in itself is amazing.▽
+Why don't you have more confidence
+in yourself? If you do, your
+sound will surely change.▽
+If you've kept at it this long,
+have a little more ambition!
+","So you've been playing
+for almost 10 years!▽
+That in itself is amazing.
+Why don't you have more
+confidence in yourself?▽
+Then I bet your sound will change.
+If you've kept at it this long,
+have a little more ambition!
+",,each page began a sentence too early
+"こんな事も出来る、でしょ？
+私にはとても無理な事を
+シンジ君はやってのけるんだもの。▽
+もっと胸を張っていいわよ。
+","""The only thing,"" you
+say? Shinji-kun, you
+accomplish things that▽
+would be completely impossible
+for me. You can hold your
+head much higher, you know.
+","You mean you can even do this,
+right? I never could, Shinji-kun,
+and you just go and pull it off.▽
+You can hold your head
+much higher, you know.
+",,page 1 ends with シンジ君はやってのけるんだもの
+"へぇ、
+シンジの意外な一面を
+見たってカンジだな。
+","Heh, feels like I just saw
+an unexpected side of Shinji.
+","Huh, feels like I just saw
+an unexpected side of you, Shinji.
+",,said to Shinji
+"削除イベントです。
+","This is a deletion event.
+","This is a deleted event.
+",,削除イベント
+"伊吹君。
+","Ibuki.
+","Ibuki-kun.
+",,伊吹君
+"…！？▽
+やばい、
+さっきの道はもう使えないな。
+別ルートを確保しないと…。
+","...!?▽
+This is bad. The way we came
+is blocked now. I'll have
+to find another route...
+","...!?▽
+This is bad. The way I came
+is blocked now. I'll have
+to find another route...
+",,he is alone
+"ネルフ本部は戦略自衛隊から
+攻撃を受けている。
+とうとう、政府も腹を括ったようだ。▽
+ここのエヴァを回収し、
+ネルフをつぶすつもりらしい。▽
+そして、エヴァシリーズ、
+量産機が９体投入された。▽
+君に頼るしかないんだ、エヴァ
+シリーズをすべて殲滅出来るのは
+パイロットである君しかいない。
+","NERV headquarters is under
+attack by the JSSDF.▽
+The government's finally made
+up its mind. They want to seize
+the Evas here and crush NERV.▽
+Nine Eva Series Mass Production
+models have also been deployed.▽
+It's all up to you. You're
+the only pilot who can
+annihilate the Eva Series.
+","NERV headquarters is under attack
+by the JSSDF. The government's
+finally made up its mind.▽
+They want to seize the Evas
+here and crush NERV.▽
+Nine Eva series Mass Production
+models have also been deployed.▽
+It's all up to you. You're
+the only pilot who can
+annihilate the Eva series.
+",,the government's decision is said on page 1
+"書いたページを破り、封筒に入れた。
+手紙から宛先を写し、封をする。
+急いで、靴を履いて外へ走った。▽
+切手を貼って、
+封筒をポストに投函する。▽
+生きているなら…、
+まだ生きていてくれるのなら…。
+","I tore out the page, put it in
+the envelope, copied the address
+and sealed it. Then I hurried out.▽
+I put on a stamp and
+dropped it in the mailbox.▽
+If you're alive...
+if you're still alive...
+","She tore out the page, put it in
+the envelope, copied the address
+and sealed it. Then she hurried out.▽
+She put on a stamp and
+dropped it in the mailbox.▽
+If you're alive...
+if you're still alive...
+",,"goes on from ""Rei took out a pen"""
+"まあ、本当に読む事が出来るなんて。
+ありがとうございます、ウフフ…。
+","Oh, I can actually read
+it. Thank you, hehe...
+","Oh, I never thought I'd
+really get to read it.
+Thank you, hehe...
+",,joy at getting hold of the report
+"子供が今までになく
+激しく泣いて…。▽
+何分かおきに泣き止むんですけど、
+また、激しく泣いて…。
+","The child's crying
+is worse than ever...▽
+It stops every few minutes,
+then starts again...
+","My child is crying harder
+than he ever has...▽
+He stops every few minutes,
+then starts again...
+",,the mother speaks of her own child
+"へぇ、楽しかったでしょうね。
+","Heh, sounds like fun.
+","Oh, that must have been fun.
+",,"へぇ is mild wonder, no sneer"
+"へぇぇ、結婚かぁ。
+","Heh, marriage, huh?
+","Wow, marriage, huh?
+",,"へぇぇ is wonder, no sneer"
+"よう、
+ここなら誰にも見つからないと
+思ったけど、見つかっちまったな。▽
+ようこそ、俺の畑へ。
+ちょうどスイカが収穫の時期でね。
+そこの花も、来週には咲くだろう。
+","Hey. Figured no one would find
+me here, but you caught me.
+Welcome to my field.▽
+The watermelons are just ready
+for harvest. Those flowers
+there should bloom next week.
+","Hey. Figured no one would find
+me here, but you caught me.▽
+Welcome to my field. The watermelons
+are just ready for harvest, and those
+flowers should bloom next week.
+",,ようこそ opens page 2
+"ここなら誰にも見つからないと
+思ったんですけど、
+あっさり見つかりましたね。▽
+ようこそ、私の畑へ。
+ちょうどスイカが収穫の時期でね。
+その花も、来週には咲くんですよ。
+","I thought nobody would find me
+here, but you found me easily.
+Welcome to my field.▽
+The watermelons are just ready
+for harvest. Those flowers
+there will bloom next week.
+","I thought nobody would find me
+here, but you found me easily.▽
+Welcome to my field. The watermelons
+are just ready for harvest, and those
+flowers will bloom next week.
+",,ようこそ opens page 2
+"トウジは、教室の窓を開けると、
+バラした千羽鶴を外へ逃がした。
+","Toji opened the window
+and released the cranes
+he'd taken apart.
+","Toji opened the window
+and released the cranes
+he'd taken off their string.
+",,"バラした: off the string, not to pieces"
+"へぇ、それはいい事だね。
+","Heh, that's a good thing.
+","Oh, that's a good thing.
+",,"へぇ is friendly interest, no sneer"
+"何か…？
+","Something...?
+","Is something wrong...?
+",,a question in English too
+"黒服の男を見ました？
+そいつが、
+あなたの命を狙っているようです。
+","Did you see the man in black? It
+seems he's targeting your life.
+","Did you see the man in black? It
+seems he's after your life.
+",,命を狙う
+"エヴァを取り込んだ、
+黒い影が目標か。
+","So the black shadow that
+swallowed the Evas is the target.
+","So the black shadow that
+swallowed the Eva is the target.
+",,one Eva was swallowed
+"エヴァの強制サルベージ！？
+","Forcibly salvage the Evas!?
+","Forcibly salvage the Eva!?
+",,one Eva was swallowed
+"エヴァの強制サルベージですか！？
+","We're forcibly salvaging the Evas!?
+","We're forcibly salvaging the Eva!?
+",,one Eva was swallowed
+"でも、これではエヴァの機体がどう
+なるか、パイロットがどうなるか。
+救出作戦とは言えないわ。
+","But who knows what this will do to
+the Evas, or to the pilots!
+You can't call it a rescue operation.
+","But who knows what this will do to
+the Eva, or to the pilot!
+You can't call it a rescue operation.
+",,"one Eva, one pilot"
+"でも、それではエヴァの機体が…、
+パイロットだってどうなるか。
+救出作戦とは言い難いのでは…。
+","But then the Evas... and who knows
+what'll happen to the pilots.
+It's hardly a rescue operation...
+","But then the Eva... and who knows
+what'll happen to the pilot.
+It's hardly a rescue operation...
+",,"one Eva, one pilot"
+"作戦は、エヴァの機体回収を
+最優先とします。▽
+例えボディが寸断されていても
+構わないわ。▽
+この際、
+パイロットの生死は問いません。
+","The operation's top priority
+is recovering the Eva units.▽
+It doesn't matter even if
+the bodies are torn apart.▽
+At this point, whether the
+pilots live or die is irrelevant.
+","The operation's top priority
+is recovering the Eva unit.▽
+It doesn't matter even if
+its body is torn apart.▽
+At this point, whether the
+pilot lives or dies is irrelevant.
+",,"one Eva, one pilot"
+"他に方法がないんです。
+このまま何もせずにいれば、
+それこそパイロットは助かりません。
+","There's no other way.
+If we do nothing, the pilots
+will certainly not survive.
+","There's no other way.
+If we do nothing, the pilot
+will certainly not survive.
+",,one pilot
+"それでもいい…。それでも…。
+","Even so... Even so...
+","Even so, I don't mind...
+Even so...
+",,それでもいい: she gives in
+"目標は、驚異的な破壊力を持ってこれを一掃、
+","the target wiped them out with
+its terrifying destructive power,
+","the target wiped them out with
+its terrifying destructive power.
+",,the next caption begins a new sentence
+"かろうじて、使徒殲滅に成功。
+","We barely succeeded in annihilating the Angel.
+","barely succeeded in annihilating the Angel.
+",,"goes on from ""..., and"" of the line before"
+"もしもし、日向君？
+こちら、葛城。▽
+日本重化学工業共同体が開発した
+使徒迎撃用ロボットが、
+披露会場にて暴走。▽
+すぐに初号機をまわして！
+","Hello, Hyuga-kun?
+Katsuragi here.▽
+The Japan Heavy Chemical
+Industries Consortium built a
+robot to intercept Angels.▽
+It's gone berserk at the unveiling.
+Send Unit-01 right away!
+","Hello, Hyuga-kun?
+Katsuragi here.▽
+The robot the Japan Heavy Chemical
+Industries Consortium built to fight
+Angels went berserk at its unveiling.▽
+Send Unit-01 right away!
+",,page 3 is only the order
+"同時刻、エヴァでこれを
+上陸地点にて阻止する作戦を立案、
+実行。
+","At the same time, we planned
+and executed an operation to
+stop it at the landing point.
+","At the same time, we planned and
+executed an operation to stop it at
+the landing point with the Evas.
+",,エヴァで was missing
+"アンチΑΤフィールド、
+臨界点を突破！
+","The Anti-A.T. Field
+has passed critical point!
+","The Anti-A.T. Field
+has passed the critical point!
+",,the article was missing
+"もう、まるで駄目な感じですね。
+目も当てられませんよ。
+","It's just completely
+hopeless. I can't even look.","They're just completely hopeless.
+It's painful to watch.",,about the person asked about
+"もう、まるで駄目な感じ。
+目も当てられないよ。
+","It's just completely
+hopeless. I can't even look.","They're just totally hopeless.
+It's painful to watch.",,about the person asked about
+"ああ見えて、結構不器用なのよ。
+","For all they seem,
+they're rather clumsy.","You wouldn't think it, but
+they're pretty clumsy.",,ああ見えて
+"そんな事より、今日の野球の結果、
+どうなんでしょうねえ？
+気になってしゃあないですわ～。$m
+$aは、話をはぐらかした。
+","Forget that, I wonder how today's
+baseball game turned out?
+I'm so curious I can't stand it-.$m
+$a dodged the subject.","Forget that, I wonder how today's
+baseball game turned out?
+I'm so curious I can't stand it~.$m
+$a dodged the subject.",,a drawn-out sound is ~
+"そんな事より今日の野球の結果、
+どうなんやろ～？
+気になってしゃあないわあ。$m
+$aは、話をはぐらかした。
+","Forget that, I wonder how today's
+baseball game turned out-?
+I'm so curious I can't stand it.$m
+$a dodged the subject.","Forget that, I wonder how today's
+baseball game turned out~?
+I'm so curious I can't stand it.$m
+$a dodged the subject.",,a drawn-out sound is ~
+"また何かと思ったら…。
+馬鹿馬鹿しい。
+","I wondered what it was again...
+How absurd.","And here I was, wondering
+what it could be...
+How absurd.",,何かと思ったら
+"（身近にこんな奴がいたなんて。
+　何だか俺が恥ずかしいよ…。）
+","(To think someone like this was
+so close. I'm embarrassed for
+myself...)","(To think someone like this was
+so close. Somehow I'm the one
+who's embarrassed...)",,俺が恥ずかしい: because of the other
+"キュゥウゥ～。
+",Kyuuuu-.,Kyuuuu~.,,a drawn-out sound is ~
+"忙しさに、我を忘れていただけ…、
+かもしれない。$n
+だけど、つらいと感じた事は
+なかった…。$n
+私、仕事があれば、
+独りでも平気なのかもしれない。
+","Maybe I was just losing
+myself in the busywork...$n
+But I never felt that
+it was painful...$n
+Perhaps as long as I have
+work, I'm fine being alone.","Maybe I was just so busy
+that I lost myself in it...$n
+But I never felt that
+it was painful...$n
+Perhaps as long as I have
+work, I'm fine being alone.",,"忙しさ, not busywork"
+"そう、あんなに満たされていた
+はずなのに…。$n
+やっぱり人間関係かな…。
+最近、気を遣う事が多いからね。$n
+仕方ないよね、戦闘に備えて
+みんなピリピリしてるだろうし。$n
+それに…、
+しばらくしたら、
+また雰囲気も変わるだろうし…。
+","Yeah, I should have felt
+so fulfilled...$n
+I guess it's relationships
+after all... I've had to
+be very considerate lately.$n
+It can't be helped,
+everyone's probably on
+edge preparing for battle.$n
+Besides... after a while,
+I'm sure the atmosphere
+will change again...
+","Yeah, I was so fulfilled
+back then, and yet...$n
+I guess it's relationships
+after all... I've had to
+be very considerate lately.$n
+It can't be helped,
+everyone's probably on
+edge preparing for battle.$n
+Besides... after a while,
+I'm sure the atmosphere
+will change again...
+",,満たされていたはずなのに: he was
+"フラれたりなんかしませんて！
+大丈夫ですよ。
+","You won't get dumped!
+It's fine.","You won't get turned down!
+It's fine.",,a confession of love is turned down
+"お前がフラれたりなんか
+するもんかい。
+大丈夫やて！
+","As if you'd ever get dumped.
+It's fine!","As if you'd ever get turned down.
+It's fine!",,a confession of love is turned down
+"ねえねえ、今度どこかに
+連れてって下さいよ。$n
+僕、まだあんまりこの街
+知らないし…。
+","Hey, hey, take me somewhere
+next time.$n
+I don't know this town
+very well yet...","Hey, hey, please take me
+somewhere sometime.$n
+I don't know this town
+very well yet...",,今度: there was no first time
+"ねえ、今度どっかに行こうよ。
+僕、この街よく知らないし、
+いろいろ見てみたいし。
+","Hey, let's go somewhere next time.
+I don't know this city well, and
+I want to see all sorts of things.","Hey, let's go somewhere sometime.
+I don't know this city well, and
+I want to see all sorts of things.",,今度: there was no first time
+"今度さぁ、
+私の部屋の掃除手伝ってよ～。
+ね、あなただけが頼りなのよ～。
+","Hey, next time
+help me clean my room~.
+Come on, you're all I've got~.","Hey, help me clean
+my room sometime~.
+Come on, you're all I've got~.",,今度: there was no first time
+"ねえ、今度一緒に勉強しない？
+わからないところがあったら、
+私が教えるし、いいでしょ？
+","Hey, want to study together next
+time? If there's something you
+don't get, I'll teach you, okay?","Hey, want to study together
+sometime? If there's something
+you don't get, I'll teach you, okay?",,今度: there was no first time
+"今度、ベンキョ教えて下さいよ。
+ウチでもガッコでも、
+みんな教えるの下手ですもん。
+","Help me study next time.
+At home and at school, everyone's
+bad at explaining.
+","Help me study sometime, please.
+At home and at school, everyone's
+bad at explaining.
+",,今度: there was no first time; polite
+"クェ…。$m
+ペンペンは、首を横に振っている。
+","Kweh...$m
+Pen Pen is shaking
+its head.","Kweh...$m
+Pen Pen is shaking
+his head.",,Pen Pen is he
+"クェ～エ～…。$m
+ペンペンは、下を向いて首を振った。
+","Kweee~...$m
+Pen Pen looked down and
+shook its head.","Kweee~...$m
+Pen Pen looked down and
+shook his head.",,Pen Pen is he
+"ね、そう思うでしょう？
+","Hey, you'd think so too, right?","See, you think so too, right?",,asks for agreement now
+"でしょ、でしょ？
+そう思いますよね～。
+","Right, right?
+You'd think so too~.","Right, right?
+You think so too, don't you~?",,asks for agreement now
+"ほら、そう思うわよねェ。
+","See, you'd think so too.","See, you do think so too.",,has just been agreed with
+"ほら、そう思いますよね！！
+","See, you'd think so too!!","See, you think so too, right!!",,has just been agreed with
+"だろ？
+いや、やっぱりそう思うよな～。
+","Right?
+Yeah, you'd think so too~.","Right?
+Yeah, I knew you'd think so~.",,やっぱり
+"ねー、
+そう思うでしょ！！
+","Hey,
+you'd think so too!!","See?
+You think so too, right!!",,asks for agreement now
+"やっぱそう思うわよね～。
+","You'd think so too, right~.",I knew you'd think so too~.,,やっぱ
+"やっぱ、そう思うわよね～！！
+",Right? You'd think so too~!!,Right? I knew you'd think so too~!!,,やっぱ
+"ね、元気出して…。
+今度、お菓子作ってきてあげる。
+元気が出る、おいしいの作るわ。
+","Hey, cheer up... I'll make you
+sweets next time. Something
+tasty that'll pep you up.","Hey, cheer up... I'll make you
+some sweets soon. Something
+tasty that'll pep you up.",,今度: there was no first time
+"へえ…、そーなの。
+",Heh... is that so.,Huh... is that so.,,"へえ is mild interest, no sneer"
+"へー、ナルホド。
+","Heh, I see.","Huh, I see.",,"へー is mild interest, no sneer"
+"へー、そうなんだ。
+","Heh, is that so.","Huh, is that so.",,"へー is mild interest, no sneer"
+"ああ、最近はどうかな…？
+","Ah, how've things
+been lately...?","Ah, lately? Hmm, how have
+things been, I wonder...?",,"he answers the question, does not ask it"
+"はい、サンキュー。
+","Here, thanks.","Okay, thanks.",,"she receives, she gives nothing"
+"そうか、邪魔するよ。
+","Sure, don't mind me.","All right, I'll join you, then.",,he was just allowed to sit down
+"…わかりましたよ。
+口添え、ありがとうございます。
+","...Understood.
+Thank you for putting in a word.","...Understood.
+Thank you for the advice.",,he was just warned off
+"これは、三句切れ…。
+「けり」は…、終止形よね…。
+","This is a three-phrase
+break... 'Keri' is... the
+conclusive form, right...","This breaks after the third
+line... 'Keri' is... the
+conclusive form, right...",,三句切れ
+"ねえ、加持君…。
+私の部屋でデートしない？$n
+チョッチ、調べ物をしたいの。
+協力してくれるわよね…？
+","Hey, Kaji...
+How about a date in my room?$n
+I want to look something up.
+You'll help me, won't you...?
+","Hey, Kaji-kun...
+How about a date in my room?$n
+I want to look something up.
+You'll help me, won't you...?
+",,加持君
+"日向君、私の部屋に来てくれる？$n
+一緒に調べ物をして欲しいの。
+お願い…。
+","Hyuga, could you come to my room?$n
+I want you to help me look
+something up. Please...","Hyuga-kun, could you come
+to my room?$n
+I want you to help me look
+something up. Please...",,日向君
+"洞木です。
+綾波さん、いる？
+","It's Horaki.
+Ayanami, are you there?","It's Horaki.
+Ayanami-san, are you there?",,綾波さん
+"いいわ、出直しましょう。
+","Fine, let's come back later.","Fine, I'll come back later.",,she is alone
+"出直そう…。
+",Let's come back later...,I'll come back later...,,he is alone
+"…そこから、出てほしいんだけど。
+","...I'd like you to
+come out of there.","...I'd like you to
+step out of there.",,the speaker is the one inside
+"洗面所いるの、誰？
+チョッチ、出て欲しいんだけど。
+","Who's in the washroom?
+I'd like you to come out.","Who's in the washroom?
+I'd like you to step out a sec.",,the speaker is the one inside
+"あの…、
+そこ、出てくれる？
+","Um...
+could you come out of there?","Um...
+could you step out of there?",,the speaker is the one inside
+"あ～、もう、よかったぁ。
+受け取ってもらえへんかったら、
+どないしよって思いました。
+","Ah, geez, thank goodness.
+If you hadn't taken it,
+I didn't know what I'd do.","Ah, geez, thank goodness.
+I was wonderin' what I'd do
+if ya didn't take it.",,the condition did not hold together
+"あ～、もう、よかったぁ。
+受け取ってもらえなんだら、
+どないしよ思うたわ。
+","Ah, geez, thank goodness.
+If you hadn't taken it,
+I didn't know what I'd do.","Ah, geez, thank goodness.
+Didn't know what I was gonna do
+if ya didn't take it.",,the condition did not hold together
+"綾波さん…？
+何の…事なの？
+","Ayanami...?
+What are you... talking about?","Ayanami-san...?
+What are you... talking about?",,綾波さん
+"あの、
+今度どこかに遊びに行かない？
+","Um, want to go out
+somewhere next time?","Um, want to go out
+somewhere sometime?",,今度: there was no first time
+"ねえ、今度どっか遊びに行く？
+","Hey, want to go
+somewhere next time?","Hey, want to go out
+somewhere sometime?",,今度: there was no first time
+"今度、一緒にどこかへ行かない…？
+","Want to go somewhere
+together next time...?","Want to go somewhere
+together sometime...?",,今度: there was no first time
+"ああ、今度どこか遊びに行こうか？
+おいしいもの食べに。
+","Ah, want to go out somewhere next
+time? To eat something tasty.","Ah, want to go out somewhere
+sometime? To eat something tasty.",,今度: there was no first time
+"今度、どこかへ遊びに行かない？
+ね、たまにはいいんじゃない？
+","Want to go out somewhere
+next time? Hey, it's nice
+once in a while, right?","Want to go out somewhere
+sometime? Hey, it's nice
+once in a while, right?",,今度: there was no first time
+"あのさ、今度どっかに遊びに行く？
+たまには息抜きも必要だしさ…。
+","Hey, want to go somewhere
+fun next time? Everyone needs
+a break now and then...
+","Hey, want to go somewhere
+fun sometime? Everyone needs
+a break now and then...
+",,今度: there was no first time
+"どう？　今度一緒に、
+息抜きにでも行くかい？
+","How about it? Want to go blow off
+steam together next time?","How about it? Want to go blow off
+steam together sometime?",,今度: there was no first time
+"そや、
+今度、どっか遊びに行かへん？
+","Right, want to go out
+somewhere next time?","Oh, right. Wanna go out
+somewhere sometime?",,今度: there was no first time
+"遊びに行かない…？
+今度、僕と一緒に…。
+","Want to go out...?
+With me, next time...","Want to go out...?
+With me, sometime...",,今度: there was no first time
+"まずは、商品棚に向かって
+%1iボタンを押して、
+「買い物をする」を選択して下さい。
+","First, face the shelf,
+press %1i, and choose
+""Shop.""","First, face the shelf,
+press %1i, and choose
+""Shopping.""",,the menu says Shopping
+"君の事を気にかけていたよ。
+何があったのかは知らんが、
+気をつけるようにと言っていた。
+","They cared about you.
+Don't know what happened,
+but said to be careful.","They were concerned about you.
+I don't know what happened, but
+they said to be careful.",,気にかけていた; who warns and who does not know
+"あの…、以前頼まれたもので、
+こんなものを見つけたんですけど。
+","Um... about what you
+asked before, I found
+something like this.","Um... about what you
+asked for before, I found
+something like this.",,頼まれたもの: asked for
+"あの…、以前頼まれたもので、
+こんなものを見つけたんだ…。
+","Um... about what you
+asked before, I found
+something like this...","Um... about what you
+asked for before, I found
+something like this...",,頼まれたもの: asked for
+"ねぇねぇ、
+ほら、前に頼んだアレなんだけど。
+すごーい資料が出てきたのよ。
+","Hey hey,
+about that thing you asked before.
+Amazing material turned up.","Hey hey, you know that thing
+you asked me for before?
+Amazing material turned up.",,頼んだ: asked for
+"でも、調子が戻るまで
+使徒は待ってくれませんしね。
+","Still, the Angels won't wait
+until you've recovered.
+","Still, the Angels won't wait
+until I'm back in form.
+",,speaks of himself
+"でも、調子が戻るまで
+使徒は待ってくれないよ。
+","But the Angels won't wait
+for you to recover.
+","But the Angels won't wait
+for me to get back in form.
+",,speaks of himself
+"ああ、そろそろ今年の新人に
+技術戦略の講習会を開く時期じゃ
+なかったですか？$n
+ぼちぼち、資料は作っては
+いますけど…。
+","Ah, it's about time to
+hold the technical strategy$n
+workshop for this year's
+new recruits, wasn't it?$n
+I'm slowly putting the materials
+together, but...","Ah, isn't it about time to hold the
+technical strategy workshop for
+this year's new recruits?$n
+I'm slowly putting the materials
+together, but...",,the tag did not fit; two pages as in the Japanese
+"そうだ、学校に出す書類、
+保護者の印鑑が要るんです。$n
+父さん、そういうのやって
+くれるのかな…。
+","Right, the form for school
+needs a guardian's seal.$n
+I wonder if Dad will take
+care of that sort of thing...
+","Right, the form for school
+needs a guardian's seal.$n
+I wonder if Father will take
+care of that sort of thing...
+",,父さん is Father everywhere else
+"シンジ…、しばらく入院だって？$n
+死なずに済んだって
+喜んでいいのかな。
+迷惑だよな…、きっと。
+","Shinji's in the hospital for a while?$n
+Should we be glad
+he didn't die?
+He must be sick of it... I bet.
+","Shinji's in the hospital for a while?$n
+Is it okay to be glad
+he made it out alive?
+He'd hate that, though... I bet.
+",,迷惑 is their being glad
+"たぶんアイツ、
+病院好きなんちゃうか？$n
+用事も無いのに行くなんて、
+そうとしか考えられへん。
+","I bet that guy
+just likes hospitals.$n
+Goin' when there's no reason?
+That's the only explanation.
+","I bet they just
+like hospitals.$n
+Goin' when there's no reason?
+That's the only explanation.
+",,アイツ may be a girl
+"んーっと、そうねぇ、
+現時点では全くの謎よ。$n
+何にせよ、非常識にデカイ体と
+はた迷惑な破壊力は、
+地球上他に類を見ないわ。$n
+あんなの動物園でも飼えないし、
+野放しにできるワケもないから、
+倒す以外に適切な処置はないわね。$n
+どの道、倒さなければ
+人類が待つのは滅亡なんだから…。$n
+パイロットは、とりあえず
+余計な事考えずに
+殲滅する目標とだけ考えておいて。$n
+余計な事考えない方が
+戦闘に集中出来るでしょ？
+","Hmm, let's see.
+Right now, they're a total mystery.$n
+Either way, those absurdly huge
+bodies and that nuisance-level
+power are unlike anything on Earth.$n
+No zoo could keep them, and we
+can't let them run loose, so there's
+no option but to destroy them.$n
+If we don't destroy them,
+humanity has nothing but
+extinction ahead of it...$n
+For now, pilots should just
+think of them as targets to
+annihilate, no more.$n
+Not overthinking it helps you
+focus on the battle, right?
+","Hmm, let's see.
+Right now, they're a total mystery.$n
+Either way, such absurdly huge
+bodies and obnoxious destructive
+power are unlike anything on Earth.$n
+No zoo could keep them, and we
+can't let them run loose, so there's
+no option but to destroy them.$n
+If we don't destroy them,
+humanity has nothing but
+extinction ahead of it...$n
+For now, pilots should just
+think of them as targets to
+annihilate, no more.$n
+Not overthinking it helps you
+focus on the battle, right?
+",,はた迷惑な破壊力
+"ねえ、加持君。
+あなた、余計な事に頭突っ込もうと
+してるんじゃないでしょうね？
+","Hey, Kaji.
+You're not sticking your nose
+into things you shouldn't, are you?
+","Hey, Kaji-kun.
+You're not sticking your nose
+into things you shouldn't, are you?
+",,加持君
+"加持君…。
+アンタも本部に行くのよね…。
+…いいわ、一緒に行ってあげる。
+","Kaji...
+You're going to HQ too, huh...
+...Fine, I'll go with you.
+","Kaji-kun...
+You're going to HQ too, huh...
+...Fine, I'll go with you.
+",,加持君
+"荷物を預け、
+○番ロッカーの鍵を手に入れた。
+","You stored your belongings
+and got the key to locker no. ○.
+","You stored your belongings
+and got the key to a locker.
+",,the Japanese blank sign ○
+"何だかモヤモヤした気持ちになった。
+","It left a vaguely uneasy feeling.
+","Somehow it left a restless,
+hot-and-bothered feeling.
+",,the feeling after the pin-up videos
+"最近の話ですか？
+ええっと…、そうですねぇ…。
+","About lately?
+Um... let's see...
+","What's been happening lately?
+Um... let's see...
+",,"""About lately?"" is no English"
+"あら、最近の話？
+ええっと…、そうねぇ…。
+","Oh, about lately?
+Um... let me see...
+","Oh, what's been going on lately?
+Um... let me see...
+",,"""About lately?"" is no English"
+"最近の話ですか。
+まあ、ちょっとした事なんですが…。
+","About lately?
+Well, it's nothing much, but...
+","What's been going on lately?
+Well, it's nothing much, but...
+",,"""About lately?"" is no English"
+"最近の話か？
+まあ、ちょっとした事なんだが…。
+","About lately?
+Well, it's nothing much, but...
+","What's been going on?
+Well, it's nothing much, but...
+",,"""About lately?"" is no English"
+"伊吹君について、どう思うかね？
+ぜひ、聞かせてくれたまえ。
+","What do you think of Ibuki?
+I'd very much like to hear.
+","What do you think of Ibuki-kun?
+I'd very much like to hear.
+",,伊吹君
+"日向君について、どう思うかね？
+ぜひ、聞かせてくれたまえ。
+","What do you think of Hyuga?
+I'd very much like to hear.
+","What do you think of Hyuga-kun?
+I'd very much like to hear.
+",,日向君
+"青葉君について、どう思うかね？
+ぜひ、聞かせてくれたまえ。
+","What do you think of Aoba?
+I'd very much like to hear.
+","What do you think of Aoba-kun?
+I'd very much like to hear.
+",,青葉君
+"あのさ、加持君ってどう？
+…ま、私はあんなヤツ
+どうでもいいんだけどさ。
+","So, what about Kaji?
+...Not that I care one bit
+about a guy like him.
+","So, what about Kaji-kun?
+...Not that I care one bit
+about a guy like him.
+",,加持君
+"加持君について
+どう思う？
+","What do you think
+of Kaji?
+","What do you think
+of Kaji-kun?
+",,加持君
+"加持君について、どう思うかね？
+ぜひ、聞かせてくれたまえ。
+","What do you think of Kaji?
+I'd very much like to hear.
+","What do you think of Kaji-kun?
+I'd very much like to hear.
+",,加持君
+"ねえあなた、加持君の事、好き？
+それとも、嫌い？
+","Say, do you like Kaji?
+Or do you dislike him?
+","Say, do you like Kaji-kun?
+Or do you dislike him?
+",,加持君
+"$aは、
+関わり合いが深いだけで、
+どちらかと言えば、嫌いと答えた。
+","$a answered that they're
+only closely involved,
+and if anything, dislike them.
+","$a answered that they just
+have a lot of dealings with them,
+and if anything, dislike them.
+",,関わり合いが深いだけ
+"フゥ…。
+俺、今、落ち込んでるんです…。
+全然調子出ませんね。
+","Phew...
+I'm feeling down right now...
+I just can't get going.
+","Sigh...
+I'm feeling down right now...
+I just can't get going.
+",,"フゥ is a sigh, not relief"
+"フゥ…。
+俺、今、落ち込んでんだよなぁ…。
+全然調子出ないや…。
+","Phew...
+I'm feeling really down...
+I just can't get going...
+","Sigh...
+I'm feeling really down...
+I just can't get going...
+",,"フゥ is a sigh, not relief"
+"そういえば、先日の浅間山地震
+研究所から、被害報告書が
+届いてますね。…機材の弁償ですか。
+","Come to think of it, the Mt. Asama
+Seismological Research Institute
+sent a damage report the other day.$n
+...We pay for their equipment?
+","Oh, the Mt. Asama institute sent a
+damage report about the other day.
+...We pay for their equipment?
+",,先日の belongs to the affair; one page as in the Japanese
+"そういえば、あなたが参号機の
+パイロットだったのね…。
+","Come to think of it, so you're
+the Unit-03 pilot...
+","Come to think of it, you're
+the Unit-03 pilot...
+",,two openings run together
+"綾波さん、パイロットの中でも
+特に忙しそうですね。
+あまり、学校に来ないし。
+","Ayanami seems especially
+busy among the pilots. She
+doesn't come to school much.","Ayanami-san seems especially
+busy among the pilots. She
+doesn't come to school much.",,綾波さん
+"綾波さん、パイロットの中でも
+特に忙しいのね。
+あまり、学校に来ないし。
+","Ayanami's especially busy
+among the pilots, huh. She
+doesn't come to school much.","Ayanami-san's especially busy
+among the pilots, huh. She
+doesn't come to school much.",,綾波さん
+"どこで連中が狙っているか
+わからないな…。
+おそらく、何かがあるはずだ…。
+","No telling where they're
+targeting... surely there's
+something afoot...","No telling where they're lying
+in wait... Surely there's
+something afoot...",,どこで狙っている: where from
+もう一度説明から／もう一度実践から／今日はもうやめておく,"Explanation
+again／Practice
+again／Quit for today",Explain it again／Practice again／Quit for today,,a choice has one row of 24 letters
+ゲンドウについていく／…私を呼んでいる,"Follow Gendo／...Someone
+is calling me",Follow Gendo／...Someone's calling me,,a choice has one row of 24 letters
+"３
+使徒の移動と索敵
+使徒は移動中、強力な妨害電波を放っているため正確な位
+置を特定することができません。
+使徒の位置が判別できるのは、第３新東京市の迎撃施設の
+索敵範囲内に使徒がいるときか、
+他のエヴァの目視範囲に捕らえられている時だけです。$n
+それ以外の時は、使徒の最終確認位置から推測される使徒
+の予想侵攻ルートを頼りに、使徒の現在位置を予測する必
+要があります。$n
+第３新東京市の迎撃施設が数多く存在するほど、使徒の位
+置が索敵しやすくなります。
+このため、使徒との戦闘を有利に進めるためにも、迎撃施
+設は重要な役割を果たします。
+","3
+Angel Movement and Detection
+While moving, Angels emit powerful jamming signals,
+so their exact position cannot be pinpointed.
+An Angel's position is known only when it is within
+the detection range of Tokyo-3's interception
+facilities, or within another Eva's line of sight.$n
+At other times, you must estimate the Angel's
+current position from its predicted route of advance,
+based on where it was last confirmed.$n
+The more interception facilities Tokyo-3 has, the
+easier it is to locate Angels.
+Interception facilities thus play an important role
+in gaining the upper hand against Angels.
+","3
+Tracking Angel Movement
+While moving, Angels emit powerful jamming signals,
+so their exact position cannot be pinpointed.
+An Angel's position is known only when it is within
+the detection range of Tokyo-3's interception
+facilities, or within another Eva's line of sight.$n
+At other times, you must estimate the Angel's
+current position from its predicted route of advance,
+based on where it was last confirmed.$n
+The more interception facilities Tokyo-3 has, the
+easier it is to locate Angels.
+Interception facilities thus play an important role
+in gaining the upper hand against Angels.
+",,the list shows 24 letters of a title
+"４
+より有利に戦うために
+使徒との戦闘を有利に進めるために、いくつか基本的なテ
+クニック、戦術があります。$n
+＝戦闘補助コマンドを利用しましょう＝
+「姿勢を構える」や「狙いをつける」などの戦闘補助コマ
+ンドで、戦闘行動の効果を高めることができます。
+戦闘補助コマンドを実行するには、インパルスを消費しま
+す。インパルスの残量に注意してください。$n
+＝エヴァ複数で同時に攻撃しましょう＝
+使徒を囲むエヴァが多いほど、使徒のΑΤフィールドを中
+和することが出来ます。
+また、使徒のヘイフリックが回復しないうちに、複数のエ
+ヴァで次々と攻撃することも重要です。$n
+エヴァ複数で同時に攻撃するためにも、他のエヴァの行動
+に注意しましょう。
+","4
+Fighting to Your Advantage
+There are some basic techniques and tactics for
+gaining the upper hand in battle against Angels.$n
+= Use battle support commands =
+Support commands such as ""Take Stance"" and ""Take Aim""
+raise the effect of combat actions.
+Support commands consume Impulse. Keep an eye on how
+much Impulse remains.$n
+= Attack with several Evas at once =
+The more Evas surround an Angel, the more of
+its A.T. Field they can neutralize.
+It is also vital to strike again and again with several
+Evas before the Angel's Hayflick limit recovers.$n
+To attack with several Evas at once, watch what the
+other Evas are doing.
+","4
+Gaining the Upper Hand
+There are some basic techniques and tactics for
+gaining the upper hand in battle against Angels.$n
+= Use battle support commands =
+Support commands such as ""Take Stance"" and ""Take Aim""
+raise the effect of combat actions.
+Support commands consume Impulse. Keep an eye on how
+much Impulse remains.$n
+= Attack with several Evas at once =
+The more Evas surround an Angel, the more of
+its A.T. Field they can neutralize.
+It is also vital to strike again and again with several
+Evas before the Angel's Hayflick limit recovers.$n
+To attack with several Evas at once, watch what the
+other Evas are doing.
+",,the list shows 24 letters of a title

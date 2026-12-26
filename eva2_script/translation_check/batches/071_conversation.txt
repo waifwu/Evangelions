@@ -1,0 +1,1028 @@
+### IM0674  状況はどう？   [Conversation]
+[IM0674-0001] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あの…、↵今の状況はどうなんですか？
+EN: Um...↵what's the situation now?
+[IM0674-0002] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ねえ、↵今の状況はどうなの？
+EN: Hey,↵how's the situation now?
+[IM0674-0003] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そういえば、↵今の状況はどうなんですか？
+EN: Come to think of it,↵what's the situation now?
+[IM0674-0004] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そうそう、↵今の状況はどうなのよ？
+EN: Right, right,↵how's the situation now?
+[IM0674-0005] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 今の状況は、どうですか…？
+EN: What's the situation now...?
+[IM0674-0006] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 今の状況は？↵どうなっているの？
+EN: What's the situation now?↵How's it going?
+[IM0674-0007] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あのー、↵今の状況って、どうなっとるん↵ですか？
+EN: Um,↵how's the situation↵now?
+[IM0674-0008] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あの…、↵今の状況って、どんな感じなん？
+EN: Um...↵what's the situation like now?
+[IM0674-0009] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そういえば、↵今の状況について、↵教えてくれませんか？
+EN: Come to think of it,↵could you tell me about↵the current situation?
+[IM0674-0010] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 今の状況について、↵何か教えてくれないか。↵一体どうなってるんだい？
+EN: Could you tell me something↵about the current situation?↵What on earth's going on?
+
+### IM0675  大丈夫ですよ   [Conversation]
+[IM0675-0001] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 心配ですか？↵もう大丈夫ですよ。↵気遣い、ありがとうございます。
+EN: Worried?↵It's fine now.↵Thank you for your concern.
+[IM0675-0002] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: もう大丈夫だよ…。↵ありがとう。
+EN: I'm okay now...↵Thank you.
+[IM0675-0003] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: え、ああ…。↵もう大丈夫なんですよ。↵ありがとうございます。
+EN: Eh, ah...↵It's fine now.↵Thank you.
+[IM0675-0004] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: もう、大丈夫よ。↵気遣ってくれて、ありがと。
+EN: I'm okay now.↵Thanks for worrying about me.
+[IM0675-0005] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 私は、大丈夫です。↵…ありがとうございます。
+EN: I'm okay.↵...Thank you.
+[IM0675-0006] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 私は、大丈夫。↵…ありがとう。
+EN: I'm okay.↵...Thank you.
+[IM0675-0007] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 心配してもろて、↵えろうすんまへん。↵どうも、ありがとうございます。
+EN: Thank you for worrying...↵I'm terribly sorry.↵Thank you very much.
+[IM0675-0008] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ああ、おおきに。↵心配してくれてたんやな。
+EN: Ah, thanks.↵You were worried about me, huh.
+[IM0675-0009] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 心配してくれてたんですね。↵ありがとうございます。↵…なんだかうれしいな。
+EN: You were worried about me, huh.↵Thank you.↵...Somehow that makes me happy.
+[IM0675-0010] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 心配してくれたんだ。↵ありがとう。↵…なんだかうれしいな。
+EN: You were worried about me.↵Thank you.↵...Somehow that makes me happy.
+
+### IM0676  大変だった？   [Conversation]
+[IM0676-0001] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 僕がいない間、大変でしたか？
+EN: While I was gone, was it rough?
+[IM0676-0002] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 僕がいない間、↵大変だったんじゃない？
+EN: While I was gone,↵it must've been rough, huh?
+[IM0676-0003] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 私がいない間、↵大変だったんじゃないですか？
+EN: While I was gone,↵wasn't it rough?
+[IM0676-0004] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: …でさ、私がいなくなって、↵かなり大変だったんじゃない？
+EN: So, with me gone, it must've↵been pretty rough, right?
+[IM0676-0005] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 私がいない間、↵問題ありませんでしたか？
+EN: While I was gone,↵were there any problems?
+[IM0676-0006] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 私がいない間、問題なかった？
+EN: While I was gone, no problems?
+[IM0676-0007] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: ワシおらんかったから、↵大変やったんとちゃいますか？
+EN: Since I wasn't here,↵it must've been rough, right?
+[IM0676-0008] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ワシおらんようなっとる間、↵大変やったんちゃう？
+EN: While I was gone,↵it must've been rough, right?
+[IM0676-0009] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 僕がいない間、↵大変じゃなかったですか？
+EN: While I was gone,↵wasn't it rough?
+[IM0676-0010] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 僕がいなくて、↵大変だったんじゃない？
+EN: With me gone,↵it must've been rough?
+
+### IM0677  私、○人目だから   [Conversation]
+[IM0677-0001] Rei -> anyone
+JP: ああ…それは、私じゃないわ。
+EN: Ah… that's not me.
+[IM0677-0002] Rei -> anyone
+JP: 私は多分、３人目だから。
+EN: I'm probably the third.
+[IM0677-0003] Rei -> anyone
+JP: 私は多分、４人目だから。
+EN: I'm probably the fourth.
+[IM0677-0004] Rei -> anyone
+JP: 私は多分、５人目だから。
+EN: I'm probably the fifth.
+[IM0677-0005] Rei -> anyone
+JP: 私は多分、６人目だから。
+EN: I'm probably the sixth.
+[IM0677-0006] Rei -> anyone
+JP: 私は多分、７人目だから。
+EN: I'm probably the seventh.
+[IM0677-0007] Rei -> anyone
+JP: 私は多分、８人目だから。
+EN: I'm probably the eighth.
+[IM0677-0008] Rei -> anyone
+JP: 私は多分、９人目だから。
+EN: I'm probably the ninth.
+[IM0677-0009] Rei -> anyone
+JP: でも、私はもう何人目なのか↵わからない…。
+EN: But I no longer know↵which number I am…
+
+### IM0678  あまりよくないな   [Conversation]
+[IM0678-0001] Shinji -> Asuka / Rei / Toji / Kaworu
+JP: うん、それが…。↵あんまり、いい状況じゃないんだ。
+EN: Yeah, that's the thing...↵It's not a very good situation.
+[IM0678-0002] Asuka -> Shinji / Rei / Toji / Kaworu
+JP: ガッカリさせるかもしれないけど、↵あまりいい状況じゃないわね。
+EN: It might disappoint you, but it's↵not a very good situation, huh.
+[IM0678-0003] Rei -> Shinji / Asuka / Toji / Kaworu
+JP: そうね。↵あまりいい状況ではないわ。
+EN: Right.↵It's not a very good situation.
+[IM0678-0004] Misato -> Shinji / Asuka / Rei / Toji / Kaworu
+JP: それが、↵あまりいい状況じゃないのよね…。
+EN: That's the thing,↵it's not a very good situation...
+[IM0678-0005] Gendo -> Shinji / Asuka / Rei / Toji / Kaworu
+JP: …今回は、↵あまりいい状況ではないな。
+EN: ...This time, it's not↵a very good situation.
+[IM0678-0006] Fuyutsuki -> Shinji / Asuka / Rei / Toji / Kaworu
+JP: 困った事だが、↵あまりいい状況ではないのだよ。
+EN: It's troubling, but↵it's not a very good situation.
+[IM0678-0007] Ritsuko -> Shinji / Asuka / Rei / Toji / Kaworu
+JP: あまりいい状況ではないわ。↵頭が痛い事だらけよ。
+EN: It's not a good situation.↵Nothing but headaches.
+[IM0678-0008] Maya -> Shinji / Asuka / Rei / Toji / Kaworu
+JP: それがね…、↵あまりいい状況じゃないの。
+EN: You see...↵it's not a very good situation.
+[IM0678-0009] Hyuga -> Shinji / Asuka / Rei / Toji / Kaworu
+JP: 気になるかい？↵実は、あんまりいい状況じゃ↵ないんだ。
+EN: Curious?↵Actually, it's not a very good↵situation.
+[IM0678-0010] Aoba -> Shinji / Asuka / Rei / Toji / Kaworu
+JP: ああ、その事は…。↵いや、あまりいい状況じゃ↵ないんだよ。
+EN: Ah, about that...↵No, it's not a very good↵situation.
+[IM0678-0011] Kaji -> Shinji / Asuka / Rei / Toji / Kaworu
+JP: …そうだな、確かに今は↵あまりいい状況じゃないな。
+EN: ...Right, it's certainly not↵a very good situation now.
+[IM0678-0012] Hikari -> Shinji / Asuka / Rei / Toji / Kaworu
+JP: そうね、何て言ったらいいかな…。↵あまり、いい状況じゃないのよ。
+EN: Right, how should I put it...↵It's not a very good situation.
+[IM0678-0013] Toji -> Shinji / Asuka / Rei / Toji / Kaworu
+JP: そやな…、あんまええ状況じゃ↵ないなあ。↵ホンマ大変やわあ。
+EN: Right...it's not a very good↵situation, huh.↵It's really rough.
+[IM0678-0014] Kensuke -> Shinji / Asuka / Rei / Kaworu
+JP: 状況ね…。↵あんまり良くないんだ。
+EN: The situation, huh...↵It's not very good.
+[IM0678-0015] Kaworu -> Shinji / Asuka / Rei / Toji
+JP: よくないよ…。↵確実に状況は悪化していると思う。
+EN: It's not good...↵I think the situation is↵definitely worsening.
+[IM0678-0016] Pen Pen -> Shinji / Asuka / Rei / Toji / Kaworu
+JP: クゥ～クッ、クァッア、↵ククゥックゥ…。$m↵ペンペンは、哀しげな表情をした。
+EN: Kuu~ku, kwaa, kukuu-kuu...$m↵Pen Pen made a sad expression.
+
+### IM0679  かなりいいよ   [Conversation]
+[IM0679-0001] Shinji -> Asuka / Rei / Toji / Kaworu
+JP: うん、↵結構いい方じゃないかな？
+EN: Yeah, it's on the pretty↵good side, isn't it?
+[IM0679-0002] Asuka -> Shinji / Rei / Toji / Kaworu
+JP: 今の状況？↵かなりいい方よ。
+EN: The current situation?↵It's on the pretty good side.
+[IM0679-0003] Rei -> Shinji / Asuka / Toji / Kaworu
+JP: …心配？↵いい状況を保てているわよ。
+EN: ...Worried?↵I'm keeping a good situation.
+[IM0679-0004] Misato -> Shinji / Asuka / Rei / Toji / Kaworu
+JP: あら、状況はいいわ。↵心配だったのね。
+EN: Oh, the situation's good.↵You were worried, huh.
+[IM0679-0005] Gendo -> Shinji / Asuka / Rei / Toji / Kaworu
+JP: 問題ない。↵今はいい状況だ。
+EN: No problem.↵Right now it's a good situation.
+[IM0679-0006] Fuyutsuki -> Shinji / Asuka / Rei / Toji / Kaworu
+JP: いや、かなりいい状況だよ。↵いつも、こうありたいものだな。
+EN: No, it's a pretty good situation.↵I'd like it to always be this way.
+[IM0679-0007] Ritsuko -> Shinji / Asuka / Rei / Toji / Kaworu
+JP: 今はいいわ。↵この状況が続けばいいのだけれど。
+EN: Right now it's good. I'd like this↵situation to continue, though.
+[IM0679-0008] Maya -> Shinji / Asuka / Rei / Toji / Kaworu
+JP: そうね、↵いい方なんじゃないかしら？
+EN: Right, it's on the good side,↵wouldn't you say?
+[IM0679-0009] Hyuga -> Shinji / Asuka / Rei / Toji / Kaworu
+JP: 状況？↵ああ、かなりいいよ。
+EN: The situation?↵Ah, pretty good.
+[IM0679-0010] Aoba -> Shinji / Asuka / Rei / Toji / Kaworu
+JP: 割と、いい状況だよ。
+EN: It's a fairly good situation.
+[IM0679-0011] Kaji -> Shinji / Asuka / Rei / Toji / Kaworu
+JP: 何も心配する事は…、↵いい状況にあると思うよ。
+EN: Nothing to worry about...↵I think we're in a good situation.
+[IM0679-0012] Hikari -> Shinji / Asuka / Rei / Toji / Kaworu
+JP: かなりいい方よ。↵別に、何も問題はないしね。
+EN: It's pretty good.↵There's no problem at all.
+[IM0679-0013] Toji -> Shinji / Asuka / Rei / Toji / Kaworu
+JP: 状況か？↵別に、ええ方なんちゃう？
+EN: The situation?↵It's on the good side, no?
+[IM0679-0014] Kensuke -> Shinji / Asuka / Rei / Kaworu
+JP: 状況ね…。↵結構、いいと思ってるけど。
+EN: The situation, huh...↵I think it's pretty good, though.
+[IM0679-0015] Kaworu -> Shinji / Asuka / Rei / Toji
+JP: 悪い事はないよ。↵今はいい方だと思う。
+EN: There's nothing bad.↵I think it's on the good side now.
+[IM0679-0016] Pen Pen -> Shinji / Asuka / Rei / Toji / Kaworu
+JP: クワァ～、クワァ～↵クァクァクァ！$m↵ペンペンは、明るい表情をした。
+EN: Kwaa~, kwaa~↵kwa-kwa-kwa!$m↵Pen Pen made a bright expression.
+
+### IM0680  今は気にしないでいい   [Conversation]
+[IM0680-0001] Shinji -> Asuka / Rei / Toji / Kaworu
+JP: 今、そんな事は↵気にしなくってもいいよ。
+EN: You don't need to worry about↵such things now.
+[IM0680-0002] Asuka -> Shinji / Rei / Toji / Kaworu
+JP: 今の状況？↵別に、今は気にするような事↵ないわよ。
+EN: The current situation?↵There's nothing to worry↵about now.
+[IM0680-0003] Rei -> Shinji / Asuka / Toji / Kaworu
+JP: 今は、気にする事ないわ…。
+EN: There's nothing to↵worry about now...
+[IM0680-0004] Misato -> Shinji / Asuka / Rei / Toji / Kaworu
+JP: ああ、それは、↵今、気にしなくてもいい事よ。
+EN: Ah, that's something you↵don't need to worry about now.
+[IM0680-0005] Gendo -> Shinji / Asuka / Rei / Toji / Kaworu
+JP: 今は気にしなくていい…。
+EN: You don't need to↵worry about it now...
+[IM0680-0006] Fuyutsuki -> Shinji / Asuka / Rei / Toji / Kaworu
+JP: 今、気にする必要はないよ。
+EN: You don't need to worry about↵it now.
+[IM0680-0007] Ritsuko -> Shinji / Asuka / Rei / Toji / Kaworu
+JP: 今のあなたは、↵何も気にする必要はないわ。
+EN: You right now don't need↵to worry about anything.
+[IM0680-0008] Maya -> Shinji / Asuka / Rei / Toji / Kaworu
+JP: あら、今は何も↵気にしなくていいのよ。
+EN: Oh, you don't need to worry↵about anything now.
+[IM0680-9216] Maya -> Shinji / Asuka / Rei / Toji / Kaworu
+JP: あら、今は何も↵気にしなくていいのよ。
+EN: Armory info at battle start
+[IM0680-0009] Hyuga -> Shinji / Asuka / Rei / Toji / Kaworu
+JP: 状況？↵今は、何も気にしなくてもいいよ。
+EN: The situation?↵You don't need to worry↵about anything now.
+[IM0680-0010] Aoba -> Shinji / Asuka / Rei / Toji / Kaworu
+JP: 状況なんて、↵今、気にする事はないよ。
+EN: You don't need to worry about↵the situation now.
+[IM0680-0011] Kaji -> Shinji / Asuka / Rei / Toji / Kaworu
+JP: まあ、そう言っても、↵何も気にしなくていいよ。
+EN: Well, that said, you don't↵need to worry about anything.
+[IM0680-0012] Hikari -> Shinji / Asuka / Rei / Toji / Kaworu
+JP: そんな事、↵今、気にしなくてもいいわよ。
+EN: You don't need to worry about↵something like that now.
+[IM0680-0013] Toji -> Shinji / Asuka / Rei / Toji / Kaworu
+JP: そうなん？↵今、気にせんでもええやろう。
+EN: Is that so?↵You don't need to worry now.
+[IM0680-0014] Kensuke -> Shinji / Asuka / Rei / Kaworu
+JP: 状況ね…。↵そんなに気にしなくても↵いいと思うよ。
+EN: The situation, huh...↵I don't think you need to↵worry about it that much.
+[IM0680-0015] Kaworu -> Shinji / Asuka / Rei / Toji
+JP: そうだね、↵今は、まだ気にしなくていいよ。
+EN: Right,↵you don't need to worry yet now.
+
+### IM0682  気をつけてね   [Conversation]
+[IM0682-0001] Shinji -> Asuka / Rei / Toji / Kaworu
+JP: でも、気を付けないとね。↵それは、お互い様だけど…。
+EN: But, we've got to be careful.↵That goes both ways, though...
+[IM0682-0002] Asuka -> Shinji / Rei / Toji / Kaworu
+JP: ま、今度からは気を付けなさいよ。
+EN: Well, be careful from next time.
+[IM0682-0003] Rei -> Shinji / Asuka / Toji / Kaworu
+JP: そう…。↵次からは無理しないで。↵気を付けてね…。
+EN: I see...↵Don't overdo it from next time.↵Be careful, okay...
+[IM0682-0004] Misato -> Shinji / Asuka / Rei / Toji / Kaworu
+JP: じゃあ、次からはもっと↵気を付けるようにしないとね…。
+EN: Then, from next time you'd better↵be more careful...
+[IM0682-0005] Gendo -> Shinji / Asuka / Rei / Toji / Kaworu
+JP: 次からは、↵この様な事が無いようにな。
+EN: From next time, make↵sure something like↵this doesn't happen.
+[IM0682-0006] Fuyutsuki -> Shinji / Asuka / Rei / Toji / Kaworu
+JP: まあ、これからも気を付けたまえ。
+EN: Well, be careful from here on.
+[IM0682-0007] Ritsuko -> Shinji / Asuka / Rei / Toji / Kaworu
+JP: 一番避けたいのは、↵パイロットが不在という事なの。↵気を付けてちょうだいね。
+EN: What I most want to avoid is↵having no pilot available.↵Be careful, please.
+[IM0682-0008] Maya -> Shinji / Asuka / Rei / Toji / Kaworu
+JP: 今度から、気を付けてね。↵もう入院なんてこりごりでしょ？
+EN: Be careful from now on,↵okay. You've had enough↵of hospital stays, right?
+[IM0682-0009] Hyuga -> Shinji / Asuka / Rei / Toji / Kaworu
+JP: パイロットに任せるしかない↵とはいえ、無茶はしないでおくれよ。↵次は、気を付けるようにね。
+EN: Even if we must leave it to↵the pilots, don't be reckless.↵Be careful next time, okay.
+[IM0682-0010] Aoba -> Shinji / Asuka / Rei / Toji / Kaworu
+JP: 無理は禁物。↵戦闘でも一緒だ。↵気を付けろよ。
+EN: Overdoing it is forbidden.↵Same goes in battle.↵Be careful.
+[IM0682-0011] Kaji -> Shinji / Asuka / Rei / Toji / Kaworu
+JP: そうか。↵もう、怪我しないように↵気を付けろよ。
+EN: I see.↵Be careful not to get↵hurt anymore.
+[IM0682-0012] Hikari -> Shinji / Asuka / Rei / Toji / Kaworu
+JP: ねえ…、↵こんな事しか言えないけど…。↵…気を付けてね。
+EN: Hey...↵this is all I can say, but...↵...be careful, okay.
+[IM0682-0013] Toji -> Shinji / Asuka / Rei / Toji / Kaworu
+JP: 気ィ付けなアカンでえ！↵今回は怪我で済んどるけどな、↵命は、一回きりやぞ。
+EN: You've got to be careful! This↵time it ended with just an injury,↵but you only have one life.
+[IM0682-0014] Kensuke -> Shinji / Asuka / Rei / Kaworu
+JP: なぁ、気を付けろよ。↵俺、お前に死なれるなんて↵嫌だからな。
+EN: Hey, be careful.↵Because I'd hate for you to die.
+[IM0682-0015] Kaworu -> Shinji / Asuka / Rei / Toji
+JP: 次から気を付けるんだよ…。↵せっかく治ったんだからね。
+EN: Be careful from next time...↵Since you finally got better.
+[IM0682-0016] Pen Pen -> Shinji / Asuka / Rei / Toji / Kaworu
+JP: グワッ。$m↵ペンペンは、大きく鳴いた。
+EN: Gwah.$m↵Pen Pen let out a loud cry.
+
+### IM0683  そんなことないよ   [Conversation]
+[IM0683-0001] Shinji -> Asuka / Rei / Toji / Kaworu
+JP: えっ？↵そんな事は、なかったけど…。
+EN: Eh? There was nothing↵like that, though...
+[IM0683-0002] Asuka -> Shinji / Rei / Toji / Kaworu
+JP: どうして？↵別に、何ともなかったわよ。
+EN: Why?↵There was nothing at all.
+[IM0683-0003] Rei -> Shinji / Asuka / Toji / Kaworu
+JP: …そんな事はないわ。
+EN: ...There was nothing like that.
+[IM0683-0004] Misato -> Shinji / Asuka / Rei / Toji / Kaworu
+JP: そうねぇ…、↵特になかったわよ。
+EN: Right...↵there was nothing in particular.
+[IM0683-0005] Gendo -> Shinji / Asuka / Rei / Toji / Kaworu
+JP: …いや、問題ない。
+EN: ...No, no problem.
+[IM0683-0006] Fuyutsuki -> Shinji / Asuka / Rei / Toji / Kaworu
+JP: ああ、そんな事はない。
+EN: Ah, that's not the case.
+[IM0683-0007] Ritsuko -> Shinji / Asuka / Rei / Toji / Kaworu
+JP: 大変だなんて…、↵いつも通りだったわよ。
+EN: Rough, you say...↵it was the same as always.
+[IM0683-0008] Maya -> Shinji / Asuka / Rei / Toji / Kaworu
+JP: ううん、↵そんな事はなかったけど…。
+EN: Nope,↵there was nothing like that...
+[IM0683-0009] Hyuga -> Shinji / Asuka / Rei / Toji / Kaworu
+JP: え、いや、全然。↵大丈夫だったよ。
+EN: Eh, no, not at all.↵It was fine.
+[IM0683-0010] Aoba -> Shinji / Asuka / Rei / Toji / Kaworu
+JP: そんなに気にしなくってもいいよ。↵別に大変じゃなかったからさ。
+EN: You don't have to worry that much.↵Because it wasn't rough.
+[IM0683-0011] Kaji -> Shinji / Asuka / Rei / Toji / Kaworu
+JP: いや、大丈夫だったよ。
+EN: No, it was fine.
+[IM0683-0012] Hikari -> Shinji / Asuka / Rei / Toji / Kaworu
+JP: いいえ、↵そんな事はなかったわよ。
+EN: No,↵there was nothing like that.
+[IM0683-0013] Toji -> Shinji / Asuka / Rei / Toji / Kaworu
+JP: …はぁ？↵うんにゃ、別に。
+EN: ...Huh?↵Nah, not really.
+[IM0683-0014] Kensuke -> Shinji / Asuka / Rei / Kaworu
+JP: ああ、別に大丈夫だったけど。
+EN: Ah, it was fine, actually.
+[IM0683-0015] Kaworu -> Shinji / Asuka / Rei / Toji
+JP: ううん、別に大丈夫だったよ。↵どうしてだい…？
+EN: Nope, it was fine, actually.↵Why...?
+[IM0683-0016] Pen Pen -> Shinji / Asuka / Rei / Toji / Kaworu
+JP: クワ～ゥ～…クァッア。$m↵ペンペンは、首を横に振っている。
+EN: Kwaa~u~...kwak-kwa.$m↵Pen Pen is shaking his head.
+
+### IM0684  ちょっときつかったかな   [Conversation]
+[IM0684-0001] Shinji -> Asuka / Rei / Toji / Kaworu
+JP: ああ、そう…。↵ちょっと、つらかったよ。
+EN: Ah, right...↵It was a bit hard.
+[IM0684-0002] Asuka -> Shinji / Rei / Toji / Kaworu
+JP: そうなのよ。↵アンタいなくて、↵ちょっぴりキツかったわ。
+EN: That's right.↵Without you, it was↵a tiny bit tough.
+[IM0684-0003] Rei -> Shinji / Asuka / Toji / Kaworu
+JP: ええ、何とか…。
+EN: Yeah, somehow...
+[IM0684-0004] Misato -> Shinji / Asuka / Rei / Toji / Kaworu
+JP: …ん、↵チョッチ、大変だったわ。
+EN: ...Hm,↵it was a bit rough.
+[IM0684-0005] Gendo -> Shinji / Asuka / Rei / Toji / Kaworu
+JP: ああ、今回は少しばかり↵きつかったな。
+EN: Ah, this time it was↵a little tough.
+[IM0684-0006] Fuyutsuki -> Shinji / Asuka / Rei / Toji / Kaworu
+JP: 少なからず影響は出たが、↵まあ、そんなに気にしないで欲しい。
+EN: There was some impact, but well,↵don't worry about it too much.
+[IM0684-0007] Ritsuko -> Shinji / Asuka / Rei / Toji / Kaworu
+JP: そうね、↵ちょっときつかったわね。
+EN: Right,↵it was a bit tough.
+[IM0684-0008] Maya -> Shinji / Asuka / Rei / Toji / Kaworu
+JP: いつもよりは、そうね…。↵少し大変だったかも…。
+EN: More than usual, right...↵Maybe it was a bit rough...
+[IM0684-0009] Hyuga -> Shinji / Asuka / Rei / Toji / Kaworu
+JP: そうだよ、↵今回ちょっと、キツかったんだから。
+EN: That's right,↵this time it was a bit tough.
+[IM0684-0010] Aoba -> Shinji / Asuka / Rei / Toji / Kaworu
+JP: ああ…、↵ちょっとつらかったね。
+EN: Ah...↵it was a bit hard, huh.
+[IM0684-0011] Kaji -> Shinji / Asuka / Rei / Toji / Kaworu
+JP: 知ってたのかい？↵いや、少しばかり大変だったんだよ。
+EN: Did you know?↵No, it was a little rough.
+[IM0684-0012] Hikari -> Shinji / Asuka / Rei / Toji / Kaworu
+JP: うん、ちょっとね。↵大変だったかも…。
+EN: Yeah, a bit.↵Maybe it was rough...
+[IM0684-0013] Toji -> Shinji / Asuka / Rei / Toji / Kaworu
+JP: そうやで、大変やったわあ。↵まあ、そこまでって程でも↵なかったんやけどな。
+EN: That's right, it was rough.↵Well, not to that extreme,↵though.
+[IM0684-0014] Kensuke -> Shinji / Asuka / Rei / Kaworu
+JP: うん、確かにね。↵ちょっと、キツかったかな。
+EN: Yeah, indeed.↵Maybe it was a bit tough.
+[IM0684-0015] Kaworu -> Shinji / Asuka / Rei / Toji
+JP: ああ、そうなんだ。↵少しばかりね、つらかったよ。
+EN: Ah, is that so.↵It was a little tough.
+
+### IM0685  な、なんのこと？   [Conversation]
+[IM0685-0001] Shinji -> Rei
+JP: な、何を言ってるんだよ、↵綾波…。
+EN: Wh-what are you saying,↵Ayanami…
+[IM0685-0002] Asuka -> Rei
+JP: …それ、どういう意味？
+EN: …What do you mean by that?
+[IM0685-0003] Misato -> Rei
+JP: レイ、何を言っているの…？
+EN: Rei, what are you saying…?
+[IM0685-0004] Gendo -> Rei
+JP: …レイ、↵…その事は他言してはならない。
+EN: …Rei… you must not↵tell anyone about that.
+[IM0685-0005] Fuyutsuki -> Rei
+JP: いいか、↵その事は、誰にも言ってはならん…。
+EN: Listen, you must not↵tell anyone about that…
+[IM0685-0006] Ritsuko -> Rei
+JP: レイ、↵その話、他では口にしない事。↵いいわね？
+EN: Rei,↵don't speak of that elsewhere.↵Understood?
+[IM0685-0007] Maya -> Rei
+JP: 何の…、事なの？
+EN: What… are you talking about?
+[IM0685-0008] Hyuga -> Rei
+JP: えっ…、↵何の事…なんだい？
+EN: Huh…↵what are you… talking about?
+[IM0685-0009] Aoba -> Rei
+JP: えっ？↵…どういう事…だよ。
+EN: Huh?↵…What do you… mean.
+[IM0685-0010] Kaji -> Rei
+JP: …君は…、何を言ってるんだ？↵まさか本当に…？
+EN: …You… what are you saying?↵Don't tell me it's really…?
+[IM0685-0011] Hikari -> Rei
+JP: 綾波さん…？↵何の…事なの？
+EN: Ayanami…?↵What are you… talking about?
+[IM0685-0012] Toji -> Rei
+JP: な、何なんや、それ？↵どういうこっちゃ。
+EN: Wh-what's that?↵What do you mean.
+[IM0685-0013] Kensuke -> Rei
+JP: …へっ？↵今言ったの、何の事だよ？
+EN: …Huh? What you just↵said, what's that about?
+[IM0685-0014] Kaworu -> Rei
+JP: …ああ、そうか。↵だからか…。
+EN: …Ah, I see.↵So that's it…
+
+### IM0686  愕然となる   [Conversation]
+[IM0686-0001] Narration
+JP: $aは、愕然としている。
+EN: $a is stunned.
+
+### IM0687  受動者と現状について会話する   [Conversation]
+[IM0687-0001] Misato -> Gendo / Fuyutsuki
+JP: それにしても、各省庁からの↵文句が絶えませんね…。$n↵ああ言えばこう言うで、いい加減↵相手をするのも疲れますよ…。
+EN: But still, complaints from each↵ministry never cease, huh...$n↵Say one thing and they retort↵with another; dealing with↵them gets tiring, honestly...
+[IM0687-0002] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: それにしても、各省庁からの↵いつもの文句なんだけどさー、$n↵ああ言えばこう言うで、いい加減↵相手をするのも疲れちった…。
+EN: Still, it's the usual gripes↵from every ministry.$n↵Say one thing and they say↵another. I'm worn out from↵dealing with them...
+[IM0687-0003] Gendo -> anyone
+JP: 工期を間に合わせるために↵急ピッチで工事した施設は、↵不具合が多くて困るな…。$n↵そう思わないか…？
+EN: Facilities rushed to meet↵deadlines have so many↵faults it's a pain…$n↵Don't you think…?
+[IM0687-0004] Fuyutsuki -> anyone
+JP: やれやれ…↵食堂のメニュー、↵どうにかならんもんかな。$n↵私の年では、ちょっと胃に負担が↵かかるよ。
+EN: Good grief… can't they↵do something about the↵canteen menu?$n↵At my age it's hard on↵the stomach.
+[IM0687-0005] Ritsuko -> Gendo / Fuyutsuki
+JP: そういえば、人材の育成を↵考えているんです。$n↵伊吹二尉のように、優秀な人材が↵もっと増えればと思いまして…。
+EN: Come to think of it, I'm thinking↵about training personnel.$n↵I wish more excellent personnel↵like Second Lieutenant↵Ibuki would increase...
+[IM0687-0006] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 経費削減というのに、↵まわりはやりたい放題…。↵あんまり意識してないみたいね。$n↵おかげで私は、研究費用を↵工面するのに頭が痛いわ…。
+EN: They talk about cutting↵costs, yet everyone around$n↵does as they please... Nobody↵seems very mindful of it.$n↵Thanks to that, I get↵headaches scraping↵together research funds...
+[IM0687-0007] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そういえば、実験室の椅子、↵固くって固くって…。↵疲れますよね、そう思いませんか？
+EN: Come to think of it, the chairs↵in the lab are so hard, so hard...↵Tiring, right? Don't you think?
+[IM0687-0008] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: まあ、ここでこんな事を言うのも↵馬鹿らしいんですけど…。$n↵あちこちに電圧の高い施設が↵多いから、電磁波の体への影響が↵心配ですね。
+EN: Well, it's silly to say this here,↵but...$n↵There are lots of high-voltage↵facilities around, so the$n↵effect of electromagnetic↵waves on the body worries me.
+[IM0687-0009] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そうそう、↵食堂のメニューの品揃え、↵どうにかなりませんかねぇ…。
+EN: Right, right, can't something↵be done about the selection↵on the cafeteria menu...?
+[IM0687-0010] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: もうちょっと、休みが増えれば↵いいんですけどね…。$n↵予算不足の上、人手が足りないから↵無理な話なんですけど…。
+EN: I wish we had a few more↵days off, though...$n↵With the budget shortfall↵and lack of hands, it's↵impossible, though...
+[IM0687-0011] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ちょっと聞いてくれよ！↵洗面所の蛇口を開けっ放しにしてる↵奴がいるんだよ。
+EN: Hey, listen to this!↵There's someone leaving the↵washroom faucet running.
+[IM0687-0012] Kaji -> Gendo / Fuyutsuki
+JP: しかし、施設の中はあちこち↵気圧の変動が激しいですね。↵今も耳鳴りがしますよ。
+EN: The air pressure swings sharply↵all over the facility, huh.↵My ears are still ringing.
+[IM0687-0013] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ネルフは広すぎて、未だに迷子に↵なるよ。諜報部が迷子なんて↵カッコワルイからな…。
+EN: NERV is so huge I still get↵lost. An intelligence officer↵getting lost is pretty uncool...
+[IM0687-0014] Misato -> Gendo / Fuyutsuki
+JP: そういえば…、$n↵$oは、$pの事、↵大変嫌っているようですが…。
+EN: Come to think of it...$n↵$o seems to greatly dislike↵$p, though...
+[IM0687-0015] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そういえば…、$n↵$oは、$pの事、↵嫌ってるみたいね…。
+EN: Come to think of it...$n↵$o seems to dislike↵$p...
+[IM0687-0016] Gendo -> anyone
+JP: 君は知っていたかな…。$n↵私は最近耳にしたが、↵$oは、$pが↵気に食わないらしい。
+EN: Did you know…$n↵I heard recently that↵$o can't stand $p.
+[IM0687-0017] Fuyutsuki -> anyone
+JP: 君は知っていたかね…。$n↵$oが、$pを↵嫌っている事を。
+EN: Did you know…$n↵that $o dislikes $p.
+[IM0687-0018] Ritsuko -> Gendo / Fuyutsuki
+JP: ご存知ですか？$n↵$o、$pの事を↵嫌っているそうですね。
+EN: Did you know?$n↵$o apparently dislikes↵$p, huh.
+[IM0687-0019] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 知ってた？$n↵$o、$pの事を↵嫌っているそうね。
+EN: Did you know?$n↵Apparently $o↵dislikes $p.
+[IM0687-0020] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そういえば、知ってましたか？$n↵$oが、$pを↵嫌っているって話…。
+EN: Come to think of it, did you know?$n↵The story that $o↵dislikes $p...
+[IM0687-0021] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: そうそう、この話、聞きましたか？$n↵$oは、$pが↵嫌いだとかなんとか…。
+EN: Right, right, did you hear this?$n↵Something about $o disliking↵$p...
+[IM0687-0022] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そうそう、この話聞いた？$n↵$oは、$pが↵嫌いだとかなんとかっての…。
+EN: Right, right, did you hear this?$n↵Apparently $o dislikes↵$p or something...
+[IM0687-0023] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: そうそう、聞いてますか？$n↵$o、$pの事、↵嫌いだそうですよ。
+EN: Right, right, have you heard?$n↵$o apparently dislikes↵$p.
+[IM0687-0024] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そうそう、聞いてる？$n↵$o、$pの事、↵嫌いだってさ。
+EN: Right, right, you hear?$n↵Apparently $o↵dislikes $p.
+[IM0687-0025] Kaji -> Gendo / Fuyutsuki
+JP: ああ、そういえば…。$n↵$oは、$pの事を↵嫌っているらしいですね。
+EN: Ah, come to think of it...$n↵$o apparently dislikes↵$p, huh.
+[IM0687-0026] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ああ、そういえば…。$n↵$oは、$pの事を↵嫌ってるらしいな。
+EN: Ah, come to think of it...$n↵$o seems to↵dislike $p.
+[IM0687-0027] Misato -> Gendo / Fuyutsuki
+JP: そういえば…、$n↵$oは、$pの事、↵あんまり好きじゃない↵みたいですね…。
+EN: Come to think of it...$n↵$o doesn't seem to like↵$p much, huh...
+[IM0687-0028] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そういえば…、$n↵$oは、$pの事、↵好きじゃないみたいね…。
+EN: Come to think of it...$n↵$o doesn't seem to↵like $p...
+[IM0687-0029] Gendo -> anyone
+JP: 君は知っていたかな…。$n↵私は最近耳にしたが、↵$oは、$pが↵好きではないらしい。
+EN: Did you know…$n↵I heard that $o↵doesn't like $p.
+[IM0687-0030] Fuyutsuki -> anyone
+JP: 君は知っていたかね…。$n↵$oは、$pが↵あまり好きではないらしい。
+EN: Did you know…$n↵$o doesn't much↵like $p.
+[IM0687-0031] Ritsuko -> Gendo / Fuyutsuki
+JP: ご存知ですか？$n↵$o、$pの事を↵あまり、好きじゃないようですよ。
+EN: Did you know?$n↵$o doesn't seem to like↵$p much.
+[IM0687-0032] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 知ってた？$n↵$o、$pの事が↵好きじゃないんですってね。
+EN: Did you know?$n↵Apparently $o↵doesn't like $p.
+[IM0687-0033] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そういえば、知ってましたか？$n↵$oが、$pを↵好きじゃないって話…。
+EN: Come to think of it, did you know?$n↵The story that $o↵doesn't like $p...
+[IM0687-0034] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: そうそう、この話聞きましたか？$n↵$oは、$pが↵好きじゃないとかなんとか…。
+EN: Right, right, did you hear this?$n↵Something about $o not liking↵$p...
+[IM0687-0035] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そうそう、この話聞いた？$n↵$oは、$pが↵好きじゃないとかって話…。
+EN: Right, right, did you hear this?$n↵Something about $o not↵liking $p...
+[IM0687-0036] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: そうそう、聞いてますか？$n↵$o、$pの事、↵好きじゃないそうですよ。
+EN: Right, right, have you heard?$n↵$o apparently doesn't like↵$p.
+[IM0687-0037] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そうそう、聞いてる？$n↵$o、$pの事、↵あんまり好きじゃないってさ。
+EN: Right, right, you hear?$n↵Apparently $o doesn't↵like $p much.
+[IM0687-0038] Kaji -> Gendo / Fuyutsuki
+JP: ああ、そういえば…。$n↵$oは、$pの事を↵あまりよく思ってないようですね。
+EN: Ah, come to think of it...$n↵$o doesn't seem to think↵well of $p.
+[IM0687-0039] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ああ、そういえば…。$n↵$oは、$pの事を↵あまりよく思ってないようだな。
+EN: Ah, come to think of it...$n↵$o doesn't seem to↵think much of $p.
+[IM0687-0040] Misato -> Gendo / Fuyutsuki
+JP: そういえば…、$n↵$oは、$pに対して、↵無関心のようですね…。
+EN: Come to think of it...$n↵$o seems indifferent↵toward $p, huh...
+[IM0687-0041] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そういえば…、$n↵$oは、$pの事、↵まーるで無関心みたいね…。
+EN: Come to think of it...$n↵$o seems totally↵indifferent to $p...
+[IM0687-0042] Gendo -> anyone
+JP: しかし、何だな…。$n↵$oは、$pには↵まるで関心が無いようだな。
+EN: But you know…$n↵$o seems to have no↵interest in $p at all.
+[IM0687-0043] Fuyutsuki -> anyone
+JP: 君はどう思うかな…。$n↵$oだが、$pの事に↵関しては無関心だと思わんか…。
+EN: What do you think…$n↵Doesn't $o seem↵indifferent about $p…
+[IM0687-0044] Ritsuko -> Gendo / Fuyutsuki
+JP: ああ、そういえば…、$n↵$oは、$pの事、↵本当に関心が無いんですね…。
+EN: Ah, come to think of it...$n↵$o really has no interest↵in $p, huh...
+[IM0687-0045] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ああ、そういえば…、$n↵$oは、$pの事、↵本当に関心が無いのね…。
+EN: Ah, come to think of it...$n↵$o really has no↵interest in $p...
+[IM0687-0046] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そうそう、そういえば、$n↵$oは、$pの事、↵なーんにも関心が無いみたいですよ。
+EN: Right, come to think of it,$n↵$o seems to have↵no interest at all in $p.
+[IM0687-0047] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: そうそう、この話聞きましたか？↵$oが、$pを↵どう思っているかを。$n↵本当のところ、何にも関心が↵無いらしいですよ。
+EN: Right, right, did you hear this?↵About what $o thinks↵of $p.$n↵The truth is, they seem to have↵no interest at all.
+[IM0687-0048] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そうそう、この話聞いた？↵$oが、$pを↵どう思っているかを。$n↵本当のところ、何にも関心が↵無いらしいよ。
+EN: Right, right, did you hear this?↵How $o feels↵about $p.$n↵The truth is, they seem to have↵no interest at all.
+[IM0687-0049] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: そうそう、聞いてますか？$n↵$o、$pの事、↵別に興味なさそうですよ。
+EN: Right, right, have you heard?$n↵$o doesn't seem particularly↵interested in $p.
+[IM0687-0050] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そうそう、聞いたっけ？$n↵$o、$pの事、↵別に興味なさそうなんだけど…。
+EN: Right, right, did I tell you?$n↵$o doesn't seem particularly↵interested in $p...
+[IM0687-0051] Kaji -> Gendo / Fuyutsuki
+JP: ああ、そういえば…。$n↵$o、$pには↵無関心のようですね。
+EN: Ah, come to think of it...$n↵$o seems indifferent↵to $p, huh.
+[IM0687-0052] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ああ、そういえば…。$n↵$o、$pには↵無関心みたいだな。
+EN: Ah, come to think of it...$n↵$o seems↵indifferent to $p.
+[IM0687-0053] Misato -> Gendo / Fuyutsuki
+JP: そういえば…、$n↵$oは、$pの事、↵嫌いじゃないみたいですね。
+EN: Come to think of it...$n↵$o doesn't seem to dislike↵$p, huh.
+[IM0687-0054] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そういえば…、$n↵$oは、$pの事、↵嫌いじゃないみたいね。
+EN: Come to think of it...$n↵$o doesn't seem to↵dislike $p.
+[IM0687-0055] Gendo -> anyone
+JP: 君は知っていたかな…。$n↵$oは、$pの事が↵嫌いではないようだ。
+EN: Did you know…$n↵$o doesn't dislike↵$p.
+[IM0687-0056] Fuyutsuki -> anyone
+JP: ああ、そういえば…、$n↵$oは、$pに対しては↵嫌っているわけではないようだよ。
+EN: Ah, come to think…$n↵$o doesn't exactly↵dislike $p.
+[IM0687-0057] Ritsuko -> Gendo / Fuyutsuki
+JP: ご存知でしたか？$n↵$o、$pの事を↵嫌っているわけじゃないようですよ。
+EN: Did you know?$n↵$o doesn't seem to actually↵dislike $p.
+[IM0687-0058] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 知ってた？$n↵$o、$pの事を↵嫌っているわけじゃないみたいよ。
+EN: Did you know?$n↵Apparently $o doesn't↵actually dislike $p.
+[IM0687-0059] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そういえば、知ってましたか？$n↵$oは、$pの事、↵嫌いじゃないそうですよ。
+EN: Come to think of it, did you know?$n↵$o apparently doesn't↵dislike $p.
+[IM0687-0060] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: そうそう、この話聞きましたか？$n↵$oは、$pが↵嫌いというわけじゃなかったらしい↵ですよ…。
+EN: Right, right, did you hear this?$n↵$o apparently didn't actually↵dislike $p...
+[IM0687-0061] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そうそう、この話聞いた？$n↵$oは、$pが↵嫌いというわけじゃなかった↵らしいよ…。
+EN: Right, right, did you hear this?$n↵Apparently it's not that $o↵dislikes $p↵after all...
+[IM0687-0062] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: そうそう、聞いてますか？$n↵$o、$pの事、↵嫌いじゃないみたいっすよ。
+EN: Right, right, have you heard?$n↵$o doesn't seem to dislike↵$p.
+[IM0687-0063] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そうそう、聞いた？$n↵$o、$pの事、↵嫌いじゃないみたいだよ。
+EN: Right, right, you hear?$n↵$o doesn't seem to↵dislike $p.
+[IM0687-0064] Kaji -> Gendo / Fuyutsuki
+JP: ああ、そういえば…。$n↵$oは、$pの事を↵嫌っているわけじゃないみたい↵ですよ。
+EN: Ah, come to think of it...$n↵$o doesn't seem to actually↵dislike $p, huh.
+[IM0687-0065] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ああ、そういえば…。$n↵$oは、$pの事を↵嫌ってるわけじゃないみたいだな。
+EN: Ah, come to think of it...$n↵$o doesn't seem to↵actually dislike $p.
+[IM0687-0066] Misato -> Gendo / Fuyutsuki
+JP: 知ってますか…？$n↵$oのお気に入りは↵$pだそうですよ。
+EN: Do you know...?$n↵$o's favorite is apparently↵$p.
+[IM0687-0067] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 知ってた…？$n↵$oのお気に入りは↵$pだそうよ。
+EN: Did you know...?$n↵Apparently $o's↵favorite is $p.
+[IM0687-0068] Gendo -> anyone
+JP: ふん、聞いたか？$n↵$oは、ずいぶんと↵$pがお気に入りの↵ようだな。
+EN: Hmph, heard this?$n↵$o seems quite fond↵of $p.
+[IM0687-0069] Fuyutsuki -> anyone
+JP: そうそう、知っていたかね。$n↵$oは、たいそう$pを↵気に入ってるようじゃないか。
+EN: Oh yes, did you know?$n↵$o seems to like $p↵quite a lot.
+[IM0687-0070] Ritsuko -> Gendo / Fuyutsuki
+JP: ご存知ですか？$n↵$o、$pを↵大変気に入ってるそうですね。
+EN: Did you know?$n↵$o apparently greatly likes↵$p, huh.
+[IM0687-0071] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 知ってた？$n↵$oったら、$pを↵大変気に入ってるそうね。
+EN: Did you know?$n↵Apparently $o is↵quite fond of $p.
+[IM0687-0072] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そういえば、思いませんか？$n↵最近の$o、$pの事↵お気に入りにしてるみたい↵なんですよ。
+EN: Come to think of it,↵don't you think?$n↵Lately $o seems to↵have taken a liking↵to $p.
+[IM0687-0073] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: そういえば、お気づきですか？$n↵$oは、$pとは↵気が合うようですね。
+EN: Come to think of it,↵have you noticed?$n↵$o seems to click well↵with $p.
+[IM0687-0074] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そういえば、気づいてた？$n↵$oは、$pとは↵気が合うようだね。
+EN: Come to think of↵it, did you notice?$n↵$o seems to get↵along with $p.
+[IM0687-0075] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: ああ、そういえば…、↵$oは$pの事を↵結構、気に入ってますよね？
+EN: Ah, come to think of it...↵$o quite likes↵$p, right?
+[IM0687-0076] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ああ、そういえば…、↵$oは$pの事を↵結構、気に入ってるよね？
+EN: Ah, come to think of it...↵$o's pretty fond↵of $p, right?
+[IM0687-0077] Kaji -> Gendo / Fuyutsuki
+JP: ああ、そういえば、↵あの$oは、$pと↵相性がいいみたいですね。$n↵いい関係を築けてるようですし。
+EN: Ah, come to think of it, that $o↵seems to click well with $p,↵huh.$n↵They seem to be building↵a good relationship too.
+[IM0687-0078] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ああ、そういえば、↵あの$oは、$pと↵相性がいいみたいだね。$n↵いい関係を築けてるようだしさ。
+EN: Ah, come to think of it,↵that $o seems to↵get along well with $p.$n↵Seems they've built↵a good relationship.
+[IM0687-0079] Misato -> Gendo / Fuyutsuki
+JP: 予想していたよりも、↵被害を防ぐ事が出来ていますね。↵この状態を維持したいですね。
+EN: We're able to prevent more↵damage than expected, huh. I'd↵like to maintain this state.
+[IM0687-0080] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 予想していたよりも、↵被害を防ぐ事が出来ているわ。↵この状態を維持したいわね。
+EN: We're preventing more damage↵than I'd expected.↵I'd like to keep this state up.
+[IM0687-0081] Gendo -> anyone
+JP: ここまで被害を押さえられるのも、↵エヴァがあってこそだ。$n↵政府にはもう少し、↵予算を考え直してもらいたいものだ。
+EN: We keep damage this low↵only thanks to Eva.$n↵I wish the government↵would rethink the budget.
+[IM0687-0082] Fuyutsuki -> anyone
+JP: 今はまだ、街への被害も↵さほど大きなものではない。↵しかし、$n↵いつまでこの状態が↵維持出来るかな…。
+EN: For now the damage to↵the city isn't so great.↵But,$n↵how long can we keep↵this up…
+[IM0687-0083] Ritsuko -> Gendo / Fuyutsuki
+JP: この街も使徒が攻めてきたと↵いうのに、外に出れば平和ですね。↵そう思いませんか？
+EN: Even though the Angels attacked↵this town, step outside and it's↵peaceful, huh. Don't you think?
+[IM0687-0084] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: この街も使徒が攻めてきたと↵いうのに、外に出れば平和よね。↵そう思わない？
+EN: Even though the Angels attacked↵this city, step outside and it's↵peaceful. Don't you think so?
+[IM0687-9215] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: この街も使徒が攻めてきたと↵いうのに、外に出れば平和よね。↵そう思わない？
+EN: And it felt really good. 
+[IM0687-0085] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そういえば、今のところ↵まだ大した被害は出ていませんよね。$n↵やっぱり、エヴァがあっての↵この成果でしょうね。
+EN: Come to think of it,↵so far there hasn't been↵any major damage, right.$n↵It's surely thanks to the Eva↵that we've got this result.
+[IM0687-0086] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: そういえば、↵ここのところの戦況は↵かなりいいみたいですね。$n↵的確な作戦指示と優秀なパイロット、↵このお陰で、人類の平和は保たれて↵いるんですよね。
+EN: By the way, the war seems to↵be going rather well lately.$n↵Sound tactical orders and↵excellent pilots. That's what↵keeps humanity at peace.
+[IM0687-0087] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そういえば、↵ここのところの戦況は↵かなりいいみたいだね。$n↵的確な作戦指示と優秀なパイロット、↵このお陰で、人類の平和は保たれて↵いるんだからな。
+EN: By the way, the war seems to↵be going rather well lately.$n↵Sound tactical orders and↵excellent pilots. That's what↵keeps humanity at peace.
+[IM0687-0088] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: そうそう、戦況の方は↵予想以上の成果ですね。↵仕事にも力が入りますよ。
+EN: The battle results are beyond↵expectations, huh. It puts↵extra energy into the work.
+[IM0687-0089] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そうそう、戦況の方は↵予想以上の成果だね。↵仕事にも力が入るよ！
+EN: The battle's gone better than↵expected. It puts energy↵into my work too!
+[IM0687-0090] Kaji -> Gendo / Fuyutsuki
+JP: 今のところ、大きな損害は↵ありませんね。$n↵しばらくは、委員会の連中も↵おとなしくしているでしょうね。
+EN: So far there's been↵no major damage, huh.$n↵For a while, the committee folks↵will probably stay quiet too, huh.
+[IM0687-0091] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 今のところ、大きな損害は↵ないようだな。$n↵…それにしても、↵この街に生きる人間は、↵どんな心地でいるんだろうな。
+EN: For now, there don't seem to be↵any major losses.$n↵...Still, I wonder how the people↵living in this city↵are feeling.
+[IM0687-0092] Misato -> Gendo / Fuyutsuki
+JP: …ここからが正念場ですね。↵戦況は、予断を許さない状況に↵あります。
+EN: …From here is the critical↵juncture, huh. The battle$n↵situation is in a state that↵doesn't allow complacency.
+[IM0687-0093] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: …ここからが正念場ね。↵戦況は予断を許さない状況にあるわ。
+EN: ...This is the real test from↵here. The battle situation↵allows no complacency.
+[IM0687-0094] Gendo -> anyone
+JP: どうだ調子は…。$n↵ここのところの被害で、↵委員会も焦りを隠せないようだ。
+EN: How are things…$n↵With the recent damage,↵the committee can't hide↵its panic.
+[IM0687-0095] Fuyutsuki -> anyone
+JP: やれやれ、予算の方も↵厳しくなってきたな。↵これ以上の損害は、死活問題だよ。
+EN: Good grief, the budget's↵getting tight. More losses↵would be fatal.
+[IM0687-0096] Ritsuko -> Gendo / Fuyutsuki
+JP: どこも厳しい状況ですね…、↵今の戦況は、極めて難しい↵状態にありますからね。
+EN: It's a tough situation everywhere,↵huh… the current battle$n↵situation is in an extremely↵difficult state, after all.
+[IM0687-0097] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: どこも厳しい状況ね…、↵今の戦況は、極めて難しい↵状態なのよ。
+EN: It's a tough situation↵everywhere... the current battle↵situation is extremely difficult.
+[IM0687-0098] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 戦況は、厳しい状態ですね。↵何とか持ち直す事が出来れば↵いいんですが…。
+EN: The battle situation's grim.↵I hope we can somehow↵pull it back together...
+[IM0687-0099] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: そろそろ、戦況も厳しくなって↵きましたね。$n↵これからは、以前のように↵呑気にしていられないですね。
+EN: The battle situation's gotten↵tough lately, huh.$n↵From here we can't be as↵carefree as before, huh.
+[IM0687-0100] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そろそろ戦況も厳しくなって↵きたね。$n↵これからは、以前のように↵呑気にしていられないよ。
+EN: The battle situation's starting to↵get rough.$n↵From here on, we can't be↵carefree like before.
+[IM0687-0101] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: 被害報告を見ましたよ…。↵やはり使徒の存在には↵圧倒されますね…。$n↵我々も、これからは予断を↵許されませんよ。
+EN: I saw the damage report...↵The Angels' existence really is↵overwhelming, huh...$n↵We can't let our guard down from↵here on either.
+[IM0687-0102] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 被害報告を見たかい？↵やはり使徒の存在には↵圧倒されるね…。$n↵俺等も、これからは予断を↵許されないだろうね。
+EN: Did you see the damage report?↵The Angels' existence really is↵overwhelming...$n↵We won't be allowed any↵complacency from here on either.
+[IM0687-0103] Kaji -> Gendo / Fuyutsuki
+JP: 委員会の方はどうです…？↵戦況の運びに、顔を歪めて↵いるんじゃないですか？
+EN: How's the committee...?↵Aren't they grimacing at how the↵battle situation's unfolding?
+[IM0687-0104] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: よぉ、どうだ。$n↵それにしても、ここ最近は↵使徒に押されぎみだな…。
+EN: Yo, how's it going.$n↵Still, lately we've been on the↵back foot against the Angels...
+[IM0687-0105] Misato -> Gendo / Fuyutsuki
+JP: 戦況は、今の状態を↵維持するので精一杯です。$n↵万全の対策を打つのも↵難しいところです。
+EN: The battle situation's all we can↵do to maintain the current state.$n↵Taking fully adequate measures is↵a difficult point too.
+[IM0687-0106] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 戦況は、今の状態を維持するので↵精一杯よ。万全の対策を打つにも、↵なかなか難しいわね。
+EN: It's all we can do to hold the↵battle where it is. Foolproof↵measures are hard to mount.
+[IM0687-0107] Gendo -> anyone
+JP: 作業の方はどうだ…？$n↵予想していた事とはいえ、↵被害は甚大だよ。
+EN: How's the work…?$n↵Expected as it was, the↵damage is immense.
+[IM0687-0108] Fuyutsuki -> anyone
+JP: そういえば、↵街のあちらこちらで、復興作業が↵進んでいるようだな。$n↵いかに色んなものを失ったのか、↵改めて実感するよ。
+EN: Come to think, recovery↵work is underway all over↵town.$n↵It makes me feel anew how↵much we've lost.
+[IM0687-0109] Ritsuko -> Gendo / Fuyutsuki
+JP: ここまで戦況が悪化するとは…、↵委員会にはどう報告されたん↵ですか？$n↵…それに、↵職員のほとんどは、↵弱気を隠せない状態ですよ…。
+EN: To think the battle situation↵would worsen this much... How↵was it reported to the committee?$n↵...And, most of the staff↵are in a state where they↵can't hide their timidity...
+[IM0687-0110] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ここまで戦況が悪化するなんて、↵委員会にはどう報告してあるの↵かしら？$n↵…それに、↵末端の職員も、そろそろ不安の色を↵隠せないようね。
+EN: For the battle to have worsened↵this far, I wonder how it's↵been reported to the committee?$n↵...And the rank-and-file staff↵are starting to show signs of↵unease too.
+[IM0687-0111] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: ここのところ、戦況が↵かんばしくありませんね…。
+EN: Lately, the battle situation↵hasn't been looking good...
+[IM0687-0112] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: 着実に戦況は悪化していますね。↵おかげで仕事の量も↵うなぎのぼりですよ。
+EN: The battle situation's steadily↵worsening, huh.↵Thanks to that, the workload's$nskyrocketing too.
+[IM0687-0113] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 着実に戦況は悪化しているね。↵おかげで仕事の量も↵うなぎのぼりだよ。
+EN: The battle situation's steadily↵worsening. Thanks to that, my↵workload's skyrocketing too.
+[IM0687-0114] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: 戦況も↵ずいぶん悪くなりましたね…。$n↵みんな、そろそろ疎開を↵始めたようですよ。
+EN: The battle situation's gotten↵quite bad, huh...$n↵Everyone seems to have started↵evacuating.
+[IM0687-0115] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 戦況もずいぶん悪くなったね…。$n↵みんな、そろそろ疎開を↵始めたようだよ。
+EN: The battle situation's↵gotten pretty bad...$n↵Everyone seems to be starting↵to evacuate.
+[IM0687-0116] Kaji -> Gendo / Fuyutsuki
+JP: これだけ手を打っているというのに、↵戦況は悪化するばかりですな…。
+EN: Even with all these measures↵in place, the battle↵situation just worsens, huh...
+[IM0687-0117] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: これだけ手を打っているというのに、↵戦況は悪化するばかりだな…。
+EN: For all the measures↵we've taken, the battle↵situation only worsens...
+[IM0687-0118] Misato -> Gendo / Fuyutsuki
+JP: これから、どうなるんでしょうね。↵もう、使徒に対抗する方法も↵限られてきました。
+EN: What'll become of things↵from here, I wonder. Methods$n↵to counter the Angels↵have gotten limited now.
+[IM0687-0119] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: これからどうなるのかしらね。↵もう、使徒に対抗する方法も↵限られてきたわ。
+EN: I wonder what will become of↵things. Our ways to counter the↵Angels have grown limited now.
+[IM0687-0120] Gendo -> anyone
+JP: 我々に残された力は少ない。↵おそらく、委員会は↵ネルフを見限るだろう…。
+EN: Little strength remains↵to us. The committee will↵likely give up on NERV…
+[IM0687-0121] Fuyutsuki -> anyone
+JP: 戦況は絶望的だな…。↵なんとか、起死回生を狙いたい↵ものだ。
+EN: The war looks hopeless…↵I'd like to pull off a↵comeback somehow.
+[IM0687-0122] Ritsuko -> Gendo / Fuyutsuki
+JP: エヴァをもってしても、↵我々は使徒に勝つ事は↵出来ないんでしょうか…。$n↵いえ、まだ何かの希望は↵あるはず…。
+EN: Even with the Eva, can't we defeat↵the Angels, I wonder...?$n↵No, there must still be↵some hope...
+[IM0687-0123] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: エヴァをもってしても、↵我々は使徒に勝つ事は↵出来ないのかしら…。$n↵いえ、まだ何かの希望は↵あるはずだわ…。
+EN: Can we not defeat the Angels↵even with the Evas...?$n↵No, there must still be↵some hope left...
+[IM0687-0124] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: こんな状態で…、使徒に勝つ事が↵出来るんでしょうか…。$n↵いえ、↵…まだわかりませんよね。
+EN: In a state like this... can we↵really beat the Angels...?$n↵No,↵...we don't know yet, right.
+[IM0687-0125] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: 今の戦況じゃ、とても…。↵…次は、勝てるかわかりませんね。
+EN: With the current battle situation,↵it's really... ...Next time,↵I don't know if we can win.
+[IM0687-0126] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 今の戦況じゃ、とても…。↵…次は、勝てるかわからないよ。
+EN: With the battle situation like↵this, it's really... ...I don't↵know if we can win next time.
+[IM0687-0127] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: 今が最悪の戦況ですね…。↵あとは、我々がどう這い上がるか↵ですよ…。
+EN: This is the worst battle↵situation, huh... What's left↵is how we climb back up...
+[IM0687-0128] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 今が最悪の戦況だな…。↵あとは俺等がどう這い上がるか↵だよ…。
+EN: This is the worst the battle's↵been... The rest is how↵we claw our way back up...
+[IM0687-0129] Kaji -> Gendo / Fuyutsuki
+JP: 今や戦況は絶望的…ですか。$n↵兵装ビル、諸々の兵器も↵復興には時間がかかりそうですな。
+EN: So now the battle↵situation's hopeless...huh.$n↵The armament buildings and↵various weapons will probably↵take time to rebuild too, huh.
+[IM0687-0130] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 今や戦況は絶望的…か。$n↵兵装ビル、諸々の兵器も↵復興には時間がかかりそうだな。
+EN: So the battle situation↵is hopeless now, huh.$n↵The armament buildings and↵various weapons look like↵they'll take time to rebuild.
+
+### IM0688  黙ってうなずく   [Conversation]
+[IM0688-0001] Narration
+JP: $aは、↵黙ってうなずいた。
+EN: $a silently↵nodded.
+
+### IM0689  心配の必要は無い   [Conversation]
+[IM0689-0001] Misato -> Gendo / Fuyutsuki
+JP: まあ、今までよろしく↵何とか改善出来ますよ。
+EN: Well, having done well until now,↵we can somehow improve it.
+[IM0689-0002] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: まあ、今までよろしく↵何とか改善出来るわよ。↵そのためのネルフだもの。
+EN: Well, same as ever, we'll manage↵to improve things somehow.↵That's what NERV is for.
+[IM0689-0003] Gendo -> anyone
+JP: いや、そのような事は↵心配に値しない。
+EN: No, such things aren't↵worth worrying about.
+[IM0689-0004] Fuyutsuki -> anyone
+JP: 大丈夫だ。↵その点も、計算のうちだからな。↵まだ、改善の余地はある。
+EN: It's fine. That's within↵calculation too. There's↵still room to improve.
+[IM0689-0005] Ritsuko -> Gendo / Fuyutsuki
+JP: しかし、予想の範囲内の事です。↵本当に最悪な結果ではありません。
+EN: But, it's within the range of↵expectations.↵It's not truly the worst result.
+[IM0689-0006] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: だけど、予想の範囲内の事よ。↵本当に最悪な結果ではないわ。
+EN: But it's within the range↵of what I expected. It's↵not truly the worst outcome.
+[IM0689-0007] Maya -> anyone
+JP: でも、出来る事はまだありますから。↵大丈夫ですよ。
+EN: But there's still things↵we can do. It'll be fine.
+[IM0689-0008] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: 僕なんて、まだいい方だと↵思いますけどね。↵心配するのはまだ早いですよ。
+EN: Someone like me is still on the↵better side, I'd say.↵It's too early to worry.
+[IM0689-0009] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 僕なんて、まだいい方だと↵思うけどね。↵心配するのはまだ早いよ。
+EN: I think I've still got it better↵than most, though.↵It's too early to worry.
+[IM0689-0010] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: こういう場合、まだ楽観的に↵捉えた方がいいですよ。↵そう、心配せずに…。
+EN: In a case like this, it's better↵to still take an optimistic↵view. Right, don't worry...
+[IM0689-0011] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: こういう場合、まだ楽観的に↵捉えた方がいいよ。↵そう、心配せずにさ…。
+EN: In cases like this, it's better to↵stay optimistic for now.↵Right, without worrying...
+[IM0689-0012] Kaji -> Gendo / Fuyutsuki
+JP: らしからぬ事を。↵そんなに心配する事態じゃ↵ないでしょうに。
+EN: How unlike you.↵It's not a situation to worry↵that much about, though.
+[IM0689-0013] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: いや、本当に心配すべき事は↵まだある。↵今はまだいい方だよ。
+EN: No, there's still something↵we should truly worry about.↵Right now is the better case.
+
+### IM0690  意見は言わずに気まずそうにする   [Conversation]
+[IM0690-0001] Shinji / Asuka / Rei / Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen -> anyone
+JP: ………。$m↵$aは、気まずそうにしている。
+EN: .........$m↵$a looks awkward.
+
+### IM0691  謎めいた事を言う   [Conversation]
+[IM0691-0001] Shinji -> anyone
+JP: 使徒は…、エヴァと戦うつもりじゃ↵ないのかもしれない。$n↵使徒がやって来るのは…、↵もっと別の…何かの理由が↵あるんだと思うんだけどな…。
+EN: Maybe the Angels don't↵mean to fight Eva.$n↵I think they come for↵some other reason…
+[IM0691-0002] Asuka -> anyone
+JP: それにしても、みんなやけに↵初号機を大事にするわね。$n↵一体何があるってのよ、↵あの初号機に…。
+EN: Still, everyone treasures↵Unit-01 so much.$n↵What on earth is it about↵that Unit-01…
+[IM0691-0003] Rei -> anyone
+JP: …還りたいんだわ。↵あの使徒は、ただ、還りたいだけ↵なんだわ。
+EN: …It wants to return.↵That Angel just wants↵to return.
+[IM0691-0004] Misato -> anyone
+JP: ヒトは生き延びる為に、↵使徒をも利用するのね…。$n↵その先に何があるのか、↵その真意もはっきりとわからないと↵いうのに。
+EN: Humans use even the↵Angels to survive…$n↵Even without knowing what↵lies beyond, or its true↵meaning.
+[IM0691-0005] Gendo -> anyone
+JP: これでいい。↵計画は予定通り進んでいる…。
+EN: This is fine. The plan↵proceeds as scheduled…
+[IM0691-0006] Fuyutsuki -> anyone
+JP: これも、筋書き通り…か。$n↵今はわかる…、↵だから神は人間に無知である事を↵命じたのだな。
+EN: This too is per the↵script…$n↵Now I see… so god↵commanded humans to↵remain ignorant.
+[IM0691-0007] Ritsuko -> anyone
+JP: 魂の声…、↵子供たちは聞く事が出来るのね。↵エヴァの中に…。
+EN: The voice of the soul…↵the children can hear it.↵Inside the Eva…
+[IM0691-0008] Maya -> anyone
+JP: 私達がやっている事は、↵本当に、生き延びる為だけかしら？
+EN: Is what we're doing↵really just to survive?
+[IM0691-0009] Hyuga -> anyone
+JP: それにしても、最近は情報の撹乱が↵一層ひどいな。↵何が裏で起きているんだか…。
+EN: Still, the info scrambling↵is worse lately. What's↵going on behind it all…
+[IM0691-0010] Aoba -> anyone
+JP: 使徒は…、↵案外近い他人かもしれないな。
+EN: The Angels… may be a↵closer stranger than↵we think.
+[IM0691-0011] Kaji -> anyone
+JP: 人類を救うかもしれない、エヴァ。↵その救われるという事は、↵一体何を意味する事になるかな…。
+EN: Eva may save humanity.↵But what would being↵saved even mean…
+[IM0691-0012] Toji -> anyone
+JP: せやけど、こんなところにワシが↵おるのも、何の因果やろな…。↵エヴァのパイロット…か…。$n↵みんな、ワシを妙な顔で↵送り出した…。↵何か裏があるんかもな…。
+EN: Still, what fate put me↵in a place like this…↵An Eva pilot, huh…$n↵Everyone saw me off with↵odd faces… Maybe there's↵something behind it…
+[IM0691-0013] Kaworu -> anyone
+JP: 使徒も己の原罪を知っている…。↵ヒトも使徒も…、行きつく場所は↵同じなのに…。
+EN: The Angels know their sin↵too… Human and Angel end↵alike, yet…
+
+### IM0693  そうだったの   [Conversation]
+[IM0693-0001] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: へぇっ、そうなんですか…。
+EN: Huh, is that so...
+[IM0693-0002] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そうなんだ、嬉しそうだね。
+EN: I see, you look happy.
+[IM0693-0003] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: へぇー、そうですか。
+EN: Huh, is that so.
+[IM0693-0004] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ふーん、↵よかったじゃない。
+EN: Huh,↵good for you.
+[IM0693-0006] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: …そう、嬉しい？
+EN: ...I see, are you happy?
+[IM0693-0007] Misato -> Gendo / Fuyutsuki
+JP: ああ、そうだったんですか…。
+EN: Ah, so that's how it was...
+[IM0693-0008] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あら、よかったですね。
+EN: Oh, good for you.
+[IM0693-0010] Fuyutsuki -> anyone
+JP: …ほう、↵そんな事があったのか。
+EN: …Oh, so that happened.
+[IM0693-0011] Ritsuko -> Gendo / Fuyutsuki
+JP: あら、↵そんな事があったなんて…。
+EN: Oh, to think such↵a thing happened...
+[IM0693-0012] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あらそう、↵そんな事があったの…。
+EN: Oh, is that so,↵something like that happened...
+[IM0693-0013] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そうなんですか。↵私もいい事、何かあったかなぁ…。
+EN: Is that so. Was there any↵good news for me too...
+[IM0693-9214] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そうなんですか。↵私もいい事、何かあったかなぁ…。
+EN: MAGI is executing↵auto-detonation! Self-destruct↵system is active!!
+[IM0693-0014] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: へぇ、そうなんだ…。↵私もいい事、何かあったかなぁ…。
+EN: Huh, is that so... Was there↵any good news for me too...
+[IM0693-0015] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: それは…、↵いい事がありましたね…。
+EN: That's...↵a good thing happened, huh...
+[IM0693-0016] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: へぇ、よかったね。↵やっぱこう、明るい話題があると↵いいよね。
+EN: Huh, good for you.↵It is nice to have a↵cheerful topic like this.
+[IM0693-0017] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: へぇ…、↵続きをもっと聞きたいですね。
+EN: Huh...↵I'd like to hear more of that.
+[IM0693-0018] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ほぉ～、↵そりゃよかったじゃん！
+EN: Oh~,↵that's great, isn't it!
+[IM0693-0019] Kaji -> Gendo / Fuyutsuki
+JP: いいですね、↵やっぱり話題は明るい方がいい…。
+EN: That's nice, bright topics↵are better after all...
+[IM0693-0020] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: へぇ、↵そいつはよかったな…。
+EN: Huh, good for you...
+[IM0693-0021] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そうなんですか。↵…え、続きとかないんですか？
+EN: Is that so.↵...Eh, isn't there more to it?
+[IM0693-0022] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そうなんや。↵…え、もっと続きとかないんか？
+EN: I see.↵...Eh, no more to the story?
+[IM0693-0023] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: へぇ、面白い話ですね。
+EN: Huh, that's an interesting story.
+[IM0693-0024] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: へぇ、面白い話だね。
+EN: Huh, interesting story.

@@ -1,0 +1,233 @@
+{
+ "batch": "C04",
+ "lines": [
+  {
+   "id": "IM0003-0154",
+   "action": "replace",
+   "english": "How are you feeling now?",
+   "note": "Misaligned: wrote the question the Japanese asks."
+  },
+  {
+   "id": "IM0003-0155",
+   "action": "replace",
+   "english": "How are you feeling↵at present?",
+   "note": "Misaligned: wrote the question the Japanese asks."
+  },
+  {
+   "id": "IM0003-0156",
+   "action": "replace",
+   "english": "May I ask how you're↵feeling right now?",
+   "note": "Misaligned: wrote the question the Japanese asks."
+  },
+  {
+   "id": "IM0003-0158",
+   "action": "replace",
+   "english": "How is your health↵right now?",
+   "note": "Misaligned: wrote the question the Japanese asks."
+  },
+  {
+   "id": "IM0003-0161",
+   "action": "replace",
+   "english": "How's your health↵right now?",
+   "note": "Misaligned: wrote the question the Japanese asks."
+  },
+  {
+   "id": "IM0003-0163",
+   "action": "replace",
+   "english": "How's your health↵right now?",
+   "note": "Misaligned: wrote the question the Japanese asks."
+  },
+  {
+   "id": "IM0003-0165",
+   "action": "replace",
+   "english": "So how's your health↵right now?",
+   "note": "Misaligned: wrote the question the Japanese asks."
+  },
+  {
+   "id": "IM0003-0170",
+   "action": "replace",
+   "english": "How is your health↵right now?",
+   "note": "Misaligned: wrote the question the Japanese asks."
+  },
+  {
+   "id": "IM0003-0171",
+   "action": "replace",
+   "english": "How's your health↵right now?",
+   "note": "Misaligned: wrote the question the Japanese asks."
+  },
+  {
+   "id": "IM0003-0173",
+   "action": "replace",
+   "english": "How is your health↵right now?",
+   "note": "Misaligned: wrote the question the Japanese asks."
+  },
+  {
+   "id": "IM0003-0175",
+   "action": "replace",
+   "english": "What do you feel like↵doing right now?",
+   "note": "Misaligned: wrote the question the Japanese asks."
+  },
+  {
+   "id": "IM0003-0176",
+   "action": "replace",
+   "english": "What do you feel like↵doing right now?",
+   "note": "Misaligned: wrote the question the Japanese asks."
+  },
+  {
+   "id": "IM0003-0177",
+   "action": "replace",
+   "english": "What do you feel like↵doing right now?",
+   "note": "Misaligned: wrote the question the Japanese asks."
+  },
+  {
+   "id": "IM0003-0179",
+   "action": "replace",
+   "english": "What do you feel like↵doing right now?",
+   "note": "Misaligned: wrote the question the Japanese asks."
+  },
+  {
+   "id": "IM0003-0181",
+   "action": "replace",
+   "english": "What would you like↵to do right now?",
+   "note": "される is honorific: asks what they would like to do, not passive."
+  },
+  {
+   "id": "IM0003-0182",
+   "action": "replace",
+   "english": "What do you feel like↵doing right now?",
+   "note": "Misaligned: wrote the question the Japanese asks."
+  },
+  {
+   "id": "IM0003-0183",
+   "action": "replace",
+   "english": "What do you feel like↵doing right now?",
+   "note": "Now asks what the listener feels like doing, not their mood."
+  },
+  {
+   "id": "IM0003-0184",
+   "action": "replace",
+   "english": "What might you feel like↵doing right now?",
+   "note": "Misaligned: wrote the question the Japanese asks."
+  },
+  {
+   "id": "IM0003-0185",
+   "action": "replace",
+   "english": "What would you like↵to do right now?",
+   "note": "される is honorific: asks what they would like to do, not passive."
+  },
+  {
+   "id": "IM0003-0186",
+   "action": "replace",
+   "english": "What do you feel like↵doing right now?",
+   "note": "Misaligned: wrote the question the Japanese asks."
+  },
+  {
+   "id": "IM0003-0187",
+   "action": "replace",
+   "english": "What would you like↵to do right now?",
+   "note": "される is honorific: asks what they would like to do, not passive."
+  },
+  {
+   "id": "IM0003-0188a",
+   "action": "replace",
+   "english": "What do you feel like↵doing right now?",
+   "note": "Misaligned: wrote the question the Japanese asks."
+  },
+  {
+   "id": "IM0003-0188b",
+   "action": "replace",
+   "english": "What do you feel like↵doing right now?",
+   "note": "Misaligned: wrote the question the Japanese asks."
+  },
+  {
+   "id": "IM0003-0190",
+   "action": "replace",
+   "english": "What do you feel like↵doing right now?",
+   "note": "Misaligned: wrote the question the Japanese asks."
+  },
+  {
+   "id": "IM0003-0191",
+   "action": "replace",
+   "english": "What would you like↵to do right now?",
+   "note": "される is honorific: asks what they would like to do, not passive."
+  },
+  {
+   "id": "IM0003-0192",
+   "action": "replace",
+   "english": "What do you feel like↵doing right now?",
+   "note": "Misaligned: wrote the question the Japanese asks."
+  },
+  {
+   "id": "IM0003-0193",
+   "action": "replace",
+   "english": "And what would you like↵to do right now?",
+   "note": "される is honorific: asks what they would like to do, not passive."
+  },
+  {
+   "id": "IM0003-0195",
+   "action": "replace",
+   "english": "What do you feel like↵doing right now?",
+   "note": "Misaligned: wrote the question the Japanese asks."
+  },
+  {
+   "id": "IM0003-0196",
+   "action": "replace",
+   "english": "What do you feel like↵doing right now?",
+   "note": "Misaligned: wrote the question the Japanese asks."
+  },
+  {
+   "id": "IM0003-0199",
+   "action": "replace",
+   "english": "What do you feel like↵doing right now?",
+   "note": "Misaligned: wrote the question the Japanese asks."
+  },
+  {
+   "id": "IM0003-0200",
+   "action": "replace",
+   "english": "What do you feel like↵doing right now?",
+   "note": "Misaligned: wrote the question the Japanese asks."
+  },
+  {
+   "id": "IM0003-0201",
+   "action": "replace",
+   "english": "What do you feel like↵doing right now?",
+   "note": "Misaligned: wrote the question the Japanese asks."
+  },
+  {
+   "id": "IM0003-0202",
+   "action": "replace",
+   "english": "What do you feel like↵doing right now?",
+   "note": "Misaligned: wrote the question the Japanese asks."
+  },
+  {
+   "id": "IM0003-0203",
+   "action": "replace",
+   "english": "Kwaaa!$m↵Pen Pen seems to be asking↵what $b wants to do.",
+   "note": "Pen Pen now inquires what $b wants, as 欲望を伺っている says."
+  },
+  {
+   "id": "IM0006-0020",
+   "action": "replace",
+   "english": "Say it if you need↵something.$n↵You don't really care about↵that stuff, right?",
+   "note": "Restored 'about that stuff' (そんな話)."
+  },
+  {
+   "id": "IM0007-0012",
+   "action": "replace",
+   "english": "Whatever.$m↵$a gave a curt reply.",
+   "note": "あっそ is dismissive, not resigned."
+  },
+  {
+   "id": "IM0010-0239",
+   "action": "replace",
+   "english": "It feels better than usual.↵I'm feeling refreshed.",
+   "note": "Misato states her own refreshed mood."
+  },
+  {
+   "id": "IM0010-0390",
+   "action": "replace",
+   "english": "I'm feeling excited,↵and kind of bashful...",
+   "note": "Excited and bashful, not 'want to be shy'."
+  }
+ ]
+}

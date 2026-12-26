@@ -1,0 +1,1394 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="icon" href="data:,">
+<title>PSP Web Recomp</title>
+<style>
+  :root {
+    --panel: #1b1b1f; --text: #ececf0; --muted: #9a9aa6; --border: #3a3a44; --accent: #6c9cff; --sel: rgba(255, 255, 255, 0.08);
+    --ctl: rgba(255, 255, 255, 0.14); --ctl-on: rgba(255, 255, 255, 0.45); --ctl-line: rgba(255, 255, 255, 0.3);
+    color-scheme: dark;
+  }
+  * { box-sizing: border-box; }
+  [hidden] { display: none !important; }
+  body {
+    margin: 0; background: #000; color: #fff; overflow: hidden; overscroll-behavior: none;
+    font: 14px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  /* The picture is as large as the window allows, with black around it. The row of buttons has its place in the
+     black above the picture, which is never less than --bar, so it cannot cover the game. */
+  main { --bar: 36px; height: 100vh; height: 100dvh; display: flex; flex-direction: column; justify-content: center; }
+  main::after { content: ''; flex: 1 1 0; }
+  .bar {
+    flex: 1 1 0; min-height: var(--bar); position: relative; z-index: 4; padding: 0 10px; white-space: nowrap;
+    display: grid; grid-auto-flow: column; grid-template-rows: minmax(var(--bar), 48px); justify-content: start;
+    align-items: center; gap: 6px;
+  }
+  body:not(.started) .bar { visibility: hidden; }
+  .bar button, .bar select {
+    height: 28px; padding: 0 10px; border: 1px solid var(--border); border-radius: 6px; background: #000; color: #c4c4ce;
+    font: inherit; font-size: 13px; cursor: pointer;
+  }
+  .bar button:hover, .bar select:hover { background-color: var(--panel); border-color: var(--muted); color: #fff; }
+  .bar button:active { background-color: var(--border); }
+  .bar :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .bar [data-do=sound] { min-width: 5.5em; }
+  .bar [data-do=fullscreen] { min-width: 8.5em; }
+  .bar [data-do=settings] { display: none; }
+  .bar .note { min-width: 0; margin-left: 6px; overflow: hidden; text-overflow: ellipsis; color: #c4c4ce; font-size: 13px; }
+  .note:empty { display: none; }
+  /* Too narrow for the row: the panel has the same buttons. */
+  @media (max-width: 720px) {
+    .bar > :not([data-do=settings], [data-do=controls], .note) { display: none; }
+    .bar [data-do=settings] { display: block; }
+  }
+  .screen {
+    position: relative; flex: none; margin: 0 auto; aspect-ratio: 480 / 272;
+    width: min(100vw, calc((100vh - var(--bar)) * 480 / 272)); width: min(100vw, calc((100dvh - var(--bar)) * 480 / 272));
+  }
+  canvas { display: block; width: 100%; height: 100%; image-rendering: pixelated; }
+  /* Shown while the game loads and when it has stopped, never over a running game. */
+  .message {
+    position: fixed; inset: 0; z-index: 3; padding: 24px; background: rgba(0, 0, 0, 0.85);
+    display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 16px;
+  }
+  .message p { margin: 0; font-size: 16px; text-align: center; white-space: pre-line; }
+  .message pre {
+    margin: 0; max-width: min(900px, 100%); max-height: 50vh; overflow: auto; white-space: pre-wrap; color: #b8b8c2;
+    font: 12px/1.4 ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  }
+  .profile { position: fixed; left: 8px; bottom: 8px; z-index: 2; font-size: 12px; text-shadow: 0 1px 2px #000; pointer-events: none; }
+
+  /* On-screen controls, shown on touch devices only. */
+  .controls { display: none; }
+  body.touch .controls {
+    display: grid; grid-template-columns: 1fr 1fr; grid-template-areas: "mid mid" "left right";
+    gap: 12px 8px; align-items: end;
+    margin: 20px 12px; touch-action: none; user-select: none; -webkit-user-select: none;
+    -webkit-touch-callout: none; -webkit-tap-highlight-color: transparent;
+  }
+  /* Without a keyboard, this button opens the settings. */
+  .settings-open {
+    display: none; position: fixed; top: env(safe-area-inset-top); left: 50%; transform: translateX(-50%); z-index: 2;
+    height: 44px; padding: 0 16px; border: 0; background: none; color: #fff; opacity: 0.8; font: inherit; font-size: 13px;
+    text-shadow: 0 1px 2px #000; cursor: pointer;
+  }
+  body.touch .settings-open { display: block; }
+  /* Fullscreen is for the picture alone: the settings have the same buttons as the row. */
+  body.touch main, body.full main { --bar: 0px; }
+  body.touch .bar, body.full .bar, body.touch main::after, body.full main::after { display: none; }
+  .hint {
+    position: fixed; z-index: 5; top: max(116px, 13vh); left: 50%; transform: translateX(-50%); margin: 0; padding: 8px 16px;
+    max-width: calc(100vw - 24px); border-radius: 6px; background: var(--panel); text-align: center; pointer-events: none;
+    visibility: hidden; opacity: 0; transition: opacity 0.4s, visibility 0.4s;
+  }
+  .hint.on { visibility: visible; opacity: 1; }
+  @media (prefers-reduced-motion: reduce) { .hint { transition: none; } }
+  .cluster { display: flex; flex-direction: column; align-items: center; gap: 14px; }
+  .cluster.left { grid-area: left; } .cluster.right { grid-area: right; }
+  .cluster.mid { grid-area: mid; flex-direction: row; gap: 10px; justify-self: center; }
+  .ctl {
+    display: flex; align-items: center; justify-content: center; color: #fff;
+    background: var(--ctl); border: 1px solid var(--ctl-line); font-weight: 600;
+  }
+  .ctl.on, .dpad span.on { background: var(--ctl-on); }
+  .shoulder { width: 100%; max-width: 150px; height: 40px; border-radius: 12px 12px 6px 6px; }
+  .small { padding: 0 12px; height: 30px; border-radius: 15px; font-size: 12px; font-weight: 500; }
+  .face { display: grid; grid-template-columns: repeat(3, 50px); grid-template-rows: repeat(3, 50px); }
+  .face .ctl { border-radius: 50%; font-size: 20px; }
+  .face .tri { grid-area: 1 / 2; } .face .sq { grid-area: 2 / 1; }
+  .face .ci { grid-area: 2 / 3; } .face .cr { grid-area: 3 / 2; }
+  .dpad {
+    position: relative; width: 120px; height: 120px; display: grid;
+    grid-template-columns: repeat(3, 40px); grid-template-rows: repeat(3, 40px);
+  }
+  .dpad span {
+    display: flex; align-items: center; justify-content: center; font-size: 14px;
+    color: #fff; background: var(--ctl); border: 1px solid var(--ctl-line);
+  }
+  .dpad .up { grid-area: 1 / 2; border-radius: 8px 8px 0 0; } .dpad .down { grid-area: 3 / 2; border-radius: 0 0 8px 8px; }
+  .dpad .left { grid-area: 2 / 1; border-radius: 8px 0 0 8px; } .dpad .right { grid-area: 2 / 3; border-radius: 0 8px 8px 0; }
+  .dpad .hub { grid-area: 2 / 2; border-radius: 0; }
+  .stick {
+    position: relative; width: 130px; height: 130px; border-radius: 50%;
+    background: var(--ctl); border: 1px solid var(--ctl-line);
+  }
+  .knob {
+    position: absolute; left: 50%; top: 50%; width: 56px; height: 56px; margin: -28px 0 0 -28px;
+    border-radius: 50%; background: var(--ctl-on); border: 1px solid var(--ctl-line);
+  }
+
+  body.touch.no-controls .controls { display: none; }
+
+  @media (orientation: portrait) {
+    body.touch main { justify-content: flex-start; padding-top: calc(44px + env(safe-area-inset-top)); }
+  }
+  /* Sideways, the controls float over the edges of the picture. */
+  @media (orientation: landscape) {
+    body.touch .controls { position: fixed; inset: 0; margin: 0; display: block; pointer-events: none; z-index: 1; }
+    body.touch.no-controls .controls { display: none; }
+    .cluster { position: absolute; top: 8px; bottom: 8px; justify-content: space-between; pointer-events: auto; opacity: 0.6; }
+    .cluster.left { left: calc(8px + env(safe-area-inset-left)); }
+    .cluster.right { right: calc(8px + env(safe-area-inset-right)); }
+    .cluster.mid { top: auto; bottom: 8px; left: 50%; transform: translateX(-50%); }
+    .shoulder { width: 120px; }
+    .dpad { width: 105px; height: 105px; grid-template-columns: repeat(3, 35px); grid-template-rows: repeat(3, 35px); }
+    .stick { width: 115px; height: 115px; }
+  }
+  .panel {
+    background: var(--panel); color: var(--text); border: 1px solid var(--border); border-radius: 10px; width: min(520px, 100%);
+    padding: 0; box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4); overscroll-behavior: contain; max-height: calc(100dvh - 24px); overflow-y: auto;
+  }
+  .panel[open] { display: flex; flex-direction: column; }
+  .panel::backdrop { background: rgba(0, 0, 0, 0.55); overflow: hidden; overscroll-behavior: contain; }
+  .panel-title { font-size: inherit; font-weight: 600; margin: 0; padding: 14px 16px 8px; }
+  .saves-list { list-style: none; margin: 0; padding: 0 8px; overflow-y: auto; flex: 1; }
+  .slot { display: flex; gap: 12px; align-items: center; padding: 8px; border-radius: 8px; cursor: pointer; border: 2px solid transparent; }
+  .slot.sel { border-color: var(--accent); background: var(--sel); }
+  .slot-icon { width: 96px; height: 54px; flex: none; border-radius: 4px; background: var(--sel); object-fit: cover; }
+  .slot-text { display: flex; flex-direction: column; min-width: 0; gap: 2px; }
+  .slot-text span { color: var(--muted); font-size: 13px; white-space: pre-line; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 5; -webkit-box-orient: vertical; }
+  .slot-text small { color: var(--muted); font-size: 12px; }
+  .panel-actions { display: flex; gap: 8px; justify-content: flex-end; padding: 10px 16px 6px; }
+  .panel button, .panel select { min-height: 32px; cursor: pointer; font: inherit; color: var(--text); background: var(--panel); border: 1px solid var(--border); border-radius: 6px; padding: 6px 14px; }
+  body.touch .panel button, body.touch .panel select { min-height: 44px; }
+  .panel button.primary { background: var(--accent); border-color: var(--accent); color: #10131c; }
+  .notice-text { white-space: pre-line; }
+  .panel .notice-text { padding: 16px 24px 8px; color: var(--text); font-size: 15px; }
+  .notice-buttons { flex-wrap: wrap; padding-bottom: 14px; }
+  .panel button.sel { outline: 2px solid var(--accent); }
+  #saves-delete { margin-right: auto; }
+  .saves-hint { color: var(--muted); font-size: 12px; padding: 0 16px 12px; text-align: right; }
+  .settings { display: grid; grid-template-columns: 1fr auto; gap: 8px 16px; align-items: center; padding: 4px 16px; }
+  .settings > :nth-child(even) { display: flex; flex-wrap: wrap; gap: 8px; justify-content: flex-end; }
+  form.panel-actions { padding-bottom: 14px; }
+  #controls { width: min(780px, 100%); }
+  .keys {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 0 32px; padding: 0 16px 8px;
+    min-height: 0; overflow-y: auto; overscroll-behavior: contain;
+  }
+  .keys:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+  .keys h3 { margin: 8px 0 4px; font-size: 13px; font-weight: 600; color: var(--accent); }
+  .keys dl { margin: 0; }
+  .keys dl div { display: flex; justify-content: space-between; gap: 16px; padding: 5px 0; border-top: 1px solid var(--border); }
+  .keys dt { color: #b8b8c2; } .keys dd { margin: 0; text-align: right; }
+  .panel p { color: var(--muted); font-size: 13px; margin: 0; padding: 8px 16px 0; }
+  .keys p { grid-column: 1 / -1; padding: 8px 0 0; }
+</style>
+<!-- A game may bring its own look for the buttons and panels. -->
+<link rel="stylesheet" href="look.css">
+<link rel="stylesheet" href="touch.css">
+</head>
+<body>
+<main>
+  <div id="bar" class="bar" role="group" aria-label="Settings">
+    <select data-do="scale" aria-label="Picture size" title="Picture size">
+        <option value="1">480×272</option>
+        <option value="2">960×544</option>
+        <option value="3">1440×816</option>
+        <option value="4">1920×1088</option>
+    </select>
+    <button data-do="sound" type="button">Mute</button>
+    <button data-do="fullscreen" type="button">Fullscreen</button>
+    <button data-do="export-saves" type="button">Export saves</button>
+    <button data-do="import-saves" type="button">Import saves</button>
+    <button data-do="settings" type="button" aria-haspopup="dialog">Settings</button>
+    <button data-do="controls" type="button" aria-haspopup="dialog">Controls</button>
+    <span class="note" role="status"></span>
+  </div>
+  <div class="screen"><canvas id="canvas" width="480" height="272" oncontextmenu="event.preventDefault()"></canvas></div>
+  <div id="message" class="message"><p id="status" role="status">Loading game…</p><pre id="log" tabindex="0" hidden></pre></div>
+  <div id="profile" class="profile" hidden></div>
+  <p id="hint" class="hint" role="status"></p>
+  <button data-do="settings" class="settings-open" type="button" aria-haspopup="dialog">Settings</button>
+  <dialog id="settings" class="panel" aria-labelledby="settings-title" closedby="any">
+    <h1 class="panel-title"><span id="settings-title">Settings</span></h1>
+    <div class="settings">
+      <label for="scale">Picture size</label>
+      <span><select id="scale" data-do="scale">
+        <option value="1">480×272</option>
+        <option value="2">960×544</option>
+        <option value="3">1440×816</option>
+        <option value="4">1920×1088</option>
+      </select></span>
+      <label for="rate">Frame rate</label>
+      <span><select id="rate" data-do="rate">
+        <option value="60">60 a second</option>
+        <option value="30">As the game draws it</option>
+      </select></span>
+      <span>Sound</span>
+      <span><button data-do="sound" type="button">Mute</button></span>
+      <span id="screen-label">Screen</span>
+      <span><button data-do="fullscreen" type="button">Fullscreen</button><button id="controls-toggle" type="button" hidden>Hide controls</button></span>
+      <span>Saves (ZIP)</span>
+      <span><button data-do="export-saves" type="button">Export saves</button><button data-do="import-saves" type="button">Import saves</button></span>
+      <span>Controls</span>
+      <span><button data-do="touch" type="button" aria-haspopup="dialog" hidden>Touch</button><button data-do="controls" type="button" aria-haspopup="dialog">Mouse and keys</button></span>
+    </div>
+    <input id="import-file" type="file" accept=".zip,application/zip" hidden>
+    <p class="note" role="status"></p>
+    <p id="fps"></p>
+    <form method="dialog" class="panel-actions"><button class="primary" autofocus>Close</button></form>
+  </dialog>
+  <dialog id="controls" class="panel" aria-labelledby="controls-title" closedby="any">
+    <h1 class="panel-title"><span id="controls-title">Controls</span></h1>
+    <div id="keys" class="keys" tabindex="0" role="region" aria-labelledby="controls-title"></div>
+    <form method="dialog" class="panel-actions"><button class="primary" autofocus>Close</button></form>
+  </dialog>
+  <dialog id="saves" class="panel" aria-labelledby="saves-title">
+    <h1 class="panel-title"><span id="saves-title"></span></h1>
+    <ul id="saves-list" class="saves-list"></ul>
+    <div class="panel-actions">
+      <button id="saves-delete" type="button">Delete</button>
+      <button id="saves-cancel" type="button">Cancel</button>
+      <button id="saves-ok" type="button" class="primary" autofocus></button>
+    </div>
+    <div class="saves-hint touch-hint">Tap a slot, and once more to take it.</div>
+    <div class="saves-hint">Click a slot or use the arrow keys. <span id="saves-enter">Enter</span> confirms, Esc cancels, Del deletes.</div>
+  </dialog>
+  <dialog id="notice" class="panel notice" role="alertdialog" aria-labelledby="notice-title notice-text">
+    <h1 class="panel-title"><span id="notice-title"></span></h1>
+    <p id="notice-text" class="notice-text"></p>
+    <div id="notice-buttons" class="panel-actions notice-buttons"></div>
+  </dialog>
+  <div id="touch" class="controls" aria-hidden="true">
+    <div class="cluster left">
+      <div class="ctl shoulder" data-btn="256">L</div>
+      <div class="dpad" data-dpad>
+        <span class="up" data-dir="16">▲</span><span class="left" data-dir="128">◀</span><span class="hub"></span>
+        <span class="right" data-dir="32">▶</span><span class="down" data-dir="64">▼</span>
+      </div>
+      <div class="stick" data-stick><div class="knob" id="knob"></div></div>
+    </div>
+    <div class="cluster mid">
+      <div class="ctl small" data-btn="1">Select</div>
+      <div class="ctl small" data-btn="8">Start</div>
+    </div>
+    <div class="cluster right">
+      <div class="ctl shoulder" data-btn="512">R</div>
+      <div class="face">
+        <div class="ctl tri" data-btn="4096">△</div>
+        <div class="ctl sq" data-btn="32768">□</div>
+        <div class="ctl ci" data-btn="8192">○</div>
+        <div class="ctl cr" data-btn="16384">✕</div>
+      </div>
+    </div>
+  </div>
+</main>
+<!-- A game may bring its own keys and mouse controls as window.gameControls, and the table they go by.
+     window.gameTouch are touch controls that go with them; without it the pad above is for touch screens. -->
+<script src="bindings.js"></script>
+<script src="controls.js"></script>
+<script src="touch.js"></script>
+<!-- And what it does by itself while it runs. -->
+<script src="unlocks.js"></script>
+<script src="pauses.js"></script>
+<script>
+  var messageEl = document.getElementById('message'), statusEl = document.getElementById('status');
+  var fpsEl = document.getElementById('fps');
+  // Everything the game prints goes to the browser's console. The last lines are kept for when it stops.
+  var lastLines = [];
+  function appendLog(text) {
+    if (lastLines.push(text) > 40) lastLines.shift();
+  }
+  function say(text, withLog) {
+    var logEl = document.getElementById('log');
+    statusEl.textContent = text;
+    logEl.textContent = lastLines.join('\n');
+    logEl.hidden = !withLog;
+    messageEl.hidden = false;
+    logEl.scrollTop = logEl.scrollHeight;
+  }
+  // The GE runs on a thread of its own, which needs a cross-origin isolated page.
+  if (!window.crossOriginIsolated) {
+    say('This page has to be served with the Cross-Origin-Opener-Policy and ' +
+      'Cross-Origin-Embedder-Policy headers (scripts/serve.py does this).');
+  }
+  var frames = 0, cpuTotal = 0, stepTotal = 0, lastFps = performance.now(), image = null;
+  var SAVE_ROOT = '/game/ms0/PSP/SAVEDATA';
+  // The saves are kept in the browser's storage, each file and folder under its path, the way Emscripten's IDBFS
+  // did it here before. IDBFS makes the storage a copy of the page's own folder, so with the game open in two tabs
+  // each one took away what the other had saved. Here a page writes only what it changed itself, at once and not
+  // after a while, since the page may be closed right after a save. Then it tells the other tabs, which read it.
+  var savesDb = null, savesKept = {}; // path -> time of change, for all this page has read from the storage or written to it
+  var savesRead; // whether that has worked, once it was tried
+  var otherTabs = new BroadcastChannel(SAVE_ROOT);
+  // That takes the browser some milliseconds, on a busy computer longer: it asks before it closes the page meanwhile.
+  // It also asks when the last save could not be stored at all (unstored is the message that says so).
+  var storing = 0, unstored = null;
+  window.addEventListener('beforeunload', function (e) { if (storing || unstored) e.preventDefault(); });
+  function openSaves() {
+    return savesDb = savesDb || new Promise(function (resolve, reject) {
+      var request = indexedDB.open(SAVE_ROOT, 21); // name, version and form are those of IDBFS: saves made with it stay
+      request.onupgradeneeded = function () {
+        request.result.createObjectStore('FILE_DATA').createIndex('timestamp', 'timestamp');
+      };
+      request.onsuccess = function () {
+        // The browser closes it when the site's data is cleared. The next save then stores everything again.
+        request.result.onclose = function () { savesDb = null; savesKept = {}; };
+        resolve(request.result);
+      };
+      request.onerror = function () { savesDb = null; reject(request.error); };
+    });
+  }
+  function finished(work) {
+    return new Promise(function (resolve, reject) {
+      work.oncomplete = resolve;
+      work.onabort = function () { reject(work.error || new Error('it closed the storage')); };
+    });
+  }
+  function folderOf(path) { return path.slice(0, path.lastIndexOf('/')); }
+  function saveTree() { // what is in the folder now: path -> stat
+    var tree = {};
+    (function walk(folder) {
+      FS.readdir(folder).forEach(function (name) {
+        if (name === '.' || name === '..') return;
+        var path = folder + '/' + name;
+        tree[path] = FS.stat(path);
+        if (FS.isDir(tree[path].mode)) walk(path);
+      });
+    })(SAVE_ROOT);
+    return tree;
+  }
+  // Takes over what is in the storage and not here: everything at the start, later what another tab saved or deleted.
+  async function takeSaves() {
+    var work = (await openSaves()).transaction('FILE_DATA'), store = work.objectStore('FILE_DATA'), times = {}, entries = {};
+    store.index('timestamp').openKeyCursor().onsuccess = function (e) {
+      var cursor = e.target.result;
+      if (cursor) { times[cursor.primaryKey] = +cursor.key; cursor.continue(); return; }
+      Object.keys(times).forEach(function (path) {
+        if (times[path] !== savesKept[path]) store.get(path).onsuccess = function (e) { entries[path] = e.target.result; };
+      });
+    };
+    await finished(work);
+    var tree = saveTree();
+    // What this page has changed and not written yet stays as it is here.
+    function takes(path) { return tree[path] ? +tree[path].mtime === savesKept[path] : !(path in savesKept); }
+    var taken = Object.keys(entries).filter(takes).sort(); // a folder comes before what is in it
+    taken.forEach(function (path) {
+      var isFolder = FS.isDir(entries[path].mode);
+      FS.mkdirTree(isFolder ? path : folderOf(path));
+      if (!isFolder) FS.writeFile(path, entries[path].contents);
+    });
+    taken.forEach(function (path) {
+      FS.utime(path, times[path], times[path]);
+      savesKept[path] = times[path];
+    });
+    Object.keys(savesKept).sort().reverse().forEach(function (path) {
+      if (path in times || !takes(path)) return;
+      delete savesKept[path];
+      try { if (FS.isDir(tree[path].mode)) FS.rmdir(path); else FS.unlink(path); } catch (e) {} // a folder with a new file in it stays
+    });
+    if (taken.length && saveUi.info) showNewSaves();
+  }
+  // The browser may have closed the storage meanwhile, so what fails gets a second try from the beginning.
+  function twice(work) {
+    return work().catch(function () { savesDb = null; return work(); });
+  }
+  function reason(e) {
+    return { QuotaExceededError: 'its storage is full', SecurityError: 'it does not let this page store anything' }[e.name] ||
+      String(e.message || e).replace(/\.$/, '');
+  }
+  async function readSaves() {
+    try {
+      await twice(takeSaves);
+      savesRead = true;
+    } catch (e) {
+      console.warn('saves: could not read browser storage', e);
+      savesDb = null;
+      if (savesRead !== undefined) { note('Could not read the saves in the browser'); return; }
+      savesRead = false;
+      ask({
+        title: 'Saves',
+        text: 'The browser could not read your saves: ' + reason(e) + '.\n\nNothing was deleted, but new saves may not be stored either.',
+        buttons: ['Try again', 'Play without them'],
+        answer: function (i) { if (i === 0) location.reload(); }
+      });
+    }
+  }
+  async function storeSaves() {
+    storing++;
+    try {
+      await twice(writeSaves);
+      if (unstored) {
+        withdraw(unstored);
+        unstored = null;
+        note('Saves stored');
+      }
+    } catch (e) {
+      console.warn('saves: could not write browser storage', e);
+      savesDb = null;
+      if (unstored) withdraw(unstored);
+      ask(unstored = {
+        title: 'Not stored',
+        text: 'The browser could not store your saves: ' + reason(e) + '.\n\nThey will be gone when you leave the game.\nExport them to keep them.',
+        buttons: ['Export saves', 'Try again', 'Close'],
+        first: 1,
+        answer: function (i) { if (i === 0) exportSaves(); else if (i === 1) Module.pspSavesChanged(); }
+      });
+    } finally {
+      storing--;
+    }
+  }
+  async function writeSaves() {
+    var db = await openSaves(), tree = saveTree(), changed = {};
+    Object.keys(tree).forEach(function (path) {
+      if (+tree[path].mtime === savesKept[path]) return;
+      // Its folder goes with it: another tab may have deleted that.
+      for (; path !== SAVE_ROOT; path = folderOf(path)) changed[path] = tree[path];
+    });
+    var paths = Object.keys(changed), gone = Object.keys(savesKept).filter(function (path) { return !tree[path]; });
+    if (!paths.length && !gone.length) return;
+    // Strict: "stored" means on the disk, not only with the system, so that a computer that crashes right after keeps the save.
+    var work = db.transaction('FILE_DATA', 'readwrite', { durability: 'strict' }), store = work.objectStore('FILE_DATA');
+    paths.forEach(function (path) {
+      var entry = { timestamp: changed[path].mtime, mode: changed[path].mode };
+      if (!FS.isDir(entry.mode)) entry.contents = FS.readFile(path);
+      store.put(entry, path);
+    });
+    gone.forEach(function (path) {
+      store.delete(path);
+      store.delete(IDBKeyRange.bound(path + '/', path + '0', false, true)); // and all in it; 0 is the sign after /
+    });
+    var stored = finished(work);
+    work.commit(); // all of it is in the browser's hands now, whatever becomes of the page
+    await stored;
+    paths.forEach(function (path) { savesKept[path] = +changed[path].mtime; });
+    gone.forEach(function (path) { delete savesKept[path]; });
+    otherTabs.postMessage('saved');
+  }
+  function mountSaves() {
+    FS.mkdirTree(SAVE_ROOT);
+    addRunDependency('saves');
+    otherTabs.onmessage = readSaves;
+    readSaves().then(function () { removeRunDependency('saves'); });
+  }
+  // Which GPU the browser draws with (software renderers make high resolutions slow).
+  (function () {
+    try {
+      var gl = document.createElement('canvas').getContext('webgl2');
+      var info = gl && gl.getExtension('WEBGL_debug_renderer_info');
+      var name = gl ? (info ? gl.getParameter(info.UNMASKED_RENDERER_WEBGL) : gl.getParameter(gl.RENDERER)) : 'no WebGL2';
+      console.log('[page] WebGL renderer: ' + name);
+      appendLog('[page] WebGL renderer: ' + name);
+    } catch (e) {}
+  })();
+  var Module = {
+    canvas: document.getElementById('canvas'),
+    // ?profile: per-frame timing breakdown in a corner of the picture (see README).
+    preRun: [mountSaves].concat(/[?&]profile\b/.test(location.search) ? [function () { ENV.PSPWEB_FRAME_PROFILE = '1'; }] : []),
+    print: function (text) { console.log(text); appendLog(text); },
+    printErr: function (text) { console.warn(text); appendLog(text); },
+    setStatus: function (text) {
+      var part = /^Downloading.*\(([\d.]+)\/(\d+)\)/.exec(text);
+      if (part) statusEl.textContent = 'Loading game… ' + Math.round(100 * part[1] / part[2]) + '%';
+    },
+    onAbort: function (reason) { Module.pspStatus(String(reason)); },
+    pspStatus: function (text) {
+      if (text === 'running') {
+        struck = 0; // keys struck while the page was loading are not for the game
+        messageEl.hidden = true;
+        document.body.classList.add('started');
+        showHint();
+      } else say((text === 'exit' ? 'The game has ended.' : 'Stopped: ' + text) + '\nReload the page to start it again.', text !== 'exit');
+    },
+    pspPresent: function (pixels, width, height) {
+      var ctx = Module.canvas.getContext('2d');
+      if (!image) image = ctx.createImageData(width, height);
+      image.data.set(pixels);
+      ctx.putImageData(image, 0, 0);
+    },
+    // The system took the graphics away (a driver started again, the computer slept); what was in them is gone for good.
+    pspGraphicsLost: function () {
+      ask({
+        title: 'Picture lost',
+        text: 'The graphics of this device were reset, and the picture of the game with them.\n\nReload the page and go on from your last save.',
+        buttons: ['Reload', 'Close'],
+        answer: function (i) { if (i === 0) location.reload(); }
+      });
+    },
+    pspNoGraphics: function () {
+      note('Graphics acceleration is off in this browser: the game may be slow');
+    },
+    // FPS: the pictures the game itself showed in a second.  That is the game's
+    // own rate and not the port's: this game draws its rooms and battles at 30
+    // and its menus, maps and title at 60.  Speed: how many of the PSP's 59.94
+    // frames a second the port got through, 100% when it keeps up.  CPU: how
+    // long the game kept the CPU busy per frame; when that stays well under
+    // 16 ms but the speed drops, the GPU or the browser's compositor is the
+    // bottleneck.
+    pspProfile: function (text) {
+      var el = document.getElementById('profile');
+      el.hidden = false;
+      if (sound.stats) text += ' | audio ' + Math.round(sound.stats.queued / 44.1) + ' ms queued, ' + sound.stats.under + ' underruns';
+      el.textContent = text;
+    },
+    pspFrame: function (cpuMs, steps, pictures) {
+      frames += pictures || 0;
+      cpuTotal += cpuMs || 0;
+      stepTotal += steps || 1;
+      var now = performance.now();
+      if (now - lastFps >= 1000) {
+        // CPU time per game frame: above ~16 ms the browser can no longer keep 60.
+        var seconds = (now - lastFps) / 1000;
+        Module.pspRate = { fps: frames / seconds, speed: stepTotal / seconds / 59.94 };
+        fpsEl.textContent = Math.round(Module.pspRate.fps) + ' FPS · speed ' + Math.round(100 * Module.pspRate.speed) + '%' +
+          (cpuTotal > 0 ? ' · CPU ' + (cpuTotal / stepTotal).toFixed(1) + ' ms' : '');
+        frames = 0; cpuTotal = 0; stepTotal = 0; lastFps = now;
+      }
+    }
+  };
+  window.addEventListener('error', function (e) {
+    if (e.error instanceof WebAssembly.RuntimeError) Module.pspStatus(e.message);
+  });
+  // Large Wasm responses can exceed the browser's HTTP cache entry limit.
+  // The post-link step puts the binary's content hash in its URL.
+  async function fetchWasm(url) {
+    var cache, saved;
+    try {
+      cache = await caches.open('pspweb-wasm-v1');
+      saved = await cache.match(url);
+    } catch (e) { return fetch(url); }
+    if (saved) return saved;
+    var response = await fetch(url, {cache: 'no-store'});
+    if (response.ok) {
+      // Keep only one build for this path. Never clear other games or saves.
+      cache.put(url, response.clone()).then(async function () {
+        for (var key of await cache.keys(url, {ignoreSearch: true})) {
+          if (key.url !== url) await cache.delete(key);
+        }
+      }).catch(function () {});
+    }
+    return response;
+  }
+  if (WebAssembly.instantiateStreaming) {
+    Module.instantiateWasm = function (imports, receive) {
+      var url = new URL('index.wasm', location.href).href;
+      WebAssembly.instantiateStreaming(fetchWasm(url), imports)
+        .catch(async function () {
+          // Retry from the server if cached bytes or the Wasm MIME type were bad.
+          var response = await fetch(url, {cache: 'reload'});
+          return WebAssembly.instantiate(await response.arrayBuffer(), imports);
+        })
+        .then(function (result) { receive(result.instance, result.module); })
+        .catch(function (err) { Module.pspStatus('Could not start game'); Module.printErr(String(err)); });
+      return {};
+    };
+  }
+  // Keyboard and gamepad -> PSP pad (SceCtrlData button bits).
+  var game = window.gameControls || null;
+  var KEYS = game ? game.keys : { ArrowUp: 0x10, ArrowRight: 0x20, ArrowDown: 0x40, ArrowLeft: 0x80, KeyZ: 0x4000, KeyX: 0x2000,
+               KeyA: 0x8000, KeyS: 0x1000, KeyQ: 0x100, KeyW: 0x200, Enter: 0x8, ShiftLeft: 0x1, ShiftRight: 0x1 };
+  var STICK = game ? {} : { KeyJ: [-1, 0], KeyL: [1, 0], KeyI: [0, -1], KeyK: [0, 1] };
+  var held = {}, struck = 0;
+  var saveUi = { info: null, index: 0, confirming: false, deleting: false, urls: [] };
+  // The settings are in two places: the row above the picture, and the panel for touch screens and narrow
+  // windows. data-do says what a button or list is for, wherever it stands.
+  var bar = document.getElementById('bar'), settings = document.getElementById('settings');
+  var controls = document.getElementById('controls');
+  function each(name, work) { document.querySelectorAll('[data-do=' + name + ']').forEach(work); }
+  function onPress(name, work) { each(name, function (el) { el.addEventListener('click', work); }); }
+  function setLabel(name, text) { each(name, function (el) { el.textContent = text; }); }
+  var touchPanel = null; // of gameTouch, if there is one
+  function panels() { return touchPanel ? [settings, controls, touchPanel] : [settings, controls]; }
+  function panelOpen() { return panels().some(function (panel) { return panel.open; }); }
+  function closePanels() { panels().forEach(function (panel) { if (panel.open) panel.close(); }); }
+  // After a press with the mouse the keys belong to the game again: Enter must not press the button once
+  // more. Somebody who came to the row with Tab stays there until Esc.
+  var listByMouse = false, openLists = CSS.supports('selector(select:open)');
+  bar.addEventListener('pointerdown', function (e) { letGo(); listByMouse = !!e.target.closest('select'); });
+  function leaveControl(e) { if (e.detail && !e.target.closest('select')) document.activeElement.blur(); }
+  bar.addEventListener('click', leaveControl, true);
+  // The same for the button of touch screens, for a tablet with a keyboard; a dialog that closes gives the focus back
+  // to what had it before.
+  document.querySelector('.settings-open').addEventListener('click', leaveControl, true);
+  function onKey(e, down) {
+    // The browser's own shortcuts stay with the browser, and a button or list of the page that has
+    // the focus keeps the keys that work it. A key let go while Command is down is never reported.
+    // Where Ctrl is a key of the game, the game's other keys work along with it.
+    var withCtrl = KEYS.ControlLeft && e.code in KEYS;
+    if (down && ((e.ctrlKey && !withCtrl) || e.metaKey || e.altKey)) { held = {}; return; }
+    var onControl = e.target.closest && e.target.closest('button, select, input');
+    if (asked()) {
+      // The chosen button answers Enter and Space itself, but not while they are held: that would answer the next message
+      // too, or write over a save. Every other key goes to the message or the list of slots.
+      var pressesButton = onControl && /^(Enter|NumpadEnter|Space)$/.test(e.code);
+      if (down && (pressesButton ? e.repeat : press(ANSWER_KEYS[e.code] | KEYS[e.code], e.repeat))) e.preventDefault();
+      return;
+    }
+    if (panelOpen()) return;
+    // A list that the page draws itself gets its keys from here as well; one of the system does not.
+    if (onControl && openLists && onControl.matches('select:open')) return;
+    if (down && onControl && bar.contains(onControl)) {
+      var leaves = e.code === 'Escape';
+      if (leaves || (listByMouse && e.code in KEYS)) { onControl.blur(); onControl = null; listByMouse = false; }
+      if (leaves) { e.preventDefault(); return; }
+    }
+    if (down && onControl && /^(Enter|NumpadEnter|Space|Arrow)/.test(e.code)) return;
+    if (!(e.code in KEYS) && !(e.code in STICK)) return;
+    e.preventDefault();
+    // A key that repeats and is not known to be held went down before: in a message, a panel or on the start page, or
+    // before letGo(). That press is used up, so the key counts again when it is pressed anew. Only the directions (0xf0)
+    // go on, for somebody who walks.
+    if (down && e.repeat && !held[e.code] && KEYS[e.code] & ~0xf0) return;
+    if (down && !held[e.code]) struck |= KEYS[e.code] || 0;
+    held[e.code] = down;
+  }
+  function letGo() {
+    held = {}; struck = 0;
+    if (touch) touch.letGo();
+    if (game) game.letGo();
+  }
+  window.addEventListener('blur', letGo);
+  document.addEventListener('visibilitychange', function () { if (document.hidden) letGo(); });
+  window.addEventListener('keydown', function (e) { onKey(e, true); });
+  window.addEventListener('keyup', function (e) { onKey(e, false); });
+
+  // Touch controls. Each finger is tied to the stick or the D-pad if it lands
+  // there; any other finger presses whatever button it is over, so sliding
+  // from one button to the next works.
+  var touchRoot = document.getElementById('touch'), knob = document.getElementById('knob');
+  var touchPad = { buttons: 0, x: 0, y: 0, stick: false };
+  var fingers = {}, touch = null; // touch is what gameTouch made
+  if (matchMedia('(pointer: coarse)').matches || /[?&]touch\b/.test(location.search)) document.body.classList.add('touch');
+  function circleOf(el) {
+    var r = el.getBoundingClientRect();
+    return { x: r.left + r.width / 2, y: r.top + r.height / 2, r: r.width / 2 };
+  }
+  function onTouch(e) {
+    e.preventDefault();
+    var seen = {}, buttons = 0, sx = 0, sy = 0, stick = false;
+    for (var i = 0; i < e.touches.length; i++) {
+      var t = e.touches[i];
+      seen[t.identifier] = true;
+      var f = fingers[t.identifier];
+      if (!f) {
+        var start = document.elementFromPoint(t.clientX, t.clientY);
+        var region = start && start.closest('[data-stick],[data-dpad]');
+        f = fingers[t.identifier] = region ? { kind: region.hasAttribute('data-stick') ? 'stick' : 'dpad', el: region } : { kind: 'button' };
+      }
+      if (f.kind === 'stick') {
+        var c = circleOf(f.el), dx = (t.clientX - c.x) / c.r, dy = (t.clientY - c.y) / c.r, len = Math.hypot(dx, dy);
+        if (len > 1) { dx /= len; dy /= len; }
+        sx = dx; sy = dy; stick = true;
+        knob.style.transform = 'translate(' + (dx * c.r * 0.6) + 'px,' + (dy * c.r * 0.6) + 'px)';
+      } else if (f.kind === 'dpad') {
+        var d = circleOf(f.el), ox = t.clientX - d.x, oy = t.clientY - d.y;
+        if (Math.hypot(ox, oy) > d.r * 0.2) {
+          var angle = Math.atan2(oy, ox) * 180 / Math.PI; // 0 = right, 90 = down
+          if (angle > -67.5 && angle < 67.5) buttons |= 0x20;
+          if (angle > 22.5 && angle < 157.5) buttons |= 0x40;
+          if (angle > 112.5 || angle < -112.5) buttons |= 0x80;
+          if (angle > -157.5 && angle < -22.5) buttons |= 0x10;
+        }
+      } else {
+        var over = document.elementFromPoint(t.clientX, t.clientY);
+        var button = over && over.closest('[data-btn]');
+        if (button && touchRoot.contains(button)) buttons |= Number(button.dataset.btn);
+      }
+    }
+    for (var id in fingers) if (!seen[id]) delete fingers[id];
+    if (!stick) knob.style.transform = '';
+    touchPad = { buttons: buttons, x: sx, y: sy, stick: stick };
+    touchRoot.querySelectorAll('[data-btn]').forEach(function (el) {
+      el.classList.toggle('on', (buttons & Number(el.dataset.btn)) !== 0);
+    });
+    touchRoot.querySelectorAll('[data-dir]').forEach(function (el) {
+      el.classList.toggle('on', (buttons & Number(el.dataset.dir)) !== 0);
+    });
+  }
+  if (game && window.gameTouch) touchRoot.remove();
+  else ['touchstart', 'touchmove', 'touchend', 'touchcancel'].forEach(function (type) {
+    touchRoot.addEventListener(type, onTouch, { passive: false });
+  });
+
+  // start.html shows this page in a frame, so that the screen stays full from the opening into the game: a
+  // browser leaves fullscreen when it opens another page. There the outer page is the one that fills the screen.
+  var outer = window;
+  try { if (parent.document) outer = parent; } catch (e) {}
+  var host = outer.document, root = host.documentElement, body = document.body;
+  var controlsButton = document.getElementById('controls-toggle');
+  var requestFullscreen = root.requestFullscreen || root.webkitRequestFullscreen;
+  var exitFullscreen = host.exitFullscreen || host.webkitExitFullscreen;
+  var prefs = {};
+  try { prefs = JSON.parse(localStorage.getItem('pspweb-ui') || '{}') || {}; } catch (e) {}
+  function savePrefs() { try { localStorage.setItem('pspweb-ui', JSON.stringify(prefs)); } catch (e) {} }
+  function isFullscreen() { return !!(host.fullscreenElement || host.webkitFullscreenElement); }
+  // Fullscreen has no row of buttons, so a notice names the key that leaves it. A touch screen has no such key. While
+  // the page still loads, waits behind the opening movie or has a panel open, the notice waits too.
+  var hint = document.getElementById('hint'), hintTimer = 0, hintDue = isFullscreen();
+  function tell(text) {
+    if (text) hint.textContent = text;
+    hint.classList.add('on');
+    clearTimeout(hintTimer);
+    hintTimer = setTimeout(function () { hint.classList.remove('on'); }, 5000);
+  }
+  function showsHints() { return isFullscreen() && !body.classList.contains('touch') && !document.querySelector('dialog[open]'); }
+  function showHint() {
+    if (!hintDue || !showsHints() || !body.classList.contains('started') || Module.pspWaitsAt()) return;
+    hintDue = false;
+    if (window.gameBindings) gameBindings.sayExit(hint);
+    tell(window.gameBindings ? '' : 'Press F to exit fullscreen');
+  }
+  document.addEventListener('close', showHint, true);
+  function onFullscreen() {
+    updateLayout();
+    hintDue = isFullscreen();
+    if (hintDue) showHint(); else hint.classList.remove('on');
+  }
+  function updateLayout() {
+    body.classList.toggle('full', isFullscreen());
+    body.classList.toggle('no-controls', !!prefs.hideControls);
+    controlsButton.hidden = !body.classList.contains('touch') || !!touch; // gameTouch has its own settings
+    controlsButton.textContent = prefs.hideControls ? 'Show controls' : 'Hide controls';
+    each('fullscreen', function (el) { el.hidden = !requestFullscreen; });
+    setLabel('fullscreen', isFullscreen() ? 'Exit fullscreen' : 'Fullscreen');
+    // An iPhone has no fullscreen for pages, which leaves nothing in that row.
+    var row = document.getElementById('screen-label');
+    row.hidden = row.nextElementSibling.hidden = !requestFullscreen && controlsButton.hidden;
+  }
+  function toggleFullscreen() {
+    if (isFullscreen()) { exitFullscreen.call(host); return; }
+    var result = requestFullscreen ? requestFullscreen.call(root, { navigationUI: 'hide' }) : null;
+    if (result && result.then) result.then(function () {
+      var turned = outer.screen.orientation;
+      if (body.classList.contains('touch') && turned && turned.lock) turned.lock('landscape').catch(function () {});
+      // Esc is a key of the game. Where the browser allows it, holding Esc leaves fullscreen instead.
+      var keyboard = outer.navigator.keyboard;
+      if (game && keyboard && keyboard.lock) keyboard.lock(['Escape']).catch(function () {});
+    }).catch(function () {});
+  }
+  host.addEventListener('fullscreenchange', onFullscreen);
+  host.addEventListener('webkitfullscreenchange', onFullscreen);
+  // A browser fills the screen only in answer to a press. If it is not full yet (this page was opened or
+  // reloaded by itself, or Esc ended both the opening and fullscreen), the first press does it. Esc does not count,
+  // nor do the page's own buttons, one of which turns fullscreen on and off.
+  var firstPress = !isFullscreen();
+  function pageKey(code) { return game && game.page ? game.page(code) : { KeyF: 'fullscreen', KeyM: 'settings' }[code]; }
+  function onFirstPress(e) {
+    if (!firstPress || e.ctrlKey || e.metaKey || e.altKey || /^(Escape|Shift|Control|Alt|Meta|Tab|CapsLock)$/.test(e.key)) return;
+    if (e.target.closest && e.target.closest('.bar, .panel, .settings-open')) return;
+    firstPress = false;
+    if (pageKey(e.code || 'Mouse' + e.button) !== 'fullscreen' && !isFullscreen()) toggleFullscreen();
+  }
+  window.addEventListener('keydown', onFirstPress);
+  window.addEventListener('pointerup', onFirstPress);
+
+  function openPanel(panel) {
+    if (asked()) return;
+    closePanels();
+    letGo();
+    panel.showModal();
+  }
+  onPress('settings', function () { openPanel(settings); });
+  onPress('controls', function () { openPanel(controls); });
+  controlsButton.addEventListener('click', function () {
+    prefs.hideControls = !prefs.hideControls;
+    savePrefs();
+    updateLayout();
+  });
+  onPress('fullscreen', toggleFullscreen);
+  window.addEventListener('keydown', function (e) {
+    if (!e.repeat && !e.ctrlKey && !e.metaKey && !e.altKey) pressPage(e.code);
+  });
+  function pressPage(code) {
+    var what = pageKey(code);
+    if (what === 'fullscreen') toggleFullscreen();
+    if (what === 'settings') { if (settings.open) settings.close(); else openPanel(settings); }
+  }
+  Module.canvas.addEventListener('pointerdown', function (e) { if (e.pointerType !== 'touch') pressPage('Mouse' + e.button); });
+  if (game) {
+    game.start(document.getElementById('canvas'));
+    document.title = game.title || document.title;
+  }
+  if (game && window.gameTouch) {
+    touch = gameTouch.start({ canvas: Module.canvas, outer: outer, busy: function () { return asked() || panelOpen(); } });
+    var toKeys = document.createElement('button');
+    toKeys.textContent = 'Mouse and keys';
+    toKeys.addEventListener('click', function () { openPanel(controls); });
+    touchPanel = gameTouch.panel(document.querySelector('main'), toKeys);
+    each('touch', function (el) { el.hidden = !navigator.maxTouchPoints && !body.classList.contains('touch'); });
+    each('controls', function (el) { el.hidden = body.classList.contains('touch'); }); // its panel has a button for them
+    onPress('touch', function () { openPanel(touchPanel); });
+  }
+  updateLayout();
+  if (game && game.panel) game.panel(controls);
+  else (function (help) {
+    function add(parent, tag, text) {
+      var el = parent.appendChild(document.createElement(tag));
+      if (text) el.textContent = text;
+      return el;
+    }
+    var list = document.getElementById('keys');
+    help.groups.forEach(function (group) {
+      var section = add(list, 'section');
+      add(section, 'h3', group[0]);
+      var rows = add(section, 'dl');
+      group[1].forEach(function (row) {
+        var line = add(rows, 'div');
+        add(line, 'dt', row[0]);
+        add(line, 'dd', row[1]);
+      });
+    });
+    add(list, 'p', help.tip);
+  })({
+    groups: [
+      ['Pad', [['D-pad', 'Arrows'], ['Analog stick', 'I J K L'], ['○', 'X'], ['✕', 'Z'], ['□', 'A'], ['△', 'S'], ['L / R', 'Q / W'], ['Start / Select', 'Enter / Shift']]],
+      ['Page', [['Fullscreen', 'F'], ['Settings', 'M']]]
+    ],
+    tip: 'Gamepads work too.'
+  });
+
+  // Internal resolution, applied once the game is running and on every change.
+  // Phones start at native resolution (their GPUs pay much more per pixel);
+  // computers at 3x.  An explicit choice is remembered either way.
+  var wantedScale = Number(prefs.scale) || (body.classList.contains('touch') ? 1 : 3), appliedScale = 0;
+  function showScale() { each('scale', function (el) { el.value = String(wantedScale); }); }
+  showScale();
+  each('scale', function (el) {
+    el.addEventListener('change', function () {
+      wantedScale = Number(el.value);
+      prefs.scale = wantedScale;
+      savePrefs();
+      showScale();
+      // A list drawn by the page takes the focus once more as it closes.
+      if (listByMouse && bar.contains(el)) setTimeout(function () { listByMouse = false; el.blur(); });
+    });
+  });
+  // Frame rate: the game draws its rooms and battles 30 times a second; at 60 the
+  // renderer adds a picture between each two.  ?fps=30 or 60 in the address chooses
+  // for one visit and leaves the saved choice alone.
+  var askedRate = /[?&]fps=(30|60)\b/.exec(location.search);
+  var wantedRate = askedRate ? Number(askedRate[1]) : (prefs.rate === 30 ? 30 : 60), appliedRate = 0;
+  each('rate', function (el) {
+    el.value = String(wantedRate);
+    el.addEventListener('change', function () {
+      wantedRate = Number(el.value) === 30 ? 30 : 60;
+      prefs.rate = wantedRate;
+      savePrefs();
+    });
+  });
+  function applyRate() {
+    if (appliedRate === wantedRate || !Module._pspweb_set_between || !appliedScale) return;
+    Module._pspweb_set_between(wantedRate === 60 ? 1 : 0);
+    appliedRate = wantedRate;
+  }
+  function applyScale() {
+    if (appliedScale === wantedScale || !Module._pspweb_set_render_scale) return;
+    var used = Module._pspweb_set_render_scale(wantedScale);
+    if (used === 0) return; // renderer not started yet: try again next frame
+    appliedScale = wantedScale;
+    if (used !== wantedScale) { wantedScale = appliedScale = used; showScale(); }
+    // Smooth filtering when the picture is shrunk to fit; crisp pixels at native size.
+    Module.canvas.style.imageRendering = used > 1 ? 'auto' : 'pixelated';
+  }
+
+  // Audio: the game hands over 44.1 kHz stereo once per frame; an AudioWorklet
+  // plays it from a small queue.  Browsers only start audio after a user
+  // gesture, so the first tap, click or key press turns it on.
+  var WORKLET = [
+    'class PspOutput extends AudioWorkletProcessor {',
+    '  constructor(options) {',
+    '    super();',
+    '    this.queue = []; this.pos = 0; this.frames = 0; this.primed = false;',
+    '    this.base = 44100 / options.processorOptions.rate; this.drift = 0; this.under = 0; this.blocks = 0;',
+    // Start with five game frames for the first scene change. Settle at
+    // three frames (50 ms) for steady play. Grow by a frame on underrun,
+    // then give one back after each ten seconds of uninterrupted playback.
+    '    this.target = 3675; this.stable = 0;',
+    '    this.port.onmessage = (e) => {',
+    '      if (e.data === null) {',
+    '        this.queue.length = 0; this.frames = this.pos = this.drift = this.stable = 0;',
+    '        this.primed = false; this.target = 2205; return;',
+    '      }',
+    '      this.queue.push(e.data); this.frames += e.data.length / 2;',
+    '      while (this.frames > this.target + 2205 && this.queue.length > 1) {',
+    '        this.frames -= this.queue[0].length / 2 - Math.floor(this.pos); this.queue.shift(); this.pos = 0;',
+    '      }',
+    '    };',
+    '  }',
+    '  process(inputs, outputs) {',
+    '    const left = outputs[0][0], right = outputs[0][1] || outputs[0][0];',
+    '    if (++this.blocks % 344 === 0) this.port.postMessage({ queued: this.frames, target: this.target, under: this.under });',
+    '    if (!this.primed) { if (this.frames < this.target) { left.fill(0); right.fill(0); return true; } this.primed = true; }',
+    '    this.stable += left.length * this.base;',
+    '    if (this.stable >= 441000) { this.target = Math.max(2205, this.target - 735); this.stable = 0; }',
+    '    const error = Math.max(-1, Math.min(1, (this.frames - this.target) / this.target));',
+    '    this.drift = Math.max(-0.008, Math.min(0.008, this.drift + error * 0.00000025));',
+    '    const step = this.base * (1 + Math.max(-0.01, Math.min(0.01, this.drift + error * 0.01)));',
+    '    for (let i = 0; i < left.length; i++) {',
+    '      const chunk = this.queue[0];',
+    '      if (!chunk) {',
+    '        left.fill(0, i); right.fill(0, i); this.under++; this.primed = false;',
+    '        this.target = Math.min(4410, this.target + 735);',
+    '        this.stable = this.frames = this.pos = this.drift = 0; break;',
+    '      }',
+    '      const whole = Math.floor(this.pos), at = whole * 2, f = this.pos - whole;',
+    '      const next = at + 2 < chunk.length ? chunk : this.queue[1], n = at + 2 < chunk.length ? at + 2 : 0;',
+    '      const l = chunk[at], r = chunk[at + 1];',
+    '      left[i] = next ? l + (next[n] - l) * f : l; right[i] = next ? r + (next[n + 1] - r) * f : r;',
+    '      this.pos += step;',
+    '      this.frames -= Math.floor(this.pos) - whole;',
+    '      if (this.pos * 2 >= chunk.length) { this.pos -= chunk.length / 2; this.queue.shift(); }',
+    '    }',
+    '    return true;',
+    '  }',
+    '}',
+    "registerProcessor('psp-output', PspOutput);"
+  ].join('\n');
+  var sound = { context: null, node: null, gain: null, muted: !!prefs.muted };
+  function updateSoundButton() { setLabel('sound', sound.muted ? 'Unmute' : 'Mute'); }
+  updateSoundButton();
+  function startSound() {
+    if (sound.context) {
+      // After a call, Siri or the lock screen Safari's own state 'interrupted' can stay. A try that it refuses costs
+      // nothing: the next press tries again.
+      if (sound.context.state !== 'running' && sound.context.state !== 'closed') sound.context.resume().catch(function () {});
+      return;
+    }
+    var AudioContextClass = window.AudioContext || window.webkitAudioContext;
+    if (!AudioContextClass || !window.AudioWorkletNode) return;
+    try { sound.context = new AudioContextClass({ sampleRate: 44100, latencyHint: 'interactive' }); }
+    catch (e) { sound.context = new AudioContextClass(); }
+    var url = URL.createObjectURL(new Blob([WORKLET], { type: 'application/javascript' }));
+    sound.context.audioWorklet.addModule(url).then(function () {
+      sound.node = new AudioWorkletNode(sound.context, 'psp-output',
+        { outputChannelCount: [2], processorOptions: { rate: sound.context.sampleRate } });
+      sound.node.port.onmessage = function (e) { sound.stats = e.data; };
+      sound.gain = sound.context.createGain();
+      sound.gain.gain.value = sound.muted ? 0 : 1;
+      sound.node.connect(sound.gain).connect(sound.context.destination);
+    }).catch(function (e) { console.warn('audio unavailable', e); }).finally(function () { URL.revokeObjectURL(url); });
+  }
+  ['pointerup', 'touchend', 'keydown', 'mousedown'].forEach(function (type) {
+    window.addEventListener(type, startSound, { passive: true });
+  });
+  document.addEventListener('visibilitychange', function () { if (!document.hidden && sound.context) startSound(); });
+  onPress('sound', function () {
+    sound.muted = !sound.muted;
+    prefs.muted = sound.muted;
+    savePrefs();
+    if (sound.gain) sound.gain.gain.value = sound.muted ? 0 : 1;
+    if (sound.muted && sound.node) sound.node.port.postMessage(null);
+    updateSoundButton();
+  });
+  // In the frame, the press that chose Start Game counts for this page too.
+  if (outer !== window) startSound();
+  // start.html opens this page while the opening movie still runs, with data-wait on the frame: the end of the name
+  // of the disc file at which the game stands still until the frame is shown (see g_waiting in host/main.cpp).
+  Module.pspWaitsAt = function (path) {
+    var at = window.frameElement && window.frameElement.dataset.wait;
+    return !!at && (path === undefined || path.endsWith(at));
+  };
+  // The start page calls this as it shows the game. What was noted while it got ready is out of date by then.
+  window.gameShown = function () {
+    letGo();
+    padQuiet = true; // the same for a button of a gamepad that skipped the opening and is still held
+    firstPress = !isFullscreen();
+    hintDue = isFullscreen();
+    showHint();
+    frames = 0; cpuTotal = 0; stepTotal = 0; lastFps = performance.now();
+    startSound();
+  };
+  Module.pspAudio = function (samples) {
+    if (!sound.node || sound.muted || sound.context.state !== 'running') return;
+    var data = new Float32Array(samples.length);
+    for (var i = 0; i < samples.length; i++) data[i] = samples[i] / 32768;
+    sound.node.port.postMessage(data, [data.buffer]);
+  };
+
+  var PAD_BUTTONS = [0x4000, 0x2000, 0x8000, 0x1000, 0x100, 0x200, 0, 0, 0x1, 0x8, 0, 0, 0x10, 0x40, 0x80, 0x20];
+  var padHeld = 0, padQuiet = true; // the buttons of the gamepads count once all of them were up
+  // All gamepads together: the PSP's buttons they hold and where their sticks stand.
+  function readPads() {
+    var all = { buttons: 0, x: 0, y: 0 }, pads = navigator.getGamepads ? navigator.getGamepads() : [];
+    for (var i = 0; i < pads.length; i++) {
+      var p = pads[i]; if (!p) continue;
+      p.buttons.forEach(function (b, n) { if (b.pressed) all.buttons |= PAD_BUTTONS[n]; });
+      if (Math.abs(p.axes[0]) > 0.15) all.x = p.axes[0];
+      if (Math.abs(p.axes[1]) > 0.15) all.y = p.axes[1];
+    }
+    return all;
+  }
+  // A message or the list of slots gets each button once, and none that is held since before it opened.
+  function answerWithPads() {
+    var pads = readPads(), now = pads.buttons;
+    now |= (pads.y < -0.5 && UP) | (pads.y > 0.5 && DOWN) | (pads.x < -0.5 && LEFT) | (pads.x > 0.5 && RIGHT);
+    var fresh = now & ~padHeld;
+    padHeld = now;
+    press(fresh, false);
+  }
+  // The runtime calls this right before each frame of the game (see web_frame in host/main.cpp).
+  Module.pspInput = function () {
+    var buttons = touchPad.buttons, ax = 0, ay = 0;
+    if (window.gamePauses) gamePauses.frame();
+    if (asked() || panelOpen()) {
+      if (asked()) answerWithPads();
+      padQuiet = true;
+      if (Module._pspweb_set_pad) Module._pspweb_set_pad(0, 128, 128);
+      return;
+    }
+    var keys = 0;
+    for (var code in held) if (held[code]) {
+      if (code in KEYS) keys |= KEYS[code];
+      if (code in STICK) { ax += STICK[code][0]; ay += STICK[code][1]; }
+    }
+    if (touchPad.stick) { ax = touchPad.x; ay = touchPad.y; }
+    var byTouch = touch ? touch.read() : null;
+    if (byTouch) { ax = byTouch.x || ax; ay = byTouch.y || ay; }
+    var pads = readPads();
+    buttons |= pads.buttons;
+    ax = pads.x || ax;
+    ay = pads.y || ay;
+    applyScale();
+    applyRate();
+    if (game) {
+      var pad = game.frame({ keys: keys, struck: struck, buttons: buttons, x: ax, y: ay, touch: byTouch });
+      buttons = pad.buttons; ax = pad.x; ay = pad.y;
+    } else buttons |= keys | struck;
+    struck = 0;
+    if (padQuiet) {
+      if (buttons === 0) padQuiet = false;
+      buttons = 0;
+    }
+    if (Module._pspweb_set_pad) {
+      var lx = Math.max(0, Math.min(255, Math.round(128 + ax * 127)));
+      var ly = Math.max(0, Math.min(255, Math.round(128 + ay * 127)));
+      Module._pspweb_set_pad(buttons, lx, ly);
+    }
+  };
+
+  var noteTimer = 0;
+  function note(text) {
+    document.querySelectorAll('.note').forEach(function (el) { el.textContent = text; });
+    if (text && showsHints()) tell(text); // the row that would show it is not there
+    clearTimeout(noteTimer);
+    if (text) noteTimer = setTimeout(note, 6000, '');
+  }
+  // What answers a message or the list of slots: buttons of the PSP, from the keys and the gamepads. Which of them
+  // confirm and cancel is up to the game.
+  var UP = game ? game.up : 0x10, DOWN = game ? game.down : 0x40, LEFT = 0x80, RIGHT = 0x20;
+  var CONFIRM = game ? game.confirm : 0x4000, CANCEL = game ? game.cancel : 0x2000;
+  var ANSWER_KEYS = { ArrowUp: UP, KeyI: UP, ArrowDown: DOWN, KeyK: DOWN, ArrowLeft: LEFT, KeyJ: LEFT, ArrowRight: RIGHT, KeyL: RIGHT, Escape: CANCEL };
+  var REMOVE = 0x1000; // triangle: deletes the save chosen in the list of slots
+  ANSWER_KEYS.Delete = REMOVE;
+  if (!game) Object.assign(ANSWER_KEYS, { Enter: CONFIRM, Space: CONFIRM, Backspace: CANCEL });
+  function asked() { return notices.length > 0 || saveUi.info; }
+  // A key held since the panel opened repeats; that moves along the choices but answers nothing.
+  function press(buttons, repeat) {
+    var message = notices[0], count = message && message.buttons.length;
+    var step = buttons & (message ? UP | LEFT : UP) ? -1 : buttons & (message ? DOWN | RIGHT : DOWN) ? 1 : 0;
+    if (!step && !message && buttons & REMOVE) { if (!repeat) askDelete(); return true; }
+    if (!step && !(buttons & (CONFIRM | CANCEL))) return false;
+    if (step && message) chooseButton((chosen + step + count) % count);
+    else if (step) moveSave(step);
+    else if (repeat) return true;
+    else if (message) answerNotice(buttons & CONFIRM ? chosen : -1);
+    else if (buttons & CONFIRM) confirmSave();
+    else cancelSave();
+    return true;
+  }
+
+  // Messages with buttons, one after the other: what the game asks the PSP to show, and what the page has to say about
+  // the saves. answer() gets the number of the button, or -1 for back.
+  var noticeEl = document.getElementById('notice'), noticeButtons = document.getElementById('notice-buttons');
+  var notices = [], chosen = 0;
+  function ask(message) {
+    notices.push(message);
+    if (notices.length === 1) showNotice();
+  }
+  function showNotice() {
+    var message = notices[0], title = document.getElementById('notice-title');
+    letGo();
+    closePanels();
+    padHeld = ~0;
+    title.textContent = message.title || '';
+    title.parentElement.hidden = !message.title; // a message of the game has none, as on the PSP
+    document.getElementById('notice-text').textContent = message.text;
+    noticeButtons.replaceChildren.apply(noticeButtons, message.buttons.map(function (label, i) {
+      var button = document.createElement('button');
+      button.type = 'button';
+      button.textContent = label;
+      button.addEventListener('focus', function () { chooseButton(i); });
+      button.addEventListener('click', function () { answerNotice(i); });
+      return button;
+    }));
+    if (!noticeEl.open) noticeEl.showModal();
+    chooseButton(message.first || 0);
+  }
+  function chooseButton(i) {
+    chosen = i;
+    Array.from(noticeButtons.children).forEach(function (button, k) { button.classList.toggle('sel', k === i); });
+    if (document.activeElement !== noticeButtons.children[i]) noticeButtons.children[i].focus({ preventScroll: true });
+  }
+  function withdraw(message) {
+    var at = notices.indexOf(message);
+    if (at < 0) return;
+    notices.splice(at, 1);
+    if (at === 0) { if (notices.length) showNotice(); else noticeEl.close(); }
+  }
+  function answerNotice(i) {
+    var message = notices[0];
+    withdraw(message);
+    message.answer(i);
+  }
+  noticeEl.addEventListener('cancel', function (e) { e.preventDefault(); if (notices.length) answerNotice(-1); });
+  noticeEl.addEventListener('close', function () { if (notices.length && !noticeEl.open) answerNotice(-1); });
+  // sceUtilityMsgDialog: a question has Yes and No, and with no the second of them is the one that is chosen first.
+  Module.pspMessage = function (message) {
+    ask({
+      text: message.text, buttons: message.question ? ['Yes', 'No'] : ['OK'], first: message.no ? 1 : 0,
+      answer: function (i) { Module._pspweb_message_choice(i + 1 || 3); } // the PSP's numbers: 1 yes, 2 no, 3 back
+    });
+  };
+
+  // The start page waits for the last of these before it takes the game off (web/start.js).
+  Module.pspSavesChanged = function () { Module.pspSavesStored = storeSaves(); };
+
+  var savesEl = document.getElementById('saves'), savesList = document.getElementById('saves-list');
+  var savesTitle = document.getElementById('saves-title'), savesOk = document.getElementById('saves-ok');
+  var savesDelete = document.getElementById('saves-delete');
+  var SAVE_WORDS = { load: ['Load game', 'Load'], save: ['Save game', 'Save'], delete: ['Delete saved data', 'Delete'] };
+  function saveIcon(dir) {
+    try {
+      var url = URL.createObjectURL(new Blob([FS.readFile(SAVE_ROOT + '/' + dir + '/ICON0.PNG')], { type: 'image/png' }));
+      saveUi.urls.push(url);
+      return url;
+    } catch (e) {
+      return null;
+    }
+  }
+  // What a place without words of its own is called: the game names its folders "_USR0000" and on, which is no name to show.
+  function placeName(slot) {
+    var number = /^_USR(\d{4})$/.exec(slot.name);
+    return number ? 'Slot ' + (Number(number[1]) + 1) : slot.name;
+  }
+  function renderSaves() {
+    var info = saveUi.info;
+    saveUi.urls.forEach(function (url) { URL.revokeObjectURL(url); });
+    saveUi.urls = [];
+    savesList.textContent = '';
+    info.slots.forEach(function (slot, i) {
+      var li = document.createElement('li');
+      li.className = 'slot' + (i === saveUi.index ? ' sel' : '');
+      var icon = slot.exists ? saveIcon(info.game + slot.name) : null;
+      var pic = document.createElement(icon ? 'img' : 'div');
+      pic.className = 'slot-icon';
+      if (icon) { pic.src = icon; pic.alt = ''; }
+      var text = document.createElement('div');
+      text.className = 'slot-text';
+      var head = document.createElement('b');
+      head.textContent = slot.exists ? (slot.subtitle || slot.title || placeName(slot)) : 'New save'; // no title yet: another tab has just saved there
+      var detail = document.createElement('span');
+      // games part the lines with empty ones; without them the whole text fits
+      detail.textContent = slot.exists ? slot.detail.replace(/\s*\n\s*/g, '\n').trim() : placeName(slot);
+      var when = document.createElement('small');
+      when.textContent = slot.exists && slot.time ? new Date(slot.time * 1000).toLocaleString(undefined, { dateStyle: 'medium', timeStyle: 'short' }) : '';
+      text.append(head, detail, when);
+      li.append(pic, text);
+      li.addEventListener('click', function () {
+        if (saveUi.index === i) { confirmSave(); return; }
+        saveUi.index = i;
+        saveUi.confirming = saveUi.deleting = false;
+        renderSaves();
+      });
+      savesList.appendChild(li);
+    });
+    var words = SAVE_WORDS[info.mode] || SAVE_WORDS.load, deletes = info.mode === 'delete' || saveUi.deleting;
+    savesTitle.textContent = saveUi.confirming ? (deletes ? 'Delete this save?' : 'Overwrite this save?') : words[0];
+    savesOk.textContent = saveUi.confirming ? (deletes ? 'Delete' : 'Overwrite') : words[1];
+    savesDelete.hidden = saveUi.confirming || info.mode === 'delete' || !info.slots[saveUi.index].exists;
+    var selected = savesList.children[saveUi.index];
+    if (selected) selected.scrollIntoView({ block: 'nearest' });
+    savesOk.focus({ preventScroll: true }); // Enter is for the slot just chosen, also after a click on Cancel
+  }
+  function saveFolder(slot) { return SAVE_ROOT + '/' + saveUi.info.game + slot.name; }
+  // Another tab saved while the list is open: a place that is taken now asks before it is written over.
+  function showNewSaves() {
+    saveUi.info.slots.forEach(function (slot) { slot.exists = slot.exists || FS.analyzePath(saveFolder(slot)).exists; });
+    renderSaves();
+  }
+  // The game has no way to delete a save, so the list of slots has one of its own.
+  function askDelete() {
+    var info = saveUi.info;
+    if (saveUi.confirming || info.mode === 'delete' || !info.slots[saveUi.index].exists) return;
+    saveUi.confirming = saveUi.deleting = true;
+    renderSaves();
+  }
+  function deleteSave() {
+    var info = saveUi.info, slot = info.slots[saveUi.index], folder = saveFolder(slot);
+    saveUi.confirming = saveUi.deleting = false;
+    if (FS.analyzePath(folder).exists) { // or else another tab was faster
+      FS.readdir(folder).forEach(function (name) { if (name !== '.' && name !== '..') FS.unlink(folder + '/' + name); });
+      FS.rmdir(folder);
+    }
+    Module.pspSavesChanged();
+    if (info.mode === 'save') slot.exists = false; // the place stays, for a new save
+    else info.slots.splice(saveUi.index, 1);
+    if (!info.slots.length) { closeSaves(-1); return; }
+    saveUi.index = Math.min(saveUi.index, info.slots.length - 1);
+    renderSaves();
+  }
+  function closeSaves(choice) {
+    saveUi.urls.forEach(function (url) { URL.revokeObjectURL(url); });
+    saveUi = { info: null, index: 0, confirming: false, deleting: false, urls: [] };
+    savesEl.close();
+    if (Module._pspweb_save_choice) Module._pspweb_save_choice(choice);
+  }
+  function confirmSave() {
+    var info = saveUi.info, slot = info.slots[saveUi.index];
+    if (!saveUi.confirming && (info.mode === 'delete' || (info.mode === 'save' && slot.exists))) {
+      saveUi.confirming = true;
+      renderSaves();
+      return;
+    }
+    if (saveUi.deleting) deleteSave();
+    else closeSaves(slot.number);
+  }
+  function cancelSave() {
+    if (saveUi.confirming) {
+      saveUi.confirming = saveUi.deleting = false;
+      renderSaves();
+      return;
+    }
+    closeSaves(-1);
+  }
+  function moveSave(step) {
+    var n = saveUi.info.slots.length;
+    saveUi.index = (saveUi.index + step + n) % n;
+    saveUi.confirming = saveUi.deleting = false;
+    renderSaves();
+  }
+  Module.pspSaveDialog = function (info) {
+    if (savesRead === false) readSaves(); // it may work by now, and show places that are taken
+    if (!info.slots.length) {
+      ask({ text: 'There is no saved data.', buttons: ['OK'], answer: function () { Module._pspweb_save_choice(-1); } });
+      return;
+    }
+    letGo();
+    closePanels();
+    padHeld = ~0;
+    info.slots.forEach(function (slot, i) { slot.number = i; }); // what the game calls it, also after one was deleted
+    saveUi = { info: info, index: Math.max(0, Math.min(info.focus, info.slots.length - 1)), confirming: false, deleting: false, urls: [] };
+    if (window.gameBindings) document.getElementById('saves-enter').textContent = gameBindings.nameFor('confirm', 'Enter');
+    if (!savesEl.open) savesEl.showModal();
+    renderSaves();
+  };
+  // Other ways of the browser to dismiss a dialog, such as the back gesture of a phone. The game waits
+  // for an answer, so it gets one even if the browser closes the dialog regardless.
+  savesEl.addEventListener('cancel', function (e) { e.preventDefault(); if (saveUi.info) cancelSave(); });
+  savesEl.addEventListener('close', function () { if (saveUi.info && !savesEl.open) closeSaves(-1); });
+  savesOk.addEventListener('click', function () { if (saveUi.info) confirmSave(); });
+  savesDelete.addEventListener('click', function () { if (saveUi.info) askDelete(); });
+  document.getElementById('saves-cancel').addEventListener('click', function () { if (saveUi.info) cancelSave(); });
+
+  var CRC_TABLE = (function () {
+    var table = new Uint32Array(256);
+    for (var n = 0; n < 256; n++) {
+      var c = n;
+      for (var k = 0; k < 8; k++) c = c & 1 ? 0xEDB88320 ^ (c >>> 1) : c >>> 1;
+      table[n] = c >>> 0;
+    }
+    return table;
+  })();
+  function crc32(data) {
+    var c = 0xFFFFFFFF;
+    for (var i = 0; i < data.length; i++) c = CRC_TABLE[(c ^ data[i]) & 255] ^ (c >>> 8);
+    return (c ^ 0xFFFFFFFF) >>> 0;
+  }
+  function makeZip(files) {
+    var encoder = new TextEncoder(), parts = [], central = [], offset = 0, now = new Date();
+    var time = (now.getHours() << 11) | (now.getMinutes() << 5) | (now.getSeconds() >> 1);
+    var date = ((now.getFullYear() - 1980) << 9) | ((now.getMonth() + 1) << 5) | now.getDate();
+    files.forEach(function (f) {
+      var name = encoder.encode(f.name), crc = crc32(f.data), local = new DataView(new ArrayBuffer(30)), entry = new DataView(new ArrayBuffer(46));
+      local.setUint32(0, 0x04034b50, true); local.setUint16(4, 20, true); local.setUint16(6, 0x800, true);
+      local.setUint16(10, time, true); local.setUint16(12, date, true); local.setUint32(14, crc, true);
+      local.setUint32(18, f.data.length, true); local.setUint32(22, f.data.length, true); local.setUint16(26, name.length, true);
+      entry.setUint32(0, 0x02014b50, true); entry.setUint16(4, 20, true); entry.setUint16(6, 20, true); entry.setUint16(8, 0x800, true);
+      entry.setUint16(12, time, true); entry.setUint16(14, date, true); entry.setUint32(16, crc, true);
+      entry.setUint32(20, f.data.length, true); entry.setUint32(24, f.data.length, true); entry.setUint16(28, name.length, true);
+      entry.setUint32(42, offset, true);
+      parts.push(local, name, f.data);
+      central.push(entry, name);
+      offset += 30 + name.length + f.data.length;
+    });
+    var size = central.reduce(function (n, part) { return n + part.byteLength; }, 0), end = new DataView(new ArrayBuffer(22));
+    end.setUint32(0, 0x06054b50, true); end.setUint16(8, files.length, true); end.setUint16(10, files.length, true);
+    end.setUint32(12, size, true); end.setUint32(16, offset, true);
+    return new Blob(parts.concat(central, [end]), { type: 'application/zip' });
+  }
+  async function readZip(buffer) {
+    var view = new DataView(buffer), bytes = new Uint8Array(buffer), end = -1, files = [], decoder = new TextDecoder();
+    for (var i = bytes.length - 22; i >= Math.max(0, bytes.length - 65557); i--)
+      if (view.getUint32(i, true) === 0x06054b50) { end = i; break; }
+    if (end < 0) throw new Error('this is not a ZIP file');
+    var count = view.getUint16(end + 10, true), at = view.getUint32(end + 16, true);
+    for (var n = 0; n < count; n++) {
+      if (view.getUint32(at, true) !== 0x02014b50) throw new Error('the ZIP file is damaged');
+      var method = view.getUint16(at + 10, true), packed = view.getUint32(at + 20, true), nameLength = view.getUint16(at + 28, true);
+      var name = decoder.decode(bytes.subarray(at + 46, at + 46 + nameLength)), local = view.getUint32(at + 42, true);
+      at += 46 + nameLength + view.getUint16(at + 30, true) + view.getUint16(at + 32, true);
+      var start = local + 30 + view.getUint16(local + 26, true) + view.getUint16(local + 28, true);
+      var data = bytes.slice(start, start + packed);
+      if (method === 8) data = new Uint8Array(await new Response(new Blob([data]).stream().pipeThrough(new DecompressionStream('deflate-raw'))).arrayBuffer());
+      else if (method !== 0) throw new Error(name + ' uses an unsupported compression method');
+      files.push({ name: name, data: data });
+    }
+    return files;
+  }
+  function exportSaves() {
+    var files = [];
+    try {
+      var tree = saveTree();
+      for (var path in tree) if (!FS.isDir(tree[path].mode)) files.push({ name: path.slice(SAVE_ROOT.length + 1), data: FS.readFile(path) });
+    } catch (e) {}
+    if (!files.length) { note('No saves yet'); return; }
+    var link = document.createElement('a');
+    link.href = URL.createObjectURL(makeZip(files));
+    link.download = 'psp-saves-' + new Date().toISOString().slice(0, 10) + '.zip';
+    link.click();
+    note('Downloading ' + link.download);
+    setTimeout(function () { URL.revokeObjectURL(link.href); }, 10000);
+  }
+  onPress('export-saves', exportSaves);
+  var importInput = document.getElementById('import-file');
+  // Browsers leave fullscreen to show their list of files. The next press in the game turns it on again.
+  var importedFull = false;
+  function afterPicking() { if (importedFull && !isFullscreen()) firstPress = true; }
+  onPress('import-saves', function () { importedFull = isFullscreen(); importInput.click(); });
+  importInput.addEventListener('cancel', afterPicking);
+  importInput.addEventListener('change', async function () {
+    afterPicking();
+    var file = importInput.files[0];
+    importInput.value = '';
+    if (!file) return;
+    try {
+      var saves = {}, written = 0;
+      (await readZip(await file.arrayBuffer())).forEach(function (f) {
+        var parts = f.name.replace(/\\/g, '/').split('/').filter(Boolean);
+        var at = parts.map(function (part) { return part.toUpperCase(); }).lastIndexOf('SAVEDATA');
+        if (at >= 0) parts = parts.slice(at + 1);
+        if (parts.length !== 2 || /\/$/.test(f.name)) return;
+        FS.mkdirTree(SAVE_ROOT + '/' + parts[0]);
+        FS.writeFile(SAVE_ROOT + '/' + parts[0] + '/' + parts[1], f.data);
+        saves[parts[0]] = true;
+        written++;
+      });
+      Module.pspSavesChanged();
+      var count = Object.keys(saves).length;
+      note(count ? 'Imported ' + count + (count === 1 ? ' save' : ' saves') + ' (' + written + (written === 1 ? ' file)' : ' files)') : 'No saves found in that file');
+    } catch (e) {
+      note('Import failed: ' + e.message);
+    }
+  });
+</script>
+{{{ SCRIPT }}}
+</body>
+</html>

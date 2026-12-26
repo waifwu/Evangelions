@@ -1,0 +1,1074 @@
+### BS001  家出、黒服登場   [Battle event]
+[BS001-0001] Narration
+JP: 家出していた$lは↵黒服たちに連れもどされた。
+EN: $l, who had run away, was↵brought back by the men in black.
+
+### BS002  退院   [Battle event]
+[BS002-0001] Narration
+JP: $lが退院しました。
+EN: $l has been discharged↵from the hospital.
+
+### BS003  暴走   [Battle event]
+[BS003-0001] Shinji
+JP: ………う。▽↵もう、駄目だ…、僕は、↵僕は死ぬかもしれない…、僕は。▽↵死ぬかもしれない、死ぬかもしれ↵ない、死ぬかもしれない、死ぬかも↵しれない、死ぬかもしれない…。▽↵あっ、うわあああああああああー！！
+EN: ...Ugh. It's over...↵I... I might die...▽↵I might die, I might die,↵I might die, I might die, I↵might die... Ah, waaaaaaaaah!!
+[BS003-0003] Shinji
+JP: 機体が…、機体の損傷が激しくて↵もう…。↵僕は…、死んじゃうの…？▽↵嫌だ…、死ぬのは嫌だよ。↵嫌だ、嫌だ、嫌だ、嫌だ、嫌だ、↵嫌だ、嫌だ、嫌だ、嫌だ、嫌だ！！
+EN: The unit... the damage↵is too severe, I... Am↵I going to die...? No...▽↵I don't want to die. I don't, I↵don't, I don't, I don't, I don't!!
+[BS003-0005] Shinji
+JP: …動け、お願いだよ、動いてよ！！↵頼むから動いてくれよ！！
+EN: ...Move, please move!!↵I'm begging you, move!!
+[BS003-0008] Misato
+JP: 初号機、エントリープラグ↵強制射出！！
+EN: Unit-01, emergency↵entry plug ejection!!
+[BS003-0009] Ritsuko
+JP: 初号機、エントリープラグ↵強制射出！！
+EN: Unit-01, emergency↵entry plug ejection!!
+[BS003-0010] Fuyutsuki
+JP: 初号機のエントリープラグを↵強制射出しろ！！
+EN: Emergency eject↵Unit-01's entry plug!!
+[BS003-0011] Staff (female)
+JP: 初号機、エントリープラグ↵強制射出！！
+EN: Unit-01, emergency↵entry plug ejection!!
+[BS003-0013] Maya
+JP: 駄目です！↵信号を受付けません。
+EN: It's no use! It's not↵accepting the signal.
+[BS003-0014] Staff (female)
+JP: 駄目です！↵信号を受付けません。
+EN: It's no use! It's not↵accepting the signal.
+[BS003-0016] Misato
+JP: シンジ君っ！！
+EN: Shinji-kun!!
+[BS003-0017] Ritsuko
+JP: シンジ君！！
+EN: Shinji-kun!!
+[BS003-0018] Fuyutsuki
+JP: もう一度、↵プラグを強制排除しろ！
+EN: Eject the plug again!
+[BS003-0019] Staff (female)
+JP: もう一度、↵プラグを強制排除して下さい！
+EN: Please eject the plug again!
+[BS003-0020] Narration
+JP: 
+EN: 
+[BS003-0029] Maya
+JP: そんな…！？↵エヴァ初号機、再起動！！▽↵初号機のシンクロ率が、↵急激に上昇していきます！
+EN: That's...!? Eva Unit-01,↵reactivating!! Unit-01's sync↵rate is rapidly increasing!
+[BS003-0030] Staff (female)
+JP: これは…！？↵エヴァ初号機、再起動！！▽↵初号機のシンクロ率が、↵急激に上昇していきます！
+EN: This is...!? Eva Unit-01,↵reactivating!! Unit-01's sync↵rate is rapidly increasing!
+[BS003-0032] Ritsuko
+JP: どうなってるの？↵原因は？
+EN: What's happening?↵What's the cause?
+[BS003-0033] Staff (male)
+JP: いったい、↵何が起こっているんだ！？
+EN: What the hell is happening?!
+[BS003-0035] Maya
+JP: わかりません！↵制御不能です！
+EN: We don't know! It's↵out of control!
+[BS003-0036] Staff (female)
+JP: シンクロ率、測定出来ません！↵制御不能です！
+EN: Can't measure sync rate!↵It's out of control!
+[BS003-0042] Ritsuko
+JP: …暴走！？
+EN: ...Berserk?!
+[BS003-0043] Staff (male)
+JP: まさか…、暴走！？
+EN: No way... berserk?!
+[BS003-0045] Maya
+JP: 初号機、暴走！！↵パイロットからのコントロールも↵不可能です！
+EN: Unit-01 is berserk!! Pilot↵control is impossible!
+[BS003-0046] Staff (female)
+JP: 初号機、暴走！！↵パイロットからのコントロールも↵不可能です！
+EN: Unit-01 is berserk!! Pilot↵control is impossible!
+
+### BS004  融合～捕食   [Battle event]
+[BS004-0001] Shinji
+JP: …怖いよ、…もう嫌だ。↵死んじゃうよ…。▽↵誰か、誰か助けてよ…、↵誰かぁぁぁぁぁぁぁぁぁぁぁ！！
+EN: ...I'm scared... I can't take↵it anymore. I'm going to die...↵Somebody, please help me...▽↵Somebody!!
+[BS004-0003] Shinji
+JP: 駄目だ…、機体のダメージが↵大きくて動かない…。▽↵動かないよ…、動かない、↵このままだとやられちゃうよ！！
+EN: No... the unit's damage is↵too severe, it won't move...▽↵It won't move, it won't move-at↵this rate I'll be killed!!
+[BS004-0005] Shinji
+JP: そんな、予備電源が切れた！？▽↵もう動かないの？↵そんな、お願いだよ、動いてよ！！▽↵…みんなを、…僕を助けてよ！！
+EN: No, reserve power is depleted!?↵It won't move anymore? Please,↵I'm begging you, move!!▽↵...Save everyone... save me!!
+[BS004-0007] Maya
+JP: エヴァ初号機、活動停止！！
+EN: Eva Unit-01, deactivated!!
+[BS004-0008] Staff (female)
+JP: エヴァ初号機、活動停止！！
+EN: Eva Unit-01, deactivated!!
+[BS004-0010] Shinji
+JP: ……………………………！？
+EN: ...?!
+[BS004-0018] Misato
+JP: …！？
+EN: ...!?
+[BS004-0019] Ritsuko
+JP: …！？
+EN: ...!?
+[BS004-0020] Fuyutsuki
+JP: …！？
+EN: ...!?
+[BS004-0021] Staff (male)
+JP: …！？
+EN: ...!?
+[BS004-0025] Maya
+JP: 初号機、再起動！！▽↵まさか…、そんな。↵シンクロ率が４００パーセントを↵超えています！
+EN: Unit-01, reactivating!!↵No way... that's... Sync↵rate is exceeding 400%!
+[BS004-0026] Staff (female)
+JP: 初号機、再起動！！▽↵まさか…、そんな。↵シンクロ率が４００パーセントを↵超えています！
+EN: Unit-01, reactivating!!↵No way... that's... Sync↵rate is exceeding 400%!
+[BS004-0029] Ritsuko
+JP: やはり、…目覚めたのね。↵…彼女が。
+EN: As I thought... she has↵awakened. ...She has.
+[BS004-0030] Staff (male)
+JP: 何だって！？↵そんな…バカな。
+EN: What?! That's... impossible.
+[BS004-0049] Misato
+JP: 使徒を…食ってる？
+EN: It's... eating the Angel?
+[BS004-0050] Fuyutsuki
+JP: Σ機関を取りこむ気か！
+EN: It's going to absorb↵the Σ Engine!
+[BS004-0051] Staff (female)
+JP: 使徒を…食ってる？
+EN: It's... eating the Angel?
+[BS004-0054] Maya
+JP: うっ…………。
+EN: Ugh...
+[BS004-0058] Fuyutsuki
+JP: はじまったな。
+EN: It's begun.
+[BS004-0060] Gendo
+JP: ああ、全ては、これからだ。
+EN: Yes, everything starts from here.
+[BS004-0064] Fuyutsuki
+JP: はじまったな…。↵全てはこれからだ。
+EN: It's begun... Everything↵starts from here.
+[BS004-0068] Gendo
+JP: はじまったな…。↵全ては、これからだ。
+EN: It's begun... Everything↵starts from here.
+
+### BS005  ジオフロントに使徒が侵入（前半）   [Battle event]
+[BS005-0001] Aoba
+JP: 目標、ゼロエリアを突破！↵ジオフロントに向かっています！
+EN: Target has broken↵through Area Zero! It's↵heading for the Geofront!
+[BS005-0002] Staff (male)
+JP: 目標、ゼロエリアを突破！↵ジオフロントに向かっています！
+EN: Target has broken↵through Area Zero! It's↵heading for the Geofront!
+[BS005-0004] Misato
+JP: エヴァは、リニアレールから↵ジオフロントまで撤退！↵迎撃態勢を取って！
+EN: Evacuate the Evas from the↵linear rail to the Geofront!↵Take up defensive positions!
+[BS005-0005] Fuyutsuki
+JP: エヴァは、リニアレールから↵ジオフロントまで撤退！↵迎撃態勢を取れ！
+EN: Evacuate the Evas from the↵linear rail to the Geofront!↵Take up defensive positions!
+[BS005-0006] Staff (female)
+JP: エヴァは、リニアレールから↵ジオフロントまで撤退、↵急いで迎撃にまわってください！
+EN: Evacuate the Evas from the↵linear rail to the Geofront,↵and hurry to intercept!
+
+### BS006  本部から撤退を   [Battle event]
+[BS006-0011] Aoba
+JP: 目標、ネルフ本部に侵入。↵すぐに、ここまで来ます！
+EN: Target has breached NERV HQ.↵It will be here shortly!
+[BS006-0012] Staff (male)
+JP: 目標、ネルフ本部に侵入。↵すぐに、ここまで来ます！
+EN: Target has breached NERV HQ.↵It will be here shortly!
+[BS006-0017] Misato
+JP: 総員、本部から撤退！！
+EN: All personnel, evacuate HQ!!
+[BS006-0018] Fuyutsuki
+JP: 総員、本部から撤退！！
+EN: All personnel, evacuate HQ!!
+[BS006-0019] Staff (female)
+JP: 総員、本部より撤退して下さい！！
+EN: All personnel, evacuate↵HQ immediately!!
+[BS006-0024] Hyuga
+JP: き、来ました…。↵うわぁぁぁぁあー！！
+EN: I-it's here... Waaaaah!!
+[BS006-0025] Aoba
+JP: あぁっ、き、来たぁぁ！↵わああああああああー！！
+EN: Ah, it's here! Waaaaaaaaah!!
+[BS006-0026] Maya
+JP: っ！　来ました…。↵あああぁぁ！！
+EN: Gah! It's here... Aaaaaah!!
+[BS006-0027] Staff (male)
+JP: わぁっ！！↵き、来ました…。↵うわぁぁぁぁぁあ！！
+EN: Wah!! I-it's here... Waaaaaaaaah!!
+
+### BS007  ○○頼んだわよ   [Battle event]
+[BS007-0001] Shinji
+JP: こちら、初号機。↵目標を肉眼で発見しました！
+EN: This is Unit-01. Target↵visually confirmed!
+[BS007-0004] Misato
+JP: 任せたわよ、シンジ君！
+EN: I'm counting on you, Shinji-kun!
+[BS007-0005] Misato
+JP: シンジ君、慎重にね！！
+EN: Shinji-kun, be careful!!
+[BS007-0006] Misato
+JP: ＯＫ、↵相手の出方にも気をつけるのよ！！
+EN: OK, watch the enemy's moves too!!
+[BS007-0007] Misato
+JP: シンジ君、戦闘態勢をとって。
+EN: Shinji-kun, take up↵battle positions.
+[BS007-0010] Fuyutsuki
+JP: 初号機に任せたぞ！
+EN: I'm leaving it to Unit-01!
+[BS007-0011] Staff (female)
+JP: 了解しました。↵注意して戦闘体制に入って下さい。
+EN: Understood. Please enter↵combat formation with caution.
+[BS007-0014] Asuka
+JP: こちら、弐号機。↵目標を肉眼で発見しました！
+EN: This is Unit-02. Target↵visually confirmed!
+[BS007-9064] Asuka
+JP: こちら、弐号機。↵目標を肉眼で発見しました！
+EN: D-do you not want to?
+[BS007-0017] Misato
+JP: アスカ、任せたわよ。
+EN: Asuka, I'm counting on you.
+[BS007-0018] Misato
+JP: アスカ、ハメはずしすぎちゃ駄目よ。↵慎重にね。
+EN: Asuka, don't get too↵carried away. Be careful.
+[BS007-0019] Misato
+JP: アスカ、↵今回の作戦、わかってるわね。↵それじゃ、任せたわよ！
+EN: Asuka, you know the mission.↵I'm counting on you!
+[BS007-0020] Misato
+JP: ＯＫ、アスカ。↵戦闘態勢に入って。
+EN: OK, Asuka. Enter battle formation.
+[BS007-0023] Fuyutsuki
+JP: 弐号機に任せたぞ！
+EN: I'm leaving it to Unit-02!
+[BS007-0024] Staff (female)
+JP: 了解しました。↵注意して戦闘体制に入って下さい。
+EN: Understood. Please enter↵combat formation with caution.
+[BS007-0027] Rei
+JP: こちら、零号機。↵目標を肉眼で捕捉しました！
+EN: This is Unit-00. Target↵visually acquired!
+[BS007-0030] Misato
+JP: レイ、任せたわよ。
+EN: Rei, I'm counting on you.
+[BS007-0031] Misato
+JP: レイ、後はあなたの判断に任せるわ。
+EN: Rei, I'll leave the↵rest to your judgment.
+[BS007-0032] Misato
+JP: どう、行けそうかしら？↵後は作戦通りに行動して。
+EN: Think you can handle it? Just↵act according to the plan.
+[BS007-0033] Misato
+JP: ＯＫ、レイ。↵タイミングを見計らって攻撃して！
+EN: OK, Rei. Attack when↵the timing is right!
+[BS007-0036] Fuyutsuki
+JP: 任せたぞ。レイ。
+EN: I'm counting on you, Rei.
+[BS007-0037] Staff (female)
+JP: 了解しました。↵注意して戦闘体制に入って下さい。
+EN: Understood. Please enter↵combat formation with caution.
+[BS007-9065] Staff (female)
+JP: 了解しました。↵注意して戦闘体制に入って下さい。
+EN: You're an eyesore.↵They said it flatly.
+[BS007-0040] Toji
+JP: こちら、参号機。↵目標を肉眼で発見しました！
+EN: This is Unit-03. Target↵visually confirmed!
+[BS007-0043] Misato
+JP: トウジ君、任せたわよ。
+EN: Toji-kun, I'm counting on you.
+[BS007-0044] Misato
+JP: トウジ君、いい？↵無茶は禁物だからね！
+EN: Toji-kun, okay? No reckless moves!
+[BS007-0045] Misato
+JP: ここからが本番よ、トウジ君。↵迎撃態勢に入って！！
+EN: This is where it gets↵real, Toji-kun. Enter↵interception formation!!
+[BS007-0046] Misato
+JP: いいわね、トウジ君。↵むやみに突き進んでは駄目、↵相手の動きをよく見るのよ！
+EN: Alright, Toji-kun. Don't↵charge in blindly-watch the↵enemy's movements carefully!
+[BS007-0049] Fuyutsuki
+JP: 参号機に任せたぞ！
+EN: I'm leaving it to Unit-03!
+[BS007-0050] Staff (female)
+JP: 了解しました。↵注意して戦闘体制に入って下さい。
+EN: Understood. Please enter↵combat formation with caution.
+[BS007-0053] Kaworu
+JP: こちら、四号機。↵目標を肉眼で確認しました！
+EN: This is Unit-04. Target↵visually confirmed!
+[BS007-0056] Misato
+JP: カヲル君、任せたわよ。
+EN: Kaworu-kun, I'm counting on you.
+[BS007-0057] Misato
+JP: 了解、カヲル君。↵使徒からの攻撃が来るタイミングに↵注意して。
+EN: Understood, Kaworu-kun. Watch the↵timing of the Angel's attacks.
+[BS007-0058] Misato
+JP: カヲル君、慎重に。↵後はあなたの腕を信じるわ。
+EN: Kaworu-kun, be careful.↵I trust your skill.
+[BS007-0059] Misato
+JP: いいわよ、カヲル君。↵迎撃準備は出来ているでしょうね？
+EN: Alright, Kaworu-kun. You're↵ready for intercept, right?
+[BS007-0062] Fuyutsuki
+JP: 四号機に任せたぞ！
+EN: I'm leaving it to Unit-04!
+[BS007-0063] Staff (female)
+JP: 了解しました。↵注意して戦闘体制に入って下さい。
+EN: Understood. Please enter↵combat formation with caution.
+[BS007-0067] Misato
+JP: 迎撃開始ラインに入ったわ。↵さあ、２人の連係プレーを↵とくと見せてあげなさい！
+EN: You've entered the intercept↵line. Now show me what↵your teamwork can do!
+[BS007-0070] Fuyutsuki
+JP: 勝敗の鍵は、君達２人の活躍に↵かかっている。↵任せたぞ。
+EN: The key to victory rests↵on the performance of you↵two. I'm counting on you.
+[BS007-0071] Staff (female)
+JP: エヴァ両機、迎撃開始ラインに↵入りました！
+EN: Both Evas have entered↵the intercept line!
+[BS007-0074] Shinji
+JP: …こ、こちら初号機。↵エヴァ三号機を肉眼で確認しました。▽↵まさか、敵の使徒って…。↵あの、三号機…！？
+EN: ...Th-this is Unit-01. Eva↵Unit-03 visually confirmed.↵No way, the enemy Angel is...▽↵that Unit-03...?!
+[BS007-0075] Asuka
+JP: 来たわ…。▽↵こちら、弐号機。↵肉眼で目標を確認。▽↵チッ、プラグが排出されてない↵みたいね…。
+EN: It's here... This is Unit-02.↵Target visually confirmed.▽↵Tch, looks like the plug↵hasn't been ejected...
+[BS007-0076] Rei
+JP: こちら、零号機。↵目標を肉眼で確認…。
+EN: This is Unit-00. Target↵visually confirmed...
+[BS007-0077] Kaworu
+JP: こちら、四号機…。↵目標である使徒を肉眼で確認…。
+EN: This is Unit-04... Target↵Angel visually confirmed...
+
+### BS008  勝ったな（冬月）   [Battle event]
+[BS008-0001] Fuyutsuki
+JP: …勝ったな。
+EN: ...We won.
+[BS008-0002] Gendo
+JP: ああ…。
+EN: Yeah...
+
+### BS009  そろそろだな・・・   [Battle event]
+[BS009-0001] Gendo
+JP: そろそろだな…。
+EN: It's about time...
+[BS009-0002] Narration
+JP: %1iボタンでコマンドが使える↵ようになりました。
+EN: You can now use commands↵with the %1i button.
+
+### BS010  動かない…   [Battle event]
+[BS010-0001] Shinji
+JP: どうしたんだ、↵動かない、動かないよ…。
+EN: What's wrong? It won't↵move, it won't move...
+[BS010-0003] Asuka
+JP: 動かない…。↵動かないの、動いてくれないの！
+EN: It won't move... It won't↵move, it won't move!
+[BS010-0005] Rei
+JP: 駄目…、動かない…。↵私には…、動かせない。
+EN: No... it won't move.↵I... I can't move it.
+[BS010-0007] Toji
+JP: 動かへん…。↵ああ、何でや…。↵何で動かへんのや…。
+EN: It won't move... Why...↵Why won't it move?
+[BS010-0009] Kaworu
+JP: そんな、動かない…。↵僕に動かせないなんて…。↵なぜだ…！！
+EN: No, it won't move... I↵can't move it... Why...?!
+[BS010-0011] Maya
+JP: パイロットのシンクロ率が↵低すぎます！↵…これではエヴァは稼動しません！
+EN: Pilot sync rate too low!↵The Eva won't operate!
+[BS010-0012] Staff (female)
+JP: パイロットのシンクロ率が↵低すぎます！↵…これではエヴァは稼動しません！
+EN: Pilot sync rate too low!↵The Eva won't operate!
+[BS010-0016] Maya
+JP: パイロットのシンクロ率が↵低すぎます！▽↵…これでは、同時荷重攻撃は↵不可能です！
+EN: Pilot sync rate too low! At↵this rate, the simultaneous↵attack is impossible!
+[BS010-0017] Staff (female)
+JP: パイロットのシンクロ率が↵低すぎます！▽↵…これでは、同時荷重攻撃は↵不可能です！
+EN: Pilot sync rate too low! At↵this rate, the simultaneous↵attack is impossible!
+[BS010-0019] Misato
+JP: ここまで来て…、何てことなの！？
+EN: How could this happen,↵after coming this far!?
+[BS010-0020] Fuyutsuki
+JP: 万事休すか…。
+EN: Is it over...?
+[BS010-0021] Staff (female)
+JP: そんな、作戦は失敗なの…。
+EN: No, the mission... a failure...?
+[BS010-0023] Hyuga
+JP: 目標、移動を開始しました！
+EN: Target has begun to move!
+[BS010-0024] Staff (male)
+JP: 目標、移動を開始しました！
+EN: Target has begun to move!
+
+### BS011  体内電源０です   [Battle event]
+[BS011-0002] Maya
+JP: エヴァ初号機の予備電源終了。↵活動限界です。
+EN: Unit-01 reserve power depleted.↵Operation limit reached.
+[BS011-0003] Staff (female)
+JP: エヴァ初号機の予備電源終了。↵活動限界です。
+EN: Unit-01 reserve power depleted.↵Operation limit reached.
+[BS011-0004] Shinji
+JP: そんな、もう…？
+EN: It can't be... already...?
+[BS011-0008] Maya
+JP: エヴァ弐号機の予備電源終了。↵活動限界です。
+EN: Unit-02 reserve power depleted.↵Operation limit reached.
+[BS011-0009] Staff (female)
+JP: エヴァ弐号機の予備電源終了。↵活動限界です。
+EN: Unit-02 reserve power depleted.↵Operation limit reached.
+[BS011-0010] Asuka
+JP: チッ、あと少しあれば…。
+EN: Tch, if I just had a↵little more time...
+[BS011-0014] Maya
+JP: エヴァ零号機の予備電源終了。↵活動限界です。
+EN: Unit-00 reserve power depleted.↵Operation limit reached.
+[BS011-0015] Staff (female)
+JP: エヴァ零号機の予備電源終了。↵活動限界です。
+EN: Unit-00 reserve power depleted.↵Operation limit reached.
+[BS011-0016] Rei
+JP: ここまでなの…。
+EN: Is this really where it ends...?
+[BS011-0020] Maya
+JP: エヴァ参号機の予備電源終了。↵活動限界です。
+EN: Unit-03 reserve power depleted.↵Operation limit reached.
+[BS011-0021] Staff (female)
+JP: エヴァ参号機の予備電源終了。↵活動限界です。
+EN: Unit-03 reserve power depleted.↵Operation limit reached.
+[BS011-0022] Toji
+JP: …んのォ、↵ちっくしょおぉ！！
+EN: ...You bastard... DAMN IT ALLLL!!
+[BS011-0026] Maya
+JP: エヴァ四号機の予備電源終了。↵活動限界です。
+EN: Unit-04 reserve power depleted.↵Operation limit reached.
+[BS011-0027] Staff (female)
+JP: エヴァ四号機の予備電源終了。↵活動限界です。
+EN: Unit-04 reserve power depleted.↵Operation limit reached.
+[BS011-0028] Kaworu
+JP: しまった…！！
+EN: Dammit...!!
+[BS011-0032] Maya
+JP: エヴァ両機の予備電源終了。↵活動限界です。
+EN: Both Evas reserve power depleted.↵Operation limit reached.
+[BS011-0033] Staff (female)
+JP: エヴァ両機の予備電源終了。↵活動限界です。
+EN: Both Evas reserve power depleted.↵Operation limit reached.
+[BS011-0035] Misato
+JP: ここまで来て…、何てことなの！？
+EN: How could this happen↵after coming this far!?
+[BS011-0036] Fuyutsuki
+JP: 万事休すか…。
+EN: Is it over...?
+[BS011-0037] Staff (female)
+JP: そんな、作戦は失敗なの…。
+EN: No, the mission... a failure...?
+[BS011-0039] Hyuga
+JP: 目標、移動を開始しました！
+EN: Target has begun to move!
+[BS011-0040] Staff (male)
+JP: 目標、移動を開始しました！
+EN: Target has begun to move!
+
+### BS012  仲間が戦闘不能   [Battle event]
+[BS012-0001] Shinji
+JP: うわぁぁぁぁっ！
+EN: Waaaaah!
+[BS012-0003] Asuka
+JP: やっぱりアンタってバカよ！↵私がカタキをとってやるから、↵ありがたく思いなさいよ！！
+EN: You really are an idiot! I'll↵avenge you, so be grateful!!
+[BS012-0005] Rei
+JP: 碇君…。↵あれは、私が倒すわ…。
+EN: Ikari-kun... I'll be the↵one to defeat that...
+[BS012-0007] Toji
+JP: シンジ、↵あとはワシにまかしとき！↵お前は傷を治すんや！！
+EN: Shinji, leave the rest to me! You↵focus on healing your wounds!!
+[BS012-0009] Kaworu
+JP: よくも、シンジ君を！↵僕を本気にさせたね…。
+EN: How dare you hurt Shinji-kun!↵You've made me serious now...
+[BS012-0012] Asuka
+JP: キャァァァァァァ！！
+EN: Kyaaaaa!!
+[BS012-0014] Shinji
+JP: アスカッ！！↵大丈夫なの！？↵返事してよ、アスカッ！！
+EN: Asuka!! Are you okay?!↵Answer me, Asuka!!
+[BS012-0016] Rei
+JP: …後は任せて。
+EN: ...I'll take it from here.
+[BS012-0018] Toji
+JP: 惣流！！↵アホが、無茶しよってからに。↵待っとれ、カタキとったるわ！
+EN: Soryu!! You fool,↵being so reckless. Wait↵there, I'll avenge you!
+[BS012-0020] Kaworu
+JP: アスカ！！↵すまない、守ってやれなくて…。
+EN: Asuka!! I'm sorry I↵couldn't protect you...
+[BS012-0023] Rei
+JP: っくぅぅぅぅぅ！
+EN: Grrr...!
+[BS012-0025] Shinji
+JP: ………綾波！？↵そこは危険だ、早く！！↵誰か、綾波を助けてよ！！
+EN: ...Ayanami?! That's↵dangerous, get out of there!!↵Someone, help Ayanami!!
+[BS012-0027] Asuka
+JP: バカッ、↵アンタがやられる事ないのにッ！！
+EN: You idiot! You didn't have↵to get yourself hurt!!
+[BS012-0029] Toji
+JP: 綾波、…くっそぉっ！！↵見とれよ、アイツにはワシが↵千倍にして返したらぁ！！
+EN: Ayanami... damn it!! Watch↵this-I'll pay that bastard↵back a thousand times over!!
+[BS012-0031] Kaworu
+JP: ファースト！！↵無事でいてくれ、無事で…！！
+EN: First!! Please be↵okay, please...!!
+[BS012-0034] Toji
+JP: うわぁぁぁぁっ！
+EN: Waaaaah!
+[BS012-0036] Shinji
+JP: トウジ！？↵大丈夫なの、トウジ！？↵ねぇ、トウジッ！！
+EN: Toji?! Are you okay,↵Toji?! Hey, Toji!!
+[BS012-0038] Asuka
+JP: バカ鈴原！↵私が戻るまで、死ぬんじゃないわよ、↵いいわねっ！！
+EN: You idiot Suzuhara! Don't↵you dare die before I↵get back, you hear me!!
+[BS012-0040] Rei
+JP: 鈴原君、死んでは駄目！↵無事でいて…！！↵死なないで、死なないで…。
+EN: Suzuhara-kun, you mustn't↵die! Stay safe...!!↵Don't die, don't die...
+[BS012-0042] Kaworu
+JP: トウジ君、↵僕が守るべきだった…。↵すまない…。
+EN: Toji-kun, I should have↵protected you... I'm sorry...
+[BS012-0045] Kaworu
+JP: …うっ、…ぐ…ごほっ。
+EN: ...Ugh... gah... cough.
+[BS012-0047] Shinji
+JP: カヲル君！？↵死んじゃ駄目だ、カヲル君！！↵逃げて！誰かカヲル君を助けてよ！
+EN: Kaworu-kun?! Don't↵die, Kaworu-kun!! Run!↵Someone help Kaworu-kun!
+[BS012-0049] Asuka
+JP: 回収班、手当てを急ぎなさいよ！↵あいつを死なせたら、あんたら↵踏み潰すから！！
+EN: Recovery team, hurry with↵first aid! If he dies,↵I'll crush you all!!
+[BS012-0051] Rei
+JP: 私が、あなたのカタキを取るわ…。
+EN: I'll avenge you...
+[BS012-0053] Toji
+JP: カヲルッ！！↵これが済んだらすぐ行くわ！↵待っとれよ！！
+EN: Kaworu!! I'll be there as soon↵as this is done! Wait for me!!
+[BS012-0057] Hyuga
+JP: ΑΤフィールドとシンクロ率、↵共に上昇！
+EN: A.T. Field and sync rate, both up!
+[BS012-0058] Staff (male)
+JP: ΑΤフィールドとシンクロ率、↵共に上昇！
+EN: A.T. Field and sync rate, both up!
+
+### BS013  迎撃開始ライン侵入   [Battle event]
+[BS013-0002] Aoba
+JP: 目標はエヴァ初号機の↵迎撃開始ラインを通過しました！
+EN: Target passed Unit-01↵interception line!
+[BS013-0003] Staff (male)
+JP: 目標はエヴァ初号機の↵迎撃開始ラインを通過しました！
+EN: Target passed Unit-01↵interception line!
+[BS013-0005] Shinji
+JP: …来る。↵落ち着け、落ち着いてやれば…。
+EN: ...It's coming. Stay↵calm, if I stay calm...
+[BS013-0006] Shinji
+JP: よし、行こう！
+EN: Right, let's go!
+[BS013-0007] Shinji
+JP: 大丈夫…、↵やれる、うまくやれる…。
+EN: It's okay... I can do↵this, I'll do fine...
+[BS013-0011] Aoba
+JP: 目標はエヴァ弐号機の↵迎撃開始ラインを通過しました！
+EN: Target passed Unit-02↵interception line!
+[BS013-0012] Staff (male)
+JP: 目標はエヴァ弐号機の↵迎撃開始ラインを通過しました！
+EN: Target passed Unit-02↵interception line!
+[BS013-0014] Asuka
+JP: 来たわね、私の出番よッ！！
+EN: Here it comes. My turn!
+[BS013-0015] Asuka
+JP: 来なさい、↵私がキメてあげるから！！
+EN: Come on, I'll take you out!!
+[BS013-0016] Asuka
+JP: おあいにくさま。↵アンタは私に倒されるのよッ！
+EN: Too bad. You're↵getting beaten by me!
+[BS013-0020] Aoba
+JP: 目標はエヴァ零号機の↵迎撃開始ラインを通過しました！
+EN: Target passed Unit-00↵interception line!
+[BS013-0021] Staff (male)
+JP: 目標はエヴァ零号機の↵迎撃開始ラインを通過しました！
+EN: Target passed Unit-00↵interception line!
+[BS013-0022] Rei
+JP: 了解。↵零号機、迎撃に向かいます。
+EN: Understood. Unit-00↵heading to intercept.
+[BS013-0026] Aoba
+JP: 目標はエヴァ参号機の↵迎撃開始ラインを通過しました！
+EN: Target passed Unit-03↵interception line!
+[BS013-0027] Staff (male)
+JP: 目標はエヴァ参号機の↵迎撃開始ラインを通過しました！
+EN: Target passed Unit-03↵interception line!
+[BS013-0029] Toji
+JP: よっしゃぁ、ワシの出番やな！
+EN: Alright, my turn!
+[BS013-0030] Toji
+JP: ほな、↵いっちょパチキかましたらぁ！！
+EN: Alright, time to↵show you what I got!!
+[BS013-0031] Toji
+JP: けっ、あんなやつ…。↵ボコボコにしばいたんねん！！
+EN: Tch, that guy... I'm↵gonna beat it to a pulp!!
+[BS013-0035] Aoba
+JP: 目標はエヴァ四号機の↵迎撃開始ラインを通過しました！
+EN: Target passed Unit-04↵interception line!
+[BS013-0036] Staff (male)
+JP: 目標はエヴァ四号機の↵迎撃開始ラインを通過しました！
+EN: Target passed Unit-04↵interception line!
+[BS013-0038] Kaworu
+JP: 僕の出番だね。
+EN: My turn now.
+[BS013-0039] Kaworu
+JP: 君にみんなの未来は渡さない…。
+EN: I won't let you have↵everyone's future...
+[BS013-0040] Kaworu
+JP: 僕はリリンの生き様を見続けたい。↵だから倒す…、君を。
+EN: I want to keep watching how↵humans live. So I'll defeat you.
+[BS013-0044] Aoba
+JP: 目標はエヴァ両機の↵迎撃開始ラインを通過しました！
+EN: Target passed both Eva↵interception lines!
+[BS013-0045] Staff (male)
+JP: 目標はエヴァ両機の↵迎撃開始ラインを通過しました！
+EN: Target passed both Eva↵interception lines!
+
+### BS014  再充填、急いで！   [Battle event]
+[BS014-0002] Maya
+JP: エヴァ初号機、↵ポジトロンスナイパーライフル↵発射！
+EN: Unit-01, positron↵sniper rifle, firing!
+[BS014-0003] Staff (male)
+JP: エヴァ初号機、↵ポジトロンスナイパーライフルの↵発射に成功しました！
+EN: Unit-01, positron sniper↵rifle fire successful!
+[BS014-0006] Maya
+JP: エヴァ弐号機、↵ポジトロンスナイパーライフル↵発射！
+EN: Unit-02, positron↵sniper rifle, firing!
+[BS014-0007] Staff (male)
+JP: エヴァ弐号機、↵ポジトロンスナイパーライフルの↵発射に成功しました！
+EN: Unit-02, positron sniper↵rifle fire successful!
+[BS014-0010] Maya
+JP: エヴァ零号機、↵ポジトロンスナイパーライフル↵発射！
+EN: Unit-00, positron↵sniper rifle, firing!
+[BS014-0011] Staff (male)
+JP: エヴァ零号機、↵ポジトロンスナイパーライフルの↵発射に成功しました！
+EN: Unit-00, positron sniper↵rifle fire successful!
+[BS014-0014] Maya
+JP: エヴァ参号機、↵ポジトロンスナイパーライフル↵発射！
+EN: Unit-03, positron↵sniper rifle, firing!
+[BS014-0015] Staff (male)
+JP: エヴァ参号機、↵ポジトロンスナイパーライフルの↵発射に成功しました！
+EN: Unit-03, positron sniper↵rifle fire successful!
+[BS014-0018] Maya
+JP: エヴァ四号機、↵ポジトロンスナイパーライフル↵発射！
+EN: Unit-04, positron↵sniper rifle, firing!
+[BS014-0019] Staff (male)
+JP: エヴァ四号機、↵ポジトロンスナイパーライフルの↵発射に成功しました！
+EN: Unit-04, positron sniper↵rifle fire successful!
+[BS014-0021] Misato
+JP: 次！！↵再装填、急いで！
+EN: Next!! Hurry, reload!
+[BS014-0022] Fuyutsuki
+JP: 次だ！↵再装填を急げ！
+EN: Next! Hurry, reload!
+[BS014-0023] Staff (female)
+JP: 技術班、再装填急いで下さい！
+EN: Tech team, hurry the reload!
+
+### BS016  絞め殺されそうになる   [Battle event]
+[BS016-0002] Shinji
+JP: ダメだ！↵やっぱりダメだよ、戦えないよ！
+EN: No! I can't do it after↵all, I can't fight!
+[BS016-0003] Gendo
+JP: シンジ、なぜ戦わない？
+EN: Shinji, why aren't you fighting?
+[BS016-0005] Shinji
+JP: だって…、↵人、人が乗ってるんだよ！↵父さん！
+EN: Because... there's a↵person inside! Father!
+[BS016-0007] Shinji
+JP: だって、トウジが、↵トウジが乗ってるんだよ！↵父さん！
+EN: Because Toji-Toji's↵inside! Father!
+[BS016-0008] Gendo
+JP: 構わん。↵そいつは使徒だ。↵我々の敵だ。
+EN: I don't care. That thing is↵an Angel. It's our enemy.
+[BS016-0010] Shinji
+JP: でも、でも、出来ないよ。↵助けなきゃ！↵人殺しなんて出来ないよ！
+EN: But, but I can't! I have to↵save him! I can't kill people!
+[BS016-9066] Shinji
+JP: でも、でも、出来ないよ。↵助けなきゃ！↵人殺しなんて出来ないよ！
+EN: Do you ever feel↵lonely too…?
+[BS016-0012] Shinji
+JP: トウジは、友達なんだ。↵僕の友達なんだ。↵戦えるわけないじゃないか！！
+EN: Toji is my friend! My friend!↵Of course I can't fight him!!
+[BS016-0014] Gendo
+JP: お前が死ぬぞ。
+EN: You'll die.
+[BS016-0016] Shinji
+JP: いいよ。↵人を殺すよりはいいっ！！
+EN: Fine. That's better↵than killing someone!!
+[BS016-0018] Shinji
+JP: いいよ。↵トウジを殺すくらいなら、↵僕が死んだほうがいい…！！
+EN: Fine. If it means killing↵Toji, I'd rather die...!!
+[BS016-0020] Gendo
+JP: 初号機とパイロットのシンクロを↵全面カット。▽↵回路をダミーシステムに↵切り替えろ。
+EN: Sever all sync between Unit-01↵and the pilot. Switch the↵circuits to the Dummy System.
+[BS016-0023] Fuyutsuki
+JP: 碇、完成していたのか？
+EN: Ikari, it's already complete?
+[BS016-0024] Gendo
+JP: まだ試作段階だが、↵初号機には搭載してある。
+EN: It's still in the prototype stage,↵but it's installed in Unit-01.
+[BS016-0025] Fuyutsuki
+JP: しかし、委員会への報告も無しに↵使用するのはマズいぞ。
+EN: But using it without reporting↵to the committee is problematic.
+[BS016-0026] Gendo
+JP: 今が使う時だ。↵上には私から報告する。
+EN: Now is the time to use it. I'll↵report to the higher-ups myself.
+[BS016-0028] Staff (male)
+JP: ダミーシステム？↵既に完成していたのか…。
+EN: The Dummy System? It's↵already complete...
+[BS016-0030] Maya
+JP: しかし、ダミーシステムには↵まだ問題が多く…。
+EN: But the Dummy System↵still has many issues...
+[BS016-0031] Staff (female)
+JP: しかし、ダミーシステムには↵まだ色々な問題が…。
+EN: But the Dummy System still↵has various problems...
+[BS016-0033] Gendo
+JP: 構わん。↵今のパイロットよりは役に立つ。↵やれ。
+EN: I don't care. It'll be more useful↵than the current pilot. Do it.
+[BS016-0035] Maya
+JP: …はい。↵ダミーシステム切り替え、準備開始！
+EN: ...Yes. Dummy System↵switchover, prepare to begin!
+[BS016-0036] Staff (female)
+JP: …はい。↵ダミーシステム切り替え、準備開始！
+EN: ...Yes. Dummy System↵switchover, prepare to begin!
+[BS016-0040] Shinji
+JP: …何？↵何をしたんだ、父さん！
+EN: ...What? What did you do, Father?!
+[BS016-0042] Maya
+JP: 管制システム、切り替え終了。↵全神経、ダミーシステムへ直結完了。▽↵感情素子の３２．８パーセントが↵不鮮明。↵モニター出来ません。
+EN: Control system switchover↵complete. All nerves directly↵linked to the Dummy System.▽↵32.8% of emotional elements↵are unclear-cannot monitor.
+[BS016-0043] Staff (female)
+JP: 管制システム、切り替え終了。↵全神経、ダミーシステムへ直結完了。▽↵感情素子の３２．８パーセントが↵不鮮明。↵モニター出来ません。
+EN: Control system switchover↵complete. All nerves directly↵linked to the Dummy System.▽↵32.8% of emotional elements↵are unclear-cannot monitor.
+[BS016-0045] Gendo
+JP: 構わん、システム開放。↵攻撃開始。
+EN: I don't care. Release↵the system. Begin attack.
+
+### BS017  恫喝する   [Battle event]
+[BS017-0002] Aoba
+JP: エヴァ参号機…いえ、↵目標は完全に沈黙しました。
+EN: Eva Unit-03... no, the target↵has completely ceased activity.
+[BS017-0003] Staff (male)
+JP: エヴァ参号機…いえ、↵目標は完全に沈黙しました。
+EN: Eva Unit-03... no, the target↵has completely ceased activity.
+[BS017-0005] Hyuga
+JP: エントリープラグの解体班より連絡。↵生存者を確認！
+EN: Contact from the entry↵plug disassembly team.↵Survivor confirmed!
+[BS017-0006] Staff (male)
+JP: 参号機パイロットは…、↵生存確認！↵生きてます！
+EN: Unit-03 pilot... survival↵confirmed! He's alive!
+[BS017-0009] Shinji
+JP: トウジ…。
+EN: Toji...
+[BS017-0011] Shinji
+JP: うわぁぁぁぁぁぁぁぁぁぁぁ！
+EN: Waaaaaaaaah!!
+[BS017-0014] Misato
+JP: シンジ君！
+EN: Shinji-kun!
+[BS017-0015] Fuyutsuki
+JP: 初号機パイロットが…！
+EN: Unit-01 pilot...!
+[BS017-0018] Shinji
+JP: 父さん！↵父さんはトウジを殺そうとしたんだ！▽↵この僕の手で！
+EN: Father! You tried to kill↵Toji! With my own hands!
+[BS017-0021] Misato
+JP: でも、シンジ君。↵ああしなければ、↵あなたがやられていたわ！
+EN: But Shinji-kun, if we hadn't done↵that, you would have been killed!
+[BS017-0022] Fuyutsuki
+JP: 聞け！↵ああしなければ、↵キミがやられていたんだぞ！
+EN: Listen! If we hadn't done that,↵you would have been killed!
+[BS017-0023] Staff (female)
+JP: しかし、ああしなければ、↵シンジ君がやられていたんですよ！
+EN: But if we hadn't done that,↵Shinji-kun would have been killed!
+[BS017-0025] Shinji
+JP: そんなの関係ないよっ！！
+EN: I don't care about that!!
+[BS017-0028] Misato
+JP: でも…。
+EN: But...
+[BS017-0029] Fuyutsuki
+JP: だが、それも事実だ。
+EN: But that's also a fact.
+[BS017-0030] Staff (female)
+JP: しかし…。
+EN: However...
+[BS017-0032] Shinji
+JP: そんなこと言って↵これ以上、僕を怒らせないでよ。▽↵初号機の力があれば、↵本部を破壊する事だって出来るよ！
+EN: Don't say things like that and↵make me angrier than I already am.▽↵With Unit-01's power,↵I could even destroy HQ!
+[BS017-0034] Shinji
+JP: 父さん、そこにいるんだろ？↵何か言えよっ！！↵答えてよ！！
+EN: Father, you're there, aren't↵you? Say something!! Answer me!!
+[BS017-0036] Gendo
+JP: ＬＣＬ圧縮濃度を限界まで上げろ。↵子供のダダに↵付き合っている暇はない。
+EN: Raise the LCL compression density↵to the limit. We don't have time↵to deal with a child's tantrum.
+[BS017-0043] Shinji
+JP: …かはっ！？↵何をしたんだ…、↵ちくしょう、ちくしょう…！！
+EN: ...Gah?! What did you do...↵damn it, damn it...!!
+[BS017-0046] Shinji
+JP: ………父さん。▽↵………トウジ…。
+EN: ...Father. ...Toji...
+
+### BS018  エヴァ量産機復活   [Battle event]
+[BS018-0002] Aoba
+JP: エヴァシリーズ、↵全機沈黙しました！
+EN: All Eva Series units↵have ceased activity!
+[BS018-0003] Staff (male)
+JP: エヴァシリーズ、↵全機破壊しました！
+EN: All Eva Series units destroyed!
+[BS018-0005] Misato
+JP: やった！
+EN: We did it!
+[BS018-0006] Fuyutsuki
+JP: やったか！
+EN: We did it!
+[BS018-0007] Staff (female)
+JP: やった！
+EN: We did it!
+[BS018-0010] Maya
+JP: 何これ………………！？↵倒したはずのエヴァシリーズが！
+EN: What is this...?! The↵Eva Series we defeated!
+[BS018-0011] Staff (female)
+JP: これは………………！？↵倒したはずのエヴァシリーズが…！
+EN: This is...?! The Eva↵Series we defeated!
+[BS018-0017] Maya
+JP: エヴァシリーズ、活動再開…。
+EN: Eva Series, resuming activity...
+[BS018-0018] Staff (female)
+JP: エヴァシリーズ、全機、↵活動再開しました………。
+EN: All Eva Series units↵have resumed activity...
+[BS018-0021] Misato
+JP: そんな………。↵ヤツらを倒す方法はないの！？
+EN: That's... Isn't there↵any way to defeat them?!
+[BS018-0022] Fuyutsuki
+JP: やはりそうか、↵Σ機関による力だな。
+EN: So that's it-power↵from the Σ Engines.
+[BS018-0023] Staff (female)
+JP: そんな…、どうすれば………？
+EN: That's... what should we do...?
+
+### BS019  カヲルが先にドグマへ   [Battle event]
+[BS019-0000] Shinji
+JP: カヲル君！！
+EN: Kaworu-kun!!
+[BS019-0002] Kaworu
+JP: ………………。
+EN: ...
+[BS019-0003] Shinji
+JP: 待って、カヲル君！
+EN: Wait, Kaworu-kun!
+
+### BS020  自爆   [Battle event]
+[BS020-0001] Misato
+JP: このままでは本部が…。↵せめて子供達だけでも…。
+EN: At this rate, HQ will...↵At least the children...
+[BS020-0002] Fuyutsuki
+JP: こいつを道連れに、↵本部を自爆させるしかないのか…。
+EN: Is our only option to take↵this thing down with us↵by self-destructing HQ...?
+[BS020-0003] Staff (female)
+JP: 使徒が…、↵使徒が本部にたどり着きました！
+EN: The Angel... the↵Angel has reached HQ!
+[BS020-0007] Rei
+JP: 碇君、↵…あなたは私が守るわ。
+EN: Ikari-kun... I'll protect you.
+[BS020-0008] Shinji
+JP: 綾波、何を…？↵何をするんだ！？
+EN: Ayanami, what are you...?↵What are you doing?!
+[BS020-0010] Rei
+JP: 私には代わりがいる…。↵でも、あなたの代わりはいない。
+EN: There are replacements↵for me... But there's↵no replacement for you.
+[BS020-0011] Asuka
+JP: アンタ、何いってんの？↵まさか！？
+EN: What are you saying?!↵Don't tell me...?!
+[BS020-0013] Rei
+JP: 鈴原君…、↵あなたは、私が守るわ。↵生きて…。
+EN: Suzuhara-kun... I'll↵protect you. Live...
+[BS020-0014] Toji
+JP: おい、綾波。↵馬鹿な事すんな！！↵綾波ーーーーーーー！！
+EN: Hey, Ayanami! Don't do↵anything stupid!! Ayanami!!
+[BS020-0016] Rei
+JP: 渚君…、↵あなたは私が守る…。↵あなたを死なせはしない。
+EN: Nagisa-kun... I'll protect↵you. I won't let you die.
+[BS020-0017] Kaworu
+JP: ファースト、やめるんだ！！
+EN: First, stop!!
+[BS020-0019] Rei
+JP: …あなたは、私が守るわ。
+EN: ...I'll protect you.
+[BS020-0020] Misato
+JP: レイ、死ぬ気！？
+EN: Rei, are you trying to die?!
+[BS020-0022] Rei
+JP: 碇司令…、私が守ります…。
+EN: Commander Ikari...↵I'll protect you...
+[BS020-0023] Gendo
+JP: よせ、レイ！！
+EN: Stop, Rei!!
+[BS020-0025] Rei
+JP: 副司令は、私が守ります…。
+EN: I'll protect the Vice Commander...
+[BS020-0026] Fuyutsuki
+JP: レイ、何をするんだ！？↵自爆する気か！！
+EN: Rei, what are you doing?! Are↵you going to self-destruct?!
+[BS020-0028] Rei
+JP: …あなたは私が守るわ。↵これしか…方法がないの…。
+EN: ...I'll protect you.↵There's no other way...
+[BS020-0029] Maya
+JP: レイ、何をするつもりなの！？↵こっちで何とかするわ、だから！！
+EN: Rei, what are you planning?!↵We'll handle it, so!!
+[BS020-0031] Rei
+JP: 日向さん…、↵…あなたは、私が守るわ。
+EN: Hyuga-san... I'll protect you.
+[BS020-0032] Hyuga
+JP: レイ、やめるんだ！！↵僕らに任せるんだ、だから！！
+EN: Rei, stop!! Leave↵it to us, please!!
+[BS020-0034] Rei
+JP: 青葉さん。↵あなたは、私が守るわ。
+EN: Aoba-san. I'll protect you.
+[BS020-0035] Aoba
+JP: レイ、どういう意味なんだ。↵レイッ！！
+EN: Rei, what do you mean? Rei!!
+[BS020-0037] Rei
+JP: 赤木博士…、↵あなたは、私が守ります。
+EN: Dr. Akagi... I'll protect you.
+[BS020-0038] Ritsuko
+JP: レイ、自爆する気なの！？
+EN: Rei, are you going↵to self-destruct?!
+[BS020-0040] Rei
+JP: 加持さん…、↵あなたは、私が守るわ。↵…絶対に。
+EN: Kaji-san... I'll↵protect you. Absolutely.
+[BS020-0042] Rei
+JP: 相田君…、↵あなたは、私が守るわ。
+EN: Aida-kun... I'll protect you.
+[BS020-0044] Rei
+JP: 洞木さん…、↵あなたは、私が守るわ。
+EN: Horaki-san... I'll protect you.
+[BS020-0046] Rei
+JP: 鈴原君…、↵あなたは、私が守るわ。
+EN: Suzuhara-kun... I'll protect you.
+[BS020-0048] Rei
+JP: 渚君…、↵あなたは、私が守るわ。↵みんなを…お願い。
+EN: Nagisa-kun... I'll protect↵you. Everyone else... please.
+[BS020-0049] Narration
+JP: 
+EN: 
+[BS020-0056] Rei
+JP: …さよなら。
+EN: ...Goodbye.
+[BS020-0058] Rei
+JP: ………碇司令。▽↵………………。▽↵さよなら…。
+EN: ...Commander Ikari. ...Goodbye...
+[BS020-0061] Rei
+JP: さよなら。
+EN: Goodbye.
+[BS020-0067] Shinji
+JP: 綾波ぃーーーーーーー！
+EN: Ayanami!!
+[BS020-0069] Asuka
+JP: ファースト！
+EN: First!
+[BS020-0071] Toji
+JP: 綾波！？↵綾波ーーーーーーーーーー！！
+EN: Ayanami?! Ayanami!!
+[BS020-0073] Kaworu
+JP: ファースト！
+EN: First!
+[BS020-0075] Misato
+JP: レイ！
+EN: Rei!
+[BS020-0077] Gendo
+JP: レイ！
+EN: Rei!
+[BS020-0079] Fuyutsuki
+JP: レイ！
+EN: Rei!
+[BS020-0081] Maya
+JP: レイ！
+EN: Rei!
+[BS020-0083] Hyuga
+JP: レイ！↵くっそおおお…！！
+EN: Rei! Damn it...!!
+[BS020-0085] Aoba
+JP: レイ！↵嘘だろぉ、レイッ！！
+EN: Rei! No way, Rei!!
+[BS020-0087] Ritsuko
+JP: レイ！↵…馬鹿よ、私なんかのために…。
+EN: Rei! ...You idiot,↵for someone like me...
+[BS020-0090] Aoba
+JP: ………………。▽↵スクリーン回復。↵目標、消失しました…。
+EN: ...Screen restored.↵Target has disappeared...
+[BS020-0091] Staff (male)
+JP: ………………。▽↵スクリーン回復。↵目標、消失しました…。
+EN: ...Screen restored.↵Target has disappeared...
+[BS020-0094] Shinji
+JP: 綾波…。
+EN: Ayanami...
+[BS020-0096] Asuka
+JP: ファースト…。
+EN: First...
+[BS020-0098] Toji
+JP: 綾波…。
+EN: Ayanami...
+[BS020-0100] Kaworu
+JP: ファースト…。
+EN: First...
+[BS020-0102] Misato
+JP: レイ…。
+EN: Rei...
+[BS020-0104] Gendo
+JP: レイ…。
+EN: Rei...
+[BS020-0106] Fuyutsuki
+JP: レイ…。
+EN: Rei...
+[BS020-0108] Maya
+JP: レイ…。
+EN: Rei...
+[BS020-0110] Hyuga
+JP: レイ…。
+EN: Rei...
+[BS020-0112] Aoba
+JP: レイ…。
+EN: Rei...
+[BS020-0114] Ritsuko
+JP: ………レイ。▽↵………………………。▽↵レイ、待っているのよ…。
+EN: ...Rei. ...Rei, I'm↵waiting for you...
+
+### BS021  イスラフェル合体   [Battle event]
+[BS021-0001] Hyuga
+JP: 目標、再度、↵元の１体に戻ろうとしています！
+EN: The target is attempting to↵return to a single form again!
+[BS021-0002] Staff (male)
+JP: 目標、再度、↵元の１体に戻ろうとしています！
+EN: The target is attempting to↵return to a single form again!
+[BS021-0006] Hyuga
+JP: 目標２体、融合！
+EN: Two targets, merging!
+[BS021-0007] Staff (male)
+JP: 目標、１体に戻りました！
+EN: Target has returned to one form!
+[BS021-0012] Shinji
+JP: 今だ、行くよ！
+EN: Now, let's go!
+[BS021-0013] Asuka
+JP: チャンスよ！！
+EN: This is our chance!!
+[BS021-0014] Rei
+JP: 使徒の融合をこちらからも確認。↵行きます！！
+EN: We've confirmed the Angel's↵fusion from here too. Let's go!!
+[BS021-0015] Toji
+JP: よっしゃ、↵一つになりよったでぇ！！
+EN: Alright, it's become one!!
+[BS021-0016] Kaworu
+JP: よし、同時攻撃だ！
+EN: Alright, simultaneous attack!
+[BS021-0018] Shinji
+JP: これでケリをつけるよ！！
+EN: I'll finish this here!!
+[BS021-0019] Asuka
+JP: ＯＫ、↵このためにΑΤを↵高くしたんだからね！！
+EN: OK, I built up my AT↵for this, you know!!
+[BS021-0020] Rei
+JP: 行きましょう！！
+EN: Let's go!!
+[BS021-0021] Toji
+JP: よっしゃあ！！↵キツイの一発お見舞いしたらぁ！！
+EN: Alright!! I'll hit↵you with a big one!!
+[BS021-0022] Kaworu
+JP: 今だ、奴にとどめを！！
+EN: Now, deliver the final blow!!

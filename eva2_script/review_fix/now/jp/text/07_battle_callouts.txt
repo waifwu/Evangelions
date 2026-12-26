@@ -1,0 +1,5364 @@
+======================================================================
+BA000  ＡＴフィールド中和１（使徒残りＡＴフィールド有り）
+======================================================================
+
+#0000  --- IF [cmd 24: Unit-01] go to #0001, else go to #0009
+
+#0002  --- one of the next 2 lines plays  [cmd 5]
+
+#0003  Aoba 青葉  [voice 29134]
+        エヴァ初号機、
+        ＡＴフィールド中和開始！
+
+#0004  Staff (male) ダミーくん  [voice 29146]
+        エヴァ初号機、
+        ＡＴフィールド中和開始！
+
+#0005  --- one of the next 2 lines plays  [cmd 5]
+
+#0006  Aoba 青葉  [voice 29135]
+        使徒、残留ＡＴフィールド$g。
+        初号機、残留ＡＴフィールド$h。
+
+#0007  Staff (male) ダミーくん  [voice 29147]
+        使徒、残留ＡＴフィールド$g。
+        初号機、残留ＡＴフィールド$h。
+
+#0008  --- [cmd 126]
+
+#0009  --- IF [cmd 24: Unit-02] go to #0010, else go to #0018
+
+#0011  --- one of the next 2 lines plays  [cmd 5]
+
+#0012  Aoba 青葉  [voice 29136]
+        エヴァ弐号機、
+        ＡＴフィールド中和開始！
+
+#0013  Staff (male) ダミーくん  [voice 29148]
+        エヴァ弐号機、
+        ＡＴフィールド中和開始！
+
+#0014  --- one of the next 2 lines plays  [cmd 5]
+
+#0015  Aoba 青葉  [voice 29137]
+        使徒、残留ＡＴフィールド$g。
+        弐号機、残留ＡＴフィールド$h。
+
+#0016  Staff (male) ダミーくん  [voice 29149]
+        使徒、残留ＡＴフィールド$g。
+        弐号機、残留ＡＴフィールド$h。
+
+#0017  --- [cmd 126]
+
+#0018  --- IF [cmd 24: Unit-00] go to #0019, else go to #0027
+
+#0020  --- one of the next 2 lines plays  [cmd 5]
+
+#0021  Aoba 青葉  [voice 29138]
+        エヴァ零号機、
+        ＡＴフィールド中和開始！
+
+#0022  Staff (male) ダミーくん  [voice 29150]
+        エヴァ零号機、
+        ＡＴフィールド中和開始！
+
+#0023  --- one of the next 2 lines plays  [cmd 5]
+
+#0024  Aoba 青葉  [voice 29139]
+        使徒、残留ＡＴフィールド$g。
+        零号機、残留ＡＴフィールド$h。
+
+#0025  Staff (male) ダミーくん  [voice 29151]
+        使徒、残留ＡＴフィールド$g。
+        零号機、残留ＡＴフィールド$h。
+
+#0026  --- [cmd 126]
+
+#0027  --- IF [cmd 24: Unit-03] go to #0028, else go to #0036
+
+#0029  --- one of the next 2 lines plays  [cmd 5]
+
+#0030  Aoba 青葉  [voice 29140]
+        エヴァ参号機、
+        ＡＴフィールド中和開始！
+
+#0031  Staff (male) ダミーくん  [voice 29152]
+        エヴァ参号機、
+        ＡＴフィールド中和開始！
+
+#0032  --- one of the next 2 lines plays  [cmd 5]
+
+#0033  Aoba 青葉  [voice 29141]
+        使徒、残留ＡＴフィールド$g。
+        参号機、残留ＡＴフィールド$h。
+
+#0034  Staff (male) ダミーくん  [voice 29153]
+        使徒、残留ＡＴフィールド$g。
+        参号機、残留ＡＴフィールド$h。
+
+#0035  --- [cmd 126]
+
+#0036  --- IF [cmd 24: Unit-04] go to #0037, else go to #0045
+
+#0038  --- one of the next 2 lines plays  [cmd 5]
+
+#0039  Aoba 青葉  [voice 29142]
+        エヴァ四号機、
+        ＡＴフィールド中和開始！
+
+#0040  Staff (male) ダミーくん  [voice 29154]
+        エヴァ四号機、
+        ＡＴフィールド中和開始！
+
+#0041  --- one of the next 2 lines plays  [cmd 5]
+
+#0042  Aoba 青葉  [voice 29143]
+        使徒、残留ＡＴフィールド$g。
+        四号機、残留ＡＴフィールド$h。
+
+#0043  Staff (male) ダミーくん  [voice 29155]
+        使徒、残留ＡＴフィールド$g。
+        四号機、残留ＡＴフィールド$h。
+
+#0044  --- [cmd 126]
+
+#0045  --- IF [cmd 24: new Unit-01] go to #0046, else go to #0054
+
+#0047  --- one of the next 2 lines plays  [cmd 5]
+
+#0048  Aoba 青葉  [voice 29144]
+        エヴァ両機、
+        ＡＴフィールド中和開始！
+
+#0049  Staff (male) ダミーくん  [voice 29156]
+        エヴァ両機、
+        ＡＴフィールド中和開始！
+
+#0050  --- one of the next 2 lines plays  [cmd 5]
+
+#0051  Aoba 青葉  [voice 29145]
+        使徒、残留ＡＴフィールド$g。
+        エヴァ、残留ＡＴフィールド$h。
+
+#0052  Staff (male) ダミーくん  [voice 29157]
+        使徒、残留ＡＴフィールド$g。
+        エヴァ、残留ＡＴフィールド$h。
+
+#0053  --- [cmd 126]
+
+======================================================================
+BA001  ＡＴフィールド中和２（使徒残りＡＴフィールド無し）
+======================================================================
+
+#0000  --- one of the next 2 lines plays  [cmd 5]
+
+#0001  Aoba 青葉  [voice 29158]
+        目標のＡＴフィールド、
+        消滅しました！
+
+#0002  Staff (male) ダミーくん  [voice 29159]
+        目標のＡＴフィールド、
+        消滅しました！
+
+#0003  --- [cmd 126]
+
+======================================================================
+BA002  ＡＴフィールド中和３（使徒の中和距離からエヴァが出た場合）
+======================================================================
+
+#0000  --- IF [cmd 24: Unit-01] go to #0001, else go to #0005
+
+#0001  --- one of the next 2 lines plays  [cmd 5]
+
+#0002  Aoba 青葉  [voice 29160]
+        エヴァ初号機、ＡＴフィールド
+        中和距離から離脱しました。
+
+#0003  Staff (male) ダミーくん  [voice 29166]
+        エヴァ初号機、ＡＴフィールド
+        中和距離から離脱。
+
+#0004  --- [cmd 126]
+
+#0005  --- IF [cmd 24: Unit-02] go to #0006, else go to #0010
+
+#0006  --- one of the next 2 lines plays  [cmd 5]
+
+#0007  Aoba 青葉  [voice 29161]
+        エヴァ弐号機、ＡＴフィールド
+        中和距離から離脱しました。
+
+#0008  Staff (male) ダミーくん  [voice 29167]
+        エヴァ弐号機、ＡＴフィールド
+        中和距離から離脱。
+
+#0009  --- [cmd 126]
+
+#0010  --- IF [cmd 24: Unit-00] go to #0011, else go to #0015
+
+#0011  --- one of the next 2 lines plays  [cmd 5]
+
+#0012  Aoba 青葉  [voice 29162]
+        エヴァ零号機、ＡＴフィールド
+        中和距離から離脱しました。
+
+#0013  Staff (male) ダミーくん  [voice 29168]
+        エヴァ零号機、ＡＴフィールド
+        中和距離から離脱。
+
+#0014  --- [cmd 126]
+
+#0015  --- IF [cmd 24: Unit-03] go to #0016, else go to #0020
+
+#0016  --- one of the next 2 lines plays  [cmd 5]
+
+#0017  Aoba 青葉  [voice 29163]
+        エヴァ参号機、ＡＴフィールド
+        中和距離から離脱しました。
+
+#0018  Staff (male) ダミーくん  [voice 29169]
+        エヴァ参号機、ＡＴフィールド
+        中和距離から離脱。
+
+#0019  --- [cmd 126]
+
+#0020  --- IF [cmd 24: Unit-04] go to #0021, else go to #0025
+
+#0021  --- one of the next 2 lines plays  [cmd 5]
+
+#0022  Aoba 青葉  [voice 29164]
+        エヴァ四号機、ＡＴフィールド
+        中和距離から離脱しました。
+
+#0023  Staff (male) ダミーくん  [voice 29170]
+        エヴァ四号機、ＡＴフィールド
+        中和距離から離脱。
+
+#0024  --- [cmd 126]
+
+#0025  --- IF [cmd 24: new Unit-01] go to #0026, else go to #0030
+
+#0026  --- one of the next 2 lines plays  [cmd 5]
+
+#0027  Aoba 青葉  [voice 29165]
+        エヴァ両機、ＡＴフィールド
+        中和距離から離脱しました。
+
+#0028  Staff (male) ダミーくん  [voice 29171]
+        エヴァ両機、ＡＴフィールド
+        中和距離から離脱。
+
+#0029  --- [cmd 126]
+
+======================================================================
+BA003  ○○は退避して
+======================================================================
+
+#0000  --- IF [cmd 24: Unit-01] go to #0001, else go to #0006
+
+#0001  --- one of the next 3 lines plays  [cmd 5]
+
+#0002  Misato ミサト  [voice 29172]
+        シンジ君は退避して！
+
+#0003  Fuyutsuki 冬月  [voice 29178]
+        初号機パイロットはただちに退避！
+
+#0004  Staff (female) ダミーさん  [voice 29184]
+        初号機パイロットは
+        退避して下さい！
+
+#0005  --- [cmd 126]
+
+#0006  --- IF [cmd 24: Unit-02] go to #0007, else go to #0012
+
+#0007  --- one of the next 3 lines plays  [cmd 5]
+
+#0008  Misato ミサト  [voice 29173]
+        アスカは退避して！
+
+#0009  Fuyutsuki 冬月  [voice 29179]
+        弐号機パイロットは退避しろ。
+
+#0010  Staff (female) ダミーさん  [voice 29185]
+        弐号機パイロットは
+        退避して下さい！
+
+#0011  --- [cmd 126]
+
+#0012  --- IF [cmd 24: Unit-00] go to #0013, else go to #0018
+
+#0013  --- one of the next 3 lines plays  [cmd 5]
+
+#0014  Misato ミサト  [voice 29174]
+        レイは退避して！
+
+#0015  Fuyutsuki 冬月  [voice 29180]
+        零号機パイロットは退避しろ！
+
+#0016  Staff (female) ダミーさん  [voice 29186]
+        零号機パイロットは
+        退避して下さい！
+
+#0017  --- [cmd 126]
+
+#0018  --- IF [cmd 24: Unit-03] go to #0019, else go to #0024
+
+#0019  --- one of the next 3 lines plays  [cmd 5]
+
+#0020  Misato ミサト  [voice 29175]
+        トウジ君は退避して！
+
+#0021  Fuyutsuki 冬月  [voice 29181]
+        参号機パイロットは退避だ！
+
+#0022  Staff (female) ダミーさん  [voice 29187]
+        参号機パイロットは
+        退避して下さい！
+
+#0023  --- [cmd 126]
+
+#0024  --- IF [cmd 24: Unit-04] go to #0025, else go to #0030
+
+#0025  --- one of the next 3 lines plays  [cmd 5]
+
+#0026  Misato ミサト  [voice 29176]
+        カヲル君は退避して！
+
+#0027  Fuyutsuki 冬月  [voice 29182]
+        四号機パイロットは退避しろ！
+
+#0028  Staff (female) ダミーさん  [voice 29188]
+        四号機パイロットは
+        退避して下さい！
+
+#0029  --- [cmd 126]
+
+#0030  --- IF [cmd 24: new Unit-01] go to #0031, else go to #0036
+
+#0031  --- one of the next 3 lines plays  [cmd 5]
+
+#0032  Misato ミサト  [voice 29177]
+        エヴァ両機は退避して！
+
+#0033  Fuyutsuki 冬月  [voice 29183]
+        エヴァ両機パイロットは
+        ただちに退避！
+
+#0034  Staff (female) ダミーさん  [voice 29189]
+        エヴァ両機パイロットは
+        退避して下さい！
+
+#0035  --- [cmd 126]
+
+======================================================================
+BA004  ○○は接近戦よ
+======================================================================
+
+#0000  --- IF [cmd 24: Unit-01] go to #0001, else go to #0006
+
+#0001  --- one of the next 3 lines plays  [cmd 5]
+
+#0002  Misato ミサト  [voice 29190]
+        シンジ君は接近戦に
+        移ってちょうだい！
+
+#0003  Fuyutsuki 冬月  [voice 29196]
+        初号機は接近戦に移行しろ！
+
+#0004  Staff (female) ダミーさん  [voice 29202]
+        初号機パイロットは
+        接近戦に移行して下さい！
+
+#0005  --- [cmd 126]
+
+#0006  --- IF [cmd 24: Unit-02] go to #0007, else go to #0012
+
+#0007  --- one of the next 3 lines plays  [cmd 5]
+
+#0008  Misato ミサト  [voice 29191]
+        アスカ、あなたは
+        接近戦に移ってちょうだい！！
+
+#0009  Fuyutsuki 冬月  [voice 29197]
+        弐号機は接近戦に移行しろ！
+
+#0010  Staff (female) ダミーさん  [voice 29203]
+        弐号機パイロットは
+        接近戦に移行して下さい！
+
+#0011  --- [cmd 126]
+
+#0012  --- IF [cmd 24: Unit-00] go to #0013, else go to #0018
+
+#0013  --- one of the next 3 lines plays  [cmd 5]
+
+#0014  Misato ミサト  [voice 29192]
+        レイ、接近戦に移ってちょうだい！
+
+#0015  Fuyutsuki 冬月  [voice 29198]
+        零号機はこれより接近戦に
+        移行しろ！
+
+#0016  Staff (female) ダミーさん  [voice 29204]
+        零号機パイロットは
+        接近戦に移行して下さい！
+
+#0017  --- [cmd 126]
+
+#0018  --- IF [cmd 24: Unit-03] go to #0019, else go to #0024
+
+#0019  --- one of the next 3 lines plays  [cmd 5]
+
+#0020  Misato ミサト  [voice 29193]
+        トウジ君には接近戦を頼むわ！
+
+#0021  Fuyutsuki 冬月  [voice 29199]
+        参号機、接近戦へ移行しろ！！
+
+#0022  Staff (female) ダミーさん  [voice 29205]
+        参号機パイロットは
+        接近戦に移行して下さい！
+
+#0023  --- [cmd 126]
+
+#0024  --- IF [cmd 24: Unit-04] go to #0025, else go to #0030
+
+#0025  --- one of the next 3 lines plays  [cmd 5]
+
+#0026  Misato ミサト  [voice 29194]
+        カヲル君、これから接近戦に
+        移ってちょうだい！
+
+#0027  Fuyutsuki 冬月  [voice 29200]
+        四号機は接近戦に移行しろ！
+
+#0028  Staff (female) ダミーさん  [voice 29206]
+        四号機パイロットは
+        接近戦に移行して下さい！
+
+#0029  --- [cmd 126]
+
+#0030  --- IF [cmd 24: new Unit-01] go to #0031, else go to #0036
+
+#0031  --- one of the next 3 lines plays  [cmd 5]
+
+#0032  Misato ミサト  [voice 29195]
+        エヴァ両機は接近戦に移って！
+
+#0033  Fuyutsuki 冬月  [voice 29201]
+        エヴァ両機、
+        接近戦に移行しろ！
+
+#0034  Staff (female) ダミーさん  [voice 29207]
+        エヴァ両機パイロットは
+        接近戦に移行して下さい！
+
+#0035  --- [cmd 126]
+
+======================================================================
+BA005  ○○は距離をとって射撃して
+======================================================================
+
+#0000  --- IF [cmd 24: Unit-01] go to #0001, else go to #0006
+
+#0001  --- one of the next 3 lines plays  [cmd 5]
+
+#0002  Misato ミサト  [voice 29208]
+        シンジ君は距離をとって射撃して！
+
+#0003  Fuyutsuki 冬月  [voice 29214]
+        初号機は距離をとって射撃！
+
+#0004  Staff (female) ダミーさん  [voice 29220]
+        初号機パイロットは
+        距離をとって射撃して下さい！
+
+#0005  --- [cmd 126]
+
+#0006  --- IF [cmd 24: Unit-02] go to #0007, else go to #0012
+
+#0007  --- one of the next 3 lines plays  [cmd 5]
+
+#0008  Misato ミサト  [voice 29209]
+        アスカは距離をとって射撃して！
+
+#0009  Fuyutsuki 冬月  [voice 29215]
+        弐号機は距離をとって射撃！
+
+#0010  Staff (female) ダミーさん  [voice 29221]
+        弐号機パイロットは
+        距離をとって射撃して下さい！
+
+#0011  --- [cmd 126]
+
+#0012  --- IF [cmd 24: Unit-00] go to #0013, else go to #0018
+
+#0013  --- one of the next 3 lines plays  [cmd 5]
+
+#0014  Misato ミサト  [voice 29210]
+        レイは距離をとって射撃して！
+
+#0015  Fuyutsuki 冬月  [voice 29216]
+        零号機は距離をとって射撃！
+
+#0016  Staff (female) ダミーさん  [voice 29222]
+        零号機パイロットは
+        距離をとって射撃して下さい！
+
+#0017  --- [cmd 126]
+
+#0018  --- IF [cmd 24: Unit-03] go to #0019, else go to #0024
+
+#0019  --- one of the next 3 lines plays  [cmd 5]
+
+#0020  Misato ミサト  [voice 29211]
+        トウジくんは
+        距離をとって射撃して！
+
+#0021  Fuyutsuki 冬月  [voice 29217]
+        参号機は距離をとって射撃！
+
+#0022  Staff (female) ダミーさん  [voice 29223]
+        参号機パイロットは
+        距離をとって射撃して下さい！
+
+#0023  --- [cmd 126]
+
+#0024  --- IF [cmd 24: Unit-04] go to #0025, else go to #0030
+
+#0025  --- one of the next 3 lines plays  [cmd 5]
+
+#0026  Misato ミサト  [voice 29212]
+        カヲルくんは
+        距離をとって射撃して！
+
+#0027  Fuyutsuki 冬月  [voice 29218]
+        四号機は距離をとって射撃！
+
+#0028  Staff (female) ダミーさん  [voice 29224]
+        四号機パイロットは
+        距離をとって射撃して下さい！
+
+#0029  --- [cmd 126]
+
+#0030  --- IF [cmd 24: new Unit-01] go to #0031, else go to #0036
+
+#0031  --- one of the next 3 lines plays  [cmd 5]
+
+#0032  Misato ミサト  [voice 29213]
+        エヴァ両機は
+        距離をとって射撃して！
+
+#0033  Fuyutsuki 冬月  [voice 29219]
+        エヴァ両機は距離をとって射撃！
+
+#0034  Staff (female) ダミーさん  [voice 29225]
+        エヴァ両機は、
+        距離をとって射撃して下さい！
+
+#0035  --- [cmd 126]
+
+======================================================================
+BA006  ○○は射撃開始
+======================================================================
+
+#0000  --- IF [cmd 24: Unit-01] go to #0001, else go to #0006
+
+#0001  --- one of the next 3 lines plays  [cmd 5]
+
+#0002  Misato ミサト  [voice 29226]
+        シンジ君、射撃開始！
+
+#0003  Fuyutsuki 冬月  [voice 29232]
+        初号機パイロット、
+        射撃開始！
+
+#0004  Staff (female) ダミーさん  [voice 29238]
+        初号機パイロットは、
+        射撃開始！
+
+#0005  --- [cmd 126]
+
+#0006  --- IF [cmd 24: Unit-02] go to #0007, else go to #0012
+
+#0007  --- one of the next 3 lines plays  [cmd 5]
+
+#0008  Misato ミサト  [voice 29227]
+        アスカ、射撃開始！
+
+#0009  Fuyutsuki 冬月  [voice 29233]
+        弐号機パイロット、
+        射撃開始！
+
+#0010  Staff (female) ダミーさん  [voice 29239]
+        弐号機パイロットは、
+        射撃開始！
+
+#0011  --- [cmd 126]
+
+#0012  --- IF [cmd 24: Unit-00] go to #0013, else go to #0018
+
+#0013  --- one of the next 3 lines plays  [cmd 5]
+
+#0014  Misato ミサト  [voice 29228]
+        レイ、射撃開始！
+
+#0015  Fuyutsuki 冬月  [voice 29234]
+        零号機パイロット、
+        射撃開始！
+
+#0016  Staff (female) ダミーさん  [voice 29240]
+        零号機パイロットは、
+        射撃開始！
+
+#0017  --- [cmd 126]
+
+#0018  --- IF [cmd 24: Unit-03] go to #0019, else go to #0024
+
+#0019  --- one of the next 3 lines plays  [cmd 5]
+
+#0020  Misato ミサト  [voice 29229]
+        トウジ君、射撃開始！
+
+#0021  Fuyutsuki 冬月  [voice 29235]
+        参号機パイロット、
+        射撃開始！
+
+#0022  Staff (female) ダミーさん  [voice 29241]
+        参号機パイロットは、
+        射撃開始！
+
+#0023  --- [cmd 126]
+
+#0024  --- IF [cmd 24: Unit-04] go to #0025, else go to #0030
+
+#0025  --- one of the next 3 lines plays  [cmd 5]
+
+#0026  Misato ミサト  [voice 29230]
+        カヲル君、射撃開始！
+
+#0027  Fuyutsuki 冬月  [voice 29236]
+        四号機パイロット、
+        射撃開始！
+
+#0028  Staff (female) ダミーさん  [voice 29242]
+        四号機パイロットは、
+        射撃開始！
+
+#0029  --- [cmd 126]
+
+#0030  --- IF [cmd 24: new Unit-01] go to #0031, else go to #0036
+
+#0031  --- one of the next 3 lines plays  [cmd 5]
+
+#0032  Misato ミサト  [voice 29231]
+        エヴァ両機、射撃開始！
+
+#0033  Fuyutsuki 冬月  [voice 29237]
+        エヴァ両機パイロット、
+        射撃開始！
+
+#0034  Staff (female) ダミーさん  [voice 29243]
+        エヴァ両機パイロットは
+        射撃開始！
+
+#0035  --- [cmd 126]
+
+======================================================================
+BA007  ○○はその場で待機
+======================================================================
+
+#0000  --- IF [cmd 24: Unit-01] go to #0001, else go to #0006
+
+#0001  --- one of the next 3 lines plays  [cmd 5]
+
+#0002  Misato ミサト  [voice 29244]
+        シンジ君はその場で待機！
+
+#0003  Fuyutsuki 冬月  [voice 29250]
+        初号機パイロットは
+        その場で待機だ！
+
+#0004  Staff (female) ダミーさん  [voice 29256]
+        初号機パイロットは
+        その場で待機して下さい！
+
+#0005  --- [cmd 126]
+
+#0006  --- IF [cmd 24: Unit-02] go to #0007, else go to #0012
+
+#0007  --- one of the next 3 lines plays  [cmd 5]
+
+#0008  Misato ミサト  [voice 29245]
+        アスカはその場で待機！
+
+#0009  Fuyutsuki 冬月  [voice 29251]
+        弐号機パイロットは
+        その場で待機だ！
+
+#0010  Staff (female) ダミーさん  [voice 29257]
+        弐号機パイロットは
+        その場で待機して下さい！
+
+#0011  --- [cmd 126]
+
+#0012  --- IF [cmd 24: Unit-00] go to #0013, else go to #0018
+
+#0013  --- one of the next 3 lines plays  [cmd 5]
+
+#0014  Misato ミサト  [voice 29246]
+        レイはその場で待機！
+
+#0015  Fuyutsuki 冬月  [voice 29252]
+        零号機パイロットは
+        その場で待機だ！
+
+#0016  Staff (female) ダミーさん  [voice 29258]
+        零号機パイロットは
+        その場で待機して下さい！
+
+#0017  --- [cmd 126]
+
+#0018  --- IF [cmd 24: Unit-03] go to #0019, else go to #0024
+
+#0019  --- one of the next 3 lines plays  [cmd 5]
+
+#0020  Misato ミサト  [voice 29247]
+        トウジ君はその場で待機！
+
+#0021  Fuyutsuki 冬月  [voice 29253]
+        参号機パイロットは
+        その場で待機だ！
+
+#0022  Staff (female) ダミーさん  [voice 29259]
+        参号機パイロットは
+        その場で待機して下さい！
+
+#0023  --- [cmd 126]
+
+#0024  --- IF [cmd 24: Unit-04] go to #0025, else go to #0030
+
+#0025  --- one of the next 3 lines plays  [cmd 5]
+
+#0026  Misato ミサト  [voice 29248]
+        カヲル君はその場で待機！
+
+#0027  Fuyutsuki 冬月  [voice 29254]
+        四号機パイロットは
+        その場で待機だ！
+
+#0028  Staff (female) ダミーさん  [voice 29260]
+        四号機パイロットは
+        その場で待機して下さい！
+
+#0029  --- [cmd 126]
+
+#0030  --- IF [cmd 24: new Unit-01] go to #0031, else go to #0036
+
+#0031  --- one of the next 3 lines plays  [cmd 5]
+
+#0032  Misato ミサト  [voice 29249]
+        エヴァ両機はその場で待機！
+
+#0033  Fuyutsuki 冬月  [voice 29255]
+        エヴァ両機パイロットは
+        その場で待機だ！
+
+#0034  Staff (female) ダミーさん  [voice 29261]
+        エヴァ両機パイロットは
+        その場で待機して下さい！
+
+#0035  --- [cmd 126]
+
+======================================================================
+BA008  ○○は移動して
+======================================================================
+
+#0000  --- IF [cmd 24: Unit-01] go to #0001, else go to #0005
+
+#0001  --- one of the next 3 lines plays  [cmd 5]
+
+#0002  Misato ミサト  [voice 29262]
+        初号機、
+        $fエリアに移動して！
+
+#0003  Fuyutsuki 冬月  [voice 29268]
+        初号機、
+        $fエリアに移動！
+
+#0004  Staff (female) ダミーさん  [voice 29274]
+        初号機、$fエリアに
+        移動して下さい！
+
+#0005  --- IF [cmd 24: Unit-02] go to #0006, else go to #0010
+
+#0006  --- one of the next 3 lines plays  [cmd 5]
+
+#0007  Misato ミサト  [voice 29263]
+        弐号機、
+        $fエリアに移動して！
+
+#0008  Fuyutsuki 冬月  [voice 29269]
+        弐号機、
+        $fエリアに移動！
+
+#0009  Staff (female) ダミーさん  [voice 29275]
+        弐号機、$fエリアに
+        移動して下さい！
+
+#0010  --- IF [cmd 24: Unit-00] go to #0011, else go to #0015
+
+#0011  --- one of the next 3 lines plays  [cmd 5]
+
+#0012  Misato ミサト  [voice 29264]
+        零号機、
+        $fエリアに移動して！
+
+#0013  Fuyutsuki 冬月  [voice 29270]
+        零号機、
+        $fエリアに移動！
+
+#0014  Staff (female) ダミーさん  [voice 29276]
+        零号機、$fエリアに
+        移動して下さい！
+
+#0015  --- IF [cmd 24: Unit-03] go to #0016, else go to #0020
+
+#0016  --- one of the next 3 lines plays  [cmd 5]
+
+#0017  Misato ミサト  [voice 29265]
+        参号機、
+        $fエリアに移動して！
+
+#0018  Fuyutsuki 冬月  [voice 29271]
+        参号機、
+        $fエリアに移動！
+
+#0019  Staff (female) ダミーさん  [voice 29277]
+        参号機、$fエリアに
+        移動して下さい！
+
+#0020  --- IF [cmd 24: Unit-04] go to #0021, else go to #0025
+
+#0021  --- one of the next 3 lines plays  [cmd 5]
+
+#0022  Misato ミサト  [voice 29266]
+        四号機、
+        $fエリアに移動して！
+
+#0023  Fuyutsuki 冬月  [voice 29272]
+        四号機、
+        $fエリアに移動！
+
+#0024  Staff (female) ダミーさん  [voice 29278]
+        四号機、$fエリアに
+        移動して下さい！
+
+#0025  --- IF [cmd 24: new Unit-01] go to #0026, else go to #0030
+
+#0026  --- one of the next 3 lines plays  [cmd 5]
+
+#0027  Misato ミサト  [voice 29267]
+        エヴァ両機、
+        $fエリアに移動して！
+
+#0028  Fuyutsuki 冬月  [voice 29273]
+        エヴァ両機、
+        $fエリアに移動！
+
+#0029  Staff (female) ダミーさん  [voice 29279]
+        エヴァ両機、$fエリアに
+        移動して下さい！
+
+======================================================================
+BA009  ＥＶＡが使徒にダメージを与えた場合
+======================================================================
+
+#0000  --- IF [cmd 24: Unit-01] go to #0001, else go to #0004
+
+#0001  --- one of the next 2 lines plays  [cmd 5]
+
+#0002  Hyuga 日向  [voice 29280]
+        エヴァ初号機の攻撃、
+        使徒に$jのダメージ！
+
+#0003  Staff (male) ダミーくん  [voice 29287]
+        エヴァ初号機の攻撃、
+        使徒に$jのダメージ！
+
+#0004  --- IF [cmd 24: Unit-02] go to #0005, else go to #0008
+
+#0005  --- one of the next 2 lines plays  [cmd 5]
+
+#0006  Hyuga 日向  [voice 29281]
+        エヴァ弐号機の攻撃、
+        使徒に$jのダメージ！
+
+#0007  Staff (male) ダミーくん  [voice 29288]
+        エヴァ弐号機の攻撃、
+        使徒に$jのダメージ！
+
+#0008  --- IF [cmd 24: Unit-00] go to #0009, else go to #0012
+
+#0009  --- one of the next 2 lines plays  [cmd 5]
+
+#0010  Hyuga 日向  [voice 29282]
+        エヴァ零号機の攻撃、
+        使徒に$jのダメージ！
+
+#0011  Staff (male) ダミーくん  [voice 29289]
+        エヴァ零号機の攻撃、
+        使徒に$jのダメージ！
+
+#0012  --- IF [cmd 24: Unit-03] go to #0013, else go to #0016
+
+#0013  --- one of the next 2 lines plays  [cmd 5]
+
+#0014  Hyuga 日向  [voice 29283]
+        エヴァ参号機の攻撃、
+        使徒に$jのダメージ！
+
+#0015  Staff (male) ダミーくん  [voice 29290]
+        エヴァ参号機の攻撃、
+        使徒に$jのダメージ！
+
+#0016  --- IF [cmd 24: Unit-04] go to #0017, else go to #0020
+
+#0017  --- one of the next 2 lines plays  [cmd 5]
+
+#0018  Hyuga 日向  [voice 29284]
+        エヴァ四号機の攻撃、
+        使徒に$jのダメージ！
+
+#0019  Staff (male) ダミーくん  [voice 29291]
+        エヴァ四号機の攻撃、
+        使徒に$jのダメージ！
+
+#0020  --- IF [cmd 24: new Unit-01] go to #0021, else go to #0024
+
+#0021  --- one of the next 2 lines plays  [cmd 5]
+
+#0022  Hyuga 日向  [voice 29285]
+        エヴァ両機の攻撃、
+        使徒に$jのダメージ！
+
+#0023  Staff (male) ダミーくん  [voice 29292]
+        エヴァ両機の攻撃、
+        使徒に$jのダメージ！
+
+#0024  --- IF [cmd 79] go to #0025, else go to #0028
+
+#0025  --- one of the next 2 lines plays  [cmd 5]
+
+#0026  Hyuga 日向  [voice 29286]
+        ＡＴフィールドとシンクロ率、
+        共に上昇！
+
+#0027  Staff (male) ダミーくん  [voice 29293]
+        ＡＴフィールドとシンクロ率、
+        共に上昇！
+
+#0028  --- [cmd 126]
+
+======================================================================
+BA010  ＥＶＡが使徒からダメージを受けた場合
+======================================================================
+
+#0000  --- IF [cmd 24: Unit-01] go to #0001, else go to #0004
+
+#0001  --- one of the next 2 lines plays  [cmd 5]
+
+#0002  Hyuga 日向  [voice 29294]
+        使徒の攻撃、初号機に
+        $jのダメージ！
+
+#0003  Staff (male) ダミーくん  [voice 29301]
+        使徒の攻撃、初号機に
+        $jのダメージ！
+
+#0004  --- IF [cmd 24: Unit-02] go to #0005, else go to #0008
+
+#0005  --- one of the next 2 lines plays  [cmd 5]
+
+#0006  Hyuga 日向  [voice 29295]
+        使徒の攻撃、弐号機に
+        $jのダメージ！
+
+#0007  Staff (male) ダミーくん  [voice 29302]
+        使徒の攻撃、弐号機に
+        $jのダメージ！
+
+#0008  --- IF [cmd 24: Unit-00] go to #0009, else go to #0012
+
+#0009  --- one of the next 2 lines plays  [cmd 5]
+
+#0010  Hyuga 日向  [voice 29296]
+        使徒の攻撃、零号機に
+        $jのダメージ！
+
+#0011  Staff (male) ダミーくん  [voice 29303]
+        使徒の攻撃、零号機に
+        $jのダメージ！
+
+#0012  --- IF [cmd 24: Unit-03] go to #0013, else go to #0016
+
+#0013  --- one of the next 2 lines plays  [cmd 5]
+
+#0014  Hyuga 日向  [voice 29297]
+        使徒の攻撃、参号機に
+        $jのダメージ！
+
+#0015  Staff (male) ダミーくん  [voice 29304]
+        使徒の攻撃、参号機に
+        $jのダメージ！
+
+#0016  --- IF [cmd 24: Unit-04] go to #0017, else go to #0020
+
+#0017  --- one of the next 2 lines plays  [cmd 5]
+
+#0018  Hyuga 日向  [voice 29298]
+        使徒の攻撃、四号機に
+        $jのダメージ！
+
+#0019  Staff (male) ダミーくん  [voice 29305]
+        使徒の攻撃、四号機に
+        $jのダメージ！
+
+#0020  --- IF [cmd 24: new Unit-01] go to #0021, else go to #0024
+
+#0021  --- one of the next 2 lines plays  [cmd 5]
+
+#0022  Hyuga 日向  [voice 29299]
+        使徒の攻撃、エヴァ両機に
+        $jのダメージ！
+
+#0023  Staff (male) ダミーくん  [voice 29306]
+        使徒の攻撃、エヴァ両機に
+        $jのダメージ！
+
+#0024  --- IF [cmd 79] go to #0025, else go to #0028
+
+#0025  --- one of the next 2 lines plays  [cmd 5]
+
+#0026  Hyuga 日向  [voice 29300]
+        ＡＴフィールドとシンクロ率、
+        共に低下！
+
+#0027  Staff (male) ダミーくん  [voice 29307]
+        ＡＴフィールドとシンクロ率、
+        共に低下！
+
+#0028  --- [cmd 126]
+
+======================================================================
+BA011  兵装ビルが使徒にダメージを与えた場合
+======================================================================
+
+#0000  --- one of the next 2 lines plays  [cmd 5]
+
+#0001  Aoba 青葉  [voice 29308]
+        $fエリア、兵装ビル、攻撃！
+        使徒に$jのダメージ！
+
+#0002  Staff (male) ダミーくん  [voice 29309]
+        $fエリア、兵装ビル、攻撃！
+        使徒に$jのダメージ！
+
+#0003  --- [cmd 126]
+
+======================================================================
+BA012  使徒が支援ビルにダメージを与えた場合
+======================================================================
+
+#0000  --- IF [cmd 24: 21] go to #0001, else go to #0005
+
+#0001  --- one of the next 2 lines plays  [cmd 5]
+
+#0002  Aoba 青葉  [voice 29310]
+        $fエリア電源ビル、
+        使徒の攻撃により、
+        $jのダメージ！
+
+#0003  Staff (male) ダミーくん  [voice 29315]
+        $fエリア電源ビル、
+        使徒の攻撃により、
+        $jのダメージ！
+
+#0004  --- [cmd 126]
+
+#0005  --- IF [cmd 24: 22] go to #0006, else go to #0010
+
+#0006  --- one of the next 2 lines plays  [cmd 5]
+
+#0007  Aoba 青葉  [voice 29311]
+        $fエリア武器庫ビル、
+        使徒の攻撃により、
+        $jのダメージ！
+
+#0008  Staff (male) ダミーくん  [voice 29316]
+        $fエリア武器庫ビル、
+        使徒の攻撃により、
+        $jのダメージ！
+
+#0009  --- [cmd 126]
+
+#0010  --- IF [cmd 24: 19] go to #0011, else go to #0015
+
+#0011  --- one of the next 2 lines plays  [cmd 5]
+
+#0012  Aoba 青葉  [voice 29312]
+        $fエリア兵装ビル、
+        使徒の攻撃により、
+        $jのダメージ！
+
+#0013  Staff (male) ダミーくん  [voice 29317]
+        $fエリア兵装ビル、
+        使徒の攻撃により、
+        $jのダメージ！
+
+#0014  --- [cmd 126]
+
+#0015  --- IF [cmd 24: 20] go to #0016, else go to #0020
+
+#0016  --- one of the next 2 lines plays  [cmd 5]
+
+#0017  Aoba 青葉  [voice 29313]
+        $fエリア防御施設、
+        使徒の攻撃により、
+        $jのダメージ！
+
+#0018  Staff (male) ダミーくん  [voice 29318]
+        $fエリア防御施設、
+        使徒の攻撃により、
+        $jのダメージ！
+
+#0019  --- [cmd 126]
+
+======================================================================
+BA013  国連軍が使徒にダメージを与えた場合
+======================================================================
+
+#0000  --- one of the next 2 lines plays  [cmd 5]
+
+#0001  Aoba 青葉  [voice 29319]
+        $fエリア、国連軍、攻撃！
+        使徒、$jのダメージ！
+
+#0002  Staff (male) ダミーくん  [voice 29320]
+        $fエリア、国連軍、攻撃！
+        使徒、$jのダメージ！
+
+#0003  --- [cmd 126]
+
+======================================================================
+BA014  使徒が国連軍にダメージを与えた場合
+======================================================================
+
+#0000  --- one of the next 2 lines plays  [cmd 5]
+
+#0001  Aoba 青葉  [voice 29321]
+        $fエリア、国連軍、
+        使徒の攻撃により、
+        $jのダメージ！
+
+#0002  Staff (male) ダミーくん  [voice 29322]
+        $fエリア、国連軍、
+        使徒の攻撃により、
+        $jのダメージ！
+
+#0003  --- [cmd 126]
+
+======================================================================
+BA015  使徒が支援ビルを破壊した場合
+======================================================================
+
+#0000  --- IF [cmd 24: 21] go to #0001, else go to #0005
+
+#0001  --- one of the next 2 lines plays  [cmd 5]
+
+#0002  Aoba 青葉  [voice 29323]
+        $fエリア電源ビル、
+        破壊されました！
+
+#0003  Staff (male) ダミーくん  [voice 29327]
+        $fエリア電源ビル、
+        破壊されました！
+
+#0004  --- [cmd 126]
+
+#0005  --- IF [cmd 24: 22] go to #0006, else go to #0010
+
+#0006  --- one of the next 2 lines plays  [cmd 5]
+
+#0007  Aoba 青葉  [voice 29324]
+        $fエリア武器庫ビル、
+        破壊されました！
+
+#0008  Staff (male) ダミーくん  [voice 29328]
+        $fエリア武器庫ビル、
+        破壊されました！
+
+#0009  --- [cmd 126]
+
+#0010  --- IF [cmd 24: 19] go to #0011, else go to #0015
+
+#0011  --- one of the next 2 lines plays  [cmd 5]
+
+#0012  Aoba 青葉  [voice 29325]
+        $fエリア兵装ビル、
+        破壊されました！
+
+#0013  Staff (male) ダミーくん  [voice 29329]
+        $fエリア兵装ビル、
+        破壊されました！
+
+#0014  --- [cmd 126]
+
+#0015  --- IF [cmd 24: 20] go to #0016, else go to #0020
+
+#0016  --- one of the next 2 lines plays  [cmd 5]
+
+#0017  Aoba 青葉  [voice 29326]
+        $fエリア防御施設、
+        破壊されました！
+
+#0018  Staff (male) ダミーくん  [voice 29330]
+        $fエリア防御施設、
+        破壊されました！
+
+#0019  --- [cmd 126]
+
+======================================================================
+BA016  使徒が国連軍を破壊した場合
+======================================================================
+
+#0000  --- one of the next 2 lines plays  [cmd 5]
+
+#0001  Aoba 青葉  [voice 29331]
+        $fエリア、国連軍、
+        掃滅しました！
+
+#0002  Staff (male) ダミーくん  [voice 29332]
+        $fエリア、国連軍、
+        掃滅しました！
+
+#0003  --- [cmd 126]
+
+======================================================================
+BA017  アンビリカルケーブルを切断した時（ＮＰＣ時）
+======================================================================
+
+#0000  --- IF [cmd 24: Unit-01] go to #0001, else go to #0005
+
+#0001  --- one of the next 2 lines plays  [cmd 5]
+
+#0002  Maya マヤ  [voice 29333]
+        エヴァ初号機の
+        アンビリカルケーブル、
+        切断しました！
+
+#0003  Staff (female) ダミーさん  [voice 29339]
+        エヴァ初号機の
+        アンビリカルケーブル、
+        切断しました！
+
+#0004  --- [cmd 126]
+
+#0005  --- IF [cmd 24: Unit-02] go to #0006, else go to #0010
+
+#0006  --- one of the next 2 lines plays  [cmd 5]
+
+#0007  Maya マヤ  [voice 29334]
+        エヴァ弐号機の
+        アンビリカルケーブル、
+        切断しました！
+
+#0008  Staff (female) ダミーさん  [voice 29340]
+        エヴァ弐号機の
+        アンビリカルケーブル、
+        切断しました！
+
+#0009  --- [cmd 126]
+
+#0010  --- IF [cmd 24: Unit-00] go to #0011, else go to #0015
+
+#0011  --- one of the next 2 lines plays  [cmd 5]
+
+#0012  Maya マヤ  [voice 29335]
+        エヴァ零号機の
+        アンビリカルケーブル、
+        切断しました！
+
+#0013  Staff (female) ダミーさん  [voice 29341]
+        エヴァ零号機の
+        アンビリカルケーブル、
+        切断しました！
+
+#0014  --- [cmd 126]
+
+#0015  --- IF [cmd 24: Unit-03] go to #0016, else go to #0020
+
+#0016  --- one of the next 2 lines plays  [cmd 5]
+
+#0017  Maya マヤ  [voice 29336]
+        エヴァ参号機の
+        アンビリカルケーブル、
+        切断しました！
+
+#0018  Staff (female) ダミーさん  [voice 29342]
+        エヴァ参号機の
+        アンビリカルケーブル、
+        切断しました！
+
+#0019  --- [cmd 126]
+
+#0020  --- IF [cmd 24: Unit-04] go to #0021, else go to #0025
+
+#0021  --- one of the next 2 lines plays  [cmd 5]
+
+#0022  Maya マヤ  [voice 29337]
+        エヴァ四号機の
+        アンビリカルケーブル、
+        切断しました！
+
+#0023  Staff (female) ダミーさん  [voice 29343]
+        エヴァ四号機の
+        アンビリカルケーブル、
+        切断しました！
+
+#0024  --- [cmd 126]
+
+#0025  --- IF [cmd 24: new Unit-01] go to #0026, else go to #0030
+
+#0026  --- one of the next 2 lines plays  [cmd 5]
+
+#0027  Maya マヤ  [voice 29338]
+        エヴァ両機の
+        アンビリカルケーブル、
+        切断しました！
+
+#0028  Staff (female) ダミーさん  [voice 29344]
+        エヴァ両機の
+        アンビリカルケーブル、
+        切断しました！
+
+#0029  --- [cmd 126]
+
+======================================================================
+BA018  アンビリカルケーブルを接続した時（ＮＰＣ時）
+======================================================================
+
+#0000  --- IF [cmd 24: Unit-01] go to #0001, else go to #0005
+
+#0001  --- one of the next 2 lines plays  [cmd 5]
+
+#0002  Maya マヤ  [voice 29345]
+        エヴァ初号機、
+        アンビリカルケーブル接続。
+
+#0003  Staff (female) ダミーさん  [voice 29351]
+        エヴァ初号機、
+        アンビリカルケーブル接続。
+
+#0004  --- [cmd 126]
+
+#0005  --- IF [cmd 24: Unit-02] go to #0006, else go to #0010
+
+#0006  --- one of the next 2 lines plays  [cmd 5]
+
+#0007  Maya マヤ  [voice 29346]
+        エヴァ弐号機、
+        アンビリカルケーブル接続。
+
+#0008  Staff (female) ダミーさん  [voice 29352]
+        エヴァ弐号機、
+        アンビリカルケーブル接続。
+
+#0009  --- [cmd 126]
+
+#0010  --- IF [cmd 24: Unit-00] go to #0011, else go to #0015
+
+#0011  --- one of the next 2 lines plays  [cmd 5]
+
+#0012  Maya マヤ  [voice 29347]
+        エヴァ零号機、
+        アンビリカルケーブル接続。
+
+#0013  Staff (female) ダミーさん  [voice 29353]
+        エヴァ零号機、
+        アンビリカルケーブル接続。
+
+#0014  --- [cmd 126]
+
+#0015  --- IF [cmd 24: Unit-03] go to #0016, else go to #0020
+
+#0016  --- one of the next 2 lines plays  [cmd 5]
+
+#0017  Maya マヤ  [voice 29348]
+        エヴァ参号機、
+        アンビリカルケーブル接続。
+
+#0018  Staff (female) ダミーさん  [voice 29354]
+        エヴァ参号機、
+        アンビリカルケーブル接続。
+
+#0019  --- [cmd 126]
+
+#0020  --- IF [cmd 24: Unit-04] go to #0021, else go to #0025
+
+#0021  --- one of the next 2 lines plays  [cmd 5]
+
+#0022  Maya マヤ  [voice 29349]
+        エヴァ四号機、
+        アンビリカルケーブル接続。
+
+#0023  Staff (female) ダミーさん  [voice 29355]
+        エヴァ四号機、
+        アンビリカルケーブル接続。
+
+#0024  --- [cmd 126]
+
+#0025  --- IF [cmd 24: new Unit-01] go to #0026, else go to #0030
+
+#0026  --- one of the next 2 lines plays  [cmd 5]
+
+#0027  Maya マヤ  [voice 29350]
+        エヴァ両機、
+        アンビリカルケーブル接続。
+
+#0028  Staff (female) ダミーさん  [voice 29356]
+        エヴァ両機、
+        アンビリカルケーブル接続。
+
+#0029  --- [cmd 126]
+
+======================================================================
+BA019  動かない…（ＮＰＣ時）
+======================================================================
+
+#0000  --- IF [cmd 24: Unit-01] go to #0001, else go to #0002
+
+#0001  Shinji シンジ  [voice 29357]
+        どうしたんだ、
+        動かない、動かないよ…。
+
+#0002  --- IF [cmd 24: Unit-02] go to #0003, else go to #0004
+
+#0003  Asuka アスカ  [voice 29358]
+        動かない…。
+        動かないの、動いてくれないの！
+
+#0004  --- IF [cmd 24: Unit-00] go to #0005, else go to #0006
+
+#0005  Rei レイ  [voice 29359]
+        駄目…、動かない…。
+        私には…、動かせない。
+
+#0006  --- IF [cmd 24: Unit-03] go to #0007, else go to #0008
+
+#0007  Toji トウジ  [voice 29366]
+        動かへん…。
+        ああ、何でや…。
+        何で動かへんのや…。
+
+#0008  --- IF [cmd 24: Unit-04] go to #0009, else go to #0010
+
+#0009  Kaworu カヲル  [voice 29367]
+        そんな、動かない…。
+        僕に動かせないなんて…。
+        なぜだ…！！
+
+#0010  --- one of the next 2 lines plays  [cmd 5]
+
+#0011  Maya マヤ  [voice 29362]
+        パイロットのシンクロ率が
+        低すぎます！
+        …これではエヴァは稼動しません！
+
+#0012  Staff (female) ダミーさん  [voice 29369]
+        パイロットのシンクロ率が
+        低すぎます！
+        …これではエヴァは稼動しません！
+
+#0013  --- [cmd 126]
+
+#0014  --- IF [cmd 24: new Unit-01] go to #0015, else go to #0025
+
+#0015  --- one of the next 2 lines plays  [cmd 5]
+
+#0016  Maya マヤ  [voice 29363]
+        パイロットのシンクロ率が
+        低すぎます！
+        ▽
+        …これでは、同時荷重攻撃は
+        不可能です！
+
+#0017  Staff (female) ダミーさん  [voice 29370]
+        パイロットのシンクロ率が
+        低すぎます！
+        ▽
+        …これでは、同時荷重攻撃は
+        不可能です！
+
+#0018  --- one of the next 3 lines plays  [cmd 5]
+
+#0019  Misato ミサト  [voice 29360]
+        ここまで来て…、何てことなの！？
+
+#0020  Fuyutsuki 冬月  [voice 29361]
+        万事休すか…。
+
+#0021  Staff (female) ダミーさん  [voice 29372]
+        そんな、作戦は失敗なの…。
+
+#0022  --- one of the next 2 lines plays  [cmd 5]
+
+#0023  Hyuga 日向  [voice 29365]
+        目標、移動を開始しました！
+
+#0024  Staff (male) ダミーくん  [voice 29368]
+        目標、移動を開始しました！
+
+======================================================================
+BA020  体内電源０です（ＮＰＣ時）
+======================================================================
+
+#0000  --- IF [cmd 24: Unit-01] go to #0001, else go to #0006
+
+#0001  --- one of the next 2 lines plays  [cmd 5]
+
+#0002  Maya マヤ  [voice 29378]
+        エヴァ初号機の予備電源終了。
+
+#0003  Staff (female) ダミーさん  [voice 29388]
+        エヴァ初号機の予備電源終了。
+
+#0004  Shinji シンジ  [voice 29373]
+        そんな…、もう…？
+
+#0005  --- [cmd 126]
+
+#0006  --- IF [cmd 24: Unit-02] go to #0007, else go to #0012
+
+#0007  --- one of the next 2 lines plays  [cmd 5]
+
+#0008  Maya マヤ  [voice 29379]
+        エヴァ弐号機の予備電源終了。
+
+#0009  Staff (female) ダミーさん  [voice 29389]
+        エヴァ弐号機の予備電源終了。
+
+#0010  Asuka アスカ  [voice 29374]
+        チッ、あと少しあれば…。
+
+#0011  --- [cmd 126]
+
+#0012  --- IF [cmd 24: Unit-00] go to #0013, else go to #0018
+
+#0013  --- one of the next 2 lines plays  [cmd 5]
+
+#0014  Maya マヤ  [voice 29380]
+        エヴァ零号機の予備電源終了。
+
+#0015  Staff (female) ダミーさん  [voice 29390]
+        エヴァ零号機の予備電源終了。
+
+#0016  Rei レイ  [voice 29375]
+        ここまでなの…。
+
+#0017  --- [cmd 126]
+
+#0018  --- IF [cmd 24: Unit-03] go to #0019, else go to #0024
+
+#0019  --- one of the next 2 lines plays  [cmd 5]
+
+#0020  Maya マヤ  [voice 29381]
+        エヴァ参号機の予備電源終了。
+
+#0021  Staff (female) ダミーさん  [voice 29391]
+        エヴァ参号機の予備電源終了。
+
+#0022  Toji トウジ  [voice 29385]
+        …んのォ、
+        ちっくしょおぉ！！
+
+#0023  --- [cmd 126]
+
+#0024  --- IF [cmd 24: Unit-04] go to #0025, else go to #0030
+
+#0025  --- one of the next 2 lines plays  [cmd 5]
+
+#0026  Maya マヤ  [voice 29382]
+        エヴァ四号機の予備電源終了。
+
+#0027  Staff (female) ダミーさん  [voice 29392]
+        エヴァ四号機の予備電源終了。
+
+#0028  Kaworu カヲル  [voice 29386]
+        しまった…！！
+
+#0029  --- [cmd 126]
+
+#0030  --- IF [cmd 24: new Unit-01] go to #0031, else go to #0041
+
+#0031  --- one of the next 2 lines plays  [cmd 5]
+
+#0032  Maya マヤ  [voice 29383]
+        エヴァ両機の予備電源終了。
+
+#0033  Staff (female) ダミーさん  [voice 29393]
+        エヴァ両機の予備電源終了。
+
+#0034  --- one of the next 3 lines plays  [cmd 5]
+
+#0035  Misato ミサト  [voice 29376]
+        ここまで来て…、何てことなの！？
+
+#0036  Fuyutsuki 冬月  [voice 29377]
+        万策尽きたか…。
+
+#0037  Staff (female) ダミーさん  [voice 29394]
+        そんな、作戦は失敗なの…。
+
+#0038  --- one of the next 2 lines plays  [cmd 5]
+
+#0039  Hyuga 日向  [voice 29384]
+        目標、移動を開始しました！
+
+#0040  Staff (male) ダミーくん  [voice 29387]
+        目標、移動を開始しました！
+
+======================================================================
+BA021  迎撃開始ライン侵入（ＮＰＣ時）
+======================================================================
+
+#0000  --- IF [cmd 24: Unit-01] go to #0001, else go to #0009
+
+#0001  --- one of the next 2 lines plays  [cmd 5]
+
+#0002  Aoba 青葉  [voice 29402]
+        目標はエヴァ初号機の
+        迎撃開始ラインを通過しました！
+
+#0003  Staff (male) ダミーくん  [voice 29414]
+        目標はエヴァ初号機の
+        迎撃開始ラインを通過しました！
+
+#0004  --- one of the next 3 lines plays  [cmd 9]
+
+#0005  Shinji シンジ  [voice 29395]
+        …来る。
+        落ち着け、落ち着いてやれば…。
+
+#0006  Shinji シンジ  [voice 29396]
+        よし、行こう！
+
+#0007  Shinji シンジ  [voice 29397]
+        大丈夫…、
+        やれる、うまくやれる…。
+
+#0008  --- [cmd 126]
+
+#0009  --- IF [cmd 24: Unit-02] go to #0010, else go to #0018
+
+#0010  --- one of the next 2 lines plays  [cmd 5]
+
+#0011  Aoba 青葉  [voice 29403]
+        目標はエヴァ弐号機の
+        迎撃開始ラインを通過しました！
+
+#0012  Staff (male) ダミーくん  [voice 29415]
+        目標はエヴァ弐号機の
+        迎撃開始ラインを通過しました！
+
+#0013  --- one of the next 3 lines plays  [cmd 9]
+
+#0014  Asuka アスカ  [voice 29398]
+        来たわね、私の出番よッ！！
+
+#0015  Asuka アスカ  [voice 29399]
+        来なさい、
+        私がキメてあげるから！！
+
+#0016  Asuka アスカ  [voice 29400]
+        おあいにくさま。
+        アンタは私に倒されるのよッ！
+
+#0017  --- [cmd 126]
+
+#0018  --- IF [cmd 24: Unit-00] go to #0019, else go to #0025
+
+#0019  --- one of the next 2 lines plays  [cmd 5]
+
+#0020  Aoba 青葉  [voice 29404]
+        目標はエヴァ零号機の
+        迎撃開始ラインを通過しました！
+
+#0021  Staff (male) ダミーくん  [voice 29416]
+        目標はエヴァ零号機の
+        迎撃開始ラインを通過しました！
+
+#0022  --- one of the next 1 lines plays  [cmd 9]
+
+#0023  Rei レイ  [voice 29401]
+        了解。
+        零号機、迎撃に向かいます。
+
+#0024  --- [cmd 126]
+
+#0025  --- IF [cmd 24: Unit-03] go to #0026, else go to #0034
+
+#0026  --- one of the next 2 lines plays  [cmd 5]
+
+#0027  Aoba 青葉  [voice 29405]
+        目標はエヴァ参号機の
+        迎撃開始ラインを通過しました！
+
+#0028  Staff (male) ダミーくん  [voice 29417]
+        目標はエヴァ参号機の
+        迎撃開始ラインを通過しました！
+
+#0029  --- one of the next 3 lines plays  [cmd 9]
+
+#0030  Toji トウジ  [voice 29408]
+        よっしゃぁ、ワシの出番やな！
+
+#0031  Toji トウジ  [voice 29409]
+        ほな、いっちょ
+        パチキかましたらぁ！！
+
+#0032  Toji トウジ  [voice 29410]
+        けっ、あんなやつ…。
+        ボコボコにしばいたんねん！！
+
+#0033  --- [cmd 126]
+
+#0034  --- IF [cmd 24: Unit-04] go to #0035, else go to #0043
+
+#0035  --- one of the next 2 lines plays  [cmd 5]
+
+#0036  Aoba 青葉  [voice 29406]
+        目標はエヴァ四号機の
+        迎撃開始ラインを通過しました！
+
+#0037  Staff (male) ダミーくん  [voice 29418]
+        目標はエヴァ四号機の
+        迎撃開始ラインを通過しました！
+
+#0038  --- one of the next 3 lines plays  [cmd 9]
+
+#0039  Kaworu カヲル  [voice 29411]
+        僕の出番だね。
+
+#0040  Kaworu カヲル  [voice 29412]
+        君にみんなの未来は渡さない…。
+
+#0041  Kaworu カヲル  [voice 29413]
+        僕はリリンの生き様を見続けたい。
+        だから倒す…、君を。
+
+#0042  --- [cmd 126]
+
+#0043  --- IF [cmd 24: new Unit-01] go to #0044, else go to #0048
+
+#0044  --- one of the next 2 lines plays  [cmd 5]
+
+#0045  Aoba 青葉  [voice 29407]
+        目標はエヴァ両機の
+        迎撃開始ラインを通過しました！
+
+#0046  Staff (male) ダミーくん  [voice 29419]
+        目標はエヴァ両機の
+        迎撃開始ラインを通過しました！
+
+#0047  --- [cmd 126]
+
+======================================================================
+BA022  再充填、急いで！（ＮＰＣ時）
+======================================================================
+
+#0000  --- IF [cmd 24: Unit-01] go to #0001, else go to #0004
+
+#0001  --- one of the next 2 lines plays  [cmd 5]
+
+#0002  Maya マヤ  [voice 29422]
+        エヴァ初号機、
+        ポジトロンスナイパーライフル
+        発射！
+
+#0003  Staff (male) ダミーくん  [voice 29427]
+        エヴァ初号機、
+        ポジトロンスナイパーライフルの
+        発射に成功しました！
+
+#0004  --- IF [cmd 24: Unit-02] go to #0005, else go to #0008
+
+#0005  --- one of the next 2 lines plays  [cmd 5]
+
+#0006  Maya マヤ  [voice 29423]
+        エヴァ弐号機、
+        ポジトロンスナイパーライフル
+        発射！
+
+#0007  Staff (male) ダミーくん  [voice 29428]
+        エヴァ弐号機、
+        ポジトロンスナイパーライフルの
+        発射に成功しました！
+
+#0008  --- IF [cmd 24: Unit-00] go to #0009, else go to #0012
+
+#0009  --- one of the next 2 lines plays  [cmd 5]
+
+#0010  Maya マヤ  [voice 29424]
+        エヴァ零号機、
+        ポジトロンスナイパーライフル
+        発射！
+
+#0011  Staff (male) ダミーくん  [voice 29429]
+        エヴァ零号機、
+        ポジトロンスナイパーライフルの
+        発射に成功しました！
+
+#0012  --- IF [cmd 24: Unit-03] go to #0013, else go to #0016
+
+#0013  --- one of the next 2 lines plays  [cmd 5]
+
+#0014  Maya マヤ  [voice 29425]
+        エヴァ参号機、
+        ポジトロンスナイパーライフル
+        発射！
+
+#0015  Staff (male) ダミーくん  [voice 29430]
+        エヴァ参号機、
+        ポジトロンスナイパーライフルの
+        発射に成功しました！
+
+#0016  --- IF [cmd 24: Unit-04] go to #0017, else go to #0020
+
+#0017  --- one of the next 2 lines plays  [cmd 5]
+
+#0018  Maya マヤ  [voice 29426]
+        エヴァ四号機、
+        ポジトロンスナイパーライフル
+        発射！
+
+#0019  Staff (male) ダミーくん  [voice 29431]
+        エヴァ四号機、
+        ポジトロンスナイパーライフルの
+        発射に成功しました！
+
+#0020  --- one of the next 3 lines plays  [cmd 5]
+
+#0021  Misato ミサト  [voice 29420]
+        次！！
+        再装填、急いで！
+
+#0022  Fuyutsuki 冬月  [voice 29421]
+        次だ！
+        再装填を急げ！
+
+#0023  Staff (female) ダミーさん  [voice 29432]
+        技術班、再装填急いで下さい！
+
+#0024  --- [cmd 126]
+
+======================================================================
+BA030  ＥＶＡがＥＶＡ量産機にダメージを与えた場合
+======================================================================
+
+#0000  --- IF [cmd 24: Unit-01] go to #0001, else go to #0005
+
+#0001  --- one of the next 2 lines plays  [cmd 5]
+
+#0002  Hyuga 日向  [voice 29433]
+        エヴァ初号機の攻撃、
+        エヴァシリーズに$jのダメージ！
+
+#0003  Staff (male) ダミーくん  [voice 29438]
+        エヴァ初号機の攻撃、
+        エヴァシリーズに$jのダメージ！
+
+#0004  --- [cmd 126]
+
+#0005  --- IF [cmd 24: Unit-02] go to #0006, else go to #0010
+
+#0006  --- one of the next 2 lines plays  [cmd 5]
+
+#0007  Hyuga 日向  [voice 29434]
+        エヴァ弐号機の攻撃、
+        エヴァシリーズに$jのダメージ！
+
+#0008  Staff (male) ダミーくん  [voice 29439]
+        エヴァ弐号機の攻撃、
+        エヴァシリーズに$jのダメージ！
+
+#0009  --- [cmd 126]
+
+#0010  --- IF [cmd 24: Unit-00] go to #0011, else go to #0015
+
+#0011  --- one of the next 2 lines plays  [cmd 5]
+
+#0012  Hyuga 日向  [voice 29435]
+        エヴァ零号機の攻撃、
+        エヴァシリーズに$jのダメージ！
+
+#0013  Staff (male) ダミーくん  [voice 29440]
+        エヴァ零号機の攻撃、
+        エヴァシリーズに$jのダメージ！
+
+#0014  --- [cmd 126]
+
+#0015  --- IF [cmd 24: Unit-03] go to #0016, else go to #0020
+
+#0016  --- one of the next 2 lines plays  [cmd 5]
+
+#0017  Hyuga 日向  [voice 29436]
+        エヴァ参号機の攻撃、
+        エヴァシリーズに$jのダメージ！
+
+#0018  Staff (male) ダミーくん  [voice 29441]
+        エヴァ参号機の攻撃、
+        エヴァシリーズに$jのダメージ！
+
+#0019  --- [cmd 126]
+
+#0020  --- IF [cmd 24: Unit-04] go to #0021, else go to #0025
+
+#0021  --- one of the next 2 lines plays  [cmd 5]
+
+#0022  Hyuga 日向  [voice 29437]
+        エヴァ四号機の攻撃、
+        エヴァシリーズに$jのダメージ！
+
+#0023  Staff (male) ダミーくん  [voice 29442]
+        エヴァ四号機の攻撃、
+        エヴァシリーズに$jのダメージ！
+
+#0024  --- [cmd 126]
+
+======================================================================
+BA031  ＥＶＡがＥＶＡ量産機からダメージを受けた場合
+======================================================================
+
+#0000  --- IF [cmd 24: Unit-01] go to #0001, else go to #0005
+
+#0001  --- one of the next 2 lines plays  [cmd 5]
+
+#0002  Hyuga 日向  [voice 29443]
+        エヴァシリーズの攻撃、
+        初号機に$jのダメージ！
+
+#0003  Staff (male) ダミーくん  [voice 29448]
+        エヴァシリーズの攻撃、
+        初号機に$jのダメージ！
+
+#0004  --- [cmd 126]
+
+#0005  --- IF [cmd 24: Unit-02] go to #0006, else go to #0010
+
+#0006  --- one of the next 2 lines plays  [cmd 5]
+
+#0007  Hyuga 日向  [voice 29444]
+        エヴァシリーズの攻撃、
+        弐号機に$jのダメージ！
+
+#0008  Staff (male) ダミーくん  [voice 29449]
+        エヴァシリーズの攻撃、
+        弐号機に$jのダメージ！
+
+#0009  --- [cmd 126]
+
+#0010  --- IF [cmd 24: Unit-00] go to #0011, else go to #0015
+
+#0011  --- one of the next 2 lines plays  [cmd 5]
+
+#0012  Hyuga 日向  [voice 29445]
+        エヴァシリーズの攻撃、
+        零号機に$jのダメージ！
+
+#0013  Staff (male) ダミーくん  [voice 29450]
+        エヴァシリーズの攻撃、
+        零号機に$jのダメージ！
+
+#0014  --- [cmd 126]
+
+#0015  --- IF [cmd 24: Unit-03] go to #0016, else go to #0020
+
+#0016  --- one of the next 2 lines plays  [cmd 5]
+
+#0017  Hyuga 日向  [voice 29446]
+        エヴァシリーズの攻撃、
+        参号機に$jのダメージ！
+
+#0018  Staff (male) ダミーくん  [voice 29451]
+        エヴァシリーズの攻撃、
+        参号機に$jのダメージ！
+
+#0019  --- [cmd 126]
+
+#0020  --- IF [cmd 24: Unit-04] go to #0021, else go to #0025
+
+#0021  --- one of the next 2 lines plays  [cmd 5]
+
+#0022  Hyuga 日向  [voice 29447]
+        エヴァシリーズの攻撃、
+        四号機に$jのダメージ！
+
+#0023  Staff (male) ダミーくん  [voice 29452]
+        エヴァシリーズの攻撃、
+        四号機に$jのダメージ！
+
+#0024  --- [cmd 126]
+
+======================================================================
+BA032  迎撃ビルがＥＶＡ量産機にダメージを与えた場合
+======================================================================
+
+#0000  --- one of the next 2 lines plays  [cmd 5]
+
+#0001  Aoba 青葉  [voice 29453]
+        兵装ビル、攻撃！
+        $jのダメージ！
+
+#0002  Staff (male) ダミーくん  [voice 29454]
+        兵装ビル、攻撃！
+        $jのダメージ！
+
+#0003  --- [cmd 126]
+
+======================================================================
+BA033  ＥＶＡ量産機が支援ビルにダメージを与えた場合
+======================================================================
+
+#0000  --- IF [cmd 24: 21] go to #0001, else go to #0005
+
+#0001  --- one of the next 2 lines plays  [cmd 5]
+
+#0002  Aoba 青葉  [voice 29455]
+        電源ビル、
+        $jのダメージ！
+
+#0003  Staff (male) ダミーくん  [voice 29460]
+        電源ビル、
+        $jのダメージ！
+
+#0004  --- [cmd 126]
+
+#0005  --- IF [cmd 24: 22] go to #0006, else go to #0010
+
+#0006  --- one of the next 2 lines plays  [cmd 5]
+
+#0007  Aoba 青葉  [voice 29456]
+        武器庫ビル、
+        $jのダメージ！
+
+#0008  Staff (male) ダミーくん  [voice 29461]
+        武器庫ビル、
+        $jのダメージ！
+
+#0009  --- [cmd 126]
+
+#0010  --- IF [cmd 24: 19] go to #0011, else go to #0015
+
+#0011  --- one of the next 2 lines plays  [cmd 5]
+
+#0012  Aoba 青葉  [voice 29457]
+        兵装ビル、
+        $jのダメージ！
+
+#0013  Staff (male) ダミーくん  [voice 29462]
+        兵装ビル、
+        $jのダメージ！
+
+#0014  --- [cmd 126]
+
+#0015  --- IF [cmd 24: 20] go to #0016, else go to #0020
+
+#0016  --- one of the next 2 lines plays  [cmd 5]
+
+#0017  Aoba 青葉  [voice 29458]
+        防御施設、
+        $jのダメージ！
+
+#0018  Staff (male) ダミーくん  [voice 29463]
+        防御施設、
+        $jのダメージ！
+
+#0019  --- [cmd 126]
+
+#0020  --- IF [cmd 24: 18] go to #0021, else go to #0025
+
+#0021  --- one of the next 2 lines plays  [cmd 5]
+
+#0022  Aoba 青葉  [voice 29459]
+        ネルフ本部、
+        $jのダメージ！
+
+#0023  Staff (male) ダミーくん  [voice 29464]
+        ネルフ本部、
+        $jのダメージ！
+
+#0024  --- [cmd 126]
+
+======================================================================
+BA034  ＥＶＡ量産機が支援ビルを破壊した場合
+======================================================================
+
+#0000  --- IF [cmd 24: 21] go to #0001, else go to #0005
+
+#0001  --- one of the next 2 lines plays  [cmd 5]
+
+#0002  Aoba 青葉  [voice 29465]
+        電源ビル、
+        エヴァシリーズの攻撃により、
+        破壊されました！
+
+#0003  Staff (male) ダミーくん  [voice 29469]
+        電源ビル、
+        エヴァシリーズの攻撃により、
+        破壊されました！
+
+#0004  --- [cmd 126]
+
+#0005  --- IF [cmd 24: 22] go to #0006, else go to #0010
+
+#0006  --- one of the next 2 lines plays  [cmd 5]
+
+#0007  Aoba 青葉  [voice 29466]
+        武器庫ビル、
+        エヴァシリーズの攻撃により、
+        破壊されました！
+
+#0008  Staff (male) ダミーくん  [voice 29470]
+        武器庫ビル、
+        エヴァシリーズの攻撃により、
+        破壊されました！
+
+#0009  --- [cmd 126]
+
+#0010  --- IF [cmd 24: 19] go to #0011, else go to #0015
+
+#0011  --- one of the next 2 lines plays  [cmd 5]
+
+#0012  Aoba 青葉  [voice 29467]
+        兵装ビル、
+        エヴァシリーズの攻撃により、
+        破壊されました！
+
+#0013  Staff (male) ダミーくん  [voice 29471]
+        兵装ビル、
+        エヴァシリーズの攻撃により、
+        破壊されました！
+
+#0014  --- [cmd 126]
+
+#0015  --- IF [cmd 24: 20] go to #0016, else go to #0020
+
+#0016  --- one of the next 2 lines plays  [cmd 5]
+
+#0017  Aoba 青葉  [voice 29468]
+        防御施設、
+        エヴァシリーズの攻撃により、
+        破壊されました！
+
+#0018  Staff (male) ダミーくん  [voice 29472]
+        防御施設、
+        エヴァシリーズの攻撃により、
+        破壊されました！
+
+#0019  --- [cmd 126]
+
+======================================================================
+BA035  ＪＡ２がＥＶＡ量産機にダメージを与えた場合
+======================================================================
+
+#0000  --- one of the next 2 lines plays  [cmd 5]
+
+#0001  Hyuga 日向  [voice 29473]
+        ＪＡ改、攻撃！
+        $jのダメージ！
+
+#0002  Staff (male) ダミーくん  [voice 29474]
+        ＪＡ改、攻撃！
+        $jのダメージ！
+
+#0003  --- [cmd 126]
+
+======================================================================
+BA036  ＪＡ２がＥＶＡ量産機からダメージを受けた場合
+======================================================================
+
+#0000  --- one of the next 2 lines plays  [cmd 5]
+
+#0001  Hyuga 日向  [voice 29475]
+        エヴァシリーズの攻撃、
+        ＪＡ改に
+        $jのダメージ！
+
+#0002  Staff (male) ダミーくん  [voice 29476]
+        エヴァシリーズの攻撃、
+        ＪＡ改に
+        $jのダメージ！
+
+#0003  --- [cmd 126]
+
+======================================================================
+BA037  兵装ビルが使徒にダメージを与えた場合（ジオフロント戦用）
+======================================================================
+
+#0000  --- one of the next 2 lines plays  [cmd 5]
+
+#0001  Aoba 青葉  [voice 29477]
+        兵装ビル、攻撃！
+        使徒に$jのダメージ！
+
+#0002  Staff (male) ダミーくん  [voice 29478]
+        兵装ビル、攻撃！
+        使徒に$jのダメージ！
+
+#0003  --- [cmd 126]
+
+======================================================================
+BA038  使徒が支援ビルにダメージを与えた場合（ジオフロント戦用）
+======================================================================
+
+#0000  --- IF [cmd 24: 21] go to #0001, else go to #0005
+
+#0001  --- one of the next 2 lines plays  [cmd 5]
+
+#0002  Aoba 青葉  [voice 29479]
+        電源ビル、
+        $jのダメージ！
+
+#0003  Staff (male) ダミーくん  [voice 29484]
+        電源ビル、
+        $jのダメージ！
+
+#0004  --- [cmd 126]
+
+#0005  --- IF [cmd 24: 22] go to #0006, else go to #0010
+
+#0006  --- one of the next 2 lines plays  [cmd 5]
+
+#0007  Aoba 青葉  [voice 29480]
+        武器庫ビル、
+        $jのダメージ！
+
+#0008  Staff (male) ダミーくん  [voice 29485]
+        武器庫ビル、
+        $jのダメージ！
+
+#0009  --- [cmd 126]
+
+#0010  --- IF [cmd 24: 19] go to #0011, else go to #0015
+
+#0011  --- one of the next 2 lines plays  [cmd 5]
+
+#0012  Aoba 青葉  [voice 29481]
+        兵装ビル、
+        $jのダメージ！
+
+#0013  Staff (male) ダミーくん  [voice 29486]
+        兵装ビル、
+        $jのダメージ！
+
+#0014  --- [cmd 126]
+
+#0015  --- IF [cmd 24: 20] go to #0016, else go to #0020
+
+#0016  --- one of the next 2 lines plays  [cmd 5]
+
+#0017  Aoba 青葉  [voice 29482]
+        防御施設、
+        $jのダメージ！
+
+#0018  Staff (male) ダミーくん  [voice 29487]
+        防御施設、
+        $jのダメージ！
+
+#0019  --- [cmd 126]
+
+#0020  --- IF [cmd 24: 18] go to #0021, else go to #0025
+
+#0021  --- one of the next 2 lines plays  [cmd 5]
+
+#0022  Aoba 青葉  [voice 29483]
+        ネルフ本部、
+        $jのダメージ！
+
+#0023  Staff (male) ダミーくん  [voice 29488]
+        ネルフ本部、
+        $jのダメージ！
+
+#0024  --- [cmd 126]
+
+======================================================================
+BA039  国連軍が使徒にダメージを与えた場合（ジオフロント戦用）
+======================================================================
+
+#0000  --- one of the next 2 lines plays  [cmd 5]
+
+#0001  Aoba 青葉  [voice 29489]
+        国連軍、攻撃！
+        使徒、$jのダメージ！
+
+#0002  Staff (male) ダミーくん  [voice 29490]
+        国連軍、攻撃！
+        使徒、$jのダメージ！
+
+#0003  --- [cmd 126]
+
+======================================================================
+BA040  使徒が国連軍にダメージを与えた場合（ジオフロント戦用）
+======================================================================
+
+#0000  --- one of the next 2 lines plays  [cmd 5]
+
+#0001  Aoba 青葉  [voice 29491]
+        国連軍、
+        $jのダメージ！
+
+#0002  Staff (male) ダミーくん  [voice 29492]
+        国連軍、
+        $jのダメージ！
+
+#0003  --- [cmd 126]
+
+======================================================================
+BA041  使徒が支援ビルを破壊した場合（ジオフロント戦用）
+======================================================================
+
+#0000  --- IF [cmd 24: 21] go to #0001, else go to #0005
+
+#0001  --- one of the next 2 lines plays  [cmd 5]
+
+#0002  Aoba 青葉  [voice 29493]
+        電源ビル、破壊されました！
+
+#0003  Staff (male) ダミーくん  [voice 29497]
+        電源ビル、破壊されました！
+
+#0004  --- [cmd 126]
+
+#0005  --- IF [cmd 24: 22] go to #0006, else go to #0010
+
+#0006  --- one of the next 2 lines plays  [cmd 5]
+
+#0007  Aoba 青葉  [voice 29494]
+        武器庫ビル、破壊されました！
+
+#0008  Staff (male) ダミーくん  [voice 29498]
+        武器庫ビル、破壊されました！
+
+#0009  --- [cmd 126]
+
+#0010  --- IF [cmd 24: 19] go to #0011, else go to #0015
+
+#0011  --- one of the next 2 lines plays  [cmd 5]
+
+#0012  Aoba 青葉  [voice 29495]
+        兵装ビル、破壊されました！
+
+#0013  Staff (male) ダミーくん  [voice 29499]
+        兵装ビル、破壊されました！
+
+#0014  --- [cmd 126]
+
+#0015  --- IF [cmd 24: 20] go to #0016, else go to #0020
+
+#0016  --- one of the next 2 lines plays  [cmd 5]
+
+#0017  Aoba 青葉  [voice 29496]
+        防御施設、破壊されました！
+
+#0018  Staff (male) ダミーくん  [voice 29500]
+        防御施設、破壊されました！
+
+#0019  --- [cmd 126]
+
+======================================================================
+BA042  使徒が国連軍を破壊した場合（ジオフロント戦用）
+======================================================================
+
+#0000  --- one of the next 2 lines plays  [cmd 5]
+
+#0001  Aoba 青葉  [voice 29501]
+        国連軍、
+        掃滅しました！
+
+#0002  Staff (male) ダミーくん  [voice 29502]
+        国連軍、
+        掃滅しました！
+
+#0003  --- [cmd 126]
+
+======================================================================
+BA043  移動指定ポイントに到着
+======================================================================
+
+#0000  --- IF [cmd 24: Unit-01] go to #0001, else go to #0002
+
+#0001  Shinji シンジ  [voice 29503]
+        こちら初号機です。
+        移動指定ポイントに到着しました。
+
+#0002  --- IF [cmd 24: Unit-02] go to #0003, else go to #0004
+
+#0003  Asuka アスカ  [voice 29504]
+        弐号機、
+        移動指定ポイントに到着！
+
+#0004  --- IF [cmd 24: Unit-00] go to #0005, else go to #0006
+
+#0005  Rei レイ  [voice 29505]
+        こちら零号機、
+        移動指定ポイントに到着しました。
+
+#0006  --- IF [cmd 24: Unit-03] go to #0007, else go to #0008
+
+#0007  Toji トウジ  [voice 29507]
+        こちら参号機、
+        移動指定ポイントに着きました。
+
+#0008  --- IF [cmd 24: Unit-04] go to #0009, else go to #0010
+
+#0009  Kaworu カヲル  [voice 29508]
+        四号機です、
+        移動指定ポイントに到着しました。
+
+#0010  --- IF [cmd 24: new Unit-01] go to #0011, else go to #0014
+
+#0011  --- one of the next 2 lines plays  [cmd 5]
+
+#0012  Hyuga 日向  [voice 29506]
+        エヴァ両機、
+        移動指定ポイントに到着しました。
+
+#0013  Staff (male) ダミーくん  [voice 29509]
+        エヴァ両機、
+        移動指定ポイントに到着しました。
+
+======================================================================
+BA044
+======================================================================
+
+#0000  --- IF [cmd 24: Unit-01] go to #0001, else go to #0010
+
+#0001  --- one of the next 4 lines plays  [cmd 9]
+
+#0002  Shinji シンジ  [voice 29510]
+        嫌です。
+
+#0003  Shinji シンジ  [voice 29511]
+        そんな事出来ません。
+
+#0004  Shinji シンジ  [voice 29512]
+        僕は自分が思う通りにします。
+
+#0005  Shinji シンジ  [voice 29513]
+        その指示は聞けません。
+
+#0006  --- one of the next 3 lines plays  [cmd 5]
+
+#0007  Misato ミサト  [voice 29522]
+        シンジ君！！
+
+#0008  Fuyutsuki 冬月  [voice 29527]
+        指示に従いたまえ！
+
+#0009  Staff (female) ダミーさん  [voice 29540]
+        独断行動は危険です！
+
+#0010  --- IF [cmd 24: Unit-02] go to #0011, else go to #0020
+
+#0011  --- one of the next 4 lines plays  [cmd 9]
+
+#0012  Asuka アスカ  [voice 29514]
+        うるさい！
+        アンタの命令なんか聞けないわ。
+
+#0013  Asuka アスカ  [voice 29515]
+        イヤ、
+        絶対にイヤ！
+
+#0014  Asuka アスカ  [voice 29516]
+        バカにしないでよ。
+        私の事は、私が決めるわ。
+
+#0015  Asuka アスカ  [voice 29517]
+        お断りよ。
+        黙って見てりゃいいのよ！
+
+#0016  --- one of the next 3 lines plays  [cmd 5]
+
+#0017  Misato ミサト  [voice 29523]
+        アスカっ！！
+
+#0018  Fuyutsuki 冬月  [voice 29528]
+        命令を無視するつもりか！！
+
+#0019  Staff (female) ダミーさん  [voice 29541]
+        弐号機パイロット、
+        命令に従って下さい！
+
+#0020  --- IF [cmd 24: Unit-00] go to #0021, else go to #0030
+
+#0021  --- one of the next 4 lines plays  [cmd 9]
+
+#0022  Rei レイ  [voice 29518]
+        …命令は聞けません。
+
+#0023  Rei レイ  [voice 29519]
+        拒否します…。
+
+#0024  Rei レイ  [voice 29520]
+        どうするかは、私が決めます。
+
+#0025  Rei レイ  [voice 29521]
+        いいえ。
+        私は、独断で行動します。
+
+#0026  --- one of the next 3 lines plays  [cmd 5]
+
+#0027  Misato ミサト  [voice 29524]
+        レイ！！
+
+#0028  Fuyutsuki 冬月  [voice 29529]
+        命令違反だぞ！！
+
+#0029  Staff (female) ダミーさん  [voice 29542]
+        危険です、
+        指示に従って下さい。
+
+#0030  --- IF [cmd 24: Unit-03] go to #0031, else go to #0040
+
+#0031  --- one of the next 4 lines plays  [cmd 9]
+
+#0032  Toji トウジ  [voice 29532]
+        そんな命令、聞けまへんわ。
+
+#0033  Toji トウジ  [voice 29533]
+        冗談でしょ？
+        お断りしますわ。
+
+#0034  Toji トウジ  [voice 29534]
+        そんなん聞けんわ！
+        絶対嫌やわ。
+
+#0035  Toji トウジ  [voice 29535]
+        ワシかて自分で行動出来ます！
+        口出さんといて下さい。
+
+#0036  --- one of the next 3 lines plays  [cmd 5]
+
+#0037  Misato ミサト  [voice 29525]
+        トウジ君っ！！
+
+#0038  Fuyutsuki 冬月  [voice 29530]
+        無茶しおって！！
+
+#0039  Staff (female) ダミーさん  [voice 29543]
+        参号機パイロット、
+        命令違反はいけません。
+
+#0040  --- IF [cmd 24: Unit-04] go to #0041, else go to #0050
+
+#0041  --- one of the next 4 lines plays  [cmd 9]
+
+#0042  Kaworu カヲル  [voice 29536]
+        その指示には納得出来ませんね。
+
+#0043  Kaworu カヲル  [voice 29537]
+        嫌です、
+        それは僕が判断します。
+
+#0044  Kaworu カヲル  [voice 29538]
+        知りませんよ、そんな事。
+
+#0045  Kaworu カヲル  [voice 29539]
+        その必要はないと思いますけど。
+
+#0046  --- one of the next 3 lines plays  [cmd 5]
+
+#0047  Misato ミサト  [voice 29526]
+        カヲル君！！
+
+#0048  Fuyutsuki 冬月  [voice 29531]
+        何を言うか！！
+        指示通りに行動するんだ！
+
+#0049  Staff (female) ダミーさん  [voice 29544]
+        四号機、命令に従って下さい。
+
+======================================================================
+BA045
+======================================================================
+
+#0000  --- IF [cmd 24: Unit-01] go to #0001, else go to #0005
+
+#0001  --- one of the next 2 lines plays  [cmd 5]
+
+#0002  Maya マヤ  [voice 29545]
+        エヴァ初号機、神経再接続完了！
+
+#0003  Staff (female) ダミーさん  [voice 29551]
+        エヴァ初号機、神経再接続完了！
+
+#0004  --- [cmd 126]
+
+#0005  --- IF [cmd 24: Unit-02] go to #0006, else go to #0010
+
+#0006  --- one of the next 2 lines plays  [cmd 5]
+
+#0007  Maya マヤ  [voice 29546]
+        エヴァ弐号機、神経再接続完了！
+
+#0008  Staff (female) ダミーさん  [voice 29552]
+        エヴァ弐号機、神経再接続完了！
+
+#0009  --- [cmd 126]
+
+#0010  --- IF [cmd 24: Unit-00] go to #0011, else go to #0015
+
+#0011  --- one of the next 2 lines plays  [cmd 5]
+
+#0012  Maya マヤ  [voice 29547]
+        エヴァ零号機、神経再接続完了！
+
+#0013  Staff (female) ダミーさん  [voice 29553]
+        エヴァ零号機、神経再接続完了！
+
+#0014  --- [cmd 126]
+
+#0015  --- IF [cmd 24: Unit-03] go to #0016, else go to #0020
+
+#0016  --- one of the next 2 lines plays  [cmd 5]
+
+#0017  Maya マヤ  [voice 29548]
+        エヴァ参号機、神経再接続完了！
+
+#0018  Staff (female) ダミーさん  [voice 29554]
+        エヴァ参号機、神経再接続完了！
+
+#0019  --- [cmd 126]
+
+#0020  --- IF [cmd 24: Unit-04] go to #0021, else go to #0025
+
+#0021  --- one of the next 2 lines plays  [cmd 5]
+
+#0022  Maya マヤ  [voice 29549]
+        エヴァ四号機、神経再接続完了！
+
+#0023  Staff (female) ダミーさん  [voice 29555]
+        エヴァ四号機、神経再接続完了！
+
+#0024  --- [cmd 126]
+
+#0025  --- IF [cmd 24: new Unit-01] go to #0026, else go to #0030
+
+#0026  --- one of the next 2 lines plays  [cmd 5]
+
+#0027  Maya マヤ  [voice 29550]
+        エヴァ両機、神経再接続完了！
+
+#0028  Staff (female) ダミーさん  [voice 29556]
+        エヴァ両機、神経再接続完了！
+
+#0029  --- [cmd 126]
+
+======================================================================
+BA046
+======================================================================
+
+#0000  --- IF [cmd 24: Unit-01] go to #0001, else go to #0008
+
+#0001  --- one of the next 2 lines plays  [cmd 5]
+
+#0002  Aoba 青葉  [voice 29557]
+        エヴァ初号機、
+        ＡＴフィールド中和開始！
+
+#0003  Staff (male) ダミーくん  [voice 29567]
+        エヴァ初号機、
+        ＡＴフィールド中和開始！
+
+#0004  --- one of the next 2 lines plays  [cmd 5]
+
+#0005  Aoba 青葉  [voice 29558]
+        エヴァシリーズ、
+        残留ＡＴフィールド$g。
+        初号機、残留ＡＴフィールド$h。
+
+#0006  Staff (male) ダミーくん  [voice 29568]
+        エヴァシリーズ、
+        残留ＡＴフィールド$g。
+        初号機、残留ＡＴフィールド$h。
+
+#0007  --- [cmd 126]
+
+#0008  --- IF [cmd 24: Unit-02] go to #0009, else go to #0016
+
+#0009  --- one of the next 2 lines plays  [cmd 5]
+
+#0010  Aoba 青葉  [voice 29559]
+        エヴァ弐号機、
+        ＡＴフィールド中和開始！
+
+#0011  Staff (male) ダミーくん  [voice 29569]
+        エヴァ弐号機、
+        ＡＴフィールド中和開始！
+
+#0012  --- one of the next 2 lines plays  [cmd 5]
+
+#0013  Aoba 青葉  [voice 29560]
+        エヴァシリーズ、
+        残留ＡＴフィールド$g。
+        弐号機、残留ＡＴフィールド$h。
+
+#0014  Staff (male) ダミーくん  [voice 29570]
+        エヴァシリーズ、
+        残留ＡＴフィールド$g。
+        弐号機、残留ＡＴフィールド$h。
+
+#0015  --- [cmd 126]
+
+#0016  --- IF [cmd 24: Unit-00] go to #0017, else go to #0024
+
+#0017  --- one of the next 2 lines plays  [cmd 5]
+
+#0018  Aoba 青葉  [voice 29561]
+        エヴァ零号機、
+        ＡＴフィールド中和開始！
+
+#0019  Staff (male) ダミーくん  [voice 29571]
+        エヴァ零号機、
+        ＡＴフィールド中和開始！
+
+#0020  --- one of the next 2 lines plays  [cmd 5]
+
+#0021  Aoba 青葉  [voice 29562]
+        エヴァシリーズ、
+        残留ＡＴフィールド$g。
+        零号機、残留ＡＴフィールド$h。
+
+#0022  Staff (male) ダミーくん  [voice 29572]
+        エヴァシリーズ、
+        残留ＡＴフィールド$g。
+        零号機、残留ＡＴフィールド$h。
+
+#0023  --- [cmd 126]
+
+#0024  --- IF [cmd 24: Unit-03] go to #0025, else go to #0032
+
+#0025  --- one of the next 2 lines plays  [cmd 5]
+
+#0026  Aoba 青葉  [voice 29563]
+        エヴァ参号機、
+        ＡＴフィールド中和開始！
+
+#0027  Staff (male) ダミーくん  [voice 29573]
+        エヴァ参号機、
+        ＡＴフィールド中和開始！
+
+#0028  --- one of the next 2 lines plays  [cmd 5]
+
+#0029  Aoba 青葉  [voice 29564]
+        エヴァシリーズ、
+        残留ＡＴフィールド$g。
+        参号機、残留ＡＴフィールド$h。
+
+#0030  Staff (male) ダミーくん  [voice 29574]
+        エヴァシリーズ、
+        残留ＡＴフィールド$g。
+        参号機、残留ＡＴフィールド$h。
+
+#0031  --- [cmd 126]
+
+#0032  --- IF [cmd 24: Unit-04] go to #0033, else go to #0040
+
+#0033  --- one of the next 2 lines plays  [cmd 5]
+
+#0034  Aoba 青葉  [voice 29565]
+        エヴァ四号機、
+        ＡＴフィールド中和開始！
+
+#0035  Staff (male) ダミーくん  [voice 29575]
+        エヴァ四号機、
+        ＡＴフィールド中和開始！
+
+#0036  --- one of the next 2 lines plays  [cmd 5]
+
+#0037  Aoba 青葉  [voice 29566]
+        エヴァシリーズ、
+        残留ＡＴフィールド$g。
+        四号機、残留ＡＴフィールド$h。
+
+#0038  Staff (male) ダミーくん  [voice 29576]
+        エヴァシリーズ、
+        残留ＡＴフィールド$g。
+        四号機、残留ＡＴフィールド$h。
+
+#0039  --- [cmd 126]
+
+======================================================================
+BA047
+======================================================================
+
+#0000  --- IF [cmd 24: Unit-01] go to #0001, else go to #0005
+
+#0001  --- one of the next 2 lines plays  [cmd 5]
+
+#0002  Maya マヤ  [voice 27913]
+        初号機のシールドが
+        破壊されました！
+
+#0003  Staff (female) ダミーさん  [voice 27942]
+        初号機のシールドが
+        破壊されました！
+
+#0004  --- [cmd 126]
+
+#0005  --- IF [cmd 24: Unit-02] go to #0006, else go to #0010
+
+#0006  --- one of the next 2 lines plays  [cmd 5]
+
+#0007  Maya マヤ  [voice 27914]
+        弐号機のシールドが
+        破壊されました！
+
+#0008  Staff (female) ダミーさん  [voice 27943]
+        弐号機のシールドが
+        破壊されました！
+
+#0009  --- [cmd 126]
+
+#0010  --- IF [cmd 24: Unit-00] go to #0011, else go to #0015
+
+#0011  --- one of the next 2 lines plays  [cmd 5]
+
+#0012  Maya マヤ  [voice 27915]
+        零号機のシールドが
+        破壊されました！
+
+#0013  Staff (female) ダミーさん  [voice 27944]
+        零号機のシールドが
+        破壊されました！
+
+#0014  --- [cmd 126]
+
+#0015  --- IF [cmd 24: Unit-03] go to #0016, else go to #0020
+
+#0016  --- one of the next 2 lines plays  [cmd 5]
+
+#0017  Maya マヤ  [voice 27916]
+        参号機のシールドが
+        破壊されました！
+
+#0018  Staff (female) ダミーさん  [voice 27945]
+        参号機のシールドが
+        破壊されました！
+
+#0019  --- [cmd 126]
+
+#0020  --- IF [cmd 24: Unit-04] go to #0021, else go to #0025
+
+#0021  --- one of the next 2 lines plays  [cmd 5]
+
+#0022  Maya マヤ  [voice 27917]
+        四号機のシールドが
+        破壊されました！
+
+#0023  Staff (female) ダミーさん  [voice 27946]
+        四号機のシールドが
+        破壊されました！
+
+#0024  --- [cmd 126]
+
+======================================================================
+BA048
+======================================================================
+
+#0000  --- IF [cmd 24: Unit-01] go to #0001, else go to #0005
+
+#0001  --- one of the next 3 lines plays  [cmd 5]
+
+#0002  Misato ミサト  [voice 29262]
+        初号機、移動して！
+
+#0003  Fuyutsuki 冬月  [voice 29268]
+        初号機、移動！
+
+#0004  Staff (female) ダミーさん  [voice 29274]
+        初号機、移動して下さい！
+
+#0005  --- IF [cmd 24: Unit-02] go to #0006, else go to #0010
+
+#0006  --- one of the next 3 lines plays  [cmd 5]
+
+#0007  Misato ミサト  [voice 29263]
+        弐号機、移動して！
+
+#0008  Fuyutsuki 冬月  [voice 29269]
+        弐号機、移動！
+
+#0009  Staff (female) ダミーさん  [voice 29275]
+        弐号機、移動して下さい！
+
+#0010  --- IF [cmd 24: Unit-00] go to #0011, else go to #0015
+
+#0011  --- one of the next 3 lines plays  [cmd 5]
+
+#0012  Misato ミサト  [voice 29264]
+        零号機、移動して！
+
+#0013  Fuyutsuki 冬月  [voice 29270]
+        零号機、移動！
+
+#0014  Staff (female) ダミーさん  [voice 29276]
+        零号機、移動して下さい！
+
+#0015  --- IF [cmd 24: Unit-03] go to #0016, else go to #0020
+
+#0016  --- one of the next 3 lines plays  [cmd 5]
+
+#0017  Misato ミサト  [voice 29265]
+        参号機、移動して！
+
+#0018  Fuyutsuki 冬月  [voice 29271]
+        参号機、移動！
+
+#0019  Staff (female) ダミーさん  [voice 29277]
+        参号機、移動して下さい！
+
+#0020  --- IF [cmd 24: Unit-04] go to #0021, else go to #0025
+
+#0021  --- one of the next 3 lines plays  [cmd 5]
+
+#0022  Misato ミサト  [voice 29266]
+        四号機、移動して！
+
+#0023  Fuyutsuki 冬月  [voice 29272]
+        四号機、移動！
+
+#0024  Staff (female) ダミーさん  [voice 29278]
+        四号機、移動して下さい！
+
+#0025  --- IF [cmd 24: new Unit-01] go to #0026, else go to #0030
+
+#0026  --- one of the next 3 lines plays  [cmd 5]
+
+#0027  Misato ミサト  [voice 29267]
+        エヴァ両機、移動して！
+
+#0028  Fuyutsuki 冬月  [voice 29273]
+        エヴァ両機、移動！
+
+#0029  Staff (female) ダミーさん  [voice 29279]
+        エヴァ両機、移動して下さい！
+
+======================================================================
+D001  パレットライフル攻撃デモ
+======================================================================
+
+#0000  --- [cmd 135: 1]
+
+#0001  --- IF [cmd 23: Shinji] go to #0002, else go to #0006
+
+#0002  --- one of the next 3 lines plays  [cmd 9]
+
+#0003  Shinji シンジ  [voice 30733]
+        このぉ！
+
+#0004  Shinji シンジ  [voice 30734]
+        行けぇ！！
+
+#0005  Shinji シンジ  [voice 30735]
+        よぉし！！
+
+#0006  --- IF [cmd 23: Asuka] go to #0007, else go to #0011
+
+#0007  --- one of the next 3 lines plays  [cmd 9]
+
+#0008  Asuka アスカ  [voice 30736]
+        見てらっしゃい！！
+
+#0009  Asuka アスカ  [voice 30737]
+        覚悟なさい！！
+
+#0010  Asuka アスカ  [voice 30738]
+        これでも食らえ！！
+
+#0011  --- IF [cmd 23: Rei] go to #0012, else go to #0016
+
+#0012  --- one of the next 3 lines plays  [cmd 9]
+
+#0013  Rei レイ  [voice 30740]
+        今だわ…。
+
+#0014  Rei レイ  [voice 30740]
+        今だわ…。
+
+#0015  Rei レイ  [voice 30741]
+        捉えた…。
+
+#0016  --- IF [cmd 23: Toji] go to #0017, else go to #0021
+
+#0017  --- one of the next 3 lines plays  [cmd 9]
+
+#0018  Toji トウジ  [voice 30742]
+        しばいたるわ！！
+
+#0019  Toji トウジ  [voice 30743]
+        見とれよ、ワレェ！！
+
+#0020  Toji トウジ  [voice 30744]
+        いっちょ、いわしたろか！！
+
+#0021  --- IF [cmd 23: Kaworu] go to #0022, else go to #0026
+
+#0022  --- one of the next 3 lines plays  [cmd 9]
+
+#0023  Kaworu カヲル  [voice 30745]
+        今だ…。
+
+#0024  Kaworu カヲル  [voice 30746]
+        手加減なしだよ…。
+
+#0025  Kaworu カヲル  [voice 30747]
+        チャンス！！
+
+======================================================================
+D002  垂直チョップ攻撃デモ
+======================================================================
+
+#0000  --- [cmd 135: 1]
+
+#0001  --- IF [cmd 23: Shinji] go to #0002, else go to #0006
+
+#0002  --- one of the next 3 lines plays  [cmd 9]
+
+#0003  Shinji シンジ  [voice 30748]
+        このぉ！
+
+#0004  Shinji シンジ  [voice 30749]
+        行けぇ！！
+
+#0005  Shinji シンジ  [voice 30750]
+        よぉし！！
+
+#0006  --- IF [cmd 23: Asuka] go to #0007, else go to #0011
+
+#0007  --- one of the next 3 lines plays  [cmd 9]
+
+#0008  Asuka アスカ  [voice 30751]
+        見てらっしゃい！！
+
+#0009  Asuka アスカ  [voice 30752]
+        覚悟なさい！！
+
+#0010  Asuka アスカ  [voice 30753]
+        これでも食らえ！！
+
+#0011  --- IF [cmd 23: Rei] go to #0012, else go to #0016
+
+#0012  --- one of the next 3 lines plays  [cmd 9]
+
+#0013  Rei レイ  [voice 30755]
+        今だわ…。
+
+#0014  Rei レイ  [voice 30755]
+        今だわ…。
+
+#0015  Rei レイ  [voice 30756]
+        捉えた…。
+
+#0016  --- IF [cmd 23: Toji] go to #0017, else go to #0021
+
+#0017  --- one of the next 3 lines plays  [cmd 9]
+
+#0018  Toji トウジ  [voice 30757]
+        しばいたるわ！！
+
+#0019  Toji トウジ  [voice 30758]
+        見とれよ、ワレェ！！
+
+#0020  Toji トウジ  [voice 30759]
+        いっちょ、いわしたろか！！
+
+#0021  --- IF [cmd 23: Kaworu] go to #0022, else go to #0026
+
+#0022  --- one of the next 3 lines plays  [cmd 9]
+
+#0023  Kaworu カヲル  [voice 30760]
+        今だ…。
+
+#0024  Kaworu カヲル  [voice 30761]
+        手加減なしだよ…。
+
+#0025  Kaworu カヲル  [voice 30762]
+        チャンス！！
+
+======================================================================
+D003  水平チョップ攻撃デモ
+======================================================================
+
+#0000  --- [cmd 135: 1]
+
+#0001  --- IF [cmd 23: Shinji] go to #0002, else go to #0006
+
+#0002  --- one of the next 3 lines plays  [cmd 9]
+
+#0003  Shinji シンジ  [voice 30763]
+        このぉ！
+
+#0004  Shinji シンジ  [voice 30764]
+        行けぇ！！
+
+#0005  Shinji シンジ  [voice 30765]
+        よぉし！！
+
+#0006  --- IF [cmd 23: Asuka] go to #0007, else go to #0011
+
+#0007  --- one of the next 3 lines plays  [cmd 9]
+
+#0008  Asuka アスカ  [voice 30766]
+        見てらっしゃい！！
+
+#0009  Asuka アスカ  [voice 30767]
+        覚悟なさい！！
+
+#0010  Asuka アスカ  [voice 30768]
+        これでも食らえ！！
+
+#0011  --- IF [cmd 23: Rei] go to #0012, else go to #0016
+
+#0012  --- one of the next 3 lines plays  [cmd 9]
+
+#0013  Rei レイ  [voice 30770]
+        今だわ…。
+
+#0014  Rei レイ  [voice 30770]
+        今だわ…。
+
+#0015  Rei レイ  [voice 30771]
+        捉えた…。
+
+#0016  --- IF [cmd 23: Toji] go to #0017, else go to #0021
+
+#0017  --- one of the next 3 lines plays  [cmd 9]
+
+#0018  Toji トウジ  [voice 30772]
+        しばいたるわ！！
+
+#0019  Toji トウジ  [voice 30773]
+        見とれよ、ワレェ！！
+
+#0020  Toji トウジ  [voice 30774]
+        いっちょ、いわしたろか！！
+
+#0021  --- IF [cmd 23: Kaworu] go to #0022, else go to #0026
+
+#0022  --- one of the next 3 lines plays  [cmd 9]
+
+#0023  Kaworu カヲル  [voice 30775]
+        今だ…。
+
+#0024  Kaworu カヲル  [voice 30776]
+        手加減なしだよ…。
+
+#0025  Kaworu カヲル  [voice 30777]
+        チャンス！！
+
+======================================================================
+D004  まわし蹴り攻撃デモ
+======================================================================
+
+#0000  --- [cmd 135: 1]
+
+#0001  --- IF [cmd 23: Shinji] go to #0002, else go to #0006
+
+#0002  --- one of the next 3 lines plays  [cmd 9]
+
+#0003  Shinji シンジ  [voice 30778]
+        このぉ！
+
+#0004  Shinji シンジ  [voice 30779]
+        行けぇ！！
+
+#0005  Shinji シンジ  [voice 30780]
+        よぉし！！
+
+#0006  --- IF [cmd 23: Asuka] go to #0007, else go to #0011
+
+#0007  --- one of the next 3 lines plays  [cmd 9]
+
+#0008  Asuka アスカ  [voice 30781]
+        見てらっしゃい！！
+
+#0009  Asuka アスカ  [voice 30782]
+        覚悟なさい！！
+
+#0010  Asuka アスカ  [voice 30783]
+        これでも食らえ！！
+
+#0011  --- IF [cmd 23: Rei] go to #0012, else go to #0016
+
+#0012  --- one of the next 3 lines plays  [cmd 9]
+
+#0013  Rei レイ  [voice 30785]
+        今だわ…。
+
+#0014  Rei レイ  [voice 30785]
+        今だわ…。
+
+#0015  Rei レイ  [voice 30786]
+        捉えた…。
+
+#0016  --- IF [cmd 23: Toji] go to #0017, else go to #0021
+
+#0017  --- one of the next 3 lines plays  [cmd 9]
+
+#0018  Toji トウジ  [voice 30787]
+        しばいたるわ！！
+
+#0019  Toji トウジ  [voice 30788]
+        見とれよ、ワレェ！！
+
+#0020  Toji トウジ  [voice 30789]
+        いっちょ、いわしたろか！！
+
+#0021  --- IF [cmd 23: Kaworu] go to #0022, else go to #0026
+
+#0022  --- one of the next 3 lines plays  [cmd 9]
+
+#0023  Kaworu カヲル  [voice 30790]
+        今だ…。
+
+#0024  Kaworu カヲル  [voice 30791]
+        手加減なしだよ…。
+
+#0025  Kaworu カヲル  [voice 30792]
+        チャンス！！
+
+======================================================================
+D005  １６文キック攻撃デモ
+======================================================================
+
+#0000  --- [cmd 135: 1]
+
+#0001  --- IF [cmd 23: Shinji] go to #0002, else go to #0006
+
+#0002  --- one of the next 3 lines plays  [cmd 9]
+
+#0003  Shinji シンジ  [voice 30793]
+        このぉ！
+
+#0004  Shinji シンジ  [voice 30794]
+        行けぇ！！
+
+#0005  Shinji シンジ  [voice 30795]
+        よぉし！！
+
+#0006  --- IF [cmd 23: Asuka] go to #0007, else go to #0011
+
+#0007  --- one of the next 3 lines plays  [cmd 9]
+
+#0008  Asuka アスカ  [voice 30796]
+        見てらっしゃい！！
+
+#0009  Asuka アスカ  [voice 30797]
+        覚悟なさい！！
+
+#0010  Asuka アスカ  [voice 30798]
+        これでも食らえ！！
+
+#0011  --- IF [cmd 23: Rei] go to #0012, else go to #0016
+
+#0012  --- one of the next 3 lines plays  [cmd 9]
+
+#0013  Rei レイ  [voice 30800]
+        今だわ…。
+
+#0014  Rei レイ  [voice 30800]
+        今だわ…。
+
+#0015  Rei レイ  [voice 30801]
+        捉えた…。
+
+#0016  --- IF [cmd 23: Toji] go to #0017, else go to #0021
+
+#0017  --- one of the next 3 lines plays  [cmd 9]
+
+#0018  Toji トウジ  [voice 30802]
+        しばいたるわ！！
+
+#0019  Toji トウジ  [voice 30803]
+        見とれよ、ワレェ！！
+
+#0020  Toji トウジ  [voice 30804]
+        いっちょ、いわしたろか！！
+
+#0021  --- IF [cmd 23: Kaworu] go to #0022, else go to #0026
+
+#0022  --- one of the next 3 lines plays  [cmd 9]
+
+#0023  Kaworu カヲル  [voice 30805]
+        今だ…。
+
+#0024  Kaworu カヲル  [voice 30806]
+        手加減なしだよ…。
+
+#0025  Kaworu カヲル  [voice 30807]
+        チャンス！！
+
+======================================================================
+D008  プログナイフ斬り攻撃デモ
+======================================================================
+
+#0000  --- [cmd 135: 1]
+
+#0001  --- IF [cmd 23: Shinji] go to #0002, else go to #0006
+
+#0002  --- one of the next 3 lines plays  [cmd 9]
+
+#0003  Shinji シンジ  [voice 30808]
+        このぉ！
+
+#0004  Shinji シンジ  [voice 30809]
+        行けぇ！！
+
+#0005  Shinji シンジ  [voice 30810]
+        よぉし！！
+
+#0006  --- IF [cmd 23: Asuka] go to #0007, else go to #0011
+
+#0007  --- one of the next 3 lines plays  [cmd 9]
+
+#0008  Asuka アスカ  [voice 30811]
+        見てらっしゃい！！
+
+#0009  Asuka アスカ  [voice 30812]
+        覚悟なさい！！
+
+#0010  Asuka アスカ  [voice 30813]
+        これでも食らえ！！
+
+#0011  --- IF [cmd 23: Rei] go to #0012, else go to #0016
+
+#0012  --- one of the next 3 lines plays  [cmd 9]
+
+#0013  Rei レイ  [voice 30814]
+        零号機、行きます…。
+
+#0014  Rei レイ  [voice 30815]
+        今だわ…。
+
+#0015  Rei レイ  [voice 30816]
+        捉えた…。
+
+#0016  --- IF [cmd 23: Toji] go to #0017, else go to #0021
+
+#0017  --- one of the next 3 lines plays  [cmd 9]
+
+#0018  Toji トウジ  [voice 30817]
+        しばいたるわ！！
+
+#0019  Toji トウジ  [voice 30818]
+        見とれよ、ワレェ！！
+
+#0020  Toji トウジ  [voice 30819]
+        いっちょ、いわしたろか！！
+
+#0021  --- IF [cmd 23: Kaworu] go to #0022, else go to #0026
+
+#0022  --- one of the next 3 lines plays  [cmd 9]
+
+#0023  Kaworu カヲル  [voice 30820]
+        今だ…。
+
+#0024  Kaworu カヲル  [voice 30821]
+        手加減なしだよ…。
+
+#0025  Kaworu カヲル  [voice 30822]
+        チャンス！！
+
+======================================================================
+D009  プログナイフ突き攻撃デモ
+======================================================================
+
+#0000  --- [cmd 135: 1]
+
+#0001  --- IF [cmd 23: Shinji] go to #0002, else go to #0006
+
+#0002  --- one of the next 3 lines plays  [cmd 9]
+
+#0003  Shinji シンジ  [voice 30823]
+        このぉ！
+
+#0004  Shinji シンジ  [voice 30824]
+        行けぇ！！
+
+#0005  Shinji シンジ  [voice 30825]
+        よぉし！！
+
+#0006  --- IF [cmd 23: Asuka] go to #0007, else go to #0011
+
+#0007  --- one of the next 3 lines plays  [cmd 9]
+
+#0008  Asuka アスカ  [voice 30826]
+        見てらっしゃい！！
+
+#0009  Asuka アスカ  [voice 30827]
+        覚悟なさい！！
+
+#0010  Asuka アスカ  [voice 30828]
+        これでも食らえ！！
+
+#0011  --- IF [cmd 23: Rei] go to #0012, else go to #0016
+
+#0012  --- one of the next 3 lines plays  [cmd 9]
+
+#0013  Rei レイ  [voice 30831]
+        捉えた…。
+
+#0014  Rei レイ  [voice 30830]
+        今だわ…。
+
+#0015  Rei レイ  [voice 30831]
+        捉えた…。
+
+#0016  --- IF [cmd 23: Toji] go to #0017, else go to #0021
+
+#0017  --- one of the next 3 lines plays  [cmd 9]
+
+#0018  Toji トウジ  [voice 30832]
+        しばいたるわ！！
+
+#0019  Toji トウジ  [voice 30833]
+        見とれよ、ワレェ！！
+
+#0020  Toji トウジ  [voice 30834]
+        いっちょ、いわしたろか！！
+
+#0021  --- IF [cmd 23: Kaworu] go to #0022, else go to #0026
+
+#0022  --- one of the next 3 lines plays  [cmd 9]
+
+#0023  Kaworu カヲル  [voice 30835]
+        今だ…。
+
+#0024  Kaworu カヲル  [voice 30836]
+        手加減なしだよ…。
+
+#0025  Kaworu カヲル  [voice 30837]
+        チャンス！！
+
+======================================================================
+D010  サキエル光の槍ダメージデモ
+======================================================================
+
+#0000  --- [cmd 135: 1]
+
+#0001  --- IF [cmd 23: Shinji] go to #0002, else go to #0006
+
+#0002  --- one of the next 3 lines plays  [cmd 9]
+
+#0003  Shinji シンジ  [voice 30838]
+        わぁぁっ！
+
+#0004  Shinji シンジ  [voice 30838]
+        わぁぁっ！
+
+#0005  Shinji シンジ  [voice 30838]
+        わぁぁっ！
+
+#0006  --- IF [cmd 23: Asuka] go to #0007, else go to #0011
+
+#0007  --- one of the next 3 lines plays  [cmd 9]
+
+#0008  Asuka アスカ  [voice 30841]
+        キャー！
+
+#0009  Asuka アスカ  [voice 30841]
+        キャー！
+
+#0010  Asuka アスカ  [voice 30841]
+        キャー！
+
+#0011  --- IF [cmd 23: Rei] go to #0012, else go to #0016
+
+#0012  --- one of the next 3 lines plays  [cmd 9]
+
+#0013  Rei レイ  [voice 30844]
+        ……っ！
+
+#0014  Rei レイ  [voice 30845]
+        きゃぁぁぁ…！！
+
+#0015  Rei レイ  [voice 30846]
+        くっ…！！
+
+#0016  --- IF [cmd 23: Toji] go to #0017, else go to #0021
+
+#0017  --- one of the next 3 lines plays  [cmd 9]
+
+#0018  Toji トウジ  [voice 30847]
+        …んがっ！？
+
+#0019  Toji トウジ  [voice 30847]
+        …んがっ！？
+
+#0020  Toji トウジ  [voice 30847]
+        …んがっ！？
+
+#0021  --- IF [cmd 23: Kaworu] go to #0022, else go to #0026
+
+#0022  --- one of the next 3 lines plays  [cmd 9]
+
+#0023  Kaworu カヲル  [voice 30850]
+        ………うっ！
+
+#0024  Kaworu カヲル  [voice 30850]
+        ………うっ！
+
+#0025  Kaworu カヲル  [voice 30850]
+        ………うっ！
+
+======================================================================
+D011
+======================================================================
+
+#0000  --- [cmd 135: 1]
+
+#0001  --- IF [cmd 23: Shinji] go to #0002, else go to #0006
+
+#0002  --- one of the next 3 lines plays  [cmd 9]
+
+#0003  Shinji シンジ  [voice 30853]
+        わぁぁっ！
+
+#0004  Shinji シンジ  [voice 30854]
+        くぁぁっ！！
+
+#0005  Shinji シンジ  [voice 30855]
+        わぁぁっ！
+
+#0006  --- IF [cmd 23: Asuka] go to #0007, else go to #0011
+
+#0007  --- one of the next 3 lines plays  [cmd 9]
+
+#0008  Asuka アスカ  [voice 30856]
+        キャー！
+
+#0009  Asuka アスカ  [voice 30857]
+        きゃうッ！！
+
+#0010  Asuka アスカ  [voice 30858]
+        きゃうッ！！
+
+#0011  --- IF [cmd 23: Rei] go to #0012, else go to #0016
+
+#0012  --- one of the next 3 lines plays  [cmd 9]
+
+#0013  Rei レイ  [voice 30859]
+        ……っ！
+
+#0014  Rei レイ  [voice 30860]
+        ……っ！
+
+#0015  Rei レイ  [voice 30861]
+        くっ…！！
+
+#0016  --- IF [cmd 23: Toji] go to #0017, else go to #0021
+
+#0017  --- one of the next 3 lines plays  [cmd 9]
+
+#0018  Toji トウジ  [voice 30862]
+        ぎゃあ！！
+
+#0019  Toji トウジ  [voice 30863]
+        ぎゃあ！！
+
+#0020  Toji トウジ  [voice 30864]
+        ぎゃあ！！
+
+#0021  --- IF [cmd 23: Kaworu] go to #0022, else go to #0026
+
+#0022  --- one of the next 3 lines plays  [cmd 9]
+
+#0023  Kaworu カヲル  [voice 30865]
+        ………うっ！
+
+#0024  Kaworu カヲル  [voice 30866]
+        ぐあっ！！
+
+#0025  Kaworu カヲル  [voice 30867]
+        ………うっ！
+
+======================================================================
+D014  ポジトロンライフル攻撃デモ
+======================================================================
+
+#0000  --- [cmd 135: 1]
+
+#0001  --- IF [cmd 23: Shinji] go to #0002, else go to #0006
+
+#0002  --- one of the next 3 lines plays  [cmd 9]
+
+#0003  Shinji シンジ  [voice 30898]
+        このぉ！
+
+#0004  Shinji シンジ  [voice 30899]
+        行けぇ！！
+
+#0005  Shinji シンジ  [voice 30900]
+        よぉし！！
+
+#0006  --- IF [cmd 23: Asuka] go to #0007, else go to #0011
+
+#0007  --- one of the next 3 lines plays  [cmd 9]
+
+#0008  Asuka アスカ  [voice 30901]
+        見てらっしゃい！！
+
+#0009  Asuka アスカ  [voice 30902]
+        覚悟なさい！！
+
+#0010  Asuka アスカ  [voice 30903]
+        これでも食らえ！！
+
+#0011  --- IF [cmd 23: Rei] go to #0012, else go to #0016
+
+#0012  --- one of the next 3 lines plays  [cmd 9]
+
+#0013  Rei レイ  [voice 30904]
+        零号機、行きます…。
+
+#0014  Rei レイ  [voice 30905]
+        今だわ…。
+
+#0015  Rei レイ  [voice 30906]
+        捉えた…。
+
+#0016  --- IF [cmd 23: Toji] go to #0017, else go to #0021
+
+#0017  --- one of the next 3 lines plays  [cmd 9]
+
+#0018  Toji トウジ  [voice 30907]
+        しばいたるわ！！
+
+#0019  Toji トウジ  [voice 30908]
+        見とれよ、ワレェ！！
+
+#0020  Toji トウジ  [voice 30909]
+        いっちょ、いわしたろか！！
+
+#0021  --- IF [cmd 23: Kaworu] go to #0022, else go to #0026
+
+#0022  --- one of the next 3 lines plays  [cmd 9]
+
+#0023  Kaworu カヲル  [voice 30910]
+        今だ…。
+
+#0024  Kaworu カヲル  [voice 30911]
+        手加減なしだよ…。
+
+#0025  Kaworu カヲル  [voice 30912]
+        チャンス！！
+
+======================================================================
+D016  サキエル怪光線ダメージデモ
+======================================================================
+
+#0000  --- [cmd 135: 1]
+
+#0001  --- IF [cmd 23: Shinji] go to #0002, else go to #0006
+
+#0002  --- one of the next 3 lines plays  [cmd 9]
+
+#0003  Shinji シンジ  [voice 30913]
+        わぁぁっ！
+
+#0004  Shinji シンジ  [voice 30914]
+        くぁぁっ！！
+
+#0005  Shinji シンジ  [voice 30913]
+        わぁぁっ！
+
+#0006  --- IF [cmd 23: Asuka] go to #0007, else go to #0011
+
+#0007  --- one of the next 3 lines plays  [cmd 9]
+
+#0008  Asuka アスカ  [voice 30916]
+        キャー！
+
+#0009  Asuka アスカ  [voice 30917]
+        きゃうッ！！
+
+#0010  Asuka アスカ  [voice 30918]
+        あああああッ…！！
+
+#0011  --- IF [cmd 23: Rei] go to #0012, else go to #0016
+
+#0012  --- one of the next 3 lines plays  [cmd 9]
+
+#0013  Rei レイ  [voice 30919]
+        ……っ！
+
+#0014  Rei レイ  [voice 30920]
+        きゃぁぁぁ…！！
+
+#0015  Rei レイ  [voice 30921]
+        くっ…！！
+
+#0016  --- IF [cmd 23: Toji] go to #0017, else go to #0021
+
+#0017  --- one of the next 3 lines plays  [cmd 9]
+
+#0018  Toji トウジ  [voice 30922]
+        …んがっ！？
+
+#0019  Toji トウジ  [voice 30924]
+        うあっ…！？
+
+#0020  Toji トウジ  [voice 30924]
+        うあっ…！？
+
+#0021  --- IF [cmd 23: Kaworu] go to #0022, else go to #0026
+
+#0022  --- one of the next 3 lines plays  [cmd 9]
+
+#0023  Kaworu カヲル  [voice 30925]
+        ………うっ！
+
+#0024  Kaworu カヲル  [voice 30925]
+        ………うっ！
+
+#0025  Kaworu カヲル  [voice 30926]
+        ぐあっ！！
+
+======================================================================
+D017  サキエルパンチダメージデモ
+======================================================================
+
+#0000  --- [cmd 135: 1]
+
+#0001  --- IF [cmd 23: Shinji] go to #0002, else go to #0006
+
+#0002  --- one of the next 3 lines plays  [cmd 9]
+
+#0003  Shinji シンジ  [voice 30928]
+        わぁぁっ！
+
+#0004  Shinji シンジ  [voice 30929]
+        くぁぁっ！！
+
+#0005  Shinji シンジ  [voice 30928]
+        わぁぁっ！
+
+#0006  --- IF [cmd 23: Asuka] go to #0007, else go to #0011
+
+#0007  --- one of the next 3 lines plays  [cmd 9]
+
+#0008  Asuka アスカ  [voice 30931]
+        キャー！
+
+#0009  Asuka アスカ  [voice 30932]
+        きゃうッ！！
+
+#0010  Asuka アスカ  [voice 30933]
+        あああああッ…！！
+
+#0011  --- IF [cmd 23: Rei] go to #0012, else go to #0016
+
+#0012  --- one of the next 3 lines plays  [cmd 9]
+
+#0013  Rei レイ  [voice 30934]
+        ……っ！
+
+#0014  Rei レイ  [voice 30935]
+        きゃぁぁぁ…！！
+
+#0015  Rei レイ  [voice 30936]
+        くっ…！！
+
+#0016  --- IF [cmd 23: Toji] go to #0017, else go to #0021
+
+#0017  --- one of the next 3 lines plays  [cmd 9]
+
+#0018  Toji トウジ  [voice 30937]
+        …んがっ！？
+
+#0019  Toji トウジ  [voice 30939]
+        うあっ…！？
+
+#0020  Toji トウジ  [voice 30939]
+        うあっ…！？
+
+#0021  --- IF [cmd 23: Kaworu] go to #0022, else go to #0026
+
+#0022  --- one of the next 3 lines plays  [cmd 9]
+
+#0023  Kaworu カヲル  [voice 30940]
+        ………うっ！
+
+#0024  Kaworu カヲル  [voice 30940]
+        ………うっ！
+
+#0025  Kaworu カヲル  [voice 30941]
+        ぐあっ！！
+
+======================================================================
+D018  バルディエル跳び蹴りダメージデモ
+======================================================================
+
+#0000  --- [cmd 135: 1]
+
+#0001  --- IF [cmd 23: Shinji] go to #0002, else go to #0006
+
+#0002  --- one of the next 3 lines plays  [cmd 9]
+
+#0003  Shinji シンジ  [voice 30943]
+        わぁぁっ！
+
+#0004  Shinji シンジ  [voice 30943]
+        わぁぁっ！
+
+#0005  Shinji シンジ  [voice 30943]
+        わぁぁっ！
+
+#0006  --- IF [cmd 23: Asuka] go to #0007, else go to #0011
+
+#0007  --- one of the next 3 lines plays  [cmd 9]
+
+#0008  Asuka アスカ  [voice 30946]
+        キャー！
+
+#0009  Asuka アスカ  [voice 30946]
+        キャー！
+
+#0010  Asuka アスカ  [voice 30946]
+        キャー！
+
+#0011  --- IF [cmd 23: Rei] go to #0012, else go to #0016
+
+#0012  --- one of the next 3 lines plays  [cmd 9]
+
+#0013  Rei レイ  [voice 30949]
+        ……っ！
+
+#0014  Rei レイ  [voice 30949]
+        ……っ！
+
+#0015  Rei レイ  [voice 30949]
+        ……っ！
+
+#0016  --- IF [cmd 23: Kaworu] go to #0017, else go to #0021
+
+#0017  --- one of the next 3 lines plays  [cmd 9]
+
+#0018  Kaworu カヲル  [voice 30952]
+        ………うっ！
+
+#0019  Kaworu カヲル  [voice 30952]
+        ………うっ！
+
+#0020  Kaworu カヲル  [voice 30952]
+        ………うっ！
+
+======================================================================
+D019  スナイパーライフル攻撃デモ
+======================================================================
+
+#0000  --- [cmd 135: 1]
+
+#0001  --- IF [cmd 23: Shinji] go to #0002, else go to #0006
+
+#0002  --- one of the next 3 lines plays  [cmd 9]
+
+#0003  Shinji シンジ  [voice 30955]
+        このぉ！
+
+#0004  Shinji シンジ  [voice 30956]
+        行けぇ！！
+
+#0005  Shinji シンジ  [voice 30957]
+        よぉし！！
+
+#0006  --- IF [cmd 23: Asuka] go to #0007, else go to #0011
+
+#0007  --- one of the next 3 lines plays  [cmd 9]
+
+#0008  Asuka アスカ  [voice 30958]
+        見てらっしゃい！！
+
+#0009  Asuka アスカ  [voice 30959]
+        覚悟なさい！！
+
+#0010  Asuka アスカ  [voice 30960]
+        これでも食らえ！！
+
+#0011  --- IF [cmd 23: Rei] go to #0012, else go to #0016
+
+#0012  --- one of the next 3 lines plays  [cmd 9]
+
+#0013  Rei レイ  [voice 30961]
+        零号機、行きます…。
+
+#0014  Rei レイ  [voice 30962]
+        今だわ…。
+
+#0015  Rei レイ  [voice 30963]
+        捉えた…。
+
+#0016  --- IF [cmd 23: Toji] go to #0017, else go to #0021
+
+#0017  --- one of the next 3 lines plays  [cmd 9]
+
+#0018  Toji トウジ  [voice 30964]
+        しばいたるわ！！
+
+#0019  Toji トウジ  [voice 30965]
+        見とれよ、ワレェ！！
+
+#0020  Toji トウジ  [voice 30966]
+        いっちょ、いわしたろか！！
+
+#0021  --- IF [cmd 23: Kaworu] go to #0022, else go to #0026
+
+#0022  --- one of the next 3 lines plays  [cmd 9]
+
+#0023  Kaworu カヲル  [voice 30967]
+        今だ…。
+
+#0024  Kaworu カヲル  [voice 30968]
+        手加減なしだよ…。
+
+#0025  Kaworu カヲル  [voice 30969]
+        チャンス！！
+
+======================================================================
+D021  バルディエルタックルダメージデモ
+======================================================================
+
+#0000  --- [cmd 135: 1]
+
+#0001  --- IF [cmd 23: Shinji] go to #0002, else go to #0006
+
+#0002  --- one of the next 3 lines plays  [cmd 9]
+
+#0003  Shinji シンジ  [voice 30970]
+        わぁぁっ！
+
+#0004  Shinji シンジ  [voice 30971]
+        くぁぁっ！！
+
+#0005  Shinji シンジ  [voice 30970]
+        わぁぁっ！
+
+#0006  --- IF [cmd 23: Asuka] go to #0007, else go to #0011
+
+#0007  --- one of the next 3 lines plays  [cmd 9]
+
+#0008  Asuka アスカ  [voice 30973]
+        キャー！
+
+#0009  Asuka アスカ  [voice 30974]
+        きゃうッ！！
+
+#0010  Asuka アスカ  [voice 30973]
+        キャー！
+
+#0011  --- IF [cmd 23: Rei] go to #0012, else go to #0016
+
+#0012  --- one of the next 3 lines plays  [cmd 9]
+
+#0013  Rei レイ  [voice 30976]
+        ……っ！
+
+#0014  Rei レイ  [voice 30977]
+        きゃぁぁぁ…！！
+
+#0015  Rei レイ  [voice 30978]
+        くっ…！！
+
+#0016  --- IF [cmd 23: Kaworu] go to #0017, else go to #0021
+
+#0017  --- one of the next 3 lines plays  [cmd 9]
+
+#0018  Kaworu カヲル  [voice 30979]
+        ………うっ！
+
+#0019  Kaworu カヲル  [voice 30979]
+        ………うっ！
+
+#0020  Kaworu カヲル  [voice 30980]
+        ぐあっ！！
+
+======================================================================
+D022  バルベアクローダメージデモ
+======================================================================
+
+#0000  --- [cmd 135: 1]
+
+#0001  --- IF [cmd 23: Shinji] go to #0002, else go to #0006
+
+#0002  --- one of the next 3 lines plays  [cmd 9]
+
+#0003  Shinji シンジ  [voice 30982]
+        わぁぁっ！
+
+#0004  Shinji シンジ  [voice 30983]
+        くぁぁっ！！
+
+#0005  Shinji シンジ  [voice 30982]
+        わぁぁっ！
+
+#0006  --- IF [cmd 23: Asuka] go to #0007, else go to #0011
+
+#0007  --- one of the next 3 lines plays  [cmd 9]
+
+#0008  Asuka アスカ  [voice 30985]
+        キャー！
+
+#0009  Asuka アスカ  [voice 30986]
+        きゃうッ！！
+
+#0010  Asuka アスカ  [voice 30985]
+        キャー！
+
+#0011  --- IF [cmd 23: Rei] go to #0012, else go to #0016
+
+#0012  --- one of the next 3 lines plays  [cmd 9]
+
+#0013  Rei レイ  [voice 30988]
+        ……っ！
+
+#0014  Rei レイ  [voice 30989]
+        きゃぁぁぁ…！！
+
+#0015  Rei レイ  [voice 30990]
+        くっ…！！
+
+#0016  --- IF [cmd 23: Kaworu] go to #0017, else go to #0021
+
+#0017  --- one of the next 3 lines plays  [cmd 9]
+
+#0018  Kaworu カヲル  [voice 30991]
+        ………うっ！
+
+#0019  Kaworu カヲル  [voice 30991]
+        ………うっ！
+
+#0020  Kaworu カヲル  [voice 30992]
+        ぐあっ！！
+
+======================================================================
+D023  バルディエルキックメージデモ
+======================================================================
+
+#0000  --- [cmd 135: 1]
+
+#0001  --- IF [cmd 23: Shinji] go to #0002, else go to #0006
+
+#0002  --- one of the next 3 lines plays  [cmd 9]
+
+#0003  Shinji シンジ  [voice 30994]
+        わぁぁっ！
+
+#0004  Shinji シンジ  [voice 30995]
+        くぁぁっ！！
+
+#0005  Shinji シンジ  [voice 30994]
+        わぁぁっ！
+
+#0006  --- IF [cmd 23: Asuka] go to #0007, else go to #0011
+
+#0007  --- one of the next 3 lines plays  [cmd 9]
+
+#0008  Asuka アスカ  [voice 30997]
+        キャー！
+
+#0009  Asuka アスカ  [voice 30998]
+        きゃうッ！！
+
+#0010  Asuka アスカ  [voice 30997]
+        キャー！
+
+#0011  --- IF [cmd 23: Rei] go to #0012, else go to #0016
+
+#0012  --- one of the next 3 lines plays  [cmd 9]
+
+#0013  Rei レイ  [voice 31000]
+        ……っ！
+
+#0014  Rei レイ  [voice 31001]
+        きゃぁぁぁ…！！
+
+#0015  Rei レイ  [voice 31002]
+        くっ…！！
+
+#0016  --- IF [cmd 23: Kaworu] go to #0017, else go to #0021
+
+#0017  --- one of the next 3 lines plays  [cmd 9]
+
+#0018  Kaworu カヲル  [voice 31003]
+        ………うっ！
+
+#0019  Kaworu カヲル  [voice 31003]
+        ………うっ！
+
+#0020  Kaworu カヲル  [voice 31004]
+        ぐあっ！！
+
+======================================================================
+D024  シャムシエル ムチ貫きダメージデモ
+======================================================================
+
+#0000  --- [cmd 135: 1]
+
+#0001  --- IF [cmd 23: Shinji] go to #0002, else go to #0006
+
+#0002  --- one of the next 3 lines plays  [cmd 9]
+
+#0003  Shinji シンジ  [voice 31006]
+        わぁぁっ！
+
+#0004  Shinji シンジ  [voice 31006]
+        わぁぁっ！
+
+#0005  Shinji シンジ  [voice 31006]
+        わぁぁっ！
+
+#0006  --- IF [cmd 23: Asuka] go to #0007, else go to #0011
+
+#0007  --- one of the next 3 lines plays  [cmd 9]
+
+#0008  Asuka アスカ  [voice 31009]
+        キャー！
+
+#0009  Asuka アスカ  [voice 31009]
+        キャー！
+
+#0010  Asuka アスカ  [voice 31009]
+        キャー！
+
+#0011  --- IF [cmd 23: Rei] go to #0012, else go to #0016
+
+#0012  --- one of the next 3 lines plays  [cmd 9]
+
+#0013  Rei レイ  [voice 31012]
+        ……っ！
+
+#0014  Rei レイ  [voice 31013]
+        きゃぁぁぁ…！！
+
+#0015  Rei レイ  [voice 31014]
+        くっ…！！
+
+#0016  --- IF [cmd 23: Toji] go to #0017, else go to #0021
+
+#0017  --- one of the next 3 lines plays  [cmd 9]
+
+#0018  Toji トウジ  [voice 31015]
+        …んがっ！？
+
+#0019  Toji トウジ  [voice 31017]
+        うあっ…！？
+
+#0020  Toji トウジ  [voice 31017]
+        うあっ…！？
+
+#0021  --- IF [cmd 23: Kaworu] go to #0022, else go to #0026
+
+#0022  --- one of the next 3 lines plays  [cmd 9]
+
+#0023  Kaworu カヲル  [voice 31018]
+        ………うっ！
+
+#0024  Kaworu カヲル  [voice 31018]
+        ………うっ！
+
+#0025  Kaworu カヲル  [voice 31019]
+        ぐあっ！！
+
+======================================================================
+D025  シャムシエル ムチ叩きダメージデモ
+======================================================================
+
+#0000  --- [cmd 135: 1]
+
+#0001  --- IF [cmd 23: Shinji] go to #0002, else go to #0006
+
+#0002  --- one of the next 3 lines plays  [cmd 9]
+
+#0003  Shinji シンジ  [voice 31021]
+        わぁぁっ！
+
+#0004  Shinji シンジ  [voice 31022]
+        くぁぁっ！！
+
+#0005  Shinji シンジ  [voice 31021]
+        わぁぁっ！
+
+#0006  --- IF [cmd 23: Asuka] go to #0007, else go to #0011
+
+#0007  --- one of the next 3 lines plays  [cmd 9]
+
+#0008  Asuka アスカ  [voice 31024]
+        キャー！
+
+#0009  Asuka アスカ  [voice 31025]
+        きゃうッ！！
+
+#0010  Asuka アスカ  [voice 31026]
+        あああああッ…！！
+
+#0011  --- IF [cmd 23: Rei] go to #0012, else go to #0016
+
+#0012  --- one of the next 3 lines plays  [cmd 9]
+
+#0013  Rei レイ  [voice 31027]
+        ……っ！
+
+#0014  Rei レイ  [voice 31028]
+        きゃぁぁぁ…！！
+
+#0015  Rei レイ  [voice 31029]
+        くっ…！！
+
+#0016  --- IF [cmd 23: Toji] go to #0017, else go to #0021
+
+#0017  --- one of the next 3 lines plays  [cmd 9]
+
+#0018  Toji トウジ  [voice 31030]
+        …んがっ！？
+
+#0019  Toji トウジ  [voice 31032]
+        うあっ…！？
+
+#0020  Toji トウジ  [voice 31032]
+        うあっ…！？
+
+#0021  --- IF [cmd 23: Kaworu] go to #0022, else go to #0026
+
+#0022  --- one of the next 3 lines plays  [cmd 9]
+
+#0023  Kaworu カヲル  [voice 31033]
+        ………うっ！
+
+#0024  Kaworu カヲル  [voice 31033]
+        ………うっ！
+
+#0025  Kaworu カヲル  [voice 31034]
+        ぐあっ！！
+
+======================================================================
+D040  都市型ポジトロンスナイパーライフル攻撃デモ
+======================================================================
+
+#0000  --- [cmd 135: 1]
+
+#0001  --- IF [cmd 23: Shinji] go to #0002, else go to #0006
+
+#0002  --- one of the next 3 lines plays  [cmd 9]
+
+#0003  Shinji シンジ  [voice 31036]
+        このぉ！
+
+#0004  Shinji シンジ  [voice 31037]
+        行けぇ！！
+
+#0005  Shinji シンジ  [voice 31038]
+        よぉし！！
+
+#0006  --- IF [cmd 23: Asuka] go to #0007, else go to #0011
+
+#0007  --- one of the next 3 lines plays  [cmd 9]
+
+#0008  Asuka アスカ  [voice 31039]
+        見てらっしゃい！！
+
+#0009  Asuka アスカ  [voice 31040]
+        覚悟なさい！！
+
+#0010  Asuka アスカ  [voice 31041]
+        これでも食らえ！！
+
+#0011  --- IF [cmd 23: Rei] go to #0012, else go to #0016
+
+#0012  --- one of the next 3 lines plays  [cmd 9]
+
+#0013  Rei レイ  [voice 31044]
+        捉えた…。
+
+#0014  Rei レイ  [voice 31043]
+        今だわ…。
+
+#0015  Rei レイ  [voice 31044]
+        捉えた…。
+
+#0016  --- IF [cmd 23: Toji] go to #0017, else go to #0021
+
+#0017  --- one of the next 3 lines plays  [cmd 9]
+
+#0018  Toji トウジ  [voice 31045]
+        しばいたるわ！！
+
+#0019  Toji トウジ  [voice 31046]
+        見とれよ、ワレェ！！
+
+#0020  Toji トウジ  [voice 31047]
+        いっちょ、いわしたろか！！
+
+#0021  --- IF [cmd 23: Kaworu] go to #0022, else go to #0026
+
+#0022  --- one of the next 3 lines plays  [cmd 9]
+
+#0023  Kaworu カヲル  [voice 31048]
+        今だ…。
+
+#0024  Kaworu カヲル  [voice 31049]
+        手加減なしだよ…。
+
+#0025  Kaworu カヲル  [voice 31050]
+        チャンス！！
+
+======================================================================
+D045  ドグマ落下時 弐号機パンチ攻撃ダメージデモ
+======================================================================
+
+#0000  --- [cmd 135: 1]
+
+#0001  --- IF [cmd 23: Shinji] go to #0002, else go to #0006
+
+#0002  --- one of the next 3 lines plays  [cmd 9]
+
+#0003  Shinji シンジ  [voice 31051]
+        わぁぁっ！
+
+#0004  Shinji シンジ  [voice 31052]
+        くぁぁっ！！
+
+#0005  Shinji シンジ  [voice 31051]
+        わぁぁっ！
+
+======================================================================
+D047  ドグマ落下時 弐号機ナイフ攻撃ダメージデモ
+======================================================================
+
+#0000  --- [cmd 135: 1]
+
+#0001  --- IF [cmd 23: Shinji] go to #0002, else go to #0006
+
+#0002  --- one of the next 3 lines plays  [cmd 9]
+
+#0003  Shinji シンジ  [voice 31054]
+        わぁぁっ！
+
+#0004  Shinji シンジ  [voice 31055]
+        くぁぁっ！！
+
+#0005  Shinji シンジ  [voice 31055]
+        くぁぁっ！！
+
+======================================================================
+D051  ゼルエル 腕カッターダメージデモ
+======================================================================
+
+#0000  --- [cmd 135: 1]
+
+#0001  --- IF [cmd 23: Shinji] go to #0002, else go to #0006
+
+#0002  --- one of the next 3 lines plays  [cmd 9]
+
+#0003  Shinji シンジ  [voice 31057]
+        わぁぁっ！
+
+#0004  Shinji シンジ  [voice 31058]
+        くぁぁっ！！
+
+#0005  Shinji シンジ  [voice 31057]
+        わぁぁっ！
+
+#0006  --- IF [cmd 23: Asuka] go to #0007, else go to #0011
+
+#0007  --- one of the next 3 lines plays  [cmd 9]
+
+#0008  Asuka アスカ  [voice 31060]
+        キャー！
+
+#0009  Asuka アスカ  [voice 31061]
+        きゃうッ！！
+
+#0010  Asuka アスカ  [voice 31062]
+        あああああッ…！！
+
+#0011  --- IF [cmd 23: Rei] go to #0012, else go to #0016
+
+#0012  --- one of the next 3 lines plays  [cmd 9]
+
+#0013  Rei レイ  [voice 31063]
+        ……っ！
+
+#0014  Rei レイ  [voice 31064]
+        きゃぁぁぁ…！！
+
+#0015  Rei レイ  [voice 31065]
+        くっ…！！
+
+#0016  --- IF [cmd 23: Toji] go to #0017, else go to #0021
+
+#0017  --- one of the next 3 lines plays  [cmd 9]
+
+#0018  Toji トウジ  [voice 31066]
+        …んがっ！？
+
+#0019  Toji トウジ  [voice 31068]
+        うあっ…！？
+
+#0020  Toji トウジ  [voice 31068]
+        うあっ…！？
+
+#0021  --- IF [cmd 23: Kaworu] go to #0022, else go to #0026
+
+#0022  --- one of the next 3 lines plays  [cmd 9]
+
+#0023  Kaworu カヲル  [voice 31069]
+        ………うっ！
+
+#0024  Kaworu カヲル  [voice 31069]
+        ………うっ！
+
+#0025  Kaworu カヲル  [voice 31070]
+        ぐあっ！！
+
+======================================================================
+D052  ゼルエル 怪光線ダメージデモ
+======================================================================
+
+#0000  --- [cmd 135: 1]
+
+#0001  --- IF [cmd 23: Shinji] go to #0002, else go to #0006
+
+#0002  --- one of the next 3 lines plays  [cmd 9]
+
+#0003  Shinji シンジ  [voice 31072]
+        わぁぁっ！
+
+#0004  Shinji シンジ  [voice 31073]
+        くぁぁっ！！
+
+#0005  Shinji シンジ  [voice 31073]
+        くぁぁっ！！
+
+#0006  --- IF [cmd 23: Asuka] go to #0007, else go to #0011
+
+#0007  --- one of the next 3 lines plays  [cmd 9]
+
+#0008  Asuka アスカ  [voice 31075]
+        キャー！
+
+#0009  Asuka アスカ  [voice 31076]
+        きゃうッ！！
+
+#0010  Asuka アスカ  [voice 31077]
+        あああああッ…！！
+
+#0011  --- IF [cmd 23: Rei] go to #0012, else go to #0016
+
+#0012  --- one of the next 3 lines plays  [cmd 9]
+
+#0013  Rei レイ  [voice 31078]
+        ……っ！
+
+#0014  Rei レイ  [voice 31079]
+        きゃぁぁぁ…！！
+
+#0015  Rei レイ  [voice 31080]
+        くっ…！！
+
+#0016  --- IF [cmd 23: Toji] go to #0017, else go to #0021
+
+#0017  --- one of the next 3 lines plays  [cmd 9]
+
+#0018  Toji トウジ  [voice 31081]
+        …んがっ！？
+
+#0019  Toji トウジ  [voice 31083]
+        うあっ…！？
+
+#0020  Toji トウジ  [voice 31083]
+        うあっ…！？
+
+#0021  --- IF [cmd 23: Kaworu] go to #0022, else go to #0026
+
+#0022  --- one of the next 3 lines plays  [cmd 9]
+
+#0023  Kaworu カヲル  [voice 31084]
+        ………うっ！
+
+#0024  Kaworu カヲル  [voice 31084]
+        ………うっ！
+
+#0025  Kaworu カヲル  [voice 31085]
+        ぐあっ！！
+
+======================================================================
+D055  マトリエル 溶解液射出ダメージデモ
+======================================================================
+
+#0000  --- [cmd 135: 1]
+
+#0001  --- IF [cmd 23: Shinji] go to #0002, else go to #0006
+
+#0002  --- one of the next 3 lines plays  [cmd 9]
+
+#0003  Shinji シンジ  [voice 31102]
+        わぁぁっ！
+
+#0004  Shinji シンジ  [voice 31103]
+        くぁぁっ！！
+
+#0005  Shinji シンジ  [voice 31103]
+        くぁぁっ！！
+
+#0006  --- IF [cmd 23: Asuka] go to #0007, else go to #0011
+
+#0007  --- one of the next 3 lines plays  [cmd 9]
+
+#0008  Asuka アスカ  [voice 31105]
+        キャー！
+
+#0009  Asuka アスカ  [voice 31106]
+        きゃうッ！！
+
+#0010  Asuka アスカ  [voice 31105]
+        キャー！
+
+#0011  --- IF [cmd 23: Rei] go to #0012, else go to #0016
+
+#0012  --- one of the next 3 lines plays  [cmd 9]
+
+#0013  Rei レイ  [voice 31108]
+        ……っ！
+
+#0014  Rei レイ  [voice 31109]
+        きゃぁぁぁ…！！
+
+#0015  Rei レイ  [voice 31110]
+        くっ…！！
+
+#0016  --- IF [cmd 23: Toji] go to #0017, else go to #0021
+
+#0017  --- one of the next 3 lines plays  [cmd 9]
+
+#0018  Toji トウジ  [voice 31111]
+        …んがっ！？
+
+#0019  Toji トウジ  [voice 31113]
+        うあっ…！？
+
+#0020  Toji トウジ  [voice 31113]
+        うあっ…！？
+
+#0021  --- IF [cmd 23: Kaworu] go to #0022, else go to #0026
+
+#0022  --- one of the next 3 lines plays  [cmd 9]
+
+#0023  Kaworu カヲル  [voice 31114]
+        ………うっ！
+
+#0024  Kaworu カヲル  [voice 31114]
+        ………うっ！
+
+#0025  Kaworu カヲル  [voice 31115]
+        ぐあっ！！
+
+======================================================================
+D056  ラミエルレーザー射出ダメージデモ
+======================================================================
+
+#0000  --- [cmd 135: 1]
+
+#0001  --- IF [cmd 23: Shinji] go to #0002, else go to #0006
+
+#0002  --- one of the next 3 lines plays  [cmd 9]
+
+#0003  Shinji シンジ  [voice 31117]
+        わぁぁっ！
+
+#0004  Shinji シンジ  [voice 31118]
+        くぁぁっ！！
+
+#0005  Shinji シンジ  [voice 31118]
+        くぁぁっ！！
+
+#0006  --- IF [cmd 23: Asuka] go to #0007, else go to #0011
+
+#0007  --- one of the next 3 lines plays  [cmd 9]
+
+#0008  Asuka アスカ  [voice 31120]
+        キャー！
+
+#0009  Asuka アスカ  [voice 31121]
+        きゃうッ！！
+
+#0010  Asuka アスカ  [voice 31122]
+        あああああッ…！！
+
+#0011  --- IF [cmd 23: Rei] go to #0012, else go to #0016
+
+#0012  --- one of the next 3 lines plays  [cmd 9]
+
+#0013  Rei レイ  [voice 31123]
+        ……っ！
+
+#0014  Rei レイ  [voice 31124]
+        きゃぁぁぁ…！！
+
+#0015  Rei レイ  [voice 31125]
+        くっ…！！
+
+#0016  --- IF [cmd 23: Toji] go to #0017, else go to #0021
+
+#0017  --- one of the next 3 lines plays  [cmd 9]
+
+#0018  Toji トウジ  [voice 31126]
+        …んがっ！？
+
+#0019  Toji トウジ  [voice 31128]
+        うあっ…！？
+
+#0020  Toji トウジ  [voice 31128]
+        うあっ…！？
+
+#0021  --- IF [cmd 23: Kaworu] go to #0022, else go to #0026
+
+#0022  --- one of the next 3 lines plays  [cmd 9]
+
+#0023  Kaworu カヲル  [voice 31129]
+        ………うっ！
+
+#0024  Kaworu カヲル  [voice 31129]
+        ………うっ！
+
+#0025  Kaworu カヲル  [voice 31130]
+        ぐあっ！！
+
+======================================================================
+D059  新型ＥＶＡ 引っ掻き攻撃デモ
+======================================================================
+
+#0000  --- [cmd 135: 1]
+
+#0001  --- IF [cmd 23: Shinji] go to #0002, else go to #0006
+
+#0002  --- one of the next 3 lines plays  [cmd 9]
+
+#0003  Shinji シンジ  [voice 31132]
+        このぉ！
+
+#0004  Shinji シンジ  [voice 31133]
+        行けぇ！！
+
+#0005  Shinji シンジ  [voice 31134]
+        よぉし！！
+
+======================================================================
+D060  プロググダガー切り裂き攻撃デモ
+======================================================================
+
+#0000  --- [cmd 135: 1]
+
+#0001  --- IF [cmd 23: Shinji] go to #0002, else go to #0006
+
+#0002  --- one of the next 3 lines plays  [cmd 9]
+
+#0003  Shinji シンジ  [voice 31135]
+        このぉ！
+
+#0004  Shinji シンジ  [voice 31136]
+        行けぇ！！
+
+#0005  Shinji シンジ  [voice 31137]
+        よぉし！！
+
+======================================================================
+D061  プロググダガー突き刺し攻撃デモ
+======================================================================
+
+#0000  --- [cmd 135: 1]
+
+#0001  --- IF [cmd 23: Shinji] go to #0002, else go to #0006
+
+#0002  --- one of the next 3 lines plays  [cmd 9]
+
+#0003  Shinji シンジ  [voice 31138]
+        このぉ！
+
+#0004  Shinji シンジ  [voice 31139]
+        行けぇ！！
+
+#0005  Shinji シンジ  [voice 31140]
+        よぉし！！
+
+======================================================================
+D062  インパクトボルト攻撃デモ
+======================================================================
+
+#0000  --- [cmd 135: 1]
+
+#0001  --- IF [cmd 23: Shinji] go to #0002, else go to #0006
+
+#0002  --- one of the next 3 lines plays  [cmd 9]
+
+#0003  Shinji シンジ  [voice 31141]
+        このぉ！
+
+#0004  Shinji シンジ  [voice 31142]
+        行けぇ！！
+
+#0005  Shinji シンジ  [voice 31143]
+        よぉし！！
+
+======================================================================
+D066  ＡＴＦアタック（暴走ちゃうよ）攻撃デモ
+======================================================================
+
+#0000  --- [cmd 135: 1]
+
+#0001  --- IF [cmd 23: Shinji] go to #0002, else go to #0006
+
+#0002  --- one of the next 3 lines plays  [cmd 9]
+
+#0003  Shinji シンジ  [voice 31144]
+        このぉ！
+
+#0004  Shinji シンジ  [voice 31145]
+        行けぇ！！
+
+#0005  Shinji シンジ  [voice 31146]
+        よぉし！！
+
+#0006  --- IF [cmd 23: Asuka] go to #0007, else go to #0011
+
+#0007  --- one of the next 3 lines plays  [cmd 9]
+
+#0008  Asuka アスカ  [voice 31147]
+        見てらっしゃい！！
+
+#0009  Asuka アスカ  [voice 31148]
+        覚悟なさい！！
+
+#0010  Asuka アスカ  [voice 31149]
+        これでも食らえ！！
+
+#0011  --- IF [cmd 23: Rei] go to #0012, else go to #0016
+
+#0012  --- one of the next 3 lines plays  [cmd 9]
+
+#0013  Rei レイ  [voice 31151]
+        今だわ…。
+
+#0014  Rei レイ  [voice 31151]
+        今だわ…。
+
+#0015  Rei レイ  [voice 31152]
+        捉えた…。
+
+#0016  --- IF [cmd 23: Toji] go to #0017, else go to #0021
+
+#0017  --- one of the next 3 lines plays  [cmd 9]
+
+#0018  Toji トウジ  [voice 31153]
+        しばいたるわ！！
+
+#0019  Toji トウジ  [voice 31154]
+        見とれよ、ワレェ！！
+
+#0020  Toji トウジ  [voice 31155]
+        いっちょ、いわしたろか！！
+
+#0021  --- IF [cmd 23: Kaworu] go to #0022, else go to #0026
+
+#0022  --- one of the next 3 lines plays  [cmd 9]
+
+#0023  Kaworu カヲル  [voice 31156]
+        今だ…。
+
+#0024  Kaworu カヲル  [voice 31157]
+        手加減なしだよ…。
+
+#0025  Kaworu カヲル  [voice 31158]
+        チャンス！！
+
+======================================================================
+D067  マステマ斬り付け攻撃デモ
+======================================================================
+
+#0000  --- [cmd 135: 1]
+
+#0001  --- IF [cmd 23: Shinji] go to #0002, else go to #0006
+
+#0002  --- one of the next 3 lines plays  [cmd 9]
+
+#0003  Shinji シンジ  [voice 31159]
+        このぉ！
+
+#0004  Shinji シンジ  [voice 31160]
+        行けぇ！！
+
+#0005  Shinji シンジ  [voice 31161]
+        よぉし！！
+
+#0006  --- IF [cmd 23: Asuka] go to #0007, else go to #0011
+
+#0007  --- one of the next 3 lines plays  [cmd 9]
+
+#0008  Asuka アスカ  [voice 31162]
+        見てらっしゃい！！
+
+#0009  Asuka アスカ  [voice 31163]
+        覚悟なさい！！
+
+#0010  Asuka アスカ  [voice 31164]
+        これでも食らえ！！
+
+#0011  --- IF [cmd 23: Rei] go to #0012, else go to #0016
+
+#0012  --- one of the next 3 lines plays  [cmd 9]
+
+#0013  Rei レイ  [voice 31165]
+        零号機、行きます…。
+
+#0014  Rei レイ  [voice 31166]
+        今だわ…。
+
+#0015  Rei レイ  [voice 31167]
+        捉えた…。
+
+#0016  --- IF [cmd 23: Toji] go to #0017, else go to #0021
+
+#0017  --- one of the next 3 lines plays  [cmd 9]
+
+#0018  Toji トウジ  [voice 31168]
+        しばいたるわ！！
+
+#0019  Toji トウジ  [voice 31169]
+        見とれよ、ワレェ！！
+
+#0020  Toji トウジ  [voice 31170]
+        いっちょ、いわしたろか！！
+
+#0021  --- IF [cmd 23: Kaworu] go to #0022, else go to #0026
+
+#0022  --- one of the next 3 lines plays  [cmd 9]
+
+#0023  Kaworu カヲル  [voice 31171]
+        今だ…。
+
+#0024  Kaworu カヲル  [voice 31172]
+        手加減なしだよ…。
+
+#0025  Kaworu カヲル  [voice 31173]
+        チャンス！！
+
+======================================================================
+D068  マステマ射撃攻撃デモ
+======================================================================
+
+#0000  --- [cmd 135: 1]
+
+#0001  --- IF [cmd 23: Shinji] go to #0002, else go to #0006
+
+#0002  --- one of the next 3 lines plays  [cmd 9]
+
+#0003  Shinji シンジ  [voice 31174]
+        このぉ！
+
+#0004  Shinji シンジ  [voice 31175]
+        行けぇ！！
+
+#0005  Shinji シンジ  [voice 31176]
+        よぉし！！
+
+#0006  --- IF [cmd 23: Asuka] go to #0007, else go to #0011
+
+#0007  --- one of the next 3 lines plays  [cmd 9]
+
+#0008  Asuka アスカ  [voice 31177]
+        見てらっしゃい！！
+
+#0009  Asuka アスカ  [voice 31178]
+        覚悟なさい！！
+
+#0010  Asuka アスカ  [voice 31179]
+        これでも食らえ！！
+
+#0011  --- IF [cmd 23: Rei] go to #0012, else go to #0016
+
+#0012  --- one of the next 3 lines plays  [cmd 9]
+
+#0013  Rei レイ  [voice 31180]
+        零号機、行きます…。
+
+#0014  Rei レイ  [voice 31181]
+        今だわ…。
+
+#0015  Rei レイ  [voice 31182]
+        捉えた…。
+
+#0016  --- IF [cmd 23: Toji] go to #0017, else go to #0021
+
+#0017  --- one of the next 3 lines plays  [cmd 9]
+
+#0018  Toji トウジ  [voice 31183]
+        しばいたるわ！！
+
+#0019  Toji トウジ  [voice 31184]
+        見とれよ、ワレェ！！
+
+#0020  Toji トウジ  [voice 31185]
+        いっちょ、いわしたろか！！
+
+#0021  --- IF [cmd 23: Kaworu] go to #0022, else go to #0026
+
+#0022  --- one of the next 3 lines plays  [cmd 9]
+
+#0023  Kaworu カヲル  [voice 31186]
+        今だ…。
+
+#0024  Kaworu カヲル  [voice 31187]
+        手加減なしだよ…。
+
+#0025  Kaworu カヲル  [voice 31188]
+        チャンス！！
+
+======================================================================
+D075  Ｎ２ミサイルデモ攻撃デモ
+======================================================================
+
+#0000  --- [cmd 135: 1]
+
+#0001  --- IF [cmd 23: Shinji] go to #0002, else go to #0006
+
+#0002  --- one of the next 3 lines plays  [cmd 9]
+
+#0003  Shinji シンジ  [voice 31189]
+        このぉ！
+
+#0004  Shinji シンジ  [voice 31190]
+        行けぇ！！
+
+#0005  Shinji シンジ  [voice 31191]
+        よぉし！！
+
+#0006  --- IF [cmd 23: Asuka] go to #0007, else go to #0011
+
+#0007  --- one of the next 3 lines plays  [cmd 9]
+
+#0008  Asuka アスカ  [voice 31192]
+        見てらっしゃい！！
+
+#0009  Asuka アスカ  [voice 31193]
+        覚悟なさい！！
+
+#0010  Asuka アスカ  [voice 31194]
+        これでも食らえ！！
+
+#0011  --- IF [cmd 23: Rei] go to #0012, else go to #0016
+
+#0012  --- one of the next 3 lines plays  [cmd 9]
+
+#0013  Rei レイ  [voice 31195]
+        零号機、行きます…。
+
+#0014  Rei レイ  [voice 31196]
+        今だわ…。
+
+#0015  Rei レイ  [voice 31197]
+        捉えた…。
+
+#0016  --- IF [cmd 23: Toji] go to #0017, else go to #0021
+
+#0017  --- one of the next 3 lines plays  [cmd 9]
+
+#0018  Toji トウジ  [voice 31198]
+        しばいたるわ！！
+
+#0019  Toji トウジ  [voice 31199]
+        見とれよ、ワレェ！！
+
+#0020  Toji トウジ  [voice 31200]
+        いっちょ、いわしたろか！！
+
+#0021  --- IF [cmd 23: Kaworu] go to #0022, else go to #0026
+
+#0022  --- one of the next 3 lines plays  [cmd 9]
+
+#0023  Kaworu カヲル  [voice 31201]
+        今だ…。
+
+#0024  Kaworu カヲル  [voice 31202]
+        手加減なしだよ…。
+
+#0025  Kaworu カヲル  [voice 31203]
+        チャンス！！
+
+======================================================================
+D076  Dual saw攻撃デモ
+======================================================================
+
+#0000  --- [cmd 135: 1]
+
+#0001  --- IF [cmd 23: Shinji] go to #0002, else go to #0006
+
+#0002  --- one of the next 3 lines plays  [cmd 9]
+
+#0003  Shinji シンジ  [voice 31204]
+        このぉ！
+
+#0004  Shinji シンジ  [voice 31205]
+        行けぇ！！
+
+#0005  Shinji シンジ  [voice 31206]
+        よぉし！！
+
+#0006  --- IF [cmd 23: Asuka] go to #0007, else go to #0011
+
+#0007  --- one of the next 3 lines plays  [cmd 9]
+
+#0008  Asuka アスカ  [voice 31207]
+        見てらっしゃい！！
+
+#0009  Asuka アスカ  [voice 31208]
+        覚悟なさい！！
+
+#0010  Asuka アスカ  [voice 31209]
+        これでも食らえ！！
+
+#0011  --- IF [cmd 23: Rei] go to #0012, else go to #0016
+
+#0012  --- one of the next 3 lines plays  [cmd 9]
+
+#0013  Rei レイ  [voice 31211]
+        今だわ…。
+
+#0014  Rei レイ  [voice 31211]
+        今だわ…。
+
+#0015  Rei レイ  [voice 31212]
+        捉えた…。
+
+#0016  --- IF [cmd 23: Toji] go to #0017, else go to #0021
+
+#0017  --- one of the next 3 lines plays  [cmd 9]
+
+#0018  Toji トウジ  [voice 31213]
+        しばいたるわ！！
+
+#0019  Toji トウジ  [voice 31214]
+        見とれよ、ワレェ！！
+
+#0020  Toji トウジ  [voice 31215]
+        いっちょ、いわしたろか！！
+
+#0021  --- IF [cmd 23: Kaworu] go to #0022, else go to #0026
+
+#0022  --- one of the next 3 lines plays  [cmd 9]
+
+#0023  Kaworu カヲル  [voice 31216]
+        今だ…。
+
+#0024  Kaworu カヲル  [voice 31217]
+        手加減なしだよ…。
+
+#0025  Kaworu カヲル  [voice 31218]
+        チャンス！！
+
+======================================================================
+D079  量産機用、量産機の剣で切り裂き（ＥＶＡ） (新型EVA) ダメージデモ
+======================================================================
+
+#0000  --- [cmd 135: 1]
+
+#0001  --- IF [cmd 23: Shinji] go to #0002, else go to #0006
+
+#0002  --- one of the next 3 lines plays  [cmd 9]
+
+#0003  Shinji シンジ  [voice 31219]
+        わぁぁっ！
+
+#0004  Shinji シンジ  [voice 31220]
+        くぁぁっ！！
+
+#0005  Shinji シンジ  [voice 31219]
+        わぁぁっ！
+
+#0006  --- IF [cmd 23: Asuka] go to #0007, else go to #0011
+
+#0007  --- one of the next 3 lines plays  [cmd 9]
+
+#0008  Asuka アスカ  [voice 31222]
+        キャー！
+
+#0009  Asuka アスカ  [voice 31223]
+        きゃうッ！！
+
+#0010  Asuka アスカ  [voice 31224]
+        あああああッ…！！
+
+#0011  --- IF [cmd 23: Rei] go to #0012, else go to #0016
+
+#0012  --- one of the next 3 lines plays  [cmd 9]
+
+#0013  Rei レイ  [voice 31225]
+        ……っ！
+
+#0014  Rei レイ  [voice 31226]
+        きゃぁぁぁ…！！
+
+#0015  Rei レイ  [voice 31227]
+        くっ…！！
+
+#0016  --- IF [cmd 23: Toji] go to #0017, else go to #0021
+
+#0017  --- one of the next 3 lines plays  [cmd 9]
+
+#0018  Toji トウジ  [voice 31228]
+        …んがっ！？
+
+#0019  Toji トウジ  [voice 31230]
+        うあっ…！？
+
+#0020  Toji トウジ  [voice 31230]
+        うあっ…！？
+
+#0021  --- IF [cmd 23: Kaworu] go to #0022, else go to #0026
+
+#0022  --- one of the next 3 lines plays  [cmd 9]
+
+#0023  Kaworu カヲル  [voice 31231]
+        ………うっ！
+
+#0024  Kaworu カヲル  [voice 31231]
+        ………うっ！
+
+#0025  Kaworu カヲル  [voice 31232]
+        ぐあっ！！
+
+======================================================================
+D080  EVA用、量産機剣切り裂き攻撃デモ
+======================================================================
+
+#0000  --- [cmd 135: 1]
+
+#0001  --- IF [cmd 23: Shinji] go to #0002, else go to #0006
+
+#0002  --- one of the next 3 lines plays  [cmd 9]
+
+#0003  Shinji シンジ  [voice 31234]
+        このぉ！
+
+#0004  Shinji シンジ  [voice 31235]
+        行けぇ！！
+
+#0005  Shinji シンジ  [voice 31236]
+        よぉし！！
+
+#0006  --- IF [cmd 23: Asuka] go to #0007, else go to #0011
+
+#0007  --- one of the next 3 lines plays  [cmd 9]
+
+#0008  Asuka アスカ  [voice 31237]
+        見てらっしゃい！！
+
+#0009  Asuka アスカ  [voice 31238]
+        覚悟なさい！！
+
+#0010  Asuka アスカ  [voice 31239]
+        これでも食らえ！！
+
+#0011  --- IF [cmd 23: Rei] go to #0012, else go to #0016
+
+#0012  --- one of the next 3 lines plays  [cmd 9]
+
+#0013  Rei レイ  [voice 31240]
+        零号機、行きます…。
+
+#0014  Rei レイ  [voice 31241]
+        今だわ…。
+
+#0015  Rei レイ  [voice 31242]
+        捉えた…。
+
+#0016  --- IF [cmd 23: Toji] go to #0017, else go to #0021
+
+#0017  --- one of the next 3 lines plays  [cmd 9]
+
+#0018  Toji トウジ  [voice 31243]
+        容赦せえへんでぇ！！
+
+#0019  Toji トウジ  [voice 31244]
+        おんどりゃああ！！
+
+#0020  Toji トウジ  [voice 31245]
+        なめんなァ！！
+
+#0021  --- IF [cmd 23: Kaworu] go to #0022, else go to #0026
+
+#0022  --- one of the next 3 lines plays  [cmd 9]
+
+#0023  Kaworu カヲル  [voice 31246]
+        今だ…。
+
+#0024  Kaworu カヲル  [voice 31247]
+        手加減なしだよ…。
+
+#0025  Kaworu カヲル  [voice 31248]
+        チャンス！！
+
+======================================================================
+D081  ロンギヌス突き刺し（ＥＶＡ） (新型EVA)ダメージデモ
+======================================================================
+
+#0000  --- [cmd 135: 1]
+
+#0001  --- IF [cmd 23: Shinji] go to #0002, else go to #0006
+
+#0002  --- one of the next 3 lines plays  [cmd 9]
+
+#0003  Shinji シンジ  [voice 31249]
+        わぁぁっ！
+
+#0004  Shinji シンジ  [voice 31249]
+        わぁぁっ！
+
+#0005  Shinji シンジ  [voice 31249]
+        わぁぁっ！
+
+#0006  --- IF [cmd 23: Asuka] go to #0007, else go to #0011
+
+#0007  --- one of the next 3 lines plays  [cmd 9]
+
+#0008  Asuka アスカ  [voice 31252]
+        キャー！
+
+#0009  Asuka アスカ  [voice 31253]
+        きゃうッ！！
+
+#0010  Asuka アスカ  [voice 31254]
+        あああああッ…！！
+
+#0011  --- IF [cmd 23: Rei] go to #0012, else go to #0016
+
+#0012  --- one of the next 3 lines plays  [cmd 9]
+
+#0013  Rei レイ  [voice 31255]
+        ……っ！
+
+#0014  Rei レイ  [voice 31256]
+        きゃぁぁぁ…！！
+
+#0015  Rei レイ  [voice 31257]
+        くっ…！！
+
+#0016  --- IF [cmd 23: Toji] go to #0017, else go to #0021
+
+#0017  --- one of the next 3 lines plays  [cmd 9]
+
+#0018  Toji トウジ  [voice 31258]
+        …んがっ！？
+
+#0019  Toji トウジ  [voice 31260]
+        うあっ…！？
+
+#0020  Toji トウジ  [voice 31260]
+        うあっ…！？
+
+#0021  --- IF [cmd 23: Kaworu] go to #0022, else go to #0026
+
+#0022  --- one of the next 3 lines plays  [cmd 9]
+
+#0023  Kaworu カヲル  [voice 31261]
+        ………うっ！
+
+#0024  Kaworu カヲル  [voice 31261]
+        ………うっ！
+
+#0025  Kaworu カヲル  [voice 31262]
+        ぐあっ！！
+
+======================================================================
+D084  ポジトロンスナイパーライフル郊外用（ジオフロント用にも流用）攻撃デモ
+======================================================================
+
+#0000  --- [cmd 135: 1]
+
+#0001  --- IF [cmd 23: Shinji] go to #0002, else go to #0006
+
+#0002  --- one of the next 3 lines plays  [cmd 9]
+
+#0003  Shinji シンジ  [voice 31264]
+        このぉ！
+
+#0004  Shinji シンジ  [voice 31265]
+        行けぇ！！
+
+#0005  Shinji シンジ  [voice 31266]
+        よぉし！！
+
+#0006  --- IF [cmd 23: Asuka] go to #0007, else go to #0011
+
+#0007  --- one of the next 3 lines plays  [cmd 9]
+
+#0008  Asuka アスカ  [voice 31267]
+        見てらっしゃい！！
+
+#0009  Asuka アスカ  [voice 31268]
+        覚悟なさい！！
+
+#0010  Asuka アスカ  [voice 31269]
+        これでも食らえ！！
+
+#0011  --- IF [cmd 23: Rei] go to #0012, else go to #0016
+
+#0012  --- one of the next 3 lines plays  [cmd 9]
+
+#0013  Rei レイ  [voice 31272]
+        捉えた…。
+
+#0014  Rei レイ  [voice 31271]
+        今だわ…。
+
+#0015  Rei レイ  [voice 31272]
+        捉えた…。
+
+#0016  --- IF [cmd 23: Toji] go to #0017, else go to #0021
+
+#0017  --- one of the next 3 lines plays  [cmd 9]
+
+#0018  Toji トウジ  [voice 31273]
+        おんどりゃああ！！
+
+#0019  Toji トウジ  [voice 31274]
+        しばいたるわ！！
+
+#0020  Toji トウジ  [voice 31275]
+        なめんなァ！！
+
+#0021  --- IF [cmd 23: Kaworu] go to #0022, else go to #0026
+
+#0022  --- one of the next 3 lines plays  [cmd 9]
+
+#0023  Kaworu カヲル  [voice 31276]
+        今だ…。
+
+#0024  Kaworu カヲル  [voice 31277]
+        手加減なしだよ…。
+
+#0025  Kaworu カヲル  [voice 31278]
+        チャンス！！
+

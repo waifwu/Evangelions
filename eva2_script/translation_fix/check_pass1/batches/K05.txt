@@ -1,0 +1,849 @@
+=== CHECK 1 ===
+id: DRAFT-BS999-0147    kind: Draft or test    scene: BS999     speaker: Rei
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [DRAFT-BS999-0144] Kaworu | JP: よくも、シンジ君を！↵僕を本気にさせたね…。 | EN: How dare you hurt Shinji-kun!↵Now you've made me serious...
+    [DRAFT-BS999-0145] Asuka | JP: キャァァァァァァ！！ | EN: Kyaaaaaaah!!
+    [DRAFT-BS999-0146] Shinji | JP: アスカッ！！↵大丈夫なの！？↵返事してよ、アスカッ！！ | EN: Asuka!!↵Are you okay!?↵Answer me, Asuka!!
+THE ROW:
+    JP: …後は任せて。
+    EN before: Angel attack, $j↵damage to Unit-02!
+    EN new: ...Leave the rest to me.
+rows after it:
+    [DRAFT-BS999-0148] Toji | JP: 惣流！！↵アホが、無茶しよってからに。↵待っとれ、カタキとったるわ！ | EN: Soryu!!↵Idiot, pulling a stunt like that.↵Just wait, I'll avenge you!
+    [DRAFT-BS999-0149] Kaworu | JP: アスカ！！↵すまない、守ってやれなくて…。 | EN: Asuka!!↵I'm sorry... I couldn't↵protect you...
+    [DRAFT-BS999-0150] Rei | JP: っくぅぅぅぅぅ！ | EN: Nnnnngh!
+the finding it should fix: (misaligned) Rei says '...Leave the rest to me.'; the English is an Angel-damage-to-Unit-02 report.
+
+=== CHECK 2 ===
+id: DRAFT-BS999-0148    kind: Draft or test    scene: BS999     speaker: Toji
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [DRAFT-BS999-0145] Asuka | JP: キャァァァァァァ！！ | EN: Kyaaaaaaah!!
+    [DRAFT-BS999-0146] Shinji | JP: アスカッ！！↵大丈夫なの！？↵返事してよ、アスカッ！！ | EN: Asuka!!↵Are you okay!?↵Answer me, Asuka!!
+    [DRAFT-BS999-0147] Rei | JP: …後は任せて。 | EN: ...Leave the rest to me.
+THE ROW:
+    JP: 惣流！！↵アホが、無茶しよってからに。↵待っとれ、カタキとったるわ！
+    EN before: Angel attack, $j↵damage to Unit-00!
+    EN new: Soryu!!↵Idiot, pulling a stunt like that.↵Just wait, I'll avenge you!
+rows after it:
+    [DRAFT-BS999-0149] Kaworu | JP: アスカ！！↵すまない、守ってやれなくて…。 | EN: Asuka!!↵I'm sorry... I couldn't↵protect you...
+    [DRAFT-BS999-0150] Rei | JP: っくぅぅぅぅぅ！ | EN: Nnnnngh!
+    [DRAFT-BS999-0151] Shinji | JP: ………綾波！？↵そこは危険だ、早く！！↵誰か、綾波を助けてよ！！ | EN: .........Ayanami!?↵It's dangerous there, hurry!!↵Someone, help Ayanami!!
+the finding it should fix: (misaligned) Toji calls out to Asuka (Soryu), scolds her recklessness and vows revenge; the English is an Angel-damage-to-Unit-00 report.
+
+=== CHECK 3 ===
+id: DRAFT-BS999-0149    kind: Draft or test    scene: BS999     speaker: Kaworu
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [DRAFT-BS999-0146] Shinji | JP: アスカッ！！↵大丈夫なの！？↵返事してよ、アスカッ！！ | EN: Asuka!!↵Are you okay!?↵Answer me, Asuka!!
+    [DRAFT-BS999-0147] Rei | JP: …後は任せて。 | EN: ...Leave the rest to me.
+    [DRAFT-BS999-0148] Toji | JP: 惣流！！↵アホが、無茶しよってからに。↵待っとれ、カタキとったるわ！ | EN: Soryu!!↵Idiot, pulling a stunt like that.↵Just wait, I'll avenge you!
+THE ROW:
+    JP: アスカ！！↵すまない、守ってやれなくて…。
+    EN before: Angel attack, $j↵damage to Unit-00!
+    EN new: Asuka!!↵I'm sorry... I couldn't↵protect you...
+rows after it:
+    [DRAFT-BS999-0150] Rei | JP: っくぅぅぅぅぅ！ | EN: Nnnnngh!
+    [DRAFT-BS999-0151] Shinji | JP: ………綾波！？↵そこは危険だ、早く！！↵誰か、綾波を助けてよ！！ | EN: .........Ayanami!?↵It's dangerous there, hurry!!↵Someone, help Ayanami!!
+    [DRAFT-BS999-0152] Asuka | JP: バカッ、↵アンタがやられる事ないのにッ！！ | EN: Idiot!↵You didn't have to be the one↵to take that hit!!
+the finding it should fix: (misaligned) Kaworu apologises to Asuka for not protecting her; the English is an Angel-damage-to-Unit-00 report.
+
+=== CHECK 4 ===
+id: DRAFT-BS999-0150    kind: Draft or test    scene: BS999     speaker: Rei
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [DRAFT-BS999-0147] Rei | JP: …後は任せて。 | EN: ...Leave the rest to me.
+    [DRAFT-BS999-0148] Toji | JP: 惣流！！↵アホが、無茶しよってからに。↵待っとれ、カタキとったるわ！ | EN: Soryu!!↵Idiot, pulling a stunt like that.↵Just wait, I'll avenge you!
+    [DRAFT-BS999-0149] Kaworu | JP: アスカ！！↵すまない、守ってやれなくて…。 | EN: Asuka!!↵I'm sorry... I couldn't↵protect you...
+THE ROW:
+    JP: っくぅぅぅぅぅ！
+    EN before: Angel attack, $j↵damage to Unit-03!
+    EN new: Nnnnngh!
+rows after it:
+    [DRAFT-BS999-0151] Shinji | JP: ………綾波！？↵そこは危険だ、早く！！↵誰か、綾波を助けてよ！！ | EN: .........Ayanami!?↵It's dangerous there, hurry!!↵Someone, help Ayanami!!
+    [DRAFT-BS999-0152] Asuka | JP: バカッ、↵アンタがやられる事ないのにッ！！ | EN: Idiot!↵You didn't have to be the one↵to take that hit!!
+    [DRAFT-BS999-0153] Toji | JP: 綾波、…くっそぉっ！！↵見とれよ、アイツにはワシが↵千倍にして返したらぁ！！ | EN: Ayanami... dammit!!↵Just watch, I'll pay that thing↵back a thousand times over!!
+the finding it should fix: (misaligned) Rei cries out in pain; the English is an Angel-damage-to-Unit-03 report.
+
+=== CHECK 5 ===
+id: DRAFT-BS999-0151    kind: Draft or test    scene: BS999     speaker: Shinji
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [DRAFT-BS999-0148] Toji | JP: 惣流！！↵アホが、無茶しよってからに。↵待っとれ、カタキとったるわ！ | EN: Soryu!!↵Idiot, pulling a stunt like that.↵Just wait, I'll avenge you!
+    [DRAFT-BS999-0149] Kaworu | JP: アスカ！！↵すまない、守ってやれなくて…。 | EN: Asuka!!↵I'm sorry... I couldn't↵protect you...
+    [DRAFT-BS999-0150] Rei | JP: っくぅぅぅぅぅ！ | EN: Nnnnngh!
+THE ROW:
+    JP: ………綾波！？↵そこは危険だ、早く！！↵誰か、綾波を助けてよ！！
+    EN before: Angel attack, $j↵damage to Unit-03!
+    EN new: .........Ayanami!?↵It's dangerous there, hurry!!↵Someone, help Ayanami!!
+rows after it:
+    [DRAFT-BS999-0152] Asuka | JP: バカッ、↵アンタがやられる事ないのにッ！！ | EN: Idiot!↵You didn't have to be the one↵to take that hit!!
+    [DRAFT-BS999-0153] Toji | JP: 綾波、…くっそぉっ！！↵見とれよ、アイツにはワシが↵千倍にして返したらぁ！！ | EN: Ayanami... dammit!!↵Just watch, I'll pay that thing↵back a thousand times over!!
+    [DRAFT-BS999-0154] Kaworu | JP: ファースト！！↵無事でいてくれ、無事で…！！ | EN: First Child!!↵Please be safe... please...!!
+the finding it should fix: (misaligned) Shinji shouts that Ayanami is in danger and begs someone to help her; the English is an Angel-damage-to-Unit-03 report.
+
+=== CHECK 6 ===
+id: DRAFT-BS999-0152    kind: Draft or test    scene: BS999     speaker: Asuka
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [DRAFT-BS999-0149] Kaworu | JP: アスカ！！↵すまない、守ってやれなくて…。 | EN: Asuka!!↵I'm sorry... I couldn't↵protect you...
+    [DRAFT-BS999-0150] Rei | JP: っくぅぅぅぅぅ！ | EN: Nnnnngh!
+    [DRAFT-BS999-0151] Shinji | JP: ………綾波！？↵そこは危険だ、早く！！↵誰か、綾波を助けてよ！！ | EN: .........Ayanami!?↵It's dangerous there, hurry!!↵Someone, help Ayanami!!
+THE ROW:
+    JP: バカッ、↵アンタがやられる事ないのにッ！！
+    EN before: Angel attack, $j↵damage to Unit-04!
+    EN new: Idiot!↵You didn't have to be the one↵to take that hit!!
+rows after it:
+    [DRAFT-BS999-0153] Toji | JP: 綾波、…くっそぉっ！！↵見とれよ、アイツにはワシが↵千倍にして返したらぁ！！ | EN: Ayanami... dammit!!↵Just watch, I'll pay that thing↵back a thousand times over!!
+    [DRAFT-BS999-0154] Kaworu | JP: ファースト！！↵無事でいてくれ、無事で…！！ | EN: First Child!!↵Please be safe... please...!!
+    [DRAFT-BS999-0155] Toji | JP: うわぁぁぁぁっ！ | EN: Waaaaaah!
+the finding it should fix: (misaligned) Asuka says 'Idiot, you didn't have to get hit!'; the English is an Angel-damage-to-Unit-04 report.
+
+=== CHECK 7 ===
+id: DRAFT-BS999-0153    kind: Draft or test    scene: BS999     speaker: Toji
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [DRAFT-BS999-0150] Rei | JP: っくぅぅぅぅぅ！ | EN: Nnnnngh!
+    [DRAFT-BS999-0151] Shinji | JP: ………綾波！？↵そこは危険だ、早く！！↵誰か、綾波を助けてよ！！ | EN: .........Ayanami!?↵It's dangerous there, hurry!!↵Someone, help Ayanami!!
+    [DRAFT-BS999-0152] Asuka | JP: バカッ、↵アンタがやられる事ないのにッ！！ | EN: Idiot!↵You didn't have to be the one↵to take that hit!!
+THE ROW:
+    JP: 綾波、…くっそぉっ！！↵見とれよ、アイツにはワシが↵千倍にして返したらぁ！！
+    EN before: Angel attack, $j↵damage to Unit-04!
+    EN new: Ayanami... dammit!!↵Just watch, I'll pay that thing↵back a thousand times over!!
+rows after it:
+    [DRAFT-BS999-0154] Kaworu | JP: ファースト！！↵無事でいてくれ、無事で…！！ | EN: First Child!!↵Please be safe... please...!!
+    [DRAFT-BS999-0155] Toji | JP: うわぁぁぁぁっ！ | EN: Waaaaaah!
+    [DRAFT-BS999-0156] Shinji | JP: トウジ！？↵大丈夫なの、トウジ！？↵ねぇ、トウジッ！！ | EN: Toji!?↵Are you okay, Toji!?↵Hey, Toji!!
+the finding it should fix: (misaligned) Toji vows to pay the enemy back a thousandfold for Ayanami; the English is an Angel-damage-to-Unit-04 report.
+
+=== CHECK 8 ===
+id: DRAFT-BS999-0154    kind: Draft or test    scene: BS999     speaker: Kaworu
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [DRAFT-BS999-0151] Shinji | JP: ………綾波！？↵そこは危険だ、早く！！↵誰か、綾波を助けてよ！！ | EN: .........Ayanami!?↵It's dangerous there, hurry!!↵Someone, help Ayanami!!
+    [DRAFT-BS999-0152] Asuka | JP: バカッ、↵アンタがやられる事ないのにッ！！ | EN: Idiot!↵You didn't have to be the one↵to take that hit!!
+    [DRAFT-BS999-0153] Toji | JP: 綾波、…くっそぉっ！！↵見とれよ、アイツにはワシが↵千倍にして返したらぁ！！ | EN: Ayanami... dammit!!↵Just watch, I'll pay that thing↵back a thousand times over!!
+THE ROW:
+    JP: ファースト！！↵無事でいてくれ、無事で…！！
+    EN before: Angel attack, $j↵damage to both Evas!
+    EN new: First Child!!↵Please be safe... please...!!
+rows after it:
+    [DRAFT-BS999-0155] Toji | JP: うわぁぁぁぁっ！ | EN: Waaaaaah!
+    [DRAFT-BS999-0156] Shinji | JP: トウジ！？↵大丈夫なの、トウジ！？↵ねぇ、トウジッ！！ | EN: Toji!?↵Are you okay, Toji!?↵Hey, Toji!!
+    [DRAFT-BS999-0157] Asuka | JP: バカ鈴原！↵私が戻るまで、死ぬんじゃないわよ、↵いいわねっ！！ | EN: Stupid Suzuhara!↵Don't you dare die before I get↵back, you hear me!!
+the finding it should fix: (misaligned) Kaworu calls out to Rei ('First!!') and prays she is safe; the English is an Angel-damage-to-both-Evas report.
+
+=== CHECK 9 ===
+id: DRAFT-BS999-0155    kind: Draft or test    scene: BS999     speaker: Toji
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [DRAFT-BS999-0152] Asuka | JP: バカッ、↵アンタがやられる事ないのにッ！！ | EN: Idiot!↵You didn't have to be the one↵to take that hit!!
+    [DRAFT-BS999-0153] Toji | JP: 綾波、…くっそぉっ！！↵見とれよ、アイツにはワシが↵千倍にして返したらぁ！！ | EN: Ayanami... dammit!!↵Just watch, I'll pay that thing↵back a thousand times over!!
+    [DRAFT-BS999-0154] Kaworu | JP: ファースト！！↵無事でいてくれ、無事で…！！ | EN: First Child!!↵Please be safe... please...!!
+THE ROW:
+    JP: うわぁぁぁぁっ！
+    EN before: Angel attack, $j↵damage to both Evas!
+    EN new: Waaaaaah!
+rows after it:
+    [DRAFT-BS999-0156] Shinji | JP: トウジ！？↵大丈夫なの、トウジ！？↵ねぇ、トウジッ！！ | EN: Toji!?↵Are you okay, Toji!?↵Hey, Toji!!
+    [DRAFT-BS999-0157] Asuka | JP: バカ鈴原！↵私が戻るまで、死ぬんじゃないわよ、↵いいわねっ！！ | EN: Stupid Suzuhara!↵Don't you dare die before I get↵back, you hear me!!
+    [DRAFT-BS999-0158] Rei | JP: 鈴原君、死んでは駄目！↵無事でいて…！！↵死なないで、死なないで…。 | EN: Suzuhara-kun, you must↵not die! Stay safe...!!↵Don't die, don't die...
+the finding it should fix: (misaligned) Toji screams; the English is an Angel-damage-to-both-Evas report.
+
+=== CHECK 10 ===
+id: DRAFT-BS999-0156    kind: Draft or test    scene: BS999     speaker: Shinji
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [DRAFT-BS999-0153] Toji | JP: 綾波、…くっそぉっ！！↵見とれよ、アイツにはワシが↵千倍にして返したらぁ！！ | EN: Ayanami... dammit!!↵Just watch, I'll pay that thing↵back a thousand times over!!
+    [DRAFT-BS999-0154] Kaworu | JP: ファースト！！↵無事でいてくれ、無事で…！！ | EN: First Child!!↵Please be safe... please...!!
+    [DRAFT-BS999-0155] Toji | JP: うわぁぁぁぁっ！ | EN: Waaaaaah!
+THE ROW:
+    JP: トウジ！？↵大丈夫なの、トウジ！？↵ねぇ、トウジッ！！
+    EN before: A.T. Field and sync↵rate, both decreased!
+    EN new: Toji!?↵Are you okay, Toji!?↵Hey, Toji!!
+rows after it:
+    [DRAFT-BS999-0157] Asuka | JP: バカ鈴原！↵私が戻るまで、死ぬんじゃないわよ、↵いいわねっ！！ | EN: Stupid Suzuhara!↵Don't you dare die before I get↵back, you hear me!!
+    [DRAFT-BS999-0158] Rei | JP: 鈴原君、死んでは駄目！↵無事でいて…！！↵死なないで、死なないで…。 | EN: Suzuhara-kun, you must↵not die! Stay safe...!!↵Don't die, don't die...
+    [DRAFT-BS999-0159] Kaworu | JP: トウジ君、↵僕が守るべきだった…。↵すまない…。 | EN: Toji-kun, I should have↵protected you... I'm sorry...
+the finding it should fix: (misaligned) Shinji asks whether Toji is all right; the English is 'A.T. Field and sync rate, both decreased!'.
+
+=== CHECK 11 ===
+id: DRAFT-BS999-0157    kind: Draft or test    scene: BS999     speaker: Asuka
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [DRAFT-BS999-0154] Kaworu | JP: ファースト！！↵無事でいてくれ、無事で…！！ | EN: First Child!!↵Please be safe... please...!!
+    [DRAFT-BS999-0155] Toji | JP: うわぁぁぁぁっ！ | EN: Waaaaaah!
+    [DRAFT-BS999-0156] Shinji | JP: トウジ！？↵大丈夫なの、トウジ！？↵ねぇ、トウジッ！！ | EN: Toji!?↵Are you okay, Toji!?↵Hey, Toji!!
+THE ROW:
+    JP: バカ鈴原！↵私が戻るまで、死ぬんじゃないわよ、↵いいわねっ！！
+    EN before: A.T. Field and sync↵rate, both decreased!
+    EN new: Stupid Suzuhara!↵Don't you dare die before I get↵back, you hear me!!
+rows after it:
+    [DRAFT-BS999-0158] Rei | JP: 鈴原君、死んでは駄目！↵無事でいて…！！↵死なないで、死なないで…。 | EN: Suzuhara-kun, you must↵not die! Stay safe...!!↵Don't die, don't die...
+    [DRAFT-BS999-0159] Kaworu | JP: トウジ君、↵僕が守るべきだった…。↵すまない…。 | EN: Toji-kun, I should have↵protected you... I'm sorry...
+    [DRAFT-BS999-0160] Kaworu | JP: …うっ、…ぐ…ごほっ。 | EN: ...Ugh... Guh, *cough*.
+the finding it should fix: (misaligned) Asuka tells Suzuhara not to die before she gets back; the English is 'A.T. Field and sync rate, both decreased!'.
+
+=== CHECK 12 ===
+id: DRAFT-BS999-0239    kind: Draft or test    scene: BS999     speaker: Misato
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [DRAFT-BS999-0236] Misato | JP: シンジ君！ | EN: Shinji-kun!
+    [DRAFT-BS999-0237] Fuyutsuki | JP: 初号機パイロットが…！ | EN: The Unit-01 pilot is...!
+    [DRAFT-BS999-0238] Shinji | JP: 父さん！↵父さんはトウジを殺そうとしたんだ！▽↵この僕の手で！ | EN: Father! Father tried to kill Toji!▽↵With these hands of mine!
+THE ROW:
+    JP: でも、シンジ君。↵ああしなければ、↵あなたがやられていたわ！
+    EN before: But, Shinji-kun. If you↵hadn't done that, you would↵have been the one defeated!
+    EN new: But, Shinji-kun. If that↵hadn't been done, you would↵have been the one defeated!
+rows after it:
+    [DRAFT-BS999-0240] Fuyutsuki | JP: 聞け！↵ああしなければ、↵キミがやられていたんだぞ！ | EN: Listen! If that hadn't↵been done, you would have↵been the one defeated!
+    [DRAFT-BS999-0241] Staff (female) | JP: しかし、ああしなければ、↵シンジ君がやられていたんですよ！ | EN: However, if he hadn't done↵that, Shinji-kun would↵have been the one defeated!
+    [DRAFT-BS999-0242] Shinji | JP: そんなの関係ないよっ！！ | EN: That doesn't matter!!
+the finding it should fix: (wrong_meaning) ああしなければ has no subject and refers to NERV switching to the Dummy System ('if that hadn't been done'). The English 'If you hadn't done that' says Shinji did it, when he is protesting that it was done against his will.
+
+=== CHECK 13 ===
+id: DRAFT-BS999-0240    kind: Draft or test    scene: BS999     speaker: Fuyutsuki
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [DRAFT-BS999-0237] Fuyutsuki | JP: 初号機パイロットが…！ | EN: The Unit-01 pilot is...!
+    [DRAFT-BS999-0238] Shinji | JP: 父さん！↵父さんはトウジを殺そうとしたんだ！▽↵この僕の手で！ | EN: Father! Father tried to kill Toji!▽↵With these hands of mine!
+    [DRAFT-BS999-0239] Misato | JP: でも、シンジ君。↵ああしなければ、↵あなたがやられていたわ！ | EN: But, Shinji-kun. If that↵hadn't been done, you would↵have been the one defeated!
+THE ROW:
+    JP: 聞け！↵ああしなければ、↵キミがやられていたんだぞ！
+    EN before: Listen! If you hadn't↵done that, you would have↵been the one defeated!
+    EN new: Listen! If that hadn't↵been done, you would have↵been the one defeated!
+rows after it:
+    [DRAFT-BS999-0241] Staff (female) | JP: しかし、ああしなければ、↵シンジ君がやられていたんですよ！ | EN: However, if he hadn't done↵that, Shinji-kun would↵have been the one defeated!
+    [DRAFT-BS999-0242] Shinji | JP: そんなの関係ないよっ！！ | EN: That doesn't matter!!
+    [DRAFT-BS999-0243] Misato | JP: でも…。 | EN: But...
+the finding it should fix: (wrong_meaning) Same as 0239: ああしなければ means 'if that hadn't been done' (the Dummy System), but the English 'If you hadn't done that' makes Shinji the one who did it.
+
+=== CHECK 14 ===
+id: DRAFT-BS999-0256    kind: Draft or test    scene: BS999     speaker: Maya
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [DRAFT-BS999-0253] Misato | JP: やった！ | EN: We did it!
+    [DRAFT-BS999-0254] Fuyutsuki | JP: やったか！ | EN: Did we do it!
+    [DRAFT-BS999-0255] Staff (female) | JP: やった！ | EN: We did it!
+THE ROW:
+    JP: 何これ………………！？↵倒したはずのエヴァシリーズが！
+    EN before: What is this..............!? The↵Eva series I should have defeated!
+    EN new: What is this..............!? The↵Eva series we already defeated!
+rows after it:
+    [DRAFT-BS999-0257] Staff (female) | JP: これは………………！？↵倒したはずのエヴァシリーズが…！ | EN: This is..............!? The Eva↵series we already defeated...!
+    [DRAFT-BS999-0258] Maya | JP: エヴァシリーズ、活動再開…。 | EN: Eva series, resuming activity...
+    [DRAFT-BS999-0259] Staff (female) | JP: エヴァシリーズ、全機、↵活動再開しました………。 | EN: Eva series, all units↵resumed activity.........
+the finding it should fix: (wrong_meaning) 倒したはずのエヴァシリーズ means 'the Eva series that should have been defeated'. The English 'I should have defeated' makes the operator the one who fought them.
+
+=== CHECK 15 ===
+id: DRAFT-BS999-0257    kind: Draft or test    scene: BS999     speaker: Staff (female)
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [DRAFT-BS999-0254] Fuyutsuki | JP: やったか！ | EN: Did we do it!
+    [DRAFT-BS999-0255] Staff (female) | JP: やった！ | EN: We did it!
+    [DRAFT-BS999-0256] Maya | JP: 何これ………………！？↵倒したはずのエヴァシリーズが！ | EN: What is this..............!? The↵Eva series we already defeated!
+THE ROW:
+    JP: これは………………！？↵倒したはずのエヴァシリーズが…！
+    EN before: This is..............!? The Eva↵series I should have defeated...!
+    EN new: This is..............!? The Eva↵series we already defeated...!
+rows after it:
+    [DRAFT-BS999-0258] Maya | JP: エヴァシリーズ、活動再開…。 | EN: Eva series, resuming activity...
+    [DRAFT-BS999-0259] Staff (female) | JP: エヴァシリーズ、全機、↵活動再開しました………。 | EN: Eva series, all units↵resumed activity.........
+    [DRAFT-BS999-0260] Misato | JP: そんな………。↵ヤツらを倒す方法はないの！？ | EN: No way........ Is there↵no way to defeat them!?
+the finding it should fix: (wrong_meaning) Same as 0256: 倒したはずの means 'that should have been defeated', not 'I should have defeated'.
+
+=== CHECK 16 ===
+id: DRAFT-BS999-0308    kind: Draft or test    scene: BS999     speaker: Aoba
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [DRAFT-BS999-0305] Fuyutsuki | JP: レイ！ | EN: Rei!
+    [DRAFT-BS999-0306] Maya | JP: レイ！ | EN: Rei!
+    [DRAFT-BS999-0307] Hyuga | JP: レイ！↵くっそおおお…！！ | EN: Rei! Damn iiiiit...!!
+THE ROW:
+    JP: レイ！↵嘘だろぉ、レイッ！！
+    EN before: Rei! That's a lie, Rei!!
+    EN new: Rei! No way... Rei!!
+rows after it:
+    [DRAFT-BS999-0309] Ritsuko | JP: レイ！↵…馬鹿よ、私なんかのために…。 | EN: Rei! ...You fool, for the↵sake of someone like me...
+    [DRAFT-BS999-0310] Aoba | JP: ………………。▽↵スクリーン回復。↵目標、消失しました…。 | EN: ..............▽↵Screen recovered.↵Target has vanished...
+    [DRAFT-BS999-0311] Staff (male) | JP: ………………。▽↵スクリーン回復。↵目標、消失しました…。 | EN: ..............▽↵Screen recovered.↵Target has vanished...
+the finding it should fix: (wrong_meaning) 嘘だろぉ is a cry of disbelief ('No way, this can't be'), not an accusation. 'That's a lie' reads as if Aoba is calling something false.
+
+=== CHECK 17 ===
+id: DRAFT-BS999-0405    kind: Draft or test    scene: BS999     speaker: Hyuga
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [DRAFT-BS999-0402] Staff (male) | JP: エヴァ四号機、限界です。↵エントリープラグ、↵緊急射出します！ | EN: Eva Unit-04, limit reached.↵Emergency ejection of entry plug!
+    [DRAFT-BS999-0403] Aoba | JP: 回収班より連絡。↵四号機パイロットを発見、↵無事回収しました！ | EN: Contact from recovery↵team. Unit-04 pilot↵found, safely recovered!
+    [DRAFT-BS999-0404] Staff (male) | JP: 回収班より連絡。↵四号機パイロットを発見、↵無事回収しました！ | EN: Contact from recovery↵team. Unit-04 pilot↵found, safely recovered!
+THE ROW:
+    JP: エヴァ両機、活動限界です。
+    EN before: Both Evas, operational limit.
+    EN new: Both Evas, activation limit.
+rows after it:
+    [DRAFT-BS999-0406] Staff (male) | JP: エヴァ両機、活動限界です。 | EN: Both Evas, operational limit.
+    [DRAFT-BS999-0407] Misato | JP: ここまで来て…、何てことなの！？ | EN: To come this far...↵how could this happen!?
+    [DRAFT-BS999-0408] Fuyutsuki | JP: 万策尽きたか…。 | EN: Are we out of options...?
+the finding it should fix: (wrong_term) 活動限界 is the established term 'activation limit'; the English uses 'operational limit'.
+
+=== CHECK 18 ===
+id: DRAFT-BS999-0412    kind: Draft or test    scene: BS999     speaker: Hyuga
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [DRAFT-BS999-0409] Staff (female) | JP: そんな、作戦は失敗なの…。 | EN: This can't be, is the↵mission a failure...?
+    [DRAFT-BS999-0410] Hyuga | JP: 目標、移動を開始しました！ | EN: Target has begun moving!
+    [DRAFT-BS999-0411] Staff (male) | JP: 目標、移動を開始しました！ | EN: Target has begun moving!
+THE ROW:
+    JP: 第$d使徒、$e。↵殲滅を確認しました！
+    EN before: The $dth Angel, $e.↵Target neutralization confirmed!
+    EN new: Angel $d, $e.↵Target neutralization confirmed!
+rows after it:
+    [DRAFT-BS999-0413] Staff (male) | JP: 第$d使徒、$e。↵殲滅を確認しました！ | EN: Angel $d, $e.↵Target neutralization confirmed!
+    [DRAFT-BS999-0414] Hyuga | JP: エヴァシリーズ、１機撃破！ | EN: Eva series, one unit destroyed!
+    [DRAFT-BS999-0415] Staff (male) | JP: エヴァシリーズ、１機撃破！ | EN: Eva series, one unit destroyed!
+the finding it should fix: "The $dth Angel" printed "The 3th Angel"; written the way the same line already reads in scenes N003 on
+
+=== CHECK 19 ===
+id: DRAFT-BS999-0413    kind: Draft or test    scene: BS999     speaker: Staff (male)
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [DRAFT-BS999-0410] Hyuga | JP: 目標、移動を開始しました！ | EN: Target has begun moving!
+    [DRAFT-BS999-0411] Staff (male) | JP: 目標、移動を開始しました！ | EN: Target has begun moving!
+    [DRAFT-BS999-0412] Hyuga | JP: 第$d使徒、$e。↵殲滅を確認しました！ | EN: Angel $d, $e.↵Target neutralization confirmed!
+THE ROW:
+    JP: 第$d使徒、$e。↵殲滅を確認しました！
+    EN before: The $dth Angel, $e.↵Target neutralization confirmed!
+    EN new: Angel $d, $e.↵Target neutralization confirmed!
+rows after it:
+    [DRAFT-BS999-0414] Hyuga | JP: エヴァシリーズ、１機撃破！ | EN: Eva series, one unit destroyed!
+    [DRAFT-BS999-0415] Staff (male) | JP: エヴァシリーズ、１機撃破！ | EN: Eva series, one unit destroyed!
+    [DRAFT-BS999-0416] Hyuga | JP: ２機目撃破！ | EN: Second unit destroyed!
+the finding it should fix: "The $dth Angel" printed "The 3th Angel"; written the way the same line already reads in scenes N003 on
+
+=== CHECK 20 ===
+id: DRAFT-BS999-0642    kind: Draft or test    scene: BS999     speaker: Fuyutsuki
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [DRAFT-BS999-0639] Fuyutsuki | JP: 使徒が近づいた時に、↵自動迎撃する施設だ。 | EN: These are facilities that↵automatically intercept↵when an Angel gets close.
+    [DRAFT-BS999-0640] Staff (female) | JP: 使徒が接近した時に、↵自動迎撃する施設です。 | EN: These are facilities that↵automatically intercept↵when an Angel gets close.
+    [DRAFT-BS999-0641] Misato | JP: 攻撃力はエヴァに比べれば↵大した事ないけどね。▽↵で、その辺に出張ってきてる…、 | EN: Their attack power isn't much↵compared to an Eva, though.▽↵And as for the stuff↵deployed around here...
+THE ROW:
+    JP: だが、エヴァに比べれば↵大した事はない。↵時間稼ぎ程度だな。▽↵それから、↵その辺に出しゃばってきている…、
+    EN before: But compared to an Eva, it's not↵much. It's just a time-waster.▽↵And as for the stuff that's↵been stepping in around here...
+    EN new: But compared to an Eva, it's not↵much. It can only buy time.▽↵And as for the stuff that's↵been stepping in around here...
+rows after it:
+    [DRAFT-BS999-0643] Staff (female) | JP: 攻撃力はエヴァに比べ劣りますが、↵このビルが迎撃している間は、↵使徒を全域マップで確認出来ます。▽↵そして、その辺に配置されている…、 | EN: Their attack power is inferior↵to an Eva's, but while this↵building is intercepting,▽↵you can track the Angel on↵the Global Map. And as for the↵units deployed around there...
+    [DRAFT-BS999-0644] Misato | JP:  | EN: 
+    [DRAFT-BS999-0645] Misato | JP: 国連軍も、似たようなもんね。↵わかった？ | EN: The UN Forces are about↵the same. You got it?
+the finding it should fix: (wrong_meaning) 時間稼ぎ程度 means the facility is only good for buying time. 'A time-waster' says it is useless and wastes time.
+
+=== CHECK 21 ===
+id: DRAFT-BS999-0743    kind: Draft or test    scene: BS999     speaker: Staff (male)
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [DRAFT-BS999-0740] Misato | JP: ごめんなさい…。 | EN: I'm sorry...
+    [DRAFT-BS999-0741] Maya | JP: 許して…、↵許してちょうだい…。 | EN: Forgive me...↵please forgive me...
+    [DRAFT-BS999-0742] Hyuga | JP: すまない、↵こうするしかないんだ。↵…許してくれ。 | EN: I'm sorry, there is no↵other way. ...Forgive me.
+THE ROW:
+    JP: 今、楽にするから…。
+    EN before: I'll make it easier now...
+    EN new: I'll end your suffering now...
+rows after it:
+    [DRAFT-BS999-0744] Shinji | JP: ねぇ…、↵僕は助かるの…？↵ねぇ…。 | EN: Hey... am I going to↵be saved...? Hey...
+    [DRAFT-BS999-0745] Asuka | JP: 早くぅ…、↵誰か、助けに来てよぉ…。 | EN: Hurry... somebody, come save me...
+    [DRAFT-BS999-0746] Rei | JP: …駄目、動けない…。 | EN: ...No good, I can't move...
+the finding it should fix: (wrong_meaning) 今、楽にするから said before self-destructing the fused unit means 'I'll end your suffering now / put you out of your pain'. 'I'll make it easier now' loses that sense.
+
+=== CHECK 22 ===
+id: DRAFT-BS999-0751    kind: Draft or test    scene: BS999     speaker: Hyuga
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [DRAFT-BS999-0748] Kaworu | JP: 思い出の中の人達…、↵どうか、輝きある未来を…。 | EN: People in my memories... please,↵have a brilliant future...
+    [DRAFT-BS999-0749] Aoba | JP: 使徒、殲滅を確認…。↵目標は消失しました。 | EN: Angel, annihilation confirmed...↵Target has vanished.
+    [DRAFT-BS999-0750] Staff (male) | JP: 使徒、殲滅を確認…。↵目標は消失しました。 | EN: Angel, annihilation confirmed...↵Target has vanished.
+THE ROW:
+    JP: ΘΑ改、活動限界！！↵機能停止しました！！
+    EN before: ΘΑ Kai, operational↵limit!! Functions stopped!!
+    EN new: ΘΑ Kai, activation↵limit!! Functions stopped!!
+rows after it:
+    [DRAFT-BS999-0752] Staff (male) | JP: ΘΑ改、活動限界！！↵機能停止しました！！ | EN: ΘΑ Kai, operational↵limit!! Functions stopped!!
+    [DRAFT-BS999-0753] Tokita | JP: …あ、…あぁ、↵チクショウめ！！↵ここまでなのか…。 | EN: ...Ah... Aah, damn it!!↵Is this as far as it goes...
+    [DRAFT-BS999-0754] Toji (pilot slot) | JP: オッチャン、↵ようやったやんけ！！▽↵こっちゃ、ごっつい助かっとんねん。↵あとはワシがどないかするさかい、↵はよ安全なトコ行き！！ | EN: Old-timer, you did well!!▽↵We were really saved. I'll↵take care of the rest, so↵get to a safe place quickly!!
+the finding it should fix: (wrong_term) 活動限界 is the established term 'activation limit'; the English uses 'operational limit'.
+
+=== CHECK 23 ===
+id: DRAFT-BS999-1262    kind: Draft or test    scene: BS999     speaker: Toji
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [DRAFT-BS999-1259] Staff (female) | JP: 危険です、↵指示に従って下さい。 | EN: It is dangerous, please↵follow instructions.
+    [DRAFT-BS999-1260] Toji | JP: そんな命令、聞けまへんわ。 | EN: I won't listen to↵orders like that.
+    [DRAFT-BS999-1261] Toji | JP: 冗談でしょ？↵お断りしますわ。 | EN: Are you joking? I refuse.
+THE ROW:
+    JP: そんなん聞けんわ！↵絶対嫌やわ。
+    EN before: I won't listen to that!↵I absolutely hate it.
+    EN new: I won't listen to that!↵No way, absolutely not.
+rows after it:
+    [DRAFT-BS999-1263] Toji | JP: ワシかて自分で行動出来ます！↵口出さんといて下さい。 | EN: I can move on my own,↵you know! Don't butt in!
+    [DRAFT-BS999-1264] Misato | JP: トウジ君っ！！ | EN: Toji-kun!!
+    [DRAFT-BS999-1265] Fuyutsuki | JP: 無茶しおって！！ | EN: You're being reckless!!
+the finding it should fix: (wrong_meaning) 絶対嫌やわ here is a flat refusal of the order ('absolutely not'). 'I absolutely hate it' reads as dislike, not refusal.
+
+=== CHECK 24 ===
+id: DRAFT-BS999-1338    kind: Draft or test    scene: BS999     speaker: Fuyutsuki
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [DRAFT-BS999-1335] Staff (male) | JP: パイロットの選出の次は、↵エヴァの迎撃ポイントと↵装備の設定です。▽↵左スティックでカーソルを動かし、↵%1iボタンでエヴァを選びます。 | EN: After pilot selection, set↵interception points and↵equipment for the Evas.▽↵Move the cursor with the left↵stick, and select an Eva with %1i.
+    [DRAFT-BS999-1336] Fuyutsuki | JP: エヴァに対しては、↵以下の３つの設定が行える。▽↵迎撃ポイントを設定する、移動。↵装備を設定する、装備。↵エヴァの状態を確認する、情報だ。▽↵一通り全部試し終わったら、↵%2iボタンを押して、作戦決定だ。 | EN: For the Evas, you can make↵the following three settings.▽↵Set interception points, Move.↵Set equipment, Equipment.↵Check Eva status, Info.▽↵Once you have tried↵everything, press %2i to↵confirm the operation.
+    [DRAFT-BS999-1337] Staff (male) | JP: エヴァに対しては、↵以下の３つの設定が行えます。▽↵迎撃ポイントを設定する、移動。↵装備を設定する、装備。↵エヴァの状態を確認する、情報。▽↵一通り全部試し終わったならば、↵%2iボタンを押して、作戦を決定して↵下さい。 | EN: For the Evas, you can make↵the following three settings.▽↵Set interception points, Move.↵Set equipment, Equipment.↵Check Eva status, Info.▽↵Once you have tried↵everything, please press %2i↵to confirm the operation.
+THE ROW:
+    JP: 迎撃ポイントの設定は、作戦設定に↵おいて、一番重要な要素だ。▽↵使徒の出現位置や兵装ビルの位置を↵見ながら、どこで、どう使徒を迎撃↵するか想定し、配置する必要がある。▽↵エヴァ以外にも国連軍の配置も行う↵事が出来るから、それらを踏まえ、↵最もよい配置を行ってくれ。
+    EN before: Setting interception points↵is the most important element↵in operation settings.▽↵While watching the Angel's↵appearance location and↵the armory buildings,▽↵you need to predict where↵and how to intercept the↵Angel and deploy. Besides▽↵Evas, you can also deploy UN↵Forces, so take that into account↵and perform the best deployment.
+    EN new: Setting interception points↵is the most important element↵in operation settings.▽↵While watching the Angel's↵appearance location and↵the armament buildings,▽↵you need to predict where↵and how to intercept the↵Angel and deploy. Besides▽↵Evas, you can also deploy UN↵Forces, so take that into account↵and perform the best deployment.
+rows after it:
+    [DRAFT-BS999-1339] Misato | JP: はい。 | EN: Yes.
+    [DRAFT-BS999-1340] Staff (male) | JP: 迎撃ポイントの設定は、作戦設定に↵おいて、一番重要な要素です。▽↵使徒の出現位置や兵装ビルの位置を↵見ながら、どこで、どう使徒を迎撃↵するか想定し、配置を行います。▽↵エヴァ以外にも国連軍の配置も行う↵事が出来ますので、それらを踏まえ、↵最もよい配置を行って下さい。 | EN: Setting interception points↵is the most important element↵in operation settings.▽↵While watching the Angel's↵appearance location and↵the armament buildings,▽↵you need to predict where↵and how to intercept the↵Angel and deploy. Besides▽↵Evas, you can also deploy UN↵Forces, so take that into account↵and perform the best deployment.
+    [DRAFT-BS999-1341] Misato | JP: ありがとう、わかったわ。 | EN: Thank you, I understand.
+the finding it should fix: (wrong_term) The Japanese says 兵装ビル (armament buildings), but the English says 'armory buildings', which this batch uses for 武器庫ビル, a different facility.
+
+=== CHECK 25 ===
+id: DRAFT-BS999-1340    kind: Draft or test    scene: BS999     speaker: Staff (male)
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [DRAFT-BS999-1337] Staff (male) | JP: エヴァに対しては、↵以下の３つの設定が行えます。▽↵迎撃ポイントを設定する、移動。↵装備を設定する、装備。↵エヴァの状態を確認する、情報。▽↵一通り全部試し終わったならば、↵%2iボタンを押して、作戦を決定して↵下さい。 | EN: For the Evas, you can make↵the following three settings.▽↵Set interception points, Move.↵Set equipment, Equipment.↵Check Eva status, Info.▽↵Once you have tried↵everything, please press %2i↵to confirm the operation.
+    [DRAFT-BS999-1338] Fuyutsuki | JP: 迎撃ポイントの設定は、作戦設定に↵おいて、一番重要な要素だ。▽↵使徒の出現位置や兵装ビルの位置を↵見ながら、どこで、どう使徒を迎撃↵するか想定し、配置する必要がある。▽↵エヴァ以外にも国連軍の配置も行う↵事が出来るから、それらを踏まえ、↵最もよい配置を行ってくれ。 | EN: Setting interception points↵is the most important element↵in operation settings.▽↵While watching the Angel's↵appearance location and↵the armament buildings,▽↵you need to predict where↵and how to intercept the↵Angel and deploy. Besides▽↵Evas, you can also deploy UN↵Forces, so take that into account↵and perform the best deployment.
+    [DRAFT-BS999-1339] Misato | JP: はい。 | EN: Yes.
+THE ROW:
+    JP: 迎撃ポイントの設定は、作戦設定に↵おいて、一番重要な要素です。▽↵使徒の出現位置や兵装ビルの位置を↵見ながら、どこで、どう使徒を迎撃↵するか想定し、配置を行います。▽↵エヴァ以外にも国連軍の配置も行う↵事が出来ますので、それらを踏まえ、↵最もよい配置を行って下さい。
+    EN before: Setting interception points↵is the most important element↵in operation settings.▽↵While watching the Angel's↵appearance location and↵the armory buildings,▽↵you need to predict where↵and how to intercept the↵Angel and deploy. Besides▽↵Evas, you can also deploy UN↵Forces, so take that into account↵and perform the best deployment.
+    EN new: Setting interception points↵is the most important element↵in operation settings.▽↵While watching the Angel's↵appearance location and↵the armament buildings,▽↵you need to predict where↵and how to intercept the↵Angel and deploy. Besides▽↵Evas, you can also deploy UN↵Forces, so take that into account↵and perform the best deployment.
+rows after it:
+    [DRAFT-BS999-1341] Misato | JP: ありがとう、わかったわ。 | EN: Thank you, I understand.
+    [DRAFT-BS999-1342] Fuyutsuki | JP: エヴァの装備は、その重量によって↵装備した時の移動速度が変化する。▽↵要するに、重い武器を持つと、↵その分移動速度が低下してしまう。▽↵装備は、戦闘中に武器庫ビルでも↵交換出来る事を忘れないようにな。▽↵武器の性能をよく見て↵選んでくれたまえ。 | EN: Eva equipment changes movement↵speed depending on the↵weight of what is equipped.▽↵In short, carrying heavy↵weapons lowers movement speed.▽↵Don't forget that equipment↵can also be swapped during↵combat at armory buildings.▽↵Choose by carefully watching↵the weapon performance.
+    [DRAFT-BS999-1343] Misato | JP: はい。 | EN: Yes.
+the finding it should fix: (wrong_term) The Japanese says 兵装ビル (armament buildings), but the English says 'armory buildings', which this batch uses for 武器庫ビル, a different facility.
+
+=== CHECK 26 ===
+id: DRAFT-BS999-1488    kind: Draft or test    scene: BS999     speaker: Kaworu
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [DRAFT-BS999-1485] Kaworu | JP: 僕と…？ | EN: With me...?
+    [DRAFT-BS999-1486] Kaworu | JP: …シンジ君にはわからないよ。 | EN: ...Shinji-kun won't understand.
+    [DRAFT-BS999-1487] Kaworu | JP: ………シンジ君。 | EN: .........Shinji-kun.
+THE ROW:
+    JP: 僕にあったのは、↵…希望という絶望。▽↵人類がたどるべきだった道は↵絶望という希望…。▽↵シンジ君、僕も君が好きだったよ、↵君と希望を見つめたかった…。↵そうする事が出来れば…。
+    EN before: What I had was...▽↵hope called despair. The path↵humanity should have followed↵is hope called despair...▽↵Shinji-kun, I liked you too, I↵wanted to look at hope with you...↵If we could have done that...
+    EN new: What I had was...▽↵despair called hope. The path↵humanity should have followed↵is hope called despair...▽↵Shinji-kun, I liked you too, I↵wanted to look at hope with you...↵If we could have done that...
+rows after it:
+    [DRAFT-BS999-1489] Kaworu | JP: ………。▽↵僕も未来が見たい。↵君達、人と…、シンジ君の未来を↵見てみたいと思う。▽↵………。▽↵シンジ君…、僕も君と生きよう。↵僕も一緒に戦うよ…。 | EN: .........▽↵I want to see the future,↵too. I want to see what↵lies ahead for humanity...▽↵and for you, Shinji-kun.▽↵.........▽↵Shinji-kun... I will↵live with you. I will↵fight alongside you...!
+    [DRAFT-BS999-1490] Kaworu | JP: これが………アダム………。↵…いや、…これは、リリス！？ | EN: This is......... Adam.........↵...No... is this, Lilith!?
+    [DRAFT-BS999-1491] Kaworu | JP: …シンジ君にはわからないよ。 | EN: ...Shinji-kun won't understand.
+the finding it should fix: (wrong_meaning) The Japanese contrasts two phrases: what Kaworu had was 希望という絶望 (despair called hope), and humanity's path was 絶望という希望 (hope called despair). The English renders both as 'hope called despair', so the contrast is lost.
+
+=== CHECK 27 ===
+id: IM0000-0001    kind: Conversation    scene: IM0000 起点選択    speaker: Asuka -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+THE ROW:
+    JP: 全然生きてるって顔してないし。↵しっかりして下さいよ！！
+    EN before: Say, there's something↵I want to ask.
+    EN new: You don't look alive at all.↵Pull yourself together!!
+rows after it:
+    [IM0000-0002] Asuka -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu | JP: $xったく、何よそのだらしない顔！↵もっとしっかりしなさいよ。 | EN: $xGeez, what's with that sloppy↵face! Get yourself together.
+    [IM0000-0003] Asuka -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu | JP: じゃあ、私はこれで。 | EN: Well then, I'll be going.
+the finding it should fix: (misaligned) JP: 'You don't look alive at all. Pull yourself together!!' EN is an unrelated line ('there's something I want to ask').
+
+=== CHECK 28 ===
+id: IM0000-0002    kind: Conversation    scene: IM0000 起点選択    speaker: Asuka -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0000-0001] Asuka -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu | JP: 全然生きてるって顔してないし。↵しっかりして下さいよ！！ | EN: You don't look alive at all.↵Pull yourself together!!
+THE ROW:
+    JP: $xったく、何よそのだらしない顔！↵もっとしっかりしなさいよ。
+    EN before: What were you doing yesterday?
+    EN new: $xGeez, what's with that sloppy↵face! Get yourself together.
+rows after it:
+    [IM0000-0003] Asuka -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu | JP: じゃあ、私はこれで。 | EN: Well then, I'll be going.
+the finding it should fix: (misaligned) JP: 'Geez, what's with that sloppy face! Get it together.' EN asks what the listener did yesterday.
+
+=== CHECK 29 ===
+id: IM0000-0003    kind: Conversation    scene: IM0000 起点選択    speaker: Asuka -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0000-0001] Asuka -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu | JP: 全然生きてるって顔してないし。↵しっかりして下さいよ！！ | EN: You don't look alive at all.↵Pull yourself together!!
+    [IM0000-0002] Asuka -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu | JP: $xったく、何よそのだらしない顔！↵もっとしっかりしなさいよ。 | EN: $xGeez, what's with that sloppy↵face! Get yourself together.
+THE ROW:
+    JP: じゃあ、私はこれで。
+    EN before: Ugh, I'm just so frustrated!↵I'm in a terrible mood right↵now, so don't talk to me!
+    EN new: Well then, I'll be going.
+the finding it should fix: (misaligned) JP: 'Well then, I'll be going.' EN is an unrelated complaint about being frustrated and in a bad mood.
+
+=== CHECK 30 ===
+id: IM0002-0001    kind: Conversation    scene: IM0002 話題をふる    speaker: Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+THE ROW:
+    JP: そういえば…、↵この間、冷凍庫に納豆が↵入ってるの見たんですけど…。$n↵ミサトさんのペンギンが凍らせて↵食べてるみたいなんです。↵なんかすごいですよね…？
+    EN before: Um...↵there's something I'd like to ask.
+    EN new: By the way...↵the other day, I saw natto↵in the freezer...$n↵It looks like Misato-san's↵penguin freezes it and eats it.↵Isn't that something...?
+rows after it:
+    [IM0002-0002] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 全然関係ないんですけど、↵風邪の治療は内科よりも↵耳鼻科の方がいいらしいですね。 | EN: This is totally unrelated, but↵apparently ENT doctors are better↵than internal medicine for colds.
+    [IM0002-0003] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 全然関係ないけど、↵風邪の治療は内科よりも↵耳鼻科の方がいいらしいね…。 | EN: Totally unrelated, but apparently↵ENT doctors are better for colds↵than internal medicine...
+the finding it should fix: (misaligned) JP: Shinji saw natto in the freezer; Misato's penguin seems to freeze it and eat it. EN is a generic 'there's something I'd like to ask'.
+
+=== CHECK 31 ===
+id: IM0002-0002    kind: Conversation    scene: IM0002 話題をふる    speaker: Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0002-0001] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: そういえば…、↵この間、冷凍庫に納豆が↵入ってるの見たんですけど…。$n↵ミサトさんのペンギンが凍らせて↵食べてるみたいなんです。↵なんかすごいですよね…？ | EN: By the way...↵the other day, I saw natto↵in the freezer...$n↵It looks like Misato-san's↵penguin freezes it and eats it.↵Isn't that something...?
+THE ROW:
+    JP: 全然関係ないんですけど、↵風邪の治療は内科よりも↵耳鼻科の方がいいらしいですね。
+    EN before: Um...↵there's something I'd like to ask.
+    EN new: This is totally unrelated, but↵apparently ENT doctors are better↵than internal medicine for colds.
+rows after it:
+    [IM0002-0003] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 全然関係ないけど、↵風邪の治療は内科よりも↵耳鼻科の方がいいらしいね…。 | EN: Totally unrelated, but apparently↵ENT doctors are better for colds↵than internal medicine...
+    [IM0002-0004] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: そういえば、↵カレーを作りすぎたときって、↵どうします？$n↵カレーパン、カレーうどん、↵カレーチャーハンって↵しばらくカレー味が続きますよね。 | EN: By the way, what do you do↵when you make too much curry?$n↵Curry bread, curry udon,↵curry fried rice... it tastes↵like curry for days, doesn't it?
+the finding it should fix: (misaligned) JP: apparently an ENT doctor is better than internal medicine for treating colds. EN is a generic 'there's something I'd like to ask'.
+
+=== CHECK 32 ===
+id: IM0002-0003    kind: Conversation    scene: IM0002 話題をふる    speaker: Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0002-0001] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: そういえば…、↵この間、冷凍庫に納豆が↵入ってるの見たんですけど…。$n↵ミサトさんのペンギンが凍らせて↵食べてるみたいなんです。↵なんかすごいですよね…？ | EN: By the way...↵the other day, I saw natto↵in the freezer...$n↵It looks like Misato-san's↵penguin freezes it and eats it.↵Isn't that something...?
+    [IM0002-0002] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 全然関係ないんですけど、↵風邪の治療は内科よりも↵耳鼻科の方がいいらしいですね。 | EN: This is totally unrelated, but↵apparently ENT doctors are better↵than internal medicine for colds.
+THE ROW:
+    JP: 全然関係ないけど、↵風邪の治療は内科よりも↵耳鼻科の方がいいらしいね…。
+    EN before: Hey,↵there's something I want to ask.
+    EN new: Totally unrelated, but apparently↵ENT doctors are better for colds↵than internal medicine...
+rows after it:
+    [IM0002-0004] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: そういえば、↵カレーを作りすぎたときって、↵どうします？$n↵カレーパン、カレーうどん、↵カレーチャーハンって↵しばらくカレー味が続きますよね。 | EN: By the way, what do you do↵when you make too much curry?$n↵Curry bread, curry udon,↵curry fried rice... it tastes↵like curry for days, doesn't it?
+    [IM0002-0005] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: ねえ、カレーを↵作りすぎたときってどうする？$n↵とりあえず、うどんにしたりパンに↵つけたりして何とか食べるんだけど↵もっといいアレンジ法ないかな？ | EN: Hey, what do you do when you↵make too much curry?$n↵For now I manage by putting it↵on udon or dipping bread in it,↵but is there a better way?
+the finding it should fix: (misaligned) JP: (casual) an ENT doctor is apparently better for colds than internal medicine. EN is a generic 'there's something I want to ask'.
+
+=== CHECK 33 ===
+id: IM0002-0004    kind: Conversation    scene: IM0002 話題をふる    speaker: Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0002-0002] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 全然関係ないんですけど、↵風邪の治療は内科よりも↵耳鼻科の方がいいらしいですね。 | EN: This is totally unrelated, but↵apparently ENT doctors are better↵than internal medicine for colds.
+    [IM0002-0003] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 全然関係ないけど、↵風邪の治療は内科よりも↵耳鼻科の方がいいらしいね…。 | EN: Totally unrelated, but apparently↵ENT doctors are better for colds↵than internal medicine...
+THE ROW:
+    JP: そういえば、↵カレーを作りすぎたときって、↵どうします？$n↵カレーパン、カレーうどん、↵カレーチャーハンって↵しばらくカレー味が続きますよね。
+    EN before: Um...↵there's something I'd like to ask.
+    EN new: By the way, what do you do↵when you make too much curry?$n↵Curry bread, curry udon,↵curry fried rice... it tastes↵like curry for days, doesn't it?
+rows after it:
+    [IM0002-0005] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: ねえ、カレーを↵作りすぎたときってどうする？$n↵とりあえず、うどんにしたりパンに↵つけたりして何とか食べるんだけど↵もっといいアレンジ法ないかな？ | EN: Hey, what do you do when you↵make too much curry?$n↵For now I manage by putting it↵on udon or dipping bread in it,↵but is there a better way?
+    [IM0002-0006] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 近所でネルフのビルの新築が↵始まって、昼も夜も工事の音が↵うるさくてしかたないですよ。 | EN: They've started building↵a new NERV facility in my$n↵neighborhood, and the construction↵noise is unbearable...
+the finding it should fix: (misaligned) JP: what do you do when you make too much curry; curry bread, udon, fried rice for days. EN is a generic 'there's something I'd like to ask'.
+
+=== CHECK 34 ===
+id: IM0002-0005    kind: Conversation    scene: IM0002 話題をふる    speaker: Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0002-0003] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 全然関係ないけど、↵風邪の治療は内科よりも↵耳鼻科の方がいいらしいね…。 | EN: Totally unrelated, but apparently↵ENT doctors are better for colds↵than internal medicine...
+    [IM0002-0004] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: そういえば、↵カレーを作りすぎたときって、↵どうします？$n↵カレーパン、カレーうどん、↵カレーチャーハンって↵しばらくカレー味が続きますよね。 | EN: By the way, what do you do↵when you make too much curry?$n↵Curry bread, curry udon,↵curry fried rice... it tastes↵like curry for days, doesn't it?
+THE ROW:
+    JP: ねえ、カレーを↵作りすぎたときってどうする？$n↵とりあえず、うどんにしたりパンに↵つけたりして何とか食べるんだけど↵もっといいアレンジ法ないかな？
+    EN before: Hey,↵there's something I want to ask.
+    EN new: Hey, what do you do when you↵make too much curry?$n↵For now I manage by putting it↵on udon or dipping bread in it,↵but is there a better way?
+rows after it:
+    [IM0002-0006] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 近所でネルフのビルの新築が↵始まって、昼も夜も工事の音が↵うるさくてしかたないですよ。 | EN: They've started building↵a new NERV facility in my$n↵neighborhood, and the construction↵noise is unbearable...
+    [IM0002-0007] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 近所でネルフのビルの新築が↵始まって、昼も夜も工事の音が↵うるさくてさ…。 | EN: They've started building a new↵NERV facility near my place,↵and it's so noisy day and night...
+the finding it should fix: (misaligned) JP: what do you do with too much curry; I put it on udon or bread, is there a better way? EN is a generic 'there's something I want to ask'.
+
+=== CHECK 35 ===
+id: IM0002-0007    kind: Conversation    scene: IM0002 話題をふる    speaker: Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0002-0005] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: ねえ、カレーを↵作りすぎたときってどうする？$n↵とりあえず、うどんにしたりパンに↵つけたりして何とか食べるんだけど↵もっといいアレンジ法ないかな？ | EN: Hey, what do you do when you↵make too much curry?$n↵For now I manage by putting it↵on udon or dipping bread in it,↵but is there a better way?
+    [IM0002-0006] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 近所でネルフのビルの新築が↵始まって、昼も夜も工事の音が↵うるさくてしかたないですよ。 | EN: They've started building↵a new NERV facility in my$n↵neighborhood, and the construction↵noise is unbearable...
+THE ROW:
+    JP: 近所でネルフのビルの新築が↵始まって、昼も夜も工事の音が↵うるさくてさ…。
+    EN before: Hey,↵there's something I want to ask.
+    EN new: They've started building a new↵NERV facility near my place,↵and it's so noisy day and night...
+rows after it:
+    [IM0002-0008] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: そういえば…、↵この間冷凍庫に納豆が↵入ってるの見たんだ。$n↵どうやら、↵ペンペンが凍らせてから↵食べてるみたいでさ。 | EN: By the way... the other day↵I saw natto in the freezer.$n↵Looks like Pen Pen freezes↵it before eating it.
+    [IM0002-0009] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: ゴミの分類なんて、↵面倒でやんなっちゃう！$n↵…こっち来るまで、↵そんな事した事なかったし…。 | EN: Sorting garbage is such a↵pain, I can't stand it!$n↵...I'd never had to do that↵before I came here...
+the finding it should fix: (misaligned) JP: a new NERV building is going up nearby and the construction is noisy day and night. EN is a generic 'there's something I want to ask'.
+
+=== CHECK 36 ===
+id: IM0002-0008    kind: Conversation    scene: IM0002 話題をふる    speaker: Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0002-0006] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 近所でネルフのビルの新築が↵始まって、昼も夜も工事の音が↵うるさくてしかたないですよ。 | EN: They've started building↵a new NERV facility in my$n↵neighborhood, and the construction↵noise is unbearable...
+    [IM0002-0007] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 近所でネルフのビルの新築が↵始まって、昼も夜も工事の音が↵うるさくてさ…。 | EN: They've started building a new↵NERV facility near my place,↵and it's so noisy day and night...
+THE ROW:
+    JP: そういえば…、↵この間冷凍庫に納豆が↵入ってるの見たんだ。$n↵どうやら、↵ペンペンが凍らせてから↵食べてるみたいでさ。
+    EN before: Hey,↵there's something I want to ask.
+    EN new: By the way... the other day↵I saw natto in the freezer.$n↵Looks like Pen Pen freezes↵it before eating it.
+rows after it:
+    [IM0002-0009] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: ゴミの分類なんて、↵面倒でやんなっちゃう！$n↵…こっち来るまで、↵そんな事した事なかったし…。 | EN: Sorting garbage is such a↵pain, I can't stand it!$n↵...I'd never had to do that↵before I came here...
+    [IM0002-0010] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: ゴミの分別って、面倒！！↵今までそんなのやった事↵ないし～。 | EN: Sorting garbage is such a pain!!↵I've never had to do↵anything like that before~
+the finding it should fix: (misaligned) JP: I saw natto in the freezer; looks like Pen Pen freezes it before eating it. EN is a generic 'there's something I want to ask'.
+
+=== CHECK 37 ===
+id: IM0002-0009    kind: Conversation    scene: IM0002 話題をふる    speaker: Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0002-0007] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 近所でネルフのビルの新築が↵始まって、昼も夜も工事の音が↵うるさくてさ…。 | EN: They've started building a new↵NERV facility near my place,↵and it's so noisy day and night...
+    [IM0002-0008] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: そういえば…、↵この間冷凍庫に納豆が↵入ってるの見たんだ。$n↵どうやら、↵ペンペンが凍らせてから↵食べてるみたいでさ。 | EN: By the way... the other day↵I saw natto in the freezer.$n↵Looks like Pen Pen freezes↵it before eating it.
+THE ROW:
+    JP: ゴミの分類なんて、↵面倒でやんなっちゃう！$n↵…こっち来るまで、↵そんな事した事なかったし…。
+    EN before: Excuse me, but there is↵something I'd like to ask...
+    EN new: Sorting garbage is such a↵pain, I can't stand it!$n↵...I'd never had to do that↵before I came here...
+rows after it:
+    [IM0002-0010] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: ゴミの分別って、面倒！！↵今までそんなのやった事↵ないし～。 | EN: Sorting garbage is such a pain!!↵I've never had to do↵anything like that before~
+    [IM0002-0011] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: こないだ服に、↵ココアこぼしちゃって…。$n↵そのまま洗濯機に入れて↵放っておいたら、↵カビが生えていたんですよ。 | EN: The other day I spilled↵cocoa on my clothes...$n↵I put them straight in the washer↵and left them there, and↵they'd gone moldy.
+the finding it should fix: (misaligned) JP: sorting garbage is such a pain; I never did that before coming here. EN is a generic 'there is something I'd like to ask'.
+
+=== CHECK 38 ===
+id: IM0002-0011    kind: Conversation    scene: IM0002 話題をふる    speaker: Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0002-0009] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: ゴミの分類なんて、↵面倒でやんなっちゃう！$n↵…こっち来るまで、↵そんな事した事なかったし…。 | EN: Sorting garbage is such a↵pain, I can't stand it!$n↵...I'd never had to do that↵before I came here...
+    [IM0002-0010] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: ゴミの分別って、面倒！！↵今までそんなのやった事↵ないし～。 | EN: Sorting garbage is such a pain!!↵I've never had to do↵anything like that before~
+THE ROW:
+    JP: こないだ服に、↵ココアこぼしちゃって…。$n↵そのまま洗濯機に入れて↵放っておいたら、↵カビが生えていたんですよ。
+    EN before: Excuse me, but there is↵something I'd like to ask...
+    EN new: The other day I spilled↵cocoa on my clothes...$n↵I put them straight in the washer↵and left them there, and↵they'd gone moldy.
+rows after it:
+    [IM0002-0012] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: こないだ服にココアこぼしちゃって、↵そのまんま洗濯機に入れて放って↵おいたら、カビが生えてたのよ。$n↵信じらんないっ！ | EN: I spilled cocoa on my clothes,↵tossed them in the washer and↵forgot them, and they got moldy.$n↵Unbelievable!
+    [IM0002-0013] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: ゆうべは蚊が多くて、↵もう最悪だったんですよ。$n↵おかげで一晩中格闘して…。↵ほら、ここも、こんなところにまで↵跡が残ってるでしょう？ | EN: There were so many mosquitoes↵last night, it was the worst.$n↵I fought them all night...↵Look, here, and even here,↵I've still got the marks, see?
+the finding it should fix: (misaligned) JP: I spilled cocoa on my clothes, left them in the washer, and they went moldy. EN is a generic 'there is something I'd like to ask'.
+
+=== CHECK 39 ===
+id: IM0002-0012    kind: Conversation    scene: IM0002 話題をふる    speaker: Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0002-0010] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: ゴミの分別って、面倒！！↵今までそんなのやった事↵ないし～。 | EN: Sorting garbage is such a pain!!↵I've never had to do↵anything like that before~
+    [IM0002-0011] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: こないだ服に、↵ココアこぼしちゃって…。$n↵そのまま洗濯機に入れて↵放っておいたら、↵カビが生えていたんですよ。 | EN: The other day I spilled↵cocoa on my clothes...$n↵I put them straight in the washer↵and left them there, and↵they'd gone moldy.
+THE ROW:
+    JP: こないだ服にココアこぼしちゃって、↵そのまんま洗濯機に入れて放って↵おいたら、カビが生えてたのよ。$n↵信じらんないっ！
+    EN before: Say, there's something↵I want to ask.
+    EN new: I spilled cocoa on my clothes,↵tossed them in the washer and↵forgot them, and they got moldy.$n↵Unbelievable!
+rows after it:
+    [IM0002-0013] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: ゆうべは蚊が多くて、↵もう最悪だったんですよ。$n↵おかげで一晩中格闘して…。↵ほら、ここも、こんなところにまで↵跡が残ってるでしょう？ | EN: There were so many mosquitoes↵last night, it was the worst.$n↵I fought them all night...↵Look, here, and even here,↵I've still got the marks, see?
+    [IM0002-0014] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: ゆうべは蚊が多くてもう最悪。↵刺された跡、ひどいでしょー。 | EN: Last night was awful, so many↵mosquitoes! Look at these↵bites. Aren't they awful?!
+the finding it should fix: (misaligned) JP: (casual) cocoa spilled on clothes left in the washer went moldy; unbelievable! EN is a generic 'there's something I want to ask'.
+
+=== CHECK 40 ===
+id: IM0002-0013    kind: Conversation    scene: IM0002 話題をふる    speaker: Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0002-0011] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: こないだ服に、↵ココアこぼしちゃって…。$n↵そのまま洗濯機に入れて↵放っておいたら、↵カビが生えていたんですよ。 | EN: The other day I spilled↵cocoa on my clothes...$n↵I put them straight in the washer↵and left them there, and↵they'd gone moldy.
+    [IM0002-0012] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: こないだ服にココアこぼしちゃって、↵そのまんま洗濯機に入れて放って↵おいたら、カビが生えてたのよ。$n↵信じらんないっ！ | EN: I spilled cocoa on my clothes,↵tossed them in the washer and↵forgot them, and they got moldy.$n↵Unbelievable!
+THE ROW:
+    JP: ゆうべは蚊が多くて、↵もう最悪だったんですよ。$n↵おかげで一晩中格闘して…。↵ほら、ここも、こんなところにまで↵跡が残ってるでしょう？
+    EN before: Excuse me, but there is↵something I'd like to ask...
+    EN new: There were so many mosquitoes↵last night, it was the worst.$n↵I fought them all night...↵Look, here, and even here,↵I've still got the marks, see?
+rows after it:
+    [IM0002-0014] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: ゆうべは蚊が多くてもう最悪。↵刺された跡、ひどいでしょー。 | EN: Last night was awful, so many↵mosquitoes! Look at these↵bites. Aren't they awful?!
+    [IM0002-0015] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: ネルフの空調寒すぎません？↵風邪引きそうだし、↵何より乾燥してお肌に悪いですよ。 | EN: Isn't NERVs air conditioning↵way too cold? It feels like↵I'm going to catch a cold.$n↵On top of that, the dryness is↵really terrible for your skin...
+the finding it should fix: (misaligned) JP: so many mosquitoes last night, fought them all night, look at these bites. EN is a generic 'there is something I'd like to ask'.
+
+=== CHECK 41 ===
+id: IM0002-0021    kind: Conversation    scene: IM0002 話題をふる    speaker: Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0002-0019] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 私、街のお団子作り教室に↵誘われました。$n↵行く気はないですけど。 | EN: I was invited to a dango-making↵class in town.$n↵I don't feel like going, though.
+    [IM0002-0020] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 私、街のお団子作り教室に↵誘われたの。$n↵行く気…ないわ。 | EN: I was invited to a↵dumpling-making class in town.$n↵I have no intention... of going.
+THE ROW:
+    JP: 先週の夕立の後に出来た虹、↵とても綺麗だった…。
+    EN before: I had my palm read at school.$n↵Apparently, I'm destined to↵have a life of ups and downs.
+    EN new: The rainbow after last week's↵evening shower...↵it was very beautiful...
+rows after it:
+    [IM0002-0022a] Rei -> Shinji / Asuka / Rei / Toji / Kensuke / Kaworu / Pen Pen | JP: 先週の夕立の後に出来た虹、↵とても綺麗だったわ…。 | EN: The rainbow after last week's↵evening shower...↵it was very beautiful...
+    [IM0002-0022b] Rei -> Hikari | JP: 先週の夕立の後に出来た虹、↵とても綺麗だったわ…。 | EN: The rainbow after last week's↵evening shower...↵it was very beautiful...
+the finding it should fix: (misaligned) JP: the rainbow after last week's evening shower was very beautiful. EN is the palm-reading line.
+
+=== CHECK 42 ===
+id: IM0002-0022a    kind: Conversation    scene: IM0002 話題をふる    speaker: Rei -> Shinji / Asuka / Rei / Toji / Kensuke / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0002-0020] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 私、街のお団子作り教室に↵誘われたの。$n↵行く気…ないわ。 | EN: I was invited to a↵dumpling-making class in town.$n↵I have no intention... of going.
+    [IM0002-0021] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 先週の夕立の後に出来た虹、↵とても綺麗だった…。 | EN: The rainbow after last week's↵evening shower...↵it was very beautiful...
+THE ROW:
+    JP: 先週の夕立の後に出来た虹、↵とても綺麗だったわ…。
+    EN before: I had my palm read at school.$n↵Apparently, I'm destined to↵have a life of ups and downs.
+    EN new: The rainbow after last week's↵evening shower...↵it was very beautiful...
+rows after it:
+    [IM0002-0022b] Rei -> Hikari | JP: 先週の夕立の後に出来た虹、↵とても綺麗だったわ…。 | EN: The rainbow after last week's↵evening shower...↵it was very beautiful...
+    [IM0002-0023] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 家の壁に、ヤモリがいつも↵いるんです。$n↵照明に寄ってくる虫を、↵捕食しているんです。 | EN: There is always a gecko on the↵wall of my house.$n↵It's preying on the insects↵attracted to the lights.
+the finding it should fix: (misaligned) JP: the rainbow after last week's evening shower was very beautiful. EN is the palm-reading line.
+
+=== CHECK 43 ===
+id: IM0002-0022b    kind: Conversation    scene: IM0002 話題をふる    speaker: Rei -> Hikari
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0002-0021] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 先週の夕立の後に出来た虹、↵とても綺麗だった…。 | EN: The rainbow after last week's↵evening shower...↵it was very beautiful...
+    [IM0002-0022a] Rei -> Shinji / Asuka / Rei / Toji / Kensuke / Kaworu / Pen Pen | JP: 先週の夕立の後に出来た虹、↵とても綺麗だったわ…。 | EN: The rainbow after last week's↵evening shower...↵it was very beautiful...
+THE ROW:
+    JP: 先週の夕立の後に出来た虹、↵とても綺麗だったわ…。
+    EN before: I was invited to a↵dumpling-making class in town.$n↵I have no intention... of going.
+    EN new: The rainbow after last week's↵evening shower...↵it was very beautiful...
+rows after it:
+    [IM0002-0023] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 家の壁に、ヤモリがいつも↵いるんです。$n↵照明に寄ってくる虫を、↵捕食しているんです。 | EN: There is always a gecko on the↵wall of my house.$n↵It's preying on the insects↵attracted to the lights.
+    [IM0002-0024] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 家の壁に、ヤモリがいつもいるわ。$n↵照明に寄ってくる虫を、↵捕食しているのね。 | EN: There is always a gecko↵on my wall.$nEating the bugs that↵gather at the light.
+the finding it should fix: (misaligned) JP: the rainbow after last week's evening shower was very beautiful. EN is the dumpling-making class line.
+
+=== CHECK 44 ===
+id: IM0002-0026    kind: Conversation    scene: IM0002 話題をふる    speaker: Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0002-0024] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 家の壁に、ヤモリがいつもいるわ。$n↵照明に寄ってくる虫を、↵捕食しているのね。 | EN: There is always a gecko↵on my wall.$nEating the bugs that↵gather at the light.
+    [IM0002-0025] Misato -> Gendo / Fuyutsuki | JP: ああそういえば、↵また風邪が流行しそうですよ、↵お気を付け下さい。 | EN: Oh, by the way,↵it looks like colds are going↵ around again,$n↵so please be careful.
+THE ROW:
+    JP: ねえ知ってるかしら？↵また風邪が流行しそうよ、↵あなたも気を付けなさい。
+    EN before: There's a couple I always↵pass on my way to work,$n↵and it's so annoying.↵They're always flaunting it!
+    EN new: Hey, did you know? Looks like↵colds are about to go around↵again, so you be careful too.
+rows after it:
+    [IM0002-0027] Misato -> Gendo / Fuyutsuki | JP: そういえば、↵割とお金の事にはきっちりして↵いらっしゃるんですよね…。$n↵毎月のローンの返済、↵誰かかわってくれないかしら…。 | EN: Come to think of it,↵you're pretty meticulous↵about money, aren't ya...?$n↵Man, I wish someone would pay↵off my monthly loans for me...
+    [IM0002-0028] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: あーぁ…。↵毎月のローンの返済、↵誰かかわってくれないかしら…。 | EN: Ugh...↵I wish someone would take over↵my monthly loan payments...
+the finding it should fix: (misaligned) JP: did you know colds are going around again; you be careful too. EN is the annoying-couple line.
+
+=== CHECK 45 ===
+id: IM0002-0028    kind: Conversation    scene: IM0002 話題をふる    speaker: Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0002-0026] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: ねえ知ってるかしら？↵また風邪が流行しそうよ、↵あなたも気を付けなさい。 | EN: Hey, did you know? Looks like↵colds are about to go around↵again, so you be careful too.
+    [IM0002-0027] Misato -> Gendo / Fuyutsuki | JP: そういえば、↵割とお金の事にはきっちりして↵いらっしゃるんですよね…。$n↵毎月のローンの返済、↵誰かかわってくれないかしら…。 | EN: Come to think of it,↵you're pretty meticulous↵about money, aren't ya...?$n↵Man, I wish someone would pay↵off my monthly loans for me...
+THE ROW:
+    JP: あーぁ…。↵毎月のローンの返済、↵誰かかわってくれないかしら…。
+    EN before: There's a couple I always↵pass on my way to work,$n↵and it's so annoying.↵They're always flaunting it!
+    EN new: Ugh...↵I wish someone would take over↵my monthly loan payments...
+rows after it:
+    [IM0002-0029] Misato -> Gendo / Fuyutsuki | JP: 通勤途中で、いつもすれ違う↵カップルがいるんですよ。$n↵見ていて、ああ平和だなーって↵思うんですけど…。↵こんな話はお好きじゃないですか？ | EN: There's a couple I always pass↵on my way to work.$n↵Watching them makes me feel so↵at peace...↵Are you not fond of such stories?
+    [IM0002-0030] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 通勤途中で、いつもすれ違う↵カップルがいるんだけど、↵何かやーねー。見せ付けちゃって！ | EN: There's a couple I always↵pass on my way to work,$n↵and it's so annoying.↵They're always flaunting it!
+the finding it should fix: (misaligned) JP: sigh, I wish someone would take over my monthly loan payments. EN is the annoying-couple line.
+
+=== CHECK 46 ===
+id: IM0002-0032    kind: Conversation    scene: IM0002 話題をふる    speaker: Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0002-0030] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 通勤途中で、いつもすれ違う↵カップルがいるんだけど、↵何かやーねー。見せ付けちゃって！ | EN: There's a couple I always↵pass on my way to work,$n↵and it's so annoying.↵They're always flaunting it!
+    [IM0002-0031] Misato -> Gendo / Fuyutsuki | JP: 部屋のあちこちから、↵カサコソ音が聞こえるんですけど。↵やっぱり、ゴキブリですかねぇ？ | EN: I keep hearing rustling sounds↵from all over my room.↵Is it cockroaches, after all?
+THE ROW:
+    JP: 部屋のあちこちから↵カサコソ音が聞こえるのよね…。↵多分ゴキブリだと思うけど…。
+    EN before: There's a couple I always↵pass on my way to work,$n↵and it's so annoying.↵They're always flaunting it!
+    EN new: I keep hearing rustling sounds↵from all over my room...↵Probably cockroaches, I guess...
+rows after it:
+    [IM0002-0033] Misato -> Gendo / Fuyutsuki | JP: またダイエット失敗しちゃって…。↵やっぱりビール党は↵サウナに入るべきですかね…？ | EN: I failed my diet again...↵I guess a beer lover like me↵needs to hit the sauna...?
+    [IM0002-0034] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: またダイエット失敗だわ…。↵やっぱ、サウナに↵入るべきだったかしら…？ | EN: Another failed diet...↵Maybe I should have gone↵to the sauna after all...?
+the finding it should fix: (misaligned) JP: I hear rustling all over my room, probably cockroaches. EN is the annoying-couple line.
+
+=== CHECK 47 ===
+id: IM0002-0035    kind: Conversation    scene: IM0002 話題をふる    speaker: Gendo -> anyone
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0002-0033] Misato -> Gendo / Fuyutsuki | JP: またダイエット失敗しちゃって…。↵やっぱりビール党は↵サウナに入るべきですかね…？ | EN: I failed my diet again...↵I guess a beer lover like me↵needs to hit the sauna...?
+    [IM0002-0034] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: またダイエット失敗だわ…。↵やっぱ、サウナに↵入るべきだったかしら…？ | EN: Another failed diet...↵Maybe I should have gone↵to the sauna after all...?
+THE ROW:
+    JP: 自宅に戻るペースが、↵どんどん落ちてきている。↵…別にかまわんが。
+    EN before: ...There is something↵I wish to confirm.
+    EN new: I've been going home less↵and less often.↵...Not that it matters.
+rows after it:
+    [IM0002-0036] Gendo -> anyone | JP: 水没地区の財産に関する↵法整備が急がれているようだ…。$n↵最近横行している、↵違法サルベージのせいだな…。 | EN: Legislation on property in the↵submerged districts is being↵rushed, it seems...$n↵No doubt because of the illegal↵salvage so rampant of late...
+    [IM0002-0037] Gendo -> anyone | JP: 湿気たホコリの匂いだ。↵…今夜は蒸すな。 | EN: The smell of damp dust.↵...It will be muggy tonight.
+the finding it should fix: (misaligned) JP: I go home less and less often; not that it matters. EN is a generic 'there is something I wish to confirm'.
+
+=== CHECK 48 ===
+id: IM0002-0036    kind: Conversation    scene: IM0002 話題をふる    speaker: Gendo -> anyone
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0002-0034] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: またダイエット失敗だわ…。↵やっぱ、サウナに↵入るべきだったかしら…？ | EN: Another failed diet...↵Maybe I should have gone↵to the sauna after all...?
+    [IM0002-0035] Gendo -> anyone | JP: 自宅に戻るペースが、↵どんどん落ちてきている。↵…別にかまわんが。 | EN: I've been going home less↵and less often.↵...Not that it matters.
+THE ROW:
+    JP: 水没地区の財産に関する↵法整備が急がれているようだ…。$n↵最近横行している、↵違法サルベージのせいだな…。
+    EN before: ...There is something↵I wish to confirm.
+    EN new: Legislation on property in the↵submerged districts is being↵rushed, it seems...$n↵No doubt because of the illegal↵salvage so rampant of late...
+rows after it:
+    [IM0002-0037] Gendo -> anyone | JP: 湿気たホコリの匂いだ。↵…今夜は蒸すな。 | EN: The smell of damp dust.↵...It will be muggy tonight.
+    [IM0002-0038] Gendo -> anyone | JP: 似たような内容の意見書ばかり↵手元に来る…。↵思う事は、皆同じだな。 | EN: Every written opinion I receive↵says much the same thing...↵Everyone thinks alike.
+the finding it should fix: (misaligned) JP: laws on property in the submerged districts are being rushed, because of rampant illegal salvage. EN is a generic 'there is something I wish to confirm'.
+
+=== CHECK 49 ===
+id: IM0002-0037    kind: Conversation    scene: IM0002 話題をふる    speaker: Gendo -> anyone
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0002-0035] Gendo -> anyone | JP: 自宅に戻るペースが、↵どんどん落ちてきている。↵…別にかまわんが。 | EN: I've been going home less↵and less often.↵...Not that it matters.
+    [IM0002-0036] Gendo -> anyone | JP: 水没地区の財産に関する↵法整備が急がれているようだ…。$n↵最近横行している、↵違法サルベージのせいだな…。 | EN: Legislation on property in the↵submerged districts is being↵rushed, it seems...$n↵No doubt because of the illegal↵salvage so rampant of late...
+THE ROW:
+    JP: 湿気たホコリの匂いだ。↵…今夜は蒸すな。
+    EN before: ...There is something↵I wish to confirm.
+    EN new: The smell of damp dust.↵...It will be muggy tonight.
+rows after it:
+    [IM0002-0038] Gendo -> anyone | JP: 似たような内容の意見書ばかり↵手元に来る…。↵思う事は、皆同じだな。 | EN: Every written opinion I receive↵says much the same thing...↵Everyone thinks alike.
+    [IM0002-0039] Gendo -> anyone | JP: 最初の設計見通しが悪かったせいで、↵ネルフ施設内は、まるで迷路だ。↵無計画に増築が重ねられた結果だな。 | EN: Thanks to poor initial planning,↵NERV's facility is like a maze.↵The result of unplanned additions.
+the finding it should fix: (misaligned) JP: the smell of damp dust; it will be humid tonight. EN is a generic 'there is something I wish to confirm'.
+
+=== CHECK 50 ===
+id: IM0002-0038    kind: Conversation    scene: IM0002 話題をふる    speaker: Gendo -> anyone
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0002-0036] Gendo -> anyone | JP: 水没地区の財産に関する↵法整備が急がれているようだ…。$n↵最近横行している、↵違法サルベージのせいだな…。 | EN: Legislation on property in the↵submerged districts is being↵rushed, it seems...$n↵No doubt because of the illegal↵salvage so rampant of late...
+    [IM0002-0037] Gendo -> anyone | JP: 湿気たホコリの匂いだ。↵…今夜は蒸すな。 | EN: The smell of damp dust.↵...It will be muggy tonight.
+THE ROW:
+    JP: 似たような内容の意見書ばかり↵手元に来る…。↵思う事は、皆同じだな。
+    EN before: ...There is something↵I wish to confirm.
+    EN new: Every written opinion I receive↵says much the same thing...↵Everyone thinks alike.
+rows after it:
+    [IM0002-0039] Gendo -> anyone | JP: 最初の設計見通しが悪かったせいで、↵ネルフ施設内は、まるで迷路だ。↵無計画に増築が重ねられた結果だな。 | EN: Thanks to poor initial planning,↵NERV's facility is like a maze.↵The result of unplanned additions.
+    [IM0002-0040] Gendo -> anyone | JP: 国連の調停能力は、もう機能して↵いないと考えるべきだな。↵まさに、形骸化した組織だ。 | EN: We should assume the U.N. can no↵longer mediate anything.↵A hollow organization indeed.
+the finding it should fix: (misaligned) JP: I keep getting written opinions with similar content; everyone thinks the same. EN is a generic 'there is something I wish to confirm'.
+
+=== CHECK 51 ===
+id: IM0002-0039    kind: Conversation    scene: IM0002 話題をふる    speaker: Gendo -> anyone
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0002-0037] Gendo -> anyone | JP: 湿気たホコリの匂いだ。↵…今夜は蒸すな。 | EN: The smell of damp dust.↵...It will be muggy tonight.
+    [IM0002-0038] Gendo -> anyone | JP: 似たような内容の意見書ばかり↵手元に来る…。↵思う事は、皆同じだな。 | EN: Every written opinion I receive↵says much the same thing...↵Everyone thinks alike.
+THE ROW:
+    JP: 最初の設計見通しが悪かったせいで、↵ネルフ施設内は、まるで迷路だ。↵無計画に増築が重ねられた結果だな。
+    EN before: ...There is something↵I wish to confirm.
+    EN new: Thanks to poor initial planning,↵NERV's facility is like a maze.↵The result of unplanned additions.
+rows after it:
+    [IM0002-0040] Gendo -> anyone | JP: 国連の調停能力は、もう機能して↵いないと考えるべきだな。↵まさに、形骸化した組織だ。 | EN: We should assume the U.N. can no↵longer mediate anything.↵A hollow organization indeed.
+    [IM0002-0041] Fuyutsuki -> anyone | JP: …そういえば、友人の命日が↵近いんだ。$n↵…暇を取って会いに行きたいんだが。↵…今年は無理そうだな。 | EN: ...By the way, the anniversary↵of a friend's death is near.$n↵...I'd like to take time off↵to pay a visit...↵...but this year seems unlikely.
+the finding it should fix: (misaligned) JP: poor initial planning made NERV's facilities a maze, the result of unplanned extensions. EN is a generic 'there is something I wish to confirm'.
+
+=== CHECK 52 ===
+id: IM0002-0041    kind: Conversation    scene: IM0002 話題をふる    speaker: Fuyutsuki -> anyone
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0002-0039] Gendo -> anyone | JP: 最初の設計見通しが悪かったせいで、↵ネルフ施設内は、まるで迷路だ。↵無計画に増築が重ねられた結果だな。 | EN: Thanks to poor initial planning,↵NERV's facility is like a maze.↵The result of unplanned additions.
+    [IM0002-0040] Gendo -> anyone | JP: 国連の調停能力は、もう機能して↵いないと考えるべきだな。↵まさに、形骸化した組織だ。 | EN: We should assume the U.N. can no↵longer mediate anything.↵A hollow organization indeed.
+THE ROW:
+    JP: …そういえば、友人の命日が↵近いんだ。$n↵…暇を取って会いに行きたいんだが。↵…今年は無理そうだな。
+    EN before: By the way, do you think it is↵absurd to try and find life in↵things other than organisms?$n↵Giving new life to objects↵is something that has$n↵been done continuously↵since ancient times...
+    EN new: ...By the way, the anniversary↵of a friend's death is near.$n↵...I'd like to take time off↵to pay a visit...↵...but this year seems unlikely.
+rows after it:
+    [IM0002-0042] Fuyutsuki -> anyone | JP: ところで君は、生物以外のものに↵生命を見ようとするのは、↵荒唐無稽な事と思うかね。$n↵新しい生命をモノに与える事は、↵だいたい昔から連綿と↵続いている事でね…。 | EN: By the way, do you think it is↵absurd to try and find life in↵things other than organisms?$n↵Giving new life to objects↵is something that has$n↵been done continuously↵since ancient times...
+    [IM0002-0043] Fuyutsuki -> anyone | JP: 少々退屈だろうが、↵こんな話は興味あるかな…。$n↵生物は正しい可能性を求めるため、↵可能性を学習し、それに向かって↵前進することが出来、$n↵そしてそれは、↵避けることが出来ないんだよ…。 | EN: This might be a bit boring, but↵would you be interested in a↵story like this...?$n↵In order to seek the right↵possibilities, living things learn↵from them and move forward,$n↵and that is something that↵cannot be avoided...
+the finding it should fix: (misaligned) JP: the anniversary of a friend's death is near; I'd like to take time off to visit but it seems impossible this year. EN is the life-in-objects line.
+
+=== CHECK 53 ===
+id: IM0002-0045a    kind: Conversation    scene: IM0002 話題をふる    speaker: Fuyutsuki -> Shinji / Asuka / Rei / Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0002-0043] Fuyutsuki -> anyone | JP: 少々退屈だろうが、↵こんな話は興味あるかな…。$n↵生物は正しい可能性を求めるため、↵可能性を学習し、それに向かって↵前進することが出来、$n↵そしてそれは、↵避けることが出来ないんだよ…。 | EN: This might be a bit boring, but↵would you be interested in a↵story like this...?$n↵In order to seek the right↵possibilities, living things learn↵from them and move forward,$n↵and that is something that↵cannot be avoided...
+    [IM0002-0044] Fuyutsuki -> anyone | JP: ちょっと話を聞いて欲しくてね。↵私はね、こう、いつも思う事が↵あるんだが、$n↵滅びを決定付けられた生物は、↵何もなく空しく生きているわけ↵ではないと思うんだよ。$n↵彼らの失敗は広くに知られ、↵自然の秩序の遺産となるのだと思う。 | EN: I'd like you to listen↵for a moment. I often↵find myself thinking...$n↵I don't think creatures destined↵for extinction live their lives in↵total futility.$n↵I believe their failures become↵widely known and serve as a legacy↵to the natural order.
+THE ROW:
+    JP: そういえば、↵同窓会の葉書が来たが↵出席出来そうにないな。$n↵まあ行ったところで、↵面子も少ないだろうしな。
+    EN before: By the way, do you think it is↵absurd to try and find life in↵things other than organisms?$n↵Giving new life to objects↵is something that has$n↵been done continuously↵since ancient times...
+    EN new: By the way, I got a postcard↵about a class reunion, but I↵doubt I'll be able to attend.$n↵Well, even if I went,↵few of the old crowd↵would likely be there.
+rows after it:
+    [IM0002-0045b] Fuyutsuki -> Kaji | JP: そういえば、↵同窓会の葉書が来たが↵出席出来そうにないな。$n↵まあ行ったところで、↵面子も少ないだろうしな。 | EN: By the way, I got a postcard↵about a class reunion, but I↵doubt I'll be able to attend.$n↵Well, even if I went,↵few of the old crowd↵would likely be there.
+    [IM0002-0045c] Fuyutsuki -> Kensuke | JP: そういえば、↵同窓会の葉書が来たが↵出席出来そうにないな。$n↵まあ行ったところで、↵面子も少ないだろうしな。 | EN: By the way, I got a postcard↵about a class reunion, but I↵doubt I'll be able to attend.$n↵Well, even if I went,↵few of the old crowd↵would likely be there.
+the finding it should fix: (misaligned) JP: a class reunion postcard came but I probably can't attend; few would be there anyway. EN is the life-in-objects line.
+
+=== CHECK 54 ===
+id: IM0002-0045b    kind: Conversation    scene: IM0002 話題をふる    speaker: Fuyutsuki -> Kaji
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0002-0044] Fuyutsuki -> anyone | JP: ちょっと話を聞いて欲しくてね。↵私はね、こう、いつも思う事が↵あるんだが、$n↵滅びを決定付けられた生物は、↵何もなく空しく生きているわけ↵ではないと思うんだよ。$n↵彼らの失敗は広くに知られ、↵自然の秩序の遺産となるのだと思う。 | EN: I'd like you to listen↵for a moment. I often↵find myself thinking...$n↵I don't think creatures destined↵for extinction live their lives in↵total futility.$n↵I believe their failures become↵widely known and serve as a legacy↵to the natural order.
+    [IM0002-0045a] Fuyutsuki -> Shinji / Asuka / Rei / Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kaworu / Pen Pen | JP: そういえば、↵同窓会の葉書が来たが↵出席出来そうにないな。$n↵まあ行ったところで、↵面子も少ないだろうしな。 | EN: By the way, I got a postcard↵about a class reunion, but I↵doubt I'll be able to attend.$n↵Well, even if I went,↵few of the old crowd↵would likely be there.
+THE ROW:
+    JP: そういえば、↵同窓会の葉書が来たが↵出席出来そうにないな。$n↵まあ行ったところで、↵面子も少ないだろうしな。
+    EN before: I'd like you to listen↵for a moment. I often↵find myself thinking...$n↵I don't think creatures destined↵for extinction live their lives in↵total futility.$n↵I believe their failures become↵widely known and serve as a legacy↵to the natural order.
+    EN new: By the way, I got a postcard↵about a class reunion, but I↵doubt I'll be able to attend.$n↵Well, even if I went,↵few of the old crowd↵would likely be there.
+rows after it:
+    [IM0002-0045c] Fuyutsuki -> Kensuke | JP: そういえば、↵同窓会の葉書が来たが↵出席出来そうにないな。$n↵まあ行ったところで、↵面子も少ないだろうしな。 | EN: By the way, I got a postcard↵about a class reunion, but I↵doubt I'll be able to attend.$n↵Well, even if I went,↵few of the old crowd↵would likely be there.
+    [IM0002-0046a] Fuyutsuki -> Shinji / Asuka / Rei / Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji / Toji / Kensuke / Kaworu / Pen Pen | JP: いや、この毎日の暑さには↵もう慣れたと思っていたが…。$n↵やはり心の中では、↵まだ秋を待ち望んでいるようだ。 | EN: Well, I thought I'd gotten used↵to this daily heat by now...$n↵But deep down, it seems I'm↵still longing for autumn.
+the finding it should fix: (misaligned) JP: a class reunion postcard came but I probably can't attend. EN is the creatures-destined-for-extinction line.

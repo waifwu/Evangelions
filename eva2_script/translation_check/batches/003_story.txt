@@ -1,0 +1,1102 @@
+### N003  イスラフェル登場 ２回目 汎用   [Battle the player watches]
+[N003-0005] Misato
+JP: これより戦闘結果報告を行います。
+EN: We will now present the combat result report.
+[N003-0006] Staff (female)
+JP: これより戦闘結果報告を行います。
+EN: We will now present the combat result report.
+[N003-0011] Misato
+JP: 第$d使徒(angel00の使徒ナンバー音声を使いまわす)
+EN: Angel $d
+[N003-0012] Staff (female)
+JP: 第$d使徒(angel00の使徒ナンバー音声を使いまわす)
+EN: Angel $d
+[N003-0017] Misato
+JP: イスラフェル
+EN: Israfel
+[N003-0018] Staff (female)
+JP: イスラフェル
+EN: Israfel
+[N003-0025] Misato
+JP: 同時刻、エヴァでこれを上陸地点にて↵阻止する作戦を立案し、これを実行。
+EN: At the same time, we planned and executed an↵operation to stop it at the landing point.
+[N003-0026] Staff (female)
+JP: 同時刻、エヴァでこれを上陸地点にて↵阻止する作戦を立案し、これを実行。
+EN: At the same time, we planned and executed an↵operation to stop it at the landing point.
+[N003-0032] Misato
+JP: 予定時刻、目標と戦闘開始。
+EN: At the scheduled time, combat with the target began.
+[N003-0033] Staff (female)
+JP: 予定時刻、目標と戦闘開始。
+EN: At the scheduled time, combat with the target began.
+[N003-0039] Misato
+JP: しかし、目標の分離攻撃により↵エヴァ二体の連携は崩れ、
+EN: However, the target's split attack↵broke the coordination of the two Evas.
+[N003-0040] Staff (female)
+JP: しかし、目標の分離攻撃により↵エヴァ二体の連携は崩れ、
+EN: However, the target's split attack↵broke the coordination of the two Evas.
+[N003-0046] Misato
+JP: エヴァ初号機、敗退…。
+EN: Eva Unit-01, defeated...
+[N003-0047] Staff (female)
+JP: エヴァ初号機、敗退…。
+EN: Eva Unit-01, defeated...
+[N003-0053] Misato
+JP: エヴァ弐号機、同じく敗退…。
+EN: Eva Unit-02, likewise defeated...
+[N003-0054] Staff (female)
+JP: エヴァ弐号機、同じく敗退…。
+EN: Eva Unit-02, likewise defeated...
+[N003-0060] Misato
+JP: この時、目標は、国連軍の↵Ν地雷によって組織の２０％を損失。↵侵攻を一時押さえる事になりました。
+EN: At this time, the target lost 20% of its body due to↵the UN Ν mines, temporarily halting its invasion.
+[N003-0061] Staff (female)
+JP: この時、目標は、国連軍の↵Ν地雷によって組織の２０％を損失。↵侵攻を一時押さえる事になりました。
+EN: At this time, the target lost 20% of its body due to↵the UN Ν mines, temporarily halting its invasion.
+[N003-0066] Misato
+JP: その間、２体のエヴァを使用した↵同時荷重攻撃の作戦を立案。↵作戦に使用された機体は…、
+EN: During that time, we planned a simultaneous↵load attack operation using two Evas.▽↵The units used in the operation were...
+[N003-0067] Staff (female)
+JP: その間、２体のエヴァを使用した↵同時荷重攻撃の作戦を立案。↵作戦に使用された機体は…、
+EN: During that time, we planned a simultaneous↵load attack operation using two Evas.▽↵The units used in the operation were...
+[N003-0074] Misato
+JP: 初号機
+EN: Unit-01
+[N003-0075] Staff (female)
+JP: 初号機
+EN: Unit-01
+[N003-0081] Misato
+JP: 弐号機
+EN: Unit-02
+[N003-0082] Staff (female)
+JP: 弐号機
+EN: Unit-02
+[N003-0088] Misato
+JP: 零号機
+EN: Unit-00
+[N003-0089] Staff (female)
+JP: 零号機
+EN: Unit-00
+[N003-0095] Misato
+JP: 参号機
+EN: Unit-03
+[N003-0096] Staff (female)
+JP: 参号機
+EN: Unit-03
+[N003-0102] Misato
+JP: 四号機
+EN: Unit-04
+[N003-0103] Staff (female)
+JP: 四号機
+EN: Unit-04
+[N003-0110] Misato
+JP: 目標は第３新東京市に再侵攻し
+EN: The target re-invaded Tokyo-3, and
+[N003-0111] Staff (female)
+JP: 目標は第３新東京市に再侵攻し
+EN: The target re-invaded Tokyo-3, and
+[N003-0118] Misato
+JP: 作戦開始後、再び一体に融合
+EN: fused back into one after the operation began.
+[N003-0119] Staff (female)
+JP: 作戦開始後、再び一体に融合
+EN: fused back into one after the operation began.
+[N003-0126] Misato
+JP: パイロットの同時荷重攻撃により…
+EN: By the pilots' simultaneous load attack...
+[N003-0127] Staff (female)
+JP: パイロットの同時荷重攻撃により…
+EN: By the pilots' simultaneous load attack...
+[N003-0134] Misato
+JP: 見事、使徒の殲滅に成功しました。
+EN: we successfully annihilated the Angel.
+[N003-0135] Staff (female)
+JP: 見事、使徒の殲滅に成功しました。
+EN: we successfully annihilated the Angel.
+[N003-0139] Misato
+JP: 以上、報告を終了します。
+EN: That is all for the report.
+[N003-0140] Staff (female)
+JP: 以上、報告を終了します。
+EN: That is all for the report.
+
+### N004  マトリエル登場 汎用   [Battle the player watches]
+[N004-0005] Misato
+JP: これより戦闘結果報告を行います。
+EN: We will now present the combat result report.
+[N004-0006] Staff (female)
+JP: これより戦闘結果報告を行います。
+EN: We will now present the combat result report.
+[N004-0011] Misato
+JP: 第$d使徒(angel00の使徒ナンバー音声を使いまわす)
+EN: Angel $d
+[N004-0012] Staff (female)
+JP: 第$d使徒(angel00の使徒ナンバー音声を使いまわす)
+EN: Angel $d
+[N004-0019] Misato
+JP: マトリエル
+EN: Matarael
+[N004-0020] Staff (female)
+JP: マトリエル
+EN: Matarael
+[N004-0025] Misato
+JP: 第３新東京市に襲来
+EN: Invaded Tokyo-3.
+[N004-0026] Staff (female)
+JP: 第３新東京市に襲来
+EN: Invaded Tokyo-3.
+[N004-0033] Misato
+JP: 目標は、強力な溶解液を武器に市街地を侵攻
+EN: The target invaded the city using powerful acid as its weapon.
+[N004-0034] Staff (female)
+JP: 目標は、強力な溶解液を武器に市街地を侵攻
+EN: The target invaded the city using powerful acid as its weapon.
+[N004-0037] Misato
+JP: これを討つべく、エヴァンゲリオン、出動。↵参戦したのは…
+EN: To defeat it, the Evangelions deployed.↵Those who participated in the battle were...
+[N004-0038] Staff (female)
+JP: これを討つべく、エヴァンゲリオン、出動。↵参戦したのは…
+EN: To defeat it, the Evangelions deployed.↵Those who participated in the battle were...
+[N004-0045] Misato
+JP: 初号機
+EN: Unit-01
+[N004-0046] Staff (female)
+JP: 初号機
+EN: Unit-01
+[N004-0052] Misato
+JP: 初号機
+EN: Unit-01
+[N004-0053] Staff (female)
+JP: 初号機
+EN: Unit-01
+[N004-0059] Misato
+JP: 弐号機
+EN: Unit-02
+[N004-0060] Staff (female)
+JP: 弐号機
+EN: Unit-02
+[N004-0066] Misato
+JP: 零号機
+EN: Unit-00
+[N004-0067] Staff (female)
+JP: 零号機
+EN: Unit-00
+[N004-0073] Misato
+JP: 参号機
+EN: Unit-03
+[N004-0074] Staff (female)
+JP: 参号機
+EN: Unit-03
+[N004-0080] Misato
+JP: 四号機
+EN: Unit-04
+[N004-0081] Staff (female)
+JP: 四号機
+EN: Unit-04
+[N004-0087] Misato
+JP: パイロットの活躍により…
+EN: Thanks to the efforts of the pilots...
+[N004-0088] Staff (female)
+JP: パイロットの活躍により…
+EN: Thanks to the efforts of the pilots...
+[N004-0094] Misato
+JP: 見事、使徒の殲滅に成功しました。
+EN: we successfully annihilated the Angel.
+[N004-0095] Staff (female)
+JP: 見事、使徒の殲滅に成功しました。
+EN: we successfully annihilated the Angel.
+[N004-0101] Misato
+JP: 使徒の強攻によりパイロット達は↵苦戦を強いられるも
+EN: Although the pilots were forced into a hard↵fight due to the Angel's aggressive attack,
+[N004-0102] Staff (female)
+JP: 使徒の強攻によりパイロット達は↵苦戦を強いられるも
+EN: Although the pilots were forced into a hard↵fight due to the Angel's aggressive attack,
+[N004-0108] Misato
+JP: かろうじて、使徒殲滅に成功。
+EN: we barely succeeded in annihilating the Angel.
+[N004-0109] Staff (female)
+JP: かろうじて、使徒殲滅に成功。
+EN: we barely succeeded in annihilating the Angel.
+[N004-0114] Misato
+JP: しかし、パイロットを失うという↵致命的な損害を受けてしまいました。
+EN: However, we suffered a fatal loss, losing a pilot.
+[N004-0115] Staff (female)
+JP: しかし、パイロットを失うという↵致命的な損害を受けてしまいました。
+EN: However, we suffered a fatal loss, losing a pilot.
+[N004-0119] Misato
+JP: 以上、報告を終了します。
+EN: That is all for the report.
+[N004-0120] Staff (female)
+JP: 以上、報告を終了します。
+EN: That is all for the report.
+
+### N005  ゼルエル登場 汎用   [Battle the player watches]
+[N005-0005] Misato
+JP: これより戦闘結果報告を行います。
+EN: We will now present the combat result report.
+[N005-0006] Staff (female)
+JP: これより戦闘結果報告を行います。
+EN: We will now present the combat result report.
+[N005-0011] Misato
+JP: 第$d使徒(angel00の使徒ナンバー音声を使いまわす)
+EN: Angel $d
+[N005-0012] Staff (female)
+JP: 第$d使徒(angel00の使徒ナンバー音声を使いまわす)
+EN: Angel $d
+[N005-0017] Misato
+JP: ゼルエル
+EN: Zeruel
+[N005-0018] Staff (female)
+JP: ゼルエル
+EN: Zeruel
+[N005-0023] Misato
+JP: 第３新東京市に襲来
+EN: Invaded Tokyo-3.
+[N005-0024] Staff (female)
+JP: 第３新東京市に襲来
+EN: Invaded Tokyo-3.
+[N005-0033] Misato
+JP: 防衛線にて迎撃システムにより交戦するが、
+EN: We engaged it using the defense↵line's interception systems, but
+[N005-0034] Staff (female)
+JP: 防衛線にて迎撃システムにより交戦するが、
+EN: We engaged it using the defense↵line's interception systems, but
+[N005-0040] Misato
+JP: 目標は、驚異的な破壊力を持ってこれを一掃、
+EN: the target wiped them out with↵its terrifying destructive power,
+[N005-0041] Staff (female)
+JP: 目標は、驚異的な破壊力を持ってこれを一掃、
+EN: the target wiped them out with↵its terrifying destructive power,
+[N005-0046] Misato
+JP: ただちにエヴァを出撃させ、市街地にて目標と交戦、↵本作戦に出動したエヴァは…
+EN: We immediately deployed the Evas and engaged the↵target in the city. The Evas deployed were...
+[N005-0047] Staff (female)
+JP: ただちにエヴァを出撃させ、市街地にて目標と交戦、↵本作戦に出動したエヴァは…
+EN: We immediately deployed the Evas and engaged the↵target in the city. The Evas deployed were...
+[N005-0054] Misato
+JP: 初号機
+EN: Unit-01
+[N005-0055] Staff (female)
+JP: 初号機
+EN: Unit-01
+[N005-0061] Misato
+JP: 初号機
+EN: Unit-01
+[N005-0062] Staff (female)
+JP: 初号機
+EN: Unit-01
+[N005-0068] Misato
+JP: 弐号機
+EN: Unit-02
+[N005-0069] Staff (female)
+JP: 弐号機
+EN: Unit-02
+[N005-0075] Misato
+JP: 零号機
+EN: Unit-00
+[N005-0076] Staff (female)
+JP: 零号機
+EN: Unit-00
+[N005-0082] Misato
+JP: 参号機
+EN: Unit-03
+[N005-0083] Staff (female)
+JP: 参号機
+EN: Unit-03
+[N005-0089] Misato
+JP: 四号機
+EN: Unit-04
+[N005-0090] Staff (female)
+JP: 四号機
+EN: Unit-04
+[N005-0098] Misato
+JP: 驚異的な攻撃力を持つ使徒に対し↵必死の応戦を行い、
+EN: We put up a desperate fight against the↵Angel's terrifying attack power, and
+[N005-0099] Staff (female)
+JP: 驚異的な攻撃力を持つ使徒に対し↵必死の応戦を行い、
+EN: We put up a desperate fight against the↵Angel's terrifying attack power, and
+[N005-0107] Misato
+JP: 見事、使徒の殲滅に成功しました。
+EN: successfully annihilated the Angel.
+[N005-0108] Staff (female)
+JP: 見事、使徒の殲滅に成功しました。
+EN: successfully annihilated the Angel.
+[N005-0113] Misato
+JP: かろうじて、使徒殲滅に成功。
+EN: We barely succeeded in annihilating the Angel.
+[N005-0114] Staff (female)
+JP: かろうじて、使徒殲滅に成功。
+EN: We barely succeeded in annihilating the Angel.
+[N005-0119] Misato
+JP: しかし、パイロットを失うという↵致命的な損害を受けてしまいました。
+EN: However, we suffered a fatal loss, losing a pilot.
+[N005-0120] Staff (female)
+JP: しかし、パイロットを失うという↵致命的な損害を受けてしまいました。
+EN: However, we suffered a fatal loss, losing a pilot.
+[N005-0124] Misato
+JP: 以上、報告を終了します。
+EN: That is all for the report.
+[N005-0125] Staff (female)
+JP: 以上、報告を終了します。
+EN: That is all for the report.
+
+### N006  アルミサエル登場 汎用   [Battle the player watches]
+[N006-0005] Misato
+JP: これより戦闘結果報告を行います。
+EN: We will now present the combat result report.
+[N006-0006] Staff (female)
+JP: これより戦闘結果報告を行います。
+EN: We will now present the combat result report.
+[N006-0011] Misato
+JP: 第$d使徒(angel00の使徒ナンバー音声を使いまわす)
+EN: Angel $d
+[N006-0012] Staff (female)
+JP: 第$d使徒(angel00の使徒ナンバー音声を使いまわす)
+EN: Angel $d
+[N006-0017] Misato
+JP: アルミサエル
+EN: Armisael
+[N006-0018] Staff (female)
+JP: アルミサエル
+EN: Armisael
+[N006-0025] Misato
+JP: 第３新東京市に襲来
+EN: Invaded Tokyo-3.
+[N006-0026] Staff (female)
+JP: 第３新東京市に襲来
+EN: Invaded Tokyo-3.
+[N006-0031] Misato
+JP: 目標は、ΑΤフィールドの反応は↵あるものの、青からオレンジへと↵パターンの変化が周期的に観測され、
+EN: Although the target showed an A.T.▽↵Field response, pattern changes from blue↵to orange were periodically observed, and
+[N006-0032] Staff (female)
+JP: 目標は、ΑΤフィールドの反応は↵あるものの、青からオレンジへと↵パターンの変化が周期的に観測され、
+EN: Although the target showed an A.T.▽↵Field response, pattern changes from blue↵to orange were periodically observed, and
+[N006-0037] Misato
+JP: マギは回答不能を提示…。
+EN: the MAGI returned an unresolvable response...
+[N006-0038] Staff (female)
+JP: マギは回答不能を提示…。
+EN: the MAGI returned an unresolvable response...
+[N006-9010] Staff (female)
+JP: マギは回答不能を提示…。
+EN: Oh, right...↵I want to fix the fraying on my↵uniform, but I am bad at sewing...
+[N006-0043] Misato
+JP: 目標のデータが少ない上に、不明な点も多く、↵目標の動きもない事から膠着状態が続きました。
+EN: Due to little data on the target and many unknown↵points, plus no movement, a stalemate continued.
+[N006-0044] Staff (female)
+JP: 目標のデータが少ない上に、不明な点も多く、↵目標の動きもない事から膠着状態が続きました。
+EN: Due to little data on the target and many unknown↵points, plus no movement, a stalemate continued.
+[N006-0049] Misato
+JP: しかし、目標はその形態を変化。↵その後、ゆっくりと移動を開始。
+EN: However, the target changed its form.↵Thereafter, it slowly began to move.
+[N006-0050] Staff (female)
+JP: しかし、目標はその形態を変化。↵その後、ゆっくりと移動を開始。
+EN: However, the target changed its form.↵Thereafter, it slowly began to move.
+[N006-0055] Misato
+JP: これと同時にエヴァンゲリオン、起動。↵参戦したのは…、
+EN: Simultaneously, the Evangelions↵deployed. Those who participated were...
+[N006-0056] Staff (female)
+JP: これと同時にエヴァンゲリオン、起動。↵参戦したのは…、
+EN: Simultaneously, the Evangelions↵deployed. Those who participated were...
+[N006-0063] Misato
+JP: 初号機
+EN: Unit-01
+[N006-0064] Staff (female)
+JP: 初号機
+EN: Unit-01
+[N006-0070] Misato
+JP: 初号機
+EN: Unit-01
+[N006-0071] Staff (female)
+JP: 初号機
+EN: Unit-01
+[N006-0077] Misato
+JP: 弐号機
+EN: Unit-02
+[N006-0078] Staff (female)
+JP: 弐号機
+EN: Unit-02
+[N006-0084] Misato
+JP: 零号機
+EN: Unit-00
+[N006-0085] Staff (female)
+JP: 零号機
+EN: Unit-00
+[N006-0091] Misato
+JP: 参号機
+EN: Unit-03
+[N006-0092] Staff (female)
+JP: 参号機
+EN: Unit-03
+[N006-0098] Misato
+JP: 四号機
+EN: Unit-04
+[N006-0099] Staff (female)
+JP: 四号機
+EN: Unit-04
+[N006-0103] Misato
+JP: 敵の攻撃方法が不明のまま↵出撃という運びとなり、↵接近戦を避けつつ交戦。
+EN: We deployed with the enemy's attack method still↵unknown, engaging while avoiding close combat.
+[N006-0104] Staff (female)
+JP: 敵の攻撃方法が不明のまま↵出撃という運びとなり、↵接近戦を避けつつ交戦。
+EN: We deployed with the enemy's attack method still↵unknown, engaging while avoiding close combat.
+[N006-0112] Misato
+JP: 本作戦は長期戦となり、↵パイロットは苦戦を強いられるが
+EN: This operation became a long battle,↵forcing a hard fight on the pilot, but
+[N006-0113] Staff (female)
+JP: 本作戦は長期戦となり、↵パイロットは苦戦を強いられるが
+EN: This operation became a long battle,↵forcing a hard fight on the pilot, but
+[N006-0121] Misato
+JP: 無事、作戦は完遂され、↵使徒は殲滅しました。
+EN: the operation was successfully completed,↵and the Angel was annihilated.
+[N006-0122] Staff (female)
+JP: 無事、作戦は完遂され、↵使徒は殲滅しました。
+EN: the operation was successfully completed,↵and the Angel was annihilated.
+[N006-0130] Misato
+JP: しかし、突如として目標はエヴァに接触。↵機体への侵食を開始。
+EN: However, the target suddenly made contact↵with the Eva, and began eroding the unit.
+[N006-0131] Staff (female)
+JP: しかし、突如として目標はエヴァに接触。↵機体への侵食を開始。
+EN: However, the target suddenly made contact↵with the Eva, and began eroding the unit.
+[N006-0139] Misato
+JP: 目標はエヴァ及び、パイロットと生体融合を果たし、↵分離不能と判断されました。
+EN: The target achieved biological fusion with↵the Eva and pilot, and was deemed inseparable.
+[N006-0140] Staff (female)
+JP: 目標はエヴァ及び、パイロットと生体融合を果たし、↵分離不能と判断されました。
+EN: The target achieved biological fusion with↵the Eva and pilot, and was deemed inseparable.
+[N006-0145] Misato
+JP: 結果、機体を破棄し、↵使徒殲滅のために自爆装置を発動
+EN: As a result, the unit was abandoned, and the self-destruct↵device was activated to annihilate the Angel.
+[N006-0146] Staff (female)
+JP: 結果、機体を破棄し、↵使徒殲滅のために自爆装置を発動
+EN: As a result, the unit was abandoned, and the self-destruct↵device was activated to annihilate the Angel.
+[N006-0153] Misato
+JP: 機体とともに、目標は殲滅…。
+EN: The target was annihilated along with the unit...
+[N006-0154] Staff (female)
+JP: 機体とともに、目標は殲滅…。
+EN: The target was annihilated along with the unit...
+[N006-0159] Misato
+JP: 続いて、パイロットの死亡も確認されました…。
+EN: Subsequently, the pilot's death was also confirmed...
+[N006-0160] Staff (female)
+JP: 続いて、パイロットの死亡も確認されました…。
+EN: Subsequently, the pilot's death was also confirmed...
+[N006-0164] Misato
+JP: 以上、報告を終わります。
+EN: That is all for the report.
+[N006-0165] Staff (female)
+JP: 以上、報告を終わります。
+EN: That is all for the report.
+
+### N007  ダブリス登場 特殊   [Battle the player watches]
+[N007-0005] Misato
+JP: これより戦闘結果報告を行います。
+EN: We will now present the combat result report.
+[N007-0006] Staff (female)
+JP: これより戦闘結果報告を行います。
+EN: We will now present the combat result report.
+[N007-0011] Misato
+JP: 第$d使徒(angel00の使徒ナンバー音声を使いまわす)
+EN: Angel $d
+[N007-0012] Staff (female)
+JP: 第$d使徒(angel00の使徒ナンバー音声を使いまわす)
+EN: Angel $d
+[N007-0017] Misato
+JP: タブリス
+EN: Tabris
+[N007-0018] Staff (female)
+JP: タブリス
+EN: Tabris
+[N007-0023] Misato
+JP: セントラルドグマに突如出現した使徒の正体は、
+EN: The true identity of the Angel that↵suddenly appeared in Central Dogma
+[N007-0024] Staff (female)
+JP: セントラルドグマに突如出現した使徒の正体は、
+EN: The true identity of the Angel that↵suddenly appeared in Central Dogma
+[N007-0031] Misato
+JP: フィフス・チルドレン↵「渚・カヲル」であることが判明。
+EN: was revealed to be the Fifth Child, Kaworu Nagisa.
+[N007-0032] Staff (female)
+JP: フィフス・チルドレン↵「渚・カヲル」であることが判明。
+EN: was revealed to be the Fifth Child, Kaworu Nagisa.
+[N007-0039] Misato
+JP: 目標はエヴァ弐号機を操り、↵ターミナルドグマを目指して侵攻しました。
+EN: The target controlled Unit-02 and↵advanced, aiming for Terminal Dogma.
+[N007-0040] Staff (female)
+JP: 目標はエヴァ弐号機を操り、↵ターミナルドグマ目指して侵攻しました。
+EN: The target controlled Unit-02 and↵advanced, aiming for Terminal Dogma.
+[N007-0047] Misato
+JP: 初号機パイロット、碇シンジが目標を追撃。
+EN: The Unit-01 pilot, Shinji Ikari, pursued the target.
+[N007-0048] Staff (female)
+JP: 初号機パイロット、碇シンジが目標を追撃。
+EN: The Unit-01 pilot, Shinji Ikari, pursued the target.
+[N007-9012] Staff (female)
+JP: 初号機パイロット、碇シンジが目標を追撃。
+EN: I was just thinking that I wanted↵a new item.
+[N007-0053] Misato
+JP: 接触に成功し、目標に対し説得を試みます。
+EN: He succeeded in making contact and↵attempted to persuade the target.
+[N007-0054] Staff (female)
+JP: 接触に成功し、目標に対し説得を試みます。
+EN: He succeeded in making contact and↵attempted to persuade the target.
+[N007-0062] Misato
+JP: 結果、碇シンジによる、目標の説得に成功。
+EN: As a result, Shinji Ikari successfully persuaded the target.
+[N007-0063] Staff (female)
+JP: 結果、碇シンジによる、目標の説得に成功。
+EN: As a result, Shinji Ikari successfully persuaded the target.
+[N007-0070] Misato
+JP: 以後「渚・カヲル」は従来通り、
+EN: Thereafter, Kaworu Nagisa will continue, as before, to
+[N007-0071] Staff (female)
+JP: 以後「渚・カヲル」は従来通り、
+EN: Thereafter, Kaworu Nagisa will continue, as before, to
+[N007-0076] Misato
+JP: フィフス・チルドレン、↵エヴァパイロットとして存続する↵ことになりました。
+EN: remain active as the Fifth Child and an Eva pilot.
+[N007-0077] Staff (female)
+JP: フィフス・チルドレン、↵エヴァパイロットとして存続する↵ことになりました。
+EN: remain active as the Fifth Child and an Eva pilot.
+[N007-0085] Misato
+JP: しかし、目標の説得に失敗し、
+EN: However, the attempt to persuade the target failed, and
+[N007-0086] Staff (female)
+JP: しかし、目標の説得に失敗し、
+EN: However, the attempt to persuade the target failed, and
+[N007-0093] Misato
+JP: 初号機により目標を殲滅…。
+EN: the target was annihilated by Unit-01...
+[N007-0094] Staff (female)
+JP: 初号機により目標を殲滅しました。
+EN: the target was annihilated by Unit-01.
+[N007-0098] Misato
+JP: 以上、報告を終わります。
+EN: That is all for the report.
+[N007-0099] Staff (female)
+JP: 以上、報告を終わります。
+EN: That is all for the report.
+
+### N008  ガギエル登場 特殊   [Battle the player watches]
+[N008-0005] Misato
+JP: これより戦闘結果報告を行います。
+EN: We will now present the combat result report.
+[N008-0006] Staff (female)
+JP: これより戦闘結果報告を行います。
+EN: We will now present the combat result report.
+[N008-0011] Misato
+JP: 第$d使徒(angel00の使徒ナンバー音声を使いまわす)
+EN: Angel $d
+[N008-0012] Staff (female)
+JP: 第$d使徒(angel00の使徒ナンバー音声を使いまわす)
+EN: Angel $d
+[N008-0019] Misato
+JP: ガギエル
+EN: Gaghiel
+[N008-0020] Staff (female)
+JP: ガギエル
+EN: Gaghiel
+[N008-0027] Misato
+JP: 目標はエヴァ弐号機を輸送中の↵太平洋国連艦隊を襲撃。
+EN: The target attacked the Pacific UN Fleet,↵which was transporting Eva Unit-02.
+[N008-0028] Staff (female)
+JP: 目標はエヴァ弐号機を輸送中の↵太平洋国連艦隊を襲撃。
+EN: The target attacked the Pacific UN Fleet,↵which was transporting Eva Unit-02.
+[N008-0039] Misato
+JP: これに対し、セカンド・チルドレン↵惣流・アスカ・ラングレーは、
+EN: In response to this, the Second Child, Soryu Asuka Langley,
+[N008-0040] Staff (female)
+JP: これに対し、セカンド・チルドレン↵惣流・アスカ・ラングレーは、
+EN: In response to this, the Second Child, Soryu Asuka Langley,
+[N008-0047] Misato
+JP: エヴァ弐号機を起動し、応戦します。
+EN: activated Eva Unit-02 and fought back.
+[N008-0048] Staff (female)
+JP: エヴァ弐号機を起動し、応戦します。
+EN: activated Eva Unit-02 and fought back.
+[N008-0055] Misato
+JP: しかし、Ｂ型装備による、最悪の↵水中戦を強いられることになりました。
+EN: However, because of the Type-B equipment, we were↵forced into the worst kind of underwater battle.
+[N008-0056] Staff (female)
+JP: しかし、Ｂ型装備による、最悪の↵水中戦を強いられることになりました。
+EN: However, because of the Type-B equipment, we were↵forced into the worst kind of underwater battle.
+[N008-0062] Misato
+JP: この危機的状況を打破するため、
+EN: To break through this critical situation,
+[N008-0063] Staff (female)
+JP: この危機的状況を打破するため、
+EN: To break through this critical situation,
+[N008-0070] Misato
+JP: 国連残存戦艦二隻による↵零距離射撃作戦を試みます。
+EN: we attempted a point-blank firing operation↵using two remaining UN battleships.
+[N008-0071] Staff (female)
+JP: 国連残存戦艦二隻による↵零距離射撃作戦を試みます。
+EN: we attempted a point-blank firing operation↵using two remaining UN battleships.
+[N008-0078] Misato
+JP: 作戦要綱は、弐号機が目標の口を開口↵全艦を突入させ、艦首主砲塔の直接砲撃の後↵さらに自爆
+EN: The operation required Unit-02 to↵pry open the target's mouth, have▽↵the ships charge inside, conduct direct↵main turret fire, and then self-destruct.
+[N008-0079] Staff (female)
+JP: 作戦要綱は、弐号機が目標の口を開口↵全艦を突入させ、艦首主砲塔の直接砲撃の後↵さらに自爆
+EN: The operation required Unit-02 to↵pry open the target's mouth, have▽↵the ships charge inside, conduct direct↵main turret fire, and then self-destruct.
+[N008-0086] Misato
+JP: 国連軍からの協力を得ながらも、↵かろうじて使徒を撃破する事に成功しました
+EN: While obtaining cooperation from the UN Forces,↵we barely succeeded in destroying the Angel.
+[N008-0087] Staff (female)
+JP: 国連軍からの協力を得ながらも、↵かろうじて使徒を迎撃する事に成功しました
+EN: While obtaining cooperation from the UN Forces,↵we barely succeeded in intercepting the Angel.
+[N008-0091] Misato
+JP: 以上、報告を終わります。
+EN: That is all for the report.
+[N008-0092] Staff (female)
+JP: 以上、報告を終わります。
+EN: That is all for the report.
+
+### N009  サンダルフォン登場 特殊   [Battle the player watches]
+[N009-0005] Misato
+JP: これより、Ａ－１７、↵使徒捕獲作戦の結果報告を行います。
+EN: We will now present the result report↵of the A-17 Angel capture operation.
+[N009-0006] Staff (female)
+JP: これより、Ａ－１７、↵使徒捕獲作戦の結果報告を行います。
+EN: We will now present the result report↵of the A-17 Angel capture operation.
+[N009-0011] Misato
+JP: 浅間山火口内にて発見された使徒を捕獲するため
+EN: In order to capture the Angel↵discovered inside Mt. Asama's crater,
+[N009-0012] Staff (female)
+JP: 浅間山火口内にて発見された使徒を捕獲するため
+EN: In order to capture the Angel↵discovered inside Mt. Asama's crater,
+[N009-0017] Misato
+JP: エヴァ弐号機で火口内に沈降、↵目標への接触を図りました。
+EN: Eva Unit-02 descended into the crater and↵attempted to make contact with the target.
+[N009-0018] Staff (female)
+JP: エヴァ弐号機で火口内に沈降、↵目標への接触を図りました。
+EN: Eva Unit-02 descended into the crater and↵attempted to make contact with the target.
+[N009-0025] Misato
+JP: 第$d使徒(angel00の使徒ナンバー音声を使いまわす)
+EN: Angel $d
+[N009-0026] Staff (female)
+JP: 第$d使徒(angel00の使徒ナンバー音声を使いまわす)
+EN: Angel $d
+[N009-0031] Misato
+JP: サンダルフォン
+EN: Sandalphon
+[N009-0032] Staff (female)
+JP: サンダルフォン
+EN: Sandalphon
+[N009-0037] Misato
+JP: 深度１７８０ｍにて、目標を発見。
+EN: At a depth of 1780m, we discovered the target.
+[N009-0038] Staff (female)
+JP: 深度１７８０ｍにて、目標を発見。
+EN: At a depth of 1780m, we discovered the target.
+[N009-0045] Misato
+JP: 捕獲を試みますが、孵化が予想より早く失敗し、
+EN: We attempted to capture it, but the hatching↵occurred faster than expected, and we failed,
+[N009-0046] Staff (female)
+JP: 捕獲を試みますが、孵化が予想より早く失敗し、
+EN: We attempted to capture it, but the hatching↵occurred faster than expected, and we failed,
+[N009-0057] Misato
+JP: 作戦を使徒殲滅に変更します。
+EN: so we changed the operation to Angel annihilation.
+[N009-0058] Staff (female)
+JP: 作戦を使徒殲滅に変更します。
+EN: so we changed the operation to Angel annihilation.
+[N009-0065] Misato
+JP: 高温高圧という不利な状況下での↵戦闘に苦戦を強いられますが、
+EN: Though we were forced into a hard battle under the↵disadvantage of high temperature and high pressure,
+[N009-0066] Staff (female)
+JP: 高温高圧という不利な状況下での↵戦闘に苦戦を強いられますが、
+EN: Though we were forced into a hard battle under the↵disadvantage of high temperature and high pressure,
+[N009-0071] Misato
+JP: 冷却液による熱膨張を利用した攻撃を敢行し、
+EN: we executed an attack utilizing↵the thermal expansion from coolant,
+[N009-0072] Staff (female)
+JP: 冷却液による熱膨張を利用した攻撃を敢行し、
+EN: we executed an attack utilizing↵the thermal expansion from coolant,
+[N009-0079] Misato
+JP: 使徒殲滅に成功します。
+EN: and succeeded in annihilating the Angel.
+[N009-0080] Staff (female)
+JP: 使徒殲滅に成功します。
+EN: and succeeded in annihilating the Angel.
+[N009-0084] Misato
+JP: 以上、報告を終わります。
+EN: That is all for the report.
+[N009-0085] Staff (female)
+JP: 以上、報告を終わります。
+EN: That is all for the report.
+
+### N010  サハクィエル登場 特殊   [Battle the player watches]
+[N010-0005] Misato
+JP: これより戦闘結果報告を行います。
+EN: We will now present the combat result report.
+[N010-0006] Staff (female)
+JP: これより戦闘結果報告を行います。
+EN: We will now present the combat result report.
+[N010-0011] Misato
+JP: 第$d使徒(angel00の使徒ナンバー音声を使いまわす)
+EN: Angel $d
+[N010-0012] Staff (female)
+JP: 第$d使徒(angel00の使徒ナンバー音声を使いまわす)
+EN: Angel $d
+[N010-0017] Misato
+JP: サハクィエル
+EN: Sahaquiel
+[N010-0018] Staff (female)
+JP: サハクィエル
+EN: Sahaquiel
+[N010-0025] Misato
+JP: インド洋上空衛星軌道上に目標を発見
+EN: Target detected in satellite orbit above the Indian Ocean.
+[N010-0026] Staff (female)
+JP: インド洋上空衛星軌道上に目標を発見
+EN: Target detected in satellite orbit above the Indian Ocean.
+[N010-0031] Misato
+JP: Ν航空爆雷の効果も空しく
+EN: Despite the use of Ν aerial depth charges,
+[N010-0032] Staff (female)
+JP: Ν航空爆雷の効果も空しく
+EN: Despite the use of Ν aerial depth charges,
+[N010-0039] Misato
+JP: 目標は誤差修正しながら、↵組織の一部を落下させ攻撃開始
+EN: the target corrected its course and began↵attacking by dropping parts of its own body.
+[N010-0040] Staff (female)
+JP: 目標は誤差修正しながら、↵組織の一部を落下させ攻撃開始
+EN: the target corrected its course and began↵attacking by dropping parts of its own body.
+[N010-0047] Misato
+JP: ネルフ権限における特別宣言Ｄ－１７↵を発令し、半径５０キロメートルの↵全市民の避難を行う
+EN: We issued Special Declaration D-17 under NERV's authority,↵evacuating all citizens within a 50-kilometer radius.
+[N010-0048] Staff (female)
+JP: ネルフ権限における特別宣言Ｄ－１７↵を発令し、半径５０キロメートルの↵全市民の避難を行う
+EN: We issued Special Declaration D-17 under NERV's authority,↵evacuating all citizens within a 50-kilometer radius.
+[N010-0055] Misato
+JP: 予測通り、目標は↵第３新東京市を目掛け、降下
+EN: As predicted, the target descended↵directly toward Tokyo-3.
+[N010-0056] Staff (female)
+JP: 予測通り、目標は↵第３新東京市を目掛け、降下
+EN: As predicted, the target descended↵directly toward Tokyo-3.
+[N010-0061] Misato
+JP: 成層圏より飛来する目標に対し
+EN: Against the target flying in from the stratosphere,
+[N010-0062] Staff (female)
+JP: 成層圏より飛来する目標に対し
+EN: Against the target flying in from the stratosphere,
+[N010-0067] Misato
+JP: エヴァによる直接要撃を試みました。
+EN: we attempted a direct interception using the Evas.
+[N010-0068] Staff (female)
+JP: エヴァによる直接要撃を試みました。
+EN: we attempted a direct interception using the Evas.
+[N010-0076] Misato
+JP: エヴァは見事使徒を受け止め
+EN: The Evas successfully caught the Angel,
+[N010-0077] Staff (female)
+JP: エヴァは見事使徒を受け止め
+EN: The Evas successfully caught the Angel,
+[N010-0084] Misato
+JP: 使徒殲滅に成功しました。
+EN: and succeeded in annihilating the Angel.
+[N010-0085] Staff (female)
+JP: 使徒殲滅に成功しました。
+EN: and succeeded in annihilating the Angel.
+[N010-0095] Misato
+JP: エヴァは見事使徒を受け止め↵使徒殲滅に成功しましたが
+EN: The Evas successfully caught the Angel and annihilated it, but
+[N010-0096] Staff (female)
+JP: エヴァは見事使徒を受け止め↵使徒殲滅に成功しましたが
+EN: The Evas successfully caught the Angel and annihilated it, but
+[N010-0101] Misato
+JP: パイロットを失うという↵致命的な損害を受けてしまいました。
+EN: we suffered a fatal loss, losing a pilot.
+[N010-0102] Staff (female)
+JP: パイロットを失うという↵致命的な損害を受けてしまいました。
+EN: we suffered a fatal loss, losing a pilot.
+[N010-0106] Misato
+JP: 以上、報告を終わります。
+EN: That is all for the report.
+[N010-0107] Staff (female)
+JP: 以上、報告を終わります。
+EN: That is all for the report.
+[N010-0148] Aoba
+JP: エヴァ要撃ポイント、↵予想落下地点から大きく↵外れていきます。
+EN: The Eva interception point is deviating↵greatly from the predicted impact zone.
+[N010-0149] Staff (male)
+JP: エヴァ要撃ポイント、↵予想落下地点から大きく↵外れていきます。
+EN: The Eva interception point is deviating↵greatly from the predicted impact zone.
+[N010-0152] Misato
+JP: そんな…！？↵マギに要撃ポイント修正を、↵急いで！
+EN: No way...!? Hurry, have the MAGI↵correct the interception point!
+[N010-0153] Staff (female)
+JP: マギに要撃ポイント修正を、↵急いで下さい！
+EN: Please have the MAGI correct the↵interception point immediately!
+[N010-0157] Hyuga
+JP: ダメです、現在のエヴァの↵ポイントからでは間に合いません！
+EN: It's no use, we won't make it↵from the Evas' current positions!
+[N010-0158] Staff (male)
+JP: ダメです、現在のエヴァの↵ポイントからでは間に合いません！
+EN: It's no use, we won't make it↵from the Evas' current positions!
+[N010-0161] Misato
+JP: あきらめないわよ…、↵私はあきらめないわよッ！！
+EN: I'm not giving up... I won't give up!!
+[N010-0162] Aoba
+JP: チクショウ、↵これで終わりなのか！？↵全て、終りになるのかよッ！！
+EN: Damn it, is this how it ends!? Is everything going to end!?
+[N010-0163] Hyuga
+JP: ここまでか…。↵せめて、パイロットだけでも↵無事であれば…。
+EN: Is this the end...? If only the pilot is safe...
+[N010-0164] Staff (female)
+JP: もう、なす術はないの…。
+EN: Is there really nothing left we can do...
+
+### N011  レリエル登場 特殊   [Battle the player watches]
+[N011-0005] Misato
+JP: これより戦闘結果報告を行います。
+EN: We will now present the combat result report.
+[N011-0006] Staff (female)
+JP: これより戦闘結果報告を行います。
+EN: We will now present the combat result report.
+[N011-0011] Misato
+JP: 第$d使徒(angel00の使徒ナンバー音声を使いまわす)
+EN: Angel $d
+[N011-0012] Staff (female)
+JP: 第$d使徒(angel00の使徒ナンバー音声を使いまわす)
+EN: Angel $d
+[N011-0019] Misato
+JP: レリエル
+EN: Leliel
+[N011-0020] Staff (female)
+JP: レリエル
+EN: Leliel
+[N011-0025] Misato
+JP: 目標は第３新東京市直上に突如出現
+EN: The target suddenly appeared directly above Tokyo-3.
+[N011-0026] Staff (female)
+JP: 目標は第３新東京市直上に突如出現
+EN: The target suddenly appeared directly above Tokyo-3.
+[N011-0029] Misato
+JP: これを討つべく、エヴァンゲリオン、出動。↵参戦したのは…
+EN: To defeat it, the Evangelions deployed.↵Those who participated in the battle were...
+[N011-0030] Staff (female)
+JP: これを討つべく、エヴァンゲリオン、出動。↵参戦したのは…
+EN: To defeat it, the Evangelions deployed.↵Those who participated in the battle were...
+[N011-0037] Misato
+JP: 初号機
+EN: Unit-01
+[N011-0038] Staff (female)
+JP: 初号機
+EN: Unit-01
+[N011-0044] Misato
+JP: 初号機
+EN: Unit-01
+[N011-0045] Staff (female)
+JP: 初号機
+EN: Unit-01
+[N011-0051] Misato
+JP: 弐号機
+EN: Unit-02
+[N011-0052] Staff (female)
+JP: 弐号機
+EN: Unit-02
+[N011-0058] Misato
+JP: 零号機
+EN: Unit-00
+[N011-0059] Staff (female)
+JP: 零号機
+EN: Unit-00
+[N011-0065] Misato
+JP: 参号機
+EN: Unit-03
+[N011-0066] Staff (female)
+JP: 参号機
+EN: Unit-03
+[N011-0072] Misato
+JP: 四号機
+EN: Unit-04
+[N011-0073] Staff (female)
+JP: 四号機
+EN: Unit-04
+[N011-0078] Misato
+JP: エヴァ初号機による牽制攻撃を行うが
+EN: Eva Unit-01 conducted a diversionary attack, but
+[N011-0079] Staff (female)
+JP: エヴァ初号機による牽制攻撃を行うが
+EN: Eva Unit-01 conducted a diversionary attack, but
+[N011-0088] Misato
+JP: 目標の本体ともいえるディラックの海に飲み込まれ、
+EN: it was swallowed by the Dirac Sea, which↵could be called the target's true body,
+[N011-0089] Staff (female)
+JP: 目標の本体ともいえるディラックの海に飲み込まれ、
+EN: it was swallowed by the Dirac Sea, which↵could be called the target's true body,
+[N011-0094] Misato
+JP: 初号機は消失します。
+EN: and Unit-01 vanished.
+[N011-0095] Staff (female)
+JP: 初号機は消失します。
+EN: and Unit-01 vanished.
+[N011-0103] Misato
+JP: エヴァ初号機救出のため、強制サルベージ作戦を実行。
+EN: To rescue Eva Unit-01, we executed a forced salvage operation.
+[N011-0104] Staff (female)
+JP: エヴァ初号機救出のため、強制サルベージ作戦を実行。
+EN: To rescue Eva Unit-01, we executed a forced salvage operation.
+[N011-0109] Misato
+JP: しかし、サルベージ作戦開始直前、
+EN: However, just before the start of the salvage operation,
+[N011-0110] Staff (female)
+JP: しかし、サルベージ作戦開始直前、
+EN: However, just before the start of the salvage operation,
+[N011-0117] Misato
+JP: エヴァ初号機は自ら目標を引き裂き、脱出します。
+EN: Eva Unit-01 tore the target apart on its own and escaped.
+[N011-0118] Staff (female)
+JP: エヴァ初号機は自ら目標を引き裂き、脱出します。
+EN: Eva Unit-01 tore the target apart on its own and escaped.
+[N011-0125] Misato
+JP: しかし、どのような方法をもって初号機が脱出できたのか？
+EN: However, by what method was Unit-01 able to escape?
+[N011-0126] Staff (female)
+JP: しかし、どのような方法をもって初号機が脱出できたのか？
+EN: However, by what method was Unit-01 able to escape?
+[N011-0131] Misato
+JP: 詳細は不明。更に現在調査中です
+EN: The details are unknown, and it is↵currently under further investigation.
+[N011-0132] Staff (female)
+JP: 詳細は不明。更に現在調査中です
+EN: The details are unknown, and it is↵currently under further investigation.
+[N011-0138] Misato
+JP: エヴァ初号機救出のため、強制サルベージ作戦を立案。
+EN: To rescue Eva Unit-01, we planned a forced salvage operation.
+[N011-0139] Staff (female)
+JP: エヴァ初号機救出のため、強制サルベージ作戦を立案。
+EN: To rescue Eva Unit-01, we planned a forced salvage operation.
+[N011-0146] Misato
+JP: 理論上での策ではありましたが作戦は実行
+EN: Although it was only a theoretical↵plan, the operation was executed.
+[N011-0147] Staff (female)
+JP: 理論上での策ではありましたが作戦は実行
+EN: Although it was only a theoretical↵plan, the operation was executed.
+[N011-0152] Misato
+JP: 作戦の結果、エヴァ初号機のサルベージには成功。
+EN: As a result of the operation, we↵successfully salvaged Eva Unit-01.
+[N011-0153] Staff (female)
+JP: 作戦の結果、エヴァ初号機のサルベージには成功。
+EN: As a result of the operation, we↵successfully salvaged Eva Unit-01.
+[N011-0160] Misato
+JP: しかし、不完全な虚数空間への干渉により、
+EN: However, due to an incomplete↵interference with the imaginary space,
+[N011-0161] Staff (female)
+JP: しかし、不完全な虚数空間への干渉により、
+EN: However, due to an incomplete↵interference with the imaginary space,
+[N011-0166] Misato
+JP: 他のパイロットを失うという、致命的な損害を受けてしまいました。
+EN: we suffered fatal damage, losing another pilot.
+[N011-0167] Staff (female)
+JP: 他のパイロットを失うという、致命的な損害を受けてしまいました。
+EN: we suffered fatal damage, losing another pilot.
+[N011-0171] Misato
+JP: 以上、報告を終わります。
+EN: That is all for the report.
+[N011-0172] Staff (female)
+JP: 以上、報告を終わります。
+EN: That is all for the report.
+
+### N012  アラエル登場 特殊   [Battle the player watches]
+[N012-0004] Misato
+JP: これより戦闘結果報告を行います。
+EN: We will now present the combat result report.
+[N012-0005] Staff (female)
+JP: これより戦闘結果報告を行います。
+EN: We will now present the combat result report.
+[N012-0010] Misato
+JP: 第$d使徒(angel00の使徒ナンバー音声を使いまわす)
+EN: Angel $d
+[N012-0011] Staff (female)
+JP: 第$d使徒(angel00の使徒ナンバー音声を使いまわす)
+EN: Angel $d
+[N012-0018] Misato
+JP: アラエル
+EN: Arael
+[N012-0019] Staff (female)
+JP: アラエル
+EN: Arael
+[N012-0024] Misato
+JP: 目標は衛星軌道上に突如出現
+EN: The target suddenly appeared in satellite orbit.
+[N012-0025] Staff (female)
+JP: 目標は衛星軌道上に突如出現
+EN: The target suddenly appeared in satellite orbit.
+[N012-0030] Misato
+JP: 超長距離射撃による対空迎撃を試みますが
+EN: We attempted an anti-air interception↵using ultra-long-range fire, but
+[N012-0031] Staff (female)
+JP: 超長距離射撃による対空迎撃を試みますが
+EN: We attempted an anti-air interception↵using ultra-long-range fire, but
+[N012-0038] Misato
+JP: 出力不足のため、ΑΤフィールドを突破は不可能でした
+EN: due to insufficient output, it was↵impossible to break through the A.T. Field.
+[N012-0039] Staff (female)
+JP: 出力不足のため、ΑΤフィールドを突破は不可能でした
+EN: due to insufficient output, it was↵impossible to break through the A.T. Field.
+[N012-0047] Misato
+JP: この後、目標は心理攻撃を展開
+EN: After this, the target launched a psychological attack.
+[N012-0048] Staff (female)
+JP: この後、目標は心理攻撃を展開
+EN: After this, the target launched a psychological attack.
+[N012-9011] Staff (female)
+JP: この後、目標は心理攻撃を展開
+EN: Haah,↵so, what about this?
+[N012-0055] Misato
+JP: パイロットは、目標の心理攻撃に苦しめられます。
+EN: The pilot was tortured by the target's psychological attack.
+[N012-0056] Staff (female)
+JP: パイロットは、目標の心理攻撃に苦しめられます。
+EN: The pilot was tortured by the target's psychological attack.
+[N012-0061] Misato
+JP: この状況を打開するため、
+EN: To break this situation,
+[N012-0062] Staff (female)
+JP: この状況を打開するため、
+EN: To break this situation,
+[N012-0069] Misato
+JP: 「ロンギヌスの槍」の使用が決断されます。
+EN: the decision was made to use the "Spear of Longinus".
+[N012-0070] Staff (female)
+JP: 「ロンギヌスの槍」の使用が決断されます。
+EN: the decision was made to use the "Spear of Longinus".
+[N012-0077] Misato
+JP: 結果、ロンギヌスの槍により、使徒殲滅に成功しますが、
+EN: As a result, we succeeded in annihilating↵the Angel with the Spear of Longinus, but
+[N012-0078] Staff (female)
+JP: 結果、ロンギヌスの槍により、使徒殲滅に成功しますが、
+EN: As a result, we succeeded in annihilating↵the Angel with the Spear of Longinus, but
+[N012-0085] Misato
+JP: 槍は第一宇宙速度を突破、月軌道に移行。
+EN: the Spear exceeded orbital velocity and entered lunar orbit.
+[N012-0086] Staff (female)
+JP: 槍は第一宇宙速度を突破、月軌道に移行。
+EN: the Spear exceeded orbital velocity and entered lunar orbit.
+[N012-0091] Misato
+JP: ロンギヌスの槍は回収不能になりました。
+EN: The Spear of Longinus became unrecoverable.
+[N012-0092] Staff (female)
+JP: ロンギヌスの槍は回収不能になりました。
+EN: The Spear of Longinus became unrecoverable.
+[N012-0098] Misato
+JP: また、目標の心理攻撃により
+EN: Also, due to the target's psychological attack,
+[N012-0099] Staff (female)
+JP: また、目標の心理攻撃により
+EN: Also, due to the target's psychological attack,
+[N012-0104] Misato
+JP: 作戦終了後、パイロットは死亡、↵致命的な損害を受けてしまいました。
+EN: the pilot died after the operation↵ended, sustaining fatal damage.
+[N012-0105] Staff (female)
+JP: 作戦終了後、パイロットは死亡、↵致命的な損害を受けてしまいました。
+EN: the pilot died after the operation↵ended, sustaining fatal damage.
+[N012-0109] Misato
+JP: 以上、報告を終わります。
+EN: That is all for the report.
+[N012-0110] Staff (female)
+JP: 以上、報告を終わります。
+EN: That is all for the report.

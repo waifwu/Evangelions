@@ -1,0 +1,602 @@
+=== FIX 1 ===
+id: IM0003-0154    kind: Conversation    scene: IM0003 尋ねる    speaker: Gendo -> anyone
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0003-0152] Misato -> Gendo / Fuyutsuki | JP: 今の体調について、↵教えていただけないでしょうか？ | EN: Could you tell me how↵you're feeling right now?
+    [IM0003-0153] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今の体調って、どんな感じ？ | EN: How are you feeling right now?
+THE ROW:
+    JP: 今の体調はどうだ？
+    EN now: (He really is the lowest...)
+rows after it:
+    [IM0003-0155] Fuyutsuki -> anyone | JP: 今の体調はどうかね？ | EN: (He really is the lowest...)
+    [IM0003-0156] Ritsuko -> Gendo / Fuyutsuki | JP: 今の体調は、いかがでしょうか？ | EN: (He really is the lowest...)
+what is wrong (misaligned): JP: Gendo asks about the listener's physical condition. EN is the unrelated aside '(He really is the lowest...)'.
+second judge: confirmed as a real error. JP is Gendo asking about the listener's physical condition; the EN is the unrelated aside '(He really is the lowest...)'.
+suggested English: What is your condition?
+
+=== FIX 2 ===
+id: IM0003-0155    kind: Conversation    scene: IM0003 尋ねる    speaker: Fuyutsuki -> anyone
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0003-0153] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今の体調って、どんな感じ？ | EN: How are you feeling right now?
+    [IM0003-0154] Gendo -> anyone | JP: 今の体調はどうだ？ | EN: (He really is the lowest...)
+THE ROW:
+    JP: 今の体調はどうかね？
+    EN now: (He really is the lowest...)
+rows after it:
+    [IM0003-0156] Ritsuko -> Gendo / Fuyutsuki | JP: 今の体調は、いかがでしょうか？ | EN: (He really is the lowest...)
+    [IM0003-0157] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今の体調はどうかしら？ | EN: I wonder how you're feeling?
+what is wrong (misaligned): JP: Fuyutsuki asks about the listener's physical condition. EN is the unrelated aside '(He really is the lowest...)'.
+second judge: confirmed as a real error. JP is Fuyutsuki asking about the listener's physical condition; the EN is the unrelated aside '(He really is the lowest...)'.
+suggested English: How is your health↵at present?
+
+=== FIX 3 ===
+id: IM0003-0156    kind: Conversation    scene: IM0003 尋ねる    speaker: Ritsuko -> Gendo / Fuyutsuki
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0003-0154] Gendo -> anyone | JP: 今の体調はどうだ？ | EN: (He really is the lowest...)
+    [IM0003-0155] Fuyutsuki -> anyone | JP: 今の体調はどうかね？ | EN: (He really is the lowest...)
+THE ROW:
+    JP: 今の体調は、いかがでしょうか？
+    EN now: (He really is the lowest...)
+rows after it:
+    [IM0003-0157] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今の体調はどうかしら？ | EN: I wonder how you're feeling?
+    [IM0003-0158] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 今の体調は、どうでしょうか？ | EN: (He really is the lowest...)
+what is wrong (misaligned): JP: Ritsuko politely asks about the listener's physical condition. EN is the unrelated aside '(He really is the lowest...)'.
+second judge: confirmed as a real error. JP is Ritsuko very politely asking her superiors about their physical condition; the EN is the unrelated aside '(He really is the lowest...)'.
+suggested English: May I ask how your↵health is right now?
+
+=== FIX 4 ===
+id: IM0003-0158    kind: Conversation    scene: IM0003 尋ねる    speaker: Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0003-0156] Ritsuko -> Gendo / Fuyutsuki | JP: 今の体調は、いかがでしょうか？ | EN: (He really is the lowest...)
+    [IM0003-0157] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今の体調はどうかしら？ | EN: I wonder how you're feeling?
+THE ROW:
+    JP: 今の体調は、どうでしょうか？
+    EN now: (He really is the lowest...)
+rows after it:
+    [IM0003-0159] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今の体調だけど、どう？ | EN: How's your health, well?
+    [IM0003-0160] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji | JP: 今の体調についてですが、↵どうでしょうか？ | EN: Regarding your health,↵how is it?
+what is wrong (misaligned): JP: Maya asks about the listener's physical condition. EN is the unrelated aside '(He really is the lowest...)'.
+second judge: confirmed as a real error. JP is Maya politely asking about the listener's physical condition; the EN is the unrelated aside '(He really is the lowest...)'.
+suggested English: How is your health↵right now?
+
+=== FIX 5 ===
+id: IM0003-0161    kind: Conversation    scene: IM0003 尋ねる    speaker: Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0003-0159] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今の体調だけど、どう？ | EN: How's your health, well?
+    [IM0003-0160] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji | JP: 今の体調についてですが、↵どうでしょうか？ | EN: Regarding your health,↵how is it?
+THE ROW:
+    JP: 今の体調はどうだい？
+    EN now: The tension makes me↵feel like I can't breathe.
+rows after it:
+    [IM0003-0162] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji | JP: 今の体調はいかがですか？ | EN: How is your health?
+    [IM0003-0163] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今の体調はどう？ | EN: No, well, I...↵I'm just very nervous.
+what is wrong (misaligned): JP: Hyuga asks about the listener's physical condition. EN is a reply about tension making it hard to breathe.
+second judge: confirmed as a real error. JP is Hyuga asking about the listener's physical condition; the EN is a reply about tension making it hard to breathe.
+suggested English: How's your health↵right now?
+
+=== FIX 6 ===
+id: IM0003-0163    kind: Conversation    scene: IM0003 尋ねる    speaker: Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0003-0161] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今の体調はどうだい？ | EN: The tension makes me↵feel like I can't breathe.
+    [IM0003-0162] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji | JP: 今の体調はいかがですか？ | EN: How is your health?
+THE ROW:
+    JP: 今の体調はどう？
+    EN now: No, well, I...↵I'm just very nervous.
+rows after it:
+    [IM0003-0164] Kaji -> Gendo / Fuyutsuki | JP: 今の体調について、↵聞かせていただけないでしょうか？ | EN: Could you tell me how↵you're feeling right now?
+    [IM0003-0165] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今の体調はどうなんだ？ | EN: (He really is the lowest...)
+what is wrong (misaligned): JP: Aoba asks about the listener's physical condition. EN is a reply saying he is very nervous.
+second judge: confirmed as a real error. JP is Aoba asking about the listener's physical condition; the EN is a reply saying he is very nervous.
+suggested English: How's your health↵right now?
+
+=== FIX 7 ===
+id: IM0003-0165    kind: Conversation    scene: IM0003 尋ねる    speaker: Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0003-0163] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今の体調はどう？ | EN: No, well, I...↵I'm just very nervous.
+    [IM0003-0164] Kaji -> Gendo / Fuyutsuki | JP: 今の体調について、↵聞かせていただけないでしょうか？ | EN: Could you tell me how↵you're feeling right now?
+THE ROW:
+    JP: 今の体調はどうなんだ？
+    EN now: (He really is the lowest...)
+rows after it:
+    [IM0003-0166] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 今の体調はどうですか？ | EN: (He really is the lowest...)
+    [IM0003-0167] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今の体調は、どうなの？ | EN: How is your health?
+what is wrong (misaligned): JP: Kaji asks about the listener's physical condition. EN is the unrelated aside '(He really is the lowest...)'.
+second judge: confirmed as a real error. JP is Kaji asking about the listener's physical condition; the EN is the unrelated aside '(He really is the lowest...)'.
+suggested English: So how's your health↵right now?
+
+=== FIX 8 ===
+id: IM0003-0170    kind: Conversation    scene: IM0003 尋ねる    speaker: Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0003-0168] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 今の体調は、どないですか？ | EN: How's your health?
+    [IM0003-0169] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今の体調、どないな感じ？ | EN: How's your health,↵what's it like?
+THE ROW:
+    JP: 今の体調は、どうですか？
+    EN now: Um, I'm very...↵very nervous.
+rows after it:
+    [IM0003-0171] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今の体調はどう？ | EN: Um, I'm very...↵very nervous.
+    [IM0003-0172] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 今の体調はいかがですか？ | EN: How is your health?
+what is wrong (misaligned): JP: Kensuke asks about the listener's physical condition. EN is a reply saying he is very nervous.
+second judge: confirmed as a real error. JP is Kensuke politely asking about the listener's physical condition; the EN is a reply saying he is very nervous.
+suggested English: How is your health↵right now?
+
+=== FIX 9 ===
+id: IM0003-0171    kind: Conversation    scene: IM0003 尋ねる    speaker: Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0003-0169] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今の体調、どないな感じ？ | EN: How's your health,↵what's it like?
+    [IM0003-0170] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 今の体調は、どうですか？ | EN: Um, I'm very...↵very nervous.
+THE ROW:
+    JP: 今の体調はどう？
+    EN now: Um, I'm very...↵very nervous.
+rows after it:
+    [IM0003-0172] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 今の体調はいかがですか？ | EN: How is your health?
+    [IM0003-0173] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今の体調はどうだい？ | EN: Somehow, I'm very nervous...
+what is wrong (misaligned): JP: Kensuke asks about the listener's physical condition. EN is a reply saying he is very nervous.
+second judge: confirmed as a real error. JP is Kensuke casually asking about the listener's physical condition; the EN is a reply saying he is very nervous.
+suggested English: How's your health↵right now?
+
+=== FIX 10 ===
+id: IM0003-0173    kind: Conversation    scene: IM0003 尋ねる    speaker: Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0003-0171] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今の体調はどう？ | EN: Um, I'm very...↵very nervous.
+    [IM0003-0172] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 今の体調はいかがですか？ | EN: How is your health?
+THE ROW:
+    JP: 今の体調はどうだい？
+    EN now: Somehow, I'm very nervous...
+rows after it:
+    [IM0003-0174] Pen Pen -> anyone | JP: クゥァ～。$m↵ペンペンは、$bの↵体調を伺っている。 | EN: Kwaaa!$m↵Pen Pen seems to be checking↵$b's health.
+    [IM0003-0175] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 今、何をしたい気分なんですか？ | EN: My heart's pounding...↵Ah... what is this?↵I'm extremely excited...
+what is wrong (misaligned): JP: Kaworu asks about the listener's physical condition. EN is a reply saying he is very nervous.
+second judge: confirmed as a real error. JP is Kaworu asking about the listener's physical condition; the EN is a reply saying he is very nervous.
+suggested English: How is your health↵right now?
+
+=== FIX 11 ===
+id: IM0003-0175    kind: Conversation    scene: IM0003 尋ねる    speaker: Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0003-0173] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今の体調はどうだい？ | EN: Somehow, I'm very nervous...
+    [IM0003-0174] Pen Pen -> anyone | JP: クゥァ～。$m↵ペンペンは、$bの↵体調を伺っている。 | EN: Kwaaa!$m↵Pen Pen seems to be checking↵$b's health.
+THE ROW:
+    JP: 今、何をしたい気分なんですか？
+    EN now: My heart's pounding...↵Ah... what is this?↵I'm extremely excited...
+rows after it:
+    [IM0003-0176] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何をしたい気分なの？ | EN: M-my heart's pounding...↵Ah... what is this?↵I'm extremely excited...
+    [IM0003-0177] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 今、何をしたい気分なんですか？ | EN: I... I might be feeling↵a little strange right now.$n↵It's embarrassing...
+what is wrong (misaligned): JP: Shinji asks what the listener feels like doing now. EN is a reply about a pounding heart and excitement.
+second judge: confirmed as a real error. JP is Shinji politely asking what the listener feels like doing now; the EN is a reply about a pounding heart and excitement.
+suggested English: What do you feel like↵doing right now?
+
+=== FIX 12 ===
+id: IM0003-0176    kind: Conversation    scene: IM0003 尋ねる    speaker: Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0003-0174] Pen Pen -> anyone | JP: クゥァ～。$m↵ペンペンは、$bの↵体調を伺っている。 | EN: Kwaaa!$m↵Pen Pen seems to be checking↵$b's health.
+    [IM0003-0175] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 今、何をしたい気分なんですか？ | EN: My heart's pounding...↵Ah... what is this?↵I'm extremely excited...
+THE ROW:
+    JP: 今、何をしたい気分なの？
+    EN now: M-my heart's pounding...↵Ah... what is this?↵I'm extremely excited...
+rows after it:
+    [IM0003-0177] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 今、何をしたい気分なんですか？ | EN: I... I might be feeling↵a little strange right now.$n↵It's embarrassing...
+    [IM0003-0178] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何をしたい気分？ | EN: What do you feel like↵doing right now?
+what is wrong (misaligned): JP: Shinji asks what the listener feels like doing now. EN is a reply about a pounding heart and excitement.
+second judge: confirmed as a real error. JP is Shinji casually asking what the listener feels like doing now; the EN is a reply about a pounding heart and excitement.
+suggested English: What do you feel like↵doing right now?
+
+=== FIX 13 ===
+id: IM0003-0177    kind: Conversation    scene: IM0003 尋ねる    speaker: Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0003-0175] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 今、何をしたい気分なんですか？ | EN: My heart's pounding...↵Ah... what is this?↵I'm extremely excited...
+    [IM0003-0176] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何をしたい気分なの？ | EN: M-my heart's pounding...↵Ah... what is this?↵I'm extremely excited...
+THE ROW:
+    JP: 今、何をしたい気分なんですか？
+    EN now: I... I might be feeling↵a little strange right now.$n↵It's embarrassing...
+rows after it:
+    [IM0003-0178] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何をしたい気分？ | EN: What do you feel like↵doing right now?
+    [IM0003-0179] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 今、何をしたい気分ですか？ | EN: Being stared at like that↵feels strange... I don't↵hate it, but I can't relax...
+what is wrong (misaligned): JP: Asuka asks what the listener feels like doing now. EN is a reply about feeling strange and embarrassed.
+second judge: confirmed as a real error. JP is Asuka politely asking what the listener feels like doing now; the EN is a reply about feeling strange and embarrassed.
+suggested English: What do you feel like↵doing right now?
+
+=== FIX 14 ===
+id: IM0003-0179    kind: Conversation    scene: IM0003 尋ねる    speaker: Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0003-0177] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 今、何をしたい気分なんですか？ | EN: I... I might be feeling↵a little strange right now.$n↵It's embarrassing...
+    [IM0003-0178] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何をしたい気分？ | EN: What do you feel like↵doing right now?
+THE ROW:
+    JP: 今、何をしたい気分ですか？
+    EN now: Being stared at like that↵feels strange... I don't↵hate it, but I can't relax...
+rows after it:
+    [IM0003-0180] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何をしたい気分…？ | EN: What do you feel like↵doing right now...?
+    [IM0003-0181] Misato -> Gendo / Fuyutsuki | JP: 今、何をされたい気分ですか？ | EN: What do you feel like↵having done to you right now?
+what is wrong (misaligned): JP: Rei asks what the listener feels like doing now. EN is a reply about being stared at.
+second judge: confirmed as a real error. JP is Rei politely asking what the listener feels like doing now; the EN is a reply about being stared at.
+suggested English: What do you feel like↵doing right now?
+
+=== FIX 15 ===
+id: IM0003-0181    kind: Conversation    scene: IM0003 尋ねる    speaker: Misato -> Gendo / Fuyutsuki
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0003-0179] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 今、何をしたい気分ですか？ | EN: Being stared at like that↵feels strange... I don't↵hate it, but I can't relax...
+    [IM0003-0180] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何をしたい気分…？ | EN: What do you feel like↵doing right now...?
+THE ROW:
+    JP: 今、何をされたい気分ですか？
+    EN now: What do you feel like↵having done to you right now?
+rows after it:
+    [IM0003-0182] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何をしたい気分なの？ | EN: It's like... a feeling welling↵up from deep within my body.↵And yet, it feels so strange...
+    [IM0003-0183] Gendo -> anyone | JP: 今、何をしたい気分なのか？ | EN: What kind of mood are↵you in right now?
+what is wrong (wrong_meaning): JP 何をされたい気分ですか uses honorific される toward Gendo/Fuyutsuki: 'What do you feel like doing now?'. EN misreads it as passive: 'what do you feel like having done to you'.
+second judge: confirmed as a real error. JP される here is the respectful form of する addressed to Gendo/Fuyutsuki (the parallel line to peers uses したい), meaning 'what would you like to do'; the EN reads it as passive and asks what they want done to them, a different and odd question.
+suggested English: What would you like↵to do right now?
+
+=== FIX 16 ===
+id: IM0003-0182    kind: Conversation    scene: IM0003 尋ねる    speaker: Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0003-0180] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何をしたい気分…？ | EN: What do you feel like↵doing right now...?
+    [IM0003-0181] Misato -> Gendo / Fuyutsuki | JP: 今、何をされたい気分ですか？ | EN: What do you feel like↵having done to you right now?
+THE ROW:
+    JP: 今、何をしたい気分なの？
+    EN now: It's like... a feeling welling↵up from deep within my body.↵And yet, it feels so strange...
+rows after it:
+    [IM0003-0183] Gendo -> anyone | JP: 今、何をしたい気分なのか？ | EN: What kind of mood are↵you in right now?
+    [IM0003-0184] Fuyutsuki -> anyone | JP: 今、何をしたい気分なのかな？ | EN: I feel excited and restless.↵It's as if my emotions are↵surging blindly.
+what is wrong (misaligned): JP: Misato asks what the listener feels like doing now. EN is a reply about a feeling welling up inside.
+second judge: confirmed as a real error. JP is Misato asking what the listener feels like doing now; the EN is a reply about a feeling welling up inside.
+suggested English: What do you feel like↵doing right now?
+
+=== FIX 17 ===
+id: IM0003-0183    kind: Conversation    scene: IM0003 尋ねる    speaker: Gendo -> anyone
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0003-0181] Misato -> Gendo / Fuyutsuki | JP: 今、何をされたい気分ですか？ | EN: What do you feel like↵having done to you right now?
+    [IM0003-0182] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何をしたい気分なの？ | EN: It's like... a feeling welling↵up from deep within my body.↵And yet, it feels so strange...
+THE ROW:
+    JP: 今、何をしたい気分なのか？
+    EN now: What kind of mood are↵you in right now?
+rows after it:
+    [IM0003-0184] Fuyutsuki -> anyone | JP: 今、何をしたい気分なのかな？ | EN: I feel excited and restless.↵It's as if my emotions are↵surging blindly.
+    [IM0003-0185] Ritsuko -> Gendo / Fuyutsuki | JP: 今、何をされたい↵気分なのでしょうか？ | EN: What kind of thing do you↵feel like having done↵to you right now?
+what is wrong (wrong_meaning): JP asks what the listener feels like doing now. EN asks what kind of mood they are in, which is the separate 'how are you feeling' question.
+second judge: a real but small inaccuracy. JP asks what the listener feels like doing now; 'what kind of mood are you in' is close but drops the 'doing' sense.
+suggested English: What do you feel like↵doing right now?
+
+=== FIX 18 ===
+id: IM0003-0184    kind: Conversation    scene: IM0003 尋ねる    speaker: Fuyutsuki -> anyone
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0003-0182] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何をしたい気分なの？ | EN: It's like... a feeling welling↵up from deep within my body.↵And yet, it feels so strange...
+    [IM0003-0183] Gendo -> anyone | JP: 今、何をしたい気分なのか？ | EN: What kind of mood are↵you in right now?
+THE ROW:
+    JP: 今、何をしたい気分なのかな？
+    EN now: I feel excited and restless.↵It's as if my emotions are↵surging blindly.
+rows after it:
+    [IM0003-0185] Ritsuko -> Gendo / Fuyutsuki | JP: 今、何をされたい↵気分なのでしょうか？ | EN: What kind of thing do you↵feel like having done↵to you right now?
+    [IM0003-0186] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何をしたい気分なの？ | EN: I feel somewhat helpless.↵It's a feeling like I'm↵all stirred up...
+what is wrong (misaligned): JP: Fuyutsuki asks what the listener feels like doing now. EN is a reply about feeling excited and restless.
+second judge: confirmed as a real error. JP is Fuyutsuki asking what the listener feels like doing now; the EN is a reply about feeling excited and restless.
+suggested English: What might you feel like↵doing right now?
+
+=== FIX 19 ===
+id: IM0003-0185    kind: Conversation    scene: IM0003 尋ねる    speaker: Ritsuko -> Gendo / Fuyutsuki
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0003-0183] Gendo -> anyone | JP: 今、何をしたい気分なのか？ | EN: What kind of mood are↵you in right now?
+    [IM0003-0184] Fuyutsuki -> anyone | JP: 今、何をしたい気分なのかな？ | EN: I feel excited and restless.↵It's as if my emotions are↵surging blindly.
+THE ROW:
+    JP: 今、何をされたい↵気分なのでしょうか？
+    EN now: What kind of thing do you↵feel like having done↵to you right now?
+rows after it:
+    [IM0003-0186] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何をしたい気分なの？ | EN: I feel somewhat helpless.↵It's a feeling like I'm↵all stirred up...
+    [IM0003-0187] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 今、何をされたい気分なので↵しょうか？ | EN: What kind of thing do you↵feel like having done to↵you right now?
+what is wrong (wrong_meaning): JP 何をされたい気分 is honorific される toward Gendo/Fuyutsuki: 'What would you like to do now?'. EN reads it as passive: 'what do you feel like having done to you'.
+second judge: confirmed as a real error. JP される is respectful する from Ritsuko to Gendo/Fuyutsuki ('what would you like to do'); the EN's passive 'having done to you' asks a different and odd question.
+suggested English: What would you like↵to do right now?
+
+=== FIX 20 ===
+id: IM0003-0186    kind: Conversation    scene: IM0003 尋ねる    speaker: Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0003-0184] Fuyutsuki -> anyone | JP: 今、何をしたい気分なのかな？ | EN: I feel excited and restless.↵It's as if my emotions are↵surging blindly.
+    [IM0003-0185] Ritsuko -> Gendo / Fuyutsuki | JP: 今、何をされたい↵気分なのでしょうか？ | EN: What kind of thing do you↵feel like having done↵to you right now?
+THE ROW:
+    JP: 今、何をしたい気分なの？
+    EN now: I feel somewhat helpless.↵It's a feeling like I'm↵all stirred up...
+rows after it:
+    [IM0003-0187] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 今、何をされたい気分なので↵しょうか？ | EN: What kind of thing do you↵feel like having done to↵you right now?
+    [IM0003-0188a] Maya -> Shinji / Asuka | JP: 今、何をしたい気分なの？ | EN: I feel wonderful.↵But I'm nervous too...↵Somehow, it's very exciting.
+what is wrong (misaligned): JP: Ritsuko asks what the listener feels like doing now. EN is a reply about feeling helpless and stirred up.
+second judge: confirmed as a real error. JP is Ritsuko asking what the listener feels like doing now; the EN is a reply about feeling helpless and stirred up.
+suggested English: What do you feel like↵doing right now?
+
+=== FIX 21 ===
+id: IM0003-0187    kind: Conversation    scene: IM0003 尋ねる    speaker: Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0003-0185] Ritsuko -> Gendo / Fuyutsuki | JP: 今、何をされたい↵気分なのでしょうか？ | EN: What kind of thing do you↵feel like having done↵to you right now?
+    [IM0003-0186] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何をしたい気分なの？ | EN: I feel somewhat helpless.↵It's a feeling like I'm↵all stirred up...
+THE ROW:
+    JP: 今、何をされたい気分なので↵しょうか？
+    EN now: What kind of thing do you↵feel like having done to↵you right now?
+rows after it:
+    [IM0003-0188a] Maya -> Shinji / Asuka | JP: 今、何をしたい気分なの？ | EN: I feel wonderful.↵But I'm nervous too...↵Somehow, it's very exciting.
+    [IM0003-0188b] Maya -> Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何をしたい気分なの？ | EN: I feel wonderful.↵But I'm nervous, too...↵It's all so exciting.
+what is wrong (wrong_meaning): JP 何をされたい気分 is honorific される: 'What would you like to do now?'. EN reads it as passive: 'what do you feel like having done to you'.
+second judge: confirmed as a real error. JP される is respectful する from Maya to her superiors (her peer line uses したい), meaning 'what would you like to do'; the EN misreads it as passive.
+suggested English: What would you like↵to do right now?
+
+=== FIX 22 ===
+id: IM0003-0188a    kind: Conversation    scene: IM0003 尋ねる    speaker: Maya -> Shinji / Asuka
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0003-0186] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何をしたい気分なの？ | EN: I feel somewhat helpless.↵It's a feeling like I'm↵all stirred up...
+    [IM0003-0187] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 今、何をされたい気分なので↵しょうか？ | EN: What kind of thing do you↵feel like having done to↵you right now?
+THE ROW:
+    JP: 今、何をしたい気分なの？
+    EN now: I feel wonderful.↵But I'm nervous too...↵Somehow, it's very exciting.
+rows after it:
+    [IM0003-0188b] Maya -> Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何をしたい気分なの？ | EN: I feel wonderful.↵But I'm nervous, too...↵It's all so exciting.
+    [IM0003-0189] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji | JP: 今、何をされたい気分なので↵しょうか？ | EN: What kind of thing do you↵feel like having done to↵you right now?
+what is wrong (misaligned): JP: Maya asks what the listener feels like doing now. EN is a reply about feeling wonderful and nervous.
+second judge: confirmed as a real error. JP is Maya asking what the listener feels like doing now; the EN is a reply about feeling wonderful and nervous.
+suggested English: What do you feel like↵doing right now?
+
+=== FIX 23 ===
+id: IM0003-0188b    kind: Conversation    scene: IM0003 尋ねる    speaker: Maya -> Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0003-0187] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 今、何をされたい気分なので↵しょうか？ | EN: What kind of thing do you↵feel like having done to↵you right now?
+    [IM0003-0188a] Maya -> Shinji / Asuka | JP: 今、何をしたい気分なの？ | EN: I feel wonderful.↵But I'm nervous too...↵Somehow, it's very exciting.
+THE ROW:
+    JP: 今、何をしたい気分なの？
+    EN now: I feel wonderful.↵But I'm nervous, too...↵It's all so exciting.
+rows after it:
+    [IM0003-0189] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji | JP: 今、何をされたい気分なので↵しょうか？ | EN: What kind of thing do you↵feel like having done to↵you right now?
+    [IM0003-0190] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何をしたい気分なのかな？ | EN: I feel like I'm about to let↵my true feelings slip out.
+what is wrong (misaligned): JP: Maya asks what the listener feels like doing now. EN is a reply about feeling wonderful and nervous.
+second judge: confirmed as a real error. JP is Maya asking what the listener feels like doing now; the EN is a reply about feeling wonderful and nervous.
+suggested English: What do you feel like↵doing right now?
+
+=== FIX 24 ===
+id: IM0003-0190    kind: Conversation    scene: IM0003 尋ねる    speaker: Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0003-0188b] Maya -> Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何をしたい気分なの？ | EN: I feel wonderful.↵But I'm nervous, too...↵It's all so exciting.
+    [IM0003-0189] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji | JP: 今、何をされたい気分なので↵しょうか？ | EN: What kind of thing do you↵feel like having done to↵you right now?
+THE ROW:
+    JP: 今、何をしたい気分なのかな？
+    EN now: I feel like I'm about to let↵my true feelings slip out.
+rows after it:
+    [IM0003-0191] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji | JP: 今、何をされたい気分ですか？ | EN: What kind of thing do you↵feel like having done to you?
+    [IM0003-0192] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何をしたい気分なのかな？ | EN: I have this strange feeling.↵It's probably not a good thing...↵Feeling this way...
+what is wrong (misaligned): JP: Hyuga asks what the listener feels like doing now. EN is a reply about letting true feelings slip.
+second judge: confirmed as a real error. The Japanese asks the listener what they feel like doing right now; the English is an answer about letting true feelings slip, so the question is replaced by an unrelated reply.
+suggested English: What do you feel like↵doing right now?
+
+=== FIX 25 ===
+id: IM0003-0191    kind: Conversation    scene: IM0003 尋ねる    speaker: Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0003-0189] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji | JP: 今、何をされたい気分なので↵しょうか？ | EN: What kind of thing do you↵feel like having done to↵you right now?
+    [IM0003-0190] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何をしたい気分なのかな？ | EN: I feel like I'm about to let↵my true feelings slip out.
+THE ROW:
+    JP: 今、何をされたい気分ですか？
+    EN now: What kind of thing do you↵feel like having done to you?
+rows after it:
+    [IM0003-0192] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何をしたい気分なのかな？ | EN: I have this strange feeling.↵It's probably not a good thing...↵Feeling this way...
+    [IM0003-0193] Kaji -> Gendo / Fuyutsuki | JP: 今、何をされたい気分ですかな？ | EN: What kind of things do you↵feel like having done to you?
+what is wrong (wrong_meaning): JP 何をされたい気分 is honorific される toward superiors: 'What would you like to do now?'. EN reads it as passive: 'what do you feel like having done to you'.
+second judge: confirmed as a real error. 何をされたい気分ですか is the respectful form of したい, used to superiors (the peer version of the same line uses したい), so it asks what they would like to do; the English reads it as a passive and asks what they want done to them, which is a different and odd question.
+suggested English: What would you like↵to do right now?
+
+=== FIX 26 ===
+id: IM0003-0192    kind: Conversation    scene: IM0003 尋ねる    speaker: Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0003-0190] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何をしたい気分なのかな？ | EN: I feel like I'm about to let↵my true feelings slip out.
+    [IM0003-0191] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji | JP: 今、何をされたい気分ですか？ | EN: What kind of thing do you↵feel like having done to you?
+THE ROW:
+    JP: 今、何をしたい気分なのかな？
+    EN now: I have this strange feeling.↵It's probably not a good thing...↵Feeling this way...
+rows after it:
+    [IM0003-0193] Kaji -> Gendo / Fuyutsuki | JP: 今、何をされたい気分ですかな？ | EN: What kind of things do you↵feel like having done to you?
+    [IM0003-0194] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何をしたい気分かな？ | EN: What do you feel like↵doing right now?
+what is wrong (misaligned): JP: Aoba asks what the listener feels like doing now. EN is a reply about having a strange feeling.
+second judge: confirmed as a real error. The Japanese asks what the listener feels like doing now; the English is a reply about having a strange feeling, not the question.
+suggested English: What do you feel like↵doing right now?
+
+=== FIX 27 ===
+id: IM0003-0193    kind: Conversation    scene: IM0003 尋ねる    speaker: Kaji -> Gendo / Fuyutsuki
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0003-0191] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji | JP: 今、何をされたい気分ですか？ | EN: What kind of thing do you↵feel like having done to you?
+    [IM0003-0192] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何をしたい気分なのかな？ | EN: I have this strange feeling.↵It's probably not a good thing...↵Feeling this way...
+THE ROW:
+    JP: 今、何をされたい気分ですかな？
+    EN now: What kind of things do you↵feel like having done to you?
+rows after it:
+    [IM0003-0194] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何をしたい気分かな？ | EN: What do you feel like↵doing right now?
+    [IM0003-0195] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 今、何をしたい気分なんですか？ | EN: I feel like I want to be held...↵My heart is racing.↵It's a bit embarrassing.
+what is wrong (wrong_meaning): JP 何をされたい気分ですかな is honorific される toward Gendo/Fuyutsuki: 'What would you like to do now?'. EN reads it as passive: 'what do you feel like having done to you'.
+second judge: confirmed as a real error. Kaji's 何をされたい気分ですかな to Gendo/Fuyutsuki is the respectful form asking what they would like to do; the English takes it as a passive, asking what they want done to them.
+suggested English: What would you like↵to do right now?
+
+=== FIX 28 ===
+id: IM0003-0195    kind: Conversation    scene: IM0003 尋ねる    speaker: Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0003-0193] Kaji -> Gendo / Fuyutsuki | JP: 今、何をされたい気分ですかな？ | EN: What kind of things do you↵feel like having done to you?
+    [IM0003-0194] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何をしたい気分かな？ | EN: What do you feel like↵doing right now?
+THE ROW:
+    JP: 今、何をしたい気分なんですか？
+    EN now: I feel like I want to be held...↵My heart is racing.↵It's a bit embarrassing.
+rows after it:
+    [IM0003-0196] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何をしたい気分なの？ | EN: I want to be held tight...↵My heart is pounding.↵It's... kind of embarrassing.
+    [IM0003-0197] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 今、何したい気分ですか？ | EN: What do you feel like↵doing right now?
+what is wrong (misaligned): JP: Hikari asks what the listener feels like doing now. EN is a reply about wanting to be held.
+second judge: confirmed as a real error. The Japanese is Hikari asking what the listener feels like doing; the English is a reply about wanting to be held, so it is the wrong line.
+suggested English: What do you feel like↵doing right now?
+
+=== FIX 29 ===
+id: IM0003-0196    kind: Conversation    scene: IM0003 尋ねる    speaker: Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0003-0194] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何をしたい気分かな？ | EN: What do you feel like↵doing right now?
+    [IM0003-0195] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 今、何をしたい気分なんですか？ | EN: I feel like I want to be held...↵My heart is racing.↵It's a bit embarrassing.
+THE ROW:
+    JP: 今、何をしたい気分なの？
+    EN now: I want to be held tight...↵My heart is pounding.↵It's... kind of embarrassing.
+rows after it:
+    [IM0003-0197] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 今、何したい気分ですか？ | EN: What do you feel like↵doing right now?
+    [IM0003-0198] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何したい気分なん？ | EN: What're you in the mood↵to do right now?
+what is wrong (misaligned): JP: Hikari asks what the listener feels like doing now. EN is a reply about wanting to be held tight.
+second judge: confirmed as a real error. The Japanese is Hikari asking peers what they feel like doing; the English is an answer about wanting to be held tight, not the question.
+suggested English: What do you feel like↵doing right now?
+
+=== FIX 30 ===
+id: IM0003-0199    kind: Conversation    scene: IM0003 尋ねる    speaker: Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0003-0197] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 今、何したい気分ですか？ | EN: What do you feel like↵doing right now?
+    [IM0003-0198] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何したい気分なん？ | EN: What're you in the mood↵to do right now?
+THE ROW:
+    JP: 今、何をしたい気分ですか？
+    EN now: I-I have this...↵strange feeling.↵I wish I knew what to do.
+rows after it:
+    [IM0003-0200] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何をしたい気分なの？ | EN: I-I have this... strange↵feeling. I wish I could↵do something about it.
+    [IM0003-0201] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 今、何をしたい気分ですか？ | EN: It's a strange... feeling↵like nothing I've ever↵experienced before.
+what is wrong (misaligned): JP: Kensuke asks what the listener feels like doing now. EN is a reply about having a strange feeling.
+second judge: confirmed as a real error. The Japanese is Kensuke asking what the listener feels like doing; the English is a reply about a strange feeling.
+suggested English: What do you feel like↵doing right now?
+
+=== FIX 31 ===
+id: IM0003-0200    kind: Conversation    scene: IM0003 尋ねる    speaker: Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0003-0198] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何したい気分なん？ | EN: What're you in the mood↵to do right now?
+    [IM0003-0199] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 今、何をしたい気分ですか？ | EN: I-I have this...↵strange feeling.↵I wish I knew what to do.
+THE ROW:
+    JP: 今、何をしたい気分なの？
+    EN now: I-I have this... strange↵feeling. I wish I could↵do something about it.
+rows after it:
+    [IM0003-0201] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 今、何をしたい気分ですか？ | EN: It's a strange... feeling↵like nothing I've ever↵experienced before.
+    [IM0003-0202] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何をしたい気分なの？ | EN: It's a strange... feeling↵like nothing I've ever$n↵experienced before. I wonder↵if you'd understand...
+what is wrong (misaligned): JP: Kensuke asks what the listener feels like doing now. EN is a reply about having a strange feeling.
+second judge: confirmed as a real error. The Japanese is Kensuke asking peers what they feel like doing; the English is an answer about a strange feeling.
+suggested English: What do you feel like↵doing right now?
+
+=== FIX 32 ===
+id: IM0003-0201    kind: Conversation    scene: IM0003 尋ねる    speaker: Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0003-0199] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 今、何をしたい気分ですか？ | EN: I-I have this...↵strange feeling.↵I wish I knew what to do.
+    [IM0003-0200] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何をしたい気分なの？ | EN: I-I have this... strange↵feeling. I wish I could↵do something about it.
+THE ROW:
+    JP: 今、何をしたい気分ですか？
+    EN now: It's a strange... feeling↵like nothing I've ever↵experienced before.
+rows after it:
+    [IM0003-0202] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何をしたい気分なの？ | EN: It's a strange... feeling↵like nothing I've ever$n↵experienced before. I wonder↵if you'd understand...
+    [IM0003-0203] Pen Pen -> anyone | JP: クゥァ～。$m↵ペンペンは、$bの↵欲望を伺っている。 | EN: Kwaaa!$m↵Pen Pen seems to be looking↵at $b's desires.
+what is wrong (misaligned): JP: Kaworu asks what the listener feels like doing now. EN is a reply about a strange, unfamiliar feeling.
+second judge: confirmed as a real error. The Japanese is Kaworu asking what the listener feels like doing; the English describes an unfamiliar feeling of his own, not the question.
+suggested English: What do you feel like↵doing right now?
+
+=== FIX 33 ===
+id: IM0003-0202    kind: Conversation    scene: IM0003 尋ねる    speaker: Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0003-0200] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何をしたい気分なの？ | EN: I-I have this... strange↵feeling. I wish I could↵do something about it.
+    [IM0003-0201] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 今、何をしたい気分ですか？ | EN: It's a strange... feeling↵like nothing I've ever↵experienced before.
+THE ROW:
+    JP: 今、何をしたい気分なの？
+    EN now: It's a strange... feeling↵like nothing I've ever$n↵experienced before. I wonder↵if you'd understand...
+rows after it:
+    [IM0003-0203] Pen Pen -> anyone | JP: クゥァ～。$m↵ペンペンは、$bの↵欲望を伺っている。 | EN: Kwaaa!$m↵Pen Pen seems to be looking↵at $b's desires.
+what is wrong (misaligned): JP: Kaworu asks what the listener feels like doing now. EN is a reply about a strange, unfamiliar feeling.
+second judge: confirmed as a real error. The Japanese is Kaworu asking peers what they feel like doing; the English is a reply about a strange feeling.
+suggested English: What do you feel like↵doing right now?
+
+=== FIX 34 ===
+id: IM0003-0203    kind: Conversation    scene: IM0003 尋ねる    speaker: Pen Pen -> anyone
+limits: lines of at most 34 columns; at most 4 lines on a page; new page with $n
+rows before it:
+    [IM0003-0201] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 今、何をしたい気分ですか？ | EN: It's a strange... feeling↵like nothing I've ever↵experienced before.
+    [IM0003-0202] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何をしたい気分なの？ | EN: It's a strange... feeling↵like nothing I've ever$n↵experienced before. I wonder↵if you'd understand...
+THE ROW:
+    JP: クゥァ～。$m↵ペンペンは、$bの↵欲望を伺っている。
+    EN now: Kwaaa!$m↵Pen Pen seems to be looking↵at $b's desires.
+what is wrong (wrong_meaning): JP 欲望を伺っている: Pen Pen is inquiring about $b's desires (what $b wants to do), matching the other characters' question. EN 'looking at $b's desires' is vague and does not convey asking.
+second judge: a real but small inaccuracy. 欲望を伺っている means Pen Pen is sounding out/gauging $b's desires; 'looking at $b's desires' is odd but the gist survives.
+suggested English: Kwaaa!$m↵Pen Pen seems to be asking↵what $b wants to do.
+
+=== FIX 35 ===
+id: IM0006-0020    kind: Conversation    scene: IM0006 本題は何？    speaker: Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0006-0018] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: …で、何なのかしら？$n↵さっきの口振り…、↵私に何か用があるんでしょ？ | EN: …So, what is it?$n↵That tone earlier… you↵need something from me,↵right?
+    [IM0006-0019] Misato -> Gendo / Fuyutsuki | JP: 用があるのであれば、お聞きします。↵本題は、今の話ではなかったの↵でしょ？ | EN: If you have business, I will↵listen. That last talk wasn't↵the main topic, was it?
+THE ROW:
+    JP: 用があるのなら言いなさい。↵本当はそんな話、どうでもいいん↵でしょ？
+    EN now: Say it if you need↵something.$n↵You don't really care,↵right?
+rows after it:
+    [IM0006-0021] Gendo -> anyone | JP: ………。$n↵本題は何だ…。 | EN: .........$n↵What is the main issue...?
+    [IM0006-0022] Fuyutsuki -> anyone | JP: …。$n↵私に何か、用事があるんじゃ↵ないのかね？ | EN: ...$n↵Do you have some business with me?
+what is wrong (omission): JP: 'If you need something, say it. You don't really care about that topic, do you?' EN drops 'about that topic', so 'You don't really care, right?' reads as an accusation of not caring at all.
+suggested English: Say it if you need↵something.$n↵You don't really care about↵that stuff, right?
+
+=== FIX 36 ===
+id: IM0007-0012    kind: Conversation    scene: IM0007 そっけない返事    speaker: Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0007-0010] Asuka -> Gendo | JP: そうなんですか。$m↵$aは、そっけない返事をした。 | EN: Is that so.$m↵$a gave a blunt reply.
+    [IM0007-0011] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: そーですか。$m↵$aは、そっけない返事をした。 | EN: Is that so.$m↵$a gave a curt reply.
+THE ROW:
+    JP: あっそ。$m↵$aは、そっけない返事をした。
+    EN now: Oh well.$m↵$a gave a curt reply.
+rows after it:
+    [IM0007-0013] Rei -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: …そうですか。$m↵$aは、そっけない返事をした。 | EN: ...Is that so.$m↵$a gave a curt reply.
+    [IM0007-0014] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: …そう。$m↵$aは、そっけない返事をした。 | EN: ...I see.$m↵$a gave a curt reply.
+what is wrong (wrong_meaning): JP あっそ is a dismissive 'Oh, really' / 'Whatever'. EN 'Oh well.' expresses resignation instead.
+second judge: a real but small inaccuracy. あっそ is a dismissive 'Oh, really/whatever'; 'Oh well' reads as resignation, though the narration still says it is curt.
+suggested English: Whatever.$m↵$a gave a curt reply.
+
+=== FIX 37 ===
+id: IM0010-0239    kind: Conversation    scene: IM0010 答える    speaker: Misato -> Gendo / Fuyutsuki
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0010-0237] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: いつもより心地いい、↵すがすがしい感じがします。 | EN: It's more pleasant than usual.↵I feel refreshed.
+    [IM0010-0238] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: いつもより心地いい、↵すがすがしい感じがするわ。 | EN: It's more pleasant than usual.↵I feel refreshed.
+THE ROW:
+    JP: 普段よりは、いい感じ。↵爽快な気分ですね。
+    EN now: It feels better than usual.↵Refreshed, isn't it?
+rows after it:
+    [IM0010-0240] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 普段よりはいい感じ。↵爽快な気分カナ？ | EN: It feels better than usual.↵Refreshed, maybe?
+    [IM0010-0241] Gendo -> anyone | JP: いつもよりは爽快だ。 | EN: I'm more refreshed than usual.
+what is wrong (wrong_meaning): 爽快な気分ですね is Misato stating her own mood (I'm feeling refreshed); 'Refreshed, isn't it?' reads as a question to the listener or a remark about something else.
+second judge: a real but small inaccuracy. Misato says she feels refreshed (ですね is a softener); 'Refreshed, isn't it?' is awkward but the point mostly comes through.
+suggested English: It feels better than usual.↵I'm feeling refreshed.
+
+=== FIX 38 ===
+id: IM0010-0390    kind: Conversation    scene: IM0010 答える    speaker: Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0010-0388] Ritsuko -> Gendo / Fuyutsuki | JP: 何だか自然と、↵照れくさい感じに↵なってしまうんです…。 | EN: I just naturally end up↵feeling self-conscious...
+    [IM0010-0389] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 何だか自然と、↵照れくさい感じに↵なってしまうの…。 | EN: I just naturally end up↵feeling self-conscious...
+THE ROW:
+    JP: ワクワクするような感じで、↵はにかんじゃうような気持ちです。
+    EN now: I'm feeling excited, like I want↵to be shy...
+rows after it:
+    [IM0010-0391] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: ワクワクするような感じで、↵はにかんじゃうような気持ちなの。↵…ウフフ。 | EN: I'm feeling excited, like I want↵to be shy... Hehe.
+    [IM0010-0392] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji | JP: 何だか、恥かしくって…、↵決まりが悪い感じですね。 | EN: I feel so embarrassed...↵It's quite awkward.
+what is wrong (wrong_meaning): ワクワクするような感じで、はにかんじゃうような気持ち means she feels excited and bashful; the English 'like I want to be shy' misstates the feeling.
+second judge: a real but small inaccuracy. JP says she feels excited and bashful; 'like I want to be shy' is clumsy but close.
+suggested English: I'm feeling excited,↵and kind of bashful...

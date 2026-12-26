@@ -1,0 +1,1124 @@
+======================================================================
+BT0003  Ask
+======================================================================
+
+#0001  Shinji シンジ  [variant 1, voice 27658]
+        Hey, how's your body
+        feeling?
+
+#0002  Asuka アスカ  [variant 1, voice 27687]
+        You, that body of yours.
+        How's it holding up?
+
+#0003  Rei レイ  [variant 1, voice 27716]
+        You, how's your body?
+
+#0004  Toji トウジ  [variant 1, voice 27777]
+        Hey, your body.
+        How's it doing?
+
+#0005  Kaworu カヲル  [variant 1, voice 27806]
+        How about you?
+        Your body okay?
+
+#0006  Misato ミサト  [variant 1, voice 27746]
+        Is your body okay?
+        How are you feeling?
+
+#0007  Shinji シンジ  [variant 2, voice 27659]
+        It's an injury, but not
+        enough to mind. I'm fine.
+
+#0008  Asuka アスカ  [variant 2, voice 27688]
+        Fine, fine. No resting
+        over something this minor.
+
+#0009  Rei レイ  [variant 2, voice 27717]
+        I'm fine.
+
+#0010  Toji トウジ  [variant 2, voice 27778]
+        Huh? This doesn't even
+        count as an injury.
+
+#0011  Kaworu カヲル  [variant 2, voice 27807]
+        Just a scratch.
+        Nothing's wrong.
+
+#0012  Shinji シンジ  [variant 3, voice 27660]
+        Hurts a little…
+        But I can't dwell on that.
+
+#0013  Asuka アスカ  [variant 3, voice 27689]
+        If this wound were healed
+        I'd be perfect. Well, no
+        choice but to do it!
+
+#0014  Rei レイ  [variant 3, voice 27718]
+        Just a little pain…
+        I'll get looked at once
+        this is over, so it's fine…
+
+#0015  Toji トウジ  [variant 3, voice 27779]
+        A bit rough…
+        Well, now's the time to
+        endure. Can't be helped.
+
+#0016  Kaworu カヲル  [variant 3, voice 27808]
+        Yeah, hurts a bit…
+        But not unbearably so.
+
+#0017  Shinji シンジ  [variant 4, voice 27661]
+        …Huh…
+        Sorry… I can't quite
+        make it out…
+
+#0018  Asuka アスカ  [variant 4, voice 27690]
+        So noisy…
+        I'm injured here…
+        …How carefree of you…
+
+#0019  Rei レイ  [variant 4, voice 27719]
+        …I'm… fine.
+        I can… manage somehow…
+
+#0020  Toji トウジ  [variant 4, voice 27780]
+        It hurts, I said…
+        don't shout so loud…
+
+#0021  Kaworu カヲル  [variant 4, voice 27809]
+        Sorry…
+        …I don't seem to have
+        much to spare…
+
+#0022  Shinji シンジ  [variant 5, voice 27662]
+        How's your Eva?
+
+#0023  Asuka アスカ  [variant 5, voice 27691]
+        How's the unit holding up?
+
+#0024  Rei レイ  [variant 5, voice 27720]
+        Is the unit okay?
+
+#0025  Toji トウジ  [variant 5, voice 27781]
+        Your Eva, how is it?
+        Is it okay?
+
+#0026  Kaworu カヲル  [variant 5, voice 27810]
+        How's your Eva?
+
+#0027  Misato ミサト  [variant 5, voice 27747]
+        How's the unit?
+        Worried about it?
+
+#0028  Shinji シンジ  [variant 6, voice 27663]
+        Unit-01?
+        Yeah, running well.
+
+#0029  Asuka アスカ  [variant 6, voice 27692]
+        Running great.
+        Don't underestimate
+        Unit-02.
+
+#0030  Rei レイ  [variant 6, voice 27721]
+        Unit-00 here is doing
+        fine.
+
+#0031  Toji トウジ  [variant 6, voice 27782]
+        Yeah, real good.
+
+#0032  Kaworu カヲル  [variant 6, voice 27811]
+        I'm fine.
+        See?
+
+#0033  Shinji シンジ  [variant 7, voice 27664]
+        It'll work out, I'm fine.
+
+#0034  Asuka アスカ  [variant 7, voice 27693]
+        Still fine.
+        Moving this much, I'll
+        manage.
+
+#0035  Rei レイ  [variant 7, voice 27722]
+        There's damage, but I
+        can still fight.
+
+#0036  Toji トウジ  [variant 7, voice 27783]
+        Bit of trouble.
+        Well, should be fine.
+
+#0037  Kaworu カヲル  [variant 7, voice 27812]
+        This much is fine if I
+        don't overdo it. I can
+        still go.
+
+#0038  Shinji シンジ  [variant 8, voice 27665]
+        Actually I'm worried too.
+        Wondering if it's okay…
+
+#0039  Asuka アスカ  [variant 8, voice 27694]
+        Might really be in
+        trouble now… Ahh, do
+        something!
+
+#0040  Rei レイ  [variant 8, voice 27723]
+        Might be nearing the
+        activity limit.
+
+#0041  Toji トウジ  [variant 8, voice 27784]
+        Isn't this bad now…?
+        I'd like to wrap it up
+        quick.
+
+#0042  Kaworu カヲル  [variant 8, voice 27813]
+        Worse shape than I
+        thought. Can't help it,
+        I did this myself…
+
+#0043  Shinji シンジ  [variant 9, voice 27666]
+        How's your AT?
+
+#0044  Asuka アスカ  [variant 9, voice 27695]
+        Your AT okay?
+
+#0045  Rei レイ  [variant 9, voice 27724]
+        How's your AT doing?
+
+#0046  Toji トウジ  [variant 9, voice 27785]
+        How's your AT doing?
+
+#0047  Kaworu カヲル  [variant 9, voice 27814]
+        How's your AT?
+        Looking okay?
+
+#0048  Misato ミサト  [variant 9, voice 27748]
+        How's your AT?
+        I'm a bit concerned.
+
+#0049  Shinji シンジ  [variant 10, voice 27667]
+        Yeah, I trained hard
+        for this moment!!
+
+#0050  Shinji シンジ  [variant 10, voice 27668]
+        Perfect, OK!!
+        Feeling refreshed.
+
+#0051  Shinji シンジ  [variant 10, voice 27669]
+        I feel like I can do
+        anything now. Confidence
+        is welling up!
+
+#0052  Asuka アスカ  [variant 10, voice 27696]
+        Top form!!
+        Nothing can stop me!!
+
+#0053  Asuka アスカ  [variant 10, voice 27697]
+        Leave it to me!
+        I'm super pumped right
+        now!!
+
+#0054  Asuka アスカ  [variant 10, voice 27698]
+        Whew, the best!!
+        I could just whistle
+        right about now~.
+
+#0055  Rei レイ  [variant 10, voice 27725]
+        Yeah, good form.
+
+#0056  Rei レイ  [variant 10, voice 27726]
+        Very good.
+        Feeling great.
+
+#0057  Rei レイ  [variant 10, voice 27727]
+        I can feel power welling
+        up from within. A kind
+        of burning feeling.
+
+#0058  Toji トウジ  [variant 10, voice 27786]
+        I'm on it, perfect!!
+
+#0059  Toji トウジ  [variant 10, voice 27787]
+        Heheh, nothing scares
+        me right now~.
+
+#0060  Toji トウジ  [variant 10, voice 27788]
+        Feeling real good!!
+        I'll just charge right
+        through!!
+
+#0061  Kaworu カヲル  [variant 10, voice 27815]
+        Feeling good.
+        Everything seems like
+        it'll go well.
+
+#0062  Kaworu カヲル  [variant 10, voice 27816]
+        I'm really pumped.
+        I'll show you what I
+        can do.
+
+#0063  Kaworu カヲル  [variant 10, voice 27817]
+        Very good, I feel like
+        I've got power to spare.
+
+#0064  Shinji シンジ  [variant 11, voice 27670]
+        Mm, so-so I guess.
+
+#0065  Shinji シンジ  [variant 11, voice 27671]
+        Not high, but not low.
+
+#0066  Shinji シンジ  [variant 11, voice 27672]
+        About average. Should
+        have raised it more.
+
+#0067  Asuka アスカ  [variant 11, voice 27699]
+        Somehow I can't quite get
+        into it. Well, average.
+
+#0068  Asuka アスカ  [variant 11, voice 27700]
+        Same as usual.
+        I'll raise it now.
+
+#0069  Asuka アスカ  [variant 11, voice 27701]
+        Not that high, but
+        it's not a problem.
+
+#0070  Rei レイ  [variant 11, voice 27728]
+        No problem.
+
+#0071  Rei レイ  [variant 11, voice 27729]
+        I can pilot.
+        It's fine.
+
+#0072  Rei レイ  [variant 11, voice 27730]
+        My AT is perfectly
+        average.
+
+#0073  Toji トウジ  [variant 11, voice 27789]
+        Yeah, feels like a
+        decent amount.
+
+#0074  Toji トウジ  [variant 11, voice 27790]
+        Well, settled at normal.
+
+#0075  Toji トウジ  [variant 11, voice 27791]
+        Not like I've got tons
+        of AT… but I can pilot,
+        so it's fine.
+
+#0076  Kaworu カヲル  [variant 11, voice 27818]
+        Not high.
+        But enough to fight.
+
+#0077  Kaworu カヲル  [variant 11, voice 27819]
+        A fair amount.
+        But I should've raised it.
+
+#0078  Kaworu カヲル  [variant 11, voice 27820]
+        Average, I guess. But I
+        want to fight and raise
+        AT. I need more AT.
+
+#0079  Shinji シンジ  [variant 12, voice 27673]
+        I don't care anymore.
+        There's nothing I can
+        do anyway…
+
+#0080  Shinji シンジ  [variant 12, voice 27674]
+        I've really got no will
+        to fight…
+
+#0081  Shinji シンジ  [variant 12, voice 27675]
+        Truthfully I don't intend
+        to fight anymore…
+        It's no use, I can't…
+
+#0082  Asuka アスカ  [variant 12, voice 27702]
+        I've no motivation at
+        all… Why am I even here.
+
+#0083  Asuka アスカ  [variant 12, voice 27703]
+        I just want to flee this
+        place. …I want to be
+        alone, in quiet.
+
+#0084  Asuka アスカ  [variant 12, voice 27704]
+        I don't care.
+        Dying here might be easier.
+
+#0085  Rei レイ  [variant 12, voice 27731]
+        I don't know. I feel like
+        I'll be buried in darkness.
+        I can't think.
+
+#0086  Rei レイ  [variant 12, voice 27732]
+        I feel like I'm fading
+        away… I don't even
+        understand myself now.
+
+#0087  Rei レイ  [variant 12, voice 27733]
+        ……
+        ▽
+        I don't think I can
+        fight at all.
+
+#0088  Toji トウジ  [variant 12, voice 27792]
+        I know I have to do
+        something… but my heart
+        won't follow.
+
+#0089  Toji トウジ  [variant 12, voice 27793]
+        I might be done for.
+        I've got no… no
+        motivation at all.
+
+#0090  Toji トウジ  [variant 12, voice 27794]
+        Just full of panic, can't
+        settle down… No good…
+
+#0091  Kaworu カヲル  [variant 12, voice 27821]
+        No one needs me as I am
+        now… That's right,
+        surely…
+
+#0092  Kaworu カヲル  [variant 12, voice 27822]
+        My heart is sunk and
+        heavy… I want to climb
+        out but can't.
+
+#0093  Kaworu カヲル  [variant 12, voice 27823]
+        I'm lonely, afraid…
+        like I left my heart
+        somewhere behind…
+
+#0094  Shinji シンジ  [variant 13, voice 27676]
+        What do I do…
+        How should I attack?
+
+#0095  Asuka アスカ  [variant 13, voice 27705]
+        I'd like some info
+        on the target…
+
+#0096  Rei レイ  [variant 13, voice 27735]
+        Is there any data on
+        the enemy?
+
+#0097  Toji トウジ  [variant 13, voice 27795]
+        So, how should we deal
+        with this fellow?
+
+#0098  Kaworu カヲル  [variant 13, voice 27824]
+        What should I do now?
+
+#0099  Misato ミサト -> key 6  [variant 14, voice 27749]
+        Watch for its destructive
+        beam. You may close in
+        once you've read it.
+
+#0100  Misato ミサト -> key 7  [variant 14, voice 27750]
+        Check your weapon status
+        often. And the armory
+        buildings. Use them well.
+
+#0101  Misato ミサト -> key 8  [variant 14, voice 27751]
+        Don't get hit by the
+        particle cannon. It fires
+        as you close in.
+        ▽
+        Got it? Long range,
+        long-range fire!
+
+#0102  Misato ミサト -> key 9  [variant 14, voice 27753]
+        This time I trust you two.
+        It's fine, you're perfectly
+        in sync.
+
+#0103  Misato ミサト -> key 10  [variant 14, voice 27754]
+        Watch for the solvent it
+        sprays. Make good use of
+        the defense buildings.
+
+#0104  Misato ミサト -> key 12  [variant 14, voice 27755]
+        Don't take a hit. Sounds
+        irresponsible, but its
+        power is on another level.
+        ▽
+        Keep moving so you never
+        enter its range.
+
+#0105  Misato ミサト -> key 12  [variant 14, voice 27757]
+        Get behind it before
+        close combat. After that,
+        judge by your AT.
+
+#0106  Misato ミサト -> key 13  [variant 14, voice 27758]
+        We just lack data to say
+        much.
+        ▽
+        So avoid close combat,
+        circle to its blind spot
+        and keep firing.
+        ▽
+        That's safest.
+
+#0107  Misato ミサト -> key 13  [variant 14, voice 27761]
+        Mind your ammo on ranged
+        weapons. Think about where
+        to swap weapons next.
+
+#0108  Misato ミサト -> key 11  [variant 14, voice 27762]
+        That slime inside Unit-03,
+        the Angel's true form,
+        worries me.
+        ▽
+        Best avoid contact with it.
+        ▽
+        The slime moves toward
+        any nutrients it detects.
+
+#0109  Misato ミサト -> key 11  [variant 14, voice 27765]
+        It looks like an Eva but
+        is an Angel. No telling
+        what it'll do.
+        ▽
+        Long-range fire is safest.
+        Check the armory buildings.
+
+#0110  Shinji シンジ  [variant 15, voice 27677]
+        What about %s?
+
+#0111  Asuka アスカ  [variant 15, voice 27706]
+        Hey, what do you think
+        of %s?
+
+#0112  Rei レイ  [variant 15, voice 27736]
+        What do you think
+        of %s…?
+
+#0113  Toji トウジ  [variant 15, voice 27796]
+        Um, how to put it,
+        what do you think of %s?
+
+#0114  Kaworu カヲル  [variant 15, voice 27825]
+        Say, how do you feel
+        about %s?
+
+#0115  Misato ミサト  [variant 15, voice 27767]
+        Hey, hey. Honestly, what
+        do you think of %s?
+
+#0116  Shinji シンジ  [variant 16, voice 27678]
+        W-what are you saying!!
+        I mean, I'm a little
+        curious, but…
+
+#0117  Asuka アスカ  [variant 16, voice 27707]
+        Idiot, what are you on
+        about! At a time like
+        this… Well, I am curious.
+
+#0118  Rei レイ  [variant 16, voice 27737]
+        …I think I'm a little
+        curious about them…
+
+#0119  Toji トウジ  [variant 16, voice 27797]
+        W-well, yeah…
+        Curious, I guess…
+        come on, give me a break…
+
+#0120  Kaworu カヲル  [variant 16, voice 27826]
+        They're on my mind.
+        I'm interested.
+
+#0121  Misato ミサト  [variant 16, voice 27768]
+        Well, um…
+        A bit curious, but…
+        wait, what are you asking!
+
+#0122  Shinji シンジ  [variant 17, voice 27679]
+        Huh? What do I think?
+        Nothing special…
+
+#0123  Asuka アスカ  [variant 17, voice 27708]
+        Nothing in particular…
+        Why ask that?
+
+#0124  Rei レイ  [variant 17, voice 27738]
+        Something about them…?
+        Not really for me…
+
+#0125  Toji トウジ  [variant 17, voice 27798]
+        Huh? What do I think?
+        Nothing much for me.
+
+#0126  Kaworu カヲル  [variant 17, voice 27827]
+        What do I think?
+        Nothing really…
+
+#0127  Misato ミサト  [variant 17, voice 27769]
+        Ehh…
+        No special feelings.
+
+#0128  Shinji シンジ  [variant 18, voice 27680]
+        Honestly, not my type…
+        somehow.
+
+#0129  Asuka アスカ  [variant 18, voice 27709]
+        Hmm. If anything,
+        I dislike them.
+
+#0130  Rei レイ  [variant 18, voice 27739]
+        I'd rather not get
+        involved with them.
+
+#0131  Toji トウジ  [variant 18, voice 27799]
+        Between us,
+        I don't much like them…
+
+#0132  Kaworu カヲル  [variant 18, voice 27828]
+        I can't bring myself to
+        like them…
+
+#0133  Misato ミサト  [variant 18, voice 27770]
+        Hmm, I'd rather not meet
+        them. Not really my type.
+
+#0134  Shinji シンジ  [variant 19, voice 27681]
+        I, how to say it,
+        respect them. I want to
+        be like that.
+
+#0135  Asuka アスカ  [variant 19, voice 27710]
+        Well, if I were to pick
+        family, someone like them.
+
+#0136  Rei レイ  [variant 19, voice 27740]
+        They're someone I feel
+        at ease around.
+
+#0137  Toji トウジ  [variant 19, voice 27800]
+        They're like a goal
+        for me, I guess.
+
+#0138  Kaworu カヲル  [variant 19, voice 27829]
+        Yeah, I have respect
+        for them.
+
+#0139  Misato ミサト  [variant 19, voice 27771]
+        Ah, there's much to learn
+        from them. I like them.
+
+#0140  Shinji シンジ  [variant 20, voice 27682]
+        No, not really…
+        How to say, I feel
+        nothing…
+
+#0141  Asuka アスカ  [variant 20, voice 27711]
+        Well, never gave it
+        any thought.
+
+#0142  Rei レイ  [variant 20, voice 27741]
+        I feel nothing at all…
+
+#0143  Toji トウジ  [variant 20, voice 27801]
+        Um, what is it.
+        Nothing, really…
+
+#0144  Kaworu カヲル  [variant 20, voice 27830]
+        Hard to put in words…
+        I really feel nothing…
+
+#0145  Misato ミサト  [variant 20, voice 27772]
+        We greet when we meet.
+        Nothing more than that.
+
+#0146  Shinji シンジ  [variant 21, voice 27683]
+        I don't think we click.
+        Just no good somehow…
+
+#0147  Asuka アスカ  [variant 21, voice 27712]
+        I'd rather not think
+        about them. It's irritating.
+
+#0148  Rei レイ  [variant 21, voice 27742]
+        Don't want to talk. I'd
+        rather not go near them.
+
+#0149  Toji トウジ  [variant 21, voice 27802]
+        No way, not that one.
+        The type I just can't
+        get along with.
+
+#0150  Kaworu カヲル  [variant 21, voice 27831]
+        I dislike them.
+        I look down on them.
+
+#0151  Misato ミサト  [variant 21, voice 27773]
+        Ugh, the worst.
+
+#0152  Shinji シンジ  [variant 22, voice 27684]
+        Like we're connected
+        somewhere in our hearts.
+        Someone precious.
+
+#0153  Asuka アスカ  [variant 22, voice 27713]
+        I could confide anything
+        in them. That kind of
+        person.
+
+#0154  Rei レイ  [variant 22, voice 27743]
+        Someone precious.
+        I want them to know me
+        more.
+
+#0155  Toji トウジ  [variant 22, voice 27803]
+        A true friend.
+        That says it all.
+
+#0156  Kaworu カヲル  [variant 22, voice 27832]
+        I think of them as a
+        best friend. I hope
+        it's so.
+
+#0157  Misato ミサト  [variant 22, voice 27774]
+        Someone I can be at ease
+        with. Rare, a person
+        like that.
+
+#0158  Shinji シンジ  [variant 23, voice 27685]
+        Not particularly…
+        Well, average I guess.
+
+#0159  Asuka アスカ  [variant 23, voice 27714]
+        Don't dislike them, but
+        don't like them either.
+
+#0160  Rei レイ  [variant 23, voice 27744]
+        Never thought about it.
+        What about them?
+
+#0161  Toji トウジ  [variant 23, voice 27804]
+        Well, who knows.
+        Even I can't tell.
+
+#0162  Kaworu カヲル  [variant 23, voice 27833]
+        Never thought about it.
+        Probably the same for
+        them.
+
+#0163  Misato ミサト  [variant 23, voice 27775]
+        Not a bad person. But
+        I don't know them well,
+        so I can't say.
+
+#0164  Shinji シンジ  [variant 24, voice 27686]
+        Somehow, I don't even
+        want to hear that name.
+
+#0165  Asuka アスカ  [variant 24, voice 27715]
+        Frankly, I HATE them!
+
+#0166  Rei レイ  [variant 24, voice 27745]
+        I don't like them. Don't
+        want to meet or talk
+        to them.
+
+#0167  Toji トウジ  [variant 24, voice 27805]
+        Ah, me, seeing that one
+        puts me in a foul mood.
+
+#0168  Kaworu カヲル  [variant 24, voice 27834]
+        Bringing up that name
+        now… I hate that one.
+
+#0169  Misato ミサト  [variant 24, voice 27776]
+        I could gripe about them
+        endlessly. Plainly put,
+        I hate them.
+
+======================================================================
+BT0017
+======================================================================
+
+#0001  Narration ナレーション -> Unit-01  [variant 1]
+        Unit-01 is out of
+        umbilical cable.
+
+#0002  Narration ナレーション -> Unit-02  [variant 1]
+        Unit-02 is out of
+        umbilical cable.
+
+#0003  Narration ナレーション -> Unit-00  [variant 1]
+        Unit-00 is out of
+        umbilical cable.
+
+#0004  Narration ナレーション -> Unit-03  [variant 1]
+        Unit-03 is out of
+        umbilical cable.
+
+#0005  Narration ナレーション -> Unit-04  [variant 1]
+        Unit-04 is out of
+        umbilical cable.
+
+#0006  Narration ナレーション -> new Unit-01  [variant 1]
+        Both Evas are out of
+        umbilical cable.
+
+#0007  Narration ナレーション  [variant 3]
+        Sever the cable? After
+        severing, internal power
+        drops. At 0, you shut down.
+
+#0008  Maya マヤ -> Unit-01  [variant 2, voice 27835]
+        Eva Unit-01 umbilical cable
+        severed.
+
+#0009  Staff (female) ダミーさん -> Unit-01  [variant 2, voice 27841]
+        Eva Unit-01 umbilical cable
+        severed.
+
+#0010  Maya マヤ -> Unit-02  [variant 2, voice 27836]
+        Eva Unit-02 umbilical cable
+        severed.
+
+#0011  Staff (female) ダミーさん -> Unit-02  [variant 2, voice 27842]
+        Unit-02 umbilical cable
+        severed.
+
+#0012  Maya マヤ -> Unit-00  [variant 2, voice 27837]
+        Eva Unit-00 umbilical cable
+        severed.
+
+#0013  Staff (female) ダミーさん -> Unit-00  [variant 2, voice 27843]
+        Unit-00 umbilical cable
+        severed.
+
+#0014  Maya マヤ -> Unit-03  [variant 2, voice 27838]
+        Eva Unit-03 umbilical cable
+        severed.
+
+#0015  Staff (female) ダミーさん -> Unit-03  [variant 2, voice 27844]
+        Unit-03 umbilical cable
+        severed.
+
+#0016  Maya マヤ -> Unit-04  [variant 2, voice 27839]
+        Eva Unit-04 umbilical cable
+        severed.
+
+#0017  Staff (female) ダミーさん -> Unit-04  [variant 2, voice 27845]
+        Unit-04 umbilical cable
+        severed.
+
+#0018  Maya マヤ -> new Unit-01  [variant 2, voice 27840]
+        Both Evas umbilical cable
+        severed.
+
+#0019  Staff (female) ダミーさん -> new Unit-01  [variant 2, voice 27846]
+        Both Evas umbilical cable
+        severed.
+
+======================================================================
+BT0018
+======================================================================
+
+#0001  Maya マヤ -> Unit-01  [variant 1, voice 27847]
+        Unit-01 umbilical cable
+        connected.
+        Power drain halted.
+
+#0002  Staff (male) ダミーくん -> Unit-01  [variant 1, voice 27859]
+        Unit-01 umbilical cable
+        connected.
+        Power drain halted.
+
+#0003  Maya マヤ -> Unit-02  [variant 1, voice 27848]
+        Unit-02 umbilical cable
+        connected.
+        Power drain halted.
+
+#0004  Staff (male) ダミーくん -> Unit-02  [variant 1, voice 27860]
+        Unit-02 umbilical cable
+        connected.
+        Power drain halted.
+
+#0005  Maya マヤ -> Unit-00  [variant 1, voice 27849]
+        Unit-00 umbilical cable
+        connected.
+        Power drain halted.
+
+#0006  Staff (male) ダミーくん -> Unit-00  [variant 1, voice 27861]
+        Unit-00 umbilical cable
+        connected.
+        Power drain halted.
+
+#0007  Maya マヤ -> Unit-03  [variant 1, voice 27850]
+        Unit-03 umbilical cable
+        connected.
+        Power drain halted.
+
+#0008  Staff (male) ダミーくん -> Unit-03  [variant 1, voice 27862]
+        Unit-03 umbilical cable
+        connected.
+        Power drain halted.
+
+#0009  Maya マヤ -> Unit-04  [variant 1, voice 27851]
+        Unit-04 umbilical cable
+        connected.
+        Power drain halted.
+
+#0010  Staff (male) ダミーくん -> Unit-04  [variant 1, voice 27863]
+        Unit-04 umbilical cable
+        connected.
+        Power drain halted.
+
+#0011  Maya マヤ -> new Unit-01  [variant 1, voice 27852]
+        Both Evas umbilical cable
+        connected.
+        Power drain halted.
+
+#0012  Staff (male) ダミーくん -> new Unit-01  [variant 1, voice 27864]
+        Both Evas umbilical cable
+        connected.
+        Power drain halted.
+
+#0013  Maya マヤ -> Unit-01  [variant 2, voice 27853]
+        Unit-01 umbilical cable
+        replaced.
+
+#0014  Staff (male) ダミーくん -> Unit-01  [variant 2, voice 27865]
+        Unit-01 umbilical cable
+        replaced.
+
+#0015  Maya マヤ -> Unit-02  [variant 2, voice 27854]
+        Unit-02 umbilical cable
+        replaced.
+
+#0016  Staff (male) ダミーくん -> Unit-02  [variant 2, voice 27866]
+        Unit-02 umbilical cable
+        replaced.
+
+#0017  Maya マヤ -> Unit-00  [variant 2, voice 27855]
+        Unit-00 umbilical cable
+        replaced.
+
+#0018  Staff (male) ダミーくん -> Unit-00  [variant 2, voice 27867]
+        Unit-00 umbilical cable
+        replaced.
+
+#0019  Maya マヤ -> Unit-03  [variant 2, voice 27856]
+        Unit-03 umbilical cable
+        replaced.
+
+#0020  Staff (male) ダミーくん -> Unit-03  [variant 2, voice 27868]
+        Unit-03 umbilical cable
+        replaced.
+
+#0021  Maya マヤ -> Unit-04  [variant 2, voice 27857]
+        Unit-04 umbilical cable
+        replaced.
+
+#0022  Staff (male) ダミーくん -> Unit-04  [variant 2, voice 27869]
+        Unit-04 umbilical cable
+        replaced.
+
+#0023  Maya マヤ -> new Unit-01  [variant 2, voice 27858]
+        Both Evas umbilical cable
+        replaced.
+
+#0024  Staff (male) ダミーくん -> new Unit-01  [variant 2, voice 27870]
+        Both Evas umbilical cable
+        replaced.
+
+======================================================================
+BT0019
+======================================================================
+
+#0001  Narration ナレーション  [variant 1]
+        Swap for the armory
+        weapon. Now:%s
+        Bldg:%s
+
+#0002  Narration ナレーション  [variant 2]
+        Discarded %s and
+        equipped %s.
+
+#0003  Narration ナレーション  [variant 3]
+        Equipped %s.
+
+#0004  Narration ナレーション  [variant 4]
+        The adjacent armory
+        building has no weapons.
+
+======================================================================
+BT0023
+======================================================================
+
+#0001  Narration ナレーション  [variant 1]
+        Pick up the Eva Series
+        sword? Now:%s
+
+#0002  Narration ナレーション  [variant 2]
+        Discarded %s and
+        equipped %s.
+
+#0003  Narration ナレーション  [variant 3]
+        Equipped %s.
+
+======================================================================
+BT0085
+======================================================================
+
+#0001  Narration ナレーション  [variant 1]
+        Discard %s?
+
+#0002  Narration ナレーション  [variant 2]
+        Discarded %s.
+
+#0003  Narration ナレーション  [variant 4]
+        %s can't be used;
+        it's out of ammo.
+
+#0004  Shinji シンジ  [variant 5, voice 27889]
+        Waaah!
+
+#0005  Shinji シンジ  [variant 5, voice 27890]
+        Kwaah!!
+
+#0006  Shinji シンジ  [variant 5, voice 27891]
+        Uwaaah!!
+
+#0007  Shinji シンジ  [variant 5, voice 27892]
+        I-it hurts!!
+
+#0008  Asuka アスカ  [variant 5, voice 27897]
+        Kyah!
+
+#0009  Asuka アスカ  [variant 5, voice 27898]
+        That HURT!!
+
+#0010  Asuka アスカ  [variant 5, voice 27899]
+        Kyah!!
+
+#0011  Asuka アスカ  [variant 5, voice 27900]
+        Aaaah…!!
+
+#0012  Rei レイ  [variant 5, voice 27905]
+        ……!
+
+#0013  Rei レイ  [variant 5, voice 27906]
+        Kyaaa…!!
+
+#0014  Rei レイ  [variant 5, voice 27907]
+        Aaaaah…!
+
+#0015  Rei レイ  [variant 5, voice 27908]
+        Ngh…!!
+
+#0016  Toji トウジ  [variant 5, voice 27918]
+        That hurts!!
+
+#0017  Toji トウジ  [variant 5, voice 27919]
+        Gyah!!
+
+#0018  Toji トウジ  [variant 5, voice 27920]
+        Damn, you did it now…!!
+
+#0019  Toji トウジ  [variant 5, voice 27921]
+        Bring it on!!
+
+#0020  Toji トウジ  [variant 5, voice 27922]
+        Ow!!
+
+#0021  Toji トウジ  [variant 5, voice 27923]
+        Not yet!!
+
+#0022  Toji トウジ  [variant 5, voice 27924]
+        That stings…
+
+#0023  Toji トウジ  [variant 5, voice 27925]
+        …Ngah!?
+
+#0024  Toji トウジ  [variant 5, voice 27926]
+        Uah…!?
+
+#0025  Kaworu カヲル  [variant 5, voice 27934]
+        ……ugh!
+
+#0026  Kaworu カヲル  [variant 5, voice 27935]
+        It hurts!!
+
+#0027  Kaworu カヲル  [variant 5, voice 27936]
+        Guah!!
+
+#0028  Kaworu カヲル  [variant 5, voice 27937]
+        Uwaah!!
+
+#0029  Shinji シンジ  [variant 6, voice 27893]
+        Why you!
+
+#0030  Shinji シンジ  [variant 6, voice 27894]
+        Go!!
+
+#0031  Shinji シンジ  [variant 6, voice 27895]
+        All right!!
+
+#0032  Shinji シンジ  [variant 6, voice 27896]
+        I won't let you,
+        I won't let you pass!!
+
+#0033  Asuka アスカ  [variant 6, voice 27901]
+        Just watch!!
+
+#0034  Asuka アスカ  [variant 6, voice 27902]
+        Prepare yourself!!
+
+#0035  Asuka アスカ  [variant 6, voice 27903]
+        Take this!!
+
+#0036  Asuka アスカ  [variant 6, voice 27904]
+        Now, here I go!
+
+#0037  Rei レイ  [variant 6, voice 27909]
+        Unit-00, launching…
+
+#0038  Rei レイ  [variant 6, voice 27910]
+        Now's the time…
+
+#0039  Rei レイ  [variant 6, voice 27911]
+        There it is…
+
+#0040  Rei レイ  [variant 6, voice 27912]
+        Got it…
+
+#0041  Toji トウジ  [variant 6, voice 27927]
+        No mercy!!
+
+#0042  Toji トウジ  [variant 6, voice 27928]
+        Watch this, you!!
+
+#0043  Toji トウジ  [variant 6, voice 27929]
+        Heheh, take this and
+        you'll be seeing stars!!
+
+#0044  Toji トウジ  [variant 6, voice 27930]
+        Let's give it a go!!
+
+#0045  Toji トウジ  [variant 6, voice 27931]
+        Come on!!
+
+#0046  Toji トウジ  [variant 6, voice 27932]
+        I'll thrash you!!
+
+#0047  Toji トウジ  [variant 6, voice 27933]
+        Don't mess with me!!
+
+#0048  Kaworu カヲル  [variant 6, voice 27938]
+        Now…
+
+#0049  Kaworu カヲル  [variant 6, voice 27939]
+        No holding back…
+
+#0050  Kaworu カヲル  [variant 6, voice 27940]
+        Heh, you're mine…
+
+#0051  Kaworu カヲル  [variant 6, voice 27941]
+        Chance!!
+

@@ -1,0 +1,1726 @@
+### (continued) SLPS_252.99     [System text]
+[SYS-0624]
+JP: 020 : ２０：君に出会って嬉しかったんだよ
+EN: 020 : 20: I was glad that I met you
+[SYS-0625]
+JP: 019 : １９：君には嫌われたくない
+EN: 019 : 19: I do not want you to hate me
+[SYS-0626]
+JP: 018 : １８：そんなの関係ないよ
+EN: 018 : 18: Beside the point
+[SYS-0627]
+JP: 017 : １７：友達じゃなかったの？
+EN: 017 : 17: Were we not friends?
+[SYS-0628]
+JP: 016 : １６：こんなの嘘だよね
+EN: 016 : 16: This is a lie, right
+[SYS-0629]
+JP: 015 : １５：どうすればいいの
+EN: 015 : 15: What should I do
+[SYS-0630]
+JP: 014 : １４：だってそうじゃないか
+EN: 014 : 14: Well, is that not true
+[SYS-0631]
+JP: 013 : １３：なぜ僕を傷つけるの
+EN: 013 : 13: Why do you hurt me
+[SYS-0632]
+JP: 012 : １２：…そうかい
+EN: 012 : 12: ...I see
+[SYS-0633]
+JP: 011 : １１：違う！！
+EN: 011 : 11: No!!
+[SYS-0634]
+JP: 010 : １０：僕も好きだったのに
+EN: 010 : 10: And I liked you, too
+[SYS-0635]
+JP: 009 : ０９：君も父さんと同じだ
+EN: 009 : 09: Like my father
+[SYS-0636]
+JP: 008 : ０８：ごまかさないで
+EN: 008 : 08: Do not dodge it
+[SYS-0637]
+JP: 007 : ０７：どうして、そんな事が言えるの？
+EN: 007 : 07: How can you say a thing like that?
+[SYS-0638]
+JP: 006 : ０６：人の気持ちなんてどうでもいいんだ
+EN: 006 : 06: You do not care how people feel
+[SYS-0639]
+JP: 005 : ０５：君も助けてくれないんだ
+EN: 005 : 05: You will not help me either
+[SYS-0640]
+JP: 004 : ０４：君を傷つけたくない
+EN: 004 : 04: I will not hurt you
+[SYS-0641]
+JP: 003 : ０３：でも僕は傷ついた
+EN: 003 : 03: But I was hurt
+[SYS-0642]
+JP: 002 : ０２：僕の気持ちを踏みにじったんだ
+EN: 002 : 02: You trampled on how I felt
+[SYS-0643]
+JP: 001 : ０１：裏切ったな！
+EN: 001 : 01: You betrayed me!
+[SYS-0644]
+JP: 15 : エヴァ量産機戦
+EN: 15 : MP Eva Battle
+[SYS-0645]
+JP: 14 : バルディエル登場          特殊
+EN: 14 : Bardiel Appears          special
+[SYS-0646]
+JP: 12 : アラエル登場              特殊
+EN: 12 : Arael Appears            special
+[SYS-0647]
+JP: 11 : レリエル登場              特殊
+EN: 11 : Leliel Appears           special
+[SYS-0648]
+JP: 10 : サハクィエル登場          特殊
+EN: 10 : Sahaquiel Appears        special
+[SYS-0649]
+JP: 09 : サンダルフォン登場        特殊
+EN: 09 : Sandalphon Appears       special
+[SYS-0650]
+JP: 08 : ガギエル登場              特殊
+EN: 08 : Gaghiel Appears          special
+[SYS-0651]
+JP: 07 : ダブリス登場              特殊
+EN: 07 : Tabris Appears           special
+[SYS-0652]
+JP: 06 : アルミサエル登場          汎用
+EN: 06 : Armisael Appears         general
+[SYS-0653]
+JP: 05 : ゼルエル登場              汎用
+EN: 05 : Zeruel Appears           general
+[SYS-0654]
+JP: 04 : マトリエル登場            汎用
+EN: 04 : Matarael Appears         general
+[SYS-0655]
+JP: 03 : イスラフェル登場  ２回目  汎用
+EN: 03 : Israfel Appears 2nd     general
+[SYS-0656]
+JP: 02 : ラミエル登場              汎用
+EN: 02 : Ramiel Appears           general
+[SYS-0657]
+JP: 01 : シャムシエル登場          汎用
+EN: 01 : Shamshel Appears         general
+[SYS-0658]
+JP: 00 : サキエル登場              汎用
+EN: 00 : Sachiel Appears          general
+[SYS-0659]
+JP: 16 : シミュレーション戦闘２
+EN: 16 : Simulation Battle 2
+[SYS-0660]
+JP: 15 : シミュレーション戦闘１
+EN: 15 : Simulation Battle 1
+[SYS-0661]
+JP: 12 : アラエル登場
+EN: 12 : Arael Appears
+[SYS-0662]
+JP: 11 : レリエル登場
+EN: 11 : Leliel Appears
+[SYS-0663]
+JP: 10 : サハクィエル登場
+EN: 10 : Sahaquiel Appears
+[SYS-0664]
+JP: 09 : サンダルフォン登場
+EN: 09 : Sandalphon Appears
+[SYS-0665]
+JP: 07 : ダブリス登場
+EN: 07 : Tabris Appears
+[SYS-0666]
+JP: 06 : アルミサエル登場
+EN: 06 : Armisael Appears
+[SYS-0667]
+JP: 05 : ゼルエル登場
+EN: 05 : Zeruel Appears
+[SYS-0668]
+JP: 04 : マトリエル登場
+EN: 04 : Matarael Appears
+[SYS-0669]
+JP: 03 : イスラフェル登場  ２回目
+EN: 03 : Israfel Appears  2nd time
+[SYS-0670]
+JP: 02 : ラミエル登場
+EN: 02 : Ramiel Appears
+[SYS-0671]
+JP: 01 : シャムシエル登場
+EN: 01 : Shamshel Appears
+[SYS-0672]
+JP: 00 : サキエル登場
+EN: 00 : Sachiel Appears
+[SYS-0673]
+JP: 11 : 追加シナリオ汎用        （全てのキャラ対象）
+EN: 11 : Extra scenario general  (all characters)
+[SYS-0674]
+JP: 10 : シバムラティックバランス（シンジプレイ）
+EN: 10 : Shibamuratic Balance    (Shinji play)
+[SYS-0675]
+JP: 09 : ＶＳ．ゼーレ            （加持プレイ）
+EN: 09 : VS. SEELE               (Kaji play)
+[SYS-0676]
+JP: 08 : 時田ふたたび            （トウジプレイ）
+EN: 08 : Tokita Again            (Toji play)
+[SYS-0677]
+JP: 07 : エンジェルバスター      （カヲルプレイ）
+EN: 07 : Angel Buster            (Kaworu play)
+[SYS-0678]
+JP: 06 : アナザー・ワールド      （シンジプレイ）
+EN: 06 : Another World           (Shinji play)
+[SYS-0679]
+JP: 05 : 女の戦い                （ミサトプレイ）
+EN: 05 : A Woman's Battle        (Misato play)
+[SYS-0680]
+JP: 04 : 最後のシ者              （カヲルプレイ）
+EN: 04 : The Final Envoy         (Kaworu play)
+[SYS-0681]
+JP: 03 : レイ　心のむこうに      （レイプレイ）
+EN: 03 : Rei, Beyond the Heart   (Rei play)
+[SYS-0682]
+JP: 02 : アスカ来日              （アスカプレイ）
+EN: 02 : Asuka Arrives           (Asuka play)
+[SYS-0683]
+JP: 01 : 使徒、襲来              （シンジプレイ）
+EN: 01 : Angel Attack            (Shinji play)
+[SYS-0684]
+JP: 03 : 父と子の和解エンディング
+EN: 03 : Father-Son Ending
+[SYS-9296]
+JP: 03 : 父と子の和解エンディング
+EN: I've never seen you on edge with↵anyone like that...↵Aren't you overthinking it?
+[SYS-0685]
+JP: 02 : 劇場版エンディング
+EN: 02 : Movie Ending
+[SYS-0686]
+JP: 01 : 使徒のリリス接触
+EN: 01 : Angel Meets Lilith
+[SYS-0687]
+JP: 84 : ポジトロンスナイパーライフル郊外用（ジオフロント用にも流用）攻撃デモ
+EN: 84 : Positron sniper rifle, suburbs (reused for Geofront) attack demo
+[SYS-0688]
+JP: 81 : ロンギヌス突き刺し（ＥＶＡ） (新型EVA)ダメージデモ
+EN: 81 : Lance impale (EVA) (new EVA) damage demo
+[SYS-0689]
+JP: 80 : EVA用、量産機剣切り裂き攻撃デモ
+EN: 80 : EVA MP sword slash atk demo
+[SYS-0690]
+JP: 79 : 量産機用、量産機の剣で切り裂き（ＥＶＡ） (新型EVA) ダメージデモ
+EN: 79 : MP Eva sword slash (EVA) (new EVA) damage demo
+[SYS-0691]
+JP: 76 : Dual saw攻撃デモ
+EN: 76 : Dual saw atk demo
+[SYS-0692]
+JP: 75 : Ｎ２ミサイルデモ攻撃デモ
+EN: 75 : N2 mine attack demo
+[SYS-0693]
+JP: 68 : マステマ射撃攻撃デモ
+EN: 68 : Mastema shot attack demo
+[SYS-0694]
+JP: 67 : マステマ斬り付け攻撃デモ
+EN: 67 : Mastema slash attack demo
+[SYS-0695]
+JP: 66 : ＡＴＦアタック（暴走ちゃうよ）攻撃デモ
+EN: 66 : ATF attack (not berserk) attack demo
+[SYS-0696]
+JP: 62 : インパクトボルト攻撃デモ
+EN: 62 : Impact bolt attack demo
+[SYS-0697]
+JP: 61 : プロググダガー突き刺し攻撃デモ
+EN: 61 : Prog dagger stab atk demo
+[SYS-0698]
+JP: 60 : プロググダガー切り裂き攻撃デモ
+EN: 60 : Prog dagger slash atk demo
+[SYS-0699]
+JP: 59 : 新型ＥＶＡ　引っ掻き攻撃デモ
+EN: 59 : New EVA claw attack demo
+[SYS-0700]
+JP: 56 : ラミエルレーザー射出ダメージデモ
+EN: 56 : Ramiel laser damage demo
+[SYS-0701]
+JP: 55 : マトリエル　溶解液射出ダメージデモ
+EN: 55 : Matarael acid spray dmg demo
+[SYS-0702]
+JP: 53 : アルミサエル 突き刺し攻撃ダメージデモ
+EN: 53 : Armisael impale attack damage demo
+[SYS-0703]
+JP: 52 : ゼルエル 怪光線ダメージデモ
+EN: 52 : Zeruel beam damage demo
+[SYS-0704]
+JP: 51 : ゼルエル 腕カッターダメージデモ
+EN: 51 : Zeruel arm cutter dmg demo
+[SYS-0705]
+JP: 47 : ドグマ落下時　弐号機ナイフ攻撃ダメージデモ
+EN: 47 : Dogma fall, Unit-02 knife damage demo
+[SYS-0706]
+JP: 45 : ドグマ落下時　弐号機パンチ攻撃ダメージデモ
+EN: 45 : Dogma fall, Unit-02 punch damage demo
+[SYS-0707]
+JP: 40 : 都市型ポジトロンスナイパーライフル攻撃デモ
+EN: 40 : City positron sniper rifle attack demo
+[SYS-0708]
+JP: 25 : シャムシエル　ムチ叩きダメージデモ
+EN: 25 : Shamshel whip lash dmg demo
+[SYS-0709]
+JP: 24 : シャムシエル　ムチ貫きダメージデモ
+EN: 24 : Shamshel whip pierce dmg demo
+[SYS-0710]
+JP: 23 : バルディエルキックメージデモ
+EN: 23 : Bardiel kick damage demo
+[SYS-0711]
+JP: 22 : バルベアクローダメージデモ
+EN: 22 : Bardiel bear claw dmg demo
+[SYS-0712]
+JP: 21 : バルディエルタックルダメージデモ
+EN: 21 : Bardiel tackle damage demo
+[SYS-0713]
+JP: 19 : スナイパーライフル攻撃デモ
+EN: 19 : Sniper rifle attack demo
+[SYS-0714]
+JP: 18 : バルディエル跳び蹴りダメージデモ
+EN: 18 : Bardiel flying kick dmg demo
+[SYS-0715]
+JP: 17 : サキエルパンチダメージデモ
+EN: 17 : Sachiel punch damage demo
+[SYS-0716]
+JP: 16 : サキエル怪光線ダメージデモ
+EN: 16 : Sachiel beam damage demo
+[SYS-0717]
+JP: 14 : ポジトロンライフル攻撃デモ
+EN: 14 : Positron rifle atk demo
+[SYS-0718]
+JP: 10 : サキエル光の槍ダメージデモ
+EN: 10 : Sachiel light lance dmg
+[SYS-0719]
+JP: 09 : プログナイフ突き攻撃デモ
+EN: 09 : Prog knife stab atk demo
+[SYS-0720]
+JP: 08 : プログナイフ斬り攻撃デモ
+EN: 08 : Prog knife cut atk demo
+[SYS-0721]
+JP: 05 : １６文キック攻撃デモ
+EN: 05 : Big kick attack demo
+[SYS-0722]
+JP: 04 : まわし蹴り攻撃デモ
+EN: 04 : Roundhouse demo
+[SYS-0723]
+JP: 03 : 水平チョップ攻撃デモ
+EN: 03 : Horizontal chop atk demo
+[SYS-0724]
+JP: 02 : 垂直チョップ攻撃デモ
+EN: 02 : Vertical chop attack demo
+[SYS-0725]
+JP: 01 : パレットライフル攻撃デモ
+EN: 01 : Pallet Rifle attack demo
+[SYS-0726]
+JP: パイロットのＡＴ増減があった場合
+EN: When a pilot AT changes
+[SYS-0727]
+JP: 量産機戦勝利 ( エンディング２専用 )
+EN: MP Eva battle win ( ending 2 only )
+[SYS-0728]
+JP: イスラフェル戦で戦わずして敗北 ( エンディング１専用 )
+EN: Lost without fighting Israfel ( ending 1 only )
+[SYS-0729]
+JP: イスラフェル戦でハイロットのAT平均が低い
+EN: Low average pilot AT vs Israfel
+[SYS-0730]
+JP: イスラフェル戦でパイロット２人いない
+EN: Not two pilots vs Israfel
+[SYS-0731]
+JP: イスラフェル戦でパイロット２人いる
+EN: Two pilots vs Israfel
+[SYS-0732]
+JP: 決裂勝利
+EN: Split Win
+[SYS-0733]
+JP: 和解勝利
+EN: Peace Win
+[SYS-0734]
+JP: ネルフのバルディエル戦
+EN: Bardiel battle at NERV
+[SYS-0735]
+JP: 松代のバルディエル戦
+EN: Bardiel, Matsushiro
+[SYS-0736]
+JP: 初号機の体内電源が0
+EN: Unit-01's power is 0
+[SYS-0737]
+JP: 初号機の耐久力が30%以下
+EN: Unit-01 HP under 30%
+[SYS-0738]
+JP: シンジのATが30%以下
+EN: Shinji's AT under 30%
+[SYS-0739]
+JP: 無効値
+EN: Bad val
+[SYS-0740]
+JP: カヲル
+EN: Kaworu
+[SYS-0741]
+JP: ダメージ、制服
+EN: Damage, uniform
+[SYS-0742]
+JP: 雄叫び
+EN: War cry
+[SYS-0743]
+JP: ダメージ
+EN: Damage
+[SYS-0744]
+JP: 右寄り
+EN: Right
+[SYS-0745]
+JP: 左寄り
+EN: Left
+[SYS-0746]
+JP: 中央
+EN: Center
+[SYS-0747]
+JP: メモリ破壊チェック
+EN: Memory Check
+[SYS-0748]
+JP: 無効なPAD番号%dを指定しました。
+EN: Invalid PAD number %d given.
+[SYS-0749]
+JP: 無効なアクチェータ番号%dを指定しました。
+EN: Invalid actuator number %d was given.
+[SYS-0750]
+JP: アクチェータ%dに無効なデータ%dを指定しました。
+EN: Invalid data %d was given to actuator %d.
+[SYS-0751]
+JP: UnzipToSpu():リザーブサイスが小さい
+EN: UnzipToSpu(): reserve size too small
+[SYS-0752]
+JP: UnzipToIop():リザーブサイズが小さい
+EN: UnzipToIop(): reserve size too small
+[SYS-0753]
+JP: SE[%d]が解放されていません
+EN: SE[%d] was not released
+[SYS-0754]
+JP: SeLoad(%d):そのブロックは既にロードされている
+EN: SeLoad(%d): that block is already loaded
+[SYS-0755]
+JP: vol(%d)が小さすぎます
+EN: vol(%d) is too small
+[SYS-0756]
+JP: vol(%d)が大きすぎます
+EN: vol(%d) is too large
+[SYS-0757]
+JP: BgmLoad:既に bgm_%02d.bin は読み込まれています
+EN: BgmLoad: bgm_%02d.bin is already loaded
+[SYS-0758]
+JP: BGM番号(%d)が異常です
+EN: Bad BGM number (%d)
+[SYS-0759]
+JP: このBGM(%d)曲はストリーム曲です
+EN: This BGM (%d) is a stream track
+[SYS-0760]
+JP: ストリーム曲番号が異常です
+EN: Bad stream track number
+[SYS-9295]
+JP: ストリーム曲番号が異常です
+EN: They said they've got↵no interest in you.
+[SYS-0761]
+JP: self != 0 && "hh_camera_world_screen_matrix_get:ヌルオブジェクトが渡されました"
+EN: self != 0 && "hh_camera_world_screen_matrix_get: null object passed"
+[SYS-0762]
+JP: self != 0 && "hh_camera_world_clip_matrix_get:ヌルオブジェクトが渡されました"
+EN: self != 0 && "hh_camera_world_clip_matrix_get: null object passed"
+[SYS-0763]
+JP: self != 0 && "hh_camera_clip_screen_matrix_get:ヌルオブジェクトが渡されました"
+EN: self != 0 && "hh_camera_clip_screen_matrix_get: null object passed"
+[SYS-0764]
+JP: self != 0 && "hh_camera_world_view_matrix_get:ヌルオブジェクトが渡されました"
+EN: self != 0 && "hh_camera_world_view_matrix_get: null object passed"
+[SYS-0765]
+JP: ヌルオブジェクトが渡されました。
+EN: A null object was passed.
+[SYS-0766]
+JP: カメラ以外のオブジェクトが渡されました。
+EN: A non-camera object was passed.
+[SYS-0767]
+JP: pinfo->size != -1 && "hhFileClose:無効なファイルハンドルが渡されました"
+EN: pinfo->size != -1 && "hhFileClose: invalid file handle passed"
+[SYS-0768]
+JP: 無効なファイルハンドル%dが渡されました
+EN: Invalid file handle %d was passed
+[SYS-0769]
+JP: 指定したファイル(%s)が見つかりません
+EN: File (%s) was not found
+[SYS-0770]
+JP: 指定したファイルID=%xが見つかりません
+EN: File ID=%x was not found
+[SYS-0771]
+JP: メモリが確保できません
+EN: Cannot allocate memory
+[SYS-0772]
+JP: 指定したファイル%sが見つかりません
+EN: File %s was not found
+[SYS-0773]
+JP: 0 && "hhFileArchiveLoad:アーカイブの読み込み上限数を越えました"
+EN: 0 && "hhFileArchiveLoad: archive load limit exceeded"
+[SYS-0774]
+JP: アーカイブの読み込み上限数を越えました
+EN: The archive load limit was exceeded
+[SYS-0775]
+JP: 埋め込みテクスチャ登録上限数(%d個)をオーバーしました。
+EN: The embedded texture limit (%d) was exceeded.
+[SYS-0776]
+JP: 指定したフォントID=%xが見つかりません。
+EN: Font ID=%x was not found.
+[SYS-0777]
+JP: 指定したフォント%sが見つかりません。
+EN: Font %s was not found.
+[SYS-0778]
+JP: リファレンスカウントが異常です。 Ref=%d
+EN: The reference count is bad. Ref=%d
+[SYS-0779]
+JP: フォントバッファに空きが無くなりました。
+EN: The font buffer is full.
+[SYS-0780]
+JP: ライトオブジェクトではありません。
+EN: This is not a light object.
+[SYS-0781]
+JP: サイズ0のメモリ確保をしようとしました。
+EN: Tried to allocate zero bytes.
+[SYS-0782]
+JP: 負のサイズのメモリ確保をしようとしました。
+EN: Tried to allocate a negative size.
+[SYS-0783]
+JP: メモリアドレス格納先がＮＵＬＬに初期化されていません。
+EN: The memory address slot was not initialised to NULL.
+[SYS-0784]
+JP: メモリが確保できません。確保サイズ=%d
+EN: Cannot allocate memory. size=%d
+[SYS-0785]
+JP: フリーブロックが見つかりませんでした。確保サイズ=%d
+EN: No free block was found. size=%d
+[SYS-0786]
+JP: メモリヘッダーが壊れているか、不正な領域を開放しようとしました。adr=%x
+EN: The memory header is broken, or an invalid region was freed. adr=%x
+[SYS-0787]
+JP: 解放しようとしたメモリが、リンクから見つかりませんでした。adr=%x
+EN: The memory being freed was not found in the link. adr=%x
+[SYS-0788]
+JP: メモリアドレス格納先がＮＵＬＬになっています。
+EN: The memory address slot is NULL.
+[SYS-0789]
+JP: サイズ拡大が指示されました。hhMemReduceでは縮小しかできません。
+EN: A grow was requested. hhMemReduce can only shrink.
+[SYS-0790]
+JP: メモリヘッダーが壊れているか、不正な領域にコメントを設定しようとしました。adr=%x
+EN: The memory header is broken, or a comment was set on an invalid region. adr=%x
+[SYS-0791]
+JP: メモリを確保する空きがありません 
+EN: No free space to allocate memory 
+[SYS-0792]
+JP: メモリプールブロックが破壊されました 
+EN: A memory pool block was destroyed 
+[SYS-0793]
+JP: ヌルポインタが渡されました
+EN: A null pointer was passed
+[SYS-0794]
+JP: メモリプールのリンクが破壊されました 
+EN: The memory pool link was destroyed 
+[SYS-0795]
+JP: メモリ構造体のサイズが64バイトになっていません。
+EN: The memory struct is not 64 bytes.
+[SYS-0796]
+JP: フリーエリア構造体のサイズが16の倍数になっていません。
+EN: The free-area struct is not a multiple of 16.
+[SYS-0797]
+JP: パケットバッファを使い切りました。確保%dバイト、使用%dバイト
+EN: The packet buffer is exhausted. %d bytes held, %d used
+[SYS-0798]
+JP: メモリが確保できません。
+EN: Cannot allocate memory.
+[SYS-0799]
+JP: ヌルオブジェクトが渡されました
+EN: A null object was passed
+[SYS-0800]
+JP: selfにモデルオブジェクト以外が渡されました
+EN: A non-model object was passed as self
+[SYS-0801]
+JP: sourceにモデルオブジェクト以外が渡されました
+EN: A non-model object was passed as source
+[SYS-0802]
+JP: マテリアルの数が一致しません
+EN: Material count mismatch
+[SYS-0803]
+JP: テクスチャの数が一致しません
+EN: The texture count does not match
+[SYS-0804]
+JP: オブジェクト読み込みテンポラリのメモリ確保に失敗しました。
+EN: Failed to allocate the object-load temporary buffer.
+[SYS-0805]
+JP: プライオリティの数値(%d)が異常です。1<=n<%dが有効です。
+EN: The priority value (%d) is bad. Valid range is 1<=n<%d.
+[SYS-0806]
+JP: 無効なオブジェクトが渡されました
+EN: An invalid object was passed
+[SYS-0807]
+JP: オブジェクトプールのリンクが破壊されました 
+EN: The object pool link was destroyed 
+[SYS-0808]
+JP: オブジェクトのリンクが壊れています
+EN: The object link is broken
+[SYS-0809]
+JP: オブジェクトを確保する空きがありません 
+EN: No free space to allocate an object 
+[SYS-0810]
+JP: オブジェクトプールブロックが破壊されました 
+EN: An object pool block was destroyed 
+[SYS-0811]
+JP: オブジェクトプールブロックが破壊されました
+EN: An object pool block was destroyed
+[SYS-0812]
+JP: ２重解放を行いました
+EN: A double free occurred
+[SYS-0813]
+JP: 無効なクォータニオンが設定されました
+EN: An invalid quaternion was set
+[SYS-0814]
+JP: 角度指定ベクトルに NULL が渡されました
+EN: NULL was passed as the angle vector
+[SYS-0815]
+JP: sHOBJECTのサイズが16の倍数になっていません。
+EN: sHOBJECT size is not a multiple of 16.
+[SYS-0816]
+JP: 指定したオブジェクトID=%xが見つかりません。
+EN: Object ID=%x was not found.
+[SYS-0817]
+JP: 指定したオブジェクト%sが見つかりません。
+EN: Object %s was not found.
+[SYS-0818]
+JP: ノード名が４文字になっていません。
+EN: The node name is not four characters.
+[SYS-0819]
+JP: Attachの親となるノードが見つかりません。ノードID:%x
+EN: The parent node for Attach was not found. node ID:%x
+[SYS-0820]
+JP: 階層計算バッファが足りません。
+EN: Hierarchy buffer too small.
+[SYS-0821]
+JP: プライオリティの数値(%d)が異常です。0<=n<=255が有効です。
+EN: The priority value (%d) is bad. Valid range is 0<=n<=255.
+[SYS-0822]
+JP: オブジェクトテストに失敗しました。
+EN: The object test failed.
+[SYS-0823]
+JP: モーションデータに異常があります。ID=%x
+EN: The motion data is bad. ID=%x
+[SYS-0824]
+JP: モーションデータに異常があります。Name=%s
+EN: The motion data is bad. Name=%s
+[SYS-0825]
+JP: Beginを実行せずにプリミティブ追加を行いました。
+EN: A primitive was added without calling Begin.
+[SYS-0826]
+JP: プリミティブバッファの空きが無くなりました。
+EN: The primitive buffer is full.
+[SYS-0827]
+JP: 座標バッファの空きが無くなりました。
+EN: The coordinate buffer is full.
+[SYS-0828]
+JP: n>=3 && "頂点数が足りない"
+EN: n>=3 && "not enough vertices"
+[SYS-0829]
+JP: n>=2 && "頂点数が足りない"
+EN: n>=2 && "not enough vertices"
+[SYS-0830]
+JP: まだ実装されてません。
+EN: Not implemented yet.
+[SYS-0831]
+JP: メモリが確保できませんでした。
+EN: Memory could not be allocated.
+[SYS-0832]
+JP: オブジェクトが正しく初期化されていません
+EN: The object was not initialised properly
+[SYS-0833]
+JP: 指定したテクスチャ%sが見つかりません。
+EN: Texture %s was not found.
+[SYS-0834]
+JP: 指定したテクスチャID=%xが見つかりません。
+EN: Texture ID=%x was not found.
+[SYS-0835]
+JP: hhTextの登録文字数をオーバーしました
+EN: The hhText character limit was exceeded
+[SYS-0836]
+JP: テキストオブジェクト以外が渡されました
+EN: A non-text object was passed
+[SYS-0837]
+JP: 非表示オブジェクトが登録されました。
+EN: A hidden object was registered.
+[SYS-0838]
+JP: DrawLinkオブジェクトの登録数制限をオーバーしました。
+EN: The DrawLink object registration limit was exceeded.
+[SYS-0839]
+JP: フリーワークがありません。
+EN: There is no free work.
+[SYS-0840]
+JP: スタックが破壊されました。
+EN: The stack was destroyed.
+[SYS-0841]
+JP: メモリ不足
+EN: Out of memory
+[SYS-0842]
+JP: フェードレベルが範囲を超えています。lev=%d
+EN: The fade level is out of range. lev=%d
+[SYS-0843]
+JP: WARNING:Fadeが残っています
+EN: WARNING: a fade remains
+[SYS-0844]
+JP: 未実装
+EN: TODO
+[SYS-0845]
+JP: 確保されたパケットバッファのサイズが違います
+EN: The allocated packet buffer size differs
+[SYS-0846]
+JP: メッシュが全て開放されていません
+EN: Not all meshes were released
+[SYS-0847]
+JP: 指定されたメッシュ ID=%xが存在しません。
+EN: The given mesh ID=%x does not exist.
+[SYS-0848]
+JP: メッシュ管理テーブルが足りません
+EN: The mesh table is too small
+[SYS-0849]
+JP: スプライト関連
+EN: Sprites
+[SYS-0850]
+JP: プリミティブ関連
+EN: Primitives
+[SYS-0851]
+JP: ２Ｄオブジェクトテクニック
+EN: 2D object techniques
+[SYS-0852]
+JP: ３Ｄ関連
+EN: 3D options
+[SYS-0853]
+JP: タスク関連
+EN: Tasks
+[SYS-0854]
+JP: ○ボタンで終了
+EN: Press ○ to end
+[SYS-0855]
+JP: ３Ｄモデル表示
+EN: 3D Model Draw
+[SYS-0856]
+JP: ３Ｄモデルにモーションを付ける
+EN: Adding motion to a 3D model
+[SYS-0857]
+JP: ２Ｄプリミティブの生成
+EN: Making a 2D primitive
+[SYS-0858]
+JP: ３Ｄプリミティブの生成
+EN: Making a 3D primitive
+[SYS-0859]
+JP: ３Ｄ空間に２Ｄプリミティブを出す
+EN: A 2D primitive in 3D space
+[SYS-0862]
+JP: 単体で２Ｄ系オブジェクトを生成する。
+EN: Create a standalone 2D object.
+[SYS-0863]
+JP: そして接続。
+EN: And connect.
+[SYS-0864]
+JP: ３Ｄモデルを動かすと…
+EN: Moving a 3D model...
+[SYS-0865]
+JP: ロードして一枚絵表示
+EN: Load and show a still
+[SYS-0866]
+JP: "Packed" テクスチャパーツの表示
+EN: Drawing "Packed" texture parts
+[SYS-0867]
+JP: スプライト操作関数
+EN: Sprite functions
+[SYS-0868]
+JP: テクスチャの開放タイミング
+EN: Texture release timing
+[SYS-0869]
+JP: スプライト同士の親子関係
+EN: Sprite parenting
+[SYS-0870]
+JP: 開放する
+EN: Release
+[SYS-0871]
+JP: ○で次のパーツを表示
+EN: ○ shows the next part
+[SYS-0874]
+JP: ○で拡大テスト
+EN: ○ = zoom test
+[SYS-0875]
+JP: ○で拡大中心位置を変えてテスト
+EN: ○ tests a new zoom centre
+[SYS-0876]
+JP: ○でフェイドアウト
+EN: ○ to fade out
+[SYS-0877]
+JP: ○でフェイドイン
+EN: ○ to fade in
+[SYS-0878]
+JP: この後にテクスチャを開放してましたが…
+EN: The texture used to be freed here...
+[SYS-0879]
+JP: スプライトにテクスチャを設定した後なら…
+EN: Only after a texture is set on the sprite...
+[SYS-0880]
+JP: 開放可能だったりします。
+EN: It can in fact be freed.
+[SYS-0883]
+JP: タスクの基本：生成と終了
+EN: Task basics: create and end
+[SYS-0884]
+JP: ○を押すとタスクが作られます。
+EN: Press ○ to create a task.
+[SYS-0885]
+JP: ２Ｄオブジェクトの親子関係
+EN: 2D object parenting
+[SYS-0886]
+JP: 絶対、大丈夫だよ。
+EN: It'll be fine.
+[SYS-0887]
+JP: 移動テスト
+EN: Move Test
+[SYS-0888]
+JP: スロット１のメモリーカードに上記ＩＰのネットワーク設定ファイルを作成します。
+EN: A network setup file with the above IP will be made on the slot 1 memory card.
+[SYS-0889]
+JP: ネットワーク設定ファイルを作成中
+EN: Creating network setup file
+[SYS-0890]
+JP: 失敗しました。(-1)
+EN: Failed. (-1)
+[SYS-0891]
+JP: 失敗しました。(-2)
+EN: Failed. (-2)
+[SYS-0892]
+JP: 失敗しました。(-3)
+EN: Failed. (-3)
+[SYS-0893]
+JP: 作成しました。
+EN: Created.
+[SYS-0894]
+JP: 一枚削除
+EN: Delete one
+[SYS-0895]
+JP: 全部削除
+EN: Delete all
+[SYS-0896]
+JP: 重複オン
+EN: Overlap ON
+[SYS-0897]
+JP: 重複オフ
+EN: Overlap OFF
+[SYS-0898]
+JP: 抜きオン
+EN: Cutout ON
+[SYS-0899]
+JP: 抜きオフ
+EN: Cutout OFF
+[SYS-0900]
+JP: ソマリア
+EN: Somalia
+[SYS-0901]
+JP: セントルシア
+EN: St. Lucia
+[SYS-0902]
+JP: スイス
+EN: Swiss
+[SYS-0903]
+JP: シンガポール
+EN: Singapore
+[SYS-0904]
+JP: サウジアラビア
+EN: Saudi Arabia
+[SYS-0905]
+JP: コスタリカ
+EN: Costa Rica
+[SYS-0906]
+JP: ケニア
+EN: Kenya
+[SYS-0907]
+JP: クウェート
+EN: Kuwait
+[SYS-0908]
+JP: キューバ
+EN: Cuba
+[SYS-0909]
+JP: カナダ
+EN: Canada
+[SYS-0910]
+JP: オランダ
+EN: Netherlands
+[SYS-0911]
+JP: エグアドル
+EN: Ecuador
+[SYS-0912]
+JP: ウルグアイ
+EN: Uruguay
+[SYS-0913]
+JP: イギリス
+EN: UK
+[SYS-0914]
+JP: アメリカ
+EN: USA
+[SYS-0915]
+JP: 終了します。
+EN: Exiting.
+[SYS-0916]
+JP: キャンセルされました。
+EN: Canceled.
+[SYS-0917]
+JP: おしまい
+EN: the end
+[SYS-0918]
+JP: 「%s」を選択しました。
+EN: You selected "%s".
+[SYS-0919]
+JP: 項目の選択により終了。
+EN: Ended by selection.
+[SYS-0920]
+JP: キャンセルにより終了。
+EN: Ended by cancel.
+[SYS-0921]
+JP: 項目番号 No.%2d です。（%s）
+EN: Item number No.%2d. (%s)
+[SYS-9297]
+JP: 項目番号 No.%2d です。（%s）
+EN: Hmm, I've thought about that↵kind of thing too...
+[SYS-0922]
+JP: 選べません
+EN: Can't pick
+[SYS-0923]
+JP: ウィンドウのテストを開始します。
+EN: Starting the window test.
+[SYS-0924]
+JP: ウィンドウを作成します。
+EN: Creating a window.
+[SYS-0925]
+JP: 文字列を出力します。
+EN: Printing a string.
+[SYS-0926]
+JP: はろーわーるど。
+EN: hello world.
+[SYS-0927]
+JP: 文字列を消去します。
+EN: Clearing the string.
+[SYS-0928]
+JP: あいうえお
+EN: abcde
+[SYS-0929]
+JP: 文字列を追加します。
+EN: Appending a string.
+[SYS-0930]
+JP: かきくけこ
+EN: fghij
+[SYS-0931]
+JP: フェード値を操作します。
+EN: Changing the fade value.
+[SYS-0932]
+JP: ウィンドウを移動させます。
+EN: Moving the window.
+[SYS-0933]
+JP: ウィンドウを破棄します。
+EN: Destroying the window.
+[SYS-0934]
+JP: ウィンドウのテストを終了します。
+EN: Ending the window test.
+[SYS-0935]
+JP: スプライトのテストを始めます。
+EN: Starting the sprite test.
+[SYS-0936]
+JP: スプライトを作成、表示します。
+EN: Creating and showing a sprite.
+[SYS-0937]
+JP: スプライトの表示、非表示を行ないます。
+EN: Showing and hiding the sprite.
+[SYS-0938]
+JP: スプライトの移動を行ないます。
+EN: Moving the sprite.
+[SYS-0939]
+JP: スプライトのアルファ値を操作します。
+EN: Changing the sprite alpha value.
+[SYS-0940]
+JP: スプライトのシェード値を操作します。
+EN: Changing the sprite shade value.
+[SYS-0941]
+JP: スプライトを水平方向に反転させます。
+EN: Flipping the sprite horizontally.
+[SYS-0942]
+JP: スプライトを垂直方向に反転させます。
+EN: Flipping the sprite vertically.
+[SYS-0943]
+JP: 元に戻します。
+EN: Restoring.
+[SYS-0944]
+JP: スプライトの拡縮を行ないます。
+EN: Scaling the sprite.
+[SYS-0945]
+JP: スプライトの優先順位を変更します。
+EN: Changing the sprite priority.
+[SYS-0946]
+JP: スプライトを破棄します。
+EN: Destroying the sprite.
+[SYS-0947]
+JP: スプライトのテストを終了します。
+EN: Ending the sprite test.
+[SYS-0948]
+JP: は　い　いいえ
+EN: Yes    No
+[SYS-0949]
+JP: [ERROR] 感情番号 %d は無茶な値です。「普通」に差し替えます
+EN: [ERROR] Emotion %d is out of range. Substituting "Normal"
+[SYS-0950]
+JP: ゲーム用予備（５）
+EN: Game spare (5)
+[SYS-0951]
+JP: ゲーム用予備（４）
+EN: Game spare (4)
+[SYS-0952]
+JP: ゲーム用予備（３）
+EN: Game spare (3)
+[SYS-0953]
+JP: ゲーム用予備（２）
+EN: Game spare (2)
+[SYS-0954]
+JP: ゲーム用予備（１）
+EN: Game spare (1)
+[SYS-0955]
+JP: 自室
+EN: My Room
+[SYS-0956]
+JP: 自宅
+EN: Home
+[SYS-0957]
+JP: ネルフ施設マップ
+EN: NERV Facility Map
+[SYS-0958]
+JP: 全体マップ
+EN: Overall Map
+[SYS-0959]
+JP: 予備（５）
+EN: Reserve 5
+[SYS-0960]
+JP: 予備（４）
+EN: Reserve 4
+[SYS-0961]
+JP: 予備（３）
+EN: Reserve 3
+[SYS-0962]
+JP: 予備（２）
+EN: Reserve 2
+[SYS-0963]
+JP: 予備（１）
+EN: Reserve 1
+[SYS-0964]
+JP: 心の迷宮
+EN: Mind Labyrinth
+[SYS-0965]
+JP: コンビニ
+EN: Mini-Mart
+[SYS-0966]
+JP: 学校廊下
+EN: School Hall
+[SYS-0967]
+JP: ２－Ａ教室
+EN: Class 2-A
+[SYS-0968]
+JP: レイ家洗面所
+EN: Rei's Washroom
+[SYS-0969]
+JP: レイの部屋
+EN: Rei's Room
+[SYS-0970]
+JP: ネルフ大浴場
+EN: NERV Baths
+[SYS-0971]
+JP: カヲルの宿舎
+EN: Kaworu's Dorm
+[SYS-0972]
+JP: 自販機コーナーＢ
+EN: Vending Area B
+[SYS-0973]
+JP: 自販機コーナーＡ
+EN: Vending Area A
+[SYS-0974]
+JP: 加持の個室
+EN: Kaji's Room
+[SYS-0975]
+JP: リツコの研究室
+EN: Ritsuko's Lab
+[SYS-0976]
+JP: ネルフ食堂
+EN: NERV Canteen
+[SYS-0977]
+JP: ミサトの執務室
+EN: Misato's Office
+[SYS-0978]
+JP: 発令所
+EN: Bridge
+[SYS-0979]
+JP: 総司令公務室
+EN: Cmdr's Office
+[SYS-0980]
+JP: ミサト家洗面所
+EN: Misato's Wash
+[SYS-0981]
+JP: ミサトの部屋
+EN: Misato's Room
+[SYS-0982]
+JP: アスカの部屋
+EN: Asuka's Room
+[SYS-0983]
+JP: 新シンジの部屋
+EN: New Shinji Rm
+[SYS-0984]
+JP: 旧シンジの部屋
+EN: Old Shinji Rm
+[SYS-0985]
+JP: ダイニングキッチン
+EN: Dining Kitchen
+[SYS-0986]
+JP: リビング
+EN: Living Room
+[SYS-0987]
+JP: 指示を拒否した
+EN: Refused orders
+[SYS-0988]
+JP: 使徒に心を汚された
+EN: Heart defiled by Angel
+[SYS-0989]
+JP: 使徒に心をもてあそばれた
+EN: Heart toyed with by Angel
+[SYS-0990]
+JP: 使徒に心を踏みにじられた
+EN: Heart trampled by Angel
+[SYS-0991]
+JP: 使徒に心をのぞかれた
+EN: Mind read by Angel
+[SYS-0992]
+JP: 使徒に大怪我を負わされた
+EN: Gravely hurt by Angel
+[SYS-0993]
+JP: 使徒に怪我を負わされた
+EN: Hurt by Angel
+[SYS-0994]
+JP: 使徒に軽傷を負わされた
+EN: Lightly hurt by Angel
+[SYS-0995]
+JP: 使徒に痛い目にあった
+EN: Roughed up by Angel
+[SYS-0996]
+JP: 非プレイ戦闘でパイロット死亡
+EN: Pilot died in auto-battle
+[SYS-0997]
+JP: イスラフェル戦でパイロットに選抜された
+EN: Chosen as pilot: Israfel
+[SYS-0998]
+JP: 作戦内容に異を唱えた
+EN: Objected to the plan
+[SYS-0999]
+JP: 入院時に出動を命じられた
+EN: Ordered to sortie hurt
+[SYS-1000]
+JP: 初号機の凍結解除した
+EN: Unfroze Unit-01
+[SYS-1001]
+JP: 戦いに選抜されなかった
+EN: Not chosen to fight
+[SYS-1002]
+JP: 攻撃をかわした
+EN: Dodged attack
+[SYS-1003]
+JP: 相手に止めを刺した
+EN: Finished off foe
+[SYS-1004]
+JP: 相手にダメージを与えた
+EN: Damaged the foe
+[SYS-1005]
+JP: ジオフロンに使徒が侵入した
+EN: Angel entered Geofront
+[SYS-1006]
+JP: 使徒を道ずれに自爆した
+EN: Self-destruct on Angel
+[SYS-1007]
+JP: エヴァで恫喝した
+EN: Threatened with Eva
+[SYS-1008]
+JP: 絞め殺されそうになった
+EN: Nearly strangled
+[SYS-1009]
+JP: 体内電源0になった
+EN: Power hit zero
+[SYS-1010]
+JP: シンクロ率低下で操縦不能
+EN: Sync dropped, can't pilot
+[SYS-1011]
+JP: ダミープラグを使用した
+EN: Used dummy plug
+[SYS-1012]
+JP: ロンギヌスの槍を使用した
+EN: Used Lance of Longinus
+[SYS-1013]
+JP: 初号機が覚醒した
+EN: Unit-01 awakened
+[SYS-1014]
+JP: 初号機が暴走した
+EN: Unit-01 went berserk
+[SYS-1015]
+JP: 指示を拒否された
+EN: Orders were refused
+[SYS-1016]
+JP: 敵に止めを刺された
+EN: Finished off by foe
+[SYS-1017]
+JP: 敵に止めを刺した
+EN: Finished off the foe
+[SYS-1018]
+JP: 敵にダメージを受けた
+EN: Took damage from foe
+[SYS-1019]
+JP: 敵にダメージを与えた
+EN: Dealt damage to foe
+[SYS-1020]
+JP: レリエル戦に勝利した
+EN: Won vs Leliel
+[SYS-1021]
+JP: ＪＡを停止させた
+EN: Stopped the JA
+[SYS-1022]
+JP: カヲルを殺した
+EN: Killed Kaworu
+[SYS-1023]
+JP: カヲルと和解した
+EN: Made up with Kaworu
+[SYS-1024]
+JP: バルディエルを倒した
+EN: Defeated Bardiel
+[SYS-1025]
+JP: 戦闘に辛勝した
+EN: Won narrowly
+[SYS-1026]
+JP: 戦闘に勝利した
+EN: Won the battle
+[SYS-1027]
+JP: 戦闘に快勝した
+EN: Won handily
+[SYS-1028]
+JP: 闘争心に火が付いた
+EN: Fighting spirit lit
+[SYS-1029]
+JP: デバッグ－
+EN: Debug -
+[SYS-1030]
+JP: デバッグ＋
+EN: Debug +
+[SYS-1031]
+JP: 恐かった
+EN: Was scared
+[SYS-1032]
+JP: 痛かった
+EN: It hurt
+[SYS-1033]
+JP: スカっとした
+EN: Refreshed
+[SYS-1034]
+JP: 悔しかった
+EN: Frustrated
+[SYS-1035]
+JP: がっかりした
+EN: Disappointed
+[SYS-1036]
+JP: 軽蔑した
+EN: Felt scorn
+[SYS-1037]
+JP: 信じられなかった
+EN: Couldn't believe it
+[SYS-1038]
+JP: 不安を感じた
+EN: Felt uneasy
+[SYS-1039]
+JP: 捨ててしまいたい
+EN: Want to cast off
+[SYS-1040]
+JP: 憎かった
+EN: Hated it
+[SYS-1041]
+JP: 嫌いだ
+EN: Dislike
+[SYS-1042]
+JP: あきれた
+EN: Fed up
+[SYS-1043]
+JP: 死にたくなった
+EN: Wanted to die
+[SYS-1044]
+JP: 気持ち悪かった
+EN: Felt sick
+[SYS-1045]
+JP: つまらなかった
+EN: Was boring
+[SYS-1046]
+JP: 不満だった
+EN: Dissatisfied
+[SYS-1047]
+JP: まずかった
+EN: Tasted bad
+[SYS-1048]
+JP: ヘドがでる
+EN: Nauseating
+[SYS-1049]
+JP: いやらしい
+EN: Lewd
+[SYS-1050]
+JP: 哀しかった
+EN: Was sad
+[SYS-1051]
+JP: ムッとした
+EN: Miffed
+[SYS-1052]
+JP: 疲れた
+EN: Tired
+[SYS-1053]
+JP: 不快だ
+EN: Unhappy
+[SYS-1054]
+JP: 怒った
+EN: Angry
+[SYS-1055]
+JP: よく分からなかった
+EN: Didn't get it
+[SYS-1056]
+JP: どうしたんだろう
+EN: What's wrong?
+[SYS-1057]
+JP: どうでもよかった
+EN: Didn't care
+[SYS-1058]
+JP: ぎこちなかった
+EN: Awkward
+[SYS-1059]
+JP: かわいそうだ
+EN: Pitiful
+[SYS-1060]
+JP: いい気味だ
+EN: Serves 'em
+[SYS-1061]
+JP: 心配した
+EN: Worried
+[SYS-1062]
+JP: 緊張した
+EN: Nervous
+[SYS-1063]
+JP: 迷った
+EN: Unsure
+[SYS-1064]
+JP: 困った
+EN: Vexed
+[SYS-1065]
+JP: 驚いた
+EN: Shocked
+[SYS-1066]
+JP: 普通
+EN: Normal
+[SYS-1067]
+JP: 優越感を得た
+EN: Felt superior
+[SYS-1068]
+JP: 期待した
+EN: Hopeful
+[SYS-1069]
+JP: 尊敬した
+EN: Respect
+[SYS-1070]
+JP: 信じられた
+EN: Trusted
+[SYS-1071]
+JP: 安心した
+EN: Relieved
+[SYS-1072]
+JP: 大切にしたい
+EN: Want to cherish
+[SYS-1073]
+JP: 愛していた
+EN: Loved them
+[SYS-1074]
+JP: 好きだ
+EN: Like
+[SYS-1075]
+JP: 感心した
+EN: Impressed
+[SYS-1076]
+JP: 恥ずかしかった
+EN: Embarrassed
+[SYS-1077]
+JP: 気持ち良かった
+EN: Felt good
+[SYS-1078]
+JP: 楽しかった
+EN: Had fun
+[SYS-1079]
+JP: 満足した
+EN: Satisfied
+[SYS-1080]
+JP: 美味しかった
+EN: Delicious
+[SYS-1081]
+JP: ムラムラした
+EN: Turned on
+[SYS-1082]
+JP: ドキドキした
+EN: Heart raced
+[SYS-1083]
+JP: 嬉しかった
+EN: Happy
+[SYS-1084]
+JP: いい感じ
+EN: Nice feeling
+[SYS-1085]
+JP: すっきりした
+EN: Felt clear
+[SYS-1086]
+JP: 好感を持った
+EN: Took a liking
+[SYS-1087]
+JP: 感謝した
+EN: Grateful
+[SYS-1088]
+JP: ペンペン
+EN: Pen Pen
+[SYS-1089]
+JP: [関数名がまちがっています。]
+EN: [The function name is wrong.]
+[SYS-1090]
+JP: ＜モードで確保したメモリ＞
+EN: <Memory held by mode>
+[SYS-1091]
+JP: ＜メモリ状況＞↵開始時：%4d 領域（%8d Ｂｙｔｅｓ）↵終了時：%4d 領域（%8d Ｂｙｔｅｓ）↵最大連続開き領域   %8d Ｂｙｔｅｓ
+EN: <Memory status>↵At start: %4d blocks (%8d Bytes)↵At end:   %4d blocks (%8d Bytes)↵Largest free run     %8d Bytes
+[SYS-1092]
+JP: コントローラの接続チェックにかかった時間 (%dv)
+EN: Controller connection check took (%dv)
+[SYS-1093]
+JP: アナログコントローラ（ＤＵＡＬＳＨＯＣＫ ２）が↵接続されていません。コントローラ端子１に↵アナログコントローラ（ＤＵＡＬＳＨＯＣＫ ２）を↵正しく接続して、何かボタンを押してください。
+EN: An analog controller (DUALSHOCK 2) is not↵connected. Please connect an analog controller↵(DUALSHOCK 2) correctly to controller port 1↵and press any button.
+[SYS-1094]
+JP: 量産機(復活後)
+EN: MP Eva(revived)
+[SYS-1095]
+JP: 新弐号機
+EN: New Unit-02
+[SYS-1096]
+JP: 新零号機
+EN: New Unit-00
+[SYS-1097]
+JP: 両機
+EN: Both
+[SYS-1098]
+JP: イスラフェルＷ
+EN: Israfel W
+[SYS-1099]
+JP: カーソル
+EN: Cursor
+[SYS-1100]
+JP: 第３新東京市
+EN: Tokyo-3
+[SYS-1101]
+JP: ダブリス
+EN: Tabris
+[SYS-1102]
+JP: 武器庫ビル
+EN: Armory Bldg
+[SYS-1103]
+JP: 電源ビル
+EN: Power Bldg
+[SYS-1104]
+JP: 防御施設
+EN: Defense
+[SYS-1105]
+JP: 兵装ビル
+EN: Weapon Bldg
+[SYS-1106]
+JP: ネルフ
+EN: NERV
+[SYS-1107]
+JP: 国連軍
+EN: UN Army
+[SYS-1108]
+JP: ＪＡ２
+EN: JA-2
+[SYS-1109]
+JP: 敵エヴァ
+EN: Enemy Eva
+[SYS-1112]
+JP: 続行する
+EN: Continue
+[SYS-1113]
+JP: 中断する
+EN: Cancel
+[SYS-1114]
+JP: メモリーカードマネージャ
+EN: Memory Card Manager
+[SYS-1115]
+JP: メモリーカードをチェックしています…
+EN: Checking memory card...
+[SYS-1116]
+JP: メモリーカードが差さっていません。
+EN: No memory card inserted.
+[SYS-1117]
+JP: ＰＳ用のメモリーカードが差さっています。
+EN: A PS1 memory card is inserted.
+[SYS-1118]
+JP: 未フォーマットのメモリーカードです。
+EN: Unformatted memory card.
+[SYS-1119]
+JP: フォーマットします。↵よろしいですか？
+EN: Format the card.↵Are you sure?
+[SYS-1120]
+JP: メモリーカードをチェック中…
+EN: Checking memory card...
+[SYS-1121]
+JP: メモリーカードを検出できません。
+EN: Cannot detect memory card.
+[SYS-1122]
+JP: フォーマット中です…
+EN: Formatting...
+[SYS-1123]
+JP: フォーマットしました。
+EN: Formatted.
+[SYS-1124]
+JP: フォーマットできませんでした。
+EN: Format failed.
+[SYS-1125]
+JP: アンフォーマットします。↵よろしいですか？
+EN: Unformat the card.↵Are you sure?
+[SYS-1126]
+JP: アンフォーマット中です…
+EN: Unformatting...
+[SYS-1127]
+JP: アンフォーマットしました。
+EN: Unformatted.
+[SYS-1128]
+JP: アンフォーマットできませんでした。
+EN: Unformat failed.
+[SYS-1129]
+JP: ゴミファイルを作成します。↵よろしいですか？
+EN: Create a junk file.↵Are you sure?
+[SYS-1130]
+JP: ゴミファイル作成中…
+EN: Making junk file...
+[SYS-1131]
+JP: メモリーカード差込口１
+EN: Card Slot 1
+[SYS-1132]
+JP: メモリーカード差込口２
+EN: Card Slot 2
+[SYS-1133]
+JP: メモリーカード閲覧
+EN: View Card
+[SYS-1134]
+JP: フォーマット
+EN: Format
+[SYS-1135]
+JP: アンフォーマット
+EN: Unformat
+[SYS-1136]
+JP: ゴミファイルの作成
+EN: Make Junk File
+[SYS-1137]
+JP: ☆ 顔グラが見つかりません。(%s)
+EN: ☆ Face graphic not found. (%s)
+[SYS-1138]
+JP: hhFileSizeGetByName(archivename)>0 && "アーカイブが存在しません"
+EN: hhFileSizeGetByName(archivename)>0 && "archive does not exist"
+[SYS-1139]
+JP: 変形した眼鏡を握り締めた…。
+EN: Clutched the warped glasses...
+[SYS-1140]
+JP: プレイヤ以外のキャラが所持すると、親愛を上げる思考が選択されやすくなります。
+EN: Held by an NPC, they lean toward raising affection.
+[SYS-1141]
+JP: 変形した眼鏡
+EN: Warped Glasses
+[SYS-1142]
+JP: 戦闘能力が向上します。
+EN: Boosts combat ability.
+[SYS-1143]
+JP: 特別仕様プラグスーツ
+EN: Custom Plugsuit
+[SYS-1144]
+JP: セカンド・チルドレンに関する最深度情報を入手するために偽造された出張計画書。
+EN: A forged trip plan to obtain top-secret info on the Second Child.
+[SYS-1145]
+JP: ドイツ出張計画書
+EN: Germany Trip Plan
+[SYS-1146]
+JP: 第１始祖民族に関する非公開情報を入手するために偽造された出張計画書。
+EN: A forged trip plan for secret info on the First Ancestral Race.
+[SYS-1147]
+JP: 小笠原出張計画書
+EN: Ogasawara Trip Plan
+[SYS-1148]
+JP: ロンギヌスの槍に関する非公開情報を入手するために偽造された出張計画書。
+EN: A forged trip plan for secret info on the Lance of Longinus.
+[SYS-1149]
+JP: 南極視察計画書
+EN: Antarctic Plan
+[SYS-1150]
+JP: Σ機関に関する非公開情報を↵入手するために偽造された出張計画書。
+EN: A forged trip plan for↵secret info on the Σ Engine.
+[SYS-1151]
+JP: 第２支部視察計画書
+EN: 2nd Branch Trip Plan
+[SYS-1152]
+JP: このアイテムを所持した状態で、ネルフ施設に移動してください。
+EN: Hold this item and go to a NERV facility.
+[SYS-1153]
+JP: マルドゥック機関に関する最深度情報を入手するために偽造された出張計画書。
+EN: A forged trip plan for top-secret info on the Marduk Institute.
+[SYS-1154]
+JP: 京都出張計画書
+EN: Kyoto Trip Plan
+[SYS-1155]
+JP: ゼーレ専用のＩＤカード。
+EN: An ID card just for SEELE.
+[SYS-1156]
+JP: ゼーレＩＤ
+EN: SEELE ID
+[SYS-1157]
+JP: 偽造されたＩＤカード。
+EN: A forged ID card.
+[SYS-1158]
+JP: 特殊偽造ＩＤ
+EN: Forged ID
+[SYS-1159]
+JP: 上級ネルフ職員のＩＤカード。
+EN: A senior NERV staff ID card.
+[SYS-1160]
+JP: 上級ネルフ職員ＩＤ
+EN: Sr. NERV Staff ID
+[SYS-1161]
+JP: ネルフ職員のＩＤカード。
+EN: A NERV staff ID card.
+[SYS-1162]
+JP: ネルフスタッフＩＤ
+EN: NERV Staff ID
+[SYS-1163]
+JP: 使うと、非公開情報か最深度情報を入手することが出来る書類。
+EN: Use to obtain classified or top-secret info.
+[SYS-1164]
+JP: 機密報告書
+EN: Secret Report
+[SYS-1165]
+JP: 使うと、一般情報か非公開情報、まれに最深度情報を入手することが出来る書類。
+EN: Use to obtain general or classified info, rarely top-secret.
+[SYS-1166]
+JP: 極秘報告書
+EN: Top-Secret Rpt
+[SYS-1167]
+JP: 有益な情報は得られなかった。
+EN: No useful info was obtained.
+[SYS-1168]
+JP: なし
+EN: None
+[SYS-1169]
+JP: 使うと、一般情報か、まれに非公開情報を入手することが出来る書類。
+EN: Use to obtain general info, rarely classified.
+[SYS-1170]
+JP: 未検閲の報告書
+EN: Uncensored Rpt
+[SYS-1171]
+JP: なんか緊張してきた。
+EN: Feeling tense now.
+[SYS-1172]
+JP: 緊張感に包まれる飲み物
+EN: A tension-filled drink
+[SYS-1173]
+JP: 使うと、体調の水分は回復しますが、緊張した気分になります。
+EN: Restores hydration but makes you tense.
+[SYS-1174]
+JP: ホラードリンク
+EN: Horror Drink
+[SYS-1175]
+JP: 嫌な気分になった…。
+EN: Feeling unpleasant...
+[SYS-1176]
+JP: 辛い気分になれる飲み物
+EN: A bitter-mood drink
+[SYS-1177]
+JP: 使うと、体調の水分は回復しますが、嫌な気分になります。
+EN: Restores hydration but sours your mood.
+[SYS-1178]
+JP: ハリネズミエキス
+EN: Hedgehog Extract
+[SYS-1179]
+JP: 怒りが込み上げてきた！
+EN: Anger wells up!
+[SYS-1180]
+JP: 怒りたい気分になれる飲み物
+EN: A drink to stoke anger
+[SYS-1181]
+JP: 使うと、体調の水分は回復しますが、腹立たしい気分になります。
+EN: Restores hydration but makes you irritable.
+[SYS-1182]
+JP: ヴァルカンジュース
+EN: Vulcan Juice
+[SYS-1183]
+JP: ちょっとヘコんだ…。
+EN: A little bummed...
+[SYS-1184]
+JP: 悲しい気分に浸れる飲み物
+EN: A drink to feel sad
+[SYS-1185]
+JP: 使うと、体調の水分は回復しますが、悲しい気分になります。
+EN: Restores hydration but makes you sad.
+[SYS-1186]
+JP: クライドリンク
+EN: Cry Drink
+[SYS-1187]
+JP: 体力が少し回復して、気持ちも落ち着いた！
+EN: Restores some energy and calms you!
+[SYS-1188]
+JP: 気持ちが落ち着く飲み物
+EN: A calming drink
+[SYS-1189]
+JP: 使うと、体調の空腹と水分を回復し、気分は落ち着きます。
+EN: Restores hunger and hydration; calms you.
+[SYS-1190]
+JP: スポーツドリンク
+EN: Sports Drink
+[SYS-1191]
+JP: 体力が回復して、目も覚めた！
+EN: Restores energy and wakes you!
+[SYS-1192]
+JP: 疲労回復飲料
+EN: Recovery Drink
+[SYS-1193]
+JP: 使うと、体調の空腹と眠気を回復し、気分も良くなります。
+EN: Restores hunger and sleep; lifts mood.
+[SYS-1194]
+JP: 快適ゼット
+EN: Comfort Z
+[SYS-1195]
+JP: 喉は潤ったけど、トイレに行きたくなった！
+EN: Quenched, but now you need the toilet!
+[SYS-1196]
+JP: 水分補完飲料
+EN: Hydra Drink
+[SYS-1197]
+JP: 使うと、体調の水分は全回復しますが、徐々に体調のＷＣが増加していきます。
+EN: Fully restores hydration but WC need rises over time.
+[SYS-1198]
+JP: マックスウォーター
+EN: Max Water
+[SYS-1199]
+JP: 悶々としてきた。
+EN: Getting worked up.
+[SYS-1200]
+JP: 元気になる飲み物
+EN: An energizing drink
+[SYS-1201]
+JP: 使うと、体調の空腹を回復し、Ｈな気分が上昇します。
+EN: Restores hunger and raises your H mood.
+[SYS-1202]
+JP: 絶倫黒マムシドリンク
+EN: Viper Stamina Drink
+[SYS-1203]
+JP: 安眠促進寝具
+EN: Sleep Bedding

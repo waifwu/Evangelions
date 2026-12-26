@@ -1,0 +1,422 @@
+=== CHECK 1 ===
+id: SYS-3245    kind: System text    scene: PROG/FREE.BIN     speaker: -
+limits: at most 15 bytes; at most 1 line of at most 14 columns; no pages
+THE ROW:
+    JP: １７：死海文書
+    EN before: ???Sea Scrolls
+    EN new: 17:D.S.Scrolls
+the finding it should fix: (omission) The Japanese is '17: Dead Sea Scrolls'; the English replaces the number with '???' and drops 'Dead', leaving 'Sea Scrolls'.
+
+=== CHECK 2 ===
+id: SYS-3252    kind: System text    scene: PROG/FREE.BIN     speaker: -
+limits: at most 27 bytes; at most 1 line of at most 24 columns; no pages
+THE ROW:
+    JP: １０：人類補完計画の内容
+    EN before: ???Instrumentality
+    EN new: 10: Instrumentality Plan
+the finding it should fix: (omission) The Japanese is '10: Contents of the Human Instrumentality Project'; the English replaces the number with '???' and reduces it to 'Instrumentality'.
+
+=== CHECK 3 ===
+id: SYS-3276    kind: System text    scene: PROG/FREE.BIN     speaker: -
+limits: at most 15 bytes; at most 1 line of at most 14 columns; no pages
+THE ROW:
+    JP: 情事を邪魔する
+    EN before: Interrupt
+    EN new: Disturb Tryst
+the finding it should fix: (omission) 情事を邪魔する is 'interrupt a love affair/tryst'; the English 'Interrupt' drops what is being interrupted.
+
+=== CHECK 4 ===
+id: SYS-3462    kind: System text    scene: PROG/FREE.BIN     speaker: -
+limits: at most 15 bytes; at most 1 line of at most 14 columns; no pages
+THE ROW:
+    JP: だめだ、帰って
+    EN before: No Good
+    EN new: No, Go Home
+the finding it should fix: (omission) だめだ、帰って is 'No, go home' (refusing a visitor at the door); the English 'No Good' drops the instruction to leave.
+
+=== CHECK 5 ===
+id: SYS-3472    kind: System text    scene: PROG/FREE.BIN     speaker: -
+limits: at most 19 bytes; at most 1 line of at most 16 columns; no pages
+THE ROW:
+    JP: 居留守を決め込む
+    EN before: Play Dumb
+    EN new: Pretend Not Home
+the finding it should fix: (wrong_meaning) 居留守を決め込む means pretending not to be home when someone is at the door; 'Play Dumb' means feigning ignorance (and is also used for とぼける in SYS-3446).
+
+=== CHECK 6 ===
+id: SYS-3476    kind: System text    scene: PROG/FREE.BIN     speaker: -
+limits: at most 15 bytes; at most 1 line of at most 14 columns; no pages
+THE ROW:
+    JP: さらに居留守を
+    EN before: Play Dumb More
+    EN new: Still Not Home
+the finding it should fix: (wrong_meaning) さらに居留守を(決め込む) is to keep pretending not to be home; 'Play Dumb More' means keep feigning ignorance.
+
+=== CHECK 7 ===
+id: SYS-3502    kind: System text    scene: PROG/FREE.BIN     speaker: -
+limits: at most 15 bytes; at most 1 line of at most 12 columns; no pages
+THE ROW:
+    JP: ああ、単純な
+    EN before: Ah
+    EN new: Ah, simple
+the finding it should fix: (omission) ああ、単純な (with SYS-3501 奴でよかった) is 'Ah, glad he's a simple guy'; the English 'Ah' drops 'simple', so the joined line 'Ah / Good it was' loses its point.
+
+=== CHECK 8 ===
+id: SYS-3520    kind: System text    scene: PROG/FREE.BIN     speaker: -
+limits: at most 15 bytes; at most 1 line of at most 14 columns; no pages
+THE ROW:
+    JP: 調査に協力して
+    EN before: Help study
+    EN new: Help research
+the finding it should fix: (wrong_meaning) 調査に協力して is 'help with the investigation/survey'; 'Help study' reads as helping someone study, which is a separate action in this menu (SYS-3481, SYS-3525).
+
+=== CHECK 9 ===
+id: SYS-3628    kind: System text    scene: PROG/FREE.BIN     speaker: -
+limits: at most 15 bytes; at most 1 line of at most 14 columns; no pages
+THE ROW:
+    JP: 良好にする助言
+    EN before: Good advice
+    EN new: Advice to mend
+the finding it should fix: (wrong_meaning) With SYS-3629 人間関係を, this means 'advice to improve relationships'. 'Good advice' calls the advice good instead.
+
+=== CHECK 10 ===
+id: SYS-3651    kind: System text    scene: PROG/FREE.BIN     speaker: -
+limits: at most 7 bytes; at most 1 line of at most 4 columns; no pages
+THE ROW:
+    JP: 駄目
+    EN before: Bad
+    EN new: No
+the finding it should fix: (wrong_meaning) 駄目 here is a refusal ('No' / 'Not allowed'), the counterpart to agreeing. 'Bad' reads as a judgement, not a refusal.
+
+=== CHECK 11 ===
+id: SYS-3653    kind: System text    scene: PROG/FREE.BIN     speaker: -
+limits: at most 15 bytes; at most 1 line of at most 12 columns; no pages
+THE ROW:
+    JP: ああ、どうぞ
+    EN before: Ah
+    EN new: Ah, go ahead
+the finding it should fix: (omission) ああ、どうぞ is 'Ah, go ahead', a reply granting permission. 'Ah' drops the permission, which is the whole point of the reply.
+
+=== CHECK 12 ===
+id: SYS-3686    kind: System text    scene: PROG/FREE.BIN     speaker: -
+limits: at most 15 bytes; at most 1 line of at most 15 columns; no pages
+THE ROW:
+    JP: 込んじゃった…
+    EN before: Got Involved...
+    EN new: Spent It All...
+the finding it should fix: (wrong_meaning) This completes SYS-3687 as ごめん、使い込んじゃった, 'Sorry, I spent it all'. 'Got Involved...' misreads 使い込む.
+
+=== CHECK 13 ===
+id: SYS-3710    kind: System text    scene: PROG/FREE.BIN     speaker: -
+limits: at most 15 bytes; at most 1 line of at most 14 columns; no pages
+THE ROW:
+    JP: 評価を気にする
+    EN before: Current Status
+    EN new: Mind Opinions
+the finding it should fix: (wrong_meaning) 評価を気にする, read with SYS-3711 他人からの, means 'worry about how others rate you'. 'Current Status' does not say that.
+
+=== CHECK 14 ===
+id: SYS-3716    kind: System text    scene: PROG/FREE.BIN     speaker: -
+limits: at most 15 bytes; at most 1 line of at most 14 columns; no pages
+THE ROW:
+    JP: 言って行かない
+    EN before: Say, stay
+    EN new: Leave Silently
+the finding it should fix: (wrong_meaning) 言って行かない means leaving without saying where you are going, not telling anyone. 'Say, stay' means something unrelated.
+
+=== CHECK 15 ===
+id: SYS-3827    kind: System text    scene: PROG/FREE.BIN     speaker: -
+limits: at most 11 bytes; at most 1 line of at most 8 columns; no pages
+THE ROW:
+    JP: じゃない
+    EN before: Isn't It
+    EN new: Not In
+the finding it should fix: (wrong_meaning) With SYS-3828 そんな気分 this makes そんな気分じゃない, 'not in the mood'. じゃない is a plain negative here, but 'Isn't It' turns it into a tag question.
+
+=== CHECK 16 ===
+id: SYS-3954    kind: System text    scene: PROG/FREE.BIN     speaker: -
+limits: at most 7 bytes; at most 1 line of at most 6 columns; no pages
+THE ROW:
+    JP: 見返す
+    EN before: Return
+    EN new: Stare
+the finding it should fix: (wrong_meaning) 見返す means to look back at someone (return their gaze). 'Return' on its own reads like going back somewhere.
+
+=== CHECK 17 ===
+id: SYS-3955    kind: System text    scene: PROG/FREE.BIN     speaker: -
+limits: at most 15 bytes; at most 1 line of at most 15 columns; no pages
+THE ROW:
+    JP: 見られて無視
+    EN before: Saw and Ignored
+    EN new: Ignore the Gaze
+the finding it should fix: (wrong_meaning) 見られて無視 is 'being looked at, ignore it': the actor is the one being watched. 'Saw and Ignored' makes the actor the one who looked.
+
+=== CHECK 18 ===
+id: SYS-4102    kind: System text    scene: PROG/FREE.BIN     speaker: -
+limits: at most 23 bytes; at most 1 line of at most 22 columns; no pages
+THE ROW:
+    JP: 居留守を決め込んでいる
+    EN before: Playing Dumb
+    EN new: Pretending To Be Out
+the finding it should fix: (wrong_meaning) 居留守を決め込んでいる means pretending not to be home. 'Playing Dumb' means feigning ignorance.
+
+=== CHECK 19 ===
+id: SYS-4149    kind: System text    scene: PROG/FREE.BIN     speaker: -
+limits: at most 15 bytes; at most 1 line of at most 14 columns; no pages
+THE ROW:
+    JP: 呆れ果てている
+    EN before: Utterly Amazed
+    EN new: Utterly Fed Up
+the finding it should fix: (wrong_meaning) 呆れ果てている means being utterly exasperated or appalled. 'Utterly Amazed' can read as positive wonder.
+
+=== CHECK 20 ===
+id: SYS-4276    kind: System text    scene: PROG/FREE.BIN     speaker: -
+limits: at most 19 bytes; at most 1 line of at most 18 columns; no pages
+THE ROW:
+    JP: いぶかしげな様子だ
+    EN before: Looks Suspicious
+    EN new: Looks Doubtful
+the finding it should fix: (wrong_meaning) いぶかしげな様子だ means the character looks doubtful or puzzled. "Looks Suspicious" reads as the character seeming to be a suspect.
+
+=== CHECK 21 ===
+id: SYS-4286    kind: System text    scene: PROG/FREE.BIN     speaker: -
+limits: at most 11 bytes; at most 1 line of at most 10 columns; no pages
+THE ROW:
+    JP: 呆れている
+    EN before: Amazed
+    EN new: Fed Up
+the finding it should fix: (wrong_meaning) 呆れている means exasperated or fed up. "Amazed" suggests wonder or admiration.
+
+=== CHECK 22 ===
+id: SYS-4298    kind: System text    scene: PROG/FREE.BIN     speaker: -
+limits: at most 22 bytes; at most 1 line of at most 22 columns; no pages
+THE ROW:
+    JP: 打ち明けたいようだ
+    EN before: Seems Wants To Confess
+    EN new: Seems Eager To Confess
+the finding it should fix: (typo) "Seems Wants To Confess" is ungrammatical.
+
+=== CHECK 23 ===
+id: SYS-4319    kind: System text    scene: PROG/FREE.BIN     speaker: -
+limits: at most 19 bytes; at most 1 line of at most 18 columns; no pages
+THE ROW:
+    JP: 受動者に抱きついた
+    EN before: Clinged To Target
+    EN new: Clung To Target
+the finding it should fix: (typo) "Clinged" is not a word. The past tense of cling is "clung".
+
+=== CHECK 24 ===
+id: SYS-4327    kind: System text    scene: PROG/FREE.BIN     speaker: -
+limits: at most 15 bytes; at most 1 line of at most 14 columns; no pages
+THE ROW:
+    JP: 好きかと尋ねた
+    EN before: Asked liking
+    EN new: Asked If Liked
+the finding it should fix: (typo) The Japanese means "asked if they like (someone)". "Asked liking" is ungrammatical and unclear.
+
+=== CHECK 25 ===
+id: SYS-4430    kind: System text    scene: PROG/FREE.BIN     speaker: -
+limits: at most 31 bytes; at most 1 line of at most 28 columns; no pages
+THE ROW:
+    JP: 始末書を１０枚追加しました。
+    EN before: Added 10 Reports.
+    EN new: Added 10 Apology Letters.
+the finding it should fix: (wrong_term) 始末書 (written apology or incident report) and 意見書 (opinion or proposal paper, SYS-4431/4432) are both translated as "Report", so these different debug items cannot be told apart.
+
+=== CHECK 26 ===
+id: SYS-4474    kind: System text    scene: PROG/FREE.BIN     speaker: -
+limits: at most 11 bytes; at most 1 line of at most 10 columns; no pages
+THE ROW:
+    JP: 始末書追加
+    EN before: Add Report
+    EN new: Add Apol.
+the finding it should fix: (wrong_term) 始末書追加 (add apology letters) is translated as "Add Report", the same word used for 意見書 in the next menu entries (SYS-4472/4473).
+
+=== CHECK 27 ===
+id: SYS-4512    kind: System text    scene: PROG/FREE.BIN     speaker: -
+limits: at most 43 bytes; at most 1 line of at most 39 columns; no pages
+THE ROW:
+    JP: モデル %p に対する motion %08x が失敗。
+    EN before: motion %08x failed on model %p.
+    EN new: model %p: motion %08x failed.
+the finding it should fix: developer message: the two values were in the opposite order to the program's
+
+=== CHECK 28 ===
+id: SYS-4570    kind: System text    scene: PROG/FREE.BIN     speaker: -
+limits: at most 19 bytes; at most 1 line of at most 16 columns; no pages
+THE ROW:
+    JP: のど、カラカラ…
+    EN before: Throat
+    EN new: Throat's dry…
+the finding it should fix: (omission) The Japanese says the character's throat is parched. The English is only the word "Throat".
+
+=== CHECK 29 ===
+id: SYS-4647    kind: System text    scene: PROG/BATTLE.BIN     speaker: -
+limits: at most 27 bytes; at most 2 lines of at most 14 columns; no pages
+THE ROW:
+    JP: パイロット選択↵からやり直す
+    EN before: Pick Pilot↵Retry from
+    EN new: Retry from↵Pilot Select
+the finding it should fix: (typo) The Japanese means "Redo from pilot selection". The English word order "Pick Pilot / Retry from" does not make sense.
+
+=== CHECK 30 ===
+id: SYS-4651    kind: System text    scene: PROG/BATTLE.BIN     speaker: -
+limits: at most 19 bytes; at most 2 lines of at most 14 columns; no pages
+THE ROW:
+    JP: %sに↵ダミープラグだ
+    EN before: %sに↵Dummy Plug
+    EN new: Dummy Plug↵for %s
+the finding it should fix: (untranslated) The Japanese particle に is left in the English ("%sに"). The line means "use the Dummy Plug on %s".
+
+=== CHECK 31 ===
+id: SYS-4762    kind: System text    scene: PROG/BATTLE.BIN     speaker: -
+limits: at most 67 bytes; at most 3 lines of at most 28 columns; no pages
+THE ROW:
+    JP: じゃあ、一つ目。↵パイロットのΑΤと↵エヴァの関係から説明するわ。
+    EN before: First, then.↵The pilot's AT and↵I'll start with the Eva.
+    EN new: First, then.↵I'll explain how the pilot's↵AT relates to the Eva.
+the finding it should fix: (typo) The English is garbled. The Japanese says "I'll start by explaining the relationship between the pilot's AT and the Eva"; the English splits this into a broken fragment and "I'll start with the Eva."
+
+=== CHECK 32 ===
+id: SYS-4765    kind: System text    scene: PROG/BATTLE.BIN     speaker: -
+limits: at most 79 bytes; at most 3 lines of at most 29 columns; no pages
+THE ROW:
+    JP: その通り、さすがネ！↵あなたのΑΤ次第でエヴァは↵強くも弱くもなるってことよ。
+    EN before: Exactly, nicely put!↵Depending on your AT, the Eva↵It gets stronger or weaker.
+    EN new: Exactly, nicely put!↵Depending on your AT, the Eva↵gets stronger or weaker.
+the finding it should fix: (typo) The second sentence is ungrammatical: "Depending on your AT, the Eva / It gets stronger or weaker."
+
+=== CHECK 33 ===
+id: SYS-4767    kind: System text    scene: PROG/BATTLE.BIN     speaker: -
+limits: at most 59 bytes; at most 2 lines of at most 32 columns; no pages
+THE ROW:
+    JP: で…、もう一つがエヴァと↵パイロット間のフィードバックね。
+    EN before: And... the other is Eva-and-↵Pilot-to-pilot feedback.
+    EN new: And... the other is feedback↵between the Eva and the pilot.
+the finding it should fix: (typo) "Eva-and-Pilot-to-pilot feedback" is garbled. The Japanese is simply feedback between the Eva and the pilot.
+
+=== CHECK 34 ===
+id: SYS-4768    kind: System text    scene: PROG/BATTLE.BIN     speaker: -
+limits: at most 167 bytes; at most 3 lines of at most 34 columns; no pages
+THE ROW:
+    JP: エヴァはあなたが動きを頭の中に思い↵描くだけで操縦出来るでしょ？$nそれはエヴァとパイロットの神経を↵接続してあなたのイメージをエヴァ↵にフィードバックしているからなの。
+    EN before: You pilot the Eva just by↵picturing the motion, right?$nThat links the Eva and pilot's↵nerves, sending your image to it,↵because it feeds back to you.
+    EN new: You pilot the Eva just by↵picturing the motion, right?$nThat's because your nerves are↵linked to the Eva's, feeding↵your image back to the Eva.
+the finding it should fix: (wrong_meaning) The Japanese says the Eva and pilot's nerves are connected so your mental image is fed back to the Eva. The English ends with "because it feeds back to you", which reverses the direction of the feedback.
+
+=== CHECK 35 ===
+id: SYS-4776    kind: System text    scene: PROG/BATTLE.BIN     speaker: -
+limits: at most 63 bytes; at most 2 lines of at most 32 columns; no pages
+THE ROW:
+    JP: シンクロ率が１５以下になると、↵もう、エヴァを動かせなくなるわ。
+    EN before: If sync ratio falls below 15,↵you can't move the Eva.
+    EN new: If sync ratio is 15 or less,↵you can't move the Eva.
+the finding it should fix: (wrong_meaning) シンクロ率が１５以下 means a sync ratio of 15 or lower. The English says "below 15", which leaves out 15 itself.
+
+=== CHECK 36 ===
+id: SYS-4779    kind: System text    scene: PROG/BATTLE.BIN     speaker: -
+limits: at most 91 bytes; at most 3 lines of at most 30 columns; no pages
+THE ROW:
+    JP: とにかくエヴァで使徒に勝つため↵には、あなたのΑΤがすごーく↵重要って事をよく覚えておいて。
+    EN before: In short, to beat Angels with↵the Eva, your AT is really-↵Remember it's important.
+    EN new: In short, to beat Angels with↵the Eva, remember your AT↵is really important.
+the finding it should fix: (typo) The English is broken: "your AT is really- / Remember it's important." The Japanese says to remember that your AT is very important for beating Angels.
+
+=== CHECK 37 ===
+id: SYS-4780    kind: System text    scene: PROG/BATTLE.BIN     speaker: -
+limits: at most 95 bytes; at most 3 lines of at most 29 columns; no pages
+THE ROW:
+    JP: はい。↵じゃあ、基本的なお勉強は↵コレでおしまい。$n応用はあなた自身が↵実戦の中で学んでいくのよ。
+    EN before: Okay.↵That's the end of the basics.$nThe rest you'll↵Learn it in combat.
+    EN new: Okay.↵That's the end of the basics.$nThe rest you'll learn↵yourself in real combat.
+the finding it should fix: (typo) "The rest you'll / Learn it in combat." is ungrammatical.
+
+=== CHECK 38 ===
+id: SYS-4811    kind: System text    scene: PROG/BATTLE.BIN     speaker: -
+limits: at most 15 bytes; at most 1 line of at most 13 columns; no pages
+THE ROW:
+    JP: 零号機、自爆
+    EN before: Unit-00 blows
+    EN new: U-00 Detonate
+the finding it should fix: (typo) 自爆 means self-destruct. "Unit-00 blows" is incomplete and unclear.
+
+=== CHECK 39 ===
+id: SYS-4955    kind: System text    scene: PROG/BATTLE.BIN     speaker: -
+limits: at most 19 bytes; at most 1 line of at most 16 columns; no pages
+THE ROW:
+    JP: Eva:Ｎ２ミサイル
+    EN before: Eva: N2 Mine
+    EN new: Eva: N2 Missile
+the finding it should fix: (wrong_term) The Japanese is N2 missile (Ｎ２ミサイル); the English says 'N2 Mine'.
+
+=== CHECK 40 ===
+id: SYS-4976    kind: System text    scene: PROG/BATTLE.BIN     speaker: -
+limits: at most 35 bytes; at most 1 line of at most 32 columns; no pages
+THE ROW:
+    JP: eva:初号機暴走　目が光り咆哮する
+    EN before: eva: U-01 Berserk, Eyes Roar
+    EN new: eva: U-01 Berserk/Eyes Glow/Roar
+the finding it should fix: (wrong_meaning) 目が光り咆哮する means its eyes glow and it roars; 'Eyes Roar' makes no sense and leaves out the glowing.
+
+=== CHECK 41 ===
+id: SYS-5026    kind: System text    scene: PROG/BATTLE.BIN     speaker: -
+limits: at most 7 bytes; at most 1 line of at most 7 columns; no pages
+THE ROW:
+    JP: 説得
+    EN before: Persuad
+    EN new: Plead
+the finding it should fix: (typo) 説得 is 'Persuade'; the English is misspelled 'Persuad'.
+
+=== CHECK 42 ===
+id: SYS-5109    kind: System text    scene: PROG/BATTLE.BIN     speaker: -
+limits: at most 23 bytes; at most 2 lines of at most 14 columns; no pages
+THE ROW:
+    JP: でも、↵傷つけたくない
+    EN before: But I won't↵hurt you.
+    EN new: But I hate↵to hurt you.
+the finding it should fix: (wrong_meaning) 傷つけたくない means 'I don't want to hurt you'; 'I won't hurt you' turns a wish into a promise.
+
+=== CHECK 43 ===
+id: SYS-5110    kind: System text    scene: PROG/BATTLE.BIN     speaker: -
+limits: at most 22 bytes; at most 2 lines of at most 12 columns; no pages
+THE ROW:
+    JP: 君とは↵戦いたくない
+    EN before: I don't want↵to fight.
+    EN new: I'd hate to↵fight you.
+the finding it should fix: (omission) 君とは戦いたくない is 'I don't want to fight YOU'; the English drops 'you', which is the point of the line.
+
+=== CHECK 44 ===
+id: SYS-5123    kind: System text    scene: PROG/BATTLE.BIN     speaker: -
+limits: at most 23 bytes; at most 2 lines of at most 13 columns; no pages
+THE ROW:
+    JP: 君が使徒でも↵構わない
+    EN before: Angel or not,↵I'm fine.
+    EN new: An Angel?↵I don't care.
+the finding it should fix: (wrong_meaning) 君が使徒でも構わない means 'I don't care even if you are an Angel'; 'Angel or not, I'm fine' says something about the speaker's state instead.
+
+=== CHECK 45 ===
+id: SYS-5131    kind: System text    scene: PROG/BATTLE.BIN     speaker: -
+limits: at most 23 bytes; at most 2 lines of at most 14 columns; no pages
+THE ROW:
+    JP: そんなの↵関係ないよ
+    EN before: That has↵nothing to do.
+    EN new: That doesn't↵matter.
+the finding it should fix: (typo) そんなの関係ないよ = 'That doesn't matter / has nothing to do with it'; 'That has nothing to do.' is ungrammatical and unclear.
+
+=== CHECK 46 ===
+id: SYS-5145    kind: System text    scene: PROG/BATTLE.BIN     speaker: -
+limits: at most 19 bytes; at most 2 lines of at most 14 columns; no pages
+THE ROW:
+    JP: 君を↵傷つけたくない
+    EN before: I won't↵hurt you.
+    EN new: I hate to↵hurt you.
+the finding it should fix: (wrong_meaning) 君を傷つけたくない means 'I don't want to hurt you'; 'I won't hurt you' turns a wish into a promise.
+
+=== CHECK 47 ===
+id: SYS-5388    kind: System text    scene: PROG/MINIGAME.BIN     speaker: -
+limits: at most 59 bytes; at most 3 lines of at most 28 columns; no pages
+THE ROW:
+    JP: 暴走しているΘΑに↵内蔵電源が切れる前に↵追いついて下さい。
+    EN before: Catch the berserk ΘA before↵its built-in power dies.
+    EN new: Catch the berserk ΘΑ↵before your internal↵power runs out.
+the finding it should fix: (wrong_meaning) The Japanese says to catch the berserk JA before the internal power runs out, and the line before shows that it is Unit-01's power that runs out (activation limit). The English says the power belongs to JA ('its built-in power').

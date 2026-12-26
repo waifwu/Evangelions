@@ -1,0 +1,569 @@
+=== FIX 1 ===
+id: F081-0047    kind: Free mode event    scene: F081 イロウル戦その五    speaker: Maya
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [F081-0037] Kaji | JP: ………！！ | EN: ......!!
+    [F081-0045] Hyuga | JP: 自滅プログラム、↵バルタザールに展開！！▽↵やった！！↵人工知能により↵自律爆破が解除されました。 | EN: Self-destruct program↵deployed to Balthasar!!▽↵We did it!! Auto-detonation↵has been canceled by AI.
+    [F081-0046] Aoba | JP: 自滅プログラム、↵バルタザールに展開！！▽↵おっし、やった！！↵人工知能により↵自律爆破が解除されました。 | EN: Self-destruct program↵deployed to Balthasar!!▽↵Yes! We did it!!↵Auto-detonation canceled by AI.
+THE ROW:
+    JP: 自滅プログラム、↵バルタザールに展開！！▽↵やったわ！！↵人工知能により↵自律爆破が解除されました。
+    EN now: Self-destruct program↵deployed to Balthasar!!▽↵I did it!! Auto-detonation↵has been canceled by AI.
+rows after it:
+    [F081-0048] Misato | JP: 自滅プログラム、↵バルタザールに展開！！▽↵お見事！！！！↵人工知能により↵自律爆破が解除されたわ。 | EN: Self-destruct program↵deployed to Balthasar!!▽↵Brilliant!! Auto-detonation↵has been canceled by AI.
+    [F081-0049] Staff (female) | JP: 自滅プログラム、↵バルタザールに展開！！▽↵やりました。↵人工知能により↵自律爆破が解除されました。 | EN: Self-destruct program↵deployed to Balthasar!!▽↵Success. Auto-detonation↵has been canceled by AI.
+    [F081-0052] Gendo | JP: こちらの勝利か…。 | EN: Our victory, then...
+what is wrong (wrong_meaning): Same as F079-0033: やったわ is a cheer, not Maya claiming she did it herself. 'I did it!!' gives her the credit.
+second judge: a real but small inaccuracy. Same line as F077-0033: やったわ is a cheer, not Maya claiming she did it alone.
+suggested English: Self-destruct program↵deployed to Balthasar!!▽↵We did it!! Auto-detonation↵has been canceled by AI.
+
+=== FIX 2 ===
+id: F083-0064    kind: Free mode event    scene: F083 ペナルティー暗殺６    speaker: Fuyutsuki
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [F083-0061] Rei | JP: あなたをつけ回している男が↵いるわ…。 | EN: There is a man stalking you...
+    [F083-0062] Misato | JP: あなたの事を狙っている↵男がいるわ。 | EN: There is a man targeting you.
+    [F083-0063] Gendo | JP: お前の命を狙っている男がいる。 | EN: There is a man↵targeting your life.
+THE ROW:
+    JP: やれやれ、↵気がついていないとはな…。↵君を狙う男がいるようだぞ。
+    EN now: Nothing happened? It seems↵there is a man targeting↵your life. Please be careful.
+rows after it:
+    [F083-0065] Ritsuko | JP: あなたを狙っている男がいたわ。↵そいつを追って、↵あなたのところへ来たのよ。 | EN: There was a man targeting you...↵I chased him and came to you.
+    [F083-0066] Maya | JP: 怪しい男が、つけてきているわ。↵あなたを狙って…。 | EN: A suspicious man is following↵you. Targeting you...
+    [F083-0067] Hyuga | JP: ずっと、君をつけている男が↵いるようなんだ。↵気をつけた方がいい。 | EN: It seems there is a man↵who has been following you.↵You should be careful.
+what is wrong (wrong_meaning): The Japanese says 'Good grief, you hadn't even noticed... it seems there's a man after you.' The English instead opens with 'Nothing happened?' and adds 'Please be careful', copied from a different Fuyutsuki line.
+second judge: confirmed as a real error. The Japanese is 'Good grief, you hadn't even noticed... it seems a man is after you'; the English opens with an unrelated 'Nothing happened?' and adds 'your life' and 'Please be careful', so it is largely the text of another line.
+suggested English: Good grief, you hadn't even↵noticed... It seems a man↵is targeting you.
+
+=== FIX 3 ===
+id: F083-0071    kind: Free mode event    scene: F083 ペナルティー暗殺６    speaker: Kaworu
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [F083-0068] Aoba | JP: 複数の男がお前の後をつけている。↵気をつけろ。 | EN: Several men are following↵you. Be careful.
+    [F083-0069] Kaji | JP: どうやら君は狙われているようだ。↵誰かの代わりに…ね。 | EN: It seems you are being↵targeted. In someone's place...
+    [F083-0070] Toji | JP: うさんくさいカッコした男が、↵つけ狙っとるみたいやぞ。↵せやから、教えに来たんじゃ。 | EN: A man with a shady look↵seems to be targeting you.↵That's why I came to tell you.
+THE ROW:
+    JP: 君を狙っている男がいる。↵身に覚えはないかもしれないけど、↵気をつけていてくれ。
+    EN now: There is a man targeting↵you. You might not remember↵it, but please be careful.
+rows after it:
+    [F083-0074] Shinji | JP: だって、あなたを狙っている奴が↵いるみたいなんですよ。 | EN: Because it looks like↵someone is targeting you.
+    [F083-0075] Asuka | JP: あなたを狙って、付け回している↵男がいるんですよ！！ | EN: There is a man targeting↵and stalking you!!
+    [F083-0076] Rei | JP: あなたをつけ回している男が↵いるみたいです…。 | EN: There seems to be a↵man stalking you...
+what is wrong (wrong_meaning): 身に覚えはないかもしれない means 'you may have no idea why (you've done nothing to deserve it)', not 'you might not remember it'.
+second judge: a real but small inaccuracy. 身に覚えはないかもしれない means 'you may not know why (you have done nothing to deserve it)', not 'you might not remember it'; the warning still comes through.
+suggested English: There is a man targeting↵you. You may not know why,↵but please be careful.
+
+=== FIX 4 ===
+id: F083-0079    kind: Free mode event    scene: F083 ペナルティー暗殺６    speaker: Fuyutsuki
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [F083-0076] Rei | JP: あなたをつけ回している男が↵いるみたいです…。 | EN: There seems to be a↵man stalking you...
+    [F083-0077] Misato | JP: あなたの事を狙っている↵男がいるようですが。 | EN: There seems to be a↵man targeting you.
+    [F083-0078] Gendo | JP: お前の命を狙っている男がいる。 | EN: There is a man↵targeting your life.
+THE ROW:
+    JP: やれやれ、↵気がついていないとはな…。↵君を狙う男がいるようだぞ。
+    EN now: Nothing happened? It seems↵there is a man targeting↵your life. Please be careful.
+rows after it:
+    [F083-0080] Ritsuko | JP: あなたを狙っている男がいます。↵今は、姿を消しているようですが↵くれぐれも注意なさって下さい。 | EN: There is a man targeting↵your life. Please be careful.
+    [F083-0081] Maya | JP: 怪しい男が、つけて来ています。↵あなたを狙って…。 | EN: A suspicious man is following↵you. Targeting you...
+    [F083-0082] Hyuga | JP: ずっと、あなたをつけている男が↵いるようです。↵気をつけた方がよろしいかと。 | EN: It seems there is a man↵who has been following you.↵I suggest you be careful.
+what is wrong (wrong_meaning): Same as F083-0064: the Japanese says 'Good grief, you hadn't even noticed... it seems there's a man after you', but the English says 'Nothing happened?' and adds 'Please be careful'.
+second judge: confirmed as a real error. Same as F083-0064: the Japanese chides the listener for not noticing a man is after them, but the English says 'Nothing happened?' and adds lines not in the Japanese.
+suggested English: Good grief, you hadn't even↵noticed... It seems a man↵is targeting you.
+
+=== FIX 5 ===
+id: F083-0080    kind: Free mode event    scene: F083 ペナルティー暗殺６    speaker: Ritsuko
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [F083-0077] Misato | JP: あなたの事を狙っている↵男がいるようですが。 | EN: There seems to be a↵man targeting you.
+    [F083-0078] Gendo | JP: お前の命を狙っている男がいる。 | EN: There is a man↵targeting your life.
+    [F083-0079] Fuyutsuki | JP: やれやれ、↵気がついていないとはな…。↵君を狙う男がいるようだぞ。 | EN: Nothing happened? It seems↵there is a man targeting↵your life. Please be careful.
+THE ROW:
+    JP: あなたを狙っている男がいます。↵今は、姿を消しているようですが↵くれぐれも注意なさって下さい。
+    EN now: There is a man targeting↵your life. Please be careful.
+rows after it:
+    [F083-0081] Maya | JP: 怪しい男が、つけて来ています。↵あなたを狙って…。 | EN: A suspicious man is following↵you. Targeting you...
+    [F083-0082] Hyuga | JP: ずっと、あなたをつけている男が↵いるようです。↵気をつけた方がよろしいかと。 | EN: It seems there is a man↵who has been following you.↵I suggest you be careful.
+    [F083-0083] Aoba | JP: 複数の男が後をつけているようです。↵気をつけて下さい。 | EN: Several men seem to be following↵you. Please be careful.
+what is wrong (omission): The Japanese says there is a man targeting you who seems to have disappeared for now, so be very careful. The English leaves out that he has vanished from sight for now.
+suggested English: A man is targeting you. He seems↵to have vanished for now, but↵please be very careful.
+
+=== FIX 6 ===
+id: F083-0086    kind: Free mode event    scene: F083 ペナルティー暗殺６    speaker: Kaworu
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [F083-0083] Aoba | JP: 複数の男が後をつけているようです。↵気をつけて下さい。 | EN: Several men seem to be following↵you. Please be careful.
+    [F083-0084] Kaji | JP: どうやらあなたは狙われている↵ようですよ。↵誰かの代わりに…ね。 | EN: It seems you are being↵targeted. In someone's place...
+    [F083-0085] Toji | JP: うさんくさいカッコした男が、↵つけ狙っとりましたよ。↵せやから、教えに来たんです。 | EN: A man with a shady look↵seemed to be targeting you.↵That's why I came to tell you.
+THE ROW:
+    JP: あなたを狙っている男がいる。↵身に覚えはないかもしれませんが、↵気をつけていて下さい。
+    EN now: There is a man targeting↵you. You might not remember↵it, but please be careful.
+rows after it:
+    [F083-0088] Shinji | JP: …！？ | EN: ...!?
+    [F083-0089] Asuka | JP: …！？ | EN: ...!?
+    [F083-0090] Rei | JP: …！？ | EN: ...!?
+what is wrong (wrong_meaning): Same as F083-0071: 身に覚えはないかもしれませんが means 'you may have no idea why', not 'you might not remember it'.
+second judge: a real but small inaccuracy. Same as F083-0071 in polite form: 'you may have no idea why', not 'you might not remember it'.
+suggested English: There is a man targeting↵you. You may not know why,↵but please be careful.
+
+=== FIX 7 ===
+id: F085-0052    kind: Free mode event    scene: F085 ペナルティー暗殺８    speaker: Aoba
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [F085-0049] Ritsuko | JP: いつになく、険しい顔ですね。↵どうしたんですか？ | EN: Such a grim look.↵What's the matter?
+    [F085-0050] Maya | JP: あの、何かありました？↵いえ、あまりにも険しい表情を↵されているものですから…。 | EN: Um, did something happen? You↵have such a grim expression...
+    [F085-0051] Hyuga | JP: あの…、僕、何かしましたか？↵いえ、怖い顔をなさっている↵ものですから…。 | EN: Um... did I do something?↵You just have such a↵scary look on your face...
+THE ROW:
+    JP: あの、俺が何か…？↵え、怒ってらっしゃるんじゃ、↵ないんですか？
+    EN now: Uh, did I...? Wait,↵you're not mad?
+rows after it:
+    [F085-0053] Kaji | JP: おや？↵険しい顔して、どうされました？ | EN: Oh? Why the grim↵face? What happened?
+    [F085-0054] Hikari | JP: ど、どうしたんですか？↵そんなに怖い顔して…。 | EN: Wh-what is it? Why↵such a scary look...?
+    [F085-0055] Toji | JP: 何か、怒ってるんですか？↵そないなコワい顔して…。 | EN: Are you angry? You have↵such a scary face...
+what is wrong (wrong_meaning): 怒ってらっしゃるんじゃないんですか？ is a negative question meaning 'Aren't you angry (at me)?', i.e. Aoba thinks the listener is angry. 'Wait, you're not mad?' reads as surprise that they are not angry.
+second judge: a real but small inaccuracy. The Japanese worries that the listener is angry ('Aren't you angry?'); 'Wait, you're not mad?' reads as surprise that they are not angry, a small shift in Aoba's reaction.
+suggested English: Uh, did I...? Aren't you↵angry with me?
+
+=== FIX 8 ===
+id: A000-0031    kind: Angel appearance    scene: A000 サキエル登場    speaker: Misato
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [A000-0009] Staff (male) | JP: 第$d使徒、第３新東京市↵$fエリア付近に出現。 | EN: The $dth Angel has appeared↵near area $f of Tokyo-3.
+    [A000-0019] Aoba | JP: 目標を映像で確認。↵出ます！ | EN: Target visual↵confirmed, launching!
+    [A000-0020] Staff (male) | JP: 目標を映像で確認。↵出ます！ | EN: Target visual↵confirmed, launching!
+THE ROW:
+    JP: ほっほぉー、↵こりゃまた、立派な殿方だこと。▽↵ここを目指してまっしぐらね。
+    EN now: My, my... Quite a fine-looking↵gentleman, isn't he? Heading↵straight for us, are we?
+rows after it:
+    [A000-0032] Fuyutsuki | JP: ゆっくりだが、真っ直ぐここを↵目指しているな。 | EN: It's moving slowly,↵heading straight for us.
+    [A000-0033] Staff (female) | JP: 目標、現在の速度を保ったまま↵直上地点を目指しています。 | EN: The target's speed is↵constant. It's aiming for↵the point right above us!
+    [A000-0035] Hyuga | JP: 現在、国連軍と交戦中。↵やはり、通常兵器では↵歯が立たないようですね。 | EN: Currently engaged with the UN↵forces. As expected, conventional↵weapons have no effect.
+what is wrong (typo): The tag question 'Heading straight for us, are we?' is ungrammatical; the subject is the Angel ('he'), so it reads as nonsense.
+suggested English: My, my... Quite a fine-looking↵gentleman, isn't he? Heading↵straight for us, too.
+
+=== FIX 9 ===
+id: A001-0045    kind: Angel appearance    scene: A001 シャムシエル登場    speaker: Hyuga
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [A001-0040] Misato | JP: あれが武器ってワケね。↵ビルを分断するなんて↵大した破壊力だわ。 | EN: So that's what it uses to attack.↵Cleaving a building in two is↵pretty crazy destructive power.
+    [A001-0041] Fuyutsuki | JP: あの触手が武器というわけだな。 | EN: So those tentacles are its weapon.
+    [A001-0042] Staff (female) | JP: あの触手が、武器という事ですね。 | EN: So those tentacles↵are its weapons, then.
+THE ROW:
+    JP: 委員会から、↵エヴァの出撃要請が出ました！
+    EN now: An order to launch the Eva↵has been issued by SEELE!
+rows after it:
+    [A001-0046] Staff (male) | JP: 委員会から、↵エヴァの出撃要請が出ました！ | EN: An order to launch the Eva↵has been issued by SEELE!
+    [A001-0048] Misato | JP: うるさい奴等ね。↵言われなくても出撃させるわよ。 | EN: Always breathing down my neck...↵We were going to deploy anyways.
+    [A001-0049] Fuyutsuki | JP: わかっている。↵出撃準備を急げ。 | EN: I know. Hurry the↵launch preparations.
+what is wrong (wrong_term): 委員会 is the Committee (as rendered elsewhere in this batch), not SEELE; the English names SEELE as the source of the launch order.
+suggested English: An order to launch the Eva↵has been issued by the Committee!
+
+=== FIX 10 ===
+id: A001-0046    kind: Angel appearance    scene: A001 シャムシエル登場    speaker: Staff (male)
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [A001-0041] Fuyutsuki | JP: あの触手が武器というわけだな。 | EN: So those tentacles are its weapon.
+    [A001-0042] Staff (female) | JP: あの触手が、武器という事ですね。 | EN: So those tentacles↵are its weapons, then.
+    [A001-0045] Hyuga | JP: 委員会から、↵エヴァの出撃要請が出ました！ | EN: An order to launch the Eva↵has been issued by SEELE!
+THE ROW:
+    JP: 委員会から、↵エヴァの出撃要請が出ました！
+    EN now: An order to launch the Eva↵has been issued by SEELE!
+rows after it:
+    [A001-0048] Misato | JP: うるさい奴等ね。↵言われなくても出撃させるわよ。 | EN: Always breathing down my neck...↵We were going to deploy anyways.
+    [A001-0049] Fuyutsuki | JP: わかっている。↵出撃準備を急げ。 | EN: I know. Hurry the↵launch preparations.
+    [A001-0050] Staff (female) | JP: 了解。↵エヴァ、出撃準備に入ります。 | EN: Roger. Commencing Evangelion↵launch preparations.
+what is wrong (wrong_term): Same line as A001-0045: 委員会 is the Committee, not SEELE.
+suggested English: An order to launch the Eva↵has been issued by the Committee!
+
+=== FIX 11 ===
+id: A002-0040    kind: Angel appearance    scene: A002 ラミエル登場    speaker: Hyuga
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [A002-0025] Staff (female) | JP: …やはり、エヴァが使徒を↵引き寄せるんでしょうか。 | EN: ...Is it possible the Evangelion↵is attracting the Angels?
+    [A002-0027] Ritsuko | JP: いずれにせよ、間違いなく来るわね。↵次はココよ。 | EN: Either way, it'll be here↵soon enough. The next↵target is right here...
+    [A002-0028] Staff (male) | JP: 恐らく次はここに来ますね。 | EN: It will likely head here next.
+THE ROW:
+    JP: これは、国連艦隊の↵戦闘記録分析結果です。▽↵目標は一定距離内に侵入した外敵を、↵加粒子砲で自動排除するものと↵思われます。▽↵展開されるΑΤフィールドは、↵相転移空間を肉眼で確認出来る程、↵超強力なものです。
+    EN now: Combat analysis from the UN↵Fleet. The target automatically↵eliminates threats with▽↵a particle cannon. The A.T. Field↵is so strong the phase transition↵is visible to the naked eye!
+rows after it:
+    [A002-0041] Staff (male) | JP: これが、国連艦隊の↵戦闘記録分析結果です。▽↵目標は一定距離内に侵入した外敵を、↵加粒子砲で自動排除するものと↵思われます。▽↵展開されるΑΤフィールドは、↵相転移空間を肉眼で確認出来る程、↵超強力なものです。 | EN: These are the combat logs from↵the UN. The target automatically↵eliminates threats with▽↵a particle cannon. The A.T. Field↵is so strong the phase transition↵is visible to the naked eye!
+    [A002-0045] Misato | JP: 強力な加粒子砲とΑΤフィールド。↵攻守共にパーペキな空中要塞ね。 | EN: A powerful beam and heavy AT↵Field. A floating fortress with↵perfect offense and defense.
+    [A002-0046] Fuyutsuki | JP: 強力な加粒子砲とΑΤフィールド。↵まさに完璧な空中要塞だな。 | EN: A powerful particle cannon and↵a massive A.T. Field. A truly↵flawless airborne fortress.
+what is wrong (omission): The Japanese says the target automatically eliminates enemies that come within a certain distance; the English drops the range condition, which is the basis of the out-of-range sniping plan that follows.
+suggested English: Combat analysis from the UN↵Fleet. The target automatically↵eliminates threats within range▽↵with a particle cannon. The A.T.↵Field is so strong the phase↵transition is visible to the naked eye!
+
+=== FIX 12 ===
+id: A002-0041    kind: Angel appearance    scene: A002 ラミエル登場    speaker: Staff (male)
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [A002-0027] Ritsuko | JP: いずれにせよ、間違いなく来るわね。↵次はココよ。 | EN: Either way, it'll be here↵soon enough. The next↵target is right here...
+    [A002-0028] Staff (male) | JP: 恐らく次はここに来ますね。 | EN: It will likely head here next.
+    [A002-0040] Hyuga | JP: これは、国連艦隊の↵戦闘記録分析結果です。▽↵目標は一定距離内に侵入した外敵を、↵加粒子砲で自動排除するものと↵思われます。▽↵展開されるΑΤフィールドは、↵相転移空間を肉眼で確認出来る程、↵超強力なものです。 | EN: Combat analysis from the UN↵Fleet. The target automatically↵eliminates threats with▽↵a particle cannon. The A.T. Field↵is so strong the phase transition↵is visible to the naked eye!
+THE ROW:
+    JP: これが、国連艦隊の↵戦闘記録分析結果です。▽↵目標は一定距離内に侵入した外敵を、↵加粒子砲で自動排除するものと↵思われます。▽↵展開されるΑΤフィールドは、↵相転移空間を肉眼で確認出来る程、↵超強力なものです。
+    EN now: These are the combat logs from↵the UN. The target automatically↵eliminates threats with▽↵a particle cannon. The A.T. Field↵is so strong the phase transition↵is visible to the naked eye!
+rows after it:
+    [A002-0045] Misato | JP: 強力な加粒子砲とΑΤフィールド。↵攻守共にパーペキな空中要塞ね。 | EN: A powerful beam and heavy AT↵Field. A floating fortress with↵perfect offense and defense.
+    [A002-0046] Fuyutsuki | JP: 強力な加粒子砲とΑΤフィールド。↵まさに完璧な空中要塞だな。 | EN: A powerful particle cannon and↵a massive A.T. Field. A truly↵flawless airborne fortress.
+    [A002-0047] Staff (female) | JP: 強力な加粒子砲とΑΤフィールド。↵まさに完璧な空中要塞ですね。 | EN: A powerful particle cannon↵and an A.T. Field. It really is↵a perfect airborne fortress.
+what is wrong (omission): Same as A002-0040: 'within a certain distance' (一定距離内に侵入した) is dropped, so the English no longer says the cannon only fires on things in range.
+suggested English: These are the combat logs from↵the UN. The target automatically↵eliminates threats within range▽↵with a particle cannon. The A.T.↵Field is so strong the phase↵transition is visible to the naked eye!
+
+=== FIX 13 ===
+id: A010-0010    kind: Angel appearance    scene: A010 サハクィエル登場    speaker: Hyuga
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+THE ROW:
+    JP: 使徒、インド洋上空、↵衛星軌道上に突如出現！
+    EN now: Angel appeared suddenly↵in India Ocean orbit!
+rows after it:
+    [A010-0011] Staff (male) | JP: 使徒、インド洋上空、↵衛星軌道上に突如出現！ | EN: Angel appeared suddenly↵in India Ocean orbit!
+    [A010-0017] Aoba | JP: 目標を映像で捕捉。 | EN: Target visual locked.
+    [A010-0018] Staff (male) | JP: 目標を映像で捕捉。 | EN: Target visual locked.
+what is wrong (typo): 'India Ocean' should be 'Indian Ocean' (インド洋).
+suggested English: Angel appeared suddenly↵in Indian Ocean orbit!
+
+=== FIX 14 ===
+id: A010-0011    kind: Angel appearance    scene: A010 サハクィエル登場    speaker: Staff (male)
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [A010-0010] Hyuga | JP: 使徒、インド洋上空、↵衛星軌道上に突如出現！ | EN: Angel appeared suddenly↵in India Ocean orbit!
+THE ROW:
+    JP: 使徒、インド洋上空、↵衛星軌道上に突如出現！
+    EN now: Angel appeared suddenly↵in India Ocean orbit!
+rows after it:
+    [A010-0017] Aoba | JP: 目標を映像で捕捉。 | EN: Target visual locked.
+    [A010-0018] Staff (male) | JP: 目標を映像で捕捉。 | EN: Target visual locked.
+    [A010-0025] Hyuga | JP: こりゃ、すごい！ | EN: Wow, this is amazing!
+what is wrong (typo): 'India Ocean' should be 'Indian Ocean' (インド洋).
+suggested English: Angel appeared suddenly↵in Indian Ocean orbit!
+
+=== FIX 15 ===
+id: A010-0100    kind: Angel appearance    scene: A010 サハクィエル登場    speaker: Staff (female)
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [A010-0096] Staff (male) | JP: エヴァの初期配置を↵外した時点でアウト。▽↵当たる確率は………、↵万に一つもない。 | EN: If we miss the Eva placement,↵it's over. Odds are less↵than one in ten thousand.
+    [A010-0098] Misato | JP: 可能性はゼロ、じゃないのよ。↵他に方法がなければやるしかないわ。 | EN: Possibility isn't zero. If no↵other way, we have to do it.
+    [A010-0099] Fuyutsuki | JP: だが、使徒殲滅が我々の仕事だ。↵…これに賭けよう。 | EN: But exterminating the Angel is↵our job. ...Let's bet on this.
+THE ROW:
+    JP: マギによる演算結果でも↵勝率は０．００００１パーセント。▽↵しかし、ここを放棄する以外、↵他に手がありません。
+    EN now: MAGI calc puts win odds↵at 0.00001％. But we↵have no other options.
+rows after it:
+    [A010-0102] Ritsuko | JP: パイロットに非常召集を。↵準備が出来次第、↵作戦を開始しましょう。 | EN: Emergency pilot call. Start↵mission as soon as ready.
+    [A010-0103] Staff (male) | JP: では、パイロットに非常召集を。↵準備が出来次第、↵作戦を開始しましょう。 | EN: Then call pilots. Start↵mission as soon as ready.
+what is wrong (omission): The Japanese says there is no other option except abandoning this place (HQ); the English drops the alternative of abandoning the base and just says there are no other options.
+suggested English: MAGI calc puts win odds↵at 0.00001%. But short of↵abandoning HQ, there's no other way.
+
+=== FIX 16 ===
+id: N002-0037    kind: Battle the player watches    scene: N002 ラミエル登場 汎用    speaker: Misato
+limits: lines of at most 62 columns; at most 4 lines on a page; new page with ▽
+rows before it:
+    [N002-0020] Staff (female) | JP: ラミエル | EN: Ramiel
+    [N002-0025] Misato | JP: 国連艦隊、新型エヴァの部品を搬送中、↵太平洋上にて、突如使徒が出現。↵襲撃を受けました。 | EN: While the UN fleet was transporting parts for a new Eva↵over the Pacific, an Angel suddenly appeared and attacked.
+    [N002-0026] Staff (female) | JP: 国連艦隊、新型エヴァの部品を搬送中、↵太平洋上にて、突如使徒が出現。↵襲撃を受けました。 | EN: While the UN fleet was transporting parts for a new Eva↵over the Pacific, an Angel suddenly appeared and attacked.
+THE ROW:
+    JP: 国連艦隊の戦闘記録分析結果により、↵目標は一定距離内に侵入した外敵を、↵加粒子砲で自動排除、展開されるΑΤフィールドは、↵相転移空間を肉眼で確認出来る程、超強力なものでした。
+    EN now: UN fleet combat records show that↵the target automatically eliminates▽↵enemies with a particle cannon and has↵an A.T. Field strong enough to be seen.
+rows after it:
+    [N002-0038] Staff (female) | JP: 国連艦隊の戦闘記録分析結果により、↵目標は一定距離内に侵入した外敵を、↵加粒子砲で自動排除、展開されるΑΤフィールドは、↵相転移空間を肉眼で確認出来る程、超強力なものでした。 | EN: UN fleet combat records show that↵the target automatically eliminates▽↵enemies with a particle cannon and has↵an A.T. Field strong enough to be seen.
+    [N002-0043] Misato | JP: これを踏まえ、ポジトロンスナイパーライフルを使用した、↵長距離からの一点狙撃する作戦を決行 | EN: Based on this, an operation was held to snipe it↵from long range using the Positron Sniper Rifle.
+    [N002-0044] Staff (female) | JP: これを踏まえ、ポジトロンスナイパーライフルを使用した、↵長距離からの一点狙撃する作戦を決行 | EN: Based on this, an operation was held to snipe it↵from long range using the Positron Sniper Rifle.
+what is wrong (omission): The Japanese says the target automatically eliminates enemies that come within a certain distance; the English drops the range condition, which is the reason for the long-range sniping plan in the next line.
+suggested English: UN fleet combat records show that↵the target automatically eliminates▽↵enemies within a set range with a particle↵cannon and has an A.T. Field strong enough to be seen.
+
+=== FIX 17 ===
+id: N002-0038    kind: Battle the player watches    scene: N002 ラミエル登場 汎用    speaker: Staff (female)
+limits: lines of at most 62 columns; at most 4 lines on a page; new page with ▽
+rows before it:
+    [N002-0025] Misato | JP: 国連艦隊、新型エヴァの部品を搬送中、↵太平洋上にて、突如使徒が出現。↵襲撃を受けました。 | EN: While the UN fleet was transporting parts for a new Eva↵over the Pacific, an Angel suddenly appeared and attacked.
+    [N002-0026] Staff (female) | JP: 国連艦隊、新型エヴァの部品を搬送中、↵太平洋上にて、突如使徒が出現。↵襲撃を受けました。 | EN: While the UN fleet was transporting parts for a new Eva↵over the Pacific, an Angel suddenly appeared and attacked.
+    [N002-0037] Misato | JP: 国連艦隊の戦闘記録分析結果により、↵目標は一定距離内に侵入した外敵を、↵加粒子砲で自動排除、展開されるΑΤフィールドは、↵相転移空間を肉眼で確認出来る程、超強力なものでした。 | EN: UN fleet combat records show that↵the target automatically eliminates▽↵enemies with a particle cannon and has↵an A.T. Field strong enough to be seen.
+THE ROW:
+    JP: 国連艦隊の戦闘記録分析結果により、↵目標は一定距離内に侵入した外敵を、↵加粒子砲で自動排除、展開されるΑΤフィールドは、↵相転移空間を肉眼で確認出来る程、超強力なものでした。
+    EN now: UN fleet combat records show that↵the target automatically eliminates▽↵enemies with a particle cannon and has↵an A.T. Field strong enough to be seen.
+rows after it:
+    [N002-0043] Misato | JP: これを踏まえ、ポジトロンスナイパーライフルを使用した、↵長距離からの一点狙撃する作戦を決行 | EN: Based on this, an operation was held to snipe it↵from long range using the Positron Sniper Rifle.
+    [N002-0044] Staff (female) | JP: これを踏まえ、ポジトロンスナイパーライフルを使用した、↵長距離からの一点狙撃する作戦を決行 | EN: Based on this, an operation was held to snipe it↵from long range using the Positron Sniper Rifle.
+    [N002-0047] Misato | JP: この作戦に参加した機体は…、 | EN: The units participating in this operation were...
+what is wrong (omission): Same line as N002-0037: the Japanese says the target eliminates enemies that come within a certain distance; the English drops the range condition.
+suggested English: UN fleet combat records show that↵the target automatically eliminates▽↵enemies within a set range with a particle↵cannon and has an A.T. Field strong enough to be seen.
+
+=== FIX 18 ===
+id: BB008-0023    kind: Battle briefing    scene: BB008 初号機凍結解除イベント    speaker: Fuyutsuki
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [BB008-0016] Narration | JP: 初号機の凍結が解除されました。↵初号機が出撃可能になります。 | EN: Unit-01's freeze has been↵lifted. Unit-01 is now↵available for deployment.
+    [BB008-0021] Fuyutsuki | JP: 初号機を出すんだ。 | EN: We're launching Unit-01.
+    [BB008-0022] Staff (male) | JP: しかし、初号機は委員会から↵凍結命令が…。 | EN: But Unit-01 has a freeze↵order from the committee...
+THE ROW:
+    JP: 何のためのエヴァだ…。↵負けてからでは意味が無い。↵委員会には私が言っておく。
+    EN now: What's the point of the Eva↵if we don't use it... Losing↵first would be meaningless.▽↵I'll handle the committee.
+rows after it:
+    [BB008-0024] Narration | JP: 初号機の凍結が解除されました。↵初号機が出撃可能になります。 | EN: Unit-01's freeze has been↵lifted. Unit-01 is now↵available for deployment.
+    [BB008-0029] Staff (female) | JP: たった今、委員会の方から↵初号機の凍結解除命令が↵下りました。▽↵整備班が今、セットアップに↵取りかかっています。 | EN: The committee just issued a↵freeze-lift order for Unit-01.▽↵The maintenance team is↵currently working on the setup.
+    [BB008-0030] Staff (male) | JP: 了解…。↵委員会も出し惜しみは無しって↵ことか。 | EN: Understood... So the committee↵isn't holding back either.
+what is wrong (wrong_meaning): 負けてからでは意味が無い means 'there's no point once we've lost' (deploying it after defeat is useless). The English 'Losing first would be meaningless' does not convey this.
+second judge: a real but small inaccuracy. 負けてからでは意味が無い means 'it's useless once we've already lost'; 'Losing first would be meaningless' is muddled, though the gist (use the Eva now) survives.
+suggested English: What's the point of the Eva↵if we don't use it? It's↵no use once we've lost.▽↵I'll handle the committee.
+
+=== FIX 19 ===
+id: BS011-0002    kind: Battle event    scene: BS011 体内電源０です    speaker: Maya
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+THE ROW:
+    JP: エヴァ初号機の予備電源終了。↵活動限界です。
+    EN now: Unit-01 reserve power depleted.↵Operation limit reached.
+rows after it:
+    [BS011-0003] Staff (female) | JP: エヴァ初号機の予備電源終了。↵活動限界です。 | EN: Unit-01 reserve power depleted.↵Operation limit reached.
+    [BS011-0004] Shinji | JP: そんな、もう…？ | EN: It can't be... already...?
+    [BS011-0008] Maya | JP: エヴァ弐号機の予備電源終了。↵活動限界です。 | EN: Unit-02 reserve power depleted.↵Operation limit reached.
+what is wrong (wrong_term): 活動限界 is the established term "activation limit"; the English renders it as "Operation limit".
+suggested English: Unit-01 reserve power depleted.↵Activation limit reached.
+
+=== FIX 20 ===
+id: BS011-0003    kind: Battle event    scene: BS011 体内電源０です    speaker: Staff (female)
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [BS011-0002] Maya | JP: エヴァ初号機の予備電源終了。↵活動限界です。 | EN: Unit-01 reserve power depleted.↵Operation limit reached.
+THE ROW:
+    JP: エヴァ初号機の予備電源終了。↵活動限界です。
+    EN now: Unit-01 reserve power depleted.↵Operation limit reached.
+rows after it:
+    [BS011-0004] Shinji | JP: そんな、もう…？ | EN: It can't be... already...?
+    [BS011-0008] Maya | JP: エヴァ弐号機の予備電源終了。↵活動限界です。 | EN: Unit-02 reserve power depleted.↵Operation limit reached.
+    [BS011-0009] Staff (female) | JP: エヴァ弐号機の予備電源終了。↵活動限界です。 | EN: Unit-02 reserve power depleted.↵Operation limit reached.
+what is wrong (wrong_term): 活動限界 is the established term "activation limit"; the English renders it as "Operation limit".
+suggested English: Unit-01 reserve power depleted.↵Activation limit reached.
+
+=== FIX 21 ===
+id: BS011-0008    kind: Battle event    scene: BS011 体内電源０です    speaker: Maya
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [BS011-0002] Maya | JP: エヴァ初号機の予備電源終了。↵活動限界です。 | EN: Unit-01 reserve power depleted.↵Operation limit reached.
+    [BS011-0003] Staff (female) | JP: エヴァ初号機の予備電源終了。↵活動限界です。 | EN: Unit-01 reserve power depleted.↵Operation limit reached.
+    [BS011-0004] Shinji | JP: そんな、もう…？ | EN: It can't be... already...?
+THE ROW:
+    JP: エヴァ弐号機の予備電源終了。↵活動限界です。
+    EN now: Unit-02 reserve power depleted.↵Operation limit reached.
+rows after it:
+    [BS011-0009] Staff (female) | JP: エヴァ弐号機の予備電源終了。↵活動限界です。 | EN: Unit-02 reserve power depleted.↵Operation limit reached.
+    [BS011-0010] Asuka | JP: チッ、あと少しあれば…。 | EN: Tch, if I just had a↵little more time...
+    [BS011-0014] Maya | JP: エヴァ零号機の予備電源終了。↵活動限界です。 | EN: Unit-00 reserve power depleted.↵Operation limit reached.
+what is wrong (wrong_term): 活動限界 is the established term "activation limit"; the English renders it as "Operation limit".
+suggested English: Unit-02 reserve power depleted.↵Activation limit reached.
+
+=== FIX 22 ===
+id: BS011-0009    kind: Battle event    scene: BS011 体内電源０です    speaker: Staff (female)
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [BS011-0003] Staff (female) | JP: エヴァ初号機の予備電源終了。↵活動限界です。 | EN: Unit-01 reserve power depleted.↵Operation limit reached.
+    [BS011-0004] Shinji | JP: そんな、もう…？ | EN: It can't be... already...?
+    [BS011-0008] Maya | JP: エヴァ弐号機の予備電源終了。↵活動限界です。 | EN: Unit-02 reserve power depleted.↵Operation limit reached.
+THE ROW:
+    JP: エヴァ弐号機の予備電源終了。↵活動限界です。
+    EN now: Unit-02 reserve power depleted.↵Operation limit reached.
+rows after it:
+    [BS011-0010] Asuka | JP: チッ、あと少しあれば…。 | EN: Tch, if I just had a↵little more time...
+    [BS011-0014] Maya | JP: エヴァ零号機の予備電源終了。↵活動限界です。 | EN: Unit-00 reserve power depleted.↵Operation limit reached.
+    [BS011-0015] Staff (female) | JP: エヴァ零号機の予備電源終了。↵活動限界です。 | EN: Unit-00 reserve power depleted.↵Operation limit reached.
+what is wrong (wrong_term): 活動限界 is the established term "activation limit"; the English renders it as "Operation limit".
+suggested English: Unit-02 reserve power depleted.↵Activation limit reached.
+
+=== FIX 23 ===
+id: BS011-0014    kind: Battle event    scene: BS011 体内電源０です    speaker: Maya
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [BS011-0008] Maya | JP: エヴァ弐号機の予備電源終了。↵活動限界です。 | EN: Unit-02 reserve power depleted.↵Operation limit reached.
+    [BS011-0009] Staff (female) | JP: エヴァ弐号機の予備電源終了。↵活動限界です。 | EN: Unit-02 reserve power depleted.↵Operation limit reached.
+    [BS011-0010] Asuka | JP: チッ、あと少しあれば…。 | EN: Tch, if I just had a↵little more time...
+THE ROW:
+    JP: エヴァ零号機の予備電源終了。↵活動限界です。
+    EN now: Unit-00 reserve power depleted.↵Operation limit reached.
+rows after it:
+    [BS011-0015] Staff (female) | JP: エヴァ零号機の予備電源終了。↵活動限界です。 | EN: Unit-00 reserve power depleted.↵Operation limit reached.
+    [BS011-0016] Rei | JP: ここまでなの…。 | EN: Is this really where it ends...?
+    [BS011-0020] Maya | JP: エヴァ参号機の予備電源終了。↵活動限界です。 | EN: Unit-03 reserve power depleted.↵Operation limit reached.
+what is wrong (wrong_term): 活動限界 is the established term "activation limit"; the English renders it as "Operation limit".
+suggested English: Unit-00 reserve power depleted.↵Activation limit reached.
+
+=== FIX 24 ===
+id: BS011-0015    kind: Battle event    scene: BS011 体内電源０です    speaker: Staff (female)
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [BS011-0009] Staff (female) | JP: エヴァ弐号機の予備電源終了。↵活動限界です。 | EN: Unit-02 reserve power depleted.↵Operation limit reached.
+    [BS011-0010] Asuka | JP: チッ、あと少しあれば…。 | EN: Tch, if I just had a↵little more time...
+    [BS011-0014] Maya | JP: エヴァ零号機の予備電源終了。↵活動限界です。 | EN: Unit-00 reserve power depleted.↵Operation limit reached.
+THE ROW:
+    JP: エヴァ零号機の予備電源終了。↵活動限界です。
+    EN now: Unit-00 reserve power depleted.↵Operation limit reached.
+rows after it:
+    [BS011-0016] Rei | JP: ここまでなの…。 | EN: Is this really where it ends...?
+    [BS011-0020] Maya | JP: エヴァ参号機の予備電源終了。↵活動限界です。 | EN: Unit-03 reserve power depleted.↵Operation limit reached.
+    [BS011-0021] Staff (female) | JP: エヴァ参号機の予備電源終了。↵活動限界です。 | EN: Unit-03 reserve power depleted.↵Operation limit reached.
+what is wrong (wrong_term): 活動限界 is the established term "activation limit"; the English renders it as "Operation limit".
+suggested English: Unit-00 reserve power depleted.↵Activation limit reached.
+
+=== FIX 25 ===
+id: BS011-0020    kind: Battle event    scene: BS011 体内電源０です    speaker: Maya
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [BS011-0014] Maya | JP: エヴァ零号機の予備電源終了。↵活動限界です。 | EN: Unit-00 reserve power depleted.↵Operation limit reached.
+    [BS011-0015] Staff (female) | JP: エヴァ零号機の予備電源終了。↵活動限界です。 | EN: Unit-00 reserve power depleted.↵Operation limit reached.
+    [BS011-0016] Rei | JP: ここまでなの…。 | EN: Is this really where it ends...?
+THE ROW:
+    JP: エヴァ参号機の予備電源終了。↵活動限界です。
+    EN now: Unit-03 reserve power depleted.↵Operation limit reached.
+rows after it:
+    [BS011-0021] Staff (female) | JP: エヴァ参号機の予備電源終了。↵活動限界です。 | EN: Unit-03 reserve power depleted.↵Operation limit reached.
+    [BS011-0022] Toji | JP: …んのォ、↵ちっくしょおぉ！！ | EN: ...You bastard... DAMN IT ALLLL!!
+    [BS011-0026] Maya | JP: エヴァ四号機の予備電源終了。↵活動限界です。 | EN: Unit-04 reserve power depleted.↵Operation limit reached.
+what is wrong (wrong_term): 活動限界 is the established term "activation limit"; the English renders it as "Operation limit".
+suggested English: Unit-03 reserve power depleted.↵Activation limit reached.
+
+=== FIX 26 ===
+id: BS011-0021    kind: Battle event    scene: BS011 体内電源０です    speaker: Staff (female)
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [BS011-0015] Staff (female) | JP: エヴァ零号機の予備電源終了。↵活動限界です。 | EN: Unit-00 reserve power depleted.↵Operation limit reached.
+    [BS011-0016] Rei | JP: ここまでなの…。 | EN: Is this really where it ends...?
+    [BS011-0020] Maya | JP: エヴァ参号機の予備電源終了。↵活動限界です。 | EN: Unit-03 reserve power depleted.↵Operation limit reached.
+THE ROW:
+    JP: エヴァ参号機の予備電源終了。↵活動限界です。
+    EN now: Unit-03 reserve power depleted.↵Operation limit reached.
+rows after it:
+    [BS011-0022] Toji | JP: …んのォ、↵ちっくしょおぉ！！ | EN: ...You bastard... DAMN IT ALLLL!!
+    [BS011-0026] Maya | JP: エヴァ四号機の予備電源終了。↵活動限界です。 | EN: Unit-04 reserve power depleted.↵Operation limit reached.
+    [BS011-0027] Staff (female) | JP: エヴァ四号機の予備電源終了。↵活動限界です。 | EN: Unit-04 reserve power depleted.↵Operation limit reached.
+what is wrong (wrong_term): 活動限界 is the established term "activation limit"; the English renders it as "Operation limit".
+suggested English: Unit-03 reserve power depleted.↵Activation limit reached.
+
+=== FIX 27 ===
+id: BS011-0026    kind: Battle event    scene: BS011 体内電源０です    speaker: Maya
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [BS011-0020] Maya | JP: エヴァ参号機の予備電源終了。↵活動限界です。 | EN: Unit-03 reserve power depleted.↵Operation limit reached.
+    [BS011-0021] Staff (female) | JP: エヴァ参号機の予備電源終了。↵活動限界です。 | EN: Unit-03 reserve power depleted.↵Operation limit reached.
+    [BS011-0022] Toji | JP: …んのォ、↵ちっくしょおぉ！！ | EN: ...You bastard... DAMN IT ALLLL!!
+THE ROW:
+    JP: エヴァ四号機の予備電源終了。↵活動限界です。
+    EN now: Unit-04 reserve power depleted.↵Operation limit reached.
+rows after it:
+    [BS011-0027] Staff (female) | JP: エヴァ四号機の予備電源終了。↵活動限界です。 | EN: Unit-04 reserve power depleted.↵Operation limit reached.
+    [BS011-0028] Kaworu | JP: しまった…！！ | EN: Dammit...!!
+    [BS011-0032] Maya | JP: エヴァ両機の予備電源終了。↵活動限界です。 | EN: Both Evas reserve power depleted.↵Operation limit reached.
+what is wrong (wrong_term): 活動限界 is the established term "activation limit"; the English renders it as "Operation limit".
+suggested English: Unit-04 reserve power depleted.↵Activation limit reached.
+
+=== FIX 28 ===
+id: BS011-0027    kind: Battle event    scene: BS011 体内電源０です    speaker: Staff (female)
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [BS011-0021] Staff (female) | JP: エヴァ参号機の予備電源終了。↵活動限界です。 | EN: Unit-03 reserve power depleted.↵Operation limit reached.
+    [BS011-0022] Toji | JP: …んのォ、↵ちっくしょおぉ！！ | EN: ...You bastard... DAMN IT ALLLL!!
+    [BS011-0026] Maya | JP: エヴァ四号機の予備電源終了。↵活動限界です。 | EN: Unit-04 reserve power depleted.↵Operation limit reached.
+THE ROW:
+    JP: エヴァ四号機の予備電源終了。↵活動限界です。
+    EN now: Unit-04 reserve power depleted.↵Operation limit reached.
+rows after it:
+    [BS011-0028] Kaworu | JP: しまった…！！ | EN: Dammit...!!
+    [BS011-0032] Maya | JP: エヴァ両機の予備電源終了。↵活動限界です。 | EN: Both Evas reserve power depleted.↵Operation limit reached.
+    [BS011-0033] Staff (female) | JP: エヴァ両機の予備電源終了。↵活動限界です。 | EN: Both Evas reserve power depleted.↵Operation limit reached.
+what is wrong (wrong_term): 活動限界 is the established term "activation limit"; the English renders it as "Operation limit".
+suggested English: Unit-04 reserve power depleted.↵Activation limit reached.
+
+=== FIX 29 ===
+id: BS011-0032    kind: Battle event    scene: BS011 体内電源０です    speaker: Maya
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [BS011-0026] Maya | JP: エヴァ四号機の予備電源終了。↵活動限界です。 | EN: Unit-04 reserve power depleted.↵Operation limit reached.
+    [BS011-0027] Staff (female) | JP: エヴァ四号機の予備電源終了。↵活動限界です。 | EN: Unit-04 reserve power depleted.↵Operation limit reached.
+    [BS011-0028] Kaworu | JP: しまった…！！ | EN: Dammit...!!
+THE ROW:
+    JP: エヴァ両機の予備電源終了。↵活動限界です。
+    EN now: Both Evas reserve power depleted.↵Operation limit reached.
+rows after it:
+    [BS011-0033] Staff (female) | JP: エヴァ両機の予備電源終了。↵活動限界です。 | EN: Both Evas reserve power depleted.↵Operation limit reached.
+    [BS011-0035] Misato | JP: ここまで来て…、何てことなの！？ | EN: How could this happen↵after coming this far!?
+    [BS011-0036] Fuyutsuki | JP: 万事休すか…。 | EN: Is it over...?
+what is wrong (wrong_term): 活動限界 is the established term "activation limit"; the English renders it as "Operation limit".
+suggested English: Both Evas reserve power depleted.↵Activation limit reached.
+
+=== FIX 30 ===
+id: BS011-0033    kind: Battle event    scene: BS011 体内電源０です    speaker: Staff (female)
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [BS011-0027] Staff (female) | JP: エヴァ四号機の予備電源終了。↵活動限界です。 | EN: Unit-04 reserve power depleted.↵Operation limit reached.
+    [BS011-0028] Kaworu | JP: しまった…！！ | EN: Dammit...!!
+    [BS011-0032] Maya | JP: エヴァ両機の予備電源終了。↵活動限界です。 | EN: Both Evas reserve power depleted.↵Operation limit reached.
+THE ROW:
+    JP: エヴァ両機の予備電源終了。↵活動限界です。
+    EN now: Both Evas reserve power depleted.↵Operation limit reached.
+rows after it:
+    [BS011-0035] Misato | JP: ここまで来て…、何てことなの！？ | EN: How could this happen↵after coming this far!?
+    [BS011-0036] Fuyutsuki | JP: 万事休すか…。 | EN: Is it over...?
+    [BS011-0037] Staff (female) | JP: そんな、作戦は失敗なの…。 | EN: No, the mission... a failure...?
+what is wrong (wrong_term): 活動限界 is the established term "activation limit"; the English renders it as "Operation limit".
+suggested English: Both Evas reserve power depleted.↵Activation limit reached.
+
+=== FIX 31 ===
+id: BS030-0072    kind: Battle event    scene: BS030 エヴァ戦闘不能    speaker: Hyuga
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [BS030-0065] Staff (male) | JP: エヴァ四号機、限界です。↵エントリープラグ、↵緊急射出します！ | EN: Unit-04, at its limit.↵Emergency ejecting entry plug!
+    [BS030-0067] Aoba | JP: 回収班より連絡。↵四号機パイロットを発見、↵無事回収しました！ | EN: Contact from recovery↵team. Unit-04 pilot found↵and safely recovered!
+    [BS030-0068] Staff (male) | JP: 回収班より連絡。↵四号機パイロットを発見、↵無事回収しました！ | EN: Contact from recovery↵team. Unit-04 pilot found↵and safely recovered!
+THE ROW:
+    JP: エヴァ両機、活動限界です。
+    EN now: Both Evas, operation↵limit reached.
+rows after it:
+    [BS030-0073] Staff (male) | JP: エヴァ両機、活動限界です。 | EN: Both Evas, operation↵limit reached.
+    [BS030-0075] Misato | JP: ここまで来て…、何てことなの！？ | EN: How could this happen↵after coming this far!?
+    [BS030-0076] Fuyutsuki | JP: 万策尽きたか…。 | EN: Are we out of ideas...?
+what is wrong (wrong_term): 活動限界 is the established term 'activation limit'; the English uses 'operation limit'.
+suggested English: Both Evas, activation↵limit reached.
+
+=== FIX 32 ===
+id: BS030-0073    kind: Battle event    scene: BS030 エヴァ戦闘不能    speaker: Staff (male)
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [BS030-0067] Aoba | JP: 回収班より連絡。↵四号機パイロットを発見、↵無事回収しました！ | EN: Contact from recovery↵team. Unit-04 pilot found↵and safely recovered!
+    [BS030-0068] Staff (male) | JP: 回収班より連絡。↵四号機パイロットを発見、↵無事回収しました！ | EN: Contact from recovery↵team. Unit-04 pilot found↵and safely recovered!
+    [BS030-0072] Hyuga | JP: エヴァ両機、活動限界です。 | EN: Both Evas, operation↵limit reached.
+THE ROW:
+    JP: エヴァ両機、活動限界です。
+    EN now: Both Evas, operation↵limit reached.
+rows after it:
+    [BS030-0075] Misato | JP: ここまで来て…、何てことなの！？ | EN: How could this happen↵after coming this far!?
+    [BS030-0076] Fuyutsuki | JP: 万策尽きたか…。 | EN: Are we out of ideas...?
+    [BS030-0077] Staff (female) | JP: そんな、作戦は失敗なの…。 | EN: No, the mission... a failure...?
+what is wrong (wrong_term): 活動限界 is the established term 'activation limit'; the English uses 'operation limit'.
+suggested English: Both Evas, activation↵limit reached.
+
+=== FIX 33 ===
+id: BS061-0000    kind: Battle event    scene: BS061 アンビリカルケーブルの説明２（切断）    speaker: Maya
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+THE ROW:
+    JP: エヴァ初号機。↵アンビリカルケーブル、↵残りわずかです。
+    EN now: Eva Unit-01. Umbilical↵cable power is running low.
+rows after it:
+    [BS061-0001] Misato | JP: シンジ君、エヴァは基本的に↵ケーブルの範囲内でしか↵活動出来ないけど、▽↵予備電源を使えば、ケーブル無しで↵活動することが出来るわ。 | EN: Shinji-kun, normally↵the Eva can only operate↵within the reach of the▽↵cable, but if you use↵the backup power, you can↵operate without the cable.
+    [BS061-0002] Shinji | JP: そ、そうなんですか。 | EN: O-oh, really?
+    [BS061-0003] Misato | JP: ただし、予備電源で活動出来る↵時間はわずかなうえ、電源が↵切れたら、活動停止になるのよ。 | EN: However, the time you can↵operate on backup power↵is very short, and once▽↵the power runs out, it↵shuts down completely.
+what is wrong (wrong_meaning): 残りわずか refers to the umbilical cable's remaining length (the scene is about reaching the end of the cable's range), not its power. The English says the cable's power is running low.
+second judge: a real but small inaccuracy. 残りわずか refers to the umbilical cable itself being nearly at its limit (scene about the cable being severed), not its power running low; the player still gets that the cable situation is critical.
+suggested English: Eva Unit-01. Umbilical↵cable is almost at its limit.
+
+=== FIX 34 ===
+id: BS078-0019    kind: Battle event    scene: BS078 他の兵装ビルの説明    speaker: Fuyutsuki
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [BS078-0014] Fuyutsuki | JP: 使徒が近づいた時に、↵自動迎撃する施設だ。 | EN: These are facilities that↵automatically intercept↵when an Angel gets close.
+    [BS078-0015] Staff (female) | JP: 使徒が接近した時に、↵自動迎撃する施設です。 | EN: These are facilities that↵automatically intercept↵when an Angel gets close.
+    [BS078-0018] Misato | JP: 攻撃力はエヴァに比べれば↵大した事ないけどね。▽↵で、その辺に出張ってきてる…、 | EN: Their attack power isn't much↵compared to an Eva, though.▽↵And as for the stuff↵deployed around here...
+THE ROW:
+    JP: だが、エヴァに比べれば↵大した事はない。↵時間稼ぎ程度だな。▽↵それから、↵その辺に出しゃばってきている…、
+    EN now: But compared to an↵Eva, it's not much.▽↵It's just a time-waster. And↵as for the stuff that's been↵stepping in around here...
+rows after it:
+    [BS078-0020] Staff (female) | JP: 攻撃力はエヴァに比べ劣りますが、↵このビルが迎撃している間は、↵使徒を全域マップで確認出来ます。▽↵そして、その辺に配置されている…、 | EN: Their attack power is inferior↵to an Eva's, but while this↵building is intercepting,▽↵you can track the Angel on↵the Global Map. And as for the↵units deployed around there...
+    [BS078-0021] Misato | JP:  | EN: 
+    [BS078-0024] Misato | JP: 国連軍も、似たようなもんね。↵わかった？ | EN: The UN Forces are about↵the same. You got it?
+what is wrong (wrong_meaning): 時間稼ぎ程度だな means the buildings are only good for buying time. 'a time-waster' suggests something that wastes time.
+second judge: a real but small inaccuracy. 時間稼ぎ程度 means the buildings can only buy time; 'a time-waster' suggests they are pointless, a small but real shift in a tutorial explanation.
+suggested English: But compared to an↵Eva, it's not much.▽↵It only buys time. And↵as for the stuff that's been↵stepping in around here...

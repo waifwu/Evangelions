@@ -1,0 +1,950 @@
+======================================================================
+S001  Angel Attack (Shinji play)
+======================================================================
+
+#0029  Gendo ゲンドウ  [voice 31286]
+        It's been a long time.
+
+#0030  Shinji シンジ  [voice 31279]
+        Father...
+
+#0032  Shinji シンジ  [voice 31280]
+        You want me to get in
+        this and fight that thing?
+
+#0033  Gendo ゲンドウ  [voice 31287]
+        If you're going to pilot,
+        do it now. Otherwise, leave!
+
+#0035  Shinji シンジ  [voice 31281]
+        That's impossible! There's
+        no way I can pilot this!
+
+#0041  Gendo ゲンドウ  [voice 31288]
+        Rei.
+
+#0042  Rei レイ  [voice 31284]
+        ...Yes.
+
+#0044  Gendo ゲンドウ  [voice 31289]
+        The backup is unusable. Once more.
+
+#0045  Rei レイ  [voice 31285]
+        Yes.
+
+#0047  --- [cmd 135: 510]
+
+#0048  --- [cmd 135: 509]
+
+#0052  --- [cmd 135: 509]
+
+#0061  Shinji シンジ  [voice 31282]
+        I mustn't run away, I mustn't
+        run away, I mustn't run
+        away, I mustn't run away.
+
+#0069  Shinji シンジ  [voice 31283]
+        I'll do it. I will pilot it!
+
+#0078  --- [cmd 135: 301]
+
+#0081  --- [cmd 135: 302]
+
+#0082  --- [cmd 135: 303]
+
+#0085  --- [cmd 135: 304]
+
+======================================================================
+S002  Asuka Arrives (Asuka play)
+======================================================================
+
+#0012  --- IF [cmd 86] go to #0013, else go to #0016
+
+#0021  --- IF [cmd 22: Shinji] go to #0034, else go to #0022
+
+#0022  Asuka アスカ  [voice 31296]
+        Hiya!
+        ▽
+        Finally, someone to pick me up.
+        I was getting tired of waiting.
+        ▽
+        I was just getting tired
+        of this ship voyage.
+
+#0023  --- one of the next 3 lines plays  [cmd 5]
+
+#0024  Misato ミサト  [voice 31315]
+        You look great, Asuka!
+        Welcome to Japan.
+        ▽
+        I haven't seen you in a
+        while, and you've grown.
+        ▽
+        From now on, I'm expecting you
+        to do great things as a pilot.
+
+#0025  Ritsuko リツコ  [voice 31327]
+        You're the Eva Unit-02 pilot,
+        Soryu Asuka Langley, right?
+
+#0026  Staff (female) ダミーさん  [voice 31338]
+        You're the Eva Unit-02 pilot,
+        Soryu Asuka Langley, right?
+
+#0027  Asuka アスカ  [voice 31298]
+        I wonder how much longer
+        until we reach the port?
+
+#0028  --- one of the next 3 lines plays  [cmd 5]
+
+#0029  Misato ミサト  [voice 31318]
+        It's still going to take time. We
+        can't just take you by VTOL alone.
+        ▽
+        Just have a little patience.
+
+#0030  Ritsuko リツコ  [voice 31328]
+        That's right, a few more hours.
+        Since it's a rare ship voyage,
+        why don't you enjoy the rest?
+
+#0031  Staff (female) ダミーさん  [voice 31339]
+        By evening.
+        ▽
+        Once we arrive, please
+        take a good rest today.
+
+#0032  Asuka アスカ  [voice 31299]
+        Oh really, boring.
+        ▽
+        Well then, want to see my
+        Unit-02? I'll show you around.
+
+#0034  --- IF [cmd 22: Misato] go to #0035, else go to #0037
+
+#0035  Asuka アスカ  [voice 31301]
+        Hello, Misato!! It's been a
+        long time. How have you been?
+
+#0036  Misato ミサト  [voice 31320]
+        Of course I'm great. You look
+        good too! Welcome to Japan.
+        ▽
+        She is the Eva Unit-02
+        pilot, Soryu Asuka Langley.
+
+#0037  --- IF [cmd 22: Misato] go to #0042, else go to #0038
+
+#0038  Asuka アスカ  [voice 31302]
+        Who? Are you the
+        person picking me up?
+
+#0039  --- one of the next 2 lines plays  [cmd 5]
+
+#0040  Ritsuko リツコ  [voice 31329]
+        You are Asuka, right?
+        ▽
+        She is the Eva Unit-02
+        pilot, Soryu Asuka Langley.
+
+#0041  Staff (female) ダミーさん  [voice 31341]
+        You are Asuka-san, right?
+        ▽
+        She is the Eva Unit-02
+        pilot, Soryu Asuka Langley.
+
+#0042  Shinji シンジ  [voice 31290]
+        N-nice to meet you...
+
+#0043  Asuka アスカ  [voice 31303]
+        Huh? What's with you?
+
+#0044  Shinji シンジ  [voice 31291]
+        What's with me? I'm...
+        Shinji... Ikari.
+        ▽
+        Just like you, I'm the
+        Unit-01 pilot. ...I guess.
+
+#0045  Asuka アスカ  [voice 31304]
+        Huh? You are the Unit-01 pilot?
+        The rumored Third Child?
+
+#0046  Shinji シンジ  [voice 31293]
+        ...Yeah, that's right.
+
+#0047  Asuka アスカ  [voice 31305]
+        What a boring kid~. I'm
+        so disappointed that this
+        is the Third Child.
+
+#0048  --- one of the next 3 lines plays  [cmd 5]
+
+#0049  Misato ミサト  [voice 31322]
+        Is that so? But he piloted
+        the Eva in actual combat
+        without any training.
+
+#0050  Ritsuko リツコ  [voice 31331]
+        Is that so? But he piloted
+        the Eva in actual combat
+        without any training.
+
+#0051  Staff (female) ダミーさん  [voice 31343]
+        Oh, but... He was able to
+        pilot the Eva in actual
+        combat without any training.
+
+#0052  Asuka アスカ  [voice 31306]
+        Heh, is that so. But how does
+        that compare to my Unit-02?
+
+#0053  Asuka アスカ  [voice 31307]
+        My Unit-02 is the world's
+        first real Evangelion
+        built for actual combat.
+        ▽
+        It's in a different class
+        from your Unit-01 and Unit-00!
+
+#0054  --- one of the next 3 lines plays  [cmd 5]
+
+#0055  Misato ミサト  [voice 31323]
+        Oh right, Unit-02. Can you show
+        me? Show me around, please.
+
+#0056  Ritsuko リツコ  [voice 31332]
+        Oh right, Asuka, can
+        you guide us to Unit-02?
+        ▽
+        I'd like to do a
+        general check on it.
+
+#0057  Staff (female) ダミーさん  [voice 31344]
+        Oh right, where is Unit-02? I'd
+        like to take a look at it...
+
+#0058  Asuka アスカ  [voice 31309]
+        ...It's just over there.
+        I'll show you, follow me.
+
+#0071  --- [cmd 135: 509]
+
+#0075  --- one of the next 3 lines plays  [cmd 5]
+
+#0076  Misato ミサト  [voice 31324]
+        Ah~, that hurt... What was that...
+        Wait, isn't that an Angel!?
+        ▽
+        Targeting this ship and
+        not headquarters...?
+
+#0077  Ritsuko リツコ  [voice 31334]
+        It's an Angel...!! No way,
+        targeting this ship... I
+        see, it's after Unit-02!
+
+#0078  Staff (female) ダミーさん  [voice 31345]
+        That sound just now was an attack
+        from the Angel. To think it would
+        target this ship of all things...
+
+#0081  --- one of the next 3 lines plays  [cmd 5]
+
+#0082  Misato ミサト  [voice 31326]
+        If it's come to this, we have no
+        choice but to activate Unit-02 and
+        repel the Angel!! Got it, Asuka!!
+
+#0083  Ritsuko リツコ  [voice 31335]
+        If we don't hurry, the
+        next attack will come.
+        ▽
+        Asuka, change into your
+        plugsuit immediately!! Prepare
+        Unit-02 for activation.
+
+#0084  Staff (female) ダミーさん  [voice 31346]
+        It's a gamble... Either
+        way, we can't defeat the
+        Angel without an Eva.
+        ▽
+        If it's come to this, we have no
+        choice but to activate Unit-02.
+
+#0085  Asuka アスカ  [voice 31310]
+        That's the spirit!
+        Well then, here I go~!!
+
+#0086  --- IF [cmd 22: Shinji] go to #0087, else go to #0092
+
+#0089  Shinji シンジ  [voice 31294]
+        W-w-wait... Why am I changing
+        into a plugsuit too~?
+
+#0091  Asuka アスカ  [voice 31311]
+        Are you stupid? It's
+        obvious! We're going to
+        defeat it with Unit-02!
+
+#0092  --- IF [cmd 22: Shinji] go to #0095, else go to #0093
+
+#0094  Asuka アスカ  [voice 31312]
+        Finally, the time has
+        come. ...Asuka, let's go.
+
+#0095  --- IF [cmd 22: Shinji] go to #0096, else go to #0101
+
+#0099  Shinji シンジ  [voice 31295]
+        It's coming!! Ah,
+        but the weapon...
+
+#0101  --- IF [cmd 22: Shinji] go to #0109, else go to #0102
+
+#0102  --- IF [cmd 22: Ritsuko] go to #0103, else go to #0109
+
+#0107  Ritsuko リツコ  [voice 31337]
+        It's coming. But, Asuka,
+        what about your weapon!?
+
+#0109  --- IF [cmd 22: Shinji] go to #0117, else go to #0110
+
+#0110  --- IF [cmd 22: Ritsuko] go to #0117, else go to #0111
+
+#0115  Staff (female) ダミーさん  [voice 31348]
+        It's coming. Ah, but the weapon...
+
+#0119  Asuka アスカ  [voice 31313]
+        Ha! Something like this is easy
+        if I have the Progressive Knife!
+
+#0120  Asuka アスカ  [voice 31314]
+        Now, come on! I'll slice
+        you into three pieces!!
+
+======================================================================
+S003  Rei, Beyond the Heart (Rei play)
+======================================================================
+
+#0005  Rei レイ  [voice 31349]
+        Morning of waking.
+        ▽
+        Light seen for the first time.
+        ▽
+        Flowing water. Dripping water.
+
+#0019  Rei レイ  [voice 31352]
+        Water flowing again,
+        drawing a vortex.
+
+#0025  Rei レイ  [voice 31353]
+        Drifting...
+        ▽
+        Connecting...
+        ▽
+        Opening...
+        ▽
+        Sinking...
+        ▽
+        Floating...
+
+#0032  Rei レイ  [voice 31358]
+        I disappear.
+        ▽
+        I am born.
+        ▽
+        Am I living? Living here
+        for a while longer. Who
+        made me like this...?
+
+#0034  Rei レイ  [voice 31361]
+        Who is there?
+        ▽
+        Who is calling me?
+        ▽
+        Who?
+        ▽
+        Who?
+
+#0067  Rei レイ  [voice 31365]
+        ...Who?
+
+#0073  Rei レイ  [voice 31366]
+        ...Morning?
+        ▽
+        After the activation experiment,
+        how long... was I asleep...?
+        ▽
+        ......
+        ▽
+        ...I must go soon.
+
+======================================================================
+S004  The Final Envoy (Kaworu play)
+======================================================================
+
+#0004  Shinji シンジ  [voice 31370]
+        Both Toji and Kensuke lost
+        their homes and went somewhere.
+        ▽
+        My friends... the people
+        I could call friends
+        are gone... everyone.
+        ▽
+        Mother, Asuka, Misato-san. What
+        should I... what should I do...?
+
+#0009  Kaworu カヲル  [voice 31386]
+        Singing is wonderful.
+
+#0010  Shinji シンジ  [voice 31373]
+        Eh?
+
+#0011  Kaworu カヲル  [voice 31387]
+        Singing enriches the soul.
+        It's the pinnacle of the
+        culture Lilin created.
+        ▽
+        Don't you think so,
+        Shinji Ikari-kun?
+
+#0012  Shinji シンジ  [voice 31374]
+        My name...?
+
+#0013  Kaworu カヲル  [voice 31389]
+        There's no one who
+        doesn't know it.
+        ▽
+        Excuse me, but I think
+        you should know your own
+        position a little more.
+
+#0014  Shinji シンジ  [voice 31375]
+        Is that so? .........Um,
+        who are you?
+
+#0015  Kaworu カヲル  [voice 31390]
+        I'm Kaworu, Kaworu Nagisa.
+        A child planned just like
+        you, the Fifth Child.
+
+#0016  Shinji シンジ  [voice 31376]
+        Fifth Child? You?
+        Um... Nagisa-kun.
+
+#0017  Kaworu カヲル  [voice 31391]
+        Just Kaworu is fine, Ikari-kun.
+
+#0018  Shinji シンジ  [voice 31377]
+        I'm, um, you can just
+        call me Shinji, too.
+
+#0025  Hyuga 日向  [voice 31385]
+        Currently, the Fifth
+        Child seems to be in
+        contact with Shinji-kun.
+
+#0026  Misato ミサト  [voice 31378]
+        What is with this boy's
+        profile sent directly from the
+        Committee...? His background
+        ▽
+        and everything else have been
+        completely erased... It's all
+        a mystery, what does this mean?
+
+#0027  Maya マヤ  [voice 31383]
+        Please look at this data. The
+        data of his sync rate with the
+        Eva shows an abnormal figure...
+        ▽
+        What on earth is this...
+
+#0028  Misato ミサト  [voice 31380]
+        There's no way nothing is
+        going to happen like this...
+        ▽
+        Well, I'll watch him carefully.
+
+#0033  Fuyutsuki 冬月  [voice 31382]
+        A boy sent as a suitable
+        candidate without going
+        through the Marduk Institute...
+
+#0034  Gendo ゲンドウ  [voice 31381]
+        A gift from SEELE, huh...
+        The old men seem to be aiming
+        to accelerate the schedule...
+
+======================================================================
+S005  A Woman's Battle (Misato play)
+======================================================================
+
+#0014  Fuyutsuki 冬月  [voice 31403]
+        ...It's been 15 years.
+
+#0015  Gendo ゲンドウ  [voice 31401]
+        Ah, there is no
+        mistake. It's an Angel.
+
+#0022  Misato ミサト  [voice 31393]
+        Shinji Ikari, right?
+        Sorry, kept you waiting!!
+
+#0023  Shinji シンジ  [voice 31392]
+        ...U-u-u-um.
+
+#0024  Misato ミサト  [voice 31394]
+        I'm Misato, Misato Katsuragi.
+        I came to pick you up. Get in!!
+
+#0041  Misato ミサト  [voice 31395]
+        I'm Misato Katsuragi.
+        ▽
+        Belonging to the Special
+        Agency NERV, Tactical
+        Operations Department,
+        ▽
+        Operations Bureau, Section 1.
+
+#0043  Misato ミサト  [voice 31397]
+        I lost my father in the
+        Second Impact, and then
+        I joined NERV to defeat
+        ▽
+        the Angels attacking
+        again after 15 years.
+
+#0048  Misato ミサト  [voice 31398]
+        You mustn't run away. From
+        your father... and most
+        of all, from yourself.
+
+#0051  --- [cmd 135: 301]
+
+#0056  Misato ミサト  [voice 31399]
+        You don't mind, do you?
+
+#0058  Gendo ゲンドウ  [voice 31402]
+        Of course not. Unless we defeat
+        the Angels, we have no future.
+
+#0060  --- [cmd 135: 303]
+
+#0061  --- [cmd 135: 304]
+
+#0064  Misato ミサト  [voice 31400]
+        My battle begins...
+
+======================================================================
+S006  Another World (Shinji play)
+======================================================================
+
+#0001  Narration ナレーション
+        The world you are about to
+        experience is another world, one
+        without the Angels, the enemies of
+        ▽
+        humanity. Although nothing special
+        happens, a peaceful time is
+        promised. A peaceful daily life...
+
+#0007  Asuka アスカ  [voice 31410]
+        Shinji, Shiiin-jiii! How
+        long are you going to
+        sleep, stupid Shinji!!
+        ▽
+        Alright, yah!!
+
+#0008  --- [cmd 135: 512]
+
+#0010  --- [cmd 135: 504]
+
+#0011  Shinji シンジ  [voice 31404]
+        Guh!? Ouch, ouch,
+        ouch... That hurt.
+
+#0014  Asuka アスカ  [voice 31412]
+        Are you awake now?
+
+#0015  Shinji シンジ  [voice 31405]
+        Soryu...?
+
+#0016  Asuka アスカ  [voice 31413]
+        I told you, just Asuka is fine.
+
+#0017  Misato ミサト  [voice 31416]
+        Lively from the morning, I see.
+        OK, OK, that's a good thing.
+        ▽
+        Asuka, how is school in Japan?
+
+#0018  Asuka アスカ  [voice 31414]
+        Well, it's just right
+        for studying Japanese.
+        ▽
+        My goal is study abroad
+        for language, so I don't
+        care about other studies.
+
+#0020  Shinji シンジ  [voice 31406]
+        Soryu... I mean, Asuka, and I
+        are boarding at Misato-san's
+        house. It hasn't been long since
+        ▽
+        I came here, but we managed to
+        get along well, and I made friends
+        at school too. Unlike the house I
+        ▽
+        was fostered in before, it's very
+        lively here. But living with two
+        women is still a bit unsettling...
+
+======================================================================
+S007  Angel Buster (Kaworu play)
+======================================================================
+
+#0004  Misato ミサト  [voice 31418]
+        We will now report
+        the battle results.
+
+#0008  Misato ミサト  [voice 31419]
+        The 3rd Angel
+
+#0012  Misato ミサト  [voice 31420]
+        Tabris
+
+#0016  Misato ミサト  [voice 31421]
+        The true identity of
+        the Angel that suddenly
+        appeared in Central Dogma
+
+#0022  Misato ミサト  [voice 31422]
+        was found to be the Fifth
+        Child, Kaworu Nagisa.
+
+#0028  Misato ミサト  [voice 31423]
+        The target advanced
+        aiming for Terminal Dogma.
+
+#0035  Misato ミサト  [voice 31424]
+        Unit-01 pilot Shinji Ikari
+        and Unit-03 pilot Toji
+        Suzuhara pursued the target.
+
+#0039  Misato ミサト  [voice 31425]
+        They succeeded in making contact
+        and tried to persuade the target.
+
+#0044  Misato ミサト  [voice 31426]
+        As a result, both Shinji Ikari
+        and Toji Suzuhara succeeded
+        in persuading the target.
+
+#0050  Misato ミサト  [voice 31427]
+        From now on, Kaworu
+        Nagisa will continue
+
+#0054  Misato ミサト  [voice 31428]
+        as the Fifth Child
+        and Eva pilot as before.
+
+#0060  --- one of the next 1 lines plays  [cmd 5]
+
+#0061  Misato ミサト  [voice 31429]
+        This concludes the report.
+
+======================================================================
+S008  Tokita Again (Toji play)
+======================================================================
+
+#0002  Toji トウジ  [voice 31438]
+        So this place stayed
+        safe all along...
+        ▽
+        Even though the Angels
+        are defeated and nothing's
+        attacking anymore...
+        ▽
+        Nobody's ever coming
+        back here, are they?
+
+#0003  Misato ミサト  [voice 31430]
+        Toji-kun...
+
+#0004  Toji トウジ  [voice 31441]
+        Ah, Misato-san. Sorry for
+        acting on my own earlier...
+
+#0005  Misato ミサト  [voice 31431]
+        It's alright. Thanks to you,
+        we defeated all the Angels.
+        ▽
+        Anyway, acting on your own was
+        because of this place, huh?
+
+#0006  Toji トウジ  [voice 31442]
+        Yeah... I wanted to protect it
+        no matter what. This school...
+
+#0007  Misato ミサト  [voice 31433]
+        I see...
+
+#0008  Misato ミサト  [voice 31434]
+        Let's go back. How about
+        dinner with Shinji-kun?
+        Sushi! Delicious sushi!
+
+#0009  Toji トウジ  [voice 31443]
+        Misato-san... what's gonna
+        happen to us from now on?
+
+#0010  Misato ミサト  [voice 31435]
+        ...Who knows. Honestly, I
+        don't know either. Though
+        there's plenty to do.
+        ▽
+        However, the government
+        will pressure us to
+        disband NERV right now.
+        ▽
+        With no Angels left, the Evas
+        are the greatest threat now.
+
+#0011  Toji トウジ  [voice 31444]
+        ......
+
+======================================================================
+S009  VS. SEELE (Kaji play)
+======================================================================
+
+#0008  Kaji 加持  [voice 31453]
+        I'm pursuing those who caused
+        the Second Impact on purpose,
+        and the truth behind them.
+        ▽
+        SEELE, the powerful group said
+        to rule the world since old.
+        ▽
+        And Gendo Ikari, NERV Commander,
+        who has close ties with SEELE.
+        ▽
+        To reach the absolute truth,
+        I had to get close to them...
+
+#0011  Staff (female) ダミーさん  [voice 31471]
+        Here is your ID card
+        for this facility.
+
+#0012  Kaji 加持  [voice 31457]
+        Man, it's like a maze. It'll
+        take a while to get used to.
+
+#0013  Staff (female) ダミーさん  [voice 31472]
+        Well then, please excuse me.
+
+#0014  Kaji 加持  [voice 31458]
+        Thanks for the tour.
+        Here's a tip for your help.
+
+#0015  Staff (female) ダミーさん  [voice 31473]
+        Oh, that won't be necessary.
+
+#0016  Kaji 加持  [voice 31459]
+        How about a thank-you kiss, then?
+
+#0019  --- [cmd 135: 510]
+
+#0020  --- [cmd 135: 512]
+
+#0022  Misato ミサト  [voice 31445]
+        Long time no see. If you've got
+        business, I'll handle it.
+
+#0023  Kaji 加持  [voice 31460]
+        Whoa, don't look so scary...
+        ▽
+        It's been way too long.
+        You've gotten even prettier.
+
+#0024  Misato ミサト  [voice 31446]
+        Still lighthearted as ever,
+        huh? So, what brings you here?
+
+#0025  Kaji 加持  [voice 31462]
+        Commander Ikari assigned me
+        to a temporary transfer here.
+        ▽
+        I'm attached to Special Auditing.
+        ▽
+        Well, let's get along,
+        just like old times.
+
+#0026  Misato ミサト  [voice 31447]
+        Dummy! Don't touch me!!
+
+#0027  Kaji 加持  [voice 31465]
+        I'll go greet Commander Ikari.
+        ▽
+        Once things settle,
+        have a drink with me!
+
+#0028  Misato ミサト  [voice 31448]
+        ...Idiot.
+
+#0033  Kaji 加持  [voice 31467]
+        It's Kaji. I have just arrived.
+
+#0034  Gendo ゲンドウ  [voice 31449]
+        Welcome.
+
+#0035  Fuyutsuki 冬月  [voice 31451]
+        Sorry to call you right
+        after such a long trip.
+
+#0036  Kaji 加持  [voice 31468]
+        Long time no see. I'm
+        here to deliver that item.
+
+#0039  Fuyutsuki 冬月  [voice 31452]
+        So this is Adam...
+
+#0040  Kaji 加持  [voice 31469]
+        Yes, the first human, Adam.
+        ▽
+        He's already restored this far.
+        ▽
+        He's encased in bakelite,
+        but he is alive. No doubt.
+
+#0041  Gendo ゲンドウ  [voice 31450]
+        The key to Human
+        Instrumentality...
+
+======================================================================
+S010  Shibamuratic Balance (Shinji play)
+======================================================================
+
+#0003  Narration ナレーション
+        Choosing this world, you will
+        be appalled by the despair.
+        ▽
+        Yet, you must overcome this and
+        protect humanity from Angels.
+
+======================================================================
+S011  Extra scenario general (all characters)
+======================================================================
+
+#0005  --- one of the next 7 lines plays  [cmd 4]
+
+#0006  Keel キール  [voice 23133]
+        The Angel appearance we feared
+        has finally become a reality.
+
+#0007  Committee member A 委員会Ａ  [voice 23141]
+        Well, as expected,
+        the world is in chaos.
+
+#0008  Committee member B 委員会Ｂ  [voice 23146]
+        Hmph. Just like 15 years ago.
+
+#0009  Committee member C 委員会Ｃ  [voice 23149]
+        When facing the unforeseen,
+        humans have always panicked.
+
+#0010  Committee member D 委員会Ｄ  [voice 23151]
+        Gestalt collapse,
+        is it? Only natural.
+
+#0011  Keel キール  [voice 23134]
+        Even so, we can't just do nothing.
+
+#0012  Committee member A 委員会Ａ  [voice 23142]
+        Indeed. Even Eva's existence
+        is now public knowledge.
+        ▽
+        Some of NERV's hidden operations
+        must now be made public too.
+
+#0014  Gendo ゲンドウ  [voice 23117]
+        The Angel's identity and cause.
+        There is so much to announce.
+
+#0015  Committee member B 委員会Ｂ  [voice 23147]
+        Hahaha! Without knowing
+        their true nature?
+
+#0016  Gendo ゲンドウ  [voice 23118]
+        The truth remains
+        hidden, of course.
+        ▽
+        However, NERV has prepared
+        countless dummy scenarios.
+
+#0017  Committee member C 委員会Ｃ  [voice 23150]
+        To think they'd appear again.
+
+#0018  Committee member A 委員会Ａ  [voice 23144]
+        Ironically, we've invested
+        heavily just for this moment.
+
+#0019  Committee member D 委員会Ｄ  [voice 23152]
+        Indeed. We couldn't afford
+        for them not to show up.
+
+#0020  Committee member B 委員会Ｂ  [voice 23148]
+        NERV and the Evas weren't
+        a waste after all.
+
+#0022  Keel キール  [voice 23135]
+        That remains to be seen. If
+        useless, it's all the same.
+        ▽
+        Either way, we cannot
+        repeat Second Impact.
+        ▽
+        That tragedy must
+        not happen again.
+
+#0023  Committee member A 委員会Ａ  [voice 23145]
+        Agreed. But what about the
+        time, people, and funding?
+
+#0024  Committee member D 委員会Ｄ  [voice 23153]
+        A real headache, isn't it.
+
+#0025  Keel キール  [voice 23138]
+        Thank you for your work. The
+        rest is the Committee's job.
+        ▽
+        NERV has been granted
+        vast authority.
+        ▽
+        We expect great results.
+
+#0027  Gendo ゲンドウ  [voice 23120]
+        Understood.
+
+#0040  Gendo ゲンドウ  [voice 31474]
+        Yui...
+        ▽
+        Everything starts now.
+
+#0041  Gendo ゲンドウ
+        ...........
+
+======================================================================
+S012
+======================================================================
+
+#0002  Narration ナレーション
+        Ahead lies a life where you
+        swap lives with someone else.
+        ▽
+        Or, you can choose to live
+        the same life all over again.
+        ▽
+        And in search of complementation,
+        another possibility is tested...
+

@@ -1,0 +1,1092 @@
+### F041  カヲル登場   [Free mode event]
+[F041-0006] Narration
+JP: どこかから歌が聞こえる…。
+EN: I hear singing from somewhere...
+[F041-0010] Kaworu
+JP: 歌はいいね。
+EN: Singing is wonderful.
+[F041-0012] Shinji
+JP: え？
+EN: Eh?
+[F041-0013] Asuka
+JP: 今の歌、アンタなの？
+EN: Were you the one singing just now?
+[F041-0014] Rei
+JP: あなた、誰？
+EN: Who are you?
+[F041-0015] Toji
+JP: お前、誰やねん…。
+EN: Who the hell are you...?
+[F041-0016] Kaworu
+JP: 歌は心を潤してくれる…。
+EN: Singing brings joy to the soul...
+[F041-0018] Kaworu
+JP: そう思わないかい、碇シンジ君。
+EN: Don't you think so,↵Shinji Ikari-kun?
+[F041-0020] Kaworu
+JP: そう思わないかい、アスカさん。
+EN: Don't you think so, Asuka-san?
+[F041-0022] Kaworu
+JP: そう思わないかい、ファースト。
+EN: Don't you think so, First?
+[F041-0024] Kaworu
+JP: そう思わないかい、鈴原トウジ君。
+EN: Don't you think so,↵Toji Suzuhara-kun?
+[F041-0026] Shinji
+JP: ど、どうして僕の名を？
+EN: H-How do you know my name?
+[F041-0027] Asuka
+JP: ちょっと、↵そーゆーアンタは何モンなのよ？
+EN: Hey, who the heck are you↵supposed to be, anyway?
+[F041-0028] Rei
+JP: あなた、私と同じ匂いがする…。↵一体、誰…？
+EN: You... smell the same as me...↵Who on earth are you...?
+[F041-0029] Toji
+JP: ワイを知っとう…て。↵何や、お前誰なん？
+EN: You know me...? What's up↵with that, who are you?
+[F041-0030] Kaworu
+JP: 僕は渚カヲル、↵君と同じ選ばれた子供さ。
+EN: I'm Kaworu Nagisa. I'm a↵chosen child, just like you.
+[F041-0032] Shinji
+JP: 渚…くん？
+EN: Nagisa... kun?
+[F041-0033] Asuka
+JP: 渚カヲルぅ？
+EN: Kaworu Nagisaa?
+[F041-0034] Rei
+JP: 渚、カヲル…？↵あなたもエヴァのパイロットなのね。
+EN: Kaworu... Nagisa...? So↵you're an Eva pilot too.
+[F041-0035] Toji
+JP: 何や…、↵っちゅう事はパイロットかいな。▽↵えーと…、渚…。
+EN: What... so that means↵you're a pilot, huh.▽↵Let's see... Nagisa...
+[F041-0036] Kaworu
+JP: カヲルでいいよ、今後とも宜しく。
+EN: Kaworu is fine. I look↵forward to working with you.
+[F041-0041] Misato
+JP: 委員会が直に送ってきた、↵この少年の資料は何…？↵経歴その他、全てが抹消済み…。
+EN: What is this boy's file, sent↵directly from the Committee...?▽↵His background and everything↵else have been erased...
+[F041-0042] Ritsuko
+JP: 渚カヲル…。↵わかっているのは、生年月日が↵セカンドインパクトと同一日。
+EN: Kaworu Nagisa... All↵that's known is that his↵date of birth is the exact▽↵same day as the Second Impact.
+[F041-0043] Maya
+JP: このデータ…、彼のエヴァとの↵シンクロ率のデータが↵異常な数値を示している…。▽↵これは一体…。
+EN: This data... His Eva↵synchronization rate data is↵showing abnormal numbers...▽↵What on earth is this...
+[F041-0044] Hyuga
+JP: 現在、彼は他のパイロットと↵接触中の模様…か。
+EN: It appears he's currently in↵contact with the other pilots...
+[F041-0045] Misato
+JP: このまま何も起きないわけは↵ないわね…。
+EN: There's no way nothing's↵gonna happen at this rate...
+[F041-0046] Fuyutsuki
+JP: マルドゥック機関を通さず↵適任者として送り込まれた少年…。↵ふに落ちんな。
+EN: A boy sent in as a qualified↵person without going through↵the Marduk Institute...▽↵It doesn't make sense.
+[F041-0047] Gendo
+JP: ゼーレからの贈り物か…。↵計画の前倒しを老人は↵狙っているようだ…。
+EN: A gift from SEELE, huh... It↵seems the old men are aiming↵to push the plan forward...
+[F041-0058] Narration
+JP: どこかから歌が聞こえる…。
+EN: I hear singing from somewhere...
+[F041-0061] Kaworu
+JP: 歌はいいね。
+EN: Singing is wonderful.
+[F041-0063] Shinji
+JP: え？
+EN: Eh?
+[F041-0064] Asuka
+JP: 今の歌、アンタなの？
+EN: Were you the one singing just now?
+[F041-0065] Rei
+JP: あなた、誰？
+EN: Who are you?
+[F041-0066] Toji
+JP: お前、誰やねん…。
+EN: Who the hell are you...?
+[F041-0067] Kaworu
+JP: 歌は心を潤してくれる…。
+EN: Singing brings joy to the soul...
+[F041-0068] Kaworu
+JP: 僕は渚カヲル、↵君と同じ選ばれた子供さ。
+EN: I'm Kaworu Nagisa. I'm a↵chosen child, just like you.
+[F041-0073] Misato
+JP: 委員会が直に送ってきた、↵この少年の資料は何…？↵経歴その他、全てが抹消済み…。
+EN: What is this boy's file, sent↵directly from the Committee...?▽↵His background and everything↵else have been erased...
+[F041-0074] Ritsuko
+JP: 渚カヲル…。↵わかっているのは、生年月日が↵セカンドインパクトと同一日。
+EN: Kaworu Nagisa... All↵that's known is that his↵date of birth is the exact▽↵same day as the Second Impact.
+[F041-0075] Maya
+JP: このデータ…、彼のエヴァとの↵シンクロ率のデータが↵異常な数値を示している…。▽↵これは一体…。
+EN: This data... His Eva↵synchronization rate data is↵showing abnormal numbers...▽↵What on earth is this...
+[F041-0076] Hyuga
+JP: 現在、彼は他のパイロットと↵接触中の模様…か。
+EN: It appears he's currently in↵contact with the other pilots...
+[F041-0077] Misato
+JP: このまま何も起きないわけは↵ないわね…。
+EN: There's no way nothing's↵gonna happen at this rate...
+[F041-0078] Fuyutsuki
+JP: マルドゥック機関を通さず↵適任者として送り込まれた少年…。↵ふに落ちんな。
+EN: A boy sent in as a qualified↵person without going through↵the Marduk Institute...▽↵It doesn't make sense.
+[F041-0079] Gendo
+JP: ゼーレからの贈り物か…。↵計画の前倒しを老人は↵狙っているようだ…。
+EN: A gift from SEELE, huh... It↵seems the old men are aiming↵to push the plan forward...
+[F041-0086] Narration
+JP: どこかから歌が聞こえる…。
+EN: I hear singing from somewhere...
+[F041-0089] Kaworu
+JP: 歌はいいね。
+EN: Singing is wonderful.
+[F041-0091] Shinji
+JP: え？
+EN: Eh?
+[F041-0092] Asuka
+JP: 今の歌、アンタなの？
+EN: Were you the one singing just now?
+[F041-0093] Rei
+JP: あなた、誰？
+EN: Who are you?
+[F041-0094] Toji
+JP: お前、誰やねん…。
+EN: Who the hell are you...?
+[F041-0095] Kaworu
+JP: 歌は心を潤してくれる…。
+EN: Singing brings joy to the soul...
+[F041-0096] Kaworu
+JP: 僕は渚カヲル、↵君と同じ選ばれた子供さ。
+EN: I'm Kaworu Nagisa. I'm a↵chosen child, just like you.
+[F041-0101] Misato
+JP: 委員会が直に送ってきた、↵この少年の資料は何…？↵経歴その他、全てが抹消済み…。
+EN: What is this boy's file, sent↵directly from the Committee...?▽↵His background and everything↵else have been erased...
+[F041-0102] Ritsuko
+JP: 渚カヲル…。↵わかっているのは、生年月日が↵セカンドインパクトと同一日。
+EN: Kaworu Nagisa... All↵that's known is that his↵date of birth is the exact▽↵same day as the Second Impact.
+[F041-0103] Maya
+JP: このデータ…、彼のエヴァとの↵シンクロ率のデータが↵異常な数値を示している…。▽↵これは一体…。
+EN: This data... His Eva↵synchronization rate data is↵showing abnormal numbers...▽↵What on earth is this...
+[F041-0104] Hyuga
+JP: 現在、彼は他のパイロットと↵接触中の模様…か。
+EN: It appears he's currently in↵contact with the other pilots...
+[F041-0105] Misato
+JP: このまま何も起きないわけは↵ないわね…。
+EN: There's no way nothing's↵gonna happen at this rate...
+[F041-0106] Fuyutsuki
+JP: マルドゥック機関を通さず↵適任者として送り込まれた少年…。↵ふに落ちんな。
+EN: A boy sent in as a qualified↵person without going through↵the Marduk Institute...▽↵It doesn't make sense.
+[F041-0107] Gendo
+JP: ゼーレからの贈り物か…。↵計画の前倒しを老人は↵狙っているようだ…。
+EN: A gift from SEELE, huh... It↵seems the old men are aiming↵to push the plan forward...
+[F041-0110] Kaji
+JP: こいつはシナリオにない展開だな。↵嗅ぎまわるより、↵接触をとってみる方が早いか…。
+EN: This development↵isn't in the scenario.▽↵Rather than sniffing around, it↵might be faster to make contact...
+[F041-0117] Narration
+JP: どこかから歌が聞こえる…。
+EN: I hear singing from somewhere...
+[F041-0120] Kaworu
+JP: 歌はいいね。
+EN: Singing is wonderful.
+[F041-0122] Shinji
+JP: え？
+EN: Eh?
+[F041-0123] Asuka
+JP: 今の歌、アンタなの？
+EN: Were you the one singing just now?
+[F041-0124] Rei
+JP: あなた、誰？
+EN: Who are you?
+[F041-0125] Toji
+JP: お前、誰やねん…。
+EN: Who the hell are you...?
+[F041-0126] Kaworu
+JP: 歌は心を潤してくれる…。
+EN: Singing brings joy to the soul...
+[F041-0131] Misato
+JP: 委員会が直に送ってきた、↵この少年の資料は何…？↵経歴その他、全てが抹消済み…。
+EN: What is this boy's file, sent↵directly from the Committee...?▽↵His background and everything↵else have been erased...
+[F041-0132] Ritsuko
+JP: 渚カヲル…。↵わかっているのは、生年月日が↵セカンドインパクトと同一日。
+EN: Kaworu Nagisa... All↵that's known is that his↵date of birth is the exact▽↵same day as the Second Impact.
+[F041-0133] Maya
+JP: このデータ…、彼のエヴァとの↵シンクロ率のデータが↵異常な数値を示している…。▽↵これは一体…。
+EN: This data... His Eva↵synchronization rate data is↵showing abnormal numbers...▽↵What on earth is this...
+[F041-0134] Hyuga
+JP: 現在、彼は他のパイロットと↵接触中の模様…か。
+EN: It appears he's currently in↵contact with the other pilots...
+[F041-0135] Misato
+JP: このまま何も起きないわけは↵ないわね…。
+EN: There's no way nothing's↵gonna happen at this rate...
+[F041-0141] Fuyutsuki
+JP: マルドゥック機関を通さず↵適任者として送り込まれた少年…。↵ふに落ちんな。
+EN: A boy sent in as a qualified↵person without going through↵the Marduk Institute...▽↵It doesn't make sense.
+[F041-0142] Gendo
+JP: ゼーレからの贈り物か…。↵計画の前倒しを老人は↵狙っているようだ…。
+EN: A gift from SEELE, huh... It↵seems the old men are aiming↵to push the plan forward...
+
+### F042  戦略自衛隊侵入（ネルフ職員用）   [Free mode event]
+[F042-0008] Hyuga
+JP: 先程、第２東京から↵Ａ－８０１が出ました。▽↵特務機関ネルフの特例による↵法的保護の破棄。▽↵及び指揮権の日本国政府への↵委譲です。
+EN: Just now, A-801 was↵issued from Tokyo-2.▽↵Abolition of NERV's↵special legal protection.▽↵And the transfer of command↵to the Japanese government.
+[F042-0009] Aoba
+JP: 先程、第２東京から↵Ａ－８０１が出ました。▽↵特務機関ネルフの特例による↵法的保護の破棄。▽↵及び指揮権の日本国政府への↵委譲です。
+EN: Just now, A-801 was↵issued from Tokyo-2.▽↵Abolition of NERV's↵special legal protection.▽↵And the transfer of command↵to the Japanese government.
+[F042-0010] Maya
+JP: 先程、第２東京から↵Ａ－８０１が出ました。▽↵特務機関ネルフの特例による↵法的保護の破棄。▽↵及び指揮権の日本国政府への↵委譲です。
+EN: Just now, A-801 was↵issued from Tokyo-2.▽↵Abolition of NERV's↵special legal protection.▽↵And the transfer of command↵to the Japanese government.
+[F042-0011] Staff (female)
+JP: 先程、第２東京から↵Ａ－８０１が出ました。▽↵特務機関ネルフの特例による↵法的保護の破棄。▽↵及び指揮権の日本国政府への↵委譲です。
+EN: Just now, A-801 was↵issued from Tokyo-2.▽↵Abolition of NERV's↵special legal protection.▽↵And the transfer of command↵to the Japanese government.
+[F042-0013] Fuyutsuki
+JP: やはり人間の敵は、↵同じ人間だったか…。
+EN: So the enemy of humanity was↵other humans after all...
+[F042-0014] Gendo
+JP: やはり人間の敵は、↵同じ人間だったか…。
+EN: So the enemy of humanity was↵other humans after all...
+[F042-0015] Misato
+JP: やはり人間の敵は、↵同じ人間だったか…。
+EN: So the enemy of humanity was↵other humans after all...
+[F042-0016] Hyuga
+JP: 人間の敵は、↵同じ人間って事だったのか…。
+EN: So humanity's enemy was↵other humans after all...
+[F042-0017] Aoba
+JP: 人間の敵は、↵同じ人間って事だったのか…。
+EN: So humanity's enemy was↵other humans after all...
+[F042-0018] Maya
+JP: 人間の敵は、↵同じ人間って事なの…。
+EN: So the enemy of humanity↵is other humans...
+[F042-0019] Ritsuko
+JP: やはり人間の敵は、↵同じ人間だったようね…。
+EN: It seems the enemy of humanity↵was other humans after all...
+[F042-0020] Kaji
+JP: やはり人間の敵は、↵同じ人間だったか…。
+EN: So the enemy of humanity was↵other humans after all...
+[F042-0021] Staff (male)
+JP: やはり人間の敵は、↵同じ人間だったか…。
+EN: So the enemy of humanity was↵other humans after all...
+[F042-0069] Hyuga
+JP: 通信が不可能な施設が↵次々と増えています！
+EN: Facilities we cannot↵communicate with are↵increasing one after another!
+[F042-0070] Staff (female)
+JP: 通信が不可能な施設が↵次々と増えています！
+EN: Facilities we cannot↵communicate with are↵increasing one after another!
+[F042-0072] Aoba
+JP: 進入者の数が多すぎます！↵全てを把握できません！
+EN: Too many intruders! We can't↵keep track of everything!
+[F042-0073] Staff (male)
+JP: 進入者の数が多すぎます！↵全てを把握できません！
+EN: Too many intruders! We can't↵keep track of everything!
+[F042-0077] Aoba
+JP: 地下、第３隔壁破壊。↵第二層に侵入されました。
+EN: Underground, 3rd bulkhead↵destroyed. They have↵invaded the second level.
+[F042-0078] Staff (female)
+JP: 地下、第３隔壁破壊。↵第二層に侵入されました。
+EN: Underground, 3rd bulkhead↵destroyed. They have↵invaded the second level.
+[F042-0080] Misato
+JP: 戦自、約一個師団の投入か。↵占拠は時間の問題のようね。
+EN: JSSDF has deployed about↵one division. Occupation↵is only a matter of time.
+[F042-0081] Fuyutsuki
+JP: 戦自、約一個師団の投入か。↵占拠は時間の問題だな。
+EN: JSSDF has deployed about↵one division. Occupation↵is only a matter of time.
+[F042-0082] Staff (male)
+JP: 戦自、約一個師団の投入か。↵占拠は時間の問題のようだな。
+EN: JSSDF has deployed about↵one division. Occupation↵is only a matter of time.
+[F042-0083] Announcement (female voice)
+JP: 第３ハブステーションの爆発を確認。↵死者多数、損害不明。
+EN: Explosion confirmed at↵the 3rd hub station. Many↵dead, damage unknown.
+[F042-0091] Hyuga
+JP: チッ、とうとうここまで…。
+EN: Tsk, finally this far...
+[F042-0092] Fuyutsuki
+JP: いかん、↵やつらはここのマギが狙いだ。
+EN: This is bad, they are↵targeting the MAGI here.
+[F042-0093] Aoba
+JP: もう、ここまで来たのか！？
+EN: They've already come this far!?
+[F042-0094] Staff (male)
+JP: くそぅ、来やがった…！！
+EN: Damn it, they're here...!!
+[F042-0097] JSSDF soldier
+JP: 第１発令所に到着。↵これよりＢＣ兵器を使用する。
+EN: Arrived at Command Center 1.↵We will now use BC weapons.
+[F042-0099] Aoba
+JP: マギを無傷で手に↵入れるつもりだな…。↵クソッ…！！
+EN: They plan to capture the↵MAGI intact... Damn it...!!
+[F042-0100] Hyuga
+JP: 何てやつらだ、このままでは↵マギを奪われてしまう。↵そんな事になったら…。
+EN: Horrible bastards, at this↵rate they'll steal the↵MAGI. If that happens...
+[F042-0101] Fuyutsuki
+JP: マギをやつらに渡してはならん。
+EN: We must not hand over↵the MAGI to them.
+[F042-0102] Staff (male)
+JP: ＢＣ兵器だって…？↵くそ、マギが狙いか…。
+EN: BC weapons...? Damn, are↵they after the MAGI...?
+[F042-0103] Announcement (female voice)
+JP: ターミナルドグマ、↵制圧され…　　　　　　　　　　　↵　　　　　　　　
+EN: Terminal Dogma, suppressed...
+[F042-0106] Fuyutsuki
+JP: これ以上先に進ませるな！！↵奴らにサードインパクトを↵起こさせるつもりはない。▽↵本部ごと自爆させろ！！
+EN: Don't let them go any further!! We↵won't let them cause Third Impact.▽↵Blow up the entire HQ!!
+[F042-0107] Misato
+JP: まずいわ、ヘブンズドアも↵時間の問題よ。▽↵こうなったら、本部ごと自爆よ！↵みんな、覚悟はいい？
+EN: This is bad, Heaven's Door↵is only a matter of time.▽↵At this rate, we self-destruct↵with the headquarters!↵Is everyone prepared?
+[F042-0108] Ritsuko
+JP: ヘブンズドアを目指しているのね。▽↵アレが奴らの手に渡れば、↵人為的にサードインパクトを↵引き起こされるわ！！▽↵自爆装置を発動させて、↵今すぐに！！
+EN: They're aiming for Heaven's Door.▽↵If that falls into their↵hands, they'll artificially↵trigger Third Impact!!▽↵Activate the self-destruct↵device, right now!!
+[F042-0109] Staff (female)
+JP: ここを自爆させましょう。↵それしかありません。
+EN: Let's self-destruct this↵place. That's the only way.
+[F042-0112] Maya
+JP: わかりました…、うっ…。↵ＢＣ兵器が、ここまで…。
+EN: Understood... *cough*...↵BC weapons, this far...
+[F042-0113] Hyuga
+JP: 了解。▽↵…う、かはぁっ！？↵しまった、ＢＣ兵器が、↵…もうここまで。
+EN: Roger.▽↵...Ugh, *cough*!? Damn it, BC↵weapons... already this far.
+[F042-0114] Aoba
+JP: わかりました。▽↵う…、ぐあぁっ…。↵ＢＣ兵器が…。
+EN: Understood.▽↵Ugh... aaargh... The BC weapons...
+[F042-0115] Staff (male)
+JP: うー…、ごほっ、ごほ…。↵ＢＣ兵器…、い、息が…。
+EN: Ugh... *cough*, *cough*... BC↵weapons... I, I can't breathe...
+[F042-0117] Announcement (female voice)
+JP: 自爆装置、発動しました。↵爆破予定まで、あと６０秒…。
+EN: Self-destruct device,↵activated. 60 seconds↵until scheduled blast...
+[F042-0119] Hyuga
+JP: へっ、へへへ…、↵こっちの…勝ちだ…。▽↵う…、っうー…、ごほっ…。▽↵………………………。
+EN: Heh, hehehe... we... win...▽↵Ugh... ugh... *cough*...▽↵...................
+[F042-0120] Aoba
+JP: へっ、…渡さねえ、↵…お前達には…、何も…。▽↵…ぐ………、ぐあぁ…ぁ…。▽↵…………………………。
+EN: Heh... I won't hand it over...↵to you guys... nothing...▽↵...guh... aaargh...▽↵....................
+[F042-0121] Maya
+JP: はぁ…、はぁ…、↵ここは私達の…、↵誰にも…渡さ…ない。▽↵………ううっ、…うぅー…。▽↵……………………………。
+EN: *pant*... *pant*... this is our...↵we won't hand it... to anyone.▽↵...ugh... ugh...▽↵...................
+[F042-0122] Staff (male)
+JP: ざまあ…みやがれ…、↵ふ、ふふふふふ…。▽↵う、げぇっ…、うがぁ…っ。▽↵…………………………。
+EN: Serves you... right...↵ha, hahahaha...▽↵ugh, *cough*... aaargh...▽↵....................
+[F042-0123] Announcement (female voice)
+JP: 爆発まで１０秒、↵８、７、６、５、４、３、２、１
+EN: 10 seconds to blast,↵8, 7, 6, 5, 4, 3, 2, 1
+[F042-0135] Maya
+JP: ネルフ施設内に多数の侵入者あり、↵通信も各所不通です！
+EN: Many intruders inside NERV↵facilities, and communication↵is down in various places!
+[F042-0136] Staff (female)
+JP: ネルフ施設内に多数の侵入者あり、↵通信も各所不通です！
+EN: Many intruders inside NERV↵facilities, and communication↵is down in various places!
+[F042-0141] Misato
+JP: クッ、ネルフの対人施設の予算が↵削られていたのは、このためなのね！
+EN: Ugh, so this is why NERV's↵budget for anti-personnel↵facilities was cut!
+[F042-0142] Staff (male)
+JP: ネルフの対人施設の予算が↵削られていたのは、このためかっ！
+EN: So this is why NERV's budget for↵anti-personnel facilities was cut!
+[F042-0148] Misato
+JP: ある程度ネルフの対人施設は↵機能しているけど…。↵食い止められるかしら…。
+EN: NERV's anti-personnel↵facilities are functioning↵to some extent, but...▽↵I wonder if we can↵hold them back...
+[F042-0149] Staff (male)
+JP: ある程度ネルフの対人施設は↵機能しているはずだが…。↵食い止められるか…。
+EN: NERV's anti-personnel↵facilities should be functioning↵to some extent, but...▽↵Can we hold them back?
+[F042-0155] Misato
+JP: こんな事もあろうかと、↵ネルフの対人防御能力を↵高めていて正解だったわ。
+EN: I'm glad I increased↵NERV's anti-personnel↵defensive capabilities▽↵just in case something↵like this happened.
+[F042-0156] Staff (male)
+JP: こんな事もあろうかと、↵ネルフの対人防御能力を↵高めておいて正解だったな。
+EN: I'm glad I increased↵NERV's anti-personnel↵defensive capabilities▽↵just in case something↵like this happened.
+[F042-0161] Misato
+JP: どんなやつらが侵入しようと、↵心配ないわ！
+EN: No matter who tries to↵invade, don't you worry!
+[F042-0162] Staff (male)
+JP: どんなやつらが侵入しようと、↵心配無用さ！
+EN: No matter who tries to invade,↵there's no need to worry!
+[F042-0174] Fuyutsuki
+JP: とうとう始まったか…。
+EN: So, it has finally begun...
+[F042-0175] Gendo
+JP: いよいよその時が来たようだな、↵後は任せましたよ、冬月先生。
+EN: It seems the time has finally↵come. I'll leave the rest↵to you, Professor Fuyutsuki.
+[F042-0177] Gendo
+JP: いよいよこの時が来たか。
+EN: So the time has finally come.
+[F042-0179] Fuyutsuki
+JP: とうとう始まったか…。
+EN: So, it has finally begun...
+[F042-0190] Maya
+JP: シンジ君が、↵Ｂ地区で孤立しています！
+EN: Shinji is isolated in Area B!
+[F042-0191] Staff (female)
+JP: 初号機パイロット、↵Ｂ地区で孤立しています！
+EN: The Unit-01 pilot is↵isolated in Area B!
+[F042-0194] Maya
+JP: アスカが、↵Ｂ地区で孤立しています！
+EN: Asuka is isolated in Area B!
+[F042-0195] Staff (female)
+JP: 弐号機パイロット、↵Ｂ地区で孤立しています！
+EN: The Unit-02 pilot is↵isolated in Area B!
+[F042-0198] Maya
+JP: トウジ君が、↵Ｂ地区で孤立しています！
+EN: Toji is isolated in Area B!
+[F042-0199] Staff (female)
+JP: 参号機パイロット、↵Ｂ地区で孤立しています！
+EN: The Unit-03 pilot is↵isolated in Area B!
+[F042-0202] Maya
+JP: カヲル君が、↵Ｂ地区で孤立しています！
+EN: Kaworu is isolated in Area B!
+[F042-0203] Staff (female)
+JP: 四号機パイロット、↵Ｂ地区で孤立しています！
+EN: The Unit-04 pilot is↵isolated in Area B!
+[F042-0205] Hyuga
+JP: まずい、↵敵の侵攻ルート上だ！
+EN: This is bad. They're on↵the enemy's invasion route!
+[F042-0206] Aoba
+JP: まずい、↵敵の侵攻ルート上じゃないか！
+EN: This is bad! They're right on↵the enemy's invasion route!
+[F042-0207] Staff (male)
+JP: まずい、↵敵の侵攻ルート上ですよ！
+EN: This is bad! They're on↵the enemy's invasion route!
+[F042-0219] Misato
+JP: 私がパイロットの保護に向かいます。↵後は任せたわよ。
+EN: I'll head out to↵protect the pilot. I'm↵leaving the rest to you.
+[F042-0220] Ritsuko
+JP: 私が行くわ！↵あなた達はここを！！
+EN: I'll go! You guys take↵care of things here!!
+[F042-0221] Hyuga
+JP: 僕が行く。↵あの子をここまで連れてこよう。
+EN: I'll go. I'll bring↵them back here.
+[F042-0222] Aoba
+JP: くそっ、↵俺がパイロットを回収する。
+EN: Damn it! I'll go↵recover the pilot.
+[F042-0223] Maya
+JP: 私が行きます。↵あの子は…、私が連れてきます。
+EN: I'll go. I'll... I'll↵bring them back myself.
+[F042-0228] Fuyutsuki
+JP: 葛城君。
+EN: Katsuragi.
+[F042-0229] Misato
+JP: 了解しました、↵後の指示、よろしくお願いします。
+EN: Understood. Please handle↵the remaining instructions.
+[F042-0231] Fuyutsuki
+JP: 赤木博士。
+EN: Doctor Akagi.
+[F042-0232] Ritsuko
+JP: わかりました、↵あとはお任せします。
+EN: Understood. I'll↵leave the rest to you.
+[F042-0234] Fuyutsuki
+JP: 日向君。
+EN: Hyuga.
+[F042-0235] Hyuga
+JP: はい、僕が行きます。↵みなさんもご無事で。
+EN: Yes, I'll go. I hope the↵rest of you stay safe.
+[F042-0237] Fuyutsuki
+JP: 青葉君。
+EN: Aoba.
+[F042-0238] Aoba
+JP: 了解しました。
+EN: Understood.
+[F042-0240] Fuyutsuki
+JP: 伊吹君。
+EN: Ibuki.
+[F042-0241] Maya
+JP: …わかりました、↵パイロットを救出してまいります。
+EN: ...Understood. I will↵go and rescue the pilot.
+[F042-0245] Staff (male)
+JP: ネルフ直上に、未確認飛行物体↵計９機を確認。
+EN: Nine unidentified flying objects↵confirmed directly above NERV.
+[F042-0246] Fuyutsuki
+JP: 何ッ！？
+EN: What!?
+[F042-0247] Staff (female)
+JP: 量産機！？↵飛行物体は、エヴァシリーズです！
+EN: Mass Production units!? The↵flying objects are the Eva Series!
+[F042-0248] Fuyutsuki
+JP: エヴァシリーズ…、↵完成していたのか！！
+EN: The Eva Series... They↵were already completed!?
+[F042-0254] Hyuga
+JP: パイロット、↵エヴァへのエントリーを確認！
+EN: Pilot entry into↵the Eva confirmed!
+[F042-0255] Aoba
+JP: パイロット、↵エヴァへのエントリーを確認！
+EN: Pilot entry into↵the Eva confirmed!
+[F042-0256] Maya
+JP: パイロット、↵エヴァへのエントリーを確認！
+EN: Pilot entry into↵the Eva confirmed!
+[F042-0257] Staff (male)
+JP: パイロット、↵エヴァへのエントリーを確認！
+EN: Pilot entry into↵the Eva confirmed!
+[F042-0258] Fuyutsuki
+JP: 救出先からの通信は？
+EN: Any communication↵from the rescue team?
+[F042-0259] Staff (female)
+JP: 途絶えました…。↵恐らくは…。
+EN: It's been cut off...↵Most likely...
+[F042-0260] Fuyutsuki
+JP: …そうか。▽↵よし、エヴァを発進させろ。
+EN: ...I see.▽↵All right, launch the Eva.
+[F042-0262] Staff (male)
+JP: パイロット、ケイジに↵到着したそうです。
+EN: It seems the pilot has↵arrived at the cage.
+[F042-0263] Fuyutsuki
+JP: そうか、他には？
+EN: I see. Anything else?
+[F042-0264] Staff (male)
+JP: これより発令所に↵帰還するとの事です！
+EN: They report they are now↵returning to the command center!
+[F042-0265] Fuyutsuki
+JP: わかった。↵よし、エヴァを発進させろ。↵急げ！！
+EN: Understood. All right,↵launch the Eva. Hurry!!
+[F042-0269] Kaji
+JP: いよいよ最後の時が来たようだな。↵俺はここから人類の未来を↵見物させてもらう…。
+EN: It seems the final moment has↵finally come. I'll watch the↵future of humanity from here...
+[F042-0273] Kaworu
+JP: 始まったね…。↵僕は、ここからリリンの未来を↵見ているよ…。
+EN: It has begun... I'll be↵watching the future of↵the Lilin from here...
+[F042-0289] JSSDF soldier
+JP: あそこだ！！
+EN: Over there!!
+[F042-0299] Misato
+JP: …！！
+EN: ...!!
+[F042-0300] Ritsuko
+JP: …！！
+EN: ...!!
+[F042-0301] Hyuga
+JP: …！！
+EN: ...!!
+[F042-0302] Aoba
+JP: …！！
+EN: ...!!
+[F042-0303] Maya
+JP: …！！
+EN: ...!!
+[F042-0308] JSSDF soldier
+JP: 仕留めたか。↵ここはいい、じき爆発予定だ。↵次のブロックへ急げ。
+EN: Did we get 'em? Never mind↵that, this area's about to↵blow. Hurry to the next block!
+[F042-0311] Misato
+JP: 待て…、クッ…。▽↵………………………あ、▽↵………………………。
+EN: Wait... Ugh...▽↵......... Ah... ......
+[F042-0312] Ritsuko
+JP: その先は…、↵その先にはあの子が………。▽↵………………………。
+EN: Beyond there... Beyond↵there is that child...▽↵.........
+[F042-0313] Hyuga
+JP: お…あっ…、▽↵その先…には、↵パイ…ロット…が…。▽↵………………………。
+EN: Ugh... Ah...▽↵Beyond there...↵is... the pi...lot...▽↵.........
+[F042-0314] Aoba
+JP: 何だよ…、↵あと少し…なのによ…。▽↵…かっこ悪ィ…、↵ロックな死に方じゃねぇ…。▽↵………………………。
+EN: What the... Just a little more...↵...How pathetic... This isn't a↵very rock 'n' roll way to die...▽↵.........
+[F042-0315] Maya
+JP: 痛…、痛い…。▽↵痛いよぉ…、お母…さん、↵お母さん…、↵お家、帰れそうに…ない…みたい。▽↵お……母さ…………………。
+EN: It hurts... It hurts...▽↵It hurts... Mo...ther,↵Mother... It doesn't look↵like I'll be able to go home.▽↵Mo.........ther.........
+[F042-0332] JSSDF soldier
+JP: あそこだ、逃がすな！！
+EN: There! Don't let them escape!!
+[F042-0342] Misato
+JP: …！！
+EN: ...!!
+[F042-0343] Ritsuko
+JP: …！！
+EN: ...!!
+[F042-0344] Hyuga
+JP: …！！
+EN: ...!!
+[F042-0345] Aoba
+JP: …！！
+EN: ...!!
+[F042-0346] Maya
+JP: …！！
+EN: ...!!
+[F042-0361] Misato
+JP: 悪いわね、こっちゃ死ぬわけには↵いかないのよ。
+EN: Sorry, but I can't↵afford to die just yet.
+[F042-0362] Ritsuko
+JP: 恨まないでね。↵こっちも急ぎなのよ。
+EN: Don't take it personally.↵I'm in a hurry too.
+[F042-0363] Hyuga
+JP: ………。▽↵急がないと、あの子が危ない…。
+EN: ......... If I don't hurry,↵that child is in danger...
+[F042-0364] Aoba
+JP: さて、急がないとここも↵ヤバイな。
+EN: Well, if I don't hurry, this place↵is going to get dangerous too.
+[F042-0365] Maya
+JP: ………あ、うう。▽↵………………………。▽↵駄目、行かなきゃ、行って↵あの子を助けなきゃ…。
+EN: ......... Ah, ugh.▽↵.........▽↵No, I have to go. I have to↵go and save that child...
+[F042-0373] Misato
+JP: …！？↵さっきのブロックだわ。↵もうあのルートは使えないわね。
+EN: ...!? That was the block↵from before. We can't↵use that route anymore.
+[F042-0374] Ritsuko
+JP: …！？↵さっきのフロアね、↵帰りは遠回りになるか…。
+EN: ...!? That floor from↵before... I'll have to↵take the long way back.
+[F042-0375] Hyuga
+JP: …！？▽↵やばい、↵さっきの道はもう使えないな。↵別ルートを確保しないと…。
+EN: ...!?▽↵This is bad. The way we came↵is blocked now. I'll have↵to find another route...
+[F042-0376] Aoba
+JP: …！？↵やりやがったな…、↵チッ、帰りは別ルートかよ。
+EN: ...!? They did it...↵Che, I'll have to take↵a different route back.
+[F042-0377] Maya
+JP: …！？↵どうしよう、さっきのフロアが↵爆破されたんだわ…。
+EN: ...!? What should I do? That floor↵from before was just blown up...
+[F042-0379] Staff (male)
+JP: こちらは第１発令所です。↵たった今、ネルフ直上に↵未確認機、９機を確認しました。
+EN: This is the first command center.▽↵We have just confirmed↵nine unidentified units↵directly above NERV.
+[F042-0381] Misato
+JP: 何ですって？↵まさか、それって…。
+EN: What? You don't mean...
+[F042-0382] Ritsuko
+JP: とうとう来たわね。
+EN: They're finally here.
+[F042-0383] Hyuga
+JP: 何だって…？
+EN: What was that...?
+[F042-0384] Aoba
+JP: こっちもあと少しでパイロットと↵合流する。↵まだ、何かあるのか！？
+EN: I'm about to rendezvous with↵the pilot. Is there more!?
+[F042-0385] Maya
+JP: 未確認機…！？↵それって…。
+EN: Unidentified↵units...!? You mean...
+[F042-0387] Staff (male)
+JP: あれは、エヴァ…。↵エヴァ量産機、エヴァシリーズです！
+EN: Those are Evas... It's the Mass↵Production model, the Eva Series!
+[F042-0399] Shinji
+JP: ミサト…さん？
+EN: Misato...?
+[F042-0400] Asuka
+JP: ミサト…？
+EN: Misato...?
+[F042-0401] Toji
+JP: ミサト…さんやないですか！
+EN: Is that you, Misato!?
+[F042-0402] Kaworu
+JP: ミサトさん！！
+EN: Misato!!
+[F042-0405] Shinji
+JP: リツコ…さん？
+EN: Ritsuko...?
+[F042-0406] Asuka
+JP: リツコ…さん？
+EN: Ritsuko...?
+[F042-0407] Toji
+JP: リツコ…さん、リツコさんや↵ないですか！？
+EN: Ritsuko... Is that you, Ritsuko!?
+[F042-0408] Kaworu
+JP: リツコさん！？
+EN: Ritsuko!?
+[F042-0411] Shinji
+JP: 日向さん！！
+EN: Hyuga-san!!
+[F042-0412] Asuka
+JP: 日向さん！！
+EN: Hyuga-san!!
+[F042-0413] Toji
+JP: 日向さん！！
+EN: Hyuga-san!!
+[F042-0414] Kaworu
+JP: 日向さん！！
+EN: Hyuga-san!!
+[F042-0417] Shinji
+JP: 青葉さん？
+EN: Aoba?
+[F042-0418] Asuka
+JP: 青葉さん？
+EN: Aoba?
+[F042-0419] Toji
+JP: 青葉さん？
+EN: Aoba?
+[F042-0420] Kaworu
+JP: 青葉さん？
+EN: Aoba?
+[F042-0423] Shinji
+JP: マヤさん…？
+EN: Maya...?
+[F042-0424] Asuka
+JP: マヤさん…？
+EN: Maya...?
+[F042-0425] Toji
+JP: マヤさん、マヤさーん！！？
+EN: Maya... Is that you!?
+[F042-9042] Toji
+JP: マヤさん、マヤさーん！！？
+EN: I'm doing fine.↵Something on your mind...?
+[F042-0426] Kaworu
+JP: マヤさん…？
+EN: Maya...?
+[F042-0428] Misato
+JP: あなた…、▽↵よかった、生きててくれて。
+EN: You...▽↵I'm so glad you're alive.
+[F042-0429] Ritsuko
+JP: 無事なのね！！↵よかった………。
+EN: You're safe!! Thank goodness...
+[F042-0430] Hyuga
+JP: 君か！！↵探したよ、本当によかった…。
+EN: It's you!! I've been looking↵for you. Thank goodness...
+[F042-0431] Aoba
+JP: バッカヤロウ…、心配したぞ。↵さあ、行こう…。
+EN: You idiot... you had me↵worried. Come on, let's go...
+[F042-0432] Maya
+JP: よかった、↵きっとここにいると思って…。↵勇気を振り絞ってきたの…。
+EN: Thank goodness, I was sure↵you would be here... I worked↵up all my courage to come.
+[F042-0434] Shinji
+JP: 急に通路が閉鎖されて…、↵さっきから爆発みたいな音が↵するし…。▽↵一体、何があったんですか？
+EN: The corridor was↵suddenly sealed off...▽↵and I've been hearing sounds like↵explosions for a while now...▽↵Just what on earth is going on?
+[F042-0435] Asuka
+JP: ねえ、何なの！？↵敵襲なの？↵ここ、どうなっちゃうのよ…。
+EN: Hey, what is it!? Is it an↵enemy attack? What's going↵to happen to this place...
+[F042-0436] Toji
+JP: あちこちで、爆発が起こってる↵みたいで、ここまで爆風が…。↵一体、どないなっとるんですか？
+EN: It sounds like there are↵explosions everywhere, the↵shockwaves reached here...▽↵Just what's going on?
+[F042-0437] Kaworu
+JP: ゼーレが動き出したんですね。↵これから、僕はどうすれば↵いいですか…。
+EN: SEELE has made their move,↵haven't they. What should↵I do from here on...
+[F042-0439] Misato
+JP: まずはケイジへ急ぎましょう。
+EN: First, let's hurry to the cage.
+[F042-0440] Ritsuko
+JP: それより、↵急ぐわよ、ケイジへ。
+EN: More importantly, we have↵to hurry to the cage.
+[F042-0441] Hyuga
+JP: それより、早くケイジへ。
+EN: More importantly, get↵to the cage, quickly.
+[F042-0442] Aoba
+JP: 話は後だ、↵まずはケイジへ行こう。
+EN: We can talk later. First,↵let's go to the cage.
+[F042-0443] Maya
+JP: 走って、↵まずはケイジへ急ぐのよ。
+EN: Run. We have to hurry↵to the cage first.
+[F042-0445] Shinji
+JP: でも…。
+EN: But...
+[F042-0446] Asuka
+JP: 話が先よ。↵もう、何があったのよ。
+EN: Talk to me first!↵Just what happened!?
+[F042-0447] Toji
+JP: そない言うたかて…。
+EN: Even if you say that...
+[F042-0448] Kaworu
+JP: そうか、エヴァシリーズ。↵ゼーレが送り込んできたんですね。
+EN: I see, the Eva Series. SEELE↵sent them, didn't they.
+[F042-0449] JSSDF soldier
+JP: エヴァパイロット発見。↵こっちだ、排除しろ！！
+EN: Eva pilot spotted. Over↵here, eliminate them!!
+[F042-0451] Misato
+JP: チッ…！！
+EN: Tch...!!
+[F042-0452] Ritsuko
+JP: 見つかった…。
+EN: They found me...
+[F042-0453] Hyuga
+JP: しまった！！
+EN: Crap!!
+[F042-0454] Aoba
+JP: くそっ！！
+EN: Damn it!!
+[F042-0455] Maya
+JP: させない！！
+EN: I won't let you!!
+[F042-0465] Shinji
+JP: …！？▽↵ミサトさんっ！
+EN: ...!?▽↵Misato!!
+[F042-0466] Asuka
+JP: …！？▽↵ミサト、アンタ…！！
+EN: ...!?▽↵Misato, you...!!
+[F042-0467] Toji
+JP: …！？▽↵ミサトさんっ！
+EN: ...!?▽↵Misato!!
+[F042-0468] Kaworu
+JP: …！？▽↵ミサトさんっ！
+EN: ...!?▽↵Misato!!
+[F042-0471] Shinji
+JP: …！？▽↵リツコさんっ！！
+EN: ...!?▽↵Doctor Akagi!!
+[F042-0472] Asuka
+JP: …！？▽↵リツコさんっ！！
+EN: ...!?▽↵Doctor Akagi!!
+[F042-0473] Toji
+JP: …！？▽↵リツコさんっ！！
+EN: ...!?▽↵Doctor Akagi!!
+[F042-0474] Kaworu
+JP: …！？▽↵リツコさんっ！！
+EN: ...!?▽↵Doctor Akagi!!
+[F042-0477] Shinji
+JP: …！？▽↵日向さん！！
+EN: ...!?▽↵Hyuga!!
+[F042-0478] Asuka
+JP: …！？▽↵日向さん！！
+EN: ...!?▽↵Hyuga!!
+[F042-0479] Toji
+JP: …！？▽↵日向さん！！
+EN: ...!?▽↵Hyuga!!
+[F042-0480] Kaworu
+JP: …！？▽↵日向さん！！
+EN: ...!?▽↵Hyuga!!
+[F042-0483] Shinji
+JP: …！？▽↵青葉さん！！
+EN: ...!?▽↵Aoba!!
+[F042-0484] Asuka
+JP: …！？▽↵青葉さん！！
+EN: ...!?▽↵Aoba!!
+[F042-0485] Toji
+JP: …！？▽↵青葉さん！！
+EN: ...!?▽↵Aoba!!
+[F042-0486] Kaworu
+JP: …！？▽↵青葉さん！！
+EN: ...!?▽↵Aoba!!
+[F042-0489] Shinji
+JP: …！？▽↵マヤさんっ！！
+EN: ...!?▽↵Maya!!
+[F042-0490] Asuka
+JP: …！？▽↵マヤさんっ！！
+EN: ...!?▽↵Maya!!
+[F042-0491] Toji
+JP: …！？▽↵マヤさんっ！！
+EN: ...!?▽↵Maya!!
+[F042-0492] Kaworu
+JP: …！？▽↵マヤさんっ！！
+EN: ...!?▽↵Maya!!
+[F042-0499] Misato
+JP: ………逃げて、ケイジへ。↵ケイジへ行くのよ…。
+EN: .........Run, to the cage.↵You have to go to the cage...
+[F042-0500] Ritsuko
+JP: 急いで、ケイジへ走るのよ。↵…早く………。
+EN: Hurry, run to the cage.↵...Quickly.........
+[F042-9041] Ritsuko
+JP: 急いで、ケイジへ走るのよ。↵…早く………。
+EN: Ehh,↵does it have to be now?↵Hmmm...
+[F042-0501] Hyuga
+JP: …走れッ…、↵走れったら！！
+EN: ...Run!! I said run!!
+[F042-0502] Aoba
+JP: 構うな…行くんだ。↵………行けッ！！
+EN: Don't worry about me...↵go. .........Go!!
+[F042-0503] Maya
+JP: ごめんね、この先は…、↵一人で…走って…。
+EN: I'm sorry, from here on...↵you have to... run alone...
+[F042-0510] Shinji
+JP: あ…。
+EN: Ah...
+[F042-0511] Asuka
+JP: …あ。
+EN: ...Ah.
+[F042-0512] Toji
+JP: …あ。
+EN: ...Ah.
+[F042-0513] Kaworu
+JP: …あ。
+EN: ...Ah.
+[F042-0519] JSSDF soldier
+JP: こちら浅井支隊。↵パイロットを発見、排除しました。
+EN: This is the Asai↵Detachment. Target pilot↵spotted and eliminated.
+[F042-0520] JSSDF soldier (radio)
+JP: 了解。↵そのまま発令所へ向かえ。
+EN: Understood. Proceed to the↵command center as planned.
+[F042-0523] Misato
+JP: ………。
+EN: ......
+[F042-0524] Ritsuko
+JP: ………。
+EN: ......
+[F042-0525] Hyuga
+JP: ………。
+EN: ......
+[F042-0526] Aoba
+JP: ………。
+EN: ......
+[F042-0527] Maya
+JP: ………。
+EN: ......
+[F042-0542] Misato
+JP: 来たわね！！
+EN: They're here!!
+[F042-0543] Ritsuko
+JP: クッ、↵こんなところまで…。
+EN: Ugh, they've come this far...
+[F042-0544] Hyuga
+JP: 来やがった…！！
+EN: They've come...!!
+[F042-0545] Aoba
+JP: 野郎…！！
+EN: Those bastards...!!
+[F042-0546] Maya
+JP: この先は駄目、↵絶対に進ませない！！
+EN: I won't let you through here.↵I'll never let you pass!!
+[F042-0553] Shinji
+JP: ミサトさんっ！
+EN: Misato-san!!
+[F042-0554] Asuka
+JP: ミサト！
+EN: Misato!
+[F042-0555] Toji
+JP: ミサトさんっ！
+EN: Misato-san!!
+[F042-0556] Kaworu
+JP: ミサトさんっ！
+EN: Misato-san!!
+[F042-0559] Shinji
+JP: リツコさんっ！！
+EN: Ritsuko-san!!
+[F042-0560] Asuka
+JP: リツコさんっ！！
+EN: Ritsuko-san!!
+[F042-0561] Toji
+JP: リツコさんっ！！
+EN: Ritsuko-san!!
+[F042-0562] Kaworu
+JP: リツコさんっ！！
+EN: Ritsuko-san!!
+[F042-0565] Shinji
+JP: 日向さん！！
+EN: Hyuga-san!!
+[F042-0566] Asuka
+JP: 日向さん！！
+EN: Hyuga-san!!
+[F042-0567] Toji
+JP: 日向さん！！
+EN: Hyuga-san!!
+[F042-0568] Kaworu
+JP: 日向さん！！
+EN: Hyuga-san!!
+[F042-0571] Shinji
+JP: 青葉さん！！
+EN: Aoba-san!!
+[F042-0572] Asuka
+JP: 青葉さん！！
+EN: Aoba-san!!
+[F042-0573] Toji
+JP: 青葉さん！！
+EN: Aoba-san!!
+[F042-0574] Kaworu
+JP: 青葉さん！！
+EN: Aoba-san!!
+[F042-0577] Shinji
+JP: マヤさんっ！！
+EN: Maya-san!!
+[F042-0578] Asuka
+JP: マヤさんっ！！
+EN: Maya-san!!
+[F042-0579] Toji
+JP: マヤさんっ！！
+EN: Maya-san!!
+[F042-0580] Kaworu
+JP: マヤさんっ！！
+EN: Maya-san!!
+[F042-0583] Misato
+JP: 行くわよ、走って！！
+EN: Let's go, run!!
+[F042-0584] Ritsuko
+JP: ケイジはこの先よ。↵走るわよ！！
+EN: The cage is just ahead. Run!!
+[F042-0585] Hyuga
+JP: 走るぞ、あともう少しだ！！
+EN: Run! It's just a little further!!
+[F042-0586] Aoba
+JP: この先を出ると、ケイジはすぐだ。↵走るぞ！！
+EN: Once we're through here, the↵cage is right there. Run!!
+[F042-0587] Maya
+JP: ケイジまで、あとちょっとよ。↵走りましょう。
+EN: It's just a little further↵to the cage. Let's run.
+[F042-0589] Shinji
+JP: はい！！
+EN: Yes!!
+[F042-0590] Asuka
+JP: ＯＫ！！
+EN: Okay!!
+[F042-0591] Toji
+JP: は、はい！！
+EN: Y-Yes!!
+[F042-0592] Kaworu
+JP: わかりました。
+EN: Understood.
+[F042-0598] Misato
+JP: あんた達にゃ、↵これでもくれてやるわ！！
+EN: You can have a taste of this!!
+[F042-0599] Ritsuko
+JP: 見てなさい…。
+EN: Just watch...
+[F042-0600] Hyuga
+JP: 追いつかれる前に、ここを…。
+EN: Before they catch up, I'll...
+[F042-0601] Aoba
+JP: よし、見てろよ…。
+EN: All right, just watch...
+[F042-9040] Aoba
+JP: よし、見てろよ…。
+EN: Ahh, um, I was just↵sort of looking…
+[F042-0602] Maya
+JP: そうだ、あれを作動させて↵足止めを…。
+EN: Right, I'll activate↵that to hold them back...
+[F042-0606] Narration
+JP: 素早くフロアに設置された↵爆破装置に手をかけた。▽↵$pがひとたび遠くに行ったのを↵確認して、パスワードを入力する。
+EN: Quickly reaching for the explosive↵device installed on the floor.▽↵After confirming $p had↵moved a safe distance away,↵the password was entered.
+[F042-0619] Shinji
+JP: 早く！！
+EN: Hurry!!
+[F042-0620] Asuka
+JP: 早く！！
+EN: Hurry!!
+[F042-0621] Toji
+JP: 早う！！
+EN: Hurry up!!
+[F042-0622] Kaworu
+JP: 早く！！
+EN: Hurry!!
+[F042-0632] Misato
+JP: このエレベーターを使えば↵ケイジへ行けるわ。↵乗って。
+EN: If you use this elevator, you↵can reach the cage. Get on.
+[F042-0633] Ritsuko
+JP: このエレベーターで、↵ケイジまで直行するわ。↵乗ってちょうだい。
+EN: This elevator goes straight↵to the cage. Please get on.
+[F042-0634] Hyuga
+JP: このエレベーターでなら、↵ケイジまですぐだよ。↵行こう。
+EN: With this elevator, we'll be at↵the cage in no time. Let's go.
+[F042-0635] Aoba
+JP: このエレベーターを使えば、↵ケイジに行ける。↵さあ、乗って。
+EN: If you use this elevator, you↵can get to the cage. Now, get on.
+[F042-0636] Maya
+JP: このエレベーターを使えば↵ケイジまでたどり着けるわ。↵行きましょう。
+EN: You can reach the cage using↵this elevator. Let's go.
+[F042-0638] Shinji
+JP: ………。▽↵ねえ、本部は今どうなってるの？
+EN: .........▽↵Hey, what's happening↵at headquarters now?
+[F042-0639] Asuka
+JP: ………。▽↵ねえ、話して。↵何が起こってるの？
+EN: .........▽↵Hey, talk to me. What's going on?
+[F042-0640] Toji
+JP: ………。▽↵あの…、この事態は↵一体何なんですか…？
+EN: .........▽↵Um... just what is↵going on here...?
+[F042-0641] Kaworu
+JP: ………。▽↵とりあえず、話してくれませんか。↵何があったのかを。
+EN: .........▽↵For now, can you tell↵me what's happened?
+[F042-0645] Misato
+JP: 今、ネルフ本部は戦略自衛隊に↵侵攻されつつあるのよ。▽↵私達の持つエヴァを↵手に入れるために。▽↵そして、エヴァシリーズ、↵量産機が９体投入されているの。▽↵あなたには、これを全部殲滅して↵もらうわ。
+EN: Right now, NERV headquarters↵is being invaded by the↵Strategic Self-Defense Force.▽↵Their goal is to seize↵the Evas that we possess.↵And nine Eva Series▽↵Mass Production models have↵been deployed. I need you↵to annihilate them all.
+[F042-0646] Ritsuko
+JP: 今、ネルフ本部は戦略自衛隊の↵手によって侵攻されつつあるの。▽↵私達の持つエヴァを↵奪い取るためにね。▽↵そして、エヴァシリーズ、↵量産機が９体投入されたという↵情報も入ったわ。▽↵あなたには、これを全部殲滅して↵もらいます。
+EN: Right now, NERV headquarters↵is being invaded by the↵Strategic Self-Defense Force.▽↵Their goal is to seize the↵Evas we possess. We've also↵received reports that nine▽↵Eva Series Mass Production models↵have been deployed. I'm going↵to have you annihilate them all.
+[F042-0647] Hyuga
+JP: ネルフ本部は戦略自衛隊から攻撃を↵受けている。ここのエヴァを↵回収するつもりなんだ。▽↵そして、エヴァシリーズ、↵量産機が９体投入されたらしい。↵君が今から戦うべき相手だ。
+EN: NERV headquarters is under↵attack by the Strategic↵Self-Defense Force.▽↵They intend to↵recover the Evas here.▽↵It seems nine Eva Series↵Mass Production models↵have also been deployed.▽↵They are the enemies↵you must fight now.
+[F042-0648] Aoba
+JP: ネルフ本部は戦略自衛隊から↵攻撃を受けている。↵とうとう、政府も腹を括ったようだ。▽↵ここのエヴァを回収し、↵ネルフをつぶすつもりらしい。▽↵そして、エヴァシリーズ、↵量産機が９体投入された。▽↵君に頼るしかないんだ、エヴァ↵シリーズをすべて殲滅出来るのは↵パイロットである君しかいない。
+EN: NERV headquarters is under↵attack by the Strategic↵Self-Defense Force.▽↵It seems the government↵has finally made their↵move. They intend to▽↵recover the Evas and crush NERV.↵Nine Eva Series Mass Production↵models have also been deployed.▽↵I have to rely on you.↵You're the only pilot who can↵annihilate the Eva Series.
+[F042-0649] Maya
+JP: 今、ネルフ本部は戦略自衛隊に↵侵攻されつつあるの。↵私達の持つエヴァを奪うためにね。▽↵そしてたった今、エヴァシリーズ、↵量産機が９体投入されたという↵情報も入ったわ。▽↵あなたがみんなの望みなの。↵お願い、エヴァシリーズをすべて↵殲滅させて、みんなを助けて…。
+EN: Right now, NERV headquarters is↵being invaded by the Strategic↵Self-Defense Force to seize▽↵the Evas we possess. Information↵just came in that nine Eva Series↵Mass Production models have▽↵been deployed. You are everyone's↵only hope. Please, annihilate the↵Eva Series and save everyone...
+[F042-0651] Shinji
+JP: そんな、僕には…。
+EN: No, I can't...
+[F042-0652] Asuka
+JP: 数が多すぎるわよ。
+EN: There are too many of them.
+[F042-0653] Toji
+JP: む、無理ですよ…、↵ワシにはそんな…。
+EN: I-I can't do it...↵Not someone like me...
+[F042-0654] Kaworu
+JP: ９機も…。↵僕の力で…。
+EN: Nine units... With↵just my power...
+[F042-0656] Misato
+JP: 全力を尽くすのよ、↵あなたは負けないわ。
+EN: Give it everything you've↵got. You won't lose.
+[F042-0657] Ritsuko
+JP: ここで戦わなかったら、↵後悔するわよ。↵死ぬ間際まで、後悔するのよ。
+EN: If you don't fight here,↵you'll regret it. You'll regret↵it until the moment you die.
+[F042-0658] Hyuga
+JP: 君なら、出来る。↵僕が保証する…。
+EN: You can do it. I guarantee it...
+[F042-0659] Aoba
+JP: みんなを救ってくれ。↵何があっても君を責めたり↵する者はいないよ。
+EN: Please save everyone.↵No matter what happens,↵no one will blame you.
+[F042-0660] Maya
+JP: 行くのよ…、↵お願い、みんなを助けて…。
+EN: Go... Please, save everyone...
+[F042-0674] Misato
+JP: ここから先は、↵あなた一人になるわ。▽↵でも、私は信じてる。↵あなたはきっと勝って↵帰ってくる…、きっとね。
+EN: From here on, you'll↵be on your own.▽↵But I believe in you. I↵know you'll win and come↵back... I'm sure of it.

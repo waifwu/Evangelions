@@ -1,0 +1,1263 @@
+### MW section 1     [Diary phrase]
+[MW-01-00001] Shinji / Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji / Kensuke
+JP: そういえば、
+EN: By the way, 
+[MW-01-00002] Shinji
+JP: あの…
+EN: Um...
+[MW-01-00003] Asuka / Kensuke
+JP: そういえば
+EN: Come to think of it
+[MW-01-00004] Rei / Kaworu / Pen Pen
+JP: …
+EN: …
+[MW-01-00005] Hikari
+JP: そうそう、
+EN: That's it,
+[MW-01-00006] Kaworu
+JP: フフッ、
+EN: Heh heh, 
+[MW-01-00007] Pen Pen
+JP: グェー。
+EN: Gwehh.
+[MW-01-00008] Pen Pen
+JP: クワァー。
+EN: Kwaaa.
+[MW-01-00009] Shinji / Hikari / Kensuke
+JP: えーと、
+EN: Er, 
+[MW-01-00010] Asuka
+JP: えっと、
+EN: Um, 
+[MW-01-00011] Asuka
+JP: うーん、
+EN: Hmm, 
+[MW-01-00012] Misato
+JP: それに関して、
+EN: Regarding that, 
+[MW-01-00013] Fuyutsuki / Ritsuko / Aoba
+JP: 確か
+EN: if I recall
+[MW-01-00014] Maya / Toji
+JP: えーとですね、
+EN: Well now, see,
+[MW-01-00015] Hyuga
+JP: えー、確か
+EN: Er, if I recall
+[MW-01-00016] Kaji
+JP: そうですね、
+EN: Well now, 
+[MW-01-00017] Toji
+JP: そやな、
+EN: Right, 
+[MW-01-00018] Kaworu
+JP: フフ、
+EN: Heh, 
+[MW-01-00019] Pen Pen
+JP: エッ
+EN: Eh
+[MW-01-00020] Shinji
+JP: だから、
+EN: So, 
+[MW-01-00021] Shinji
+JP: えーっと、
+EN: Um, let's see, 
+[MW-01-00022] Asuka
+JP: いい、
+EN: All right, 
+[MW-01-00023] Misato
+JP: 聞いてますか？
+EN: Are you listening?
+[MW-01-00024] Gendo / Fuyutsuki
+JP: よろしいでしょうか、
+EN: May I? 
+[MW-01-00025] Ritsuko / Hikari
+JP: いいですか？
+EN: Are you listening?
+[MW-01-00026] Maya
+JP: 説明します。
+EN: Let me explain.
+[MW-01-00027] Hyuga / Aoba
+JP: 再度報告します。
+EN: I'll report once more.
+[MW-01-00028] Kaji
+JP: 良く聞いて下さい。
+EN: Please listen carefully.
+[MW-01-00029] Toji
+JP: あんな、
+EN: Y'know, 
+[MW-01-00030] Kensuke
+JP: もう一度言いますが、
+EN: I'll say it once more, 
+[MW-01-00031] Pen Pen
+JP: ヴァ
+EN: va
+[MW-01-00032] Shinji
+JP: あの、
+EN: Um, 
+[MW-01-00033] Fuyutsuki / Ritsuko
+JP: そう言えば
+EN: Come to think of it
+[MW-01-00034] Maya
+JP: えー、
+EN: Er, 
+[MW-01-00035] Toji
+JP: えーとやね、
+EN: Er, right, 
+[MW-01-00036] Kaworu
+JP: ねえ、
+EN: Hey, 
+[MW-01-00037] Pen Pen
+JP: ク
+EN: Kwa
+[MW-01-00038] Shinji
+JP: …実は、
+EN: ...Actually, 
+[MW-01-00039] Shinji
+JP: みんなには内緒ですけど…
+EN: Don't tell anyone, but...
+[MW-01-00040] Asuka
+JP: …あのね、
+EN: ...Listen, 
+[MW-01-00041] Asuka
+JP: …聞いてくれる？
+EN: ...Will you hear me out?
+[MW-01-00042] Misato
+JP: …ちょっといいですか、
+EN: ...May I have a moment? 
+[MW-01-00043] Misato / Fuyutsuki / Maya / Hyuga / Aoba / Kaji / Hikari / Kensuke
+JP: …実は
+EN: ...Actually
+[MW-01-00044] Gendo
+JP: 問題があります。
+EN: There is a problem.
+[MW-01-00045] Ritsuko
+JP: 最近悩んでるんですけど、
+EN: Something's been troubling me lately, 
+[MW-01-00046] Toji
+JP: …実はな、
+EN: ...Truth, 
+[MW-01-00047] Kaworu
+JP: 困ったことがあってね、
+EN: Something's got me stuck, see, 
+[MW-01-00048] Pen Pen
+JP: ギェッ
+EN: Gyah
+[MW-01-00049] Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke
+JP: …そういえば、
+EN: ...By the way,
+[MW-01-00050] Gendo / Fuyutsuki / Kaji
+JP: …確か、
+EN: ...If I recall, 
+[MW-01-00051] Kaworu
+JP: …そうそう、
+EN: ...Oh, right, 
+[MW-01-00052] all
+JP: －－－－－－－－－－
+EN: －－－－－－－－－－
+
+### MW section 2     [Diary phrase]
+[MW-02-00054] Shinji
+JP: 全然関係ないけど、
+EN: Completely unrelated, but 
+[MW-02-00055] Shinji
+JP: あ、えーとね、
+EN: Ah, um, well, 
+[MW-02-00057] Asuka
+JP: ねえ、聞いてよ、
+EN: Hey, hear me out, 
+[MW-02-00060] Rei
+JP: 聞いてもらえるかしら…、
+EN: Would you hear me out...? 
+[MW-02-9266] Rei
+JP: 聞いてもらえるかしら…、
+EN: This here,↵I'll give it to you as a present.
+[MW-02-00061] Misato
+JP: ねえねえ、
+EN: Hey, hey, 
+[MW-02-00062] Misato
+JP: えーとねぇ、
+EN: Um, well now, 
+[MW-02-00065] Hyuga / Kensuke
+JP: そういや、
+EN: Now that I think of it, 
+[MW-02-00066] Kaji
+JP: こんなことがあたな。
+EN: Something like this happened.
+[MW-02-00067] Toji
+JP: そういやな、
+EN: Now I think,
+[MW-02-00068] Kensuke
+JP: あ、そうそう、
+EN: Ah, that's right, 
+[MW-02-00069] Kaworu
+JP: そういえばね、
+EN: Come to think of it, 
+[MW-02-00071] Kaworu
+JP: 思い出したよ。
+EN: I remembered.
+[MW-02-00074] Shinji
+JP: えーとね、
+EN: Um, well, 
+[MW-02-00075] Asuka
+JP: えっとね、
+EN: Um, you see, 
+[MW-02-00077] Misato
+JP: それはね、
+EN: That was, you see, 
+[MW-02-00078] Fuyutsuki
+JP: そうだな、確か
+EN: Let's see, if I recall
+[MW-02-00082] Kaji
+JP: そうだな、
+EN: Let's see, 
+[MW-02-00084] Kensuke
+JP: んー、
+EN: Hmm, 
+[MW-02-00087] Shinji
+JP: だからね、
+EN: So, you see, 
+[MW-02-00090] Misato
+JP: 聞いてる？
+EN: You listening?
+[MW-02-00091] Gendo / Fuyutsuki / Aoba / Kensuke
+JP: いいか、
+EN: Listen, 
+[MW-02-00092] Ritsuko / Hikari
+JP: いい？
+EN: All right?
+[MW-02-00093] Hyuga
+JP: いいですか、
+EN: Listen carefully, 
+[MW-02-00094] Kaji
+JP: 良く聞くんだ、
+EN: Listen carefully, 
+[MW-02-00097] Shinji / Misato / Hikari
+JP: あのね、
+EN: You know, 
+[MW-02-00098] Asuka
+JP: ねえ、きいてよ、
+EN: Hey, listen, 
+[MW-02-00101] Toji
+JP: んとな、
+EN: Erm, 
+[MW-02-00102] Kensuke
+JP: そういや
+EN: Now that I think of it
+[MW-02-00105] Shinji
+JP: 黙っててもらえるかな？
+EN: Could you keep this quiet?
+[MW-02-00108] Misato
+JP: …ちょっといいかしら、
+EN: ...Have you got a moment? 
+[MW-02-00109] Misato
+JP: …実はね、
+EN: ...Actually, you know, 
+[MW-02-00110] Gendo
+JP: 問題があってな、
+EN: There's a problem, see, 
+[MW-02-00112] Ritsuko
+JP: 最近悩んでるのよ、
+EN: Something's been troubling me, 
+[MW-02-00113] Toji
+JP: …あんな、実は
+EN: ...See, truth 
+
+### MW section 3     [Diary phrase]
+[MW-03-00117] Shinji
+JP: たった今、
+EN: Just now, 
+[MW-03-00118] Asuka / Rei / Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 今、
+EN: Just now, 
+[MW-03-00119] Hikari
+JP: 今ね、
+EN: Just now, 
+[MW-03-00120] Toji
+JP: 今な、
+EN: Now, 
+[MW-03-00121] Kensuke
+JP: 今さ、
+EN: Just now, see, 
+[MW-03-00122] Kaworu
+JP: 今だけど、
+EN: Just now, 
+[MW-03-00123] Shinji
+JP: ついさっき、
+EN: Just a moment ago, 
+[MW-03-00124] Asuka / Rei / Kensuke / Kaworu
+JP: 今さっき、
+EN: A moment ago, 
+[MW-03-00125] Misato / Maya
+JP: ちょっと前に、
+EN: A little earlier, 
+[MW-03-00126] Gendo
+JP: ３０分程前、
+EN: About thirty minutes ago, 
+[MW-03-00127] Fuyutsuki
+JP: つい先程、
+EN: Only just now, 
+[MW-03-00128] Ritsuko
+JP: ３０分くらい前に、
+EN: About thirty minutes ago, 
+[MW-03-00129] Hyuga / Aoba / Kaji
+JP: ３０分前くらい、
+EN: About thirty minutes ago, 
+[MW-03-00130] Hikari
+JP: さっき、
+EN: A little while ago, 
+[MW-03-00131] Toji
+JP: ちょい前に、
+EN: Bit ago now,
+[MW-03-00132] Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Kensuke
+JP: １時間くらい前、
+EN: About 1h ago, 
+[MW-03-00133] Gendo / Fuyutsuki
+JP: １時間程前、
+EN: About an hour ago, 
+[MW-03-00134] Ritsuko / Kaworu
+JP: １時間前、
+EN: An hour ago, 
+[MW-03-00135] Toji
+JP: １時間くらい前かな、
+EN: 'Bout an hour back, 
+[MW-03-00136] all except Pen Pen
+JP: ２時間くらい前、
+EN: About 2h ago, 
+[MW-03-00137] all except Pen Pen
+JP: 今夜、
+EN: Tonight, 
+[MW-03-00138] Shinji
+JP: 今日の夕方に、
+EN: This evening, 
+[MW-03-00139] Asuka / Rei / Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu
+JP: 今日の夕方、
+EN: This eve, 
+[MW-03-00140] Shinji / Hikari
+JP: 今日のお昼に、
+EN: At noon today, 
+[MW-03-00141] Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Kaji / Kensuke / Kaworu
+JP: 今日のお昼、
+EN: At noon today, 
+[MW-03-00142] Gendo / Fuyutsuki
+JP: 今日の昼、
+EN: Today at midday, 
+[MW-03-00143] Toji
+JP: 今日の昼にな、
+EN: Midday today, 
+[MW-03-00144] Shinji
+JP: 今日の朝、
+EN: This morning, 
+[MW-03-00145] Asuka / Rei / Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Kensuke / Kaworu
+JP: 今朝、
+EN: Today,
+[MW-03-00146] Toji
+JP: 今朝がた、
+EN: This morn,
+[MW-03-00147] Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Kensuke / Kaworu
+JP: 今朝早くに、
+EN: Early today,
+[MW-03-00148] Gendo / Fuyutsuki
+JP: 今朝、早朝に、
+EN: Early this morning, 
+[MW-03-00149] Toji
+JP: 今朝早うに、
+EN: Early today,
+[MW-03-00150] Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu
+JP: 今日の夜中、
+EN: Midnight, 
+[MW-03-00151] Gendo / Fuyutsuki
+JP: 今日の夜半、
+EN: Late tonight, 
+[MW-03-00152] all except Pen Pen
+JP: 今日、
+EN: Today,
+[MW-03-00153a] Shinji / Asuka / Rei / Toji / Kensuke
+JP: ゆうべ、
+EN: Y'night,
+[MW-03-00153b] Misato
+JP: ゆうべ、
+EN: Last nt,
+[MW-03-00154] Gendo / Fuyutsuki
+JP: 昨晩、
+EN: Last evening, 
+[MW-03-00155] Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Kaworu
+JP: 昨日の夜、
+EN: Last night, 
+[MW-03-00156a] Shinji / Rei / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu
+JP: 昨日の夕方、
+EN: Last eve, 
+[MW-03-00156b] Asuka / Misato
+JP: 昨日の夕方、
+EN: Last eve,
+[MW-03-00157a] Shinji / Rei / Ritsuko
+JP: 昨日のお昼に、
+EN: At noon yesterday, 
+[MW-03-00157b] Asuka / Misato
+JP: 昨日のお昼に、
+EN: Yest. noon,
+[MW-03-00158] Gendo
+JP: 昨日の昼、
+EN: Yesterday at midday, 
+[MW-03-00159] Fuyutsuki
+JP: 昨日の昼頃、
+EN: Around midday yesterday, 
+[MW-03-00160] Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu
+JP: 昨日のお昼、
+EN: Y'day noon, 
+[MW-03-00161a] Shinji / Rei / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu
+JP: 昨日の朝、
+EN: Yest morn,
+[MW-03-00161b] Asuka / Misato
+JP: 昨日の朝、
+EN: Yest. AM,
+[MW-03-00162a] Shinji / Rei / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu
+JP: 昨日の夜中、
+EN: Last night, 
+[MW-03-00162b] Asuka / Misato / Kaji
+JP: 昨日の夜中、
+EN: Last night,
+[MW-03-00163] Gendo / Fuyutsuki
+JP: 昨日の夜半、
+EN: Late last night, 
+[MW-03-00164a] Shinji / Rei / Gendo / Fuyutsuki / Maya / Aoba / Toji / Kaworu
+JP: 昨日、
+EN: Yesterday, 
+[MW-03-00164b] Asuka / Misato / Ritsuko / Hyuga / Kaji / Hikari / Kensuke
+JP: 昨日、
+EN: Yest.,
+[MW-03-00165a] Shinji / Rei / Maya / Aoba
+JP: おとといの夜、
+EN: Two nights ago, 
+[MW-03-00165b] Asuka / Misato / Ritsuko / Hyuga / Kaji / Hikari / Toji / Kensuke
+JP: おとといの夜、
+EN: 2 nights ago,
+[MW-03-00166] Gendo / Fuyutsuki
+JP: 一昨日の夜、
+EN: Two nights ago, 
+[MW-03-00165c] Kaworu
+JP: おとといの夜、
+EN: Two nights ago
+[MW-03-00167a] Shinji / Rei
+JP: おととい、
+EN: Two days ago, 
+[MW-03-00168] Asuka
+JP: おとといね、
+EN: 2 days ago,
+[MW-03-00169] Rei
+JP: おとといの昼、
+EN: Two days ago at noon, 
+[MW-03-00167b] Misato / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu
+JP: おととい、
+EN: 2 days ago
+[MW-03-00170a] Gendo
+JP: 一昨日、
+EN: Two days ago, 
+[MW-03-00170b] Fuyutsuki
+JP: 一昨日、
+EN: 2dy ago,
+[MW-03-00171] Ritsuko
+JP: おとといの日中、
+EN: 2 days ago day,
+[MW-03-00172a] Shinji
+JP: おとといの朝、
+EN: Two days ago at dawn, 
+[MW-03-00173] Asuka
+JP: おとといの午前に、
+EN: 2 days ago morn,
+[MW-03-00174] Rei
+JP: おとといの午前中、
+EN: Two mornings ago, 
+[MW-03-00175] Misato
+JP: おとといの朝に、
+EN: 2 days ago morn,
+[MW-03-00176a] Gendo
+JP: 一昨日朝、
+EN: Two mornings ago, 
+[MW-03-00176b] Fuyutsuki
+JP: 一昨日朝、
+EN: 2 dy AM,
+[MW-03-00177] Ritsuko
+JP: おとといの午前中に、
+EN: 2 days ago morning,
+[MW-03-00172b] Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu
+JP: おとといの朝、
+EN: 2 days ago AM,
+[MW-03-00178] Asuka
+JP: おとといにね、
+EN: 2 days ago,
+[MW-03-00179] Shinji
+JP: ３日くらい前にね、
+EN: About three days ago, 
+[MW-03-00180] Asuka
+JP: ３、４日くらい前よ、
+EN: About 3-4 days ago,
+[MW-03-00181a] Rei
+JP: ３日くらい前、
+EN: About three days ago, 
+[MW-03-00182] Misato
+JP: ３日くらい前に、
+EN: ~3 days ago,
+[MW-03-00183] Gendo
+JP: ３、４日程前、
+EN: About three or four days ago, 
+[MW-03-00184] Fuyutsuki
+JP: ３日前かな…、
+EN: 3 dy back...,
+[MW-03-00185] Ritsuko
+JP: ３日くらい前なんだけど、
+EN: About 3 days ago,
+[MW-03-00181b] Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu
+JP: ３日くらい前、
+EN: ~3 days ago,
+[MW-03-00186a] Shinji
+JP: １週間くらい前、
+EN: About a week ago, 
+[MW-03-00187] Asuka
+JP: １週間くらい前にね、
+EN: About a week ago,
+[MW-03-00186b] Rei / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu
+JP: １週間くらい前、
+EN: ~1 wk ago,
+[MW-03-00188] Misato
+JP: １週間くらい前に、
+EN: About a week ago,
+[MW-03-00189] Gendo
+JP: １週間前の事だが、
+EN: About a week ago, 
+[MW-03-00190] Shinji
+JP: ２週間程前、
+EN: About two weeks ago, 
+[MW-03-00191] Asuka
+JP: ２週間くらい前かな、
+EN: About 2 wks ago,
+[MW-03-00192] Rei / Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu
+JP: ２週間くらい前、
+EN: About 2 wks ago,
+[MW-03-00193] Gendo
+JP: ２週間前の話だ、
+EN: 2 weeks ago,
+[MW-03-00194a] Shinji
+JP: ひと月くらい前、
+EN: About a month ago, 
+[MW-03-00195] Asuka
+JP: ひと月くらい前に、
+EN: About a mo. ago,
+[MW-03-00194b] Rei / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu
+JP: ひと月くらい前、
+EN: About a mo. ago,
+[MW-03-00196] Misato / Ritsuko
+JP: ひと月前、
+EN: A mo. ago,
+[MW-03-00197] Gendo / Fuyutsuki
+JP: ひと月程前、
+EN: ~1 mo ago,
+[MW-03-00198] Shinji
+JP: ふた月くらい前だけど、
+EN: About two months ago, 
+[MW-03-00199] Asuka
+JP: ふた月くらい前ね、
+EN: About 2 mo. ago,
+[MW-03-00200] Rei / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu
+JP: ふた月くらい前、
+EN: About 2 mo. ago,
+[MW-03-00201] Misato / Ritsuko
+JP: ふた月くらい前に、
+EN: About 2 mo. ago,
+[MW-03-00202] Gendo / Fuyutsuki
+JP: ふた月程前、
+EN: ~2 mo ago,
+[MW-03-00203] Shinji
+JP: 半年くらい前にね、
+EN: About six months ago, 
+[MW-03-00204] Asuka
+JP: 半年くらい前なんだけど、
+EN: About 6 mo. ago,
+[MW-03-9267] Asuka
+JP: 半年くらい前なんだけど、
+EN: Those are Evas... It's the Mass↵Production model, the Eva Series!
+[MW-03-00205] Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu
+JP: 半年くらい前、
+EN: ~6 mo ago,
+[MW-03-00206] Gendo / Fuyutsuki
+JP: 半年前、
+EN: 6mo ago,
+[MW-03-00207] Shinji
+JP: １年くらい前かな、
+EN: About a year ago,
+[MW-03-00208] Asuka
+JP: １年くらい前だったと思うわ、
+EN: I think about a year ago,
+[MW-03-9265] Asuka
+JP: １年くらい前だったと思うわ、
+EN: (He really is the lowest...)
+[MW-03-00209] Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu
+JP: １年くらい前、
+EN: ~1 yr ago,
+[MW-03-00210] Gendo / Fuyutsuki
+JP: １年前、
+EN: 1yr ago,
+[MW-03-00211] Shinji / Rei / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu
+JP: ２年くらい前、
+EN: 2 years ago,
+[MW-03-00212] Asuka
+JP: ２年くらい前かな、
+EN: About 2 yrs ago,
+[MW-03-00213] Misato / Ritsuko
+JP: ２年くらい前に、
+EN: About 2 yrs ago,
+[MW-03-00214] Gendo / Fuyutsuki
+JP: ２年前、
+EN: 2yr ago,
+[MW-03-00215] Shinji
+JP: まだ小学生だった頃、
+EN: In grade school,
+[MW-03-00216] Asuka
+JP: ドイツの学生時代に、
+EN: German school days,
+[MW-03-00217] Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu
+JP: ５年くらい前、
+EN: ~5 yr ago,
+[MW-03-00218] Gendo / Fuyutsuki
+JP: ５年前、
+EN: 5yr ago,
+[MW-03-00219] Shinji
+JP: 小さい頃、
+EN: As a kid,
+[MW-03-00220] Asuka
+JP: 私がまだ子供だった頃、
+EN: When I was a child,
+[MW-03-00221] Rei / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu
+JP: １０年くらい前、
+EN: ~10 yr ago,
+[MW-03-00222] Misato / Ritsuko
+JP: １０年くらい前…、
+EN: ~10 yrs ago...,
+[MW-03-00223] Gendo
+JP: １０年前、
+EN: 10yr ago,
+[MW-03-00224] Fuyutsuki
+JP: 一昔程前、
+EN: ~10yr ago,
+[MW-03-00225] Shinji
+JP: 僕がまだ幼かった頃、
+EN: When I was little,
+[MW-03-00226] Asuka
+JP: 私がまだ幼かった頃、
+EN: When I was little,
+[MW-03-00227] Rei / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji / Kaworu
+JP: セカンド･インパクトの後、
+EN: After Second Impact,
+[MW-03-00228] Misato
+JP: 東京の学生時代に、
+EN: Tokyo school days,
+[MW-03-00229] Hikari
+JP: まだ、私が小さい頃、
+EN: When I was small,
+[MW-03-00230] Toji
+JP: ワシがちっこい頃な
+EN: When I was little
+[MW-03-00231] Kensuke
+JP: まだ小さい頃の、
+EN: When small,
+[MW-03-00232] all except Pen Pen
+JP: セカンド･インパクトの頃、
+EN: Around Second Impact,
+[MW-03-00233] all except Pen Pen
+JP: セカンド･インパクトの前、
+EN: Before Second Impact,
+[MW-03-00234] Shinji
+JP: 僕が生まれる前に、
+EN: Before my birth,
+[MW-03-00235] Asuka / Rei
+JP: 私が生まれる前に、
+EN: Before I was born,
+[MW-03-00236] Misato
+JP: 私がまだ、子供だった時、
+EN: When I was a child,
+[MW-03-00237] Gendo
+JP: まだ私が若かった頃、
+EN: When I was young,
+[MW-03-00238] Fuyutsuki / Maya / Hyuga / Aoba / Kaji / Kaworu
+JP: １９９０年代、
+EN: The 1990s,
+[MW-03-00239] Ritsuko
+JP: 私がまだ子供の頃、
+EN: When I was a kid,
+[MW-03-00240] Hikari
+JP: 私が生まれる前、
+EN: Before my birth,
+[MW-03-00241] Toji
+JP: ワシが生まれる前、
+EN: Before I was born,
+[MW-03-00242] Kensuke
+JP: 俺が生まれる前に、
+EN: Before I was born,
+[MW-03-00243] all except Pen Pen
+JP: ２０年以上前、
+EN: 20+ years ago,
+
+### MW section 4     [Diary phrase]
+[MW-04-00244] Shinji / Asuka / Misato
+JP: 家のリビング
+EN: Living Room
+[MW-04-00245] Rei
+JP: ミサトの家のリビング
+EN: Misato's Living Room
+[MW-04-00246] Gendo / Fuyutsuki
+JP: 葛城一尉の自宅
+EN: Lt. K's House
+[MW-04-00247] Gendo / Fuyutsuki
+JP: 葛城三佐の自宅
+EN: Maj. Katsuragi's home
+[MW-04-00248] Ritsuko
+JP: ミサトの家のマンション
+EN: Misato's Apartment
+[MW-04-00249] Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu
+JP: ミサトさんのマンション
+EN: Misato's Apartment
+[MW-04-00250] Kaji
+JP: ミサトのマンション
+EN: Misato's Apartment
+[MW-04-00251] Shinji / Asuka
+JP: 家のキッチン
+EN: Kitchen
+[MW-04-00252] Rei
+JP: ミサトの家のキッチン
+EN: Misato's Kitchen
+[MW-04-00253] Misato
+JP: 家の台所
+EN: Kitchen
+[MW-04-00254] Shinji / Toji / Kaworu
+JP: 僕の部屋
+EN: My Room
+[MW-04-00255] Rei
+JP: 碇くんの部屋
+EN: Ikari's Room
+[MW-04-00256] Misato / Kaworu
+JP: シンジくんの部屋
+EN: Shinji's Room
+[MW-04-00257] Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari
+JP: シンジ君の部屋
+EN: Shinji's Room
+[MW-04-00258] Kensuke
+JP: 碇の部屋
+EN: Ikari Rm
+[MW-04-00259] Shinji / Rei / Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kaworu
+JP: アスカの部屋
+EN: Asuka's Room
+[MW-04-00260] Asuka / Rei / Misato / Gendo / Fuyutsuki / Ritsuko / Maya
+JP: 私の部屋
+EN: My Room
+[MW-04-00261] Kensuke
+JP: セカンドの部屋
+EN: Second's Room
+[MW-04-00262] Shinji / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu
+JP: ミサトさんの部屋
+EN: Misato's Room
+[MW-04-00263] Asuka / Rei / Ritsuko
+JP: ミサトの部屋
+EN: Misato's Rm
+[MW-04-00264] Gendo / Fuyutsuki
+JP: 葛城一尉の部屋
+EN: Lt. K's Room
+[MW-04-00265] Gendo / Fuyutsuki
+JP: 葛城三佐の部屋
+EN: Maj. Katsuragi's room
+[MW-04-00266] Kaji
+JP: 葛城の部屋
+EN: K. Room
+[MW-04-00267] Shinji / Asuka / Misato
+JP: 家の洗面所
+EN: Bathroom
+[MW-04-00268] Rei
+JP: ミサトの家の洗面所
+EN: Misato's Bathroom
+[MW-04-00269] Shinji / Asuka / Rei / Gendo / Fuyutsuki / Hikari / Toji / Kensuke / Kaworu
+JP: 司令室
+EN: Bridge
+[MW-04-00270] Misato / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 総司令公務室
+EN: Cmdr Office
+[MW-04-00271] all except Pen Pen
+JP: 発令所
+EN: Ops
+[MW-04-00272] Shinji
+JP: ミサトさんの仕事部屋
+EN: Misato's Office
+[MW-04-00273] Asuka / Rei
+JP: ミサトの仕事部屋
+EN: Misato's Office
+[MW-04-00274] Misato
+JP: 私の仕事部屋
+EN: My Office
+[MW-04-00275] Shinji / Asuka / Misato / Hikari / Toji / Kensuke / Kaworu
+JP: ネルフの食堂
+EN: NERV Mess
+[MW-04-00276] Rei / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 食堂
+EN: the cafeteria
+[MW-04-00277] Shinji
+JP: リツコさんの部屋
+EN: Ritsuko's Room
+[MW-04-00278] Asuka
+JP: リツコの部屋
+EN: Ritsuko's Rm
+[MW-04-00279] Rei / Gendo / Fuyutsuki / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu
+JP: 赤木博士の部屋
+EN: Dr. Akagi's Rm
+[MW-04-00280] Misato
+JP: リツコの研究室
+EN: Ritsuko's Lab
+[MW-04-00281] Ritsuko
+JP: 私の研究室
+EN: My Lab
+[MW-04-00282] Maya
+JP: 先輩の研究室
+EN: Senior's Lab
+[MW-04-00283] Kaji
+JP: リッちゃんの部屋
+EN: Ricchan's Room
+[MW-04-00284] Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu
+JP: 加持さんの部屋
+EN: Kaji's Room
+[MW-04-00285] Misato / Gendo / Fuyutsuki / Ritsuko
+JP: 加持君の部屋
+EN: Kaji's Room
+[MW-04-00286] Kaji
+JP: 俺の部屋
+EN: My Room
+[MW-04-00287] Shinji / Misato / Fuyutsuki / Maya / Hyuga / Aoba / Hikari / Kensuke / Kaworu
+JP: 自販機コーナー
+EN: Vending Area
+[MW-04-00288] Asuka
+JP: 自販機がある所
+EN: Vending Spot
+[MW-04-00289] Rei / Kaji
+JP: 自販機の所
+EN: By Vending
+[MW-04-00290] Gendo
+JP: 自販機の場所
+EN: Vending Spot
+[MW-04-00291] Ritsuko
+JP: 自販機のそば
+EN: By Vending
+[MW-04-00292] Toji
+JP: 自販機あるとこ
+EN: Vending Spot
+[MW-04-00293] Shinji / Hyuga / Aoba / Kaji
+JP: カヲル君の部屋
+EN: Kaworu's Room
+[MW-04-00294] Asuka
+JP: フィフスの部屋
+EN: Fifth's Room
+[MW-04-00295] Rei / Maya
+JP: 渚君の宿舎
+EN: N.Dorm
+[MW-04-00296] Misato / Ritsuko
+JP: カヲル君の宿舎
+EN: Kaworu's Dorm
+[MW-04-00297] Gendo / Fuyutsuki
+JP: フィフスの宿舎
+EN: Fifth's Dorm
+[MW-04-00298] Hikari
+JP: 渚君の部屋
+EN: Nagisa Rm
+[MW-04-00299] Toji
+JP: カヲルの家
+EN: Kaworu's
+[MW-04-00300] Kensuke
+JP: カヲルの宿舎
+EN: Kaworu Dorm
+[MW-04-00301] Shinji / Hikari
+JP: ネルフのお風呂
+EN: NERV Bath
+[MW-04-00302] Asuka / Rei / Kaworu
+JP: ネルフの大浴場
+EN: NERV Bathhouse
+[MW-04-00303] Misato / Maya / Hyuga / Aoba
+JP: ネルフ大浴場
+EN: NERV Bath
+[MW-04-00304] Gendo
+JP: ここの風呂
+EN: This Bath
+[MW-04-00305] Fuyutsuki / Kaji
+JP: ここの大浴場
+EN: This Bath
+[MW-04-00306] Ritsuko
+JP: ここのお風呂
+EN: This Bath
+[MW-04-00307] Toji / Kensuke
+JP: ネルフの風呂
+EN: NERV Bath
+[MW-04-00308] Shinji / Asuka / Hikari / Toji / Kensuke
+JP: ネルフの地下迷路
+EN: NERV Maze
+[MW-04-00309] Rei / Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji / Kaworu
+JP: セントラルドグマ
+EN: Central Dogma
+[MW-04-00310] Shinji / Toji
+JP: 綾波のアパート
+EN: Rei's Apt
+[MW-04-00311] Asuka / Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji / Kaworu
+JP: レイのアパート
+EN: Rei's Apt
+[MW-04-00312] Rei
+JP: 私のアパート
+EN: My Apartment
+[MW-04-00313] Hikari
+JP: 綾波さんのアパート
+EN: Ayanami's Apt
+[MW-04-00314] Kensuke
+JP: ファーストのアパート
+EN: First's Apartment
+[MW-04-00315] Rei
+JP: 私の家の洗面所
+EN: My Bathroom
+[MW-04-00316] Shinji / Asuka / Rei / Misato
+JP: 教室
+EN: Cls
+[MW-04-00317] Gendo
+JP: シンジの学校
+EN: Shinji Sch.
+[MW-04-00318] Fuyutsuki
+JP: 第壱中学校
+EN: 1st MidSch
+[MW-04-00319] Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu
+JP: 学校
+EN: Sch.
+[MW-04-00320] all except Pen Pen
+JP: コンビニ
+EN: C-Store
+[MW-04-00321] all except Pen Pen
+JP: 海岸
+EN: Bch
+[MW-04-00322] Ritsuko / Maya
+JP: 私のマンション
+EN: My Apartment
+[MW-04-00323] Hyuga / Aoba
+JP: アパート
+EN: Apt
+[MW-04-00324] Kaji
+JP: 俺の家
+EN: Home
+[MW-04-00325] Hikari
+JP: 家
+EN: home
+[MW-04-00326] Toji
+JP: ワイの家
+EN: My House
+[MW-04-00327] Kensuke
+JP: 自分の家
+EN: My House
+[MW-04-00328] Hyuga / Aoba
+JP: 自分の部屋
+EN: My Room
+[MW-04-00329a] all except Pen Pen
+JP: 予備（２）
+EN: Spare 2
+[MW-04-00329b] Pen Pen
+JP: 予備（２）
+EN: Reserve (2)
+[MW-04-00330a] all except Pen Pen
+JP: 予備（３）
+EN: Spare 3
+[MW-04-00330b] Pen Pen
+JP: 予備（３）
+EN: Reserve (3)
+[MW-04-00331a] all except Pen Pen
+JP: 予備（４）
+EN: Spare 4
+[MW-04-00331b] Pen Pen
+JP: 予備（４）
+EN: Reserve (4)
+[MW-04-00332a] all except Pen Pen
+JP: 予備（５）
+EN: Spare 5
+[MW-04-00332b] Pen Pen
+JP: 予備（５）
+EN: Reserve (5)
+[MW-04-00333a] all except Pen Pen
+JP: 全体マップ
+EN: Full Map
+[MW-04-00333b] Pen Pen
+JP: 全体マップ
+EN: the Overall Map
+[MW-04-00334a] all except Pen Pen
+JP: ネルフ施設マップ
+EN: NERV Map
+[MW-04-00334b] Pen Pen
+JP: ネルフ施設マップ
+EN: the NERV Facility Map
+[MW-04-00335a] all except Pen Pen
+JP: 自宅
+EN: Home
+[MW-04-00335b] Pen Pen
+JP: 自宅
+EN: home
+[MW-04-00336a] all except Pen Pen
+JP: 自室
+EN: Room
+[MW-04-00336b] Pen Pen
+JP: 自室
+EN: my room
+[MW-04-00337] all
+JP: ベランダ（リビング視点）
+EN: Balcony (Living Rm)
+[MW-04-00338] all
+JP: ベランダ（ミサト部屋視点）
+EN: Balcony (Misato's Rm)
+[MW-04-00339] all
+JP: ベランダ（アスカ部屋視点）
+EN: Balcony (Asuka's Rm)
+[MW-04-00340] all
+JP: マンション外部
+EN: Outside Apt
+[MW-04-00341] all
+JP: 待機場所
+EN: Standby
+[MW-04-00342] all
+JP: 作戦室
+EN: War Rm
+[MW-04-00343] all
+JP: 第７実験場管制室
+EN: Test Site 7 Ctrl
+[MW-04-00344] all
+JP: 総合分析所
+EN: Analysis
+[MW-04-00345] all
+JP: 第一発令所破壊
+EN: Ops Destroyed
+[MW-04-00346] all
+JP: 病室
+EN: Ward
+[MW-04-00347] all
+JP: 通風孔
+EN: Vent
+[MW-04-00348] all
+JP: 通路
+EN: Hall
+[MW-04-00349] all
+JP: ＥＶＡケージ
+EN: EVA Cage
+[MW-04-00350] all
+JP: 通学路
+EN: Route
+[MW-04-00351] all
+JP: 中学校講堂
+EN: Sch. Hall
+[MW-04-00352] all
+JP: スイカ畑
+EN: Melons
+[MW-04-00353] all
+JP: オーバー・ザ・レインボゥ
+EN: Over the Rainbow
+[MW-04-00354] all
+JP: ゲーム用予備（５）
+EN: Game Spare 5
+[MW-04-00355] all
+JP: ゲーム用予備（１）
+EN: Game Spare 1
+[MW-04-00356] all
+JP: ゲーム用予備（２）
+EN: Game Spare 2
+[MW-04-00357] all
+JP: ゲーム用予備（３）
+EN: Game Spare 3
+[MW-04-00358] all
+JP: ゲーム用予備（４）
+EN: Game Spare 4
+[MW-04-00359] all
+JP: 居酒屋
+EN: Bar
+[MW-04-00360] all
+JP: 京都大学研究室
+EN: Kyoto U. Lab
+[MW-04-00361] all
+JP: 京都府警察署
+EN: Kyoto Police
+[MW-04-00362] all
+JP: 京都山道
+EN: Kyoto Rd
+[MW-04-00363] all
+JP: 南極
+EN: Ant.
+[MW-04-00364] all
+JP: 東京
+EN: Tky
+[MW-04-00365] all
+JP: 愛知県豊橋市跡
+EN: Toyohashi
+[MW-04-00366] all
+JP: 軍の食糧庫
+EN: Army Depot
+[MW-04-00367] all
+JP: アジト
+EN: Base
+[MW-04-00368] all
+JP: ゲヒルン
+EN: Gehirn
+[MW-04-00369] all
+JP: 第２東京大学学食
+EN: Tokyo-2 U. Mess
+[MW-04-00370] all
+JP: 第２東京大学
+EN: Tokyo-2 Univ
+[MW-04-00371] all
+JP: 合コン
+EN: Mixer
+[MW-04-00372] all
+JP: 加持の家
+EN: Kaji's
+[MW-04-00373] all
+JP: ドイツ第３支部
+EN: Germany HQ3
+[MW-04-00374] all
+JP: NERV
+EN: NERV
+[MW-04-00375] all
+JP: ドイツ
+EN: Ger.
+[MW-04-00376] all
+JP: 第３新東京市
+EN: Tokyo-3
+[MW-04-00377] all
+JP: 中央作戦指令室
+EN: Central Cmd
+[MW-04-00378] all
+JP: ネルフ本部
+EN: NERV HQ
+[MW-04-00379] all
+JP: エレベータ
+EN: Elevator
+[MW-04-00380] all
+JP: ケイジ
+EN: Cage
+[MW-04-00381] all
+JP: ケイジ管制塔
+EN: Cage Tower
+[MW-04-00382] all
+JP: エントリープラグ
+EN: Entry Plug
+[MW-04-00383] all
+JP: ミサト宅・風呂
+EN: Misato's Bath
+[MW-04-00384] all
+JP: ミサト宅
+EN: Misato's
+[MW-04-00385] all
+JP: ミサト宅・風呂場
+EN: Misato's Bathrm
+[MW-04-00386] all
+JP: 病院・病室
+EN: Hosp. Ward
+[MW-04-00387] all
+JP: 病院・廊下
+EN: Hosp. Hall
+[MW-04-00388] all
+JP: 病院・待合ロビー
+EN: Hosp. Lobby
+[MW-04-00389] all
+JP: 病院・エレベータ
+EN: Hosp. Elev.
+[MW-04-00390] all
+JP: 病院
+EN: Hosp
+[MW-04-00391] all
+JP: 天井ビル
+EN: Roof
+[MW-04-00392] all
+JP: ミサトの家
+EN: Misato's
+[MW-04-00393] all
+JP: 風呂場
+EN: Bath
+[MW-04-00394] all
+JP: ネルフ本部・第２実験場
+EN: NERV HQ Test Site 2
+[MW-04-00395] all
+JP: シンジの部屋
+EN: Shinji's Rm
+[MW-04-00396] all
+JP: 映画館
+EN: Cinema
+[MW-04-00397] all
+JP: 山
+EN: Mt
+[MW-04-00398] all
+JP: ワシの家
+EN: My House
+[MW-04-00399] all
+JP: トウジの家
+EN: Touji's
+[MW-04-00400] all
+JP: 艦内食堂
+EN: Mess
+[MW-04-00401] all
+JP: プール
+EN: Pool
+[MW-04-00402] all
+JP: 近江屋
+EN: Oumiya
+[MW-04-00403] all
+JP: 病室で
+EN: Ward
+[MW-04-00404] all
+JP: 京都
+EN: Kyt
+[MW-04-00405] all
+JP: 墓地
+EN: Tomb
+[MW-04-00406] all
+JP: 遊園地
+EN: Park
+[MW-04-00407] all
+JP: お風呂場
+EN: Bathrm
+[MW-04-00408] all
+JP: ヒカリの部屋
+EN: Hikari's Rm
+[MW-04-00409] all
+JP: カカカッ
+EN: Kakak
+[MW-04-00410] all
+JP: 山道
+EN: Path
+[MW-04-00411] all
+JP: ネルフ
+EN: NERV
+[MW-04-00412] all
+JP: ワシんち
+EN: My Place
+
+### MW section 5     [Diary phrase]
+[MW-05-00413] Shinji / Asuka / Misato
+JP: リビング
+EN: Living
+[MW-05-00414] Rei / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu
+JP: ここのリビング
+EN: This Living Rm
+[MW-05-00415] Shinji / Asuka / Misato
+JP: キッチン
+EN: Kitchen
+[MW-05-00416] Rei / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu
+JP: ここのキッチン
+EN: This Kitchen
+[MW-05-00430] Shinji / Asuka / Rei / Misato
+JP: 洗面所
+EN: Sink
+[MW-05-00431] all except Pen Pen
+JP: この部屋
+EN: This Rm
+[MW-05-00432] all except Pen Pen
+JP: ここ
+EN: Here
+[MW-05-00433] all except Pen Pen
+JP: この食堂
+EN: Cafe
+[MW-05-00434] all except Pen Pen
+JP: この浴場
+EN: Bath
+[MW-05-00435] all except Pen Pen
+JP: ここの洗面所
+EN: This Sink

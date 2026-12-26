@@ -1,0 +1,24 @@
+﻿id,file,offset,japanese,english there,first copy was,first copy now
+SYS-1929,PROG/FREE.BIN,0xae718,"そんな事より、
+空腹で倒れそうだ…。","Forget that-
+Starving To Faint...","Forget that-
+Starving to faint...","Forget that-
+Faint from hunger..."
+SYS-2888,PROG/FREE.BIN,0xac6f0,心理描写,Psychological,Innter Thoughts,Inner Thoughts
+SYS-2888,PROG/BATTLE.BIN,0x77798,心理描写,Psych scene,Innter Thoughts,Inner Thoughts
+SYS-3244,PROG/BATTLE.BIN,0x689f0,１８：第１始祖民族,18: First Ancestor,???1st Ancestral,18: 1st Ancestors
+SYS-3245,PROG/BATTLE.BIN,0x68a08,１７：死海文書,17: Scrolls,???Sea Scrolls,17: DS Scrolls
+SYS-3252,PROG/BATTLE.BIN,0x68a80,１０：人類補完計画の内容,10: Instrumentality,???Instrumentality,10: Instrumentality Plan
+SYS-3462,PROG/BATTLE.BIN,0x69900,だめだ、帰って,"No, go home",No Good,"No, Go Home"
+SYS-3472,PROG/BATTLE.BIN,0x699b0,居留守を決め込む,Don't answer,Play Dumb,Pretend Not Home
+SYS-3476,PROG/BATTLE.BIN,0x699f0,さらに居留守を,"Keep quiet,",Play Dumb More,Still Not Home
+SYS-3502,PROG/BATTLE.BIN,0x69b98,ああ、単純な,"Ah, what a",Ah,"Ah, simple"
+SYS-3520,PROG/BATTLE.BIN,0x69cc8,調査に協力して,Help them out,Help study,Help research
+SYS-3628,PROG/BATTLE.BIN,0x6a440,良好にする助言,relations,Good advice,Advice to mend
+SYS-3651,PROG/BATTLE.BIN,0x6a5c0,駄目,No,Bad,No
+SYS-3653,PROG/BATTLE.BIN,0x6a5d8,ああ、どうぞ,"Ah, go ahead",Ah,"Ah, go ahead"
+SYS-3686,PROG/BATTLE.BIN,0x6a818,込んじゃった…,Got attached...,Got Involved...,Spent It All...
+SYS-3710,PROG/BATTLE.BIN,0x6a9a0,評価を気にする,opinion,Current Status,Mind Opinions
+SYS-3716,PROG/BATTLE.BIN,0x6a9f8,言って行かない,don't go,"Say, stay",Leave Silently
+SYS-3827,PROG/BATTLE.BIN,0x6b120,じゃない,for that,Isn't It,mood
+SYS-3828,PROG/BATTLE.BIN,0x6b130,そんな気分,Not in the mood,That Mood,Not in the

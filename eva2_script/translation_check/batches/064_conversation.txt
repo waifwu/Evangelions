@@ -1,0 +1,1046 @@
+### IM0421  …ご、ごめん   [Conversation]
+[IM0421-0001] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: …す、すみません。
+EN: ...S-sorry.
+[IM0421-0002] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あ…、ご、ごめん…。
+EN: Ah... s-sorry...
+[IM0421-0003] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: ご、ごめんなさい…。
+EN: S-sorry...
+[IM0421-0004] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ご、ごめん…。
+EN: S-sorry...
+[IM0421-0008] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あ、その…、ごめん。
+EN: Ah, um... sorry.
+[IM0421-0009] Gendo -> anyone
+JP: …あ、ああ、悪かった。
+EN: …A-ah, my bad.
+[IM0421-0010] Fuyutsuki -> anyone
+JP: …いや、…あの、↵あ…ああ、すまなかった。
+EN: …No… um,↵a-ah, I'm sorry.
+[IM0421-0011] Ritsuko -> Gendo / Fuyutsuki
+JP: 申し訳ありません。
+EN: My apologies.
+[IM0421-0014] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: …あの、ごめんなさい。
+EN: ...Um, I'm sorry.
+[IM0421-0015] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: …はい、すみませんでした。
+EN: ...Yes, I'm sorry.
+[IM0421-0017] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: …あっ、あの…、↵すみませんでした…。
+EN: ...Ah, um...↵I'm sorry...
+[IM0421-0018] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あっ、あの…、ゴメン…。
+EN: Ah, um... sorry...
+[IM0421-0019] Kaji -> Gendo / Fuyutsuki
+JP: へっ？↵あ…、ああ、あの…、↵すみませんでした…。
+EN: Huh?↵Ah... ah, um...↵I'm sorry...
+[IM0421-0020] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: へっ？↵あ、ああ…、すまない…。
+EN: Huh?↵Ah, yeah...sorry...
+[IM0421-0023] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: …どうも、…すんません。
+EN: ...Sorry... my bad.
+[IM0421-0024] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: …ほな、わかった。↵…俺が悪かった…。
+EN: ...Fine, I get it.↵...It was my fault...
+[IM0421-0025] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: …すみません…でした。
+EN: ...I'm...sorry...
+[IM0421-0028] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: …そんなに怒らないでよ、↵ごめん…。
+EN: ...Don't be so angry,↵sorry...
+
+### IM0422  釈然としない   [Conversation]
+[IM0422-0001] Shinji -> anyone
+JP: （何それ？　納得いかない…。）
+EN: (What? I can't accept↵ that…)
+[IM0422-0002] Asuka -> anyone
+JP: （…何よ、何よ。いくらなんでも↵　バカにしすぎじゃないの！）
+EN: (What, what. That's↵ mocking me too much!)
+[IM0422-0003] Rei -> anyone
+JP: （違う…、向こうが↵　正しいはずないわ…。）
+EN: (No… they can't↵ possibly be right…)
+[IM0422-0004] Misato -> anyone
+JP: （何よ、威張っちゃって！↵　どうかしてるんじゃない！？）
+EN: (So high and mighty!↵ Aren't they nuts!?)
+[IM0422-0005] Gendo -> anyone
+JP: （言い返したいが、↵　相手にしない方がいいな…。）
+EN: (I want to retort, but↵ better to ignore it…)
+[IM0422-0006] Fuyutsuki -> anyone
+JP: （ああ、相手にしたのが↵　間違いだった…。）
+EN: (Ah, engaging them↵ was a mistake…)
+[IM0422-0007] Ritsuko -> anyone
+JP: （自分の言っている事が、↵　わかっているのかしら…。）
+EN: (Do they even get↵ what they're saying…)
+[IM0422-0008] Maya -> anyone
+JP: （私の方が正しいのに…。↵　何を言っても無理そう…。）
+EN: (I'm the right one…↵ nothing will get through…)
+[IM0422-0009] Hyuga -> anyone
+JP: （どういう思考をしたら↵　そんな事言えるのかな…。）
+EN: (What thinking leads to↵ saying that…)
+[IM0422-0010] Aoba -> anyone
+JP: （言ってる事が、↵　無茶苦茶じゃねえか…。）
+EN: (What they're saying↵ is nonsense…)
+[IM0422-0011] Kaji -> anyone
+JP: （そりゃ、どういう↵　理屈なんだ…。）
+EN: (What kind of logic↵ is that…)
+[IM0422-0012] Hikari -> anyone
+JP: （凄んじゃって…。↵　そうやって自分を正しいと↵　思わせるのね…。）
+EN: (So intimidating…↵ That's how they cast↵ themselves as right…)
+[IM0422-0013] Toji -> anyone
+JP: （アホや…。腹立つけど、↵　相手にしてられへんわ。）
+EN: (Idiot… Annoying, but↵ not worth my time.)
+[IM0422-0014] Kensuke -> anyone
+JP: （俺、悪者かよ！？↵　何でそうなるんだよ？）
+EN: (I'm the bad guy!?↵ How'd that happen?)
+[IM0422-0015] Kaworu -> anyone
+JP: （どうしても、自分が正しいと↵　思いたいんだな…。）
+EN: (They just have to↵ believe they're right…)
+[IM0422-0016] Pen Pen -> anyone
+JP: …グヮァ～～～。$m↵ペンペンは、釈然としないようだ。
+EN: …Gwaa~~~.$m↵Pen Pen seems unconvinced.
+
+### IM0423  ＮＰＣアスカ専用ヒカリと仲良く１   [Conversation]
+[IM0423-0001] Asuka -> Shinji
+JP: バカシンジ、ちょっと顔貸してよ！$n↵単刀直入に言うわ。↵アンタ、ヒカリの事避けてない？
+EN: Stupid Shinji, lend me↵your face for a sec!$n↵I'll get straight to the point.↵You, aren't you avoiding Hikari?
+[IM0423-0002] Shinji -> Asuka
+JP: え、ええ…！？
+EN: Wh-what…!?
+[IM0423-0003] Asuka -> Shinji
+JP: とにかくヒカリが気にしてるん↵だから、仲良くしてあげなさいよ。$n↵わかったわね！！
+EN: Anyway, Hikari's bothered↵about it, so be nice to her.$n↵Got it!!
+
+### IM0424  ＮＰＣアスカ専用ヒカリと仲良く２   [Conversation]
+[IM0424-0001] Asuka -> Shinji
+JP: どう？　バカシンジ。↵ヒカリと少しは仲良くしてくれた？
+EN: Well? Stupid Shinji. Did you get↵a little friendlier with Hikari?
+[IM0424-0002] Shinji -> Asuka
+JP: ま、まあ…、少しは。
+EN: W-well… a little.
+[IM0424-0003] Asuka -> Shinji
+JP: ちょっと喋りゃ、仲良くしたなんて↵うちには入らないわよ。$n↵アンタ、将来彼女が出来ても、↵その程度のケアしか出来なかったら↵ソッコー捨てられるわね。$n↵とにかく、ヒカリと仲良く↵しなさいよ！！
+EN: Just talking doesn't count↵as getting friendly in my book.$n↵You, if this is the level of↵care you give even when you$n↵get a girlfriend in the future,↵you'll get dumped in a flash.$n↵Anyway, be nice to Hikari!!
+
+### IM0425  ＮＰＣアスカ専用ヒカリと仲良く３   [Conversation]
+[IM0425-0001] Asuka -> Shinji
+JP: ねえ、最近ヒカリと仲良くして↵くれてるみたいね。
+EN: Hey, seems like you've been↵getting along with Hikari lately.
+[IM0425-0002] Shinji -> Asuka
+JP: …ん、まあ別に、前から避けてた↵わけじゃなかったし。
+EN: …Mm, well, it's not like I was↵avoiding her before or anything.
+[IM0425-0003] Asuka -> Shinji
+JP: アンタはそういう一言が↵多いのよ！！$n↵まあいいわ…。↵仲良くしてくれてありがと。↵これ、あげるわ。
+EN: You always have to add↵remarks like that!!$n↵Well, fine….↵Thanks for getting along with her.↵Here, I'll give you this.
+
+### IM0426  ＮＰＣミサト専用アスカと仲良く１   [Conversation]
+[IM0426-0001] Misato -> Shinji
+JP: ねえ、アスカとどうして仲良く↵出来ないの？
+EN: Hey, why can't you↵get along with Asuka?
+[IM0426-0002] Shinji -> Misato
+JP: そんな、向こうが僕の事を↵嫌ってるからですよ…。
+EN: That's because she's the one↵who dislikes me….
+[IM0426-9195] Shinji -> Misato
+JP: そんな、向こうが僕の事を↵嫌ってるからですよ…。
+EN: Hey, I'm in a rush.↵Need something?
+[IM0426-0003] Misato -> Shinji
+JP: そんなこと無いわよ。↵あの子はね、ちょっと不器用な↵ところがあるから。$n↵まあ、ここはシンちゃんから↵歩み寄って、仲良くしてあげて。$n↵…ね、お願い！！
+EN: That's not true.↵That girl just has a bit of↵a clumsy side to her.$n↵Well, this time you take↵the first step, Shin-chan,↵and be nice to her.$n↵…Come on, please!!
+
+### IM0427  ＮＰＣミサト専用アスカと仲良く２   [Conversation]
+[IM0427-0001] Misato -> Shinji
+JP: シンジくん、アスカとは↵相変わらずのようね…。
+EN: Shinji, seems like it's the↵same as ever with Asuka….
+[IM0427-0002] Shinji -> Misato
+JP: やっぱりアスカとは↵ソリが合わないんですよ…。
+EN: After all, Asuka and I↵just don't click….
+[IM0427-0003] Misato -> Shinji
+JP: そうは問屋が卸さないわよ！！↵結局、あなたがアスカを避けて↵いるからでしょ！！$n↵ああいう子だと思って、仲良くして↵あげなさい。$n↵女の子は、ちょっとゴーインな↵男の方が好きなのよ。↵じゃ、上手くやんなさい！
+EN: That's not how it works!!↵In the end, it's because you're↵avoiding Asuka, isn't it!!$n↵Accept that she's that kind of↵girl and get along with her.$n↵Girls actually like guys who are↵a bit pushy.↵Now, handle it well!
+
+### IM0428  ＮＰＣミサト専用アスカと仲良く３   [Conversation]
+[IM0428-0001] Misato -> Shinji
+JP: 最近、やっとアスカと打ち解けて↵くれたようね。
+EN: Lately, it seems you've finally↵opened up with Asuka.
+[IM0428-0002] Shinji -> Misato
+JP: ええ、あの毒舌にも馴れました。
+EN: Yeah, I've gotten used↵to that sharp tongue too.
+[IM0428-0003] Misato -> Shinji
+JP: そうそう、割り切っちゃえば↵ラクでしょ？$n↵だけども、仲良くなり過ぎちゃって、↵一線を越えちゃ駄目よ！$n↵これからも仲良くしてあげてね。↵これは、今回のご褒美よ。
+EN: That's right, once you come to↵terms with it, it's easier, right?$n↵But, don't get TOO close and↵cross a certain line!$n↵Keep getting along from↵now on. Here, this is↵your reward this time.
+
+### IM0429  ＮＰＣ冬月専用碇と仲良く１   [Conversation]
+[IM0429-0001] Fuyutsuki -> Shinji
+JP: シンジ君、↵ちょっといいかね？$n↵実は、ここに君が来たのも↵いい機会だと思ってな。$n↵碇、…君の父親と↵仲良くするつもりはないかね？
+EN: Shinji,↵do you have a moment?$n↵Actually, I think your coming here↵is a good opportunity.$n↵Ikari… do you have any intention↵of getting along with your father?
+[IM0429-0002] Shinji -> Fuyutsuki
+JP: 父さんと…？$n↵僕は…、父さんと何を話して↵いいのかもわからないんです…。
+EN: With my father…?$n↵I… I don't even know what↵to talk to him about….
+[IM0429-0003] Fuyutsuki -> Shinji
+JP: だから、これから始めるんだ。$n↵君のお母さんと同じ様に、↵亡くなってからでは親孝行は↵出来ないんだよ…。$n↵頼んだよ。
+EN: That's why you start now.$n↵Just like with your mother,↵you can't repay a parent↵once they've passed away….$n↵I'm counting on you.
+
+### IM0430  ＮＰＣ冬月専用碇と仲良く２   [Conversation]
+[IM0430-0001] Fuyutsuki -> Shinji
+JP: シンジ君、↵お父さんとは上手くやって↵いるかね…？
+EN: Shinji,↵are you getting along all right↵with your father…?
+[IM0430-0002] Shinji -> Fuyutsuki
+JP: …………………いえ。
+EN: ………………No.
+[IM0430-0003] Fuyutsuki -> Shinji
+JP: なかなか、難しい事だろうな。↵碇にも、君とは仲良くした方が↵いいと言ったのだが…。$n↵まあいい、焦る事はないよ。
+EN: It's quite a difficult thing, I↵suppose. I told Ikari he'd do well↵to get along with you too, but…$n↵Well, fine. There's↵no need to rush.
+
+### IM0431  ＮＰＣ冬月専用碇と仲良く３   [Conversation]
+[IM0431-0001] Fuyutsuki -> Shinji
+JP: 親子の距離も、↵だいぶ縮んできたようだな。
+EN: The distance between↵father and son seems to↵have narrowed quite a bit.
+[IM0431-0003] Fuyutsuki -> Shinji
+JP: よく勇気を出してくれたな。↵ああ、これは、私からの褒美だ。
+EN: You did well to work up↵the courage. Ah, this↵is a reward from me.
+
+### IM0432  ＮＰＣリツコ専用ミサトと仲良く１   [Conversation]
+[IM0432-0001] Ritsuko -> Shinji
+JP: ちょっといいかしら？$n↵あなた、ミサトとはあまり上手く↵いってないんですってね。↵ミサトがそう言ってたんだけど…。$n↵いつまでも他人行儀ってのは、↵ないんじゃないの？
+EN: Do you have a moment?$n↵I hear you're not getting along↵very well with Misato.↵Misato said as much….$n↵Standing on ceremony forever↵just won't do, will it?
+[IM0432-0002] Shinji -> Ritsuko
+JP: でも、ミサトさんは僕の監督で↵保護者だというだけですし…。
+EN: But, Misato is just my supervisor↵and guardian, so….
+[IM0432-0003] Ritsuko -> Shinji
+JP: あなたの事を、パイロットとして↵見ているだけなら、彼女はあなたと↵一緒に住もうなんて思わないわよ。$n↵あなたと仲良くしたくて一緒に↵住んでるんだから、↵ちょっとは相手をして上げて。$n↵彼女ね、寂しがりやだから。
+EN: If she only saw you as a pilot,↵she wouldn't have thought to↵live together with you.$n↵She lives with you because she↵wants to get along with you, so↵give her a little of your time.$n↵She gets lonely, you see.
+
+### IM0433  ＮＰＣリツコ専用ミサトと仲良く２   [Conversation]
+[IM0433-0001] Ritsuko -> Shinji
+JP: どう、シンジくん。↵すこしはミサトと仲良くして↵くれてるかしら？
+EN: How is it, Shinji.↵Are you getting along with Misato↵a little bit?
+[IM0433-0002] Shinji -> Ritsuko
+JP: 仲良くってほどは…、まだ…。
+EN: Getting along would↵be… well, not yet….
+[IM0433-0003] Ritsuko -> Shinji
+JP: 別に無理をしなくていいわ。↵だけど、彼女はあなたの事ばかりを↵考えているわよ。$n↵私もいい加減、その愚痴も↵聞き飽きたわ。↵出来たら仲良くしてあげてね。
+EN: You don't have to force↵yourself. But, she thinks↵about nothing but you.$n↵Honestly, I'm sick of hearing↵her complain about it too.↵If you can, get along with her.
+
+### IM0434  ＮＰＣリツコ専用ミサトと仲良く３   [Conversation]
+[IM0434-0001] Ritsuko -> Shinji
+JP: シンジくん。↵やっとミサトと仲良くして↵くれたようね。
+EN: Shinji.↵Seems you've finally gotten↵along with Misato.
+[IM0434-0002] Shinji -> Ritsuko
+JP: ええ、やっと自然に↵話せるようにはなりました。
+EN: Yeah, I've finally been able to↵talk naturally with her.
+[IM0434-0003] Ritsuko -> Shinji
+JP: とにかく、↵もう愚痴を聞かなくて済むわ。↵ありがとう。
+EN: Anyway, I won't have to hear the↵complaints anymore. Thank you.
+
+### IM0435  ＮＰＣマヤ専用リツコと仲良く１   [Conversation]
+[IM0435-0001] Maya -> Shinji
+JP: ねえ、シンジくん…。↵お願い、もっとセンパイと↵仲良くしてあげて！！
+EN: Hey, Shinji…↵Please, get along more↵with Senpai!!
+[IM0435-0002] Shinji -> Maya
+JP: …リツコさん、とですか？
+EN: …With Ritsuko, you mean?
+[IM0435-0003] Maya -> Shinji
+JP: そうなの。↵センパイ、言ってたわ。$n↵パイロットとしてじゃなく、↵もっと、シンジくんのことを↵知りたいって。$n↵だから、私からのお願い。↵センパイと、仲良くして！！
+EN: That's right.↵Senpai said it.$n↵That she wants to know↵Shinji more, not as a pilot.$n↵So, this is my request.↵Get along with Senpai!!
+
+### IM0436  ＮＰＣマヤ専用リツコと仲良く２   [Conversation]
+[IM0436-0001] Maya -> Shinji
+JP: シンジくん、センパイとは…↵何か話した？
+EN: Shinji, have you talked about↵anything with Senpai?
+[IM0436-0002] Shinji -> Maya
+JP: ええ、まあ…、エヴァの事とか。
+EN: Yeah, well… things↵like about the Eva.
+[IM0436-0003] Maya -> Shinji
+JP: だから、…うーん。↵そんなんじゃなくって…。$n↵もっと、そういうの以外の、↵普通の話をして欲しいのよ。↵仕事の上でなくって、普通の話。$n↵ね…、がんばってね！！
+EN: That's why… hmm.↵Not that kind of thing…$n↵I want you to talk about more↵ordinary things, other than that.↵Not work-related, ordinary talk.$n↵Come on… do your best!!
+
+### IM0437  ＮＰＣマヤ専用リツコと仲良く３   [Conversation]
+[IM0437-0001] Maya -> Shinji
+JP: シンジくん、センパイと↵仲良くしてくれてるみたいね。↵フフフ…。
+EN: Shinji, seems you're getting along↵with Senpai.↵Heh heh heh….
+[IM0437-0002] Shinji -> Maya
+JP: え、あ、…はぁ。
+EN: Uh, ah… yeah.
+[IM0437-0003] Maya -> Shinji
+JP: はい、じゃあ、私からのお礼。
+EN: Here, then, a thank-you from me.
+
+### IM0438  ＮＰＣヒカリ専用アスカと仲良く１   [Conversation]
+[IM0438-0001] Hikari -> Shinji
+JP: ねえ、碇君。↵アスカと仲良くしてあげて！
+EN: Hey, Ikari.↵Get along with Asuka!
+[IM0438-0002] Shinji -> Hikari
+JP: ええっ、アスカと！？
+EN: Ehh, with Asuka!?
+[IM0438-0003] Hikari -> Shinji
+JP: あんなにいい子なのに、碇君は↵アスカの事避けてばかりなんだもん。$n↵一緒に暮らしてるって言うのに、↵おかしな話だわ。$n↵じゃあ、お願いしたわよ。↵ちゃんと、仲良くしてあげてね！
+EN: She's such a nice girl, and yet↵you just keep avoiding her, Ikari.$n↵Even though you live together,↵it's a strange thing.$n↵So, I'm counting on you.↵Properly get along with her!
+
+### IM0439  ＮＰＣヒカリ専用アスカと仲良く２   [Conversation]
+[IM0439-0001] Hikari -> Shinji
+JP: 碇君、アスカとは仲良くして↵くれてる？
+EN: Ikari, are you getting along↵with Asuka?
+[IM0439-0002] Shinji -> Hikari
+JP: あー、いや、うー…。
+EN: Ahh, no, uh….
+[IM0439-0003] Hikari -> Shinji
+JP: どうして、出来ないの？↵アスカ、碇君に嫌われているって↵思っているわよ。$n↵碇君は嫌いじゃないんでしょ？↵だったら、仲良くしてあげなさいよ。
+EN: Why can't you?↵Asuka thinks she's↵disliked by you, Ikari.$n↵You don't dislike her, do you?↵If so, then get along with her.
+
+### IM0440  ＮＰＣヒカリ専用アスカと仲良く３   [Conversation]
+[IM0440-0001] Hikari -> Shinji
+JP: 最近ね、アスカが碇君の事↵よく話すようになったの。$n↵ちゃんと仲良くしてくれてる↵みたいね。
+EN: Lately, Asuka has started↵talking about you a lot, Ikari.$n↵Seems you've been properly↵getting along with her.
+[IM0440-0002] Shinji -> Hikari
+JP: …うん、まあ、そこそこに。
+EN: …Yeah, well, more or less.
+[IM0440-0003] Hikari -> Shinji
+JP: ありがとう。↵これからも仲良くしてあげてね。↵…友達として、ね。
+EN: Thank you.↵Keep getting along with her.↵…As friends, okay.
+
+### IM0441  ＮＰＣトウジ専用相田と仲良く１   [Conversation]
+[IM0441-0001] Toji -> Shinji
+JP: なあ、シンジよ。$n↵ケンスケの奴とさ、↵仲良くしてやれよ。
+EN: Hey, Shinji.$n↵Get along with Kensuke, would you.
+[IM0441-0002] Shinji -> Toji
+JP: え、あ、…うん。
+EN: Uh, ah… yeah.
+[IM0441-0003] Toji -> Shinji
+JP: 何や、俺は嫌われとるみたいやー↵言うてたで。$n↵まあそんなつもりはないん↵やろうけど、アイツと、↵もちっとしゃべったってや。
+EN: You know, he said it seems like↵he's disliked.$n↵Well, you probably don't↵mean it that way, but talk↵with him a little more.
+
+### IM0442  ＮＰＣトウジ専用相田と仲良く２   [Conversation]
+[IM0442-0001] Toji -> Shinji
+JP: またケンスケの奴、↵ぼやいとったで…。$n↵あんまり口きいてくれへんわーって。
+EN: Kensuke was grumbling again….$n↵Saying you don't talk to him much.
+[IM0442-0002] Shinji -> Toji
+JP: 機会が無くて…。
+EN: There hasn't been a chance….
+[IM0442-0003] Toji -> Shinji
+JP: まあ、せやったら機会でも何でも↵作って、アイツにかまったれよ。↵ええな。
+EN: Well, if that's it, make a↵chance or whatever and pay↵him some attention. Got it.
+
+### IM0443  ＮＰＣトウジ専用相田と仲良く３   [Conversation]
+[IM0443-0001] Toji -> Shinji
+JP: 最近、ケンスケとええ感じやん。
+EN: Lately, you're on good↵terms with Kensuke.
+[IM0443-0002] Shinji -> Toji
+JP: あ、うん。↵色々話すようになったよ。
+EN: Ah, yeah. We've started talking↵about all sorts of things.
+[IM0443-0003] Toji -> Shinji
+JP: せやろ？↵アイツたまにムズカシーこと↵言うけど、ええ奴やで。$n↵ほな、↵これからもよろしくしたってや！
+EN: Right? He says difficult things↵sometimes, but he's a good guy.$n↵Well then, keep treating↵him well from now on!
+
+### IM0444  ＮＰＣ相田専用トウジと仲良く１   [Conversation]
+[IM0444-0001] Kensuke -> Shinji
+JP: なあ、シンジ…。$n↵オマエさ、トウジとも↵仲良くしてやってくれよ。
+EN: Hey, Shinji…$n↵You know, get along with↵Toji too, would you.
+[IM0444-0002] Shinji -> Kensuke
+JP: …そっか、あんまり話さないな。
+EN: …I see, we don't talk much.
+[IM0444-0003] Kensuke -> Shinji
+JP: あいつさ、ちょっと人見知りな↵ところがあるけど、話すように↵なったら、スゲー明るい奴だぜ。$n↵まあ、シンジにも気を遣ってる↵みたいだし、そっちの方から↵仲良くしてやってくれよ。$n↵じゃ、頼んだぜ。
+EN: You know, he's a bit shy,↵but once you get talking with him,↵he's a really cheerful guy.$n↵Well, he seems to be minding you↵too, so you take the initiative↵and get along with him.$n↵Well, I'm counting on you.
+
+### IM0445  ＮＰＣ相田専用トウジと仲良く２   [Conversation]
+[IM0445-0001] Kensuke -> Shinji
+JP: シンジ、まだトウジの奴と↵話してないの？
+EN: Shinji, you still haven't↵talked with Toji?
+[IM0445-0002] Shinji -> Kensuke
+JP: …あ、うん、…ごめん。
+EN: …Ah, yeah… sorry.
+[IM0445-0003] Kensuke -> Shinji
+JP: つーか、謝られても困るんだけど。↵とにもかくにも、トウジと仲良く↵やってくれないとな。$n↵まあ、別に嫌ってるわけじゃ↵ないんだから、安心はしてるけど。↵じゃ、頼むよ。
+EN: I mean, apologizing to me↵doesn't help. At any rate, you've↵got to get along with Toji.$n↵Well, it's not like he dislikes↵you, so I'm relieved on that↵front. So, I'm counting on you.
+
+### IM0446  ＮＰＣ相田専用トウジと仲良く３   [Conversation]
+[IM0446-0001] Kensuke -> Shinji
+JP: 最近、トウジとよく話すように↵なったよな。
+EN: Lately, you've started talking↵with Toji a lot, huh.
+[IM0446-0002] Shinji -> Kensuke
+JP: うん、本当はすごく明るい奴↵なんだね。
+EN: Yeah, he's really a cheerful guy↵underneath, isn't he.
+[IM0446-0003] Kensuke -> Shinji
+JP: ま、単純な奴ともいうね。$n↵でも、ありがとう。↵これからも３人で仲良くしような！
+EN: Well, you could also↵call him simple.$n↵But, thank you. Let's all↵three get along from now on!
+
+### IM0447  ＮＰＣアスカ専用加持のＡＴ１   [Conversation]
+[IM0447-0001] Asuka -> Shinji
+JP: ねえ、シンジ…。↵あんたに頼みたい事が↵あるんだけど。$n↵最近の加持さん、元気が無くって…。↵ΑΤが低いみたいなの。↵あんた加持さんのΑΤを上げてよ。
+EN: Hey, Shinji…↵There's something I want to↵ask of you.$n↵Kaji hasn't had any energy↵lately… His AT seems to be↵low. You raise Kaji's AT.
+[IM0447-0002] Shinji -> Asuka
+JP: そんなの、アスカがやれば↵いいじゃないか…。
+EN: You should just do that↵yourself, Asuka….
+[IM0447-0003] Asuka -> Shinji
+JP: ほんっと、あんたバカァ？↵私が手を尽しても駄目だったから、↵あんたに頼んでるんじゃない！！$n↵あーぁ、この私の色仕掛けでも↵駄目なんて、せつないわぁ…。$n↵いい？↵ちゃんと加持さんのΑΤを↵上げてあげるのよ！！
+EN: Are you REALLY stupid? I'm asking↵you because it didn't work even↵after I did everything I could!!$n↵Ugh, it's heartbreaking that even↵my seduction didn't work….$n↵Listen?↵Properly raise Kaji's AT!!
+
+### IM0448  ＮＰＣアスカ専用加持のＡＴ２   [Conversation]
+[IM0448-0001] Asuka -> Shinji
+JP: ねえ、加持さんが相変わらず↵元気ないんだけど…。
+EN: Hey, Kaji still↵has no energy…
+[IM0448-0002] Shinji -> Asuka
+JP: え、やっぱり…？
+EN: Huh, so it really is…?
+[IM0448-0003] Asuka -> Shinji
+JP: やっぱりって何よ！？↵まだ実行に移してないって言うの？$n↵かわいそうな加持さん…。↵加持さんがあんなだって言うのに、↵このバカシンジは…。$n↵早く実行に移りなさい！！↵加持さんのΑΤを上げるのよッ！！
+EN: What do you mean 'really'!?↵Are you saying you haven't done↵anything yet?$n↵Poor Kaji…↵Even though Kaji is like that,↵this stupid Shinji…$n↵Hurry up and do something!!↵Raise Kaji's AT!!
+
+### IM0449  ＮＰＣアスカ専用加持のＡＴ３   [Conversation]
+[IM0449-0001] Asuka -> Shinji
+JP: ねえ、シンジ。↵加持さんのΑΤを上げて↵くれたのね！
+EN: Hey, Shinji.↵You raised Kaji's AT↵for me!
+[IM0449-0002] Shinji -> Asuka
+JP: ん、まあ…。↵僕の気苦労は増えたけどね。
+EN: Mm, well…↵Though my headaches increased.
+[IM0449-0003] Asuka -> Shinji
+JP: いいのよ、アンタは加持さんと↵違って単純だから。↵大した苦労じゃなかったでしょ。$n↵まあ、でも感謝はしてるわ。↵これ、お礼にとっといて。
+EN: It's fine, you're simple,↵unlike Kaji. It couldn't↵have been much trouble.$n↵Well, but I am grateful.↵Here, keep this as thanks.
+
+### IM0450  ＮＰＣミサト専用レイのＡＴ１   [Conversation]
+[IM0450-0001] Misato -> Shinji
+JP: シンジくん、ちょっと…。↵あのね、レイの事なんだけど…。$n↵あの子のΑΤが最近低下している↵ようなの…。$n↵シンクロテストの成績も↵落ちているみたいだし…。
+EN: Shinji, a moment…↵Um, it's about Rei…$n↵That girl's AT seems to have↵dropped lately…$n↵Her sync test results also seem↵to be falling…
+[IM0450-0002] Shinji -> Misato
+JP: 綾波が…、ですか？↵へえ、そんな事もあるんですね。
+EN: Ayanami's…? Really?↵Huh, so that happens too.
+[IM0450-0003] Misato -> Shinji
+JP: シンジくん…。↵同じパイロットとしては、↵他人事ではないわよ。$n↵で、あなたに頼みたいんだけど、↵レイのΑΤを上げて欲しいの。$n↵お願い。↵…こればかりは、私達スタッフの↵力ではどうにも出来ないの。$n↵ね、頼んだわよ。
+EN: Shinji... As a fellow pilot,↵I can't treat this as someone↵else's problem.$n↵So there's something I want to↵ask. Raise Rei's A.T. for me.$n↵Please. This is one thing the↵staff simply cannot do.$n↵I'm counting on you.
+
+### IM0451  ＮＰＣミサト専用レイのＡＴ２   [Conversation]
+[IM0451-0001] Misato -> Shinji
+JP: シンジくん、やっぱり↵レイのΑΤは上がらないみたいね…。
+EN: Shinji, seems Rei's AT↵still won't go up after all…
+[IM0451-0002] Shinji -> Misato
+JP: ハイ…。↵何だかとっつきにくくて…。
+EN: Yes…↵She's somehow hard to approach…
+[IM0451-0003] Misato -> Shinji
+JP: まいったわねえ、私達も↵色々接してみてるんだけど…、↵私達の話には興味が無いみたい。$n↵やっぱり、シンジくんだけが↵頼りだわ。↵レイの事、お願いね…。
+EN: It's a real bind, we've↵tried approaching her various$n↵ways too, but… she doesn't↵seem interested in our talk.$n↵After all, you're the only one↵we can count on, Shinji.↵Please, take care of Rei….
+
+### IM0452  ＮＰＣミサト専用レイのＡＴ３   [Conversation]
+[IM0452-0001] Misato -> Shinji
+JP: レイのΑΤが持ち直してきたわ。↵シンクロテストの成績も順調よ。↵これもシンジくんのおかげだわ！
+EN: Rei's AT has recovered. Her sync↵test results are steady too.↵This is thanks to you, Shinji!
+[IM0452-0002] Shinji -> Misato
+JP: あ、いえ、そんな…。
+EN: Ah, no, that's…
+[IM0452-0003] Misato -> Shinji
+JP: 人はね、誰かを癒す事によって、↵自分も癒されるの。$n↵だから、今回の事は、↵あなたにもいい経験になったわね。↵ハイ、これごほうび！！
+EN: You know, people heal themselves↵by healing someone else.$n↵So, this experience was a good↵one for you too.↵Here, this is your reward!!
+
+### IM0453  ＮＰＣ冬月専用ゲンドウのＡＴ１   [Conversation]
+[IM0453-0001] Fuyutsuki -> Shinji
+JP: ああ、シンジくん。↵ちょっと、君のお父さんの事で↵話があるんだ…。
+EN: Ah, Shinji.↵There's something I want to talk↵about regarding your father…
+[IM0453-0002] Shinji -> Fuyutsuki
+JP: 父さんが、どうかしましたか？
+EN: Did something happen↵with my father?
+[IM0453-0003] Fuyutsuki -> Shinji
+JP: うむ、彼のΑΤが低いようでね。↵冴えない、というのかな…。↵仕事の運びも悪いんだ。$n↵このままでは、ネルフの運営にも↵支障を来すし…かといって、↵我々にΑΤを上げる手立ても無い。$n↵しかし、君ならそれが出来る。↵どうか、我々を助けると思って↵碇のΑΤを上げて欲しい…。
+EN: Mm, his AT seems to be low.↵Lackluster, you might say…↵His work is going poorly too.$n↵At this rate, it'll hinder NERV's↵operation, and… yet we have↵no means to raise his AT.$n↵But you can do it.↵Please, think of it as helping us↵and raise Ikari's AT….
+
+### IM0454  ＮＰＣ冬月専用ゲンドウのＡＴ２   [Conversation]
+[IM0454-0001] Fuyutsuki -> Shinji
+JP: シンジくん…。
+EN: Shinji…
+[IM0454-0002] Shinji -> Fuyutsuki
+JP: あ、あの、すみません…。↵まだ、父さんとはそんなに…。
+EN: U-um, I'm sorry… My father↵and I still aren't that…
+[IM0454-0003] Fuyutsuki -> Shinji
+JP: そうか…。↵だが、早めに頼むよ。$n↵そろそろ、仕事のしわ寄せが、↵こっちにも影響してきているんでね。
+EN: I see…↵But please, do it soon.$n↵The strain from work is↵starting to affect us↵over here too, you see.
+
+### IM0455  ＮＰＣ冬月専用ゲンドウのＡＴ３   [Conversation]
+[IM0455-0001] Fuyutsuki -> Shinji
+JP: 碇の調子が元に戻ったようだ。↵やはり、ああでなくてはな。
+EN: Ikari seems back to his↵usual self. Yes, this↵is how he ought to be.
+[IM0455-0002] Shinji -> Fuyutsuki
+JP: あ、そうですか、よかった…。
+EN: Ah, is that so, good…
+[IM0455-0003] Fuyutsuki -> Shinji
+JP: 大事な議会を控えていたから↵危惧していたのだが、↵何とか、解決出来てよかったよ。$n↵これは、私からの礼だ。
+EN: With an important council↵coming up I was worried, but I'm↵glad it somehow got resolved.$n↵This is a thank-you from me.
+
+### IM0456  ＮＰＣリツコ専用ミサトのＡＴ１   [Conversation]
+[IM0456-0001] Ritsuko -> Shinji
+JP: シンジくん、↵最近のミサトってどうなの？
+EN: Shinji,↵how has Misato been lately?
+[IM0456-0002] Shinji -> Ritsuko
+JP: そういえば、家でも↵ぼーっとしてる事が多いかな…。↵ええ、元気がないみたいです。
+EN: Come to think of it, she's often↵spacing out at home too…↵Yes, she seems to have no energy.
+[IM0456-0003] Ritsuko -> Shinji
+JP: …そう。じゃあ、あなたには、↵彼女のΑΤを上げてもらいたいん↵だけれど、いいかしら？$n↵彼女は私に気を遣っているから、↵あなたに頼むしかないのよ。↵頼んだわよ…。
+EN: ...I see. Then I'd like you↵to raise her A.T. for me.↵Would that be all right?$n↵She's being considerate of me,↵so you're the only one I can↵ask. I'm counting on you...
+
+### IM0457  ＮＰＣリツコ専用ミサトのＡＴ２   [Conversation]
+[IM0457-0001] Ritsuko -> Shinji
+JP: ミサトね、仕事のミスが日に日に↵増えているのよ…。$n↵ほっとけば治るかもしれないけど、↵作戦部長にそんな時間は↵与えられないわ。
+EN: You know, Misato's work mistakes↵are increasing day by day…$n↵It might heal itself if↵left alone, but we can't$n↵afford to give the head of↵operations that kind of time.
+[IM0457-0002] Shinji -> Ritsuko
+JP: それは、わかってます…。
+EN: I understand that…
+[IM0457-0003] Ritsuko -> Shinji
+JP: 側にいてあげて。↵何でもいいから、あなたから↵話しかけるの。$n↵そこに意味があるんだから。↵じゃあ、頼んだわよ。
+EN: Stay by her side.↵Anything is fine, just talk to her↵from your side.$n↵There's meaning in that.↵Well then, I'm counting on you.
+
+### IM0458  ＮＰＣリツコ専用ミサトのＡＴ３   [Conversation]
+[IM0458-0001] Ritsuko -> Shinji
+JP: ミサトも何とか↵持ち直してきたみたいよ。↵ありがとう、シンジくん。
+EN: Misato seems to have somehow↵recovered too.↵Thank you, Shinji.
+[IM0458-0002] Shinji -> Ritsuko
+JP: いえ、やっぱりミサトさん自身が↵強かったからですよ。
+EN: No, in the end it's because↵Misato herself was strong.
+[IM0458-0003] Ritsuko -> Shinji
+JP: シンジくん、相手を強いからって↵そう思い込むのは、無言の↵プレッシャーをかける事になるわ。$n↵案外それが、ミサトを↵追い込んでいたかもね…。$n↵ことに女は、男にそう思われるのが↵ひどくつらい事なのよ。$n↵まあ、いいわ。↵これでも飲んで、よく考えて。
+EN: Shinji, assuming someone is↵strong just because they are↵puts a silent pressure on them.$n↵That might actually have been↵what cornered Misato…$n↵Especially for a woman,↵being seen that way by↵a man is terribly hard.$n↵Well, it's fine.↵Drink this and think it over.
+
+### IM0459  ＮＰＣマヤ専用リツコのＡＴ１   [Conversation]
+[IM0459-0001] Maya -> Shinji
+JP: シンジくん、あのね…。$n↵最近、センパイの研究が↵進んでないみたいなの…。$n↵多分、ΑΤが下がっているから↵研究に手が付かないんだと↵思うんだけどね。
+EN: Shinji, you know…$n↵Lately, Senpai's research↵doesn't seem to be progressing…$n↵Probably her AT has dropped, so↵I think she can't focus on↵her research.
+[IM0459-0002] Shinji -> Maya
+JP: リツコさんが…？↵何かあったのかな…。
+EN: Ritsuko is…?↵I wonder if something happened…
+[IM0459-0003] Maya -> Shinji
+JP: お願い！↵シンジくんに、センパイのΑΤを↵上げて欲しいの！$n↵急で、難しいお願いだとは↵承知してるけど、他に↵頼める人がいないんだもん…。$n↵ね、お願い…。
+EN: Please!↵I want you to raise Senpai's AT,↵Shinji!$n↵I know it's sudden and a difficult↵request, but there's no one else↵I can ask…$n↵Come on, please….
+
+### IM0460  ＮＰＣマヤ専用リツコのＡＴ２   [Conversation]
+[IM0460-0001] Maya -> Shinji
+JP: シンジくん…。↵センパイ、今日も溜息ばっかり…。
+EN: Shinji… Senpai's sighing↵all day today too…
+[IM0460-0002] Shinji -> Maya
+JP: あの、ごめんなさい。↵僕、まだ…。
+EN: Um, I'm sorry.↵I still haven't…
+[IM0460-0003] Maya -> Shinji
+JP: ううん、責めてるつもりじゃ↵ないんだけど…。$n↵ただ、この頃のセンパイの姿、↵見ていられなくって…。$n↵私だと、逆に気を遣われるから↵何も出来ないの…。$n↵早く、いつものセンパイに↵なって欲しいんだけどね…。
+EN: No, I don't mean to blame you…$n↵It's just, I can't bear to watch↵Senpai these days…$n↵With me, she gets self-conscious↵instead, so I can't do anything…$n↵I want her to become the usual↵Senpai soon, but…
+
+### IM0461  ＮＰＣマヤ専用リツコのＡＴ３   [Conversation]
+[IM0461-0001] Maya -> Shinji
+JP: ねえ、聞いて聞いて、↵シンジくん！！$n↵今日のセンパイ、↵とっても元気だったの。↵いつものセンパイだったわ！
+EN: Hey, listen, listen,↵Shinji!!$n↵Senpai was so cheerful today.↵She was the usual Senpai!
+[IM0461-0002] Shinji -> Maya
+JP: ええ、よかったですね。
+EN: Yeah, that's good.
+[IM0461-0003] Maya -> Shinji
+JP: ありがとう。↵やっぱり、シンジくんじゃなきゃ↵駄目だったわ。$n↵本当にありがとう。↵これ、私からのお礼よ。
+EN: Thank you. After all,↵it had to be you, Shinji.$n↵Thank you so much.↵Here, this is a thank-you from me.
+
+### IM0462  ＮＰＣヒカリ専用アスカのＡＴ１   [Conversation]
+[IM0462-0001] Hikari -> Shinji
+JP: ねえ、碇君…。↵アスカが最近、元気無いみたいなの。↵ΑΤが低いんだと思うんだけど…。
+EN: Hey, Ikari… Asuka seems↵to have no energy lately.↵I think her AT is low…
+[IM0462-0002] Shinji -> Hikari
+JP: アスカが…？↵気分屋だから、よくある事だよ。
+EN: Asuka's…? She's moody,↵so that happens a lot.
+[IM0462-0003] Hikari -> Shinji
+JP: 辛かった事があれば、↵落ち込む事だってあるのに、↵それはないんじゃない？$n↵こうなったら、責任持って碇君が↵アスカのΑΤを上げてあげるのよ。↵わかったわね！！
+EN: When someone's had a hard time,↵they can get down, so that's↵not a fair thing to say, is it?$n↵So now, you take↵responsibility, Ikari, and↵raise Asuka's AT. Understood!!
+
+### IM0463  ＮＰＣヒカリ専用アスカのＡＴ２   [Conversation]
+[IM0463-0001] Hikari -> Shinji
+JP: 碇君…。↵アスカのΑΤ↵まだ上がらないみたいね…。
+EN: Ikari…↵Asuka's AT still↵doesn't seem to be going up…
+[IM0463-0003] Hikari -> Shinji
+JP: 謝るより先に、アスカのΑΤを↵上げて欲しいわね。$n↵ひょっとして、無神経な言葉で↵アスカを傷つけたりしていない？$n↵同居人なんだから、↵もっとしっかりしなさいよ！
+EN: Before apologizing, I'd like↵you to raise Asuka's AT.$n↵Could it be you hurt Asuka↵with some insensitive words?$n↵You're her housemate,↵so pull yourself together more!
+
+### IM0464  ＮＰＣヒカリ専用アスカのＡＴ３   [Conversation]
+[IM0464-0001] Hikari -> Shinji
+JP: 碇君、やっとアスカが元気になった↵みたい。
+EN: Ikari, seems Asuka has finally↵gotten her energy back.
+[IM0464-0002] Shinji -> Hikari
+JP: そりゃ、よかったね…。
+EN: That's, good…
+[IM0464-0003] Hikari -> Shinji
+JP: ちょっと厳しい事言ったかも↵しれないけど、ああでも言わなきゃ↵動いてくれなかったでしょ？$n↵ま、でも結果、アスカが元気に↵なったんだもの。↵ありがとう、碇君。
+EN: I said some harsh things, but↵you wouldn't have moved unless↵I said that much, right?$n↵Well, the result is Asuka↵got her energy back.↵Thank you, Ikari.
+
+### IM0465  ＮＰＣトウジ専用相田のＡＴ１   [Conversation]
+[IM0465-0001] Toji -> Shinji
+JP: なあ、シンジ…。↵ケンスケの奴、最近ボーッとする事↵多くないか？$n↵なんちゅーか、アイツが考え事する↵時はホレ、趣味の事ばっかりやから↵目の色とか違うんやけど…。$n↵最近は、そういう目の色してへんし。
+EN: Hey, Shinji…↵Doesn't Kensuke space out↵a lot lately?$n↵How do I put it, when↵he's thinking about↵something, see, it's always$nabout his hobbies, so his↵eyes look different, but…$n↵Lately, his eyes↵don't look like that.
+[IM0465-0002] Shinji -> Toji
+JP: そういえばそうだね…。↵ΑΤが低いのかな？
+EN: Come to think of it, you're↵right… Maybe his AT is low?
+[IM0465-0003] Toji -> Shinji
+JP: それや！！↵多分そうやろなって、↵思うとったんやけど…。$n↵なあ、シンジ。↵どないかして、ケンスケのΑΤを↵上げてくれへんか？$n↵ああ、もちろん、ワシも協力するわ。↵せやから、シンジも積極的に↵話しかけたってや。
+EN: That's it!!↵I figured that was probably it,↵but…$n↵Hey, Shinji.↵Can you somehow raise↵Kensuke's AT?$n↵Ah, of course, I'll cooperate too.↵So, you also actively↵talk to him.
+
+### IM0466  ＮＰＣトウジ専用相田のＡＴ２   [Conversation]
+[IM0466-0001] Toji -> Shinji
+JP: ケンスケ、相変わらずやのう…。
+EN: Kensuke's the same as ever…
+[IM0466-0002] Shinji -> Toji
+JP: そうだね…。
+EN: Yeah…
+[IM0466-0003] Toji -> Shinji
+JP: こっちも気ィ、滅入りそうやわ。↵シンジ、もっと話しかけたれ。$n↵何ぞ、面白い話とかしたれよー。↵こっちも、なんかいいネタないか↵考えとくわ。
+EN: I'm getting depressed over here↵too. Shinji, talk to him more.$n↵Tell him some interesting stories↵or something. I'll think of some↵good material on my end too.
+
+### IM0467  ＮＰＣトウジ専用相田のＡＴ３   [Conversation]
+[IM0467-0001] Toji -> Shinji
+JP: ようやっと、ケンスケの奴も↵元どおりになりよったな。
+EN: Kensuke's finally↵back to his old self.
+[IM0467-0002] Shinji -> Toji
+JP: うん、やっぱりケンスケは↵ああでなくっちゃね。
+EN: Yeah, Kensuke's got to↵be like that after all.
+[IM0467-0003] Toji -> Shinji
+JP: シンジが協力してくれたおかげや。$n↵これやるわ、とっとけ。
+EN: It's thanks to your↵cooperation, Shinji.$n↵Here, take this.
+
+### IM0468  ＮＰＣ相田専用トウジのＡＴ１   [Conversation]
+[IM0468-0001] Kensuke -> Shinji
+JP: なあ、シンジ…。↵トウジの奴、最近あんまり元気↵ないよな…？
+EN: Hey, Shinji…↵Doesn't Toji seem kind of↵low on energy lately…?
+[IM0468-0002] Shinji -> Kensuke
+JP: うん、僕もそう思う…。↵ΑΤが低いんじゃないかな？
+EN: Yeah, I think so too…↵Maybe his AT is low?
+[IM0468-0003] Kensuke -> Shinji
+JP: アイツ、冷めたところもあるけど↵今回のは違うな…。$n↵やっぱり、根本的に↵ΑΤが低いんだと思うよ。↵ま、こちらで上げるしかないよな。$n↵というわけで、シンジも協力しろよ。↵トウジのΑΤを上げるんだ。
+EN: He's got a detached side, but↵this time it's different…$n↵After all, I think fundamentally↵his AT is low.↵Well, we've just got to raise it.$n↵So, you cooperate too, Shinji.↵We'll raise Toji's AT.
+
+### IM0469  ＮＰＣ相田専用トウジのＡＴ２   [Conversation]
+[IM0469-0001] Kensuke -> Shinji
+JP: トウジ、なかなか手強いぞ。↵俺のどんな話にも乗ってこないんだ。
+EN: Toji's pretty tough.↵He won't bite on any of my talk.
+[IM0469-0002] Shinji -> Kensuke
+JP: …重症だね。
+EN: …It's serious.
+[IM0469-0003] Kensuke -> Shinji
+JP: うんにゃ、これくらいでくじけちゃ↵友情が泣くよ。$n↵シンジもさ、どんどん接して↵アイツのストライクゾーンを↵狙うんだよ！
+EN: Nah, if we give up over this much,↵our friendship would weep.$n↵Shinji, you keep approaching him↵too and aim for his strike zone!
+
+### IM0470  ＮＰＣ相田専用トウジのＡＴ３   [Conversation]
+[IM0470-0001] Kensuke -> Shinji
+JP: シンジ、やったな！！↵トウジの奴、いつものテンションに↵戻ったみたいだ。
+EN: Shinji, you did it!!↵Toji's back to his usual energy.
+[IM0470-0002] Shinji -> Kensuke
+JP: そうだね。↵昼寝にも、気合いが入ってるし。
+EN: Yeah. He's putting↵spirit into his naps too.
+[IM0470-0003] Kensuke -> Shinji
+JP: ああ、そうそう。↵協力してくれたお礼。↵これ、シンジにやるよ！
+EN: Ah, right.↵A thank-you for cooperating.↵Here, this is for you, Shinji!
+
+### IM0476  意見書を審査する   [Conversation]
+[IM0476-0001] Gendo
+JP: エヴァ修理効率の↵見直しに関する意見書か。
+EN: A proposal about reviewing↵Eva repair efficiency, huh.
+[IM0476-0002] Fuyutsuki
+JP: 意見書は…。↵エヴァ修理効率の↵見直しに関してか…。
+EN: The proposal is…↵about reviewing Eva repair↵efficiency, huh…
+[IM0476-9193] Fuyutsuki
+JP: 意見書は…。↵エヴァ修理効率の↵見直しに関してか…。
+EN: Target passed Unit-00↵interception line!
+[IM0476-0003] Gendo
+JP: こいつは何だ…？↵エヴァ支援施設の↵修復効率の見直しか。
+EN: What's this…?↵Reviewing the repair efficiency↵of Eva support facilities, huh.
+[IM0476-0004] Fuyutsuki
+JP: さて、この意見書は…。↵エヴァ支援施設の↵修復効率の見直し…についてか。
+EN: Now, this proposal is… about↵reviewing the repair efficiency↵of Eva support facilities, huh.
+[IM0476-0005] Gendo
+JP: この意見書は…↵ネルフ対人防衛施設の↵増強についてか。
+EN: This proposal is… about↵reinforcing NERV's anti-personnel↵defense facilities, huh.
+[IM0476-0006] Fuyutsuki
+JP: こいつは…、↵ネルフ対人防衛施設の↵増強の意見書か。
+EN: This is… a proposal to↵reinforce NERV's anti-personnel↵defense facilities, huh.
+[IM0476-0007] Gendo
+JP: この意見書は…、食堂の改善か。
+EN: This proposal is…↵improving the cafeteria, huh.
+[IM0476-0008] Fuyutsuki
+JP: 食堂の業者の変更か。↵まあ、見てみよう。
+EN: Changing the cafeteria's supplier,↵huh. Well, let's take a look.
+[IM0476-0009] Narration
+JP: エヴァの修理速度が向上します。
+EN: The Eva repair speed will improve.
+[IM0476-0010] Narration
+JP: 支援施設の修理速度が向上します。
+EN: The support facility↵repair speed will improve.
+[IM0476-0011] Narration
+JP: ネルフ対人防衛施設が↵増強されます。
+EN: The NERV anti-personnel defense↵facilities will be reinforced.
+[IM0476-0012] Narration
+JP: 自動販売機商品の↵納入業者が変更されます。
+EN: The vending machine product↵supplier will be changed.
+[IM0476-0013] Gendo
+JP: まあいい、許可しよう。
+EN: Well, fine, I'll approve it.
+[IM0476-0014] Gendo
+JP: まあよかろう。↵作業を許可しよう。
+EN: Well, that'll do.↵I'll approve the work.
+[IM0476-0015] Fuyutsuki
+JP: まあ、もっともな意見だな。↵こいつに関しては、↵作業指示を出そう。
+EN: Well, a reasonable opinion.↵Regarding this one,↵I'll issue work instructions.
+[IM0476-0016] Fuyutsuki
+JP: …ふむ。↵そうだな、これは必要な事だな。
+EN: …Hmm.↵Right, this is a necessary thing.
+[IM0476-0017] Narration
+JP: 書類に基づき、関係各所に↵作業指示を出しました。
+EN: Based on the documents,↵I issued work instructions↵to the relevant sections.
+[IM0476-0018] Narration
+JP: 今後、↵エヴァの修理速度が向上します。
+EN: From now on,↵the Eva repair speed will improve.
+[IM0476-0019] Narration
+JP: 今後、↵兵装ビルの修理速度が向上します。
+EN: From now on, the repair↵speed of the armament↵building will improve.
+[IM0476-0021] Narration
+JP: 自動販売機のメニューが↵変更されます。
+EN: The vending machine menu↵will be changed.
+[IM0476-0022] Gendo
+JP: これは、必要ないな。
+EN: This isn't necessary.
+[IM0476-0023] Gendo
+JP: 却下だ。
+EN: Rejected.
+[IM0476-0024] Fuyutsuki
+JP: こいつは………、$n↵今回は必要ないな。
+EN: This is………$n↵not necessary this time.
+[IM0476-0025] Fuyutsuki
+JP: 今、急ぐ事でもあるまい。
+EN: It's not something↵to rush right now.
+
+### IM0480  ヘコむペンペン   [Conversation]
+[IM0480-0001] Narration
+JP: ペンペンは、ヘコんだようだ。
+EN: Pen Pen seems dejected.
+
+### IM0481  家でもお仕事？   [Conversation]
+[IM0481-0001] Shinji -> Misato
+JP: 家でも仕事なんですか？
+EN: Working at home too?
+[IM0481-0002] Asuka -> Misato
+JP: ミサトってば、家でも仕事なのォ？
+EN: Misato, you're↵working at home too~?
+[IM0481-0003] Rei -> Misato
+JP: 家でも仕事？
+EN: Working at home too?
+[IM0481-0004] Ritsuko -> Misato
+JP: あらあら、↵家に戻ってまで、仕事なの？
+EN: Oh my, working even after↵coming home?
+[IM0481-0005] Kaji -> Misato
+JP: 家でも仕事か、ご苦労だな。
+EN: Working at home too,↵huh, that's tough.
+[IM0481-0006] Hikari -> Misato
+JP: 大変なんですね。↵家に帰ってまで仕事しなくちゃ↵いけないなんて。
+EN: That's rough, isn't it.↵Having to work even after↵coming home.
+[IM0481-0007] Toji -> Misato
+JP: 仕事ですか？↵家に帰る時ぐらい↵休んだらええんやないですか。
+EN: Working? At least when↵you come home you should↵rest, don't you think.
+[IM0481-0008] Kensuke -> Misato
+JP: 忙しいんですね。↵家でもお仕事なんて。
+EN: You're busy, aren't you.↵Working even at home.
+[IM0481-0009] Pen Pen -> Misato
+JP: グワッ。$m↵ペンペンは、↵ミサトの様子を伺っている。
+EN: Gwah.$m↵Pen Pen is watching↵Misato's state.
+
+### IM0482  そうよ、大変なんだから   [Conversation]
+[IM0482-0001] Misato -> Shinji / Asuka / Rei / Ritsuko / Kaji / Hikari / Toji / Kensuke
+JP: そう、↵やる事いっぱいあるのよ。
+EN: Right,↵I've got tons to do.
+[IM0482-0002] Misato -> Shinji / Asuka / Rei / Ritsuko / Kaji / Hikari / Toji / Kensuke
+JP: 大変よ。↵さっさと終らせたいわ…。
+EN: It's rough.↵I want to finish quick...
+[IM0482-0003] Misato -> Shinji / Asuka / Rei / Ritsuko / Kaji / Hikari / Toji / Kensuke
+JP: 大変なんだから。↵仕事をためといたツケを↵清算しないとね…。
+EN: It's rough.↵I've got to settle the tab for↵letting work pile up...
+[IM0482-0004] Misato -> Shinji / Asuka / Rei / Ritsuko / Kaji / Hikari / Toji / Kensuke
+JP: 目が回りそう。↵でも終らせないといけないのよ～。
+EN: My head's spinning.↵But I've got to finish~.
+[IM0482-0005] Misato -> Pen Pen
+JP: なーに？↵今、仕事中なのよ。
+EN: What is it?↵I'm working right now.
+
+### IM0483  ちょっと邪魔しないで！   [Conversation]
+[IM0483-0001] Misato -> Shinji / Asuka / Rei / Ritsuko / Kaji / Hikari / Toji / Kensuke
+JP: チョッチ、邪魔！↵ええと、ええと…、↵今、大事なところなのよ。
+EN: You're kind of in the way!↵Umm, umm...↵it's an important part right now.
+[IM0483-0002] Misato -> Shinji / Asuka / Rei / Ritsuko / Kaji / Hikari / Toji / Kensuke
+JP: 邪魔しないで、お願い。↵急ぎの仕事なの。
+EN: Don't disturb me, please.↵It's urgent work.
+[IM0483-0003] Misato -> Shinji / Asuka / Rei / Ritsuko / Kaji / Hikari / Toji / Kensuke
+JP: 大事な事考えてるんだから、↵邪魔しないでね。
+EN: I'm thinking about↵something important, so↵don't disturb me, okay.
+[IM0483-0004] Misato -> Shinji / Asuka / Rei / Ritsuko / Kaji / Hikari / Toji / Kensuke
+JP: 今、駄目！↵ホント駄目なの！！↵邪魔しないで。
+EN: Not now!↵Really not now!!↵Don't disturb me.
+[IM0483-0005] Misato -> Pen Pen
+JP: 駄目よ、ペンペン。↵大事な仕事なんだから、↵邪魔しないの！
+EN: No, Pen Pen.↵This is important work,↵so don't get in the way!
+
+### IM0484  仕事再開   [Conversation]
+[IM0484-0001] Misato -> anyone
+JP: やった…っと！↵仕事が済んだわ～！！
+EN: There…!↵Work's done~!!
+[IM0484-0002] Misato -> anyone
+JP: さて、仕事おしまい！↵肩こったわ～。
+EN: Well, work's over!↵My shoulders ache~.
+[IM0484-0003] Misato -> anyone
+JP: んも～、↵やっと仕事済んだわ～！
+EN: Geez~,↵finally done with work~!
+
+### IM0485  学校に行こうよ   [Conversation]
+[IM0485-0001] Shinji -> Toji
+JP: さあ、準備出来たよ。↵行こうか。
+EN: There, I'm ready.↵Shall we go?
+[IM0485-0002] Shinji -> Kensuke
+JP: そろそろ時間だね。↵学校行こうか。
+EN: It's about time.↵Shall we head to school?
+[IM0485-0003] Toji -> Shinji / Kensuke
+JP: 早よ学校行こうや。↵あ～ぁ、かったる。
+EN: Let's hurry to school.↵Ahh, what a drag.
+[IM0485-0004] Kensuke -> Shinji
+JP: シンジ、準備まだー？↵学校行こうぜ。
+EN: Shinji, not ready yet?↵Let's go to school.
+[IM0485-0005] Kensuke -> Toji
+JP: トウジ、早く学校行こうぜー！
+EN: Toji, hurry up,↵let's go to school~!
+
+### IM0486  そうだね   [Conversation]
+[IM0486-0001] Shinji -> Toji
+JP: もうこんな時間か…。↵忘れ物はないかな？↵じゃあ行こうか、トウジ。
+EN: It's already this late…↵Did I forget anything?↵Well then, let's go, Toji.
+[IM0486-9194] Shinji -> Toji
+JP: もうこんな時間か…。↵忘れ物はないかな？↵じゃあ行こうか、トウジ。
+EN: Don't look down on me.↵I decide my own path.
+[IM0486-0002] Shinji -> Kensuke
+JP: ごめん、待った？↵じゃあ、学校へ行こう。
+EN: Sorry, did you wait?↵Well then, let's go to school.
+[IM0486-0003] Toji -> Shinji / Kensuke
+JP: ほな行くか。
+EN: Well, shall we go?
+[IM0486-0004] Kensuke -> Shinji
+JP: うん、じゃあ出ようか。
+EN: Yeah, well then,↵shall we head out.
+[IM0486-0005] Kensuke -> Toji
+JP: そうだね、じゃあ出よう。
+EN: Right, well then, let's head out.
+[IM0486-0006] Narration
+JP: $bと$aは、面白おかしく↵話をしながら登校した。
+EN: $b and $a went to school↵chatting cheerfully.
+[IM0486-0007] Narration
+JP: $bと$aは、ぼそぼそ↵会話しながら登校した。
+EN: $b and $a went to school↵conversing in low murmurs.
+[IM0486-0008] Narration
+JP: $bと$aは、会話も少なく↵気まずい雰囲気で登校した。
+EN: $b and $a went to↵school in an awkward atmosphere↵with little conversation.
+[IM0486-0009] Narration
+JP: $bと$aは、険悪な雰囲気↵のまま登校した。
+EN: $b and $a went to school↵in a hostile atmosphere.
+[IM0486-0010] Narration
+JP: $bと$aは、ピリピリした↵雰囲気の中、登校した。
+EN: $b and $a went to school↵in a tense atmosphere.
+
+### IM0487  やだ   [Conversation]
+[IM0487-0001] Shinji -> Toji
+JP: 今日は先に行ってよ。↵ちょっと用事があるから、↵遅れて出るよ。
+EN: Go on ahead today.↵I've got a little errand,↵so I'll leave a bit late.
+[IM0487-0002] Shinji -> Kensuke
+JP: 先に行ってもらえるかな？↵ひょっとしたら今日は、↵欠席になるかもしれないから…。
+EN: Could you go on ahead?↵Today I might just end up↵being absent…
+[IM0487-0003] Toji -> Shinji
+JP: いや、ワイは用事あるさかい。↵妹の病院に行ってから行くわ。
+EN: No, I've got an errand.↵I'll go after visiting↵my sister's hospital.
+[IM0487-0004] Toji -> Kensuke
+JP: ワイは、ええわ。↵ちょっと寄るところがあるさかい、↵一人で行くわ。
+EN: I'm good.↵I've got somewhere to stop by,↵so I'll go alone.
+[IM0487-0005] Kensuke -> Shinji / Toji
+JP: あー…俺、やっぱ後から行くよ。↵先に行ってて。
+EN: Ah...I'll go later after all.↵Go on ahead.
+
+### IM0488  学校に行こうよ   [Conversation]
+[IM0488-0001] Asuka -> Hikari
+JP: お待たせー。↵さあ、学校へ行きましょう。
+EN: Sorry to keep you~.↵Now, let's go to school.
+[IM0488-0002] Hikari -> Asuka
+JP: 準備出来た？↵さあ、学校へ行きましょう。
+EN: Ready?↵Now, let's go to school.
+
+### IM0489  そうだね   [Conversation]
+[IM0489-0001] Asuka -> Hikari
+JP: お待たせー！↵さあ、行きましょう。
+EN: Sorry to keep you~!↵Now, let's go.
+[IM0489-0002] Hikari -> Asuka
+JP: 準備出来た？↵さあ、出ましょうか。
+EN: Ready?↵Now, shall we head out.
+
+### IM0490  やだ   [Conversation]
+[IM0490-0001] Asuka -> Hikari
+JP: 私、やっぱりもう少ししてから↵行くわ。↵先に行ってて。
+EN: I think I'll go a little later↵after all.↵Go on ahead.
+[IM0490-0002] Hikari -> Asuka
+JP: 私、ちょっと用事あるから、↵今日は一人で行って…。↵寄りたいところがあるの。
+EN: I've got a little errand,↵so go alone today… There's↵somewhere I want to stop by.
+
+### IM0491  勉強やらない？   [Conversation]
+[IM0491-0001] Shinji -> Toji
+JP: ねえトウジ…。↵僕これから勉強するんだけど、↵一緒にやらないかい？
+EN: Hey Toji…↵I'm about to study now,↵want to do it together?
+[IM0491-0002] Toji -> Shinji
+JP: なあシンジ。↵一緒に、勉強せえへん？↵つーか、勉強教えてくれや。
+EN: Hey Shinji.↵Want to study together?↵Actually, teach me.
+
+### IM0492  そうだね   [Conversation]
+[IM0492-0001] Shinji -> Toji
+JP: うん、一緒に宿題しようか。
+EN: Yeah, shall we do↵homework together.
+[IM0492-0002] Toji -> Shinji
+JP: せやな。↵今日の宿題でもやっとこか。
+EN: Sure. Let's do today's↵homework or something.
+[IM0492-0003] Shinji -> Toji
+JP: 長方形ＡＢＣＤは…。↵ＡＢ：ＢＣ＝４：５…。
+EN: Rectangle ABCD is…↵AB:BC = 4:5…
+[IM0492-0004] Shinji -> Toji
+JP: 数えられる名詞、でこっちが↵数えられない名詞…。↵うーん…。
+EN: Countable nouns, and this one's↵an uncountable noun…↵Hmm…
+[IM0492-0005] Shinji -> Toji
+JP: 「だきょう」って字は↵どう書くんだっけ？
+EN: How do you write the character↵for 'compromise' again?
+[IM0492-0006] Shinji -> Toji
+JP: 一次関数でも大変なのに、↵二次関数なんてついていけるかな。
+EN: Even linear functions are↵hard, I wonder if I can↵keep up with quadratics.
+[IM0492-0007] Toji -> Shinji
+JP: 座標平面上に、２点Ａ（３、４）↵Ｂ（１、４）が、ある…。
+EN: On the coordinate plane, there are↵two points A(3, 4) and B(1, 4)…
+[IM0492-0008] Toji -> Shinji
+JP: 彼女はグループの中で、↵一番年上です…、はと。↵シーイズ、ザ、オールディスト…。
+EN: She is the oldest in the group…↵so 'She is the oldest…'
+[IM0492-0009] Toji -> Shinji
+JP: あー、この地図にあったわ。↵コンペイ島。↵昔はホンマにあったんやな。
+EN: Ah, it was on this map.↵Konpei Island.↵So it really did exist back then.
+[IM0492-0010] Toji -> Shinji
+JP: なあ、こないして、ページの端に↵ペラペラマンガ描いてみ。
+EN: Hey, try drawing a flipbook↵comic on the corner of↵the pages like this.
+[IM0492-0011] Shinji -> Toji
+JP: プラナリアは多細胞生物。↵こっちのはボルボックス…、↵単細胞生物か。
+EN: Planaria are multicellular↵organisms. This one's a Volvox…↵a single-celled organism, huh.
+[IM0492-0012] Shinji -> Toji
+JP: 曇りの…、はＣＬＯＵＤＹ…。↵ＦＩＮＥは…、晴れ、素晴らしいと。
+EN: Cloudy… is CLOUDY…↵FINE is… sunny, splendid.
+[IM0492-0013] Shinji -> Toji
+JP: 「じんそく」って字は↵どうだったかな？↵ああ、わかんないや。
+EN: How do you write the character↵for 'swift' again?↵Ah, I don't know.
+[IM0492-0014] Shinji -> Toji
+JP: 眠くなってきた…。
+EN: I'm getting sleepy…
+[IM0492-0015] Toji -> Shinji
+JP: えーと、核酸を染めるには、↵酢酸カーミン液っと…。
+EN: Um, to stain nucleic acids,↵you use acetocarmine solution…
+[IM0492-0016] Toji -> Shinji
+JP: 窓を開けて下さい…はと。↵えーと、ｗｉｌｌを使うんやな…。
+EN: 'Please open the window'… so↵um, you use 'will,' huh…
+[IM0492-0017] Toji -> Shinji
+JP: 小笠原の産業…、伊勢海老。↵ほほー、うまそー。
+EN: Ogasawara's industry… spiny↵lobster. Oho, looks tasty~.
+[IM0492-0018] Toji -> Shinji
+JP: はー、↵お好み焼き食いたい…。
+EN: Ahh,↵I want to eat okonomiyaki…
+[IM0492-0019] Narration
+JP: 勉強はとてもはかどった。
+EN: Studying progressed very well.
+[IM0492-0020] Narration
+JP: 勉強はまあまあはかどった。
+EN: Studying progressed so-so.
+[IM0492-0021] Narration
+JP: 勉強の進み具合は…、↵まあ、こんなもんかな？
+EN: How's the studying going...↵well, about like this, I guess?
+[IM0492-0022] Narration
+JP: 勉強より、遊んでいる時間が↵多かったような気がする…。
+EN: I feel like I spent more↵time playing than studying...
+[IM0492-0023] Narration
+JP: 全然だめだ。↵勉強をやる気ゼロだった…。
+EN: Total failure.↵My motivation to study was zero...
+
+### IM0493  やだ   [Conversation]
+[IM0493-0001] Shinji -> Toji
+JP: うーん。↵今は勉強したいって気分じゃ↵ないんだよ。
+EN: Hmm.↵I'm not in the mood↵to study right now.
+[IM0493-0002] Toji -> Shinji
+JP: 嫌やわ。↵何で人ん家まで来て勉強せな↵あかんねん…。
+EN: No way. Why do I have↵to come all the way to↵someone's house to study…
+
+### IM0494  勉強やらない？   [Conversation]
+[IM0494-0001] Shinji -> Kensuke
+JP: ねえ、ケンスケ。↵今から勉強するんだけど、↵一緒にしない？
+EN: Hey, Kensuke.↵I'm about to study now,↵want to do it together?
+[IM0494-0002] Kensuke -> Shinji
+JP: シンジ、今日の宿題ちょっと教えて↵くれるかな…？↵一緒に勉強しようぜ。
+EN: Shinji, could you teach me↵today's homework a bit…?↵Let's study together.
+
+### IM0495  そうだね   [Conversation]
+[IM0495-0001] Shinji -> Kensuke
+JP: うん、一緒に宿題をしようか。
+EN: Yeah, shall we do↵homework together.
+[IM0495-0002] Kensuke -> Shinji
+JP: そうだな。↵そう言えば、明日授業で↵当たるかも…。
+EN: Right.↵Come to think of it, I might get↵called on in class tomorrow…
+[IM0495-0003] Shinji -> Kensuke
+JP: 連立方程式の前に…、↵因数分解をしてと…。
+EN: Before the simultaneous↵equations… factorize this and…
+[IM0495-0004] Shinji -> Kensuke
+JP: 電流は電圧に比例し、電流は抵抗に↵反比例する。↵これが、オームの法則…っと。
+EN: Current is proportional↵to voltage, and current is$n↵inversely proportional to↵resistance. This is Ohm's law…
+[IM0495-0005] Shinji -> Kensuke
+JP: 食物連鎖って…、何かすごいなあ。
+EN: The food chain…↵is kind of amazing.
+[IM0495-0006] Shinji -> Kensuke
+JP: 保健体育のテストで満点とるの、↵はずかしいよね…。
+EN: Getting a perfect score↵on the health & PE test is↵embarrassing, isn't it…
+[IM0495-0007] Kensuke -> Shinji
+JP: ２種類の食塩水を混ぜ合わせて、↵食塩水の濃度を求めるには…。
+EN: To mix two kinds of saltwater↵and find the concentration↵of the saltwater…
+[IM0495-0008] Kensuke -> Shinji
+JP: 染色体の数は、ジャガイモ４８…。↵へぇ、人間は４６…。
+EN: The number of chromosomes:↵potato, 48… Huh, humans are 46…
+[IM0495-0009] Kensuke -> Shinji
+JP: 俺、筆記体で小文字のＺって↵書けないんだよ…。
+EN: I can't write a lowercase Z↵in cursive…
+[IM0495-0010] Kensuke -> Shinji
+JP: あ～ぁ、新作のゲーム…。↵買おうかな～…。
+EN: Ahh, the new game…↵Maybe I'll buy it~…
+[IM0495-0011] Shinji -> Kensuke
+JP: ええと、Ｙの係数が揃ったから…。↵Ｘはと…。
+EN: Um, since the Y coefficients↵match up… X is…
+[IM0495-0012] Shinji -> Kensuke
+JP: 電流を強くしたければ↵電圧を大きくする。あるいは、↵抵抗を小さくする…。
+EN: If you want to make the current↵stronger, increase the voltage.↵Or, decrease the resistance…
+[IM0495-0013] Shinji -> Kensuke
+JP: 優性遺伝、劣性遺伝…。↵僕は、どっちだったのかな…。
+EN: Dominant inheritance,↵recessive inheritance…↵I wonder which one I was…
+[IM0495-0014] Shinji -> Kensuke
+JP: 今度、国語の朗読↵当たるんじゃなかったかな…。
+EN: Wasn't I supposed to get called on↵for Japanese reading next time…
+[IM0495-0015] Kensuke -> Shinji
+JP: １５％の食塩水と、８％の食塩水で、↵１２％の食塩水を作るには…。
+EN: To make 12% saltwater from↵15% saltwater and 8% saltwater…
+[IM0495-0016] Kensuke -> Shinji
+JP: 細胞分裂の順番は…、染色体が↵上下に分かれて、しきりが出来て…。↵この順番かな…。
+EN: Cell division order is…↵chromosomes split up and down,↵a partition forms… Is this it…
+[IM0495-0017] Kensuke -> Shinji
+JP: 筆記体なんか書けなくっても↵いいのにな…。
+EN: It'd be fine if I couldn't↵write cursive…
+[IM0495-0018] Kensuke -> Shinji
+JP: それよか、エアガンの新装備…。↵あ～、迷うな～。
+EN: More importantly, the new air↵gun gear… Ahh, I can't decide~.
+
+### IM0496  やだ   [Conversation]
+[IM0496-0001] Shinji -> Kensuke
+JP: ごめん…。↵今はちょっとしたくないな…。
+EN: Sorry…↵I don't really want to right now…
+[IM0496-0002] Kensuke -> Shinji
+JP: えー！？↵勉強するって本気？↵俺はやだよ、やんないよ！
+EN: Ehh!?↵You're serious about studying?↵I don't wanna, I'm not doing it!
+
+### IM0497  勉強やらない？   [Conversation]
+[IM0497-0001] Asuka -> Hikari
+JP: ねえヒカリ…。↵一緒に勉強しない？$n↵宿題をしたいんだけど、↵ちょっと漢字をサポートして↵欲しいのよ。
+EN: Hey Hikari…↵Want to study together?$n↵I want to do homework,↵but I'd like a little support↵with the kanji.
+[IM0497-0002] Hikari -> Asuka
+JP: ねえアスカ…。↵一緒に勉強しない？$n↵読めない漢字とか、教えてあげるわ。
+EN: Hey Asuka…↵Want to study together?$n↵I'll teach you the kanji↵you can't read and such.

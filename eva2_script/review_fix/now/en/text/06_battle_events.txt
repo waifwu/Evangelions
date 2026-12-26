@@ -1,0 +1,5415 @@
+======================================================================
+BS001  Runaway, suits
+======================================================================
+
+#0001  Narration ナレーション
+        $l, who had run away, was
+        brought back by the men in black.
+
+======================================================================
+BS002  Release
+======================================================================
+
+#0001  Narration ナレーション
+        $l has been discharged
+        from the hospital.
+
+======================================================================
+BS003  Bsrk
+======================================================================
+
+#0000  --- IF [cmd 62] go to #0001, else go to #0002
+
+#0001  Shinji シンジ  [voice 28078]
+        ...Ugh. It's over...
+        I... I might die...
+        ▽
+        I might die, I might die,
+        I might die, I might die, I
+        might die... Ah, waaaaaaaaah!!
+
+#0002  --- IF [cmd 63] go to #0003, else go to #0004
+
+#0003  Shinji シンジ  [voice 28082]
+        The unit... the damage
+        is too severe, I... Am
+        I going to die...? No...
+        ▽
+        I don't want to die. I don't, I
+        don't, I don't, I don't, I don't!!
+
+#0004  --- IF [cmd 64] go to #0005, else go to #0006
+
+#0005  Shinji シンジ  [voice 28084]
+        ...Move, please move!!
+        I'm begging you, move!!
+
+#0007  --- one of the next 4 lines plays  [cmd 5]
+
+#0008  Misato ミサト  [voice 28085]
+        Unit-01, emergency
+        entry plug ejection!!
+
+#0009  Ritsuko リツコ  [voice 28089]
+        Unit-01, emergency
+        entry plug ejection!!
+
+#0010  Fuyutsuki 冬月  [voice 28087]
+        Emergency eject
+        Unit-01's entry plug!!
+
+#0011  Staff (female) ダミーさん  [voice 28100]
+        Unit-01, emergency
+        entry plug ejection!!
+
+#0012  --- one of the next 2 lines plays  [cmd 5]
+
+#0013  Maya マヤ  [voice 28093]
+        It's no use! It's not
+        accepting the signal.
+
+#0014  Staff (female) ダミーさん  [voice 28101]
+        It's no use! It's not
+        accepting the signal.
+
+#0015  --- one of the next 4 lines plays  [cmd 5]
+
+#0016  Misato ミサト  [voice 28086]
+        Shinji-kun!!
+
+#0017  Ritsuko リツコ  [voice 28090]
+        Shinji-kun!!
+
+#0018  Fuyutsuki 冬月  [voice 28088]
+        Eject the plug again!
+
+#0019  Staff (female) ダミーさん  [voice 28102]
+        Please eject the plug again!
+
+#0022  --- [cmd 135: 504]
+
+#0024  --- [cmd 135: 1]
+
+#0028  --- one of the next 2 lines plays  [cmd 5]
+
+#0029  Maya マヤ  [voice 28094]
+        That's...!? Eva Unit-01,
+        reactivating!! Unit-01's sync
+        rate is rapidly increasing!
+
+#0030  Staff (female) ダミーさん  [voice 28103]
+        This is...!? Eva Unit-01,
+        reactivating!! Unit-01's sync
+        rate is rapidly increasing!
+
+#0031  --- one of the next 2 lines plays  [cmd 5]
+
+#0032  Ritsuko リツコ  [voice 28091]
+        What's happening?
+        What's the cause?
+
+#0033  Staff (male) ダミーくん  [voice 28098]
+        What the hell is happening?!
+
+#0034  --- one of the next 2 lines plays  [cmd 5]
+
+#0035  Maya マヤ  [voice 28096]
+        We don't know! It's
+        out of control!
+
+#0036  Staff (female) ダミーさん  [voice 28105]
+        Can't measure sync rate!
+        It's out of control!
+
+#0038  --- [cmd 135: 1]
+
+#0041  --- one of the next 2 lines plays  [cmd 5]
+
+#0042  Ritsuko リツコ  [voice 28092]
+        ...Berserk?!
+
+#0043  Staff (male) ダミーくん  [voice 28099]
+        No way... berserk?!
+
+#0044  --- one of the next 2 lines plays  [cmd 5]
+
+#0045  Maya マヤ  [voice 28097]
+        Unit-01 is berserk!! Pilot
+        control is impossible!
+
+#0046  Staff (female) ダミーさん  [voice 28106]
+        Unit-01 is berserk!! Pilot
+        control is impossible!
+
+#0048  --- [cmd 126]
+
+======================================================================
+BS004  Fuse~Devour
+======================================================================
+
+#0000  --- IF [cmd 62] go to #0001, else go to #0002
+
+#0001  Shinji シンジ  [voice 28107]
+        ...I'm scared... I can't take
+        it anymore. I'm going to die...
+        Somebody, please help me...
+        ▽
+        Somebody!!
+
+#0002  --- IF [cmd 63] go to #0003, else go to #0004
+
+#0003  Shinji シンジ  [voice 28109]
+        No... the unit's damage is
+        too severe, it won't move...
+        ▽
+        It won't move, it won't move-at
+        this rate I'll be killed!!
+
+#0004  --- IF [cmd 64] go to #0005, else go to #0006
+
+#0005  Shinji シンジ  [voice 28111]
+        No, reserve power is depleted!?
+        It won't move anymore? Please,
+        I'm begging you, move!!
+        ▽
+        ...Save everyone... save me!!
+
+#0006  --- one of the next 2 lines plays  [cmd 5]
+
+#0007  Maya マヤ  [voice 28125]
+        Eva Unit-01, deactivated!!
+
+#0008  Staff (female) ダミーさん  [voice 28131]
+        Eva Unit-01, deactivated!!
+
+#0010  Shinji シンジ  [voice 28114]
+        ...?!
+
+#0011  --- [cmd 135: 1]
+
+#0017  --- one of the next 4 lines plays  [cmd 5]
+
+#0018  Misato ミサト  [voice 28115]
+        ...!?
+
+#0019  Ritsuko リツコ  [voice 28123]
+        ...!?
+
+#0020  Fuyutsuki 冬月  [voice 28119]
+        ...!?
+
+#0021  Staff (male) ダミーくん  [voice 28129]
+        ...!?
+
+#0023  --- [cmd 135: 1]
+
+#0024  --- one of the next 2 lines plays  [cmd 5]
+
+#0025  Maya マヤ  [voice 28126]
+        Unit-01, reactivating!!
+        No way... that's... Sync
+        rate is exceeding 400％!
+
+#0026  Staff (female) ダミーさん  [voice 28132]
+        Unit-01, reactivating!!
+        No way... that's... Sync
+        rate is exceeding 400％!
+
+#0027  --- [cmd 135: 1]
+
+#0028  --- one of the next 2 lines plays  [cmd 5]
+
+#0029  Ritsuko リツコ  [voice 28124]
+        As I thought... she has
+        awakened. ...She has.
+
+#0030  Staff (male) ダミーくん  [voice 28130]
+        What?! That's... impossible.
+
+#0031  --- [cmd 135: 1]
+
+#0032  --- [cmd 135: 510]
+
+#0037  --- [cmd 135: 510]
+
+#0042  --- [cmd 135: 510]
+
+#0048  --- one of the next 3 lines plays  [cmd 5]
+
+#0049  Misato ミサト  [voice 28116]
+        It's... eating the Angel?
+
+#0050  Fuyutsuki 冬月  [voice 28120]
+        It's going to absorb
+        the Ｓ２ Engine!
+
+#0051  Staff (female) ダミーさん  [voice 28134]
+        It's... eating the Angel?
+
+#0052  --- IF [cmd 22: Maya] go to #0053, else go to #0055
+
+#0054  Maya マヤ  [voice 28128]
+        Ugh...
+
+#0055  --- IF [cmd 22: Fuyutsuki] go to #0056, else go to #0061
+
+#0056  --- IF [cmd 22: Gendo] go to #0057, else go to #0061
+
+#0058  Fuyutsuki 冬月  [voice 28121]
+        It's begun.
+
+#0060  Gendo ゲンドウ  [voice 28117]
+        Yes, everything starts from here.
+
+#0061  --- IF [cmd 22: Fuyutsuki] go to #0062, else go to #0065
+
+#0062  --- IF [cmd 22: Gendo] go to #0065, else go to #0063
+
+#0064  Fuyutsuki 冬月  [voice 28122]
+        It's begun... Everything
+        starts from here.
+
+#0065  --- IF [cmd 22: Fuyutsuki] go to #0069, else go to #0066
+
+#0066  --- IF [cmd 22: Gendo] go to #0067, else go to #0069
+
+#0068  Gendo ゲンドウ  [voice 28118]
+        It's begun... Everything
+        starts from here.
+
+#0069  --- [cmd 135: 501]
+
+======================================================================
+BS005  Angel enters Geofront (part 1)
+======================================================================
+
+#0000  --- one of the next 2 lines plays  [cmd 5]
+
+#0001  Aoba 青葉  [voice 28137]
+        Target has broken
+        through Area Zero! It's
+        heading for the Geofront!
+
+#0002  Staff (male) ダミーくん  [voice 28138]
+        Target has broken
+        through Area Zero! It's
+        heading for the Geofront!
+
+#0003  --- one of the next 3 lines plays  [cmd 5]
+
+#0004  Misato ミサト  [voice 28135]
+        Evacuate the Evas from the
+        linear rail to the Geofront!
+        Take up defensive positions!
+
+#0005  Fuyutsuki 冬月  [voice 28136]
+        Evacuate the Evas from the
+        linear rail to the Geofront!
+        Take up defensive positions!
+
+#0006  Staff (female) ダミーさん  [voice 28139]
+        Evacuate the Evas from the
+        linear rail to the Geofront,
+        and hurry to intercept!
+
+======================================================================
+BS006  Withdraw from HQ
+======================================================================
+
+#0001  --- [cmd 135: 510]
+
+#0002  --- [cmd 135: 509]
+
+#0003  --- [cmd 135: 508]
+
+#0010  --- one of the next 2 lines plays  [cmd 5]
+
+#0011  Aoba 青葉  [voice 28145]
+        Target has breached NERV HQ.
+        It will be here shortly!
+
+#0012  Staff (male) ダミーくん  [voice 28147]
+        Target has breached NERV HQ.
+        It will be here shortly!
+
+#0016  --- one of the next 3 lines plays  [cmd 5]
+
+#0017  Misato ミサト  [voice 28140]
+        All personnel, evacuate HQ!!
+
+#0018  Fuyutsuki 冬月  [voice 28141]
+        All personnel, evacuate HQ!!
+
+#0019  Staff (female) ダミーさん  [voice 28149]
+        All personnel, evacuate
+        HQ immediately!!
+
+#0021  --- [cmd 135: 509]
+
+#0022  --- [cmd 135: 508]
+
+#0023  --- one of the next 4 lines plays  [cmd 5]
+
+#0024  Hyuga 日向  [voice 28144]
+        I-it's here... Waaaaah!!
+
+#0025  Aoba 青葉  [voice 28146]
+        Ah, it's here! Waaaaaaaaah!!
+
+#0026  Maya マヤ  [voice 28142]
+        Gah! It's here... Aaaaaah!!
+
+#0027  Staff (male) ダミーくん  [voice 28148]
+        Wah!! I-it's here... Waaaaaaaaah!!
+
+#0029  --- [cmd 135: 502]
+
+======================================================================
+BS007  ○○, on you
+======================================================================
+
+#0000  --- IF [cmd 24: Unit-01] go to #0001, else go to #0013
+
+#0001  Shinji シンジ  [voice 28150]
+        This is Unit-01. Target
+        visually confirmed!
+
+#0002  --- IF [cmd 22: Misato] go to #0003, else go to #0008
+
+#0003  --- one of the next 4 lines plays  [cmd 9]
+
+#0004  Misato ミサト  [voice 28159]
+        I'm counting on you, Shinji-kun!
+
+#0005  Misato ミサト  [voice 28160]
+        Shinji-kun, be careful!!
+
+#0006  Misato ミサト  [voice 28161]
+        OK, watch the enemy's moves too!!
+
+#0007  Misato ミサト  [voice 28162]
+        Shinji-kun, take up
+        battle positions.
+
+#0008  --- IF [cmd 22: Misato] go to #0012, else go to #0009
+
+#0009  --- one of the next 2 lines plays  [cmd 5]
+
+#0010  Fuyutsuki 冬月  [voice 28180]
+        I'm leaving it to Unit-01!
+
+#0011  Staff (female) ダミーさん  [voice 28189]
+        Understood. Please enter
+        combat formation with caution.
+
+#0012  --- [cmd 126]
+
+#0013  --- IF [cmd 24: Unit-02] go to #0014, else go to #0026
+
+#0014  Asuka アスカ  [voice 28153]
+        This is Unit-02. Target
+        visually confirmed!
+
+#0015  --- IF [cmd 22: Misato] go to #0016, else go to #0021
+
+#0016  --- one of the next 4 lines plays  [cmd 9]
+
+#0017  Misato ミサト  [voice 28163]
+        Asuka, I'm counting on you.
+
+#0018  Misato ミサト  [voice 28164]
+        Asuka, don't get too
+        carried away. Be careful.
+
+#0019  Misato ミサト  [voice 28165]
+        Asuka, you know the mission.
+        I'm counting on you!
+
+#0020  Misato ミサト  [voice 28166]
+        OK, Asuka. Enter battle formation.
+
+#0021  --- IF [cmd 22: Misato] go to #0025, else go to #0022
+
+#0022  --- one of the next 2 lines plays  [cmd 5]
+
+#0023  Fuyutsuki 冬月  [voice 28181]
+        I'm leaving it to Unit-02!
+
+#0024  Staff (female) ダミーさん  [voice 28190]
+        Understood. Please enter
+        combat formation with caution.
+
+#0025  --- [cmd 126]
+
+#0026  --- IF [cmd 24: Unit-00] go to #0027, else go to #0039
+
+#0027  Rei レイ  [voice 28157]
+        This is Unit-00. Target
+        visually acquired!
+
+#0028  --- IF [cmd 22: Misato] go to #0029, else go to #0034
+
+#0029  --- one of the next 4 lines plays  [cmd 9]
+
+#0030  Misato ミサト  [voice 28167]
+        Rei, I'm counting on you.
+
+#0031  Misato ミサト  [voice 28168]
+        Rei, I'll leave the
+        rest to your judgment.
+
+#0032  Misato ミサト  [voice 28169]
+        Think you can handle it? Just
+        act according to the plan.
+
+#0033  Misato ミサト  [voice 28170]
+        OK, Rei. Attack when
+        the timing is right!
+
+#0034  --- IF [cmd 22: Misato] go to #0038, else go to #0035
+
+#0035  --- one of the next 2 lines plays  [cmd 5]
+
+#0036  Fuyutsuki 冬月  [voice 28182]
+        I'm counting on you, Rei.
+
+#0037  Staff (female) ダミーさん  [voice 28191]
+        Understood. Please enter
+        combat formation with caution.
+
+#0038  --- [cmd 126]
+
+#0039  --- IF [cmd 24: Unit-03] go to #0040, else go to #0052
+
+#0040  Toji トウジ  [voice 28186]
+        This is Unit-03. Target
+        visually confirmed!
+
+#0041  --- IF [cmd 22: Misato] go to #0042, else go to #0047
+
+#0042  --- one of the next 4 lines plays  [cmd 9]
+
+#0043  Misato ミサト  [voice 28171]
+        Toji-kun, I'm counting on you.
+
+#0044  Misato ミサト  [voice 28172]
+        Toji-kun, okay? No reckless moves!
+
+#0045  Misato ミサト  [voice 28173]
+        This is where it gets
+        real, Toji-kun. Enter
+        interception formation!!
+
+#0046  Misato ミサト  [voice 28174]
+        Alright, Toji-kun. Don't
+        charge in blindly-watch the
+        enemy's movements carefully!
+
+#0047  --- IF [cmd 22: Misato] go to #0051, else go to #0048
+
+#0048  --- one of the next 2 lines plays  [cmd 5]
+
+#0049  Fuyutsuki 冬月  [voice 28183]
+        I'm leaving it to Unit-03!
+
+#0050  Staff (female) ダミーさん  [voice 28192]
+        Understood. Please enter
+        combat formation with caution.
+
+#0051  --- [cmd 126]
+
+#0052  --- IF [cmd 24: Unit-04] go to #0053, else go to #0065
+
+#0053  Kaworu カヲル  [voice 28187]
+        This is Unit-04. Target
+        visually confirmed!
+
+#0054  --- IF [cmd 22: Misato] go to #0055, else go to #0060
+
+#0055  --- one of the next 4 lines plays  [cmd 9]
+
+#0056  Misato ミサト  [voice 28175]
+        Kaworu-kun, I'm counting on you.
+
+#0057  Misato ミサト  [voice 28176]
+        Understood, Kaworu-kun. Watch the
+        timing of the Angel's attacks.
+
+#0058  Misato ミサト  [voice 28177]
+        Kaworu-kun, be careful.
+        I trust your skill.
+
+#0059  Misato ミサト  [voice 28178]
+        Alright, Kaworu-kun. You're
+        ready for intercept, right?
+
+#0060  --- IF [cmd 22: Misato] go to #0064, else go to #0061
+
+#0061  --- one of the next 2 lines plays  [cmd 5]
+
+#0062  Fuyutsuki 冬月  [voice 28184]
+        I'm leaving it to Unit-04!
+
+#0063  Staff (female) ダミーさん  [voice 28193]
+        Understood. Please enter
+        combat formation with caution.
+
+#0064  --- [cmd 126]
+
+#0065  --- IF [cmd 24: new Unit-01] go to #0066, else go to #0073
+
+#0066  --- IF [cmd 22: Misato] go to #0067, else go to #0068
+
+#0067  Misato ミサト  [voice 28179]
+        You've entered the intercept
+        line. Now show me what
+        your teamwork can do!
+
+#0068  --- IF [cmd 22: Misato] go to #0072, else go to #0069
+
+#0069  --- one of the next 2 lines plays  [cmd 5]
+
+#0070  Fuyutsuki 冬月  [voice 28185]
+        The key to victory rests
+        on the performance of you
+        two. I'm counting on you.
+
+#0071  Staff (female) ダミーさん  [voice 28194]
+        Both Evas have entered
+        the intercept line!
+
+#0072  --- [cmd 126]
+
+#0073  --- IF [cmd 80] go to #0074, else go to #0078
+
+#0074  Shinji シンジ  [voice 28151]
+        ...Th-this is Unit-01. Eva
+        Unit-03 visually confirmed.
+        No way, the enemy Angel is...
+        ▽
+        that Unit-03...?!
+
+#0075  Asuka アスカ  [voice 28154]
+        It's here... This is Unit-02.
+        Target visually confirmed.
+        ▽
+        Tch, looks like the plug
+        hasn't been ejected...
+
+#0076  Rei レイ  [voice 28158]
+        This is Unit-00. Target
+        visually confirmed...
+
+#0077  Kaworu カヲル  [voice 28188]
+        This is Unit-04... Target
+        Angel visually confirmed...
+
+======================================================================
+BS008  We won (Fuyutsuki
+======================================================================
+
+#0001  Fuyutsuki 冬月  [voice 28196]
+        ...We won.
+
+#0002  Gendo ゲンドウ  [voice 28195]
+        Yeah...
+
+#0003  --- [cmd 126]
+
+======================================================================
+BS009  It is almost time...
+======================================================================
+
+#0001  Gendo ゲンドウ  [voice 28197]
+        It's about time...
+
+#0002  Narration ナレーション
+        You can now use commands
+        with the %1i button.
+
+#0003  --- [cmd 126]
+
+======================================================================
+BS010  It will not move
+======================================================================
+
+#0000  --- IF [cmd 24: Unit-01] go to #0001, else go to #0002
+
+#0001  Shinji シンジ  [voice 28198]
+        What's wrong? It won't
+        move, it won't move...
+
+#0002  --- IF [cmd 24: Unit-02] go to #0003, else go to #0004
+
+#0003  Asuka アスカ  [voice 28199]
+        It won't move... It won't
+        move, it won't move!
+
+#0004  --- IF [cmd 24: Unit-00] go to #0005, else go to #0006
+
+#0005  Rei レイ  [voice 28200]
+        No... it won't move.
+        I... I can't move it.
+
+#0006  --- IF [cmd 24: Unit-03] go to #0007, else go to #0008
+
+#0007  Toji トウジ  [voice 28207]
+        It won't move... Why...
+        Why won't it move?
+
+#0008  --- IF [cmd 24: Unit-04] go to #0009, else go to #0010
+
+#0009  Kaworu カヲル  [voice 28208]
+        No, it won't move... I
+        can't move it... Why...?!
+
+#0010  --- one of the next 2 lines plays  [cmd 5]
+
+#0011  Maya マヤ  [voice 28203]
+        Pilot sync rate too low!
+        The Eva won't operate!
+
+#0012  Staff (female) ダミーさん  [voice 28210]
+        Pilot sync rate too low!
+        The Eva won't operate!
+
+#0013  --- [cmd 126]
+
+#0014  --- IF [cmd 24: new Unit-01] go to #0015, else go to #0025
+
+#0015  --- one of the next 2 lines plays  [cmd 5]
+
+#0016  Maya マヤ  [voice 28204]
+        Pilot sync rate too low! At
+        this rate, the simultaneous
+        attack is impossible!
+
+#0017  Staff (female) ダミーさん  [voice 28211]
+        Pilot sync rate too low! At
+        this rate, the simultaneous
+        attack is impossible!
+
+#0018  --- one of the next 3 lines plays  [cmd 5]
+
+#0019  Misato ミサト  [voice 28201]
+        How could this happen,
+        after coming this far!?
+
+#0020  Fuyutsuki 冬月  [voice 28202]
+        Is it over...?
+
+#0021  Staff (female) ダミーさん  [voice 28213]
+        No, the mission... a failure...?
+
+#0022  --- one of the next 2 lines plays  [cmd 5]
+
+#0023  Hyuga 日向  [voice 28206]
+        Target has begun to move!
+
+#0024  Staff (male) ダミーくん  [voice 28209]
+        Target has begun to move!
+
+======================================================================
+BS011  Power is 0
+======================================================================
+
+#0000  --- IF [cmd 24: Unit-01] go to #0001, else go to #0006
+
+#0001  --- one of the next 2 lines plays  [cmd 5]
+
+#0002  Maya マヤ  [voice 28216]
+        Unit-01 reserve power depleted.
+        Operation limit reached.
+
+#0003  Staff (female) ダミーさん  [voice 28224]
+        Unit-01 reserve power depleted.
+        Operation limit reached.
+
+#0004  Shinji シンジ  [voice 29373]
+        It can't be... already...?
+
+#0005  --- [cmd 126]
+
+#0006  --- IF [cmd 24: Unit-02] go to #0007, else go to #0012
+
+#0007  --- one of the next 2 lines plays  [cmd 5]
+
+#0008  Maya マヤ  [voice 28217]
+        Unit-02 reserve power depleted.
+        Operation limit reached.
+
+#0009  Staff (female) ダミーさん  [voice 28225]
+        Unit-02 reserve power depleted.
+        Operation limit reached.
+
+#0010  Asuka アスカ  [voice 29374]
+        Tch, if I just had a
+        little more time...
+
+#0011  --- [cmd 126]
+
+#0012  --- IF [cmd 24: Unit-00] go to #0013, else go to #0018
+
+#0013  --- one of the next 2 lines plays  [cmd 5]
+
+#0014  Maya マヤ  [voice 28218]
+        Unit-00 reserve power depleted.
+        Operation limit reached.
+
+#0015  Staff (female) ダミーさん  [voice 28226]
+        Unit-00 reserve power depleted.
+        Operation limit reached.
+
+#0016  Rei レイ  [voice 29375]
+        Is this really where it ends...?
+
+#0017  --- [cmd 126]
+
+#0018  --- IF [cmd 24: Unit-03] go to #0019, else go to #0024
+
+#0019  --- one of the next 2 lines plays  [cmd 5]
+
+#0020  Maya マヤ  [voice 28219]
+        Unit-03 reserve power depleted.
+        Operation limit reached.
+
+#0021  Staff (female) ダミーさん  [voice 28227]
+        Unit-03 reserve power depleted.
+        Operation limit reached.
+
+#0022  Toji トウジ  [voice 29385]
+        ...You bastard... DAMN IT ALLLL!!
+
+#0023  --- [cmd 126]
+
+#0024  --- IF [cmd 24: Unit-04] go to #0025, else go to #0030
+
+#0025  --- one of the next 2 lines plays  [cmd 5]
+
+#0026  Maya マヤ  [voice 28220]
+        Unit-04 reserve power depleted.
+        Operation limit reached.
+
+#0027  Staff (female) ダミーさん  [voice 28228]
+        Unit-04 reserve power depleted.
+        Operation limit reached.
+
+#0028  Kaworu カヲル  [voice 29386]
+        Dammit...!!
+
+#0029  --- [cmd 126]
+
+#0030  --- IF [cmd 24: new Unit-01] go to #0031, else go to #0041
+
+#0031  --- one of the next 2 lines plays  [cmd 5]
+
+#0032  Maya マヤ  [voice 28221]
+        Both Evas reserve power depleted.
+        Operation limit reached.
+
+#0033  Staff (female) ダミーさん  [voice 28229]
+        Both Evas reserve power depleted.
+        Operation limit reached.
+
+#0034  --- one of the next 3 lines plays  [cmd 5]
+
+#0035  Misato ミサト  [voice 28214]
+        How could this happen
+        after coming this far!?
+
+#0036  Fuyutsuki 冬月  [voice 28215]
+        Is it over...?
+
+#0037  Staff (female) ダミーさん  [voice 28230]
+        No, the mission... a failure...?
+
+#0038  --- one of the next 2 lines plays  [cmd 5]
+
+#0039  Hyuga 日向  [voice 28222]
+        Target has begun to move!
+
+#0040  Staff (male) ダミーくん  [voice 28223]
+        Target has begun to move!
+
+======================================================================
+BS012  Ally down
+======================================================================
+
+#0000  --- IF [cmd 54: 1] go to #0001, else go to #0011
+
+#0001  Shinji シンジ  [voice 28231]
+        Waaaaah!
+
+#0002  --- IF [cmd 21: Unit-01] go to #0003, else go to #0004
+
+#0003  Asuka アスカ  [voice 28236]
+        You really are an idiot! I'll
+        avenge you, so be grateful!!
+
+#0004  --- IF [cmd 21: Unit-02] go to #0005, else go to #0006
+
+#0005  Rei レイ  [voice 28241]
+        Ikari-kun... I'll be the
+        one to defeat that...
+
+#0006  --- IF [cmd 21: 13] go to #0007, else go to #0008
+
+#0007  Toji トウジ  [voice 28246]
+        Shinji, leave the rest to me! You
+        focus on healing your wounds!!
+
+#0008  --- IF [cmd 21: 15] go to #0009, else go to #0010
+
+#0009  Kaworu カヲル  [voice 28251]
+        How dare you hurt Shinji-kun!
+        You've made me serious now...
+
+#0011  --- IF [cmd 54: 2] go to #0012, else go to #0022
+
+#0012  Asuka アスカ  [voice 28237]
+        Kyaaaaa!!
+
+#0013  --- IF [cmd 21: Unit-00] go to #0014, else go to #0015
+
+#0014  Shinji シンジ  [voice 28232]
+        Asuka!! Are you okay?!
+        Answer me, Asuka!!
+
+#0015  --- IF [cmd 21: Unit-02] go to #0016, else go to #0017
+
+#0016  Rei レイ  [voice 28242]
+        ...I'll take it from here.
+
+#0017  --- IF [cmd 21: 13] go to #0018, else go to #0019
+
+#0018  Toji トウジ  [voice 28247]
+        Soryu!! You fool,
+        being so reckless. Wait
+        there, I'll avenge you!
+
+#0019  --- IF [cmd 21: 15] go to #0020, else go to #0021
+
+#0020  Kaworu カヲル  [voice 28252]
+        Asuka!! I'm sorry I
+        couldn't protect you...
+
+#0022  --- IF [cmd 54: 3] go to #0023, else go to #0033
+
+#0023  Rei レイ  [voice 28243]
+        Grrr...!
+
+#0024  --- IF [cmd 21: Unit-00] go to #0025, else go to #0026
+
+#0025  Shinji シンジ  [voice 28233]
+        ...Ayanami?! That's
+        dangerous, get out of there!!
+        Someone, help Ayanami!!
+
+#0026  --- IF [cmd 21: Unit-01] go to #0027, else go to #0028
+
+#0027  Asuka アスカ  [voice 28238]
+        You idiot! You didn't have
+        to get yourself hurt!!
+
+#0028  --- IF [cmd 21: 13] go to #0029, else go to #0030
+
+#0029  Toji トウジ  [voice 28248]
+        Ayanami... damn it!! Watch
+        this-I'll pay that bastard
+        back a thousand times over!!
+
+#0030  --- IF [cmd 21: 15] go to #0031, else go to #0032
+
+#0031  Kaworu カヲル  [voice 28253]
+        First!! Please be
+        okay, please...!!
+
+#0033  --- IF [cmd 54: 13] go to #0034, else go to #0044
+
+#0034  Toji トウジ  [voice 28249]
+        Waaaaah!
+
+#0035  --- IF [cmd 21: Unit-00] go to #0036, else go to #0037
+
+#0036  Shinji シンジ  [voice 28234]
+        Toji?! Are you okay,
+        Toji?! Hey, Toji!!
+
+#0037  --- IF [cmd 21: Unit-01] go to #0038, else go to #0039
+
+#0038  Asuka アスカ  [voice 28239]
+        You idiot Suzuhara! Don't
+        you dare die before I
+        get back, you hear me!!
+
+#0039  --- IF [cmd 21: Unit-02] go to #0040, else go to #0041
+
+#0040  Rei レイ  [voice 28244]
+        Suzuhara-kun, you mustn't
+        die! Stay safe...!!
+        Don't die, don't die...
+
+#0041  --- IF [cmd 21: 15] go to #0042, else go to #0043
+
+#0042  Kaworu カヲル  [voice 28254]
+        Toji-kun, I should have
+        protected you... I'm sorry...
+
+#0044  --- IF [cmd 54: 15] go to #0045, else go to #0055
+
+#0045  Kaworu カヲル  [voice 28255]
+        ...Ugh... gah... cough.
+
+#0046  --- IF [cmd 21: Unit-00] go to #0047, else go to #0048
+
+#0047  Shinji シンジ  [voice 28235]
+        Kaworu-kun?! Don't
+        die, Kaworu-kun!! Run!
+        Someone help Kaworu-kun!
+
+#0048  --- IF [cmd 21: Unit-01] go to #0049, else go to #0050
+
+#0049  Asuka アスカ  [voice 28240]
+        Recovery team, hurry with
+        first aid! If he dies,
+        I'll crush you all!!
+
+#0050  --- IF [cmd 21: Unit-02] go to #0051, else go to #0052
+
+#0051  Rei レイ  [voice 28245]
+        I'll avenge you...
+
+#0052  --- IF [cmd 21: 13] go to #0053, else go to #0054
+
+#0053  Toji トウジ  [voice 28250]
+        Kaworu!! I'll be there as soon
+        as this is done! Wait for me!!
+
+#0055  --- IF [cmd 79] go to #0056, else go to #0059
+
+#0056  --- one of the next 2 lines plays  [cmd 5]
+
+#0057  Hyuga 日向  [voice 29286]
+        A.T. Field and sync rate, both up!
+
+#0058  Staff (male) ダミーくん  [voice 29293]
+        A.T. Field and sync rate, both up!
+
+#0059  --- [cmd 126]
+
+======================================================================
+BS013  Intercept line crossed
+======================================================================
+
+#0000  --- IF [cmd 24: Unit-01] go to #0001, else go to #0009
+
+#0001  --- one of the next 2 lines plays  [cmd 5]
+
+#0002  Aoba 青葉  [voice 28263]
+        Target passed Unit-01
+        interception line!
+
+#0003  Staff (male) ダミーくん  [voice 28275]
+        Target passed Unit-01
+        interception line!
+
+#0004  --- one of the next 3 lines plays  [cmd 9]
+
+#0005  Shinji シンジ  [voice 28256]
+        ...It's coming. Stay
+        calm, if I stay calm...
+
+#0006  Shinji シンジ  [voice 28257]
+        Right, let's go!
+
+#0007  Shinji シンジ  [voice 28258]
+        It's okay... I can do
+        this, I'll do fine...
+
+#0008  --- [cmd 126]
+
+#0009  --- IF [cmd 24: Unit-02] go to #0010, else go to #0018
+
+#0010  --- one of the next 2 lines plays  [cmd 5]
+
+#0011  Aoba 青葉  [voice 28264]
+        Target passed Unit-02
+        interception line!
+
+#0012  Staff (male) ダミーくん  [voice 28276]
+        Target passed Unit-02
+        interception line!
+
+#0013  --- one of the next 3 lines plays  [cmd 9]
+
+#0014  Asuka アスカ  [voice 28259]
+        Here it comes. My turn!
+
+#0015  Asuka アスカ  [voice 28260]
+        Come on, I'll take you out!!
+
+#0016  Asuka アスカ  [voice 28261]
+        Too bad. You're
+        getting beaten by me!
+
+#0017  --- [cmd 126]
+
+#0018  --- IF [cmd 24: Unit-00] go to #0019, else go to #0024
+
+#0019  --- one of the next 2 lines plays  [cmd 5]
+
+#0020  Aoba 青葉  [voice 28265]
+        Target passed Unit-00
+        interception line!
+
+#0021  Staff (male) ダミーくん  [voice 28277]
+        Target passed Unit-00
+        interception line!
+
+#0022  Rei レイ  [voice 28262]
+        Understood. Unit-00
+        heading to intercept.
+
+#0023  --- [cmd 126]
+
+#0024  --- IF [cmd 24: Unit-03] go to #0025, else go to #0033
+
+#0025  --- one of the next 2 lines plays  [cmd 5]
+
+#0026  Aoba 青葉  [voice 28266]
+        Target passed Unit-03
+        interception line!
+
+#0027  Staff (male) ダミーくん  [voice 28278]
+        Target passed Unit-03
+        interception line!
+
+#0028  --- one of the next 3 lines plays  [cmd 9]
+
+#0029  Toji トウジ  [voice 28269]
+        Alright, my turn!
+
+#0030  Toji トウジ  [voice 28270]
+        Alright, time to
+        show you what I got!!
+
+#0031  Toji トウジ  [voice 28271]
+        Tch, that guy... I'm
+        gonna beat it to a pulp!!
+
+#0032  --- [cmd 126]
+
+#0033  --- IF [cmd 24: Unit-04] go to #0034, else go to #0042
+
+#0034  --- one of the next 2 lines plays  [cmd 5]
+
+#0035  Aoba 青葉  [voice 28267]
+        Target passed Unit-04
+        interception line!
+
+#0036  Staff (male) ダミーくん  [voice 28279]
+        Target passed Unit-04
+        interception line!
+
+#0037  --- one of the next 3 lines plays  [cmd 9]
+
+#0038  Kaworu カヲル  [voice 28272]
+        My turn now.
+
+#0039  Kaworu カヲル  [voice 28273]
+        I won't let you have
+        everyone's future...
+
+#0040  Kaworu カヲル  [voice 28274]
+        I want to keep watching how
+        humans live. So I'll defeat you.
+
+#0041  --- [cmd 126]
+
+#0042  --- IF [cmd 24: new Unit-01] go to #0043, else go to #0047
+
+#0043  --- one of the next 2 lines plays  [cmd 5]
+
+#0044  Aoba 青葉  [voice 28268]
+        Target passed both Eva
+        interception lines!
+
+#0045  Staff (male) ダミーくん  [voice 28280]
+        Target passed both Eva
+        interception lines!
+
+#0046  --- [cmd 126]
+
+======================================================================
+BS014  Recharge, hurry!
+======================================================================
+
+#0000  --- IF [cmd 24: Unit-01] go to #0001, else go to #0004
+
+#0001  --- one of the next 2 lines plays  [cmd 5]
+
+#0002  Maya マヤ  [voice 28283]
+        Unit-01, positron
+        sniper rifle, firing!
+
+#0003  Staff (male) ダミーくん  [voice 28288]
+        Unit-01, positron sniper
+        rifle fire successful!
+
+#0004  --- IF [cmd 24: Unit-02] go to #0005, else go to #0008
+
+#0005  --- one of the next 2 lines plays  [cmd 5]
+
+#0006  Maya マヤ  [voice 28284]
+        Unit-02, positron
+        sniper rifle, firing!
+
+#0007  Staff (male) ダミーくん  [voice 28289]
+        Unit-02, positron sniper
+        rifle fire successful!
+
+#0008  --- IF [cmd 24: Unit-00] go to #0009, else go to #0012
+
+#0009  --- one of the next 2 lines plays  [cmd 5]
+
+#0010  Maya マヤ  [voice 28285]
+        Unit-00, positron
+        sniper rifle, firing!
+
+#0011  Staff (male) ダミーくん  [voice 28290]
+        Unit-00, positron sniper
+        rifle fire successful!
+
+#0012  --- IF [cmd 24: Unit-03] go to #0013, else go to #0016
+
+#0013  --- one of the next 2 lines plays  [cmd 5]
+
+#0014  Maya マヤ  [voice 28286]
+        Unit-03, positron
+        sniper rifle, firing!
+
+#0015  Staff (male) ダミーくん  [voice 28291]
+        Unit-03, positron sniper
+        rifle fire successful!
+
+#0016  --- IF [cmd 24: Unit-04] go to #0017, else go to #0020
+
+#0017  --- one of the next 2 lines plays  [cmd 5]
+
+#0018  Maya マヤ  [voice 28287]
+        Unit-04, positron
+        sniper rifle, firing!
+
+#0019  Staff (male) ダミーくん  [voice 28292]
+        Unit-04, positron sniper
+        rifle fire successful!
+
+#0020  --- one of the next 3 lines plays  [cmd 5]
+
+#0021  Misato ミサト  [voice 28281]
+        Next!! Hurry, reload!
+
+#0022  Fuyutsuki 冬月  [voice 28282]
+        Next! Hurry, reload!
+
+#0023  Staff (female) ダミーさん  [voice 28293]
+        Tech team, hurry the reload!
+
+#0024  --- [cmd 126]
+
+======================================================================
+BS016  Nearly strangled
+======================================================================
+
+#0000  --- [cmd 135: 1]
+
+#0002  Shinji シンジ  [voice 28294]
+        No! I can't do it after
+        all, I can't fight!
+
+#0003  Gendo ゲンドウ  [voice 28302]
+        Shinji, why aren't you fighting?
+
+#0004  --- IF [cmd 65] go to #0006, else go to #0005
+
+#0005  Shinji シンジ  [voice 28295]
+        Because... there's a
+        person inside! Father!
+
+#0006  --- IF [cmd 65] go to #0007, else go to #0008
+
+#0007  Shinji シンジ  [voice 28296]
+        Because Toji-Toji's
+        inside! Father!
+
+#0008  Gendo ゲンドウ  [voice 28303]
+        I don't care. That thing is
+        an Angel. It's our enemy.
+
+#0009  --- IF [cmd 65] go to #0011, else go to #0010
+
+#0010  Shinji シンジ  [voice 28297]
+        But, but I can't! I have to
+        save him! I can't kill people!
+
+#0011  --- IF [cmd 65] go to #0012, else go to #0013
+
+#0012  Shinji シンジ  [voice 28298]
+        Toji is my friend! My friend!
+        Of course I can't fight him!!
+
+#0014  Gendo ゲンドウ  [voice 28304]
+        You'll die.
+
+#0015  --- IF [cmd 65] go to #0017, else go to #0016
+
+#0016  Shinji シンジ  [voice 28299]
+        Fine. That's better
+        than killing someone!!
+
+#0017  --- IF [cmd 65] go to #0018, else go to #0019
+
+#0018  Shinji シンジ  [voice 28300]
+        Fine. If it means killing
+        Toji, I'd rather die...!!
+
+#0020  Gendo ゲンドウ  [voice 28305]
+        Sever all sync between Unit-01
+        and the pilot. Switch the
+        circuits to the Dummy System.
+
+#0021  --- IF [cmd 28] go to #0029, else go to #0022
+
+#0022  --- IF [cmd 22: Fuyutsuki] go to #0023, else go to #0027
+
+#0023  Fuyutsuki 冬月  [voice 28311]
+        Ikari, it's already complete?
+
+#0024  Gendo ゲンドウ  [voice 28307]
+        It's still in the prototype stage,
+        but it's installed in Unit-01.
+
+#0025  Fuyutsuki 冬月  [voice 28312]
+        But using it without reporting
+        to the committee is problematic.
+
+#0026  Gendo ゲンドウ  [voice 28308]
+        Now is the time to use it. I'll
+        report to the higher-ups myself.
+
+#0027  --- IF [cmd 22: Fuyutsuki] go to #0029, else go to #0028
+
+#0028  Staff (male) ダミーくん  [voice 28317]
+        The Dummy System? It's
+        already complete...
+
+#0029  --- one of the next 2 lines plays  [cmd 5]
+
+#0030  Maya マヤ  [voice 28313]
+        But the Dummy System
+        still has many issues...
+
+#0031  Staff (female) ダミーさん  [voice 28318]
+        But the Dummy System still
+        has various problems...
+
+#0033  Gendo ゲンドウ  [voice 28309]
+        I don't care. It'll be more useful
+        than the current pilot. Do it.
+
+#0034  --- one of the next 2 lines plays  [cmd 5]
+
+#0035  Maya マヤ  [voice 28314]
+        ...Yes. Dummy System
+        switchover, prepare to begin!
+
+#0036  Staff (female) ダミーさん  [voice 28319]
+        ...Yes. Dummy System
+        switchover, prepare to begin!
+
+#0040  Shinji シンジ  [voice 28301]
+        ...What? What did you do, Father?!
+
+#0041  --- one of the next 2 lines plays  [cmd 5]
+
+#0042  Maya マヤ  [voice 28315]
+        Control system switchover
+        complete. All nerves directly
+        linked to the Dummy System.
+        ▽
+        32.8％ of emotional elements
+        are unclear-cannot monitor.
+
+#0043  Staff (female) ダミーさん  [voice 28320]
+        Control system switchover
+        complete. All nerves directly
+        linked to the Dummy System.
+        ▽
+        32.8％ of emotional elements
+        are unclear-cannot monitor.
+
+#0045  Gendo ゲンドウ  [voice 28310]
+        I don't care. Release
+        the system. Begin attack.
+
+#0048  --- [cmd 126]
+
+======================================================================
+BS017  Threaten
+======================================================================
+
+#0001  --- one of the next 2 lines plays  [cmd 5]
+
+#0002  Aoba 青葉  [voice 28341]
+        Eva Unit-03... no, the target
+        has completely ceased activity.
+
+#0003  Staff (male) ダミーくん  [voice 28342]
+        Eva Unit-03... no, the target
+        has completely ceased activity.
+
+#0004  --- one of the next 2 lines plays  [cmd 5]
+
+#0005  Hyuga 日向  [voice 28340]
+        Contact from the entry
+        plug disassembly team.
+        Survivor confirmed!
+
+#0006  Staff (male) ダミーくん  [voice 28343]
+        Unit-03 pilot... survival
+        confirmed! He's alive!
+
+#0009  Shinji シンジ  [voice 28322]
+        Toji...
+
+#0011  Shinji シンジ  [voice 28323]
+        Waaaaaaaaah!!
+
+#0013  --- one of the next 2 lines plays  [cmd 5]
+
+#0014  Misato ミサト  [voice 28333]
+        Shinji-kun!
+
+#0015  Fuyutsuki 冬月  [voice 28337]
+        Unit-01 pilot...!
+
+#0018  Shinji シンジ  [voice 28324]
+        Father! You tried to kill
+        Toji! With my own hands!
+
+#0020  --- one of the next 3 lines plays  [cmd 5]
+
+#0021  Misato ミサト  [voice 28334]
+        But Shinji-kun, if we hadn't done
+        that, you would have been killed!
+
+#0022  Fuyutsuki 冬月  [voice 28338]
+        Listen! If we hadn't done that,
+        you would have been killed!
+
+#0023  Staff (female) ダミーさん  [voice 28344]
+        But if we hadn't done that,
+        Shinji-kun would have been killed!
+
+#0025  Shinji シンジ  [voice 28326]
+        I don't care about that!!
+
+#0027  --- one of the next 3 lines plays  [cmd 5]
+
+#0028  Misato ミサト  [voice 28335]
+        But...
+
+#0029  Fuyutsuki 冬月  [voice 28339]
+        But that's also a fact.
+
+#0030  Staff (female) ダミーさん  [voice 28345]
+        However...
+
+#0032  Shinji シンジ  [voice 28327]
+        Don't say things like that and
+        make me angrier than I already am.
+        ▽
+        With Unit-01's power,
+        I could even destroy HQ!
+
+#0034  Shinji シンジ  [voice 28329]
+        Father, you're there, aren't
+        you? Say something!! Answer me!!
+
+#0036  Gendo ゲンドウ  [voice 28336]
+        Raise the LCL compression density
+        to the limit. We don't have time
+        to deal with a child's tantrum.
+
+#0043  Shinji シンジ  [voice 28330]
+        ...Gah?! What did you do...
+        damn it, damn it...!!
+
+#0044  --- [cmd 135: 501]
+
+#0046  Shinji シンジ  [voice 28331]
+        ...Father. ...Toji...
+
+======================================================================
+BS018  MP Eva revived
+======================================================================
+
+#0001  --- one of the next 2 lines plays  [cmd 5]
+
+#0002  Aoba 青葉  [voice 28352]
+        All Eva Series units
+        have ceased activity!
+
+#0003  Staff (male) ダミーくん  [voice 28353]
+        All Eva Series units destroyed!
+
+#0004  --- one of the next 3 lines plays  [cmd 5]
+
+#0005  Misato ミサト  [voice 28346]
+        We did it!
+
+#0006  Fuyutsuki 冬月  [voice 28348]
+        We did it!
+
+#0007  Staff (female) ダミーさん  [voice 28354]
+        We did it!
+
+#0008  --- [cmd 135: 1]
+
+#0009  --- one of the next 2 lines plays  [cmd 5]
+
+#0010  Maya マヤ  [voice 28350]
+        What is this...?! The
+        Eva Series we defeated!
+
+#0011  Staff (female) ダミーさん  [voice 28355]
+        This is...?! The Eva
+        Series we defeated!
+
+#0012  --- [cmd 135: 999]
+
+#0016  --- one of the next 2 lines plays  [cmd 5]
+
+#0017  Maya マヤ  [voice 28351]
+        Eva Series, resuming activity...
+
+#0018  Staff (female) ダミーさん  [voice 28356]
+        All Eva Series units
+        have resumed activity...
+
+#0020  --- one of the next 3 lines plays  [cmd 5]
+
+#0021  Misato ミサト  [voice 28347]
+        That's... Isn't there
+        any way to defeat them?!
+
+#0022  Fuyutsuki 冬月  [voice 28349]
+        So that's it-power
+        from the Ｓ２ Engines.
+
+#0023  Staff (female) ダミーさん  [voice 28357]
+        That's... what should we do...?
+
+#0024  --- [cmd 126]
+
+======================================================================
+BS019  Kaworu to Dogma first
+======================================================================
+
+#0000  Shinji シンジ  [voice 28358]
+        Kaworu-kun!!
+
+#0002  Kaworu カヲル  [voice 28360]
+        ...
+
+#0003  Shinji シンジ  [voice 28359]
+        Wait, Kaworu-kun!
+
+#0004  --- [cmd 126]
+
+======================================================================
+BS020  Boom
+======================================================================
+
+#0000  --- one of the next 3 lines plays  [cmd 5]
+
+#0001  Misato ミサト  [voice 28388]
+        At this rate, HQ will...
+        At least the children...
+
+#0002  Fuyutsuki 冬月  [voice 28395]
+        Is our only option to take
+        this thing down with us
+        by self-destructing HQ...?
+
+#0003  Staff (female) ダミーさん  [voice 28423]
+        The Angel... the
+        Angel has reached HQ!
+
+#0006  --- IF [cmd 23: Shinji] go to #0007, else go to #0009
+
+#0007  Rei レイ  [voice 28367]
+        Ikari-kun... I'll protect you.
+
+#0008  Shinji シンジ  [voice 28361]
+        Ayanami, what are you...?
+        What are you doing?!
+
+#0009  --- IF [cmd 23: Asuka] go to #0010, else go to #0012
+
+#0010  Rei レイ  [voice 28368]
+        There are replacements
+        for me... But there's
+        no replacement for you.
+
+#0011  Asuka アスカ  [voice 28364]
+        What are you saying?!
+        Don't tell me...?!
+
+#0012  --- IF [cmd 23: Toji (pilot slot)] go to #0013, else go to #0015
+
+#0013  Rei レイ  [voice 28369]
+        Suzuhara-kun... I'll
+        protect you. Live...
+
+#0014  Toji トウジ  [voice 28415]
+        Hey, Ayanami! Don't do
+        anything stupid!! Ayanami!!
+
+#0015  --- IF [cmd 23: Kaworu (pilot slot)] go to #0016, else go to #0018
+
+#0016  Rei レイ  [voice 28370]
+        Nagisa-kun... I'll protect
+        you. I won't let you die.
+
+#0017  Kaworu カヲル  [voice 28418]
+        First, stop!!
+
+#0018  --- IF [cmd 23: Misato] go to #0019, else go to #0021
+
+#0019  Rei レイ  [voice 28371]
+        ...I'll protect you.
+
+#0020  Misato ミサト  [voice 28389]
+        Rei, are you trying to die?!
+
+#0021  --- IF [cmd 23: Gendo] go to #0022, else go to #0024
+
+#0022  Rei レイ  [voice 28372]
+        Commander Ikari...
+        I'll protect you...
+
+#0023  Gendo ゲンドウ  [voice 28392]
+        Stop, Rei!!
+
+#0024  --- IF [cmd 23: Fuyutsuki] go to #0025, else go to #0027
+
+#0025  Rei レイ  [voice 28373]
+        I'll protect the Vice Commander...
+
+#0026  Fuyutsuki 冬月  [voice 28396]
+        Rei, what are you doing?! Are
+        you going to self-destruct?!
+
+#0027  --- IF [cmd 23: Maya] go to #0028, else go to #0030
+
+#0028  Rei レイ  [voice 28374]
+        ...I'll protect you.
+        There's no other way...
+
+#0029  Maya マヤ  [voice 28404]
+        Rei, what are you planning?!
+        We'll handle it, so!!
+
+#0030  --- IF [cmd 23: Hyuga] go to #0031, else go to #0033
+
+#0031  Rei レイ  [voice 28375]
+        Hyuga-san... I'll protect you.
+
+#0032  Hyuga 日向  [voice 28407]
+        Rei, stop!! Leave
+        it to us, please!!
+
+#0033  --- IF [cmd 23: Aoba] go to #0034, else go to #0036
+
+#0034  Rei レイ  [voice 28376]
+        Aoba-san. I'll protect you.
+
+#0035  Aoba 青葉  [voice 28410]
+        Rei, what do you mean? Rei!!
+
+#0036  --- IF [cmd 23: Ritsuko] go to #0037, else go to #0039
+
+#0037  Rei レイ  [voice 28377]
+        Dr. Akagi... I'll protect you.
+
+#0038  Ritsuko リツコ  [voice 28399]
+        Rei, are you going
+        to self-destruct?!
+
+#0039  --- IF [cmd 23: Kaji] go to #0040, else go to #0041
+
+#0040  Rei レイ  [voice 28378]
+        Kaji-san... I'll
+        protect you. Absolutely.
+
+#0041  --- IF [cmd 23: Kensuke] go to #0042, else go to #0043
+
+#0042  Rei レイ  [voice 28379]
+        Aida-kun... I'll protect you.
+
+#0043  --- IF [cmd 23: Hikari] go to #0044, else go to #0045
+
+#0044  Rei レイ  [voice 28380]
+        Horaki-san... I'll protect you.
+
+#0045  --- IF [cmd 23: 1000] go to #0046, else go to #0047
+
+#0046  Rei レイ  [voice 28381]
+        Suzuhara-kun... I'll protect you.
+
+#0047  --- IF [cmd 23: 2000] go to #0048, else go to #0049
+
+#0048  Rei レイ  [voice 28382]
+        Nagisa-kun... I'll protect
+        you. Everyone else... please.
+
+#0055  --- IF [cmd 23: Shinji] go to #0056, else go to #0057
+
+#0056  Rei レイ  [voice 28383]
+        ...Goodbye.
+
+#0057  --- IF [cmd 23: Gendo] go to #0058, else go to #0059
+
+#0058  Rei レイ  [voice 28384]
+        ...Commander Ikari. ...Goodbye...
+
+#0059  --- IF [cmd 23: Shinji] go to #0062, else go to #0060
+
+#0060  --- IF [cmd 23: Gendo] go to #0062, else go to #0061
+
+#0061  Rei レイ  [voice 28387]
+        Goodbye.
+
+#0063  --- [cmd 135: 509]
+
+#0064  --- [cmd 135: 506]
+
+#0065  --- [cmd 135: 1]
+
+#0066  --- IF [cmd 23: Shinji] go to #0067, else go to #0068
+
+#0067  Shinji シンジ  [voice 28362]
+        Ayanami!!
+
+#0068  --- IF [cmd 23: Asuka] go to #0069, else go to #0070
+
+#0069  Asuka アスカ  [voice 28365]
+        First!
+
+#0070  --- IF [cmd 23: Toji (pilot slot)] go to #0071, else go to #0072
+
+#0071  Toji トウジ  [voice 28416]
+        Ayanami?! Ayanami!!
+
+#0072  --- IF [cmd 23: Kaworu (pilot slot)] go to #0073, else go to #0074
+
+#0073  Kaworu カヲル  [voice 28419]
+        First!
+
+#0074  --- IF [cmd 23: Misato] go to #0075, else go to #0076
+
+#0075  Misato ミサト  [voice 28390]
+        Rei!
+
+#0076  --- IF [cmd 23: Gendo] go to #0077, else go to #0078
+
+#0077  Gendo ゲンドウ  [voice 28393]
+        Rei!
+
+#0078  --- IF [cmd 23: Fuyutsuki] go to #0079, else go to #0080
+
+#0079  Fuyutsuki 冬月  [voice 28397]
+        Rei!
+
+#0080  --- IF [cmd 23: Maya] go to #0081, else go to #0082
+
+#0081  Maya マヤ  [voice 28405]
+        Rei!
+
+#0082  --- IF [cmd 23: Hyuga] go to #0083, else go to #0084
+
+#0083  Hyuga 日向  [voice 28408]
+        Rei! Damn it...!!
+
+#0084  --- IF [cmd 23: Aoba] go to #0085, else go to #0086
+
+#0085  Aoba 青葉  [voice 28411]
+        Rei! No way, Rei!!
+
+#0086  --- IF [cmd 23: Ritsuko] go to #0087, else go to #0088
+
+#0087  Ritsuko リツコ  [voice 28400]
+        Rei! ...You idiot,
+        for someone like me...
+
+#0088  --- [cmd 135: 507]
+
+#0089  --- one of the next 2 lines plays  [cmd 5]
+
+#0090  Aoba 青葉  [voice 28412]
+        ...Screen restored.
+        Target has disappeared...
+
+#0091  Staff (male) ダミーくん  [voice 28421]
+        ...Screen restored.
+        Target has disappeared...
+
+#0093  --- IF [cmd 23: Shinji] go to #0094, else go to #0095
+
+#0094  Shinji シンジ  [voice 28363]
+        Ayanami...
+
+#0095  --- IF [cmd 23: Asuka] go to #0096, else go to #0097
+
+#0096  Asuka アスカ  [voice 28366]
+        First...
+
+#0097  --- IF [cmd 23: Toji (pilot slot)] go to #0098, else go to #0099
+
+#0098  Toji トウジ  [voice 28417]
+        Ayanami...
+
+#0099  --- IF [cmd 23: Kaworu (pilot slot)] go to #0100, else go to #0101
+
+#0100  Kaworu カヲル  [voice 28420]
+        First...
+
+#0101  --- IF [cmd 23: Misato] go to #0102, else go to #0103
+
+#0102  Misato ミサト  [voice 28391]
+        Rei...
+
+#0103  --- IF [cmd 23: Gendo] go to #0104, else go to #0105
+
+#0104  Gendo ゲンドウ  [voice 28394]
+        Rei...
+
+#0105  --- IF [cmd 23: Fuyutsuki] go to #0106, else go to #0107
+
+#0106  Fuyutsuki 冬月  [voice 28398]
+        Rei...
+
+#0107  --- IF [cmd 23: Maya] go to #0108, else go to #0109
+
+#0108  Maya マヤ  [voice 28406]
+        Rei...
+
+#0109  --- IF [cmd 23: Hyuga] go to #0110, else go to #0111
+
+#0110  Hyuga 日向  [voice 28409]
+        Rei...
+
+#0111  --- IF [cmd 23: Aoba] go to #0112, else go to #0113
+
+#0112  Aoba 青葉  [voice 28414]
+        Rei...
+
+#0113  --- IF [cmd 23: Ritsuko] go to #0114, else go to #0115
+
+#0114  Ritsuko リツコ  [voice 28401]
+        ...Rei. ...Rei, I'm
+        waiting for you...
+
+======================================================================
+BS021  Israfel merges
+======================================================================
+
+#0000  --- one of the next 2 lines plays  [cmd 5]
+
+#0001  Hyuga 日向  [voice 28430]
+        The target is attempting to
+        return to a single form again!
+
+#0002  Staff (male) ダミーくん  [voice 28436]
+        The target is attempting to
+        return to a single form again!
+
+#0005  --- one of the next 2 lines plays  [cmd 5]
+
+#0006  Hyuga 日向  [voice 28431]
+        Two targets, merging!
+
+#0007  Staff (male) ダミーくん  [voice 28437]
+        Target has returned to one form!
+
+#0012  Shinji シンジ  [voice 28424]
+        Now, let's go!
+
+#0013  Asuka アスカ  [voice 28426]
+        This is our chance!!
+
+#0014  Rei レイ  [voice 28428]
+        We've confirmed the Angel's
+        fusion from here too. Let's go!!
+
+#0015  Toji トウジ  [voice 28432]
+        Alright, it's become one!!
+
+#0016  Kaworu カヲル  [voice 28434]
+        Alright, simultaneous attack!
+
+#0018  Shinji シンジ  [voice 28425]
+        I'll finish this here!!
+
+#0019  Asuka アスカ  [voice 28427]
+        OK, I built up my AT
+        for this, you know!!
+
+#0020  Rei レイ  [voice 28429]
+        Let's go!!
+
+#0021  Toji トウジ  [voice 28433]
+        Alright!! I'll hit
+        you with a big one!!
+
+#0022  Kaworu カヲル  [voice 28435]
+        Now, deliver the final blow!!
+
+#0023  --- [cmd 126]
+
+======================================================================
+BS022  Btl start
+======================================================================
+
+#0000  --- IF [cmd 24: 0] go to #0001, else go to #0006
+
+#0001  --- [cmd 135: 1]
+
+#0002  --- one of the next 2 lines plays  [cmd 5]
+
+#0003  Aoba 青葉  [voice 28462]
+        Target has begun to move!
+
+#0004  Staff (male) ダミーくん  [voice 28471]
+        Target has begun to move!
+
+#0006  --- IF [cmd 24: 13] go to #0007, else go to #0017
+
+#0007  --- [cmd 135: 1]
+
+#0008  --- one of the next 2 lines plays  [cmd 5]
+
+#0009  Aoba 青葉  [voice 28463]
+        Target has changed form
+        again. This time it has
+        become a single strand.
+
+#0010  Staff (male) ダミーくん  [voice 28472]
+        Target has changed form
+        again. This time it has
+        become a single strand.
+
+#0011  --- one of the next 4 lines plays  [cmd 5]
+
+#0012  Misato ミサト  [voice 28438]
+        We don't know the target's
+        attack method, so approaching
+        suddenly is dangerous. Absolutely
+        ▽
+        stay out of its attack range!
+        Get behind it. Close combat is
+        too risky-avoid it at all costs!!
+
+#0013  Fuyutsuki 冬月  [voice 28448]
+        As long as we don't know
+        its attack pattern, close
+        combat is dangerous.
+        ▽
+        To avoid its attacks,
+        circle behind it and
+        use long-range attacks.
+
+#0014  Hyuga 日向  [voice 28458]
+        Absolutely avoid close combat
+        with the Angel. Attack from behind
+        with repeated long-range shots.
+        ▽
+        That's the safest
+        method we can recommend.
+
+#0015  Staff (female) ダミーさん  [voice 28481]
+        Since the target's attack
+        pattern remains unknown,
+        avoid close combat.
+        ▽
+        Also, stay out of its attack
+        range and engage with
+        long-range fire from behind.
+
+#0017  --- IF [cmd 24: 8] go to #0018, else go to #0027
+
+#0018  --- [cmd 135: 1]
+
+#0019  --- one of the next 2 lines plays  [cmd 5]
+
+#0020  Aoba 青葉  [voice 28464]
+        Target has begun to move!
+
+#0021  Staff (male) ダミーくん  [voice 28473]
+        Target has begun to move!
+
+#0022  --- one of the next 3 lines plays  [cmd 5]
+
+#0023  Misato ミサト  [voice 28441]
+        Be careful of the
+        Angel's particle cannon!
+
+#0024  Fuyutsuki 冬月  [voice 28450]
+        Don't forget that it
+        can shoot back too!!
+
+#0025  Staff (female) ダミーさん  [voice 28483]
+        Please be careful of the
+        Angel's particle cannon!
+
+#0027  --- IF [cmd 24: 9] go to #0028, else go to #0036
+
+#0028  --- [cmd 135: 1]
+
+#0029  --- one of the next 2 lines plays  [cmd 5]
+
+#0030  Aoba 青葉  [voice 28465]
+        Target has begun to move!
+
+#0031  Staff (male) ダミーくん  [voice 28474]
+        Target has begun to move!
+
+#0032  --- one of the next 2 lines plays  [cmd 5]
+
+#0033  Misato ミサト  [voice 28442]
+        Everything depends on your
+        synchronization! Do your best!
+
+#0034  Fuyutsuki 冬月  [voice 28451]
+        Victory depends on
+        your synchronization!
+        I'm counting on you!
+
+#0036  --- IF [cmd 66] go to #0037, else go to #0046
+
+#0037  --- [cmd 135: 1]
+
+#0038  --- one of the next 2 lines plays  [cmd 5]
+
+#0039  Aoba 青葉  [voice 28466]
+        Target has begun to move!
+
+#0040  Staff (male) ダミーくん  [voice 28475]
+        Target has begun to move!
+
+#0041  --- one of the next 3 lines plays  [cmd 5]
+
+#0042  Misato ミサト  [voice 28443]
+        That unit still has
+        that child inside...
+
+#0043  Fuyutsuki 冬月  [voice 28452]
+        There's no choice-we
+        must destroy it...
+
+#0044  Staff (female) ダミーさん  [voice 28484]
+        The child inside...
+        are they safe...?
+
+#0046  --- IF [cmd 67] go to #0047, else go to #0064
+
+#0047  --- [cmd 135: 1]
+
+#0048  --- one of the next 2 lines plays  [cmd 5]
+
+#0049  Aoba 青葉  [voice 28467]
+        Target has begun to move!
+
+#0050  Staff (male) ダミーくん  [voice 28476]
+        Target has begun to move!
+
+#0051  --- one of the next 3 lines plays  [cmd 5]
+
+#0052  Misato ミサト  [voice 28444]
+        Toji-kun, Toji-kun!!
+        Answer me, Toji-kun!!
+
+#0053  Fuyutsuki 冬月  [voice 28453]
+        What about the pilot?
+
+#0054  Staff (female) ダミーさん  [voice 28485]
+        What about the Unit-03 pilot?
+
+#0055  --- one of the next 3 lines plays  [cmd 5]
+
+#0056  Hyuga 日向  [voice 28461]
+        Unit-03 pilot has breathing
+        and heartbeat responses, but...
+
+#0057  Maya マヤ  [voice 28457]
+        Unit-03 pilot has breathing
+        and heartbeat responses, but...
+
+#0058  Staff (male) ダミーくん  [voice 28477]
+        Unit-03 pilot has breathing
+        and heartbeat responses, but...
+
+#0059  --- one of the next 3 lines plays  [cmd 5]
+
+#0060  Misato ミサト  [voice 28445]
+        We have to save them somehow...
+
+#0061  Fuyutsuki 冬月  [voice 28454]
+        There's no choice-destroying
+        the Angel comes first...
+
+#0062  Staff (female) ダミーさん  [voice 28486]
+        ...Let's proceed
+        with the operation.
+
+#0064  --- IF [cmd 24: 29] go to #0065, else go to #0073
+
+#0065  --- one of the next 2 lines plays  [cmd 5]
+
+#0066  Aoba 青葉  [voice 28468]
+        Target is descending
+        through Central Dogma! It's
+        heading for Terminal Dogma!
+
+#0067  Staff (male) ダミーくん  [voice 28478]
+        Target is descending
+        through Central Dogma! It's
+        heading for Terminal Dogma!
+
+#0068  --- one of the next 3 lines plays  [cmd 5]
+
+#0069  Misato ミサト  [voice 28446]
+        Shinji-kun. Hurry, stop him!
+
+#0070  Fuyutsuki 冬月  [voice 28455]
+        Use any means necessary
+        to prevent the target from
+        reaching Terminal Dogma!!
+
+#0071  Staff (female) ダミーさん  [voice 28487]
+        Unit-01 pilot, please
+        pursue the target!
+
+#0073  --- IF [cmd 24: 15] go to #0074, else go to #0083
+
+#0074  --- [cmd 135: 1]
+
+#0075  --- one of the next 2 lines plays  [cmd 5]
+
+#0076  Aoba 青葉  [voice 28470]
+        Eva Series has begun to move!
+
+#0077  Staff (male) ダミーくん  [voice 28480]
+        Eva Series has begun to move!
+
+#0078  --- one of the next 3 lines plays  [cmd 5]
+
+#0079  Misato ミサト  [voice 28447]
+        A total of 9 units...
+        Alright, make sure to
+        destroy every single one!
+
+#0080  Fuyutsuki 冬月  [voice 28456]
+        Total of 9 units-destroy them all!
+        You hear me, every single one!!
+
+#0081  Staff (female) ダミーさん  [voice 28488]
+        Target count: 9. Please
+        destroy all units!!
+
+======================================================================
+BS030  Eva disabled
+======================================================================
+
+#0000  --- IF [cmd 55: 2] go to #0001, else go to #0014
+
+#0001  Shinji シンジ  [voice 28489]
+        Waaaaaaaaah!!
+
+#0002  --- [cmd 135: 502]
+
+#0003  --- IF [cmd 21: Unit-00] go to #0004, else go to #0006
+
+#0004  --- [cmd 135: 1]
+
+#0006  --- [cmd 135: 507]
+
+#0007  --- one of the next 2 lines plays  [cmd 5]
+
+#0008  Hyuga 日向  [voice 28494]
+        Unit-01, at its limit.
+        Emergency ejecting entry plug!
+
+#0009  Staff (male) ダミーくん  [voice 28508]
+        Unit-01, at its limit.
+        Emergency ejecting entry plug!
+
+#0010  --- one of the next 2 lines plays  [cmd 5]
+
+#0011  Aoba 青葉  [voice 28501]
+        Contact from recovery
+        team. Unit-01 pilot found
+        and safely recovered!
+
+#0012  Staff (male) ダミーくん  [voice 28509]
+        Contact from recovery
+        team. Unit-01 pilot found
+        and safely recovered!
+
+#0013  --- [cmd 126]
+
+#0014  --- IF [cmd 55: 3] go to #0015, else go to #0028
+
+#0015  Asuka アスカ  [voice 28490]
+        Uaaaaaaaaah...!!
+
+#0016  --- [cmd 135: 502]
+
+#0017  --- IF [cmd 21: Unit-01] go to #0018, else go to #0020
+
+#0018  --- [cmd 135: 1]
+
+#0020  --- [cmd 135: 507]
+
+#0021  --- one of the next 2 lines plays  [cmd 5]
+
+#0022  Hyuga 日向  [voice 28495]
+        Unit-02, at its limit.
+        Emergency ejecting entry plug!
+
+#0023  Staff (male) ダミーくん  [voice 28510]
+        Unit-02, at its limit.
+        Emergency ejecting entry plug!
+
+#0024  --- one of the next 2 lines plays  [cmd 5]
+
+#0025  Aoba 青葉  [voice 28502]
+        Contact from recovery
+        team. Unit-02 pilot found
+        and safely recovered!
+
+#0026  Staff (male) ダミーくん  [voice 28511]
+        Contact from recovery
+        team. Unit-02 pilot found
+        and safely recovered!
+
+#0027  --- [cmd 126]
+
+#0028  --- IF [cmd 55: 1] go to #0029, else go to #0042
+
+#0029  Rei レイ  [voice 28491]
+        Kyaaaaaaaaa!!
+
+#0030  --- [cmd 135: 502]
+
+#0031  --- IF [cmd 21: Unit-02] go to #0032, else go to #0034
+
+#0032  --- [cmd 135: 1]
+
+#0034  --- [cmd 135: 507]
+
+#0035  --- one of the next 2 lines plays  [cmd 5]
+
+#0036  Hyuga 日向  [voice 28496]
+        Unit-00, at its limit.
+        Emergency ejecting entry plug!
+
+#0037  Staff (male) ダミーくん  [voice 28512]
+        Unit-00, at its limit.
+        Emergency ejecting entry plug!
+
+#0038  --- one of the next 2 lines plays  [cmd 5]
+
+#0039  Aoba 青葉  [voice 28503]
+        Contact from recovery
+        team. Unit-00 pilot found
+        and safely recovered!
+
+#0040  Staff (male) ダミーくん  [voice 28513]
+        Contact from recovery
+        team. Unit-00 pilot found
+        and safely recovered!
+
+#0041  --- [cmd 126]
+
+#0042  --- IF [cmd 55: 4] go to #0043, else go to #0056
+
+#0043  Toji トウジ  [voice 28506]
+        Waaaaah!
+
+#0044  --- [cmd 135: 502]
+
+#0045  --- IF [cmd 21: 13] go to #0046, else go to #0048
+
+#0046  --- [cmd 135: 1]
+
+#0048  --- [cmd 135: 507]
+
+#0049  --- one of the next 2 lines plays  [cmd 5]
+
+#0050  Hyuga 日向  [voice 28497]
+        Unit-03, at its limit.
+        Emergency ejecting entry plug!
+
+#0051  Staff (male) ダミーくん  [voice 28514]
+        Unit-03, at its limit.
+        Emergency ejecting entry plug!
+
+#0052  --- one of the next 2 lines plays  [cmd 5]
+
+#0053  Aoba 青葉  [voice 28504]
+        Contact from recovery
+        team. Unit-03 pilot found
+        and safely recovered!
+
+#0054  Staff (male) ダミーくん  [voice 28515]
+        Contact from recovery
+        team. Unit-03 pilot found
+        and safely recovered!
+
+#0055  --- [cmd 126]
+
+#0056  --- IF [cmd 55: 5] go to #0057, else go to #0070
+
+#0057  Kaworu カヲル  [voice 28507]
+        No... that's impossible...
+
+#0058  --- [cmd 135: 502]
+
+#0059  --- IF [cmd 21: 15] go to #0060, else go to #0062
+
+#0060  --- [cmd 135: 1]
+
+#0062  --- [cmd 135: 507]
+
+#0063  --- one of the next 2 lines plays  [cmd 5]
+
+#0064  Hyuga 日向  [voice 28498]
+        Unit-04, at its limit.
+        Emergency ejecting entry plug!
+
+#0065  Staff (male) ダミーくん  [voice 28516]
+        Unit-04, at its limit.
+        Emergency ejecting entry plug!
+
+#0066  --- one of the next 2 lines plays  [cmd 5]
+
+#0067  Aoba 青葉  [voice 28505]
+        Contact from recovery
+        team. Unit-04 pilot found
+        and safely recovered!
+
+#0068  Staff (male) ダミーくん  [voice 28517]
+        Contact from recovery
+        team. Unit-04 pilot found
+        and safely recovered!
+
+#0069  --- [cmd 126]
+
+#0070  --- IF [cmd 24: new Unit-01] go to #0071, else go to #0081
+
+#0071  --- one of the next 2 lines plays  [cmd 5]
+
+#0072  Hyuga 日向  [voice 28499]
+        Both Evas, operation
+        limit reached.
+
+#0073  Staff (male) ダミーくん  [voice 28518]
+        Both Evas, operation
+        limit reached.
+
+#0074  --- one of the next 3 lines plays  [cmd 5]
+
+#0075  Misato ミサト  [voice 28492]
+        How could this happen
+        after coming this far!?
+
+#0076  Fuyutsuki 冬月  [voice 28493]
+        Are we out of ideas...?
+
+#0077  Staff (female) ダミーさん  [voice 28520]
+        No, the mission... a failure...?
+
+#0078  --- one of the next 2 lines plays  [cmd 5]
+
+#0079  Hyuga 日向  [voice 28500]
+        Target has begun to move!
+
+#0080  Staff (male) ダミーくん  [voice 28519]
+        Target has begun to move!
+
+======================================================================
+BS031  AngelWipe
+======================================================================
+
+#0000  --- [cmd 135: 999]
+
+#0001  --- one of the next 2 lines plays  [cmd 5]
+
+#0002  Hyuga 日向  [voice 28521]
+        Angel $d, $e.
+        Target neutralization confirmed!
+
+#0003  Staff (male) ダミーくん  [voice 28522]
+        Angel $d, $e.
+        Target neutralization confirmed!
+
+======================================================================
+BS032  MP Eva destroyed
+======================================================================
+
+#0000  --- IF [cmd 57: 1] go to #0001, else go to #0005
+
+#0001  --- one of the next 2 lines plays  [cmd 5]
+
+#0002  Hyuga 日向  [voice 28523]
+        Eva Series, 1 unit destroyed!
+
+#0003  Staff (male) ダミーくん  [voice 28532]
+        Eva Series, 1 unit destroyed!
+
+#0004  --- [cmd 126]
+
+#0005  --- IF [cmd 57: 2] go to #0006, else go to #0010
+
+#0006  --- one of the next 2 lines plays  [cmd 5]
+
+#0007  Hyuga 日向  [voice 28524]
+        2nd unit destroyed!
+
+#0008  Staff (male) ダミーくん  [voice 28533]
+        2nd unit destroyed!
+
+#0009  --- [cmd 126]
+
+#0010  --- IF [cmd 57: 3] go to #0011, else go to #0015
+
+#0011  --- one of the next 2 lines plays  [cmd 5]
+
+#0012  Hyuga 日向  [voice 28525]
+        3rd unit destroyed!
+
+#0013  Staff (male) ダミーくん  [voice 28534]
+        3rd unit destroyed!
+
+#0014  --- [cmd 126]
+
+#0015  --- IF [cmd 57: 4] go to #0016, else go to #0020
+
+#0016  --- one of the next 2 lines plays  [cmd 5]
+
+#0017  Hyuga 日向  [voice 28526]
+        4th unit destroyed!
+
+#0018  Staff (male) ダミーくん  [voice 28535]
+        4th unit destroyed!
+
+#0019  --- [cmd 126]
+
+#0020  --- IF [cmd 57: 5] go to #0021, else go to #0029
+
+#0021  --- one of the next 2 lines plays  [cmd 5]
+
+#0022  Hyuga 日向  [voice 28527]
+        5th unit destroyed!
+
+#0023  Staff (male) ダミーくん  [voice 28536]
+        5th unit destroyed!
+
+#0024  --- IF [cmd 59] go to #0025, else go to #0028
+
+#0025  --- one of the next 2 lines plays  [cmd 5]
+
+#0026  Aoba 青葉  [voice 28531]
+        What unsettling things. What
+        if they start moving again...
+
+#0027  Staff (male) ダミーくん  [voice 28537]
+        No way... what if they
+        resume activity again...
+
+#0028  --- [cmd 126]
+
+#0029  --- IF [cmd 57: 6] go to #0030, else go to #0034
+
+#0030  --- one of the next 2 lines plays  [cmd 5]
+
+#0031  Hyuga 日向  [voice 28528]
+        6th unit destroyed!
+
+#0032  Staff (male) ダミーくん  [voice 28538]
+        6th unit destroyed!
+
+#0033  --- [cmd 126]
+
+#0034  --- IF [cmd 57: 7] go to #0035, else go to #0039
+
+#0035  --- one of the next 2 lines plays  [cmd 5]
+
+#0036  Hyuga 日向  [voice 28529]
+        7th unit destroyed!
+
+#0037  Staff (male) ダミーくん  [voice 28539]
+        7th unit destroyed!
+
+#0038  --- [cmd 126]
+
+#0039  --- IF [cmd 57: 8] go to #0040, else go to #0044
+
+#0040  --- one of the next 2 lines plays  [cmd 5]
+
+#0041  Hyuga 日向  [voice 28530]
+        8th unit destroyed! One more!
+
+#0042  Staff (male) ダミーくん  [voice 28540]
+        8th unit destroyed! One more!
+
+#0043  --- [cmd 126]
+
+#0044  --- IF [cmd 58] go to #0045, else go to #0045
+
+#0045  --- IF [cmd 61] go to #0046, else go to #0047
+
+======================================================================
+BS039  Shinji's Eva loses in the main shaft
+======================================================================
+
+#0000  --- [cmd 135: 999]
+
+#0001  --- one of the next 2 lines plays  [cmd 5]
+
+#0002  Hyuga 日向  [voice 28546]
+        Unit-01 has ceased activity.
+
+#0003  Staff (male) ダミーくん  [voice 28549]
+        Unit-01 has ceased activity.
+
+#0004  --- one of the next 5 lines plays  [cmd 5]
+
+#0005  Misato ミサト  [voice 28542]
+        ...........
+
+#0006  Fuyutsuki 冬月  [voice 28544]
+        ...........
+
+#0007  Gendo ゲンドウ  [voice 28543]
+        ...........
+
+#0008  Maya マヤ  [voice 28545]
+        ...........
+
+#0009  Staff (female) ダミーさん  [voice 28550]
+        ...........
+
+#0010  --- [cmd 135: 999]
+
+#0013  Shinji シンジ  [voice 28541]
+        ...Kaworu...-kun.
+
+#0014  Kaworu カヲル  [voice 28548]
+        Goodbye.
+
+#0015  --- [cmd 126]
+
+======================================================================
+BS040  Cable hits MAX during a move order
+======================================================================
+
+#0000  Narration ナレーション
+        To move further ahead, the
+        umbilical cable is insufficient.
+        ▽
+        In that case, you will
+        continue moving by cutting
+        the cable. Is that acceptable?
+
+#0001  PLAYER CHOICE
+        0: Sever cable
+        1: Cancel
+
+#0002  --- [cmd 126]
+
+======================================================================
+BS042  (unused)
+======================================================================
+
+#0000  --- IF [cmd 24: Unit-01] go to #0001, else go to #0005
+
+#0001  Misato ミサト  [voice 28551]
+        Cut Unit-01's neural
+        connection! Hurry!
+
+#0002  --- one of the next 2 lines plays  [cmd 5]
+
+#0003  Maya マヤ  [voice 28557]
+        Unit-01 neural
+        connection, disengaged!
+        ▽
+        Until it's reconnected,
+        Unit-01 will be inoperable.
+
+#0004  Staff (female) ダミーさん  [voice 28563]
+        Unit-01 neural
+        connection, disengaged!
+        ▽
+        Until it's reconnected,
+        Unit-01 will be inoperable.
+
+#0005  --- IF [cmd 24: Unit-02] go to #0006, else go to #0010
+
+#0006  Misato ミサト  [voice 28552]
+        Cut Unit-02's neural connection!
+        ▽
+        Hurry!
+
+#0007  --- one of the next 2 lines plays  [cmd 5]
+
+#0008  Maya マヤ  [voice 28558]
+        Unit-02 neural
+        connection, disengaged!
+        ▽
+        Until it's reconnected,
+        Unit-02 will be inoperable.
+
+#0009  Staff (female) ダミーさん  [voice 28564]
+        Unit-02 neural
+        connection, disengaged!
+        ▽
+        Until it's reconnected,
+        Unit-02 will be inoperable.
+
+#0010  --- IF [cmd 24: Unit-00] go to #0011, else go to #0015
+
+#0011  Misato ミサト  [voice 28553]
+        Cut Unit-00's neural connection!
+        ▽
+        Hurry!
+
+#0012  --- one of the next 2 lines plays  [cmd 5]
+
+#0013  Maya マヤ  [voice 28559]
+        Unit-00 neural
+        connection, disengaged!
+        ▽
+        Until it's reconnected,
+        Unit-00 will be inoperable.
+
+#0014  Staff (female) ダミーさん  [voice 28565]
+        Unit-00 neural
+        connection, disengaged!
+        ▽
+        Until it's reconnected,
+        Unit-00 will be inoperable.
+
+#0015  --- IF [cmd 24: Unit-03] go to #0016, else go to #0020
+
+#0016  Misato ミサト  [voice 28554]
+        Cut Unit-03's neural connection!
+        ▽
+        Hurry!
+
+#0017  --- one of the next 2 lines plays  [cmd 5]
+
+#0018  Maya マヤ  [voice 28560]
+        Unit-03 neural
+        connection, disengaged!
+        ▽
+        Until it's reconnected,
+        Unit-03 will be inoperable.
+
+#0019  Staff (female) ダミーさん  [voice 28566]
+        Unit-03 neural
+        connection, disengaged!
+        ▽
+        Until it's reconnected,
+        Unit-03 will be inoperable.
+
+#0020  --- IF [cmd 24: Unit-04] go to #0021, else go to #0025
+
+#0021  Misato ミサト  [voice 28555]
+        Cut Unit-04's neural connection!
+        ▽
+        Hurry!
+
+#0022  --- one of the next 2 lines plays  [cmd 5]
+
+#0023  Maya マヤ  [voice 28561]
+        Unit-04 neural
+        connection, disengaged!
+        ▽
+        Until it's reconnected,
+        Unit-04 will be inoperable.
+
+#0024  Staff (female) ダミーさん  [voice 28567]
+        Unit-04 neural
+        connection, disengaged!
+        ▽
+        Until it's reconnected,
+        Unit-04 will be inoperable.
+
+#0025  --- IF [cmd 24: new Unit-01] go to #0026, else go to #0030
+
+#0026  Misato ミサト  [voice 28556]
+        Cut the neural
+        connection for both Evas!
+        ▽
+        Hurry!
+
+#0027  --- one of the next 2 lines plays  [cmd 5]
+
+#0028  Maya マヤ  [voice 28562]
+        Neural connection for
+        both Evas, disengaged!
+        ▽
+        Until they are reconnected,
+        both Evas will be inoperable.
+
+#0029  Staff (female) ダミーさん  [voice 28568]
+        Neural connection for
+        both Evas, disengaged!
+        ▽
+        Until they are reconnected,
+        both Evas will be inoperable.
+
+======================================================================
+BS043  (unused)
+======================================================================
+
+#0001  --- IF [cmd 22: Misato] go to #0002, else go to #0004
+
+#0002  Narration ナレーション
+        Mission details have been
+        relayed from Misato to the pilot.
+
+#0004  --- IF [cmd 22: Fuyutsuki] go to #0005, else go to #0007
+
+#0005  Narration ナレーション
+        Mission details have been relayed
+        from Fuyutsuki to the pilot.
+
+#0007  Narration ナレーション
+        Mission details have been
+        relayed to the pilot.
+
+#0009  Narration ナレーション
+        For this mission, $l
+        will be on standby.
+
+======================================================================
+BS044  (unused)
+======================================================================
+
+#0001  Narration ナレーション
+        Eva Unit-01 has devoured the
+        Angel and absorbed the Ｓ２ Engine.
+        ▽
+        Its internal power supply is now
+        infinite, allowing it to operate
+        without an umbilical cable.
+
+======================================================================
+BS045  (unused)
+======================================================================
+
+#0000  --- IF [cmd 24: Unit-01] go to #0001, else go to #0003
+
+#0001  Shinji シンジ  [voice 28150]
+        This is Unit-01. Target
+        spotted visually!
+
+#0002  --- [cmd 126]
+
+#0003  --- IF [cmd 24: Unit-02] go to #0004, else go to #0006
+
+#0004  Asuka アスカ  [voice 28153]
+        This is Unit-02. Target
+        spotted visually!
+
+#0005  --- [cmd 126]
+
+#0006  --- IF [cmd 24: Unit-00] go to #0007, else go to #0009
+
+#0007  Rei レイ  [voice 28157]
+        This is Unit-00. Target
+        confirmed visually!
+
+#0008  --- [cmd 126]
+
+#0009  --- IF [cmd 24: Unit-03] go to #0010, else go to #0012
+
+#0010  Toji トウジ  [voice 28186]
+        This is Unit-03. Target
+        spotted visually!
+
+#0011  --- [cmd 126]
+
+#0012  --- IF [cmd 24: Unit-04] go to #0013, else go to #0015
+
+#0013  Kaworu カヲル  [voice 28187]
+        This is Unit-04. Target
+        confirmed visually!
+
+#0014  --- [cmd 126]
+
+======================================================================
+BS058  Objective info & move controls info
+======================================================================
+
+#0000  Misato ミサト  [voice 28571]
+        Shinji, can you hear me? We need
+        you to pilot this Evangelion and
+        fight the Angels-humanity's enemy.
+
+#0001  Shinji シンジ  [voice 28569]
+        ...B-but. What am
+        I supposed to do?
+
+#0002  Misato ミサト  [voice 28573]
+        First, I'll explain how to
+        pilot the Eva. Do you see the
+        'Left Stick' on your controller?
+        ▽
+        To pilot it, just move that
+        'Left Stick' in the direction
+        you want to go. Give it a try.
+
+#0003  Shinji シンジ  [voice 28570]
+        Y-yes!
+
+#0004  --- [cmd 126]
+
+======================================================================
+BS059  How to engage angels (Misato's move order)
+======================================================================
+
+#0000  Misato ミサト  [voice 28579]
+        That's great, Shinji-kun.
+        Good job, keep it up!
+
+#0001  Misato ミサト  [voice 28580]
+        The Eva takes a little time
+        to turn, but hang in there.
+        You'll get used to it soon.
+
+#0002  Shinji シンジ  [voice 28576]
+        Oh... y-yes. I
+        think... I can manage.
+
+#0003  Hyuga 日向  [voice 28590]
+        The Angel has passed Unit-01's
+        interception start line!
+
+#0004  Misato ミサト  [voice 28581]
+        Here it comes. Now, I'll
+        explain how to engage the enemy.
+        To fight an Angel, you first
+        ▽
+        need to make contact with it. I'll
+        give you directions and guide you,
+        so please move according to them.
+
+#0005  Misato ミサト  [voice 28584]
+        I'll give movement orders using
+        area names like A-1 or B-2.
+        ▽
+        You need to move toward
+        the area I designate!
+
+#0006  Shinji シンジ  [voice 28577]
+        But even if you give me
+        an area name... I don't
+        know where that is...
+
+#0007  Misato ミサト  [voice 28586]
+        You can check the area names
+        by pressing the %1i button and
+        selecting 'Check Global Map'.
+        ▽
+        Try it!
+
+#0008  Shinji シンジ  [voice 28578]
+        Yes!
+
+#0009  --- [cmd 126]
+
+======================================================================
+BS060  Umbilical cable info 1 (move limit / switching power towers)
+======================================================================
+
+#0000  Misato ミサト  [voice 28595]
+        Shinji-kun, do you see the cable
+        attached to the back of the Eva?
+
+#0001  Misato ミサト  [voice 28596, no on-screen text]
+
+#0002  --- [cmd 135: 1]
+
+#0003  Shinji シンジ  [voice 28591]
+        Yes, what is... this?
+
+#0004  Misato ミサト  [voice 28597]
+        That's called an umbilical cable.
+        It's the Eva's power source.
+
+#0005  Shinji シンジ  [voice 28592]
+        Wait, Eva... runs on electricity?
+
+#0006  Misato ミサト  [voice 28598]
+        That's right. It operates
+        by drawing power from
+        'Power Buildings' located
+        ▽
+        throughout Tokyo-3. That's
+        why the Eva can only operate
+        within the reach of this cable.
+
+#0007  Shinji シンジ  [voice 28593]
+        But this city is so
+        huge... What do we do if
+        an Angel appears far away?
+
+#0008  Misato ミサト  [voice 28601]
+        That's why there are so many
+        'Power Buildings' installed
+        throughout Tokyo-3.
+
+#0011  --- [cmd 135: 1]
+
+#0012  Misato ミサト  [voice 28603]
+        If you move while switching
+        the cable connection
+        to different Power
+        ▽
+        Buildings, you can extend
+        your operational range.
+
+#0013  Shinji シンジ  [voice 28594]
+        That sounds like a lot of trouble.
+
+#0014  Misato ミサト  [voice 28604]
+        It can't be helped. This
+        is the limit of our current
+        scientific capability.
+
+#0015  Misato ミサト  [voice 28605]
+        When reconnecting the
+        umbilical cable to another
+        building, stand next
+        ▽
+        to that Power Building and press
+        the %1i button. Then select
+        the 'Connect Umbilical Cable'
+        ▽
+        command. This is important,
+        so don't forget it.
+
+#0018  --- [cmd 135: 1]
+
+#0019  --- [cmd 126]
+
+======================================================================
+BS061  Umbilical cable info 2 (cutting)
+======================================================================
+
+#0000  Maya マヤ  [voice 28617]
+        Eva Unit-01. Umbilical
+        cable is almost at its limit.
+
+#0001  Misato ミサト  [voice 28612]
+        Shinji-kun, normally
+        the Eva can only operate
+        within the reach of the
+        ▽
+        cable, but if you use
+        the backup power, you can
+        operate without the cable.
+
+#0002  Shinji シンジ  [voice 28609]
+        O-oh, really?
+
+#0003  Misato ミサト  [voice 28614]
+        However, the time you can
+        operate on backup power
+        is very short, and once
+        ▽
+        the power runs out, it
+        shuts down completely.
+
+#0004  Shinji シンジ  [voice 28610]
+        Shuts down? Does that
+        mean it will stop moving?
+
+#0005  Misato ミサト  [voice 28615]
+        Exactly. That's why it can only
+        be used in an absolute emergency.
+        If you run out of cable length...
+        ▽
+        I'll leave the decision up to you.
+
+#0006  Shinji シンジ  [voice 28611]
+        ...Understood.
+
+#0007  --- [cmd 126]
+
+======================================================================
+BS062  Melee info once in sight
+======================================================================
+
+#0000  --- [cmd 135: 1]
+
+#0001  Shinji シンジ  [voice 28618]
+        ...Oh, there. The
+        enemy. Misato-san, I-I
+        can see the Angel!!
+
+#0002  Misato ミサト  [voice 28621]
+        Stay calm. Now, we will engage
+        the Angel in close combat.
+
+#0003  Shinji シンジ  [voice 28619]
+        Y-yes!
+
+#0004  --- [cmd 135: 1]
+
+#0005  Misato ミサト  [voice 28622]
+        For close combat, get the
+        Angel within the Eva's striking
+        range and press the %1i button.
+        ▽
+        If you're properly in range,
+        you'll be able to select
+        an attack command. Also, be
+        ▽
+        aware that the available attacks
+        will change depending on your
+        position relative to the target.
+
+#0006  --- [cmd 135: 1]
+
+#0007  Misato ミサト  [voice 28625, no on-screen text]
+
+#0008  Shinji シンジ  [voice 28620]
+        Get it in range, press
+        %1i button... Get it in
+        range, press %1i button...
+        ▽
+        Get it in range,
+        press %1i button...
+
+#0009  --- [cmd 126]
+
+======================================================================
+BS063  The first time damage is dealt
+======================================================================
+
+#0000  Shinji シンジ  [voice 28626]
+        ...Oh, it hit!
+
+#0001  Misato ミサト  [voice 28627]
+        That's amazing,
+        Shinji-kun. Keep it up!
+
+#0002  --- [cmd 126]
+
+======================================================================
+BS064  The first time damage is taken
+======================================================================
+
+#0000  Shinji シンジ  [voice 28628]
+        Ow, that hurts...!? ...Urgh,
+        aaaaaah!! Aaaaaaaaaaaah!!
+
+#0001  Misato ミサト  [voice 28631]
+        Shinji-kun, that's phantom
+        pain! Unit-01 still has
+        durability, stay calm!
+
+#0002  Shinji シンジ  [voice 28629]
+        ..................................
+        ... Get it in range,
+        press %1i button...
+        ▽
+        Get it in range, press
+        %1i button... Get it in
+        range, press %1i button...
+
+#0003  --- [cmd 126]
+
+======================================================================
+BS065  Battle rules (win and lose conditions)
+======================================================================
+
+#0000  Misato ミサト  [voice 28641]
+        Right, first let's review the
+        victory and defeat conditions.
+        Bring up the global map!
+
+#0001  Aoba 青葉  [voice 28666]
+        Roger.
+        ▽
+        Displaying global map.
+
+#0003  --- [cmd 135: 1]
+
+#0004  --- [cmd 135: 1]
+
+#0005  Misato ミサト  [voice 28642]
+        This here is Eva Unit-01,
+        which you're piloting.
+
+#0006  --- [cmd 135: 1]
+
+#0007  Misato ミサト  [voice 28643]
+        And then...
+
+#0008  --- [cmd 135: 1]
+
+#0009  --- [cmd 135: 1]
+
+#0010  Misato ミサト  [voice 28644]
+        ...this is the Angel.
+
+#0011  --- [cmd 135: 1]
+
+#0012  Misato ミサト  [voice 28645]
+        So far so good?
+
+#0013  Shinji シンジ  [voice 28632]
+        Yes.
+
+#0014  Misato ミサト  [voice 28646]
+        Alright, next I'll explain
+        the Angel's objective.
+        ▽
+        The Angel is advancing toward
+        the final defense line of
+        Tokyo-3, which is...
+
+#0015  --- [cmd 135: 1]
+
+#0016  Misato ミサト  [voice 28648]
+        ...it's heading
+        for this Zero Area.
+        ▽
+        And beneath this Zero Area lies...
+
+#0017  --- [cmd 135: 1]
+
+#0018  --- [cmd 135: 1]
+
+#0019  Misato ミサト  [voice 28650]
+        ...our base, NERV Headquarters.
+        ▽
+        In other words, if they
+        breach Zero Area and take
+        NERV HQ, it's game over.
+        ▽
+        That's your defeat condition.
+        Oh, and of course, if your Eva
+        gets destroyed, it's over too.
+
+#0020  --- [cmd 135: 1]
+
+#0021  Shinji シンジ  [voice 28633]
+        .........Yes.
+
+#0022  Misato ミサト  [voice 28653]
+        Alright, now let's look
+        at the Angel's behavior.
+        ▽
+        To make this easier to explain,
+        I'm going to speed up time. Run
+        the Angel behavior simulation!
+
+#0023  Aoba 青葉  [voice 28667]
+        Angel behavior
+        simulation starting.
+
+#0024  --- [cmd 135: 1]
+
+#0025  Shinji シンジ  [voice 28634]
+        Huh? The Angel's position...
+        it only shows up sometimes.
+        What's goin' on?
+
+#0026  Misato ミサト  [voice 28656]
+        The Angel is emitting
+        powerful interference,
+        so we can only confirm
+        ▽
+        its position at set intervals.
+
+#0027  --- [cmd 135: 1]
+
+#0028  Shinji シンジ  [voice 28636]
+        Doesn't that make it really hard
+        to make contact with the Angel?
+
+#0029  Misato ミサト  [voice 28657]
+        Yeah, that's exactly
+        what's difficult.
+        ▽
+        You have to guide the Eva and make
+        contact by reading the movements
+        of an Angel you can barely see.
+        ▽
+        Well, it's tough, but don't
+        worry. Believe it or not,
+        I've got good intuition.
+
+#0030  Shinji シンジ  [voice 28637]
+        *Sigh*...
+
+#0031  Misato ミサト  [voice 28660]
+        And once you make contact,
+        you fight with the Eva...
+        ▽
+        Annihilate it, and you've met
+        the victory condition. Get it?
+
+#0032  Shinji シンジ  [voice 28638]
+        .........Yes.
+
+#0033  Misato ミサト  [voice 28662]
+        Well, all this explaining
+        must be boring, so let's move
+        on to practical training.
+
+#0034  --- [cmd 135: 1]
+
+#0035  Misato ミサト  [voice 28663]
+        Alright, we'll start from just
+        before the Angel enters Eva
+        Unit-01's interception start line.
+
+#0036  Shinji シンジ  [voice 28639]
+        Interception start line?
+
+#0037  Misato ミサト  [voice 28664]
+        Think of it as your
+        defensive zone.
+        ▽
+        Once the Angel crosses that
+        line, I'll start giving you
+        movement orders. Got it?
+
+#0038  Shinji シンジ  [voice 28640]
+        Yes!
+
+#0039  --- [cmd 126]
+
+======================================================================
+BS066  How to open the full map
+======================================================================
+
+#0000  Aoba 青葉  [voice 28681]
+        The Angel has entered Eva
+        Unit-01's interception start line!
+
+#0001  Misato ミサト  [voice 28672]
+        Alright, then I'll explain how
+        to activate the 'Global Map'.
+
+#0002  Misato ミサト  [voice 28674]
+        Like I said before,
+        we can't pinpoint the
+        Angel's exact position.
+        ▽
+        So, my movement orders
+        won't always be perfect.
+
+#0003  Shinji シンジ  [voice 28669]
+        ...W-what, seriously? I
+        was feeling relieved...
+
+#0004  Misato ミサト  [voice 28676]
+        So in a pinch, you'll need
+        to read the Angel's movements
+        and make your own decisions.
+
+#0005  Shinji シンジ  [voice 28670]
+        ...Yes, I... hope I can manage.
+
+#0006  Misato ミサト  [voice 28677]
+        To activate it,
+        press the %1i button.
+        ▽
+        Once you bring up the command
+        menu, just select 'Check Global
+        Map' to open it. You got it?
+
+#0007  Shinji シンジ  [voice 28671]
+        Yes.
+
+#0008  Misato ミサト  [voice 28680]
+        Alright! Let's continue
+        the simulation.
+
+#0009  Narration ナレーション
+        Note: Time will not stop
+        while the Global Map is
+        displayed, so be careful.
+
+#0010  --- [cmd 126]
+
+======================================================================
+BS067  Umbilical cable review & cutting info.
+======================================================================
+
+#0000  Misato ミサト  [voice 28686]
+        Shinji-kun, do you remember the
+        purpose of the umbilical cable?
+
+#0001  Shinji シンジ  [voice 28682]
+        Uh, it's the power supply cable
+        that runs the Eva. The cable
+        has a limited length, and to
+        ▽
+        move outside that range, I have to
+        reconnect it to a different Power
+        Building. ...That's it, right?
+
+#0002  Misato ミサト  [voice 28687]
+        OK, OK! You remember
+        perfectly. In an emergency,
+        you can disconnect the
+        ▽
+        cable and operate on internal
+        power alone. However, the internal
+        power is limited, and if it
+        ▽
+        runs out, the Eva shuts down and
+        it's game over. Keep this in mind
+        as an emergency measure, okay?
+
+#0003  Shinji シンジ  [voice 28685]
+        Yes.
+
+#0004  Misato ミサト  [voice 28691]
+        Alright, I'll continue
+        with movement orders.
+
+#0005  --- [cmd 126]
+
+======================================================================
+BS068  Battle review *now durability info.
+======================================================================
+
+#0000  Shinji シンジ  [voice 28692]
+        Um... I've found the Angel!
+
+#0001  Misato ミサト  [voice 28700]
+        Good, you made contact.
+        ▽
+        Now, let's move on to close
+        combat, but first I'm going to
+        explain the Angel's durability.
+
+#0004  --- [cmd 135: 1]
+
+#0005  Misato ミサト  [voice 28703]
+        An Angel's durability represents
+        its ability to withstand damage.
+        ▽
+        If you deplete this entirely,
+        you can annihilate the Angel.
+        Are you following so far?
+
+#0006  Shinji シンジ  [voice 28693]
+        Yes. But what's with
+        the different colors?
+
+#0007  --- [cmd 135: 1]
+
+#0008  Misato ミサト  [voice 28705]
+        The red section on the
+        right is the A.T. Field.
+
+#0009  Shinji シンジ  [voice 28694]
+        A.T. Field?
+
+#0010  Misato ミサト  [voice 28706]
+        Basically, it's like a barrier
+        for the Angel. When you
+        attack the Angel, it decreases
+        ▽
+        from the right end, but if you
+        don't overcome this A.T. Field,
+        you won't deal any damage at all.
+
+#0011  Shinji シンジ  [voice 28695]
+        So it gets blocked by the barrier.
+
+#0012  --- [cmd 135: 1]
+
+#0013  Misato ミサト  [voice 28708]
+        Exactly. And the yellow section
+        on the left is its durability.
+        ▽
+        You only deal damage when your
+        attack is strong enough to pierce
+        the A.T. Field and reach this far.
+
+#0014  --- [cmd 135: 1]
+
+#0015  Shinji シンジ  [voice 28696]
+        What's the green one
+        in the middle...?
+
+#0016  --- [cmd 135: 1]
+
+#0017  Misato ミサト  [voice 28710]
+        The green area is
+        the Hayflick limit.
+
+#0018  Shinji シンジ  [voice 28697]
+        Hayflick?
+
+#0019  Misato ミサト  [voice 28711]
+        The Hayflick limit represents
+        an area capable of self-repair.
+        ▽
+        Damage dealt up to this point
+        will recover after a short time.
+
+#0020  --- [cmd 135: 1]
+
+#0021  Shinji シンジ  [voice 28698]
+        So, in order to reduce
+        its durability, I
+        have to break through
+        ▽
+        two walls: the A.T. Field and
+        the Hayflick region, right?
+
+#0022  --- [cmd 135: 1]
+
+#0023  Misato ミサト  [voice 28713]
+        Exactly. The Eva's durability
+        works the exact same way,
+        so keep that in mind.
+        ▽
+        Now, move in close to the Angel!
+
+#0024  --- [cmd 135: 1]
+
+#0025  --- [cmd 126]
+
+======================================================================
+BS069  When a shot connects (fired in range)
+======================================================================
+
+#0000  Shinji シンジ  [voice 28715]
+        Oh... it hit!
+
+#0001  Misato ミサト  [voice 28716]
+        Not bad, Shinji-kun.
+
+#0002  --- [cmd 126]
+
+======================================================================
+BS070  Durability gauge info *changed to ranged-weapon note (Shamshel)
+======================================================================
+
+#0000  Shinji シンジ  [voice 28717]
+        This is Unit-01. Target
+        spotted visually!
+
+#0001  Misato ミサト  [voice 28719]
+        Good, you made contact. If you
+        use ranged weapons, keep in mind
+        that you have limited ammo. Okay?
+
+#0002  Shinji シンジ  [voice 28718]
+        Yes.
+
+#0003  --- [cmd 126]
+
+======================================================================
+BS071  AT Field neutralize info
+======================================================================
+
+#0000  Shinji シンジ  [voice 28721]
+        Misato-san, that just now...
+        what is neutralization?
+
+#0001  Misato ミサト  [voice 28725]
+        When an Eva gets close
+        to an Angel, their AT
+        Fields neutralize each
+        ▽
+        other, causing them to weaken.
+
+#0002  Shinji シンジ  [voice 28722]
+        'Each other's' means...
+        the Eva's A.T. Field too!?
+
+#0003  Misato ミサト  [voice 28726]
+        That's right. The AT
+        Fields of both the Angel
+        and the Eva are lowered.
+        ▽
+        Basically, close combat is
+        like an all-out brawl where
+        both sides drop their defenses.
+
+#0004  Shinji シンジ  [voice 28723]
+        ...That means we take a lot
+        of damage too, doesn't it?
+
+#0005  Misato ミサト  [voice 28728]
+        But you can't really damage
+        the Angel without neutralizing
+        its A.T. Field first.
+        ▽
+        That's why neutralizing the AT
+        Field and entering close combat
+        is the standard battle theory.
+
+#0006  Shinji シンジ  [voice 28724]
+        That's... easy for you to say.
+
+#0007  Misato ミサト  [voice 28730]
+        It's basic. Now, move
+        into close combat.
+
+#0008  --- [cmd 126]
+
+======================================================================
+BS072  Charge time info (after a melee hit lands)
+======================================================================
+
+#0000  Misato ミサト  [voice 28732]
+        Good. That's it!
+
+#0001  --- [cmd 135: 1]
+
+#0002  Misato ミサト  [voice 28733]
+        You can't perform
+        your next attack until
+        ▽
+        it's finished charging, so
+        wait for the charge gauge to
+        recover fully before attacking.
+        ▽
+        By the way, the Angel also has
+        to wait for its charge to finish
+        before it can attack. Understand?
+
+#0003  --- [cmd 135: 1]
+
+#0004  Shinji シンジ  [voice 28731]
+        Yes, I understand.
+
+#0005  Misato ミサト  [voice 28735]
+        Alright, keep everything
+        I've explained in mind,
+        and once you take
+        ▽
+        down that Angel, today's
+        training is over. Good luck!
+
+#0006  --- [cmd 126]
+
+======================================================================
+BS073  Battle simulation 1 cleared
+======================================================================
+
+#0000  Shinji シンジ  [voice 28737]
+        I did it, I beat it!!
+        ▽
+        Misato-san, I beat it!!
+
+#0001  Misato ミサト  [voice 28739]
+        Well done!!
+        ▽
+        Your skills are better
+        than I expected!!
+        ▽
+        Good work, that's it
+        for training today.
+        ▽
+        Get some good rest today.
+
+#0002  Misato ミサト  [voice 28742]
+        Make sure to review what I taught
+        you today so you don't forget it!
+
+#0003  --- [cmd 124]
+
+======================================================================
+BS074  Loss pattern 1 Unit-01 down
+======================================================================
+
+#0000  Misato ミサト  [voice 28749]
+        Aw man... I guess it was
+        too hard after all...
+
+#0001  Shinji シンジ  [voice 28743]
+        I'm sorry...
+
+#0002  Misato ミサト  [voice 28750]
+        Well, let's pull ourselves
+        together and try it again from
+        the beginning as a review.
+
+#0003  PLAYER CHOICE
+        0: Start fromexplanation
+        1: Start frompractice again
+        2: Quit for today
+
+#0004  --- IF [cmd 51: choice 0] go to #0005, else go to #0008
+
+#0005  Shinji シンジ  [voice 28744]
+        Yes, I'll do it!
+
+#0006  Misato ミサト  [voice 28751]
+        OK! I'll stick with
+        you until you get it.
+
+#0007  --- [cmd 129]
+
+#0008  --- IF [cmd 51: choice 1] go to #0009, else go to #0012
+
+#0009  Shinji シンジ  [voice 28745]
+        Yes, I'll do it!
+
+#0010  Misato ミサト  [voice 28752]
+        OK! I'll stick with
+        you until you get it.
+
+#0011  --- [cmd 135: 606]
+
+#0012  --- IF [cmd 51: choice 2] go to #0013, else go to #0019
+
+#0013  Shinji シンジ  [voice 28746]
+        No, I think I'll stop for today.
+
+#0014  Misato ミサト  [voice 28753]
+        Well, with the battle the
+        other day and everything
+        else, you're probably
+        ▽
+        just tired from all
+        the sudden changes.
+
+#0015  Shinji シンジ  [voice 28747]
+        ...
+
+#0016  Misato ミサト  [voice 28754]
+        Alright, I'm sorry for
+        pushing you too hard. Let's
+        end training for today.
+        ▽
+        Make sure you review
+        everything I explained today
+        so you don't forget it.
+
+#0017  Shinji シンジ  [voice 28748]
+        Yes.
+
+#0018  --- [cmd 124]
+
+======================================================================
+BS075  Loss 2 Zero Area breached
+======================================================================
+
+#0000  --- [cmd 135: 999]
+
+#0001  --- [cmd 135: 999]
+
+#0002  Aoba 青葉  [voice 28769]
+        The Angel has broken
+        through Zero Area!
+
+#0003  Shinji シンジ  [voice 28756]
+        Damn it!
+
+#0004  Misato ミサト  [voice 28761]
+        And... that's out.
+        If you don't defeat it
+        before it steps into Zero
+        ▽
+        Area, the damage to the city will
+        be massive. What do you say, want
+        to try again from the beginning?
+
+#0005  PLAYER CHOICE
+        0: Start fromexplanation
+        1: Start frompractice again
+        2: Quit for today
+
+#0006  --- IF [cmd 51: choice 0] go to #0007, else go to #0010
+
+#0007  Shinji シンジ  [voice 28757]
+        ...Yes, one more time.
+
+#0008  Misato ミサト  [voice 28764]
+        Alright, from the beginning
+        once more. Give it your
+        best shot this time!!
+
+#0009  --- [cmd 129]
+
+#0010  --- IF [cmd 51: choice 1] go to #0011, else go to #0014
+
+#0011  Shinji シンジ  [voice 28758]
+        ...Yes, one more time.
+
+#0012  Misato ミサト  [voice 28765]
+        Alright, from the beginning
+        once more. Give it your
+        best shot this time!!
+
+#0013  --- [cmd 135: 606]
+
+#0014  --- IF [cmd 51: choice 2] go to #0015, else go to #0021
+
+#0015  Shinji シンジ  [voice 28759]
+        No, I'm... I'm good.
+
+#0016  Misato ミサト  [voice 28766]
+        But you can't afford to
+        fail in actual combat.
+        Please don't forget that.
+
+#0017  Misato ミサト  [voice 28767]
+        Well, you must be tired, though.
+        You should get some rest.
+
+#0018  Shinji シンジ  [voice 28760]
+        Yes.
+
+#0019  Misato ミサト  [voice 28768]
+        Alright, that's it for today's
+        training. Make sure you review
+        what I taught you today.
+
+#0020  --- [cmd 124]
+
+======================================================================
+BS076  Loss pattern 3 internal power hits 0
+======================================================================
+
+#0000  Maya マヤ  [voice 28782]
+        Eva Unit-01 backup power is at
+        zero. Eva Unit-01 shutting down!
+
+#0001  Shinji シンジ  [voice 28770]
+        Ah, damn it!
+
+#0002  Misato ミサト  [voice 28775]
+        I told you that if the backup
+        power runs out, the Eva
+        will shut down, didn't I?
+        ▽
+        This is a situation you absolutely
+        must avoid in real combat.
+        ▽
+        Now then, want to try
+        again from the beginning?
+
+#0003  PLAYER CHOICE
+        0: Start fromexplanation
+        1: Start frompractice again
+        2: Quit for today
+
+#0004  --- IF [cmd 51: choice 0] go to #0005, else go to #0008
+
+#0005  Shinji シンジ  [voice 28771]
+        Yes, I'll do it!
+
+#0006  Misato ミサト  [voice 28777]
+        Alright, from the beginning
+        once more. Make sure you don't
+        make the same mistake again!
+
+#0007  --- [cmd 129]
+
+#0008  --- IF [cmd 51: choice 1] go to #0009, else go to #0012
+
+#0009  Shinji シンジ  [voice 28772]
+        Yes, I'll do it!
+
+#0010  Misato ミサト  [voice 28778]
+        Alright, from the beginning
+        once more. Make sure you don't
+        make the same mistake again!
+
+#0011  --- [cmd 135: 606]
+
+#0012  --- IF [cmd 51: choice 2] go to #0013, else go to #0018
+
+#0013  Shinji シンジ  [voice 28773]
+        No, I'll stop for today.
+
+#0014  Misato ミサト  [voice 28779]
+        Well, you do look a bit tired.
+        Recovery is part of the job,
+        so let's call it a day.
+
+#0015  Shinji シンジ  [voice 28774]
+        Yes, I'm sorry...
+
+#0016  Misato ミサト  [voice 28781]
+        In exchange, make sure you
+        properly review everything
+        I taught you today.
+
+#0017  --- [cmd 124]
+
+======================================================================
+BS077  Armory info at battle start
+======================================================================
+
+#0000  --- one of the next 3 lines plays  [cmd 5]
+
+#0001  Misato ミサト  [voice 28784]
+        Shinji-kun, starting
+        with this operation,
+        we've placed replacement
+        ▽
+        weapons throughout Tokyo-3.
+
+#0002  Fuyutsuki 冬月  [voice 28790]
+        Starting with this operation,
+        replacement weapons have been
+        placed throughout Tokyo-3.
+
+#0003  Staff (female) ダミーさん  [voice 28797]
+        Starting with this operation,
+        we've placed replacement
+        weapons throughout Tokyo-3.
+
+#0004  Misato ミサト  [voice 28785, no on-screen text]
+
+#0005  --- [cmd 135: 1]
+
+#0006  --- one of the next 3 lines plays  [cmd 5]
+
+#0007  Misato ミサト  [voice 28786]
+        The yellow buildings located
+        throughout Tokyo-3.
+        ▽
+        Those are the armory buildings
+        where you can swap weapons.
+
+#0008  Fuyutsuki 冬月  [voice 28791]
+        The yellow buildings located
+        throughout Tokyo-3.
+        ▽
+        These are the armory buildings
+        for swapping weapons.
+
+#0009  Staff (female) ダミーさん  [voice 28798]
+        The yellow buildings located
+        throughout Tokyo-3. These are
+        the armories for swapping weapons.
+
+#0010  Shinji シンジ  [voice 28783]
+        The yellow buildings, got it.
+
+#0011  --- one of the next 4 lines plays  [cmd 5]
+
+#0012  Misato ミサト  [voice 28787]
+        If you move the Eva adjacent to
+        these buildings and press the
+        %1i button, you can equip that
+        ▽
+        building's weapons. You can also
+        check the armory contents on the
+        Global Map, so keep that in mind.
+
+#0013  Fuyutsuki 冬月  [voice 28792]
+        Move the Eva adjacent to these
+        buildings and press the %1i button
+        to equip that building's weapons.
+        ▽
+        You can check the armory contents
+        on the Global Map as a reference.
+
+#0014  Staff (female) ダミーさん  [voice 28799]
+        Move the Eva adjacent to these
+        buildings and press the %1i button
+        to equip that building's weapons.
+        ▽
+        You can check the armory
+        contents on the Global Map,
+        so please use it for reference.
+
+#0016  --- one of the next 2 lines plays  [cmd 5]
+
+#0017  Aoba 青葉  [voice 28795]
+        The Angel has begun to move!
+
+#0018  Staff (male) ダミーくん  [voice 28796]
+        The Angel has begun to move!
+
+#0019  --- one of the next 2 lines plays  [cmd 5]
+
+#0020  Misato ミサト  [voice 28789]
+        Alright, battle start.
+
+#0021  Fuyutsuki 冬月  [voice 28794]
+        Now, let the battle
+        begin. Proceed.
+
+#0022  --- [cmd 126]
+
+======================================================================
+BS078  Other armory info
+======================================================================
+
+#0000  --- one of the next 3 lines plays  [cmd 5]
+
+#0001  Misato ミサト  [voice 28803]
+        Shinji-kun, we still
+        have time until the
+        Angel approaches, so I'll
+        ▽
+        explain the other
+        support facilities.
+
+#0002  Fuyutsuki 冬月  [voice 28818]
+        We still have time until the
+        Angel approaches. Let me explain
+        the other support facilities.
+
+#0003  Staff (female) ダミーさん  [voice 28829]
+        We still have time until the Angel
+        approaches, so I will explain the
+        other support facilities now.
+
+#0004  Shinji シンジ  [voice 28801]
+        Yes.
+
+#0005  --- one of the next 3 lines plays  [cmd 5]
+
+#0006  Misato ミサト  [voice 28804]
+        Aside from the Power Buildings
+        and Armory Buildings I already
+        explained, there are two
+        ▽
+        more types of support facilities
+        in Tokyo-3. The blue buildings
+        are the Armament Buildings.
+
+#0007  Fuyutsuki 冬月  [voice 28819]
+        Aside from the Power Buildings
+        and Armory Buildings I already
+        explained, there are two
+        ▽
+        more types of support facilities
+        in Tokyo-3. The blue buildings
+        are the Armament Buildings.
+
+#0008  Staff (female) ダミーさん  [voice 28830]
+        Aside from the Power Buildings
+        and Armory Buildings I already
+        explained, there are two
+        ▽
+        more types of support facilities
+        in Tokyo-3. The blue buildings
+        are the Armament Buildings.
+
+#0011  --- [cmd 135: 1]
+
+#0012  --- one of the next 3 lines plays  [cmd 5]
+
+#0013  Misato ミサト  [voice 28807]
+        These are facilities that
+        automatically intercept
+        when an Angel gets close.
+
+#0014  Fuyutsuki 冬月  [voice 28821]
+        These are facilities that
+        automatically intercept
+        when an Angel gets close.
+
+#0015  Staff (female) ダミーさん  [voice 28832]
+        These are facilities that
+        automatically intercept
+        when an Angel gets close.
+
+#0016  --- [cmd 135: 1]
+
+#0017  --- one of the next 3 lines plays  [cmd 5]
+
+#0018  Misato ミサト  [voice 28808]
+        Their attack power isn't much
+        compared to an Eva, though.
+        ▽
+        And as for the stuff
+        deployed around here...
+
+#0019  Fuyutsuki 冬月  [voice 28822]
+        But compared to an
+        Eva, it's not much.
+        ▽
+        It only buys time. And
+        as for the stuff that's been
+        stepping in around here...
+
+#0020  Staff (female) ダミーさん  [voice 28833]
+        Their attack power is inferior
+        to an Eva's, but while this
+        building is intercepting,
+        ▽
+        you can track the Angel on
+        the Global Map. And as for the
+        units deployed around there...
+
+#0021  Misato ミサト  [voice 28810, no on-screen text]
+
+#0022  --- [cmd 135: 1]
+
+#0023  --- one of the next 3 lines plays  [cmd 5]
+
+#0024  Misato ミサト  [voice 28811]
+        The UN Forces are about
+        the same. You got it?
+
+#0025  Fuyutsuki 冬月  [voice 28824]
+        The UN Forces are about the
+        same. Do you understand?
+
+#0026  Staff (female) ダミーさん  [voice 28835]
+        The UN Forces also have a
+        similar role. Is that alright?
+
+#0027  --- [cmd 135: 1]
+
+#0028  Shinji シンジ  [voice 28802]
+        Blue is the Armament Building,
+        and the UN Forces have
+        the same role... right.
+
+#0031  --- [cmd 135: 1]
+
+#0032  --- one of the next 3 lines plays  [cmd 5]
+
+#0033  Misato ミサト  [voice 28813]
+        The last one is the
+        defensive facility.
+        ▽
+        When an Eva is on top of
+        one, it can use a shield to
+        block the Angel's attacks.
+        ▽
+        It gives you an advantage
+        when you lie in wait to
+        ambush the Angel.
+        ▽
+        Use these support facilities
+        well to intercept the Angel.
+
+#0034  Fuyutsuki 冬月  [voice 28825]
+        And one more thing, this green
+        building is a defense facility.
+        ▽
+        When an Eva is on top of one,
+        it can block attacks from
+        the Angel with a shield.
+        ▽
+        It gives you an advantage when
+        waiting to ambush the Angel.
+        ▽
+        Use these facilities effectively
+        to intercept the Angel.
+
+#0035  Staff (female) ダミーさん  [voice 28836]
+        And one more thing, this green
+        building is a defense facility.
+        ▽
+        When an Eva is on top of
+        one, the shield will block
+        attacks from the Angel.
+        ▽
+        It gives you an advantage when
+        waiting to ambush the Angel.
+        ▽
+        Use these support facilities
+        effectively to intercept it.
+
+#0036  --- [cmd 135: 1]
+
+#0037  Misato ミサト  [voice 28817, no on-screen text]
+
+#0038  --- [cmd 135: 1]
+
+#0039  --- [cmd 126]
+
+======================================================================
+BS079  Killing Time
+======================================================================
+
+#0000  --- one of the next 3 lines plays  [cmd 5]
+
+#0001  Misato ミサト  [voice 28842]
+        Shinji-kun, are you nervous?
+
+#0002  Fuyutsuki 冬月  [voice 28847]
+        Shinji-kun, are you nervous?
+
+#0003  Staff (female) ダミーさん  [voice 28852]
+        Unit-01 pilot, are you
+        okay? You seem nervous...
+
+#0004  Shinji シンジ  [voice 28840]
+        Yes... a little.
+
+#0005  --- one of the next 3 lines plays  [cmd 5]
+
+#0006  Misato ミサト  [voice 28843]
+        Of course you are, that's normal.
+        The time until the Angel arrives
+        feels so long, doesn't it?
+        ▽
+        Press the %1i button then!
+        ▽
+        You can select 'Talk to
+        kill time.' Talking will
+        naturally help you loosen up.
+
+#0007  Fuyutsuki 冬月  [voice 28848]
+        The time until the Angel
+        arrives can feel quite long.
+        ▽
+        Try pressing the %1i button.
+        ▽
+        You can select 'Talk to
+        kill time.' Talking will
+        naturally help you loosen up.
+
+#0008  Staff (female) ダミーさん  [voice 28853]
+        Please press the %1i
+        button when that happens.
+        ▽
+        You can select 'Talk to
+        kill time.' Talking will
+        naturally help you relax.
+
+#0009  Shinji シンジ  [voice 28841]
+        I see, understood.
+
+#0010  --- [cmd 126]
+
+======================================================================
+BS080  Guard info
+======================================================================
+
+#0000  --- one of the next 3 lines plays  [cmd 5]
+
+#0001  Misato ミサト  [voice 28860]
+        Shinji-kun, when you were
+        hit by the Angel's attack,
+        the Eva glowed, didn't it?
+
+#0002  Fuyutsuki 冬月  [voice 28865]
+        When you were hit by the Angel
+        just now, the Eva glowed, right?
+
+#0003  Staff (female) ダミーさん  [voice 28870]
+        When you were hit by the Angel
+        just now, the Eva glowed, right?
+
+#0004  Shinji シンジ  [voice 28856]
+        ...Yes, what was that?
+
+#0005  --- one of the next 3 lines plays  [cmd 5]
+
+#0006  Misato ミサト  [voice 28861]
+        The moment the Eva glows
+        is your chance to block
+        the enemy's attack.
+
+#0007  Fuyutsuki 冬月  [voice 28866]
+        When the Eva glows like
+        that, it's your chance to
+        block the Angel's attack.
+
+#0008  Staff (female) ダミーさん  [voice 28871]
+        That glowing moment is your chance
+        to block the Angel's attack.
+
+#0009  Shinji シンジ  [voice 28857]
+        Blocking?
+
+#0010  --- one of the next 3 lines plays  [cmd 5]
+
+#0011  Misato ミサト  [voice 28862]
+        When you're hit, press the %1i
+        button the moment the Eva glows.
+        ▽
+        Doing that lets you block and
+        nullify the Angel's attack.
+        ▽
+        Try for this when you want
+        to avoid a powerful attack.
+
+#0012  Fuyutsuki 冬月  [voice 28867]
+        Press the %1i button the
+        moment the Eva glows when hit.
+        ▽
+        Doing that lets you block and
+        nullify the Angel's attack.
+        ▽
+        Try for this when you want
+        to avoid a powerful attack.
+
+#0013  Staff (female) ダミーさん  [voice 28872]
+        Press the %1i button the
+        moment the Eva glows when hit.
+        ▽
+        Doing that lets you block and
+        nullify the Angel's attack.
+        ▽
+        Try for this when you want
+        to avoid a powerful attack.
+
+#0014  Shinji シンジ  [voice 28858]
+        Blocking is pressing %1i
+        when the Eva glows...
+        ▽
+        I understand. Press
+        %1i when it glows!
+
+#0015  --- [cmd 126]
+
+======================================================================
+BS081  Win/lose info
+======================================================================
+
+#0000  Aoba 青葉  [voice 28887]
+        The Angel has moved to area $f!
+
+#0001  --- [cmd 135: 1]
+
+#0002  Fuyutsuki 冬月  [voice 28877]
+        It's finally time for real
+        combat, Katsuragi-kun.
+        Everything has been for this day.
+        ▽
+        See to it that we don't repeat
+        the tragedy of 15 years ago.
+
+#0003  Misato ミサト  [voice 28875]
+        Yes, I am fully aware of that.
+
+#0004  Fuyutsuki 冬月  [voice 28880]
+        Whether we can win depends
+        on your strategy and command.
+        Your job giving direct orders
+        ▽
+        to pilots is especially important.
+        But since you're still new,
+        I'll support you this time. Feel
+        ▽
+        real command in this fight and
+        learn to give accurate orders. We
+        cannot afford to lose even once.
+
+#0005  Misato ミサト  [voice 28876]
+        Yes!
+
+#0006  Fuyutsuki 冬月  [voice 28885]
+        Then first, let's confirm
+        the Angel's location.
+        ▽
+        Move the screen with the left
+        stick and capture the Angel.
+
+======================================================================
+BS082  Angel movement
+======================================================================
+
+#0000  Misato ミサト  [voice 28888]
+        Vice Commander, I have
+        the Angel on screen.
+
+#0001  --- [cmd 135: 1]
+
+#0002  Fuyutsuki 冬月  [voice 28892]
+        Good. Now, about the
+        Angel's movements.
+        ▽
+        As I'm sure you know, we can only
+        confirm its position at intervals
+        due to signal interference.
+
+#0003  Misato ミサト  [voice 28889]
+        Yes.
+
+#0004  Fuyutsuki 冬月  [voice 28894]
+        That's why you must always
+        read the Angel's next position.
+        That is your key duty.
+        ▽
+        Read its movements and give
+        orders that fit the situation.
+
+#0005  Misato ミサト  [voice 28890]
+        Yes, of course.
+
+#0006  Aoba 青葉  [voice 28898]
+        The Angel has begun to move.
+
+#0007  Fuyutsuki 冬月  [voice 28896]
+        Next, you will give movement
+        orders to the pilot.
+        ▽
+        Before that, let us observe the
+        Angel's movements for a while.
+
+#0008  Misato ミサト  [voice 28891]
+        Yes.
+
+#0009  --- [cmd 126]
+
+======================================================================
+BS083  Move order info
+======================================================================
+
+#0000  --- [cmd 135: 1]
+
+#0001  Aoba 青葉  [voice 28912]
+        The Angel has entered the
+        interception line for Unit-01.
+
+#0002  Fuyutsuki 冬月  [voice 28902]
+        Next is Eva guidance.
+        ▽
+        First, you must give the pilot
+        a movement order to guide the
+        Eva to the Angel's location.
+
+#0003  Misato ミサト  [voice 28899]
+        Yes.
+
+#0004  Fuyutsuki 冬月  [voice 28904]
+        The Angel's position can
+        only be checked at intervals.
+        ▽
+        If you misread it, you'll miss
+        the chance to make contact.
+        ▽
+        If you miss that chance and the
+        Eva can't catch the Angel...
+
+#0006  --- [cmd 135: 1]
+
+#0007  Fuyutsuki 冬月  [voice 28907]
+        Zero Area will be breached,
+        and NERV HQ will be in danger.
+        Keep that firmly in mind.
+
+#0008  Misato ミサト  [voice 28900]
+        Yes.
+
+#0009  Fuyutsuki 冬月  [voice 28908]
+        Now, how to give movement orders.
+        ▽
+        Align with the Eva, press
+        %1i to open the command menu,
+        and select 'Move Order'.
+        ▽
+        You understand, don't you?
+
+#0010  Misato ミサト  [voice 28901]
+        Yes.
+
+#0011  Fuyutsuki 冬月  [voice 28911]
+        I'm counting on you.
+
+#0012  --- [cmd 126]
+
+======================================================================
+BS084  Orders after contact info
+======================================================================
+
+#0000  Fuyutsuki 冬月  [voice 28915]
+        Next is combat orders.
+
+#0001  Misato ミサト  [voice 28913]
+        Yes.
+
+#0002  Fuyutsuki 冬月  [voice 28916]
+        Combat orders are: Close Combat,
+        Ranged Combat, and Retreat.
+        ▽
+        Know the durability of the Evas
+        and Angels, and the pilot's AT,
+        then choose the right order.
+        ▽
+        Select 'Give pilot an order', pick
+        the pilot, then pick the order.
+        ▽
+        Understood? Now, give the order.
+
+#0003  Misato ミサト  [voice 28914]
+        Yes!
+
+#0004  --- [cmd 126]
+
+======================================================================
+BS085  Nerve cut info
+======================================================================
+
+#0000  Fuyutsuki 冬月  [voice 28923]
+        Katsuragi-kun, I must speak to you
+        about cutting neural connections.
+
+#0001  Misato ミサト  [voice 28920]
+        Cutting neural connections...?
+
+#0002  Fuyutsuki 冬月  [voice 28924]
+        Yes. When a pilot's sync
+        rate is low and you need to
+        avoid damage at all costs...
+
+#0003  Misato ミサト  [voice 28921]
+        Align the cursor with
+        the Eva and press %1i...
+
+#0004  Fuyutsuki 冬月  [voice 28925]
+        Correct.
+        ▽
+        Cutting the neural
+        connection prevents damage
+        feedback to the pilot.
+        ▽
+        However, note that the Eva will be
+        unable to move while reconnecting.
+
+#0005  Misato ミサト  [voice 28922]
+        Yes.
+
+#0006  --- [cmd 126]
+
+======================================================================
+BS086  Move order adv
+======================================================================
+
+#0001  Misato ミサト  [voice 28928]
+        I did it!
+
+#0002  Fuyutsuki 冬月  [voice 28931]
+        Well done. That was excellent
+        for your first time.
+
+#0003  Misato ミサト  [voice 28929]
+        No, it's thanks to the
+        pilot's skill and your
+        support, Vice Commander.
+
+#0004  Fuyutsuki 冬月  [voice 28932]
+        I'll be in trouble later
+        if you lack confidence
+        like that. Oh well.
+        ▽
+        I'll add one note on movement.
+        You can use movement
+        orders to guide the Eva
+        ▽
+        to specific points for defense.
+        You can intercept the Angel while
+        standing on a defense facility.
+        ▽
+        Apply these tactics
+        when you take command.
+
+#0005  Misato ミサト  [voice 28930]
+        Understood!! Thank
+        you for your guidance.
+
+======================================================================
+BS087  (unused)
+======================================================================
+
+#0001  --- IF [cmd 23: Shinji] go to #0002, else go to #0003
+
+#0002  Shinji シンジ  [voice 28937]
+        Ugh... W-what is
+        this...? Something...
+        something's entering...
+
+#0003  --- IF [cmd 24: Unit-02] go to #0004, else go to #0005
+
+#0004  Asuka アスカ  [voice 28941]
+        Ugh... Ngh... Inside me... inside
+        my body, something's getting in...
+
+#0005  --- IF [cmd 24: Unit-00] go to #0006, else go to #0007
+
+#0006  Rei レイ  [voice 28944]
+        ...Ngh. It's flowing in...
+        Something's getting inside me...
+
+#0007  --- IF [cmd 24: Unit-03] go to #0008, else go to #0009
+
+#0008  Toji トウジ  [voice 28965]
+        W-what's this...? My body...
+        what's happening to it?
+        What... what is this?!!
+
+#0009  --- IF [cmd 24: Unit-04] go to #0010, else go to #0011
+
+#0010  Kaworu カヲル  [voice 28968]
+        Ugh... Is he trying
+        to merge with me...?
+
+#0011  --- [cmd 135: 1]
+
+#0012  --- one of the next 3 lines plays  [cmd 5]
+
+#0013  Maya マヤ  [voice 28956]
+        Danger! The organic components of
+        the unit are being contaminated.
+
+#0014  Ritsuko リツコ  [voice 28951]
+        The unit is being contaminated
+        from the contact point.
+
+#0015  Staff (female) ダミーさん  [voice 28976]
+        Danger! The organic components of
+        the unit are being contaminated.
+
+#0016  --- IF [cmd 24: Unit-01] go to #0017, else go to #0019
+
+#0018  Shinji シンジ  [voice 28938]
+        Help me...! My body is...
+        Why is this... Hey,
+        s-someone... help me...
+
+#0019  --- IF [cmd 24: 36] go to #0020, else go to #0022
+
+#0021  Shinji シンジ  [voice 28939]
+        Help me...! My body is...
+        Why is this... Hey,
+        s-someone... help me...
+
+#0022  --- IF [cmd 24: Unit-02] go to #0023, else go to #0025
+
+#0024  Asuka アスカ  [voice 28942]
+        Nooooo...!! Don't enter me!
+        Get out of my bodyyyy!!
+
+#0025  --- IF [cmd 24: Unit-00] go to #0026, else go to #0028
+
+#0027  Rei レイ  [voice 28945]
+        ...Something that isn't me ...is
+        entering. It's coming into me...
+
+#0028  --- IF [cmd 24: Unit-03] go to #0029, else go to #0031
+
+#0030  Toji トウジ  [voice 28966]
+        Something's coming into me,
+        into my body, inside my
+        head... My body, my bodyyy!!
+
+#0031  --- IF [cmd 24: Unit-04] go to #0032, else go to #0034
+
+#0033  Kaworu カヲル  [voice 28969]
+        At this rate... I'm...
+        I won't be me anymore.
+        Separating... seems impossible.
+
+#0035  --- one of the next 3 lines plays  [cmd 5]
+
+#0036  Misato ミサト  [voice 28947]
+        ...I'll save you
+        right now, just wait!!
+
+#0037  Hyuga 日向  [voice 28960]
+        I'll save you right
+        away, just hang on!!
+
+#0038  Staff (male) ダミーくん  [voice 28971]
+        Send rescue immediately!!
+
+#0039  --- one of the next 2 lines plays  [cmd 5]
+
+#0040  Ritsuko リツコ  [voice 28952]
+        Impossible. Both unit
+        and pilot have physically
+        merged with the Angel.
+        ▽
+        Separation is impossible.
+        Instead, we can annihilate the
+        target via self-destruction.
+
+#0041  Staff (female) ダミーさん  [voice 28977]
+        Both unit and pilot have
+        physically merged with the Angel.
+        ▽
+        Separation is impossible.
+        ...Instead, target destruction via
+        self-destruction... is possible.
+
+#0042  --- one of the next 4 lines plays  [cmd 5]
+
+#0043  Misato ミサト  [voice 28948]
+        Do you even realize what
+        you're saying?! We can't
+        use a method like that!!
+
+#0044  Maya マヤ  [voice 28957]
+        But sacrificing a child like
+        this is completely unacceptable!!
+
+#0045  Hyuga 日向  [voice 28961]
+        Don't be ridiculous!! There must
+        be another way to save them.
+
+#0046  Staff (male) ダミーくん  [voice 28972]
+        We can't just let the
+        child die like this!!
+
+#0047  --- one of the next 2 lines plays  [cmd 5]
+
+#0048  Ritsuko リツコ  [voice 28954]
+        Make a decision. Our goal
+        is to annihilate Angels.
+        ▽
+        Besides, that child...
+        can't be saved.
+
+#0049  Staff (female) ダミーさん  [voice 28979]
+        However, we cannot allow
+        Third Impact to happen.
+        ▽
+        Besides, the pilot
+        cannot be saved anymore!!
+
+#0051  --- one of the next 4 lines plays  [cmd 5]
+
+#0052  Misato ミサト  [voice 28949]
+        ................................
+        ................................
+        ................................
+
+#0053  Maya マヤ  [voice 28958]
+        ................................
+        ................................
+        ................................
+
+#0054  Hyuga 日向  [voice 28962]
+        ................................
+        ................................
+        ................................
+
+#0055  Staff (male) ダミーくん  [voice 28973]
+        ................................
+        ................................
+        ................................
+
+#0058  --- one of the next 4 lines plays  [cmd 5]
+
+#0059  Misato ミサト  [voice 28950]
+        I'm sorry...
+
+#0060  Maya マヤ  [voice 28959]
+        Forgive me... Please forgive me...
+
+#0061  Hyuga 日向  [voice 28963]
+        Forgive me, this is the only
+        way. ...Please forgive me.
+
+#0062  Staff (male) ダミーくん  [voice 28974]
+        I'll end your pain now...
+
+#0064  --- IF [cmd 24: Unit-01] go to #0065, else go to #0066
+
+#0065  Shinji シンジ  [voice 28940]
+        Hey... Am I going to
+        be saved...? Hey...
+
+#0066  --- IF [cmd 24: Unit-02] go to #0067, else go to #0068
+
+#0067  Asuka アスカ  [voice 28943]
+        Hurry... Someone,
+        please come save me...
+
+#0068  --- IF [cmd 24: Unit-00] go to #0069, else go to #0070
+
+#0069  Rei レイ  [voice 28946]
+        ...No, I can't move...
+
+#0070  --- IF [cmd 24: Unit-03] go to #0071, else go to #0072
+
+#0071  Toji トウジ  [voice 28967]
+        ...Ah, when this is over, I
+        gotta go visit my sister...
+        Hurry... she's waiting...
+
+#0072  --- IF [cmd 24: Unit-04] go to #0073, else go to #0074
+
+#0073  Kaworu カヲル  [voice 28970]
+        People of my memories...
+        Please, have a bright future...
+
+#0076  --- [cmd 135: 1]
+
+#0077  --- IF [cmd 25] go to #0078, else go to #0079
+
+#0081  --- one of the next 2 lines plays  [cmd 5]
+
+#0082  Aoba 青葉  [voice 28964]
+        Angel annihilation confirmed...
+        Target has vanished.
+
+#0083  Staff (male) ダミーくん  [voice 28975]
+        Angel annihilation confirmed...
+        Target has vanished.
+
+======================================================================
+BS088  JA2 exits
+======================================================================
+
+#0003  --- one of the next 2 lines plays  [cmd 5]
+
+#0004  Hyuga 日向  [voice 28987]
+        JA Kai, operational limit!!
+        It has completely stopped!!
+
+#0005  Staff (male) ダミーくん  [voice 28995]
+        JA Kai, operational limit!!
+        It has completely stopped!!
+
+#0006  Tokita 時田  [voice 28997]
+        ...Ah... Dammit!! Is this
+        as far as it goes...?
+
+#0007  --- IF [cmd 24: Unit-03] go to #0008, else go to #0009
+
+#0008  Toji (pilot slot) トウジ  [voice 28988]
+        Old guy, you did awesome!!
+        ▽
+        You really helped us out.
+        I'll handle the rest,
+        so get to safety quick!!
+
+#0009  --- IF [cmd 24: Unit-02] go to #0010, else go to #0011
+
+#0010  Asuka アスカ  [voice 28984]
+        It's dangerous there!!
+        Mister, run away quick!!
+
+#0011  --- IF [cmd 24: Unit-01] go to #0012, else go to #0013
+
+#0012  Shinji シンジ  [voice 28981]
+        Mister, run away quick!!
+
+#0013  --- IF [cmd 24: Unit-04] go to #0014, else go to #0015
+
+#0014  Kaworu (pilot slot) カヲル  [voice 28992]
+        Hurry, run away from here!!
+        Thanks for helping, I
+        won't forget your kindness.
+
+#0015  --- one of the next 2 lines plays  [cmd 5]
+
+#0016  Misato ミサト  [voice 28986]
+        Tokita-san, the pilot is
+        saying so too. Evacuate quick!!
+
+#0017  Staff (female) ダミーさん  [voice 28996]
+        Tokita-san, it's dangerous.
+        Please evacuate immediately.
+
+#0018  Tokita 時田  [voice 28998]
+        ...B-but...
+
+#0019  --- IF [cmd 24: Unit-03] go to #0020, else go to #0021
+
+#0020  Toji (pilot slot) トウジ  [voice 28990]
+        Old guy, when you build a
+        better one, I'll challenge you.
+        ▽
+        So I'll do my best for now.
+        Keep at it, old guy. I'm
+        looking forward to it!!
+
+#0021  --- IF [cmd 24: Unit-02] go to #0022, else go to #0023
+
+#0022  Asuka アスカ  [voice 28985]
+        Go build a new robot again!!
+        I'll take you on next time.
+
+#0023  --- IF [cmd 24: Unit-01] go to #0024, else go to #0025
+
+#0024  Shinji シンジ  [voice 28982]
+        Run for now! And build
+        JA for everyone again.
+        ▽
+        So run for now!!
+
+#0025  --- IF [cmd 24: Unit-04] go to #0026, else go to #0027
+
+#0026  Kaworu (pilot slot) カヲル  [voice 28993]
+        Next time you build a new
+        one, I'll be your opponent.
+        I'm looking forward to it.
+        ▽
+        So please escape for that time!!
+
+#0028  Tokita 時田  [voice 28999]
+        ...
+        ▽
+        ...The reason I couldn't
+        win, is human heart... huh?
+        ▽
+        Alright, I leave this to you!!
+        Good luck! Do your best!!
+
+#0031  --- [cmd 126]
+
+======================================================================
+BS091  Use the Lance of Longinus
+======================================================================
+
+#0001  Gendo ゲンドウ  [voice 29002]
+        Rei, descend to
+        Dogma and use the Spear.
+
+#0002  --- one of the next 2 lines plays  [cmd 5]
+
+#0003  Fuyutsuki 冬月  [voice 29006]
+        Ikari, the Spear of Longinus?
+        True, it might kill the Angel.
+        ▽
+        But using it without SEELE's
+        permission is going to be trouble!
+        Are you still going to use it?
+
+#0004  Staff (male) ダミーくん  [voice 29013]
+        Commander, we cannot use the
+        Spear without Committee approval.
+        ▽
+        Also, contact between Adam
+        and Eva could potentially
+        trigger Third Impact.
+
+#0005  --- IF [cmd 21: Unit-04] go to #0006, else go to #0007
+
+#0008  PLAYER CHOICE
+        0: Do it anyway.
+        1: Now is notthe time yet.
+
+#0009  --- IF [cmd 51: choice 0] go to #0010, else go to #0040
+
+#0011  Gendo ゲンドウ  [voice 29003]
+        Doesn't matter, use Longinus.
+        Rei, I'm counting on you.
+
+#0016  Staff (female) ダミーさん  [voice 29020]
+        Central Dogma, unlocking
+        gates 10 through 15.
+
+#0017  Staff (male) ダミーくん  [voice 29015]
+        Unit-00 passing 6th Malebolge.
+
+#0018  Staff (male) ダミーくん  [voice 29016]
+        Unlocking gates 16 through 20.
+
+#0027  --- one of the next 2 lines plays  [cmd 5]
+
+#0028  Aoba 青葉  [voice 29011]
+        Unit-00 is breaching the surface!
+
+#0029  Staff (male) ダミーくん  [voice 29017]
+        Unit-00 is breaching the surface!
+
+#0030  --- one of the next 2 lines plays  [cmd 5]
+
+#0031  Aoba 青葉  [voice 29012]
+        Unit-00 is in throwing position.
+
+#0032  Staff (male) ダミーくん  [voice 29018]
+        Unit-00 is in throwing position.
+
+#0033  --- one of the next 2 lines plays  [cmd 5]
+
+#0034  Hyuga 日向  [voice 29010]
+        Target locked.
+        Trajectory adjusted!
+
+#0035  Staff (male) ダミーくん  [voice 29019]
+        Target locked.
+        Trajectory adjusted!
+
+#0036  --- one of the next 2 lines plays  [cmd 5]
+
+#0037  Maya マヤ  [voice 29008]
+        Starting countdown.
+        ▽
+        10 seconds to go! 8,
+        7, 6, 5, 4, 3, 2, 1, 0!
+
+#0038  Staff (female) ダミーさん  [voice 29021]
+        Starting countdown.
+        ▽
+        10 seconds to go! 8,
+        7, 6, 5, 4, 3, 2, 1, 0!
+
+#0039  --- [cmd 135: 609]
+
+#0040  --- IF [cmd 51: choice 1] go to #0041, else go to #0044
+
+#0042  Gendo ゲンドウ  [voice 29004]
+        ...
+        ▽
+        Very well, now is
+        not the time yet.
+
+#0043  --- [cmd 135: 610]
+
+======================================================================
+BS092  Use the dummy system
+======================================================================
+
+#0001  --- IF [cmd 24: Unit-01] go to #0002, else go to #0003
+
+#0002  Gendo ゲンドウ  [voice 29026]
+        Switch Unit-01 to Dummy Plug.
+
+#0003  --- IF [cmd 24: Unit-02] go to #0004, else go to #0005
+
+#0004  Gendo ゲンドウ  [voice 29027]
+        Switch Unit-02 to Dummy Plug.
+
+#0005  --- IF [cmd 24: Unit-00] go to #0006, else go to #0007
+
+#0006  Gendo ゲンドウ  [voice 29028]
+        Switch Unit-00 to Dummy Plug.
+
+#0007  --- IF [cmd 24: Unit-03] go to #0008, else go to #0009
+
+#0008  Gendo ゲンドウ  [voice 29029]
+        Switch Unit-03 to Dummy Plug.
+
+#0009  --- IF [cmd 24: Unit-04] go to #0010, else go to #0011
+
+#0010  Gendo ゲンドウ  [voice 29030]
+        Switch Unit-04 to Dummy Plug.
+
+#0011  --- IF [cmd 24: new Unit-01] go to #0012, else go to #0013
+
+#0012  Gendo ゲンドウ  [voice 29031]
+        Switch both Evas to Dummy Plug.
+
+#0013  --- one of the next 2 lines plays  [cmd 5]
+
+#0014  Fuyutsuki 冬月  [voice 29035]
+        Ikari, using Dummy
+        Plug requires Committee
+        approval, not just yours.
+        ▽
+        Besides, SEELE won't stay quiet!
+        Are you still going to use it?
+
+#0015  Staff (male) ダミーくん  [voice 29049]
+        However, Dummy Plug needs
+        Committee approval besides yours.
+
+#0016  --- IF [cmd 21: Unit-04] go to #0017, else go to #0018
+
+#0019  PLAYER CHOICE
+        0: Do it anyway.
+        1: Now is notthe time yet.
+
+#0020  --- IF [cmd 51: choice 0] go to #0021, else go to #0086
+
+#0022  Gendo ゲンドウ  [voice 29032]
+        Do it anyway.
+
+#0025  --- IF [cmd 24: Unit-01] go to #0026, else go to #0037
+
+#0028  --- one of the next 2 lines plays  [cmd 5]
+
+#0029  Maya マヤ  [voice 29037]
+        Activating Unit-01 Dummy System.
+
+#0030  Staff (female) ダミーさん  [voice 29050]
+        Activating Unit-01 Dummy System.
+
+#0031  --- IF [cmd 80] go to #0037, else go to #0032
+
+#0032  Shinji シンジ  [voice 29023]
+        Father... Damn it, you really
+        don't need me after all...
+
+#0034  --- one of the next 2 lines plays  [cmd 5]
+
+#0035  Maya マヤ  [voice 29038]
+        Unit-01 switched to Dummy System.
+
+#0036  Staff (female) ダミーさん  [voice 29051]
+        Unit-01 switched to Dummy System.
+
+#0037  --- IF [cmd 24: Unit-02] go to #0038, else go to #0049
+
+#0040  --- one of the next 2 lines plays  [cmd 5]
+
+#0041  Maya マヤ  [voice 29039]
+        Activating Unit-02 Dummy System.
+
+#0042  Staff (female) ダミーさん  [voice 29052]
+        Activating Unit-02 Dummy System.
+
+#0043  --- IF [cmd 80] go to #0049, else go to #0044
+
+#0044  Asuka アスカ  [voice 29024]
+        What...? Are you saying
+        I'm not good enough...?
+
+#0046  --- one of the next 2 lines plays  [cmd 5]
+
+#0047  Maya マヤ  [voice 29040]
+        Unit-02 switched to Dummy System.
+
+#0048  Staff (female) ダミーさん  [voice 29053]
+        Unit-02 switched to Dummy System.
+
+#0049  --- IF [cmd 24: Unit-00] go to #0050, else go to #0061
+
+#0052  --- one of the next 2 lines plays  [cmd 5]
+
+#0053  Maya マヤ  [voice 29041]
+        Activating Unit-00 Dummy System.
+
+#0054  Staff (female) ダミーさん  [voice 29054]
+        Activating Unit-00 Dummy System.
+
+#0055  --- IF [cmd 80] go to #0061, else go to #0056
+
+#0056  Rei レイ  [voice 29025]
+        I knew it... I'm not
+        needed anymore...
+
+#0058  --- one of the next 2 lines plays  [cmd 5]
+
+#0059  Maya マヤ  [voice 29042]
+        Unit-00 switched to Dummy System.
+
+#0060  Staff (female) ダミーさん  [voice 29055]
+        Unit-00 switched to Dummy System.
+
+#0061  --- IF [cmd 24: Unit-03] go to #0062, else go to #0073
+
+#0064  --- one of the next 2 lines plays  [cmd 5]
+
+#0065  Maya マヤ  [voice 29043]
+        Activating Unit-03 Dummy System.
+
+#0066  Staff (female) ダミーさん  [voice 29056]
+        Activating Unit-03 Dummy System.
+
+#0067  --- IF [cmd 80] go to #0073, else go to #0068
+
+#0068  Toji トウジ  [voice 29047]
+        Damn it... what the!!
+        Making a fool out of me!!
+
+#0070  --- one of the next 2 lines plays  [cmd 5]
+
+#0071  Maya マヤ  [voice 29044]
+        Unit-03 switched to Dummy System.
+
+#0072  Staff (female) ダミーさん  [voice 29057]
+        Unit-03 switched to Dummy System.
+
+#0073  --- IF [cmd 24: Unit-04] go to #0074, else go to #0085
+
+#0076  --- one of the next 2 lines plays  [cmd 5]
+
+#0077  Maya マヤ  [voice 29045]
+        Activating Unit-04 Dummy System.
+
+#0078  Staff (female) ダミーさん  [voice 29058]
+        Activating Unit-04 Dummy System.
+
+#0079  --- IF [cmd 80] go to #0085, else go to #0080
+
+#0080  Kaworu カヲル  [voice 29048]
+        I... I was never
+        needed after all...
+
+#0082  --- one of the next 2 lines plays  [cmd 5]
+
+#0083  Maya マヤ  [voice 29046]
+        Unit-04 switched to Dummy System.
+
+#0084  Staff (female) ダミーさん  [voice 29059]
+        Unit-04 switched to Dummy System.
+
+#0085  --- [cmd 135: 611]
+
+#0086  --- IF [cmd 51: choice 1] go to #0087, else go to #0090
+
+#0088  Gendo ゲンドウ  [voice 29033]
+        ...
+        ▽
+        Understood, let's wait a bit.
+
+#0089  --- [cmd 135: 612]
+
+======================================================================
+BS094  JA2 enters
+======================================================================
+
+#0002  --- IF [cmd 78] go to #0003, else go to #0059
+
+#0003  --- IF [cmd 53: 4] go to #0004, else go to #0007
+
+#0004  Toji (pilot slot) トウジ  [voice 29073]
+        Damn it, can we really win...?
+
+#0007  --- IF [cmd 53: 3] go to #0008, else go to #0011
+
+#0008  Asuka アスカ  [voice 29064]
+        They have an Ｓ２ Engine,
+        huh...? Can we win this...?
+
+#0011  --- IF [cmd 53: 2] go to #0012, else go to #0015
+
+#0012  Shinji シンジ  [voice 29060]
+        9 units... No matter how you look
+        at it, we're at a disadvantage.
+
+#0015  --- IF [cmd 53: 5] go to #0016, else go to #0019
+
+#0016  Kaworu (pilot slot) カヲル  [voice 29076]
+        9 units, huh... This time
+        might really be my end.
+
+#0022  Tokita 時田  [voice 29083]
+        Jet Alone Kai, startup standby!!
+
+#0023  --- IF [cmd 53: 4] go to #0024, else go to #0025
+
+#0024  Toji (pilot slot) トウジ  [voice 29074]
+        W-what is that!?
+
+#0025  --- IF [cmd 53: 3] go to #0026, else go to #0027
+
+#0026  Asuka アスカ  [voice 29065]
+        Another one is coming...?
+
+#0027  --- IF [cmd 53: 2] go to #0028, else go to #0029
+
+#0028  Shinji シンジ  [voice 29061]
+        S-something is descending!?
+
+#0029  --- IF [cmd 53: 5] go to #0030, else go to #0031
+
+#0030  Kaworu (pilot slot) カヲル  [voice 29077]
+        What is that...
+
+#0036  --- one of the next 2 lines plays  [cmd 5]
+
+#0037  Misato ミサト  [voice 29068]
+        That's... JA!?
+
+#0038  Staff (female) ダミーさん  [voice 29080]
+        This is... JA!? It's Jet Alone!!
+        ▽
+        A unit with the same ID as
+        Jet Alone has appeared!!
+
+#0041  Tokita 時田  [voice 29084]
+        I am Shiro Tokita, former head
+        of Japan Heavy Chemical Industry.
+        ▽
+        The plan was scrapped, but this
+        JA Kai is my pride and obsession.
+        ▽
+        Use it if it helps... The
+        password is that word!!
+
+#0043  --- one of the next 2 lines plays  [cmd 5]
+
+#0044  Misato ミサト  [voice 29069]
+        ...
+        ▽
+        Tokita-san, aren't
+        you quite the man!
+        ▽
+        Then I won't hesitate to use it!!
+        ▽
+        Set the control channel!
+        The password is "Hope"!!
+
+#0045  Staff (female) ダミーさん  [voice 29082]
+        Understood, please set control
+        channel. The password is "Hope"!!
+
+#0047  --- IF [cmd 53: 4] go to #0048, else go to #0050
+
+#0048  Toji (pilot slot) トウジ  [voice 29075]
+        Backup, huh? Looking cool,
+        old guy! Alright, let's go!!
+
+#0050  --- IF [cmd 53: 3] go to #0051, else go to #0053
+
+#0051  Asuka アスカ  [voice 29066]
+        That guy... not running
+        away at a time like this...
+        ▽
+        Alright, now I can't
+        afford to lose either!!
+
+#0053  --- IF [cmd 53: 2] go to #0054, else go to #0056
+
+#0054  Shinji シンジ  [voice 29062]
+        That guy... risking this kind
+        of danger to come here...?
+        ▽
+        Alright, even I...
+        even I can do this!!
+
+#0056  --- IF [cmd 53: 5] go to #0057, else go to #0059
+
+#0057  Kaworu (pilot slot) カヲル  [voice 29078]
+        What a reckless person...
+        So that's the heart of Lilin,
+        risking such danger...
+        ▽
+        Heh, this is no time
+        to be showing weakness.
+
+======================================================================
+BS095  Angel enters Geofront (part 2)
+======================================================================
+
+#0000  --- [cmd 135: 510]
+
+#0001  --- [cmd 135: 509]
+
+#0006  --- one of the next 2 lines plays  [cmd 5]
+
+#0007  Hyuga 日向  [voice 29087]
+        Angel entering the Geofront.
+        Approaching HQ directly!
+
+#0008  Staff (male) ダミーくん  [voice 29090]
+        Angel entering the Geofront.
+        Approaching HQ directly!
+
+#0009  --- [cmd 135: 1]
+
+#0010  --- one of the next 2 lines plays  [cmd 5]
+
+#0011  Hyuga 日向  [voice 29088]
+        Eva, lift up!
+
+#0012  Staff (male) ダミーくん  [voice 29091]
+        Eva, lift up!
+
+#0013  --- [cmd 135: 1]
+
+#0014  --- one of the next 2 lines plays  [cmd 5]
+
+#0015  Hyuga 日向  [voice 29089]
+        Eva lift up complete. Pilot,
+        prepare for intercept!
+
+#0016  Staff (male) ダミーくん  [voice 29092]
+        Eva lift up complete. Pilot,
+        prepare for intercept!
+
+#0017  --- [cmd 126]
+
+======================================================================
+BS096  Charge gauge info (scenario 1, Sachiel battle)
+======================================================================
+
+#0000  --- [cmd 135: 1]
+
+#0001  Misato ミサト  [voice 29094]
+        You can't attack again
+        until charge is complete.
+        ▽
+        When charge gauge is full, press
+        %1i button to attack again!
+
+#0002  --- [cmd 135: 1]
+
+#0003  Shinji シンジ  [voice 29093]
+        Yes, I understand!
+
+#0004  --- [cmd 126]
+
+======================================================================
+BS097  First time Zeruel neutralizes you
+======================================================================
+
+#0000  --- one of the next 3 lines plays  [cmd 5]
+
+#0001  Misato ミサト  [voice 29096]
+        What!? From this distance...?
+        ▽
+        Its neutralization range
+        is wider than we expected.
+        ▽
+        It's likely going to
+        attack from long range!!
+        ▽
+        Be careful!!
+
+#0002  Fuyutsuki 冬月  [voice 29101]
+        From this distance, you
+        say!? No, it plans to
+        launch a long-range attack.
+        ▽
+        We might already be
+        within its range.
+        ▽
+        Stay on guard!!
+
+#0003  Staff (female) ダミーさん  [voice 29104]
+        No way!? The neutralization
+        range is wider than expected.
+        ▽
+        It seems the Angel can attack
+        even from this distance.
+        ▽
+        Please be careful!!
+
+#0004  --- [cmd 126]
+
+======================================================================
+BS098  Shinji's Eva loses in the main shaft (HP 0) (part 2)
+======================================================================
+
+#0002  --- one of the next 3 lines plays  [cmd 5]
+
+#0003  Misato ミサト  [voice 29108]
+        I'll blow this place up... Ready?
+        Self-destruct device, activate.
+
+#0004  Fuyutsuki 冬月  [voice 29110]
+        I'll self-destruct this
+        place... That's the only
+        way humanity survives...
+
+#0005  Staff (female) ダミーさん  [voice 29115]
+        Let's self-destruct this
+        place. It's the only way
+        to prevent Third Impact.
+
+#0006  --- one of the next 2 lines plays  [cmd 4]
+
+#0007  Hyuga 日向  [voice 29112]
+        ...Yes.
+
+#0008  Aoba 青葉  [voice 29113]
+        ...Understood.
+
+#0009  Staff (male) ダミーくん  [voice 29114]
+        I am prepared.
+
+#0012  --- one of the next 3 lines plays  [cmd 5]
+
+#0013  Misato ミサト  [voice 29109]
+        ...Self-destruct won't activate.
+        Could that boy have...?
+
+#0014  Fuyutsuki 冬月  [voice 29111]
+        Self-destruct was disarmed...
+        Is this that boy's doing!!
+
+#0015  Staff (female) ダミーさん  [voice 29116]
+        No way... self-destruct won't
+        work. Did that boy stop it...?
+
+======================================================================
+BS099
+======================================================================
+
+#0000  Misato ミサト  [voice 29117]
+        What on earth happened,
+        at a time like this...?
+
+#0001  --- one of the next 2 lines plays  [cmd 5]
+
+#0002  Ritsuko リツコ  [voice 29120]
+        Are you properly
+        managing that child?
+        ▽
+        The commander giving orders and
+        the pilot fighting in the field...
+        ▽
+        Without a solid bond of trust,
+        things won't go well at times like
+        this, and we'll be in trouble.
+
+#0003  Staff (female) ダミーさん  [voice 29127]
+        Operations Director, are you
+        properly managing that child?
+        ▽
+        Without a solid bond of
+        trust between commander
+        and pilot, things
+        ▽
+        get difficult at times like this.
+
+#0004  Misato ミサト  [voice 29118]
+        After all, they are just kids...
+
+#0005  --- one of the next 2 lines plays  [cmd 5]
+
+#0006  Ritsuko リツコ  [voice 29123]
+        Another possible
+        reason... is motivation.
+        ▽
+        A sense of justice to
+        protect this city and NERV,
+        or a desire for honor
+        ▽
+        to be recognized and praised...
+        ▽
+        Lacking those, a pilot loses
+        their purpose and motivation.
+        ▽
+        Does anything come to mind?
+
+#0007  Staff (female) ダミーさん  [voice 29129]
+        Another possible reason
+        ...is motivation.
+        ▽
+        A sense of justice to
+        protect this city and NERV,
+        or a desire for honor
+        ▽
+        to be recognized and praised...
+        ▽
+        Lacking those, a pilot loses
+        their purpose and motivation.
+        ▽
+        Do you have any idea why?
+
+#0008  Misato ミサト  [voice 29119]
+        Either way, the fault lies
+        with me... An adolescent's
+        mind is hard to get.
+
+======================================================================
+BS200
+======================================================================
+
+#0000  Shinji シンジ  [voice 29072]
+        What's wrong, it won't
+        move, it won't move...
+

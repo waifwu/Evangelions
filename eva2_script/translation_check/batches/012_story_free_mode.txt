@@ -1,0 +1,869 @@
+### F033  修学旅行   [Free mode event]
+[F033-0003] Asuka
+JP: ウ～～～。
+EN: Uggggh...
+[F033-0004] Toji (pilot slot)
+JP: トホホ…、↵せっかく、旅費の積立て↵してたのになァ。
+EN: Ugh, man... I even saved up money↵for the trip expenses too...
+[F033-0005] Shinji
+JP: ………。
+EN: ......
+[F033-0006] Kaworu
+JP: ………。
+EN: ......
+[F033-0007] Rei
+JP: ………。
+EN: ......
+[F033-0009] Ritsuko
+JP: ちょっと、アレ何かしら？
+EN: Hey, what's with them?
+[F033-0010] Maya
+JP: 一体、どうしたんでしょうね？
+EN: I wonder what happened?
+[F033-0011] Aoba
+JP: ああ？↵何してるんだ？
+EN: Huh? What are they doing?
+[F033-0012] Staff (male)
+JP: 何か気まずい感じですね。↵どうしたんでしょうか？
+EN: They look kind of awkward.↵I wonder what's wrong?
+[F033-0014] Misato
+JP: 今日から、修学旅行よ。↵でも、パイロットは使徒襲来に↵備えて待機になってるから。▽↵まぁ、まだ子供だもの。↵機嫌が悪くなるのは仕方ないわよ。
+EN: The school trip starts today.↵However, the pilots are on↵standby in case an Angel attacks.▽↵Well, they're still kids↵after all. It's only natural↵they'd be in a bad mood.
+[F033-0015] Hyuga
+JP: 今日から、↵修学旅行だったみたいで…。▽↵とはいえ、使徒襲来に備えて↵旅行に行けないものだから↵ずっとあんなカンジで…。
+EN: Looks like their school trip↵was supposed to start today...▽↵Still, since they can't↵go on the trip in order↵to prepare for an Angel▽↵attack, they've been like↵that the whole time...
+[F033-0016] Kaji
+JP: 今日から修学旅行だったのさ。▽↵楽しみにしていたみたいだからな、↵行けなかったのが↵相当ショックだったんだろう。▽↵しょうがないサ。↵彼らの留守中に使徒が来ないとも↵限らんからな。
+EN: Their school trip started today.▽↵They were really looking↵forward to it, so not↵being able to go must▽↵have been a huge shock to them.▽↵It can't be helped, though.↵There's no guarantee an Angel↵won't come while they're away.
+[F033-0017] Staff (female)
+JP: ええ、↵今日から修学旅行だったらしくて。▽↵本人は、戦闘待機という事に↵なっていますからね。▽↵まあ、気持ちはわかります。
+EN: Yeah, looks like their↵school trip was today.▽↵As for them, they've been↵put on combat standby.▽↵Well, I can understand↵how they feel.
+[F033-0019] Asuka
+JP: せっかく新しい水着もそろえて、↵準備バッチＯＫだったってのにィ！▽↵しかも、当日に不参加を↵言い渡されるなんてアリ？
+EN: I even bought a new swimsuit,↵and I was totally ready to go!▽↵And then they tell us on↵the day of that we can't↵go? Is that even fair?!
+[F033-0020] Shinji
+JP: 僕はうすうす、こうなるだろうって↵思っていたけどね。
+EN: I had a feeling it would↵end up like this, though.
+[F033-0021] Asuka
+JP: はー、つまんない。↵その上、よりによって、↵こんなつまんない男と一緒だなんて。
+EN: Sigh, so boring. To top it↵off, of all people, I'm stuck↵here with such a boring guy.
+[F033-0022] Shinji
+JP: 僕に当たる事はないだろ…。
+EN: Don't take it out on me...
+[F033-0024] Kaworu
+JP: 残念だね。↵僕、グループの班長になってたんだ。▽↵こんな事になって、みんなに↵迷惑かけているかもしれない。
+EN: It's a shame. I was even↵made the group leader.▽↵Since it turned out like↵this, I might be causing↵trouble for everyone.
+[F033-0025] Toji (pilot slot)
+JP: ワイかて、旅費出してもうて、↵当日キャンセルやから、↵金返ってけえへん…。
+EN: Even for me, I paid the trip fees↵and canceled on the day, so I↵ain't gettin' my money back...
+[F033-0026] Kaworu
+JP: そうか、キャンセル料まで↵取られるんだっけ…？
+EN: Oh right, they charge you a↵cancellation fee, don't they...?
+[F033-0027] Toji (pilot slot)
+JP: ふひーーーーん…。↵泣きっ面に蜂やがな…。
+EN: Sniiiiff... When it↵rains, it pours...
+[F033-0029] Asuka
+JP: アンタも、ちょっと抗議しなさいよ。
+EN: You should complain↵a little bit too!
+[F033-0030] Rei
+JP: 何を？
+EN: About what?
+[F033-0031] Asuka
+JP: アンタ何とも思わないの？↵修学旅行よ。
+EN: Don't you feel anything about↵this? It's a school trip!
+[F033-0032] Rei
+JP: 行けない事、知っていたから。
+EN: I already knew we couldn't go.
+[F033-0033] Asuka
+JP: ハン、↵どーせアンタじゃ↵集団行動も出来ないだろうしね。▽↵アンタは行かなくて正解よ。
+EN: Hmph, you probably couldn't↵handle group activities anyway.▽↵It's better that you aren't going.
+[F033-0034] Rei
+JP: ………。
+EN: ......
+[F033-0036] Misato
+JP: い～い機会だわ。↵本部で勉強合宿でもしましょうか？▽↵ここには、腕のいい家庭教師が↵たっくさんいるわよ～ン。▽↵学校の勉強、遅れてるんでしょう？↵オホホホホ…、よかったわね～。
+EN: This is a greeat opportunity!▽↵Why don't we hold a study camp↵at HQ? There are aaall kinds of↵skilled tutors right here for you!▽↵You're falling behind↵on schoolwork, right?↵Ohohoho... Isn't that great~?
+[F033-0037] Ritsuko
+JP: そう、いい機会だわ。↵本部で勉強合宿でもしましょうか？▽↵ここにはいい家庭教師が↵いっぱいいるのよ。
+EN: Yes, this is a good opportunity.↵Shall we hold a study camp at HQ?▽↵There are plenty of↵good tutors here.
+[F033-0038] Staff (female)
+JP: これを機会に、↵本部で勉強合宿でもしましょうか？▽↵ここには、腕のいい家庭教師が↵たくさんいる事ですし。
+EN: Taking this opportunity, shall↵we hold a study camp at HQ?▽↵There are many skilled↵tutors here, after all.
+[F033-0040] Asuka
+JP: えーーーーーーーーーーーー！！
+EN: Eh--------------!!
+[F033-0041] Shinji
+JP: 勉強合宿…。↵この展開は予想出来なかったな。
+EN: A study camp... I↵didn't see this coming.
+[F033-0042] Rei
+JP: ………。
+EN: ......
+[F033-0043] Kaworu
+JP: 僕は遠慮します。
+EN: I'll pass.
+[F033-0044] Toji (pilot slot)
+JP: 待機だけで充分です、ハイ。↵この上、オベンキョ責めなんて↵殺生や～…。
+EN: Standby duty is more than enough.↵On top of that, torturin' us with↵study... That's just cruel...
+
+### F035  学園祭   [Free mode event]
+[F035-0002] Narration
+JP: 今日は学園祭当日。↵様々な出店、催し物が↵生徒主催で行われた。▽↵２年Ａ組は、みんなで色々なものを↵持ち寄ってフリーマーケットの店を↵出す事になった。
+EN: Today is the school↵festival. Students hosted↵various stalls and events.▽↵Class 2-A decided to pitch in↵and set up a flea market booth.
+[F035-0004] Shinji
+JP: 準備、何とか間に合ったね。
+EN: We barely finished↵preparing in time.
+[F035-0005] Asuka
+JP: フリーマーケットの店は、↵私達のクラスだけみたいね。
+EN: Looks like our class is the↵only one running a flea market.
+[F035-0006] Rei
+JP: 私、会計当番だから。
+EN: I'm on accounting duty today.
+[F035-0007] Hikari
+JP: ほら、商品の衣類は見やすいように↵たたむかハンガーにつるして。
+EN: Hey, fold or hang up those clothes↵so people can see them easily.
+[F035-0008] Toji
+JP: 他にも見て廻りたいんやけどな。↵ああ、一年生の店のタコ焼き↵食いたいわ。
+EN: I wanna look around too. Man,↵I really wanna eat takoyaki↵from the freshmen's booth.
+[F035-0009] Kensuke
+JP: 俺のゲームソフト、売れるかなぁ？
+EN: I wonder if my video↵game will sell...
+[F035-0010] Kaworu
+JP: 出店の売り上げは、↵寄付する事になってるんだね。
+EN: The profits from the stalls↵are going to be donated, right?
+[F035-0011] Narration
+JP: 保護者や学校近辺の人の姿も見える。↵学校はたくさんの人であふれて↵大賑わいだ。▽↵だけど、クラスの店の前には↵誰も足を止めようとしない…。
+EN: Parents and neighbors↵are here too.▽↵The school is packed with people↵and buzzing with excitement.▽↵And yet, nobody is stopping by↵in front of our class booth...
+[F035-0020] Misato
+JP: さっすがに、↵ビールは売ってないわね～。▽↵さて、忌々しい結婚式の引き出物、↵ちゃんと始末してくれているかしら。
+EN: As expected, they↵aren't selling beer~.▽↵Now then, I wonder if↵they're properly getting↵rid of those dreadful▽↵wedding favor gifts I gave them.
+[F035-0021] Maya
+JP: わぁ、わたあめ！！↵懐かしいわぁ、一つちょうだい。
+EN: Wow, cotton candy!! How↵nostalgic, give me one!
+[F035-0022] Hyuga
+JP: みんな楽しそうだな。↵学生時代を思い出すなぁ。
+EN: Everyone looks like they're↵having fun. It reminds↵me of my student days.
+[F035-0023] Aoba
+JP: 向こうはバンドの演奏ステージか。↵粗削りだけど、いい音だ。
+EN: Is that a band stage over↵there? It's unrefined,↵but it sounds good.
+[F035-0024] Kaji
+JP: さて、２年Ａ組は…。↵まいったな、こう人が多いとは…。
+EN: Now then, where is Class↵2-A...? This is tough,↵there are so many people...
+[F035-0025] Staff (female)
+JP: クレープっておいしいわぁ。↵あとはかき氷と、タイヤキね。
+EN: Crepes taste so good. Next↵up is shaved ice and taiyaki.
+[F035-0029] Shinji
+JP: わっ！？↵ど、どうしてここに…？
+EN: Whoa!? Wh-Why are you here...?
+[F035-0030] Asuka
+JP: ちょっと、どうしてここに？
+EN: Hey, why are you here?
+[F035-0031] Rei
+JP: どうしてここに…？
+EN: Why are you here...?
+[F035-0032] Toji
+JP: ちょっ、↵何してんですか！？
+EN: Wh-What are you doing here!?
+[F035-0033] Kaworu
+JP: ええっ！↵どうしてここに？
+EN: Huh! Why are you here?
+[F035-0035] Misato
+JP: あっ、いたいた！！↵チョッチ見に来てあげたのよ。▽↵どぉ？↵お店の方は。↵全然、お客いないじゃない。▽↵私が持たせた結婚式の↵引き出物だけでも↵売ってしまいなさいよ。
+EN: Ah, there you are! I just↵came by to take a peek.▽↵So, how's the shop doing? You↵don't have any customers at all!▽↵At least go ahead and↵sell off those wedding↵favors I had you bring.
+[F035-0036] Maya
+JP: フフフ、楽しそうね。↵私も楽しんでるわ。
+EN: Hahaha, looks fun.↵I'm having fun too.
+[F035-0037] Maya
+JP: ホラ、見て。↵わたあめ、フフフフフフ。
+EN: Hey, look. Cotton↵candy! Heheheheheh.
+[F035-0038] Maya
+JP: ねえ、でもここ…。↵ガラーンとしてて、↵お客さんがいないじゃない。
+EN: Say, but here... it's completely↵empty, there aren't any customers.
+[F035-0039] Hyuga
+JP: やあ、ここはフリーマーケットか。▽↵いや、いいねえ。↵僕はね、大学で学園祭の実行委員を↵やっていたんだよ。▽↵それにしても、↵ここはあまりお客がいないねぇ。▽↵もっと客寄せに力を入れないと↵売れないぞ。
+EN: Hey, so this is the flea market.▽↵Well now, isn't this nice? I↵used to be on the school festival↵exec committee back in college.▽↵Even so, there aren't↵many customers here.▽↵You won't sell anything↵unless you put more effort↵into attracting people.
+[F035-0040] Aoba
+JP: よう！↵フリマやってんのか。
+EN: Yo! Running a flea market, huh?
+[F035-0041] Aoba
+JP: しかし、何じゃこれ？↵お菓子のオマケのカード…、↵古い型のケータイ…、▽↵こっちは靴かたっぽ、古雑誌…。↵これ、売るつもりかよ…。▽↵おまけに客、いねえし…。
+EN: Still, what's all this? Bonus↵cards from snack boxes...↵Old model cellphones...▽↵Over here is a single shoe,↵old mags... You really↵planning to sell this...?▽↵Plus, there's zero customers...
+[F035-0042] Kaji
+JP: 仕事の一環さ。↵ま、別に監視するつもりなんて↵さらさらないがね。▽↵ホラ、差し入れ。↵もっと大きく声を出して↵客引っ張らないと売れないぞ。
+EN: It's part of the job.↵Well, not like I intend to↵supervise you or anything.▽↵Here, a treat for you. Unless↵you shout louder and pull in↵customers, you won't sell a thing.
+[F035-0043] Staff (female)
+JP: ちょっと、この近所に↵用事があったから寄ってみたの。↵もうクレープ３つも食べちゃった。▽↵それにしてもこの店、↵ガランとしてるわね。
+EN: Hey, I had some business around↵the neighborhood so I dropped↵by. I already ate three crepes!▽↵Either way, this booth is↵totally empty, isn't it?
+[F035-0045] Shinji
+JP: そういや、売れたのは↵女子の手作りクッキーだけだ。↵あとは、誰も何も買ってくれない。
+EN: Come to think of it, the↵only thing that sold were↵the girls' homemade cookies.▽↵No one's bought anything else.
+[F035-0046] Asuka
+JP: こーして見ると、↵まるでいらないモノの↵寄せ集めだもんね…。▽↵私もあんまり買いたいとは↵思わないわね…。
+EN: Looking at it like this,↵it's like a random collection↵of junk nobody wants...▽↵I wouldn't really want to↵buy any of this either...
+[F035-0047] Rei
+JP: お客、来てなかったのね。↵どうりで、ヒマなはずだわ…。
+EN: No customers came, huh. No↵wonder you were so free...
+[F035-0048] Hikari
+JP: 品物の配置が悪いのかしら。
+EN: I wonder if the↵item layout is bad.
+[F035-0049] Hikari
+JP: ほら、みんな頑張って！！↵手が空いてる人はチラシを配って↵お客さんに呼びかけて！
+EN: Come on, everybody, do your best!!↵Anyone who's free, hand out↵flyers and call out to customers!
+[F035-0050] Toji
+JP: だーれも客来ぇへん…。↵売れへんかったら、またウチに↵持って帰らんとアカンのか…。
+EN: Noooo one's comin'... If↵these don't sell, I gotta↵haul 'em back home again...?
+[F035-0051] Kensuke
+JP: おかしいなぁ…、↵この店だけ客が来ないよ。
+EN: That's strange... This is the↵only booth with no customers.
+[F035-0052] Kaworu
+JP: 客寄せでもしよう。↵このままじゃ、寄付金が集まらない。
+EN: Let's try calling customers↵over. At this rate, we↵won't raise donations.
+[F035-0055] Narration
+JP: 大きい声で呼び込みをしたり、↵品物の配置をかえてみたり…。▽↵クラスのみんなが↵躍起になって頑張っていた。
+EN: Shouting out loudly to↵bring people in, rearranging↵the item display...▽↵Everyone in the class was↵working desperately hard.
+[F035-9038] Narration
+JP: 大きい声で呼び込みをしたり、↵品物の配置をかえてみたり…。▽↵クラスのみんなが↵躍起になって頑張っていた。
+EN: As a result, both Shinji Ikari↵and Toji Suzuhara succeeded↵in persuading the target.
+[F035-0063] Narration
+JP: その成果もあって、↵クラスの出店は、大成功となった。▽↵店の売り上げは、数えた事のない↵ほどの金額になり、そのままお金は↵恵まれない子供への寄付金となった。
+EN: Thanks to those efforts, the↵class booth was a huge success!▽↵The booth's earnings↵amounted to an uncountable↵sum, and all that money▽↵was donated to↵underprivileged children.
+[F035-0065] Shinji
+JP: まさか、こんなに売れるなんて…。
+EN: I can't believe it↵sold this much...
+[F035-0066] Asuka
+JP: ホント、売れたわねェ。↵私の作ったアクセサリーなんて、↵完売よ～。
+EN: Seriously, it really sold!↵The accessories I made↵completely sold out~!
+[F035-0067] Rei
+JP: 今日の売り上げ、↵３４万６１９２円…。
+EN: Today's total sales:↵346,192 yen...
+[F035-0068] Hikari
+JP: みんな、よく頑張ったわ。
+EN: Everyone, you did a great job.
+[F035-0069] Toji
+JP: ワイの、出したんだけ↵売れ残っとるがな…。
+EN: Only the stuff I brought↵in got left unsold...
+[F035-0070] Kensuke
+JP: 楽しかったよね。↵来年もフリーマーケットがいいな。
+EN: That was fun. I hope we do↵a flea market next year too.
+[F035-0071] Kaworu
+JP: これで寄付が出来るんだね。
+EN: Now we can make a donation.
+[F035-0074] Narration
+JP: 帰り道、クラスのみんなの顔は↵充実感をかみ締めてほころんでいた。▽↵疲れたけれど、↵とても楽しい一日だった。
+EN: On the way back, everyone's↵face beamed with a↵sense of fulfillment.▽↵It was exhausting,↵but a very fun day.
+[F035-0085] Narration
+JP: その成果もあり、クラスの出店に↵何とかお客が来るようになった。▽↵予想していたよりも、↵なかなかの売り上げで、↵そのままお金は寄付金になった。
+EN: Thanks to those efforts,↵customers finally started↵coming to the booth.▽↵It made a decent profit-more than↵we expected-and the money was put↵straight toward the donation.
+[F035-0087] Shinji
+JP: やっぱり、客引きって大事なんだな。
+EN: Customer calling↵really is important.
+[F035-0088] Asuka
+JP: やっぱり食器とか服とかって↵売れるのね。
+EN: I guess tableware and↵clothes really do sell well.
+[F035-0089] Rei
+JP: 今日の売り上げ、↵１８万５３３０円…。
+EN: Today's total sales:↵185,330 yen...
+[F035-0090] Hikari
+JP: これだけ売れれば御の字よ。↵さあ、後片付けしましょ。
+EN: If we sold this much, it's a win.↵Come on, let me help clean up.
+[F035-0091] Toji
+JP: トホホォ…、ワイが出したん↵売れへんどころか壊されとるわ…。
+EN: Ughhh... Not only did my stuff↵not sell, it got broken...
+[F035-0092] Kensuke
+JP: やっぱり、食べ物の店って強いねえ。↵ここの売り上げの３倍らしいよ。
+EN: Food stalls really are strong. I↵hear they made three times ours.
+[F035-0093] Kaworu
+JP: 今日は楽しかったな。↵買ってくれなくっても、↵色んなお客さんと話が出来たよ。
+EN: Today was fun. Even if they↵didn't buy, I got to talk↵to all kinds of customers.
+[F035-0096] Narration
+JP: それなりに楽しい一日だった。▽↵片付けの後、先生のはからいで↵簡単な打ち上げをした。▽↵喉を通るジュースが、↵こんなにおいしいとは思わなかった。
+EN: It was a reasonably fun day.▽↵After cleaning up, the↵teacher arranged a small↵wrap-up party for us.▽↵The juice going down my↵throat never tasted so good.
+[F035-0106] Narration
+JP: けれども、クラスの出店には↵一向に客は入らず、↵閑古鳥が鳴いていた。▽↵売れ残った商品は↵それぞれ持ち寄ったものを、↵めいめい持ち帰る事になった。
+EN: However, no customers ever came↵to the class booth, and you↵could hear the crickets chirping.▽↵Everyone ended up having to↵take back the unsold items↵they had originally brought in.
+[F035-0108] Shinji
+JP: ちっとも売れなかった…。↵これ、全部持って帰らなきゃ↵いけないんだよな…。
+EN: It didn't sell at all... We↵gotta take all of this back↵home with us, don't we...
+[F035-0109] Asuka
+JP: ったくもう！↵フリーマーケットやるなんて↵言ったの誰なのよ！！
+EN: Gosh, seriously! Who was↵the one that suggested↵doing a flea market anyway!!
+[F035-0110] Rei
+JP: 本日の売り上げ、↵５７００円…。
+EN: Today's total sales: 5,700 yen...
+[F035-0111] Hikari
+JP: あんなに頑張ったのに…。
+EN: Even after we tried so hard...
+[F035-0112] Toji
+JP: ワイ、ようけ持ってきたしなぁ…。↵また、ウチまで持って帰るんか…。
+EN: I brought so much stuff↵too... Do I gotta haul↵it back home again...?
+[F035-9037] Toji
+JP: ワイ、ようけ持ってきたしなぁ…。↵また、ウチまで持って帰るんか…。
+EN: They're worried and want↵to cheer you up. They↵wanted me to tell you.
+[F035-0113] Kensuke
+JP: チェッ、宣伝頑張ったのになぁ。↵ノド、ガラガラだよ…。
+EN: Dang it, I worked so↵hard promoting. My throat↵is totally raspy...
+[F035-0114] Kaworu
+JP: でも、いい勉強になったな。↵売り上げだけがすべてじゃないしね。
+EN: But it was a good learning↵experience. Sales aren't↵everything, after all.
+[F035-0117] Narration
+JP: 片付けの後の反省会は、↵ほとんど聞いていなかった。▽↵ただただ疲れて、↵みんな重い足を引きずり、↵家路についた。
+EN: Hardly anyone was listening during↵the debriefing after cleanup.▽↵Just utterly exhausted,↵everyone dragged their heavy↵feet on the way back home.
+
+### F036  チェロを弾く   [Free mode event]
+[F036-0003] Shinji
+JP: …久しぶりに↵チェロでも弾いてみようかな。▽↵荷物を解かなきゃ…。
+EN: ...It's been a while. Maybe↵I'll try playing the cello.▽↵I gotta unpack my luggage...
+[F036-0014] Shinji
+JP: 誰…？
+EN: Who's there...?
+[F036-0036] Narration
+JP: おそらく、↵ペンペンがつけたのであろう、↵テレビから拍手の音が聞こえていた。
+EN: Applaud sounds could be↵heard from the TV, likely↵turned on by Pen Pen.
+[F036-0044] Asuka
+JP: あら、この音はチェロ？↵誰が聴いているのかしら…。
+EN: Oh, is this sound a cello? I↵wonder who's listening to it...
+[F036-0045] Rei
+JP: 地を流れながら↵染み込んでいくような、↵力強く静かな音…。
+EN: A powerful yet quiet sound,↵flowing through the earth and↵soaking into everything...
+[F036-0046] Misato
+JP: あら？↵何かしら、この音楽…。
+EN: Oh? What is this music...?
+[F036-0047] Ritsuko
+JP: この音はチェロね…。↵この家でこんな音楽を↵聴けるとはね…。
+EN: This sound is a cello...↵To think I'd hear music↵like this in this house...
+[F036-0048] Kaji
+JP: チェロの音か。↵はて、どこから聞こえる？
+EN: The sound of a cello, huh?↵Hmm, where's it coming from?
+[F036-0049] Hikari
+JP: チェロの音だわ。
+EN: It's the sound of a cello.
+[F036-0050] Kensuke
+JP: おんやぁ、何の音だ？
+EN: Oh my, what's that sound?
+[F036-0051] Toji
+JP: 何や、この音？↵外まで聞こえとるで。
+EN: What's this sound? I can↵hear it all the way outside.
+[F036-0054] Narration
+JP: シンジがチェロを弾いている。↵思わず拍手した。
+EN: Shinji is playing the cello.↵Without thinking, I applauded.
+[F036-0058] Shinji
+JP: 誰…？
+EN: Who's there...?
+[F036-0080] Asuka
+JP: なかなかやるじゃない。↵シンジにこんな才能が↵あったなんてね。
+EN: Not bad at all. To think↵Shinji had this kind of talent.
+[F036-0081] Shinji
+JP: ほめられるほどの才能はないよ。▽↵ただ、５つの頃から↵続けていただけだよ。
+EN: I don't have enough↵talent to be praised.▽↵I've just been playing it since↵I was five years old, that's all.
+[F036-0082] Asuka
+JP: それじゃ、↵１０年近く続けてたって事。▽↵それだけでもすごいじゃない。↵アンタさ、もっと自分に↵自信を持ったら？▽↵そしたら、きっと音が変わるわ。↵せっかく続けてんなら、↵もっと向上心持ちなさいよ。
+EN: So you've been playing↵for almost 10 years! That↵in itself is amazing.▽↵Why don't you have more confidence↵in yourself? If you do, your↵sound will surely change.▽↵If you've kept at it this long,↵have a little more ambition!
+[F036-0083] Shinji
+JP: …向上心。▽↵そういえば、そんなつもりで↵練習した事なんてなかったな。▽↵でも、今日は何だか急に↵チェロを弾きたくなったんだ。▽↵何でなんだろうな…。
+EN: ...Ambition.▽↵Come to think of it,↵I've never practiced with↵that intention before.▽↵But today, I suddenly↵just felt like playing↵the cello for some reason.▽↵I wonder why...
+[F036-0088] Rei
+JP: あなただったのね…。
+EN: It was you...
+[F036-0089] Shinji
+JP: 綾波…。
+EN: Ayanami...
+[F036-0090] Rei
+JP: 何かあったの…？
+EN: Did something happen...?
+[F036-0091] Shinji
+JP: …え？
+EN: ...Eh?
+[F036-0092] Rei
+JP: 音が当てもなくさまよう感じ。↵きっと、今のあなたがそうだからよ。
+EN: The sound feels like↵it's wandering aimlessly.▽↵It must be because that's↵how you are right now.
+[F036-0093] Shinji
+JP: …そうかな。▽↵そうかもしれない。▽↵何となく、弾いてみようという↵気持ちになったんだ。▽↵自分ではなぜだか、↵わからないんだけど…。
+EN: ...Is that so?▽↵Maybe you're right.▽↵Somehow, I just felt the↵urge to try playing it.▽↵I don't really know↵why myself, though...
+[F036-0094] Rei
+JP: でも、素敵な曲だわ。
+EN: Still, it's a lovely song.
+[F036-0095] Shinji
+JP: ………あ、ありがとう。
+EN: .........Th-Thank you.
+[F036-0100] Misato
+JP: スッゴイ、シンちゃん。↵とても上手だわ。▽↵その荷物の中身はチェロだったのね。▽↵ペンペンもうっとりして↵聴いていたわよ。
+EN: Amazing, Shin-chan! You're really↵good at it. So the cello was↵what was inside that luggage!▽↵Pen Pen was listening to it↵mesmerized too, you know.
+[F036-0101] Shinji
+JP: ミサトさん？
+EN: Misato-san?
+[F036-0102] Misato
+JP: みんなにも聴かせてあげたら？
+EN: Why don't you let↵everyone else hear it too?
+[F036-0103] Shinji
+JP: そんな…、↵誰かに聴かせるほど↵上手くはないですよ。▽↵それに、↵そんなに好きな事じゃないし…。
+EN: No way... I'm not good enough↵to play for other people.▽↵Besides, it's not like I↵even like it that much...
+[F036-0104] Misato
+JP: チェロを弾く事が…？
+EN: Playing the cello...?
+[F036-0105] Shinji
+JP: 自分から始めた事じゃないし。↵前からやめよう、やめようって↵思っていたし。
+EN: It wasn't something I started on↵my own. And I've always thought↵about quitting for a long time.
+[F036-0106] Misato
+JP: でも、今弾いてるじゃない？↵好きなのよ、本当は。↵でしょ？▽↵私は素敵だと思うわ。↵あなたの弾くチェロの音。
+EN: But you're playing it↵right now, aren't you? You↵actually love it. Right?▽↵I think it's wonderful. The↵sound of your cello playing.
+[F036-0107] Shinji
+JP: ………。▽↵何となく、今日は弾いてみようと↵思ったんです。▽↵結局、僕が出来る事は、↵こんな事しかないのかもしれない。
+EN: ........▽↵Somehow, I just felt↵like playing it today.▽↵In the end, maybe this is the↵only thing I'm capable of doing.
+[F036-0108] Misato
+JP: こんな事も出来る、でしょ？↵私にはとても無理な事を↵シンジ君はやってのけるんだもの。▽↵もっと胸を張っていいわよ。
+EN: "The only thing," you↵say? Shinji-kun, you↵accomplish things that▽↵would be completely impossible↵for me. You can hold your↵head much higher, you know.
+[F036-0109] Shinji
+JP: ミサトさん…、↵ありがとうございます。
+EN: Misato-san... Thank you very much.
+[F036-0114] Ritsuko
+JP: シンジくんだったの。↵私はてっきり、↵テレビの音だと思ってたのに。▽↵それだけ、↵素敵な演奏だったってことよ。↵素晴らしかったわ。
+EN: It was you, Shinji-kun.↵I totally thought it was↵the sound from the TV.▽↵That's just how wonderful your↵performance was. It was fantastic.
+[F036-0115] Shinji
+JP: ありがとうございます…。
+EN: Thank you very much...
+[F036-0116] Ritsuko
+JP: あら、止める事ないわよ。↵続けてちょうだい。▽↵それとも私には↵聴かせてくれないのかしら？
+EN: Oh, you don't have to↵stop. Please continue.▽↵Or do you not want↵to let me hear it?
+[F036-0117] Shinji
+JP: そんな事はないですけど。
+EN: It's not that, but...
+[F036-0118] Ritsuko
+JP: そのチェロの音、↵まるで誰かを呼んでいるようね。
+EN: That cello sound... It's almost as↵if it's calling out for someone.
+[F036-0119] Shinji
+JP: …え！？↵そうですか…？
+EN: ...Eh!? Is that so...?
+[F036-0120] Ritsuko
+JP: 誰を想っていたのかしら。
+EN: I wonder who you were thinking of.
+[F036-0121] Shinji
+JP: ………。▽↵いえ、僕は…。
+EN: ........▽↵No, I...
+[F036-0126] Kaji
+JP: よう、なかなかやるじゃないか。↵とても繊細な音だ。▽↵男は、その繊細さがないと↵駄目なんだよ。↵ハハハ…。
+EN: Hey, you're pretty good at this.↵It's a very delicate sound.▽↵A man needs to have that↵kind of delicacy, otherwise↵he's no good. Ha ha ha...
+[F036-0127] Shinji
+JP: 加持さん！？↵いつからそこに…。
+EN: Kaji-san!? How long have↵you been standing there...
+[F036-0128] Kaji
+JP: ちょっと前に…、ね。↵しばらく聴かせてもらったよ。▽↵おいおい、もうしまうのかい？
+EN: Just a moment ago... I got↵to listen to you for a bit.▽↵Whoa, hold on, are you↵putting it away already?
+[F036-0129] Shinji
+JP: 人に聴かせるほどのものじゃ↵ないですから…。
+EN: It's really not something worth↵playing for other people...
+[F036-0130] Kaji
+JP: 独学でここまで…？
+EN: You self-taught yourself↵to this level...?
+[F036-0131] Shinji
+JP: いえ。↵５歳の時から習っていたんです。▽↵今はもう、↵レッスンなんてないですけど。
+EN: No. I've been taking lessons↵since I was 5 years old. I don't↵take lessons anymore, though.
+[F036-0132] Kaji
+JP: じゃあ、今は純粋に趣味として…？
+EN: So right now, it's↵purely a hobby...?
+[F036-0133] Shinji
+JP: いえ…、そんなにチェロは↵好きじゃないんです。▽↵いつもやめようと思っていたし。▽↵ただ、今日はなぜか↵弾いてみようと思って…。
+EN: No... I don't really↵like the cello that much.▽↵I was always thinking↵about quitting.▽↵I just felt like playing↵it today for some reason...
+[F036-0134] Kaji
+JP: それが君の趣味だからさ。↵だから無意識に、↵心がチェロに向かうんだよ。
+EN: That's because it's your hobby.↵That's why unconsciously, your↵heart turns toward the cello.
+[F036-0135] Shinji
+JP: ………。
+EN: ......
+[F036-0136] Kaji
+JP: 悪い事じゃない。↵男は趣味に生きる為に↵生きてるようなもんだ。▽↵そうする事で、自分自身を↵より見つめる事が出来るからな。▽↵君のチェロは深くて柔らかい、↵繊細でいい音だ。↵癒されるよ、君の心に。
+EN: That's not a bad thing.↵Men basically live so they↵can live out their hobbies.▽↵By doing so, you can reflect↵on yourself much better.▽↵Your cello has a deep, soft,↵delicate, and wonderful tone. It↵soothes me, right from your heart.
+[F036-0137] Shinji
+JP: 僕の、心…？
+EN: From... my heart...?
+[F036-0138] Kaji
+JP: そう、↵君の心が奏でた音だからね。▽↵よければ、もっと聴かせて欲しい。
+EN: Yes, because it's the music↵played by your heart. If you↵don't mind, I'd like to hear more.
+[F036-0139] Shinji
+JP: …じゃあ、今度。↵それまで練習します。
+EN: ...Maybe next time. I'll↵practice until then.
+[F036-0144] Hikari
+JP: ビックリしたわ。↵碇君がチェロを弾くなんて。▽↵それに、とても上手いのね。
+EN: I was surprised. To think that↵Ikari-kun plays the cello.▽↵And you're really good at it, too.
+[F036-0145] Shinji
+JP: 委員長…。
+EN: Class Rep...
+[F036-0146] Hikari
+JP: 今度の音楽会、↵ソロでやってみない？
+EN: How about performing a solo↵at the upcoming music concert?
+[F036-0147] Shinji
+JP: いいよ…、↵あまり人に聴かせたくないんだ。
+EN: No thanks... I don't really↵want people to hear it.
+[F036-0148] Hikari
+JP: なぜ？↵こんなに上手なのに。
+EN: Why? When you're this good at it.
+[F036-0149] Shinji
+JP: 好きじゃないんだ、チェロ。↵ただ、何となくやってただけで。
+EN: I don't like the cello. I just↵kind of did it without thinking.
+[F036-0150] Hikari
+JP: 何となくじゃ、↵今みたいな音は出せないわ。▽↵それに、心のどこかで↵誰かに聴いてもらいたいと↵思っていたんじゃない？
+EN: If you were playing without↵thinking, you wouldn't be able↵to make a sound like that.▽↵Besides, somewhere deep in↵your heart, didn't you want↵someone to listen to you?
+[F036-0151] Shinji
+JP: そんな事ないよ。
+EN: That's not true.
+[F036-0152] Hikari
+JP: そう？▽↵でも、素晴らしいものは↵みんなに素晴らしいと↵言われるためにあるのよ。▽↵私、碇君のチェロは↵素晴らしいと思うわ。↵みんなも、きっとそう思うわよ。
+EN: Really?▽↵But wonderful things exist so that↵everyone can call them wonderful.▽↵I think your cello playing is↵wonderful, Ikari-kun. I'm sure↵everyone else will think so too.
+[F036-0153] Shinji
+JP: …。
+EN: ...
+[F036-0158] Toji
+JP: シンジ、お前が弾いとったんか。↵しっかし、でっかいバイオリンやな。
+EN: Shinji, were you the↵one playin' that? Man,↵that's one giant violin.
+[F036-0159] Shinji
+JP: これは、チェロだよ。↵ちょっと待って、今片づけるから。
+EN: This is a cello. Hold on a↵second, I'll put it away.
+[F036-0160] Toji
+JP: 弾いたらええやん。
+EN: Ah, go ahead and play!
+[F036-0161] Shinji
+JP: …え？
+EN: ...Eh?
+[F036-0162] Toji
+JP: もっと聴かせてぇや。↵なんちゅー曲か知らんけど、↵ええ曲やな。▽↵他にも弾けるのあるん？
+EN: Let us hear some more. I↵dunno what song that was,↵but it was a real good one.▽↵Can you play anything else?
+[F036-0163] Shinji
+JP: うん、まあ…。↵他にも色々とは。
+EN: Yeah, well... I can play↵various other things.
+[F036-0164] Toji
+JP: すごいやん、↵いやいや、謙遜せんでもええで。↵マジ、すごいと思うわ。
+EN: That's awesome! Nah, no need↵to be humble. Seriously,↵I think it's awesome.
+[F036-0165] Shinji
+JP: 本当は、好きじゃないんだ。↵…チェロを弾くのは。
+EN: To be honest, I don't↵really like it... ...Playing↵the cello, I mean.
+[F036-0166] Toji
+JP: せやけど、嫌な事して↵いい音が出る事はないと思うで。
+EN: Even so, I don't think↵you can make such a nice↵sound if you hate doing it.
+[F036-0167] Shinji
+JP: …。
+EN: ...
+[F036-0168] Toji
+JP: なあ、シンジ。↵今のお前、カッコええで。
+EN: Hey, Shinji. Right now,↵you look pretty cool.
+[F036-0169] Shinji
+JP: ………。
+EN: ......
+[F036-0174] Kensuke
+JP: へぇ、↵シンジの意外な一面を↵見たってカンジだな。
+EN: Heh, feels like I just saw↵an unexpected side of Shinji.
+[F036-0175] Shinji
+JP: 似合わない？
+EN: Does it not suit me?
+[F036-0176] Kensuke
+JP: そうは言ってないさ。
+EN: I didn't say that.
+[F036-0177] Shinji
+JP: ごめん、すぐ片づけるから。
+EN: Sorry, I'll put it↵away right away.
+[F036-0178] Kensuke
+JP: いや、いいよ。↵せっかくの趣味の時間を↵邪魔したみたいだし。
+EN: Nah, it's fine. It feels↵like I ruined your precious↵time with your hobby.
+[F036-0179] Shinji
+JP: 趣味…？
+EN: Hobby...?
+[F036-0180] Kensuke
+JP: 違うの？↵すごい熱中して弾いてたじゃないか。
+EN: Wasn't it? You were↵playing so passionately.
+[F036-0181] Shinji
+JP: そんなんじゃないよ。
+EN: It's not like that.
+[F036-0182] Kensuke
+JP: なあ、進路さ、↵音楽方面にしてみたら？↵向いていると思うよ。▽↵俺、音楽の事って、そんなによく↵わからないけど、今のシンジの↵演奏のすごさはわかるよ。
+EN: Hey, for your career path,↵how about going into music?↵I think you're suited for it.▽↵I don't really know much about↵music, but I can tell how amazing↵Shinji's performance just now was.
+[F036-0183] Shinji
+JP: そう？
+EN: Really?
+[F036-0184] Kensuke
+JP: ああ、楽器を使えるなんて↵誰にでも出来る事じゃないよ。▽↵ましてや、すべての人が↵いい音を出せるとは限らないしね。
+EN: Yeah, being able to play an↵instrument isn't something↵just anyone can do.▽↵Let alone, not everyone can↵produce such a beautiful sound.
+[F036-0185] Shinji
+JP: そう…かな。
+EN: Is that... so?
+[F036-0194] Asuka
+JP: あら、この音はチェロ？↵誰が音楽を聴いているのかしら…。
+EN: Oh, is this sound a cello? I↵wonder who's listening to music...
+[F036-0195] Rei
+JP: 地を流れながら↵染み込んでいくような、↵力強く静かな音…。
+EN: A powerful yet quiet sound,↵flowing through the earth and↵soaking into everything...
+[F036-9039] Rei
+JP: 地を流れながら↵染み込んでいくような、↵力強く静かな音…。
+EN: Seems I really do love them. 
+[F036-0196] Misato
+JP: あら？↵何かしら、この音楽…。
+EN: Oh? What is this music...?
+[F036-0197] Ritsuko
+JP: この音はチェロね…。↵この家でこんな音楽を↵聴けるとはね…。
+EN: This sound is a cello...↵To think I'd hear music↵like this in this house...
+[F036-0198] Kaji
+JP: チェロの音か。↵はて、どこから聞こえる？
+EN: The sound of a cello, huh?↵Hmm, where's it coming from?
+[F036-0199] Hikari
+JP: チェロの音だわ。
+EN: It's the sound of a cello.
+[F036-0200] Kensuke
+JP: おんやぁ、何の音だ？
+EN: Oh my, what's that sound?
+[F036-0201] Toji
+JP: 何や、この音？↵外まで聞こえとるで。
+EN: What's this sound? I can↵hear it all the way outside.
+[F036-0203] Narration
+JP: おそらく、ペンペンがつけたので↵あろう、テレビからチェロの音が↵大音量で流れていた。▽↵音を小さくして、テレビからふと↵目を外すと、シンジが弾いていた↵チェロが目にとまった。
+EN: The cello music was blasting↵out from the TV, likely↵turned on by Pen Pen.▽↵Lowering the volume and taking↵a quick glance away from the TV,↵Shinji's cello caught my eye.
+
+### F037  アンサンブル   [Free mode event]
+[F037-0000] Narration
+JP: 削除イベントです。
+EN: This is a deletion event.
+
+### F038  出会い頭にぶつかる   [Free mode event]
+[F038-0005] Narration
+JP: 教室に入ろうとした瞬間、↵人とぶつかってハデに転倒した。
+EN: The moment I tried to enter↵the classroom, I bumped into↵someone and fell down hard.
+[F038-0007] Shinji
+JP: いっててて…。
+EN: Oww, ow, ow...
+[F038-0008] Asuka
+JP: んもー、誰よ！！↵いったいわね～！！
+EN: Geesh, who is it?!! That hurt~!!
+[F038-0009] Rei
+JP: …。
+EN: ...
+[F038-0010] Hikari
+JP: こら、↵教室で走り回ってるのは↵誰なのよ！！
+EN: Hey! Who's running around↵in the classroom?!!
+[F038-0011] Toji
+JP: お、重い、重い、重い…。
+EN: H-Heavy, heavy, heavy...
+[F038-0012] Kensuke
+JP: いってぇ…。
+EN: Ouch...
+[F038-0013] Kaworu
+JP: 気をつけてくれよ、↵一体、誰なんだい…。
+EN: Watch where you're going,↵who on earth is it...
+[F038-0016] Shinji
+JP: ご、ごめん…。
+EN: S-Sorry...
+[F038-0019] Asuka
+JP: いたたたた、↵ごっめ～ん、大丈夫ゥ！？
+EN: Ouchchch, sooo sorry,↵are you okay!?
+[F038-0022] Rei
+JP: 大丈夫…？
+EN: Are you okay...?
+[F038-0025] Hikari
+JP: ご、ごめんなさい…。
+EN: I-I'm sorry...
+[F038-0028] Toji
+JP: す、すまん…。
+EN: S-Sorry...
+[F038-0031] Kensuke
+JP: あっちゃー、悪い…。
+EN: Yikes, my bad...
+[F038-0034] Kaworu
+JP: ごめんよ、ケガは？
+EN: Sorry, are you hurt?
+[F038-0036] Shinji
+JP: ………！？
+EN: ...!?
+[F038-0037] Asuka
+JP: ………！？
+EN: ...!?
+[F038-0038] Rei
+JP: ………！？
+EN: ...!?
+[F038-0039] Hikari
+JP: ………！？
+EN: ...!?
+[F038-0040] Toji
+JP: ………！？
+EN: ...!?
+[F038-0041] Kensuke
+JP: ………！？
+EN: ...!?
+[F038-0042] Kaworu
+JP: ………！？
+EN: ...!?
+[F038-0045] Shinji
+JP: どうしたの…？
+EN: What's wrong...?
+[F038-0048] Asuka
+JP: 顔、赤いけど。↵どこか打ったかしら？
+EN: Your face is red, though. Did↵you hit your head somewhere?
+[F038-0051] Rei
+JP: どこか打った？↵顔は腫れてない…？
+EN: Did you hit somewhere? Your↵face isn't swollen, is it...?
+[F038-0054] Hikari
+JP: ケガは…？↵冷やした方がいいかしら…。
+EN: Are you hurt...? Maybe↵we should ice it...
+[F038-0057] Toji
+JP: 意識は…あるようやな。↵ホンマ大丈夫なんか？
+EN: You seem... conscious.↵Are you really okay?
+[F038-0060] Kensuke
+JP: 大丈夫、起こそうか…？
+EN: Are you alright, want↵me to help you up...?
+[F038-0063] Kaworu
+JP: ほら、傷がないか見てあげる。
+EN: Here, let me see if↵you have any injuries.
+[F038-0065] Narration
+JP: いたずらに想像を働かせた結果、↵鼻血がすごい勢いで吹き出した。
+EN: As a result of letting my↵imagination run wild, a nosebleed↵spurted out with immense force.
+[F038-0069] Shinji
+JP: わっ！？↵大変だ、思ったより重傷みたい…。
+EN: Whoa!? Oh no, it looks more↵serious than I thought...
+[F038-0070] Asuka
+JP: 鼻血出てるじゃん！！↵ねぇ、しっかりしてよ。
+EN: You're bleeding from your↵nose!! Hey, pull it together!
+[F038-0071] Rei
+JP: 大丈夫…？↵ハンカチ、使って。
+EN: Are you okay...? Here,↵use my handkerchief.
+[F038-0072] Hikari
+JP: 大変！↵保健室へ行った方がいいわ。↵立てる？
+EN: Oh dear! You'd better go to the↵nurse's office. Can you stand?
+[F038-0073] Toji
+JP: やっぱ、どっか打ったんやな！？↵しっかりせえ、↵保健室連れてったる！！
+EN: I knew it, you hit your↵head somewhere, didn't ya!?▽↵Hang in there, I'll take↵you to the nurse's office!!
+[F038-0074] Kensuke
+JP: だっ、大丈夫かよ！↵気分は…、気分はどう？
+EN: A-Are you okay!? How are↵you... how are you feeling?
+[F038-0075] Kaworu
+JP: 大変だ…。↵僕のせいで、君にケガを…。
+EN: This is terrible... I↵ended up hurting you...
+[F038-0077] Narration
+JP: ケガは、大した事はなかったけど、↵そのまま、保健室まで↵肩を貸してもらって移動した。▽↵少し気分が悪いフリをすると、↵心配そうに覗き込んでは、↵声をかけてくれた。▽↵それがとても、おかしくて、↵嬉しくて。▽↵悪いな…、とも思いながら↵そのまま気分が悪いフリを続けた。
+EN: The injury wasn't anything↵serious, but I had↵them lend me a shoulder▽↵all the way to the nurse's office.▽↵When I pretended to feel a bit↵sick, they looked at me with↵worry and called out to me.▽↵That felt so funny, and so nice.▽↵Even while thinking,↵"I feel bad..." I kept↵pretending to feel sick.
+
+### F040  墓参り   [Free mode event]
+[F040-0004] Shinji
+JP: 父さんを待っていた。↵一緒に母さんの墓参りに↵行く事になっていたからだ。▽↵母さんは、どんな人だったんだろう。↵どんな顔をしていたんだろう。▽↵僕は知らなくても、↵父さんは知っているんだ…。
+EN: I was waiting for Father.↵We were supposed to go visit↵Mother's grave together.▽↵I wonder what kind of↵person Mother was. I wonder↵what her face looked like.▽↵Even if I don't know,↵Father knows...
+[F040-0005] Gendo
+JP: 来ていたか、シンジ。
+EN: You're here, Shinji.
+[F040-0006] Shinji
+JP: 父さん…、その花…。
+EN: Father... those flowers...
+[F040-0007] Gendo
+JP: 行くぞ。
+EN: Let's go.
+[F040-0014] Narration
+JP: どこまでも続く、膨大な数の墓標。↵セカンドインパクトで↵亡くなった人たちの墓である。▽↵その中に碇ユイの墓はあった。↵墓標に花を静かに供える。
+EN: An endless expanse of grave↵markers. These are the↵graves of the people who died▽↵in the Second Impact. Among them↵was Yui Ikari's grave. Flowers are↵quietly laid at the gravestone.
+[F040-0015] Gendo
+JP: ３年ぶりだな、↵二人でここに立つのは。
+EN: It's been three years since the↵two of us stood here together.
+[F040-0016] Shinji
+JP: ………。
+EN: .........
+[F040-0018] Shinji
+JP: 僕は…、↵あの時逃げ出して…、↵その後は来ていない。▽↵ここに母さんが眠っているなんて↵ピンと来ないんだ。↵顔も覚えてないのに。
+EN: I... ran away back then...↵and I haven't come back since.▽↵It doesn't really click with me↵that Mother is sleeping here. When↵I don't even remember her face.
+[F040-0019] Gendo
+JP: 人は思い出を忘れる事で↵生きて行ける。▽↵だが、↵決して忘れてはならない事もある。▽↵ユイはそのかけがえのないものを↵教えてくれた。▽↵私は、その確認をする為に↵ここに来ている。
+EN: Human beings can keep living↵by forgetting their memories.▽↵However, there are also things↵that must never be forgotten.▽↵Yui taught me that↵indispensable truth. I↵come here to confirm that.
+[F040-0020] Shinji
+JP: 写真とかないの？
+EN: Don't you have any photos?
+[F040-0021] Gendo
+JP: 残ってはいない。↵この墓もただの飾りだ。↵遺体はない。
+EN: There are none left. This↵grave is just an ornament,↵too. There is no body.
+[F040-0022] Shinji
+JP: ………先生の言ってたとおり、↵全部捨てちゃったんだね。
+EN: .........Just like Sensei↵said, you threw everything↵away, didn't you.
+[F040-0023] Gendo
+JP: 全ては心の中だ。↵今はそれでいい。
+EN: Everything is in the heart.↵For now, that is enough.
+[F040-0030] Ritsuko
+JP: どうしたの、その花は？
+EN: What's up with those flowers?
+[F040-0031] Hyuga
+JP: おや？↵花なんか抱えてどうしたんだい？
+EN: Oh? What's with you↵holding flowers like that?
+[F040-0032] Aoba
+JP: その花、どうしたの？↵誰かにあげるのかい？
+EN: What are those flowers for?↵Are you giving them to someone?
+[F040-0033] Fuyutsuki
+JP: その花は…。
+EN: Those flowers are...
+[F040-0034] Staff (female)
+JP: その花束は…、どうしたんですか？
+EN: What is that bouquet↵of flowers... for?
+[F040-0036] Shinji
+JP: 今から、墓参りに行くんです。↵父さんと、母さんの…。
+EN: I'm going to visit the graves↵now. For my father and mother...
+[F040-0038] Ritsuko
+JP: 墓参り…、そうだったわね。↵いってらっしゃい。
+EN: Visiting the graves...↵that's right, wasn't↵it. Have a safe trip.
+[F040-0039] Hyuga
+JP: そうか、↵そのための花だったのか。
+EN: I see, so that's what↵the flowers were for.
+[F040-0040] Aoba
+JP: そうか。↵じゃあ、気を付けて行けよ。
+EN: I see. Well, take↵care on your way.
+[F040-0041] Fuyutsuki
+JP: やはりそうか。
+EN: So that's it after all.
+[F040-0042] Staff (female)
+JP: ああ、そうなんですか…。↵それでは、↵気を付けて行って下さいね。
+EN: Ah, is that so... Well then,↵please take care on your way.
+[F040-0044] Shinji
+JP: それじゃ、行ってきます。
+EN: Well then, I'm off.
+[F040-0051] Narration
+JP: どこまでも続く、膨大な数の墓標。↵セカンドインパクトで↵亡くなった人たちの墓である。▽↵その中に碇ユイと↵碇ゲンドウの墓はあった。↵墓標に花を静かに供える。
+EN: An endless expanse↵of grave markers.▽↵These are the graves of the people↵who died in the Second Impact.▽↵Among them were the graves of Yui↵Ikari and Gendo Ikari. Flowers are↵quietly laid at the gravestone.
+[F040-0052] Shinji
+JP: 父さんの事も、母さんの事も…、↵結局よく知らないままだったな。▽↵………。▽↵ここに来ても、何も…、↵母さんと父さんには何を言ったら↵いいかよくわからないんだ…。
+EN: About Father, and about Mother...↵In the end, I never really↵got to know them. ........▽↵Even coming here, nothing... I↵don't really know what I should↵say to Mother and Father...
+[F040-0053] Narration
+JP: しばらく何も言えないまま、↵立ち尽くしていた。▽↵帰ろうと歩き出した時、墓標の影が↵ふと父さんの影のように思えた。▽↵振り返ると、↵強い風が吹くだけだった。
+EN: I stood there in silence for a↵while, unable to say anything.▽↵When I turned to walk back, the↵shadow of the gravestone suddenly↵felt like Father's shadow.▽↵When I looked back, there was↵only a strong wind blowing.
+[F040-0060] Maya
+JP: 碇司令、その花は？
+EN: Commander Ikari, what↵are those flowers for?
+[F040-0061] Ritsuko
+JP: あら？↵その花は…？
+EN: Oh? Those flowers are...?
+[F040-0062] Hyuga
+JP: 碇司令、その花束…。
+EN: Commander Ikari, that bouquet...
+[F040-0063] Aoba
+JP: その花束は、どうしたんですか？
+EN: What is that bouquet↵of flowers for?
+[F040-0064] Fuyutsuki
+JP: その花束は…。
+EN: That bouquet is...
+[F040-0065] Staff (female)
+JP: その花束は…、どうしたんですか？
+EN: What is that bouquet↵of flowers... for?
+[F040-0067] Gendo
+JP: ちょっとな…、留守を頼むぞ。
+EN: Just something personal... Take↵care of things while I'm out.
+[F040-0069] Maya
+JP: わかりました…。↵それでは、お気を付けて。
+EN: Understood... Well↵then, please take care.
+[F040-0070] Ritsuko
+JP: わかりました。↵留守中何かあった時は、↵連絡さしあげます。
+EN: Understood. If anything↵happens while you're↵away, I will contact you.
+[F040-0071] Hyuga
+JP: …わかりました。
+EN: ...Understood.
+[F040-0072] Aoba
+JP: …はい、承知しました。
+EN: ...Yes, understood.
+[F040-0073] Fuyutsuki
+JP: …そうか、わかった。
+EN: ...I see, got it.
+[F040-0074] Staff (female)
+JP: 承知しました。↵では、お気を付けて。
+EN: Understood. Well then,↵please take care.
+[F040-0081] Narration
+JP: どこまでも続く、膨大な数の墓標。↵セカンドインパクトで↵亡くなった人たちの墓である。▽↵その中に碇ユイと碇シンジの↵墓はあった。↵墓標に花を静かに供える。
+EN: An endless expanse of↵grave markers. These↵are the graves of the▽↵people who died in the Second↵Impact. Among them were the graves↵of Yui Ikari and Shinji Ikari.▽↵Flowers are quietly↵laid at the gravestone.
+[F040-0082] Gendo
+JP: ………。
+EN: .........
+[F040-0083] Narration
+JP: しばらく何も言えないまま、↵立ち尽くしていた。▽↵帰ろうと歩き出した時、墓標の影が↵ふと二人の影のように思えた。▽↵振り返ると、↵強い風が吹くだけだった。
+EN: I stood there in silence↵for a while, unable↵to say anything. When▽↵I turned to walk back, the shadow↵of the gravestone suddenly felt↵like the shadows of those two.▽↵When I looked back, there was↵only a strong wind blowing.

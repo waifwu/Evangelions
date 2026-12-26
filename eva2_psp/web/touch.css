@@ -1,0 +1,143 @@
+/* Touch controls (touch.js): what lies over the picture, and the pages' own layout on a phone held sideways.
+   Drawn like the page's plates in look.css: black with the yellow edge, white and lit while pressed. */
+#pad{
+  position:fixed;inset:0;z-index:2;overflow:hidden;pointer-events:none;user-select:none;-webkit-user-select:none;
+  --yellow:#ff0;--orange:#ffa200;--glow:#5ff;
+  font:600 11px/1 "Hiragino Sans","Helvetica Neue",Arial,sans-serif;color:#fff
+}
+body:not(.by-touch) #pad{display:none}
+/* A finger moves the game and never the page. The panels scroll by themselves. */
+body.by-touch,body.by-touch main{touch-action:none}
+body.by-touch{user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent}
+
+#pad :is(.button,.stick,.stick i,.cross i){background:#0b090cc0}
+/* The gradient is only the edge, so that the game shows through the rest. */
+#pad :is(.button,.stick,.stick i,.cross i)::before{
+  content:"";position:absolute;inset:0;padding:1.5px;border-radius:inherit;
+  background:linear-gradient(90deg,var(--yellow),var(--orange));
+  mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0)
+}
+#pad .button{
+  position:absolute;width:var(--button);height:var(--button);border-radius:50%;opacity:var(--strength);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;text-shadow:1px 1px 0 #000
+}
+#pad svg{width:36%;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linejoin:round;stroke-linecap:round}
+#pad .skip svg{fill:currentColor;stroke:none}
+#pad .button span:empty{display:none}
+#pad .button:has(span:empty) svg{width:44%}
+#pad .button.on,#pad .stick.on{opacity:1}
+#pad .button.on,#pad .stick.on i,#pad .cross[data-on~=up] .up,#pad .cross[data-on~=right] .right,#pad .cross[data-on~=down] .down,#pad .cross[data-on~=left] .left{
+  --yellow:#fff;--orange:#fff;box-shadow:0 0 10px 1px var(--glow)
+}
+
+/* As needed: circle in the corner, and above it the one other button the screen has a use for. */
+#pad :is(.confirm,.cancel,.menu,.skip,.square){right:var(--side);bottom:var(--foot);--side:var(--edge);--step:calc(var(--button) + var(--gap))}
+/* --aside…: how much further in it has to go, clear of the camera's cut-out, or of its neighbour where they stand in a row */
+#pad :is(.cancel,.menu,.skip){bottom:calc(var(--foot) + var(--step));--side:calc(var(--edge) + var(--aside1))}
+/* Few screens want more. Triangle goes above cross then, and square on top. */
+#pad .cancel:not([hidden])~.menu{bottom:calc(var(--foot) + var(--step)*2);--side:calc(var(--edge) + var(--aside2))}
+#pad .square{bottom:calc(var(--foot) + var(--step)*3);--side:calc(var(--edge) + var(--aside3))}
+
+#pad.row :is(.cancel,.menu,.skip,.square),#pad.row .cancel:not([hidden])~.menu{bottom:var(--foot)}
+
+/* The stick rests in the other corner and goes to the thumb. */
+#pad .stick{
+  position:absolute;left:calc(14px + var(--aside-stick));bottom:var(--rest);width:calc(var(--reach)*2);height:calc(var(--reach)*2);border-radius:50%;
+  display:grid;place-items:center;opacity:calc(var(--strength)*.65)
+}
+#pad .stick{background:#0b090c60}
+#pad .stick>*{grid-area:1/1}
+#pad .stick i{position:relative;width:44%;height:44%;border-radius:50%}
+#pad .stick span{z-index:1;visibility:hidden;text-shadow:1px 1px 0 #000}
+#pad .stick.new span{visibility:visible}
+
+/* The whole pad, laid out like the PSP's. */
+#pad .cross{position:absolute;left:calc(14px + var(--aside-cross));bottom:calc(var(--reach)*2 + var(--rest) + 10px);width:calc(var(--button)*1.9);aspect-ratio:1;opacity:var(--strength)}
+#pad .cross i{position:absolute;width:33.4%;height:33.4%;display:grid;place-items:center;border-radius:5px}
+#pad .cross i::after{content:"";width:42%;height:42%;background:#fff;clip-path:polygon(50% 10%,100% 90%,0 90%)}
+#pad .cross .up{left:33.3%;top:0}
+#pad .cross .right{right:0;top:33.3%;rotate:90deg}
+#pad .cross .down{left:33.3%;bottom:0;rotate:180deg}
+#pad .cross .left{left:0;top:33.3%;rotate:-90deg}
+#pad[data-buttons=all]{--small:calc(var(--button)*.86);--mid:calc(var(--small)*.98);--four:calc(10px + var(--aside-four))}
+#pad[data-buttons=all] :is(.confirm,.cancel,.menu,.square){width:var(--small);height:var(--small)}
+#pad[data-buttons=all] .confirm{right:var(--four);bottom:calc(var(--foot) + var(--mid))}
+#pad[data-buttons=all] .cancel{right:calc(var(--four) + var(--mid));bottom:var(--foot)}
+#pad[data-buttons=all] .menu{right:calc(var(--four) + var(--mid));bottom:calc(var(--foot) + var(--mid)*2)}
+#pad[data-buttons=all] .square{right:calc(var(--four) + var(--mid)*2);bottom:calc(var(--foot) + var(--mid))}
+#pad :is(.l,.r){top:10px;width:calc(var(--button)*1.5);height:40px;border-radius:8px;font-size:15px}
+#pad .l{left:calc(var(--gear) + 48px)}
+#pad .r{right:10px}
+#pad :is(.select,.start){bottom:8px;left:50%;width:64px;height:30px;border-radius:15px}
+#pad .select{translate:calc(-100% - 5px)}
+#pad .start{translate:5px}
+#pad[data-buttons=all] .skip{right:calc(10px + var(--aside-skip));bottom:auto;top:60px;width:var(--small);height:var(--small)}
+
+/* The stick under the right thumb: the two sides change places. */
+#pad.swapped .stick{left:auto;right:calc(14px + var(--aside-stick))}
+#pad.swapped .cross{left:auto;right:calc(14px + var(--aside-cross))}
+#pad.swapped :is(.confirm,.cancel,.menu,.skip,.square){right:auto;left:var(--side)}
+#pad.swapped[data-buttons=all] .square{right:auto;left:var(--four)}
+#pad.swapped[data-buttons=all] :is(.cancel,.menu){right:auto;left:calc(var(--four) + var(--mid))}
+#pad.swapped[data-buttons=all] .confirm{right:auto;left:calc(var(--four) + var(--mid)*2)}
+#pad.swapped[data-buttons=all] .skip{left:calc(10px + var(--aside-skip));right:auto}
+
+/* The settings, in the corner that nothing else uses. */
+body.touch .settings-open{
+  left:var(--gear,10px);top:6px;transform:none;width:44px;height:44px;padding:11px;opacity:.6
+}
+/* Where the picture has made room for the buttons (picture() in touch.js) it stands with them. */
+body.touch[data-gear=right] .settings-open{left:auto;right:var(--gear,10px)}
+body.touch[data-gear=below] .settings-open{left:calc(50% - 22px);top:auto;bottom:var(--gear-foot,10px)}
+/* On a screen without black at the sides it lies on the picture. */
+body.touch.no-strip .settings-open{opacity:.4}
+body.touch .settings-open:active{opacity:1}
+.settings-open svg{display:block;width:22px;height:22px;fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;filter:drop-shadow(1px 1px 0 #000)}
+
+.turn{display:none}
+@media(orientation:portrait){
+  body.touch .turn{
+    position:fixed;inset:0;z-index:5;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;
+    background:#000;color:#dcdcdc;font:500 17px/1.4 "Hiragino Sans","Helvetica Neue",Arial,sans-serif
+  }
+}
+.turn svg{width:72px;fill:none;stroke:#ffa200;stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round}
+.turn p{margin:0}
+
+/* The list of saves says what to do with it. */
+body:not(.by-touch) .touch-hint,body.by-touch .touch-hint+.saves-hint{display:none}
+
+/* The panel */
+.panel#touch-panel{width:min(780px,100%)}
+#touch-panel .keys{display:grid;min-height:0;overflow-y:auto;overscroll-behavior:contain;grid-template-columns:1.15fr 1fr;gap:0 14px;align-items:start;padding:6px 16px 0}
+#touch-panel .does{color:var(--value);text-align:right;text-shadow:1px 1px 0 #000}
+#touch-panel .line{min-height:29px}
+#touch-panel label.line{min-height:46px}
+#touch-panel .panel-actions{padding-bottom:14px}
+/* On the start page a phone can be upright, which is too narrow for the two frames side by side. */
+@media(max-width:480px){
+  #touch-panel .keys{grid-template-columns:1fr}
+}
+body.touch .panel{max-width:calc(100vw - 2*max(12px,var(--inset,max(env(safe-area-inset-left,0px),env(safe-area-inset-right,0px)))))}
+body.touch .panel select{height:40px;min-height:0}
+/* Sideways a phone is low and wide: a lower title, and two settings to a row. */
+@media(max-height:480px){
+  .panel{max-height:calc(100dvh - 12px)}
+  .panel-title{height:38px}
+  .panel-title span{font-size:29px;padding-top:8px}
+  .panel .panel-actions{padding:7px 16px 9px}
+}
+@media(max-height:400px){
+  .way{padding:4px 24px 0;font-size:14px;line-height:1.4}
+  .way ol{margin:4px 0}
+  .way li{padding-block:2px}
+  #touch-panel .line{min-height:25px}
+  #touch-panel label.line{min-height:43px}
+  body.touch #touch-panel select{height:37px}
+  #touch-panel .panel-actions{padding:5px 16px 7px}
+}
+@media(max-height:480px) and (min-width:640px){
+  .panel#settings{width:min(780px,100%)}
+  #settings .settings{grid-template-columns:auto 1fr auto 1fr}
+  #settings .settings>:nth-child(even){justify-content:flex-start}
+}

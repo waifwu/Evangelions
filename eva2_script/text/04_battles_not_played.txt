@@ -1,0 +1,2642 @@
+======================================================================
+N000  サキエル登場 汎用
+======================================================================
+
+#0000  --- IF [cmd 73] go to #0001, else go to #0142
+
+#0004  --- one of the next 2 lines plays  [cmd 5]
+
+#0005  Misato ミサト  [voice 29825]
+        これより戦闘結果報告を行います。
+
+#0006  Staff (female) ダミーさん  [voice 29859]
+        これより戦闘結果報告を行います。
+
+#0010  --- one of the next 2 lines plays  [cmd 5]
+
+#0011  Misato ミサト
+        第$d使徒
+
+#0012  Staff (female) ダミーさん
+        第$d使徒
+
+#0017  --- one of the next 2 lines plays  [cmd 5]
+
+#0018  Misato ミサト  [voice 29841]
+        サキエル
+
+#0019  Staff (female) ダミーさん  [voice 29875]
+        サキエル
+
+#0023  --- one of the next 2 lines plays  [cmd 5]
+
+#0024  Misato ミサト  [voice 29842]
+        第３新東京市に襲来
+
+#0025  Staff (female) ダミーさん  [voice 29876]
+        第３新東京市に襲来
+
+#0029  --- one of the next 2 lines plays  [cmd 5]
+
+#0030  Misato ミサト  [voice 29843]
+        同市街地にて使徒と交戦を開始。
+
+#0031  Staff (female) ダミーさん  [voice 29877]
+        同市街地にて使徒と交戦を開始。
+
+#0037  --- one of the next 2 lines plays  [cmd 5]
+
+#0038  Misato ミサト  [voice 29844]
+        国連軍、これにＮ２地雷を使用。
+
+#0039  Staff (female) ダミーさん  [voice 29878]
+        国連軍、これにＮ２地雷を使用。
+
+#0044  --- one of the next 2 lines plays  [cmd 5]
+
+#0045  Misato ミサト  [voice 29845]
+        しかし、わずかな損傷を
+        与えるのみに終わる
+
+#0046  Staff (female) ダミーさん  [voice 29879]
+        しかし、わずかに損傷を
+        与えるのみとなった
+
+#0050  --- one of the next 2 lines plays  [cmd 5]
+
+#0051  Misato ミサト  [voice 29846]
+        この時、使徒の自己修復機能
+        及び機能増幅を確認。
+
+#0052  Staff (female) ダミーさん  [voice 29880]
+        この時、使徒の自己修復機能
+        及び機能増幅を確認。
+
+#0056  --- one of the next 2 lines plays  [cmd 5]
+
+#0057  Misato ミサト  [voice 29847]
+        同時刻、エヴァンゲリオン起動。
+        参戦したのは…
+
+#0058  Staff (female) ダミーさん  [voice 29881]
+        同時刻、エヴァンゲリオン起動。
+        参戦したのは…
+
+#0060  --- IF [cmd 53: 2] go to #0061, else go to #0067
+
+#0064  --- one of the next 2 lines plays  [cmd 5]
+
+#0065  Misato ミサト  [voice 29848]
+        初号機
+
+#0066  Staff (female) ダミーさん  [voice 29882]
+        初号機
+
+#0067  --- IF [cmd 53: 36] go to #0068, else go to #0074
+
+#0071  --- one of the next 2 lines plays  [cmd 5]
+
+#0072  Misato ミサト  [voice 29848]
+        初号機
+
+#0073  Staff (female) ダミーさん  [voice 29882]
+        初号機
+
+#0074  --- IF [cmd 53: 3] go to #0075, else go to #0081
+
+#0078  --- one of the next 2 lines plays  [cmd 5]
+
+#0079  Misato ミサト  [voice 29849]
+        弐号機
+
+#0080  Staff (female) ダミーさん  [voice 29883]
+        弐号機
+
+#0081  --- IF [cmd 53: 1] go to #0082, else go to #0088
+
+#0085  --- one of the next 2 lines plays  [cmd 5]
+
+#0086  Misato ミサト  [voice 29850]
+        零号機
+
+#0087  Staff (female) ダミーさん  [voice 29884]
+        零号機
+
+#0088  --- IF [cmd 53: 4] go to #0089, else go to #0095
+
+#0092  --- one of the next 2 lines plays  [cmd 5]
+
+#0093  Misato ミサト  [voice 29851]
+        参号機
+
+#0094  Staff (female) ダミーさん  [voice 29885]
+        参号機
+
+#0095  --- IF [cmd 53: 5] go to #0096, else go to #0102
+
+#0099  --- one of the next 2 lines plays  [cmd 5]
+
+#0100  Misato ミサト  [voice 29852]
+        四号機
+
+#0101  Staff (female) ダミーさん  [voice 29886]
+        四号機
+
+#0102  --- IF [cmd 68] go to #0103, else go to #0116
+
+#0106  --- one of the next 2 lines plays  [cmd 5]
+
+#0107  Misato ミサト  [voice 29853]
+        パイロットの活躍により…
+
+#0108  Staff (female) ダミーさん  [voice 29887]
+        パイロットの活躍により…
+
+#0113  --- one of the next 2 lines plays  [cmd 5]
+
+#0114  Misato ミサト  [voice 29854]
+        見事、使徒の殲滅に成功しました。
+
+#0115  Staff (female) ダミーさん  [voice 29888]
+        見事、使徒の殲滅に成功しました。
+
+#0116  --- IF [cmd 69] go to #0117, else go to #0136
+
+#0120  --- one of the next 2 lines plays  [cmd 5]
+
+#0121  Misato ミサト  [voice 29855]
+        使徒の強攻によりパイロット達は
+        苦戦を強いられるも
+
+#0122  Staff (female) ダミーさん  [voice 29889]
+        使徒の強攻によりパイロット達は
+        苦戦を強いられるも
+
+#0127  --- one of the next 2 lines plays  [cmd 5]
+
+#0128  Misato ミサト  [voice 29856]
+        かろうじて、使徒殲滅に成功。
+
+#0129  Staff (female) ダミーさん  [voice 29890]
+        かろうじて、使徒殲滅に成功。
+
+#0133  --- one of the next 2 lines plays  [cmd 5]
+
+#0134  Misato ミサト  [voice 29857]
+        しかし、パイロットを失うという
+        致命的な損害を受けてしまいました。
+
+#0135  Staff (female) ダミーさん  [voice 29891]
+        しかし、パイロットを失うという
+        致命的な損害を受けてしまいました。
+
+#0138  --- one of the next 2 lines plays  [cmd 5]
+
+#0139  Misato ミサト  [voice 29858]
+        以上、報告を終了します。
+
+#0140  Staff (female) ダミーさん  [voice 29892]
+        以上、報告を終了します。
+
+#0142  --- IF [cmd 70] go to #0143, else go to #0157
+
+======================================================================
+N001  シャムシエル登場 汎用
+======================================================================
+
+#0000  --- IF [cmd 73] go to #0001, else go to #0134
+
+#0004  --- one of the next 2 lines plays  [cmd 5]
+
+#0005  Misato ミサト  [voice 29893]
+        これより戦闘結果報告を行います。
+
+#0006  Staff (female) ダミーさん  [voice 29926]
+        これより戦闘結果報告を行います。
+
+#0010  --- one of the next 2 lines plays  [cmd 5]
+
+#0011  Misato ミサト
+        第$d使徒(angel00の使徒ナンバー音声を使いまわす)
+
+#0012  Staff (female) ダミーさん
+        第$d使徒(angel00の使徒ナンバー音声を使いまわす)
+
+#0015  --- one of the next 2 lines plays  [cmd 5]
+
+#0016  Misato ミサト  [voice 29909]
+        シャムシエル
+
+#0017  Staff (female) ダミーさん  [voice 29942]
+        シャムシエル
+
+#0023  --- one of the next 2 lines plays  [cmd 5]
+
+#0024  Misato ミサト  [voice 29910]
+        第３新東京市に襲来
+
+#0025  Staff (female) ダミーさん  [voice 29943]
+        第３新東京市に襲来
+
+#0029  --- one of the next 2 lines plays  [cmd 5]
+
+#0030  Misato ミサト  [voice 29911]
+        使徒が市街地に攻撃を行い
+
+#0031  Staff (female) ダミーさん  [voice 29944]
+        使徒が市街地に攻撃を行い
+
+#0035  --- one of the next 2 lines plays  [cmd 5]
+
+#0036  Misato ミサト  [voice 29912]
+        委員会からのエヴァ出撃要請を受け
+
+#0037  Staff (female) ダミーさん  [voice 29945]
+        委員会からのエヴァ出撃要請を受け
+
+#0041  --- one of the next 2 lines plays  [cmd 5]
+
+#0042  Misato ミサト  [voice 29913]
+        エヴァンゲリオン起動。
+        参戦したのは…
+
+#0043  Staff (female) ダミーさん  [voice 29946]
+        エヴァンゲリオン起動。
+        参戦したのは…
+
+#0045  --- IF [cmd 53: 2] go to #0046, else go to #0052
+
+#0049  --- one of the next 2 lines plays  [cmd 5]
+
+#0050  Misato ミサト  [voice 29914]
+        初号機
+
+#0051  Staff (female) ダミーさん  [voice 29947]
+        初号機
+
+#0052  --- IF [cmd 53: 36] go to #0053, else go to #0059
+
+#0056  --- one of the next 2 lines plays  [cmd 5]
+
+#0057  Misato ミサト  [voice 29914]
+        初号機
+
+#0058  Staff (female) ダミーさん  [voice 29947]
+        初号機
+
+#0059  --- IF [cmd 53: 3] go to #0060, else go to #0066
+
+#0063  --- one of the next 2 lines plays  [cmd 5]
+
+#0064  Misato ミサト  [voice 29915]
+        弐号機
+
+#0065  Staff (female) ダミーさん  [voice 29948]
+        弐号機
+
+#0066  --- IF [cmd 53: 1] go to #0067, else go to #0073
+
+#0070  --- one of the next 2 lines plays  [cmd 5]
+
+#0071  Misato ミサト  [voice 29916]
+        零号機
+
+#0072  Staff (female) ダミーさん  [voice 29949]
+        零号機
+
+#0073  --- IF [cmd 53: 4] go to #0074, else go to #0080
+
+#0077  --- one of the next 2 lines plays  [cmd 5]
+
+#0078  Misato ミサト  [voice 29917]
+        参号機
+
+#0079  Staff (female) ダミーさん  [voice 29950]
+        参号機
+
+#0080  --- IF [cmd 53: 5] go to #0081, else go to #0087
+
+#0084  --- one of the next 2 lines plays  [cmd 5]
+
+#0085  Misato ミサト  [voice 29918]
+        四号機
+
+#0086  Staff (female) ダミーさん  [voice 29951]
+        四号機
+
+#0091  --- one of the next 2 lines plays  [cmd 5]
+
+#0092  Misato ミサト  [voice 29919]
+        同市街地にて使徒と交戦を開始。
+
+#0093  Staff (female) ダミーさん  [voice 29952]
+        同市街地にて使徒と交戦を開始。
+
+#0094  --- IF [cmd 68] go to #0095, else go to #0108
+
+#0098  --- one of the next 2 lines plays  [cmd 5]
+
+#0099  Misato ミサト  [voice 29920]
+        パイロットの活躍により…
+
+#0100  Staff (female) ダミーさん  [voice 29953]
+        パイロットの活躍により…
+
+#0105  --- one of the next 2 lines plays  [cmd 5]
+
+#0106  Misato ミサト  [voice 29921]
+        見事、使徒の殲滅に成功しました。
+
+#0107  Staff (female) ダミーさん  [voice 29954]
+        見事、使徒の殲滅に成功しました。
+
+#0108  --- IF [cmd 69] go to #0109, else go to #0128
+
+#0112  --- one of the next 2 lines plays  [cmd 5]
+
+#0113  Misato ミサト  [voice 29922]
+        使徒の強攻によりパイロット達は
+        苦戦を強いられるも
+
+#0114  Staff (female) ダミーさん  [voice 29955]
+        使徒の強攻によりパイロット達は
+        苦戦を強いられるも
+
+#0119  --- one of the next 2 lines plays  [cmd 5]
+
+#0120  Misato ミサト  [voice 29923]
+        かろうじて、使徒殲滅に成功。
+
+#0121  Staff (female) ダミーさん  [voice 29956]
+        かろうじて、使徒殲滅に成功。
+
+#0125  --- one of the next 2 lines plays  [cmd 5]
+
+#0126  Misato ミサト  [voice 29924]
+        しかし、パイロットを失うという
+        致命的な損害を受けてしまいました。
+
+#0127  Staff (female) ダミーさん  [voice 29957]
+        しかし、パイロットを失うという
+        致命的な損害を受けてしまいました。
+
+#0130  --- one of the next 2 lines plays  [cmd 5]
+
+#0131  Misato ミサト  [voice 29925]
+        以上、報告を終了します。
+
+#0132  Staff (female) ダミーさん  [voice 29958]
+        以上、報告を終了します。
+
+#0134  --- IF [cmd 70] go to #0135, else go to #0149
+
+======================================================================
+N002  ラミエル登場 汎用
+======================================================================
+
+#0000  --- IF [cmd 73] go to #0001, else go to #0137
+
+#0004  --- one of the next 2 lines plays  [cmd 5]
+
+#0005  Misato ミサト  [voice 29959]
+        これより戦闘結果報告を行います。
+
+#0006  Staff (female) ダミーさん  [voice 29992]
+        これより戦闘結果報告を行います。
+
+#0010  --- one of the next 2 lines plays  [cmd 5]
+
+#0011  Misato ミサト
+        第$d使徒(angel00の使徒ナンバー音声を使いまわす)
+
+#0012  Staff (female) ダミーさん
+        第$d使徒(angel00の使徒ナンバー音声を使いまわす)
+
+#0018  --- one of the next 2 lines plays  [cmd 5]
+
+#0019  Misato ミサト  [voice 29975]
+        ラミエル
+
+#0020  Staff (female) ダミーさん  [voice 30008]
+        ラミエル
+
+#0024  --- one of the next 2 lines plays  [cmd 5]
+
+#0025  Misato ミサト  [voice 29976]
+        国連艦隊、新型エヴァの部品を搬送中、
+        太平洋上にて、突如使徒が出現。
+        襲撃を受けました。
+
+#0026  Staff (female) ダミーさん  [voice 30009]
+        国連艦隊、新型エヴァの部品を搬送中、
+        太平洋上にて、突如使徒が出現。
+        襲撃を受けました。
+
+#0036  --- one of the next 2 lines plays  [cmd 5]
+
+#0037  Misato ミサト  [voice 29977]
+        国連艦隊の戦闘記録分析結果により、
+        目標は一定距離内に侵入した外敵を、
+        加粒子砲で自動排除、展開されるＡＴフィールドは、
+        相転移空間を肉眼で確認出来る程、超強力なものでした。
+
+#0038  Staff (female) ダミーさん  [voice 30010]
+        国連艦隊の戦闘記録分析結果により、
+        目標は一定距離内に侵入した外敵を、
+        加粒子砲で自動排除、展開されるＡＴフィールドは、
+        相転移空間を肉眼で確認出来る程、超強力なものでした。
+
+#0042  --- one of the next 2 lines plays  [cmd 5]
+
+#0043  Misato ミサト  [voice 29978]
+        これを踏まえ、ポジトロンスナイパーライフルを使用した、
+        長距離からの一点狙撃する作戦を決行
+
+#0044  Staff (female) ダミーさん  [voice 30011]
+        これを踏まえ、ポジトロンスナイパーライフルを使用した、
+        長距離からの一点狙撃する作戦を決行
+
+#0046  --- one of the next 2 lines plays  [cmd 5]
+
+#0047  Misato ミサト  [voice 29979]
+        この作戦に参加した機体は…、
+
+#0048  Staff (female) ダミーさん  [voice 30012]
+        この作戦に参加した機体は…、
+
+#0049  --- IF [cmd 53: 2] go to #0050, else go to #0056
+
+#0053  --- one of the next 2 lines plays  [cmd 5]
+
+#0054  Misato ミサト  [voice 29980]
+        初号機
+
+#0055  Staff (female) ダミーさん  [voice 30013]
+        初号機
+
+#0056  --- IF [cmd 53: 36] go to #0057, else go to #0063
+
+#0060  --- one of the next 2 lines plays  [cmd 5]
+
+#0061  Misato ミサト  [voice 29980]
+        初号機
+
+#0062  Staff (female) ダミーさん  [voice 30013]
+        初号機
+
+#0063  --- IF [cmd 53: 3] go to #0064, else go to #0070
+
+#0067  --- one of the next 2 lines plays  [cmd 5]
+
+#0068  Misato ミサト  [voice 29981]
+        弐号機
+
+#0069  Staff (female) ダミーさん  [voice 30014]
+        弐号機
+
+#0070  --- IF [cmd 53: 1] go to #0071, else go to #0077
+
+#0074  --- one of the next 2 lines plays  [cmd 5]
+
+#0075  Misato ミサト  [voice 29982]
+        零号機
+
+#0076  Staff (female) ダミーさん  [voice 30015]
+        零号機
+
+#0077  --- IF [cmd 53: 4] go to #0078, else go to #0084
+
+#0081  --- one of the next 2 lines plays  [cmd 5]
+
+#0082  Misato ミサト  [voice 29983]
+        参号機
+
+#0083  Staff (female) ダミーさん  [voice 30016]
+        参号機
+
+#0084  --- IF [cmd 53: 5] go to #0085, else go to #0091
+
+#0088  --- one of the next 2 lines plays  [cmd 5]
+
+#0089  Misato ミサト  [voice 29984]
+        四号機
+
+#0090  Staff (female) ダミーさん  [voice 30017]
+        四号機
+
+#0094  --- one of the next 2 lines plays  [cmd 5]
+
+#0095  Misato ミサト  [voice 29985]
+        これにより、目標を第３新東京市にて迎撃
+
+#0096  Staff (female) ダミーさん  [voice 30018]
+        これにより、目標を第３新東京市にて迎撃
+
+#0097  --- IF [cmd 68] go to #0098, else go to #0111
+
+#0101  --- one of the next 2 lines plays  [cmd 5]
+
+#0102  Misato ミサト  [voice 29986]
+        パイロットの活躍により…
+
+#0103  Staff (female) ダミーさん  [voice 30019]
+        パイロットの活躍により…
+
+#0108  --- one of the next 2 lines plays  [cmd 5]
+
+#0109  Misato ミサト  [voice 29987]
+        見事、使徒の殲滅に成功しました。
+
+#0110  Staff (female) ダミーさん  [voice 30020]
+        見事、使徒の殲滅に成功しました。
+
+#0111  --- IF [cmd 69] go to #0112, else go to #0131
+
+#0115  --- one of the next 2 lines plays  [cmd 5]
+
+#0116  Misato ミサト  [voice 29988]
+        使徒の強攻によりパイロット達は
+        苦戦を強いられるも
+
+#0117  Staff (female) ダミーさん  [voice 30021]
+        使徒の強攻によりパイロット達は
+        苦戦を強いられるも
+
+#0122  --- one of the next 2 lines plays  [cmd 5]
+
+#0123  Misato ミサト  [voice 29989]
+        かろうじて、使徒殲滅に成功。
+
+#0124  Staff (female) ダミーさん  [voice 30022]
+        かろうじて、使徒殲滅に成功。
+
+#0128  --- one of the next 2 lines plays  [cmd 5]
+
+#0129  Misato ミサト  [voice 29990]
+        しかし、パイロットを失うという
+        致命的な損害を受けてしまいました。
+
+#0130  Staff (female) ダミーさん  [voice 30023]
+        しかし、パイロットを失うという
+        致命的な損害を受けてしまいました。
+
+#0133  --- one of the next 2 lines plays  [cmd 5]
+
+#0134  Misato ミサト  [voice 29991]
+        以上、報告を終了します。
+
+#0135  Staff (female) ダミーさん  [voice 30024]
+        以上、報告を終了します。
+
+#0137  --- IF [cmd 70] go to #0138, else go to #0152
+
+======================================================================
+N003  イスラフェル登場 ２回目 汎用
+======================================================================
+
+#0000  --- IF [cmd 68] go to #0001, else go to #0142
+
+#0004  --- one of the next 2 lines plays  [cmd 5]
+
+#0005  Misato ミサト  [voice 30025]
+        これより戦闘結果報告を行います。
+
+#0006  Staff (female) ダミーさん  [voice 30059]
+        これより戦闘結果報告を行います。
+
+#0010  --- one of the next 2 lines plays  [cmd 5]
+
+#0011  Misato ミサト
+        第$d使徒(angel00の使徒ナンバー音声を使いまわす)
+
+#0012  Staff (female) ダミーさん
+        第$d使徒(angel00の使徒ナンバー音声を使いまわす)
+
+#0016  --- one of the next 2 lines plays  [cmd 5]
+
+#0017  Misato ミサト  [voice 30041]
+        イスラフェル
+
+#0018  Staff (female) ダミーさん  [voice 30075]
+        イスラフェル
+
+#0024  --- one of the next 2 lines plays  [cmd 5]
+
+#0025  Misato ミサト  [voice 30042]
+        同時刻、エヴァでこれを上陸地点にて
+        阻止する作戦を立案し、これを実行。
+
+#0026  Staff (female) ダミーさん  [voice 30076]
+        同時刻、エヴァでこれを上陸地点にて
+        阻止する作戦を立案し、これを実行。
+
+#0031  --- one of the next 2 lines plays  [cmd 5]
+
+#0032  Misato ミサト  [voice 30043]
+        予定時刻、目標と戦闘開始。
+
+#0033  Staff (female) ダミーさん  [voice 30077]
+        予定時刻、目標と戦闘開始。
+
+#0038  --- one of the next 2 lines plays  [cmd 5]
+
+#0039  Misato ミサト  [voice 30044]
+        しかし、目標の分離攻撃により
+        エヴァ二体の連携は崩れ、
+
+#0040  Staff (female) ダミーさん  [voice 30078]
+        しかし、目標の分離攻撃により
+        エヴァ二体の連携は崩れ、
+
+#0045  --- one of the next 2 lines plays  [cmd 5]
+
+#0046  Misato ミサト  [voice 30045]
+        エヴァ初号機、敗退…。
+
+#0047  Staff (female) ダミーさん  [voice 30079]
+        エヴァ初号機、敗退…。
+
+#0052  --- one of the next 2 lines plays  [cmd 5]
+
+#0053  Misato ミサト  [voice 30046]
+        エヴァ弐号機、同じく敗退…。
+
+#0054  Staff (female) ダミーさん  [voice 30080]
+        エヴァ弐号機、同じく敗退…。
+
+#0059  --- one of the next 2 lines plays  [cmd 5]
+
+#0060  Misato ミサト  [voice 30047]
+        この時、目標は、国連軍の
+        Ｎ２地雷によって組織の２０％を損失。
+        侵攻を一時押さえる事になりました。
+
+#0061  Staff (female) ダミーさん  [voice 30081]
+        この時、目標は、国連軍の
+        Ｎ２地雷によって組織の２０％を損失。
+        侵攻を一時押さえる事になりました。
+
+#0065  --- one of the next 2 lines plays  [cmd 5]
+
+#0066  Misato ミサト  [voice 30048]
+        その間、２体のエヴァを使用した
+        同時荷重攻撃の作戦を立案。
+        作戦に使用された機体は…、
+
+#0067  Staff (female) ダミーさん  [voice 30082]
+        その間、２体のエヴァを使用した
+        同時荷重攻撃の作戦を立案。
+        作戦に使用された機体は…、
+
+#0069  --- IF [cmd 53: 2] go to #0070, else go to #0076
+
+#0073  --- one of the next 2 lines plays  [cmd 5]
+
+#0074  Misato ミサト  [voice 30049]
+        初号機
+
+#0075  Staff (female) ダミーさん  [voice 30083]
+        初号機
+
+#0076  --- IF [cmd 53: 3] go to #0077, else go to #0083
+
+#0080  --- one of the next 2 lines plays  [cmd 5]
+
+#0081  Misato ミサト  [voice 30050]
+        弐号機
+
+#0082  Staff (female) ダミーさん  [voice 30084]
+        弐号機
+
+#0083  --- IF [cmd 53: 1] go to #0084, else go to #0090
+
+#0087  --- one of the next 2 lines plays  [cmd 5]
+
+#0088  Misato ミサト  [voice 30051]
+        零号機
+
+#0089  Staff (female) ダミーさん  [voice 30085]
+        零号機
+
+#0090  --- IF [cmd 53: 4] go to #0091, else go to #0097
+
+#0094  --- one of the next 2 lines plays  [cmd 5]
+
+#0095  Misato ミサト  [voice 30052]
+        参号機
+
+#0096  Staff (female) ダミーさん  [voice 30086]
+        参号機
+
+#0097  --- IF [cmd 53: 5] go to #0098, else go to #0104
+
+#0101  --- one of the next 2 lines plays  [cmd 5]
+
+#0102  Misato ミサト  [voice 30053]
+        四号機
+
+#0103  Staff (female) ダミーさん  [voice 30087]
+        四号機
+
+#0109  --- one of the next 2 lines plays  [cmd 5]
+
+#0110  Misato ミサト  [voice 30054]
+        目標は第３新東京市に再侵攻し
+
+#0111  Staff (female) ダミーさん  [voice 30088]
+        目標は第３新東京市に再侵攻し
+
+#0117  --- one of the next 2 lines plays  [cmd 5]
+
+#0118  Misato ミサト  [voice 30055]
+        作戦開始後、再び一体に融合
+
+#0119  Staff (female) ダミーさん  [voice 30089]
+        作戦開始後、再び一体に融合
+
+#0125  --- one of the next 2 lines plays  [cmd 5]
+
+#0126  Misato ミサト  [voice 30056]
+        パイロットの同時荷重攻撃により…
+
+#0127  Staff (female) ダミーさん  [voice 30090]
+        パイロットの同時荷重攻撃により…
+
+#0133  --- one of the next 2 lines plays  [cmd 5]
+
+#0134  Misato ミサト  [voice 30057]
+        見事、使徒の殲滅に成功しました。
+
+#0135  Staff (female) ダミーさん  [voice 30091]
+        見事、使徒の殲滅に成功しました。
+
+#0138  --- one of the next 2 lines plays  [cmd 5]
+
+#0139  Misato ミサト  [voice 30058]
+        以上、報告を終了します。
+
+#0140  Staff (female) ダミーさん  [voice 30092]
+        以上、報告を終了します。
+
+#0142  --- IF [cmd 70] go to #0143, else go to #0157
+
+======================================================================
+N004  マトリエル登場 汎用
+======================================================================
+
+#0000  --- IF [cmd 73] go to #0001, else go to #0122
+
+#0004  --- one of the next 2 lines plays  [cmd 5]
+
+#0005  Misato ミサト  [voice 30093]
+        これより戦闘結果報告を行います。
+
+#0006  Staff (female) ダミーさん  [voice 30124]
+        これより戦闘結果報告を行います。
+
+#0010  --- one of the next 2 lines plays  [cmd 5]
+
+#0011  Misato ミサト
+        第$d使徒(angel00の使徒ナンバー音声を使いまわす)
+
+#0012  Staff (female) ダミーさん
+        第$d使徒(angel00の使徒ナンバー音声を使いまわす)
+
+#0018  --- one of the next 2 lines plays  [cmd 5]
+
+#0019  Misato ミサト  [voice 30109]
+        マトリエル
+
+#0020  Staff (female) ダミーさん  [voice 30140]
+        マトリエル
+
+#0024  --- one of the next 2 lines plays  [cmd 5]
+
+#0025  Misato ミサト  [voice 30110]
+        第３新東京市に襲来
+
+#0026  Staff (female) ダミーさん  [voice 30141]
+        第３新東京市に襲来
+
+#0032  --- one of the next 2 lines plays  [cmd 5]
+
+#0033  Misato ミサト  [voice 30111]
+        目標は、強力な溶解液を武器に市街地を侵攻
+
+#0034  Staff (female) ダミーさん  [voice 30142]
+        目標は、強力な溶解液を武器に市街地を侵攻
+
+#0036  --- one of the next 2 lines plays  [cmd 5]
+
+#0037  Misato ミサト  [voice 30112]
+        これを討つべく、エヴァンゲリオン、出動。
+        参戦したのは…
+
+#0038  Staff (female) ダミーさん  [voice 30143]
+        これを討つべく、エヴァンゲリオン、出動。
+        参戦したのは…
+
+#0040  --- IF [cmd 53: 2] go to #0041, else go to #0047
+
+#0044  --- one of the next 2 lines plays  [cmd 5]
+
+#0045  Misato ミサト  [voice 30113]
+        初号機
+
+#0046  Staff (female) ダミーさん  [voice 30144]
+        初号機
+
+#0047  --- IF [cmd 53: 36] go to #0048, else go to #0054
+
+#0051  --- one of the next 2 lines plays  [cmd 5]
+
+#0052  Misato ミサト  [voice 30113]
+        初号機
+
+#0053  Staff (female) ダミーさん  [voice 30144]
+        初号機
+
+#0054  --- IF [cmd 53: 3] go to #0055, else go to #0061
+
+#0058  --- one of the next 2 lines plays  [cmd 5]
+
+#0059  Misato ミサト  [voice 30114]
+        弐号機
+
+#0060  Staff (female) ダミーさん  [voice 30145]
+        弐号機
+
+#0061  --- IF [cmd 53: 1] go to #0062, else go to #0068
+
+#0065  --- one of the next 2 lines plays  [cmd 5]
+
+#0066  Misato ミサト  [voice 30115]
+        零号機
+
+#0067  Staff (female) ダミーさん  [voice 30146]
+        零号機
+
+#0068  --- IF [cmd 53: 4] go to #0069, else go to #0075
+
+#0072  --- one of the next 2 lines plays  [cmd 5]
+
+#0073  Misato ミサト  [voice 30116]
+        参号機
+
+#0074  Staff (female) ダミーさん  [voice 30147]
+        参号機
+
+#0075  --- IF [cmd 53: 5] go to #0076, else go to #0082
+
+#0079  --- one of the next 2 lines plays  [cmd 5]
+
+#0080  Misato ミサト  [voice 30117]
+        四号機
+
+#0081  Staff (female) ダミーさん  [voice 30148]
+        四号機
+
+#0082  --- IF [cmd 68] go to #0083, else go to #0096
+
+#0086  --- one of the next 2 lines plays  [cmd 5]
+
+#0087  Misato ミサト  [voice 30118]
+        パイロットの活躍により…
+
+#0088  Staff (female) ダミーさん  [voice 30149]
+        パイロットの活躍により…
+
+#0093  --- one of the next 2 lines plays  [cmd 5]
+
+#0094  Misato ミサト  [voice 30119]
+        見事、使徒の殲滅に成功しました。
+
+#0095  Staff (female) ダミーさん  [voice 30150]
+        見事、使徒の殲滅に成功しました。
+
+#0096  --- IF [cmd 69] go to #0097, else go to #0116
+
+#0100  --- one of the next 2 lines plays  [cmd 5]
+
+#0101  Misato ミサト  [voice 30120]
+        使徒の強攻によりパイロット達は
+        苦戦を強いられるも
+
+#0102  Staff (female) ダミーさん  [voice 30151]
+        使徒の強攻によりパイロット達は
+        苦戦を強いられるも
+
+#0107  --- one of the next 2 lines plays  [cmd 5]
+
+#0108  Misato ミサト  [voice 30121]
+        かろうじて、使徒殲滅に成功。
+
+#0109  Staff (female) ダミーさん  [voice 30152]
+        かろうじて、使徒殲滅に成功。
+
+#0113  --- one of the next 2 lines plays  [cmd 5]
+
+#0114  Misato ミサト  [voice 30122]
+        しかし、パイロットを失うという
+        致命的な損害を受けてしまいました。
+
+#0115  Staff (female) ダミーさん  [voice 30153]
+        しかし、パイロットを失うという
+        致命的な損害を受けてしまいました。
+
+#0118  --- one of the next 2 lines plays  [cmd 5]
+
+#0119  Misato ミサト  [voice 30123]
+        以上、報告を終了します。
+
+#0120  Staff (female) ダミーさん  [voice 30154]
+        以上、報告を終了します。
+
+#0122  --- IF [cmd 70] go to #0123, else go to #0137
+
+======================================================================
+N005  ゼルエル登場 汎用
+======================================================================
+
+#0000  --- IF [cmd 73] go to #0001, else go to #0127
+
+#0004  --- one of the next 2 lines plays  [cmd 5]
+
+#0005  Misato ミサト  [voice 30155]
+        これより戦闘結果報告を行います。
+
+#0006  Staff (female) ダミーさん  [voice 30186]
+        これより戦闘結果報告を行います。
+
+#0010  --- one of the next 2 lines plays  [cmd 5]
+
+#0011  Misato ミサト
+        第$d使徒(angel00の使徒ナンバー音声を使いまわす)
+
+#0012  Staff (female) ダミーさん
+        第$d使徒(angel00の使徒ナンバー音声を使いまわす)
+
+#0016  --- one of the next 2 lines plays  [cmd 5]
+
+#0017  Misato ミサト  [voice 30171]
+        ゼルエル
+
+#0018  Staff (female) ダミーさん  [voice 30202]
+        ゼルエル
+
+#0022  --- one of the next 2 lines plays  [cmd 5]
+
+#0023  Misato ミサト  [voice 30172]
+        第３新東京市に襲来
+
+#0024  Staff (female) ダミーさん  [voice 30203]
+        第３新東京市に襲来
+
+#0032  --- one of the next 2 lines plays  [cmd 5]
+
+#0033  Misato ミサト  [voice 30173]
+        防衛線にて迎撃システムにより交戦するが、
+
+#0034  Staff (female) ダミーさん  [voice 30204]
+        防衛線にて迎撃システムにより交戦するが、
+
+#0039  --- one of the next 2 lines plays  [cmd 5]
+
+#0040  Misato ミサト  [voice 30174]
+        目標は、驚異的な破壊力を持ってこれを一掃、
+
+#0041  Staff (female) ダミーさん  [voice 30205]
+        目標は、驚異的な破壊力を持ってこれを一掃、
+
+#0045  --- one of the next 2 lines plays  [cmd 5]
+
+#0046  Misato ミサト  [voice 30175]
+        ただちにエヴァを出撃させ、市街地にて目標と交戦、
+        本作戦に出動したエヴァは…
+
+#0047  Staff (female) ダミーさん  [voice 30206]
+        ただちにエヴァを出撃させ、市街地にて目標と交戦、
+        本作戦に出動したエヴァは…
+
+#0048  --- IF [cmd 53: 2] go to #0049, else go to #0056
+
+#0053  --- one of the next 2 lines plays  [cmd 5]
+
+#0054  Misato ミサト  [voice 30176]
+        初号機
+
+#0055  Staff (female) ダミーさん  [voice 30207]
+        初号機
+
+#0056  --- IF [cmd 53: 36] go to #0057, else go to #0063
+
+#0060  --- one of the next 2 lines plays  [cmd 5]
+
+#0061  Misato ミサト  [voice 30176]
+        初号機
+
+#0062  Staff (female) ダミーさん  [voice 30207]
+        初号機
+
+#0063  --- IF [cmd 53: 3] go to #0064, else go to #0070
+
+#0067  --- one of the next 2 lines plays  [cmd 5]
+
+#0068  Misato ミサト  [voice 30177]
+        弐号機
+
+#0069  Staff (female) ダミーさん  [voice 30208]
+        弐号機
+
+#0070  --- IF [cmd 53: 1] go to #0071, else go to #0077
+
+#0074  --- one of the next 2 lines plays  [cmd 5]
+
+#0075  Misato ミサト  [voice 30178]
+        零号機
+
+#0076  Staff (female) ダミーさん  [voice 30209]
+        零号機
+
+#0077  --- IF [cmd 53: 4] go to #0078, else go to #0084
+
+#0081  --- one of the next 2 lines plays  [cmd 5]
+
+#0082  Misato ミサト  [voice 30179]
+        参号機
+
+#0083  Staff (female) ダミーさん  [voice 30210]
+        参号機
+
+#0084  --- IF [cmd 53: 5] go to #0085, else go to #0091
+
+#0088  --- one of the next 2 lines plays  [cmd 5]
+
+#0089  Misato ミサト  [voice 30180]
+        四号機
+
+#0090  Staff (female) ダミーさん  [voice 30211]
+        四号機
+
+#0091  --- IF [cmd 68] go to #0092, else go to #8979
+
+#0097  --- one of the next 2 lines plays  [cmd 5]
+
+#0098  Misato ミサト  [voice 30181]
+        驚異的な攻撃力を持つ使徒に対し
+        必死の応戦を行い、
+
+#0099  Staff (female) ダミーさん  [voice 30212]
+        驚異的な攻撃力を持つ使徒に対し
+        必死の応戦を行い、
+
+#0103  --- IF [cmd 68] go to #0104, else go to #0109
+
+#0106  --- one of the next 2 lines plays  [cmd 5]
+
+#0107  Misato ミサト  [voice 30182]
+        見事、使徒の殲滅に成功しました。
+
+#0108  Staff (female) ダミーさん  [voice 30213]
+        見事、使徒の殲滅に成功しました。
+
+#0109  --- IF [cmd 69] go to #0110, else go to #0121
+
+#0112  --- one of the next 2 lines plays  [cmd 5]
+
+#0113  Misato ミサト  [voice 30183]
+        かろうじて、使徒殲滅に成功。
+
+#0114  Staff (female) ダミーさん  [voice 30214]
+        かろうじて、使徒殲滅に成功。
+
+#0118  --- one of the next 2 lines plays  [cmd 5]
+
+#0119  Misato ミサト  [voice 30184]
+        しかし、パイロットを失うという
+        致命的な損害を受けてしまいました。
+
+#0120  Staff (female) ダミーさん  [voice 30215]
+        しかし、パイロットを失うという
+        致命的な損害を受けてしまいました。
+
+#0123  --- one of the next 2 lines plays  [cmd 5]
+
+#0124  Misato ミサト  [voice 30185]
+        以上、報告を終了します。
+
+#0125  Staff (female) ダミーさん  [voice 30216]
+        以上、報告を終了します。
+
+#0127  --- IF [cmd 70] go to #0128, else go to #0143
+
+======================================================================
+N006  アルミサエル登場 汎用
+======================================================================
+
+#0000  --- IF [cmd 73] go to #0001, else go to #0167
+
+#0004  --- one of the next 2 lines plays  [cmd 5]
+
+#0005  Misato ミサト  [voice 30217]
+        これより戦闘結果報告を行います。
+
+#0006  Staff (female) ダミーさん  [voice 30254]
+        これより戦闘結果報告を行います。
+
+#0010  --- one of the next 2 lines plays  [cmd 5]
+
+#0011  Misato ミサト
+        第$d使徒(angel00の使徒ナンバー音声を使いまわす)
+
+#0012  Staff (female) ダミーさん
+        第$d使徒(angel00の使徒ナンバー音声を使いまわす)
+
+#0016  --- one of the next 2 lines plays  [cmd 5]
+
+#0017  Misato ミサト  [voice 30233]
+        アルミサエル
+
+#0018  Staff (female) ダミーさん  [voice 30270]
+        アルミサエル
+
+#0024  --- one of the next 2 lines plays  [cmd 5]
+
+#0025  Misato ミサト  [voice 30234]
+        第３新東京市に襲来
+
+#0026  Staff (female) ダミーさん  [voice 30271]
+        第３新東京市に襲来
+
+#0030  --- one of the next 2 lines plays  [cmd 5]
+
+#0031  Misato ミサト  [voice 30235]
+        目標は、ＡＴフィールドの反応は
+        あるものの、青からオレンジへと
+        パターンの変化が周期的に観測され、
+
+#0032  Staff (female) ダミーさん  [voice 30272]
+        目標は、ＡＴフィールドの反応は
+        あるものの、青からオレンジへと
+        パターンの変化が周期的に観測され、
+
+#0036  --- one of the next 2 lines plays  [cmd 5]
+
+#0037  Misato ミサト  [voice 30236]
+        マギは回答不能を提示…。
+
+#0038  Staff (female) ダミーさん  [voice 30273]
+        マギは回答不能を提示…。
+
+#0042  --- one of the next 2 lines plays  [cmd 5]
+
+#0043  Misato ミサト  [voice 30237]
+        目標のデータが少ない上に、不明な点も多く、
+        目標の動きもない事から膠着状態が続きました。
+
+#0044  Staff (female) ダミーさん  [voice 30274]
+        目標のデータが少ない上に、不明な点も多く、
+        目標の動きもない事から膠着状態が続きました。
+
+#0048  --- one of the next 2 lines plays  [cmd 5]
+
+#0049  Misato ミサト  [voice 30238]
+        しかし、目標はその形態を変化。
+        その後、ゆっくりと移動を開始。
+
+#0050  Staff (female) ダミーさん  [voice 30275]
+        しかし、目標はその形態を変化。
+        その後、ゆっくりと移動を開始。
+
+#0054  --- one of the next 2 lines plays  [cmd 5]
+
+#0055  Misato ミサト  [voice 30239]
+        これと同時にエヴァンゲリオン、起動。
+        参戦したのは…、
+
+#0056  Staff (female) ダミーさん  [voice 30276]
+        これと同時にエヴァンゲリオン、起動。
+        参戦したのは…、
+
+#0058  --- IF [cmd 53: 2] go to #0059, else go to #0065
+
+#0062  --- one of the next 2 lines plays  [cmd 5]
+
+#0063  Misato ミサト  [voice 30240]
+        初号機
+
+#0064  Staff (female) ダミーさん  [voice 30277]
+        初号機
+
+#0065  --- IF [cmd 53: 36] go to #0066, else go to #0072
+
+#0069  --- one of the next 2 lines plays  [cmd 5]
+
+#0070  Misato ミサト  [voice 30240]
+        初号機
+
+#0071  Staff (female) ダミーさん  [voice 30277]
+        初号機
+
+#0072  --- IF [cmd 53: 3] go to #0073, else go to #0079
+
+#0076  --- one of the next 2 lines plays  [cmd 5]
+
+#0077  Misato ミサト  [voice 30241]
+        弐号機
+
+#0078  Staff (female) ダミーさん  [voice 30278]
+        弐号機
+
+#0079  --- IF [cmd 53: 1] go to #0080, else go to #0086
+
+#0083  --- one of the next 2 lines plays  [cmd 5]
+
+#0084  Misato ミサト  [voice 30242]
+        零号機
+
+#0085  Staff (female) ダミーさん  [voice 30279]
+        零号機
+
+#0086  --- IF [cmd 53: 4] go to #0087, else go to #0093
+
+#0090  --- one of the next 2 lines plays  [cmd 5]
+
+#0091  Misato ミサト  [voice 30243]
+        参号機
+
+#0092  Staff (female) ダミーさん  [voice 30280]
+        参号機
+
+#0093  --- IF [cmd 53: 5] go to #0094, else go to #0100
+
+#0097  --- one of the next 2 lines plays  [cmd 5]
+
+#0098  Misato ミサト  [voice 30244]
+        四号機
+
+#0099  Staff (female) ダミーさん  [voice 30281]
+        四号機
+
+#0102  --- one of the next 2 lines plays  [cmd 5]
+
+#0103  Misato ミサト  [voice 30245]
+        敵の攻撃方法が不明のまま
+        出撃という運びとなり、
+        接近戦を避けつつ交戦。
+
+#0104  Staff (female) ダミーさん  [voice 30282]
+        敵の攻撃方法が不明のまま
+        出撃という運びとなり、
+        接近戦を避けつつ交戦。
+
+#0105  --- IF [cmd 68] go to #0106, else go to #0123
+
+#0111  --- one of the next 2 lines plays  [cmd 5]
+
+#0112  Misato ミサト  [voice 30246]
+        本作戦は長期戦となり、
+        パイロットは苦戦を強いられるが
+
+#0113  Staff (female) ダミーさん  [voice 30283]
+        本作戦は長期戦となり、
+        パイロットは苦戦を強いられるが
+
+#0120  --- one of the next 2 lines plays  [cmd 5]
+
+#0121  Misato ミサト  [voice 30247]
+        無事、作戦は完遂され、
+        使徒は殲滅しました。
+
+#0122  Staff (female) ダミーさん  [voice 30284]
+        無事、作戦は完遂され、
+        使徒は殲滅しました。
+
+#0123  --- IF [cmd 69] go to #0124, else go to #0161
+
+#0129  --- one of the next 2 lines plays  [cmd 5]
+
+#0130  Misato ミサト  [voice 30248]
+        しかし、突如として目標はエヴァに接触。
+        機体への侵食を開始。
+
+#0131  Staff (female) ダミーさん  [voice 30285]
+        しかし、突如として目標はエヴァに接触。
+        機体への侵食を開始。
+
+#0138  --- one of the next 2 lines plays  [cmd 5]
+
+#0139  Misato ミサト  [voice 30249]
+        目標はエヴァ及び、パイロットと生体融合を果たし、
+        分離不能と判断されました。
+
+#0140  Staff (female) ダミーさん  [voice 30286]
+        目標はエヴァ及び、パイロットと生体融合を果たし、
+        分離不能と判断されました。
+
+#0144  --- one of the next 2 lines plays  [cmd 5]
+
+#0145  Misato ミサト  [voice 30250]
+        結果、機体を破棄し、
+        使徒殲滅のために自爆装置を発動
+
+#0146  Staff (female) ダミーさん  [voice 30287]
+        結果、機体を破棄し、
+        使徒殲滅のために自爆装置を発動
+
+#0152  --- one of the next 2 lines plays  [cmd 5]
+
+#0153  Misato ミサト  [voice 30251]
+        機体とともに、目標は殲滅…。
+
+#0154  Staff (female) ダミーさん  [voice 30288]
+        機体とともに、目標は殲滅…。
+
+#0158  --- one of the next 2 lines plays  [cmd 5]
+
+#0159  Misato ミサト  [voice 30252]
+        続いて、パイロットの死亡も確認されました…。
+
+#0160  Staff (female) ダミーさん  [voice 30289]
+        続いて、パイロットの死亡も確認されました…。
+
+#0163  --- one of the next 2 lines plays  [cmd 5]
+
+#0164  Misato ミサト  [voice 30253]
+        以上、報告を終わります。
+
+#0165  Staff (female) ダミーさん  [voice 30290]
+        以上、報告を終わります。
+
+#0167  --- IF [cmd 70] go to #0168, else go to #0182
+
+======================================================================
+N007  ダブリス登場 特殊
+======================================================================
+
+#0000  --- IF [cmd 74] go to #0001, else go to #0101
+
+#0004  --- one of the next 2 lines plays  [cmd 5]
+
+#0005  Misato ミサト  [voice 30291]
+        これより戦闘結果報告を行います。
+
+#0006  Staff (female) ダミーさん  [voice 30319]
+        これより戦闘結果報告を行います。
+
+#0010  --- one of the next 2 lines plays  [cmd 5]
+
+#0011  Misato ミサト
+        第$d使徒(angel00の使徒ナンバー音声を使いまわす)
+
+#0012  Staff (female) ダミーさん
+        第$d使徒(angel00の使徒ナンバー音声を使いまわす)
+
+#0016  --- one of the next 2 lines plays  [cmd 5]
+
+#0017  Misato ミサト  [voice 30307]
+        タブリス
+
+#0018  Staff (female) ダミーさん  [voice 30335]
+        タブリス
+
+#0022  --- one of the next 2 lines plays  [cmd 5]
+
+#0023  Misato ミサト  [voice 30308]
+        セントラルドグマに突如出現した使徒の正体は、
+
+#0024  Staff (female) ダミーさん  [voice 30336]
+        セントラルドグマに突如出現した使徒の正体は、
+
+#0030  --- one of the next 2 lines plays  [cmd 5]
+
+#0031  Misato ミサト  [voice 30309]
+        フィフス・チルドレン
+        「渚・カヲル」であることが判明。
+
+#0032  Staff (female) ダミーさん  [voice 30337]
+        フィフス・チルドレン
+        「渚・カヲル」であることが判明。
+
+#0038  --- one of the next 2 lines plays  [cmd 5]
+
+#0039  Misato ミサト  [voice 30310]
+        目標はエヴァ弐号機を操り、
+        ターミナルドグマを目指して侵攻しました。
+
+#0040  Staff (female) ダミーさん  [voice 30338]
+        目標はエヴァ弐号機を操り、
+        ターミナルドグマ目指して侵攻しました。
+
+#0046  --- one of the next 2 lines plays  [cmd 5]
+
+#0047  Misato ミサト  [voice 30311]
+        初号機パイロット、碇シンジが目標を追撃。
+
+#0048  Staff (female) ダミーさん  [voice 30339]
+        初号機パイロット、碇シンジが目標を追撃。
+
+#0052  --- one of the next 2 lines plays  [cmd 5]
+
+#0053  Misato ミサト  [voice 30312]
+        接触に成功し、目標に対し説得を試みます。
+
+#0054  Staff (female) ダミーさん  [voice 30340]
+        接触に成功し、目標に対し説得を試みます。
+
+#0055  --- IF [cmd 71] go to #0056, else go to #0078
+
+#0061  --- one of the next 2 lines plays  [cmd 5]
+
+#0062  Misato ミサト  [voice 30313]
+        結果、碇シンジによる、目標の説得に成功。
+
+#0063  Staff (female) ダミーさん  [voice 30341]
+        結果、碇シンジによる、目標の説得に成功。
+
+#0069  --- one of the next 2 lines plays  [cmd 5]
+
+#0070  Misato ミサト  [voice 30314]
+        以後「渚・カヲル」は従来通り、
+
+#0071  Staff (female) ダミーさん  [voice 30342]
+        以後「渚・カヲル」は従来通り、
+
+#0075  --- one of the next 2 lines plays  [cmd 5]
+
+#0076  Misato ミサト  [voice 30315]
+        フィフス・チルドレン、
+        エヴァパイロットとして存続する
+        ことになりました。
+
+#0077  Staff (female) ダミーさん  [voice 30343]
+        フィフス・チルドレン、
+        エヴァパイロットとして存続する
+        ことになりました。
+
+#0078  --- IF [cmd 72] go to #0079, else go to #0095
+
+#0084  --- one of the next 2 lines plays  [cmd 5]
+
+#0085  Misato ミサト  [voice 30316]
+        しかし、目標の説得に失敗し、
+
+#0086  Staff (female) ダミーさん  [voice 30344]
+        しかし、目標の説得に失敗し、
+
+#0092  --- one of the next 2 lines plays  [cmd 5]
+
+#0093  Misato ミサト  [voice 30317]
+        初号機により目標を殲滅…。
+
+#0094  Staff (female) ダミーさん  [voice 30345]
+        初号機により目標を殲滅しました。
+
+#0097  --- one of the next 2 lines plays  [cmd 5]
+
+#0098  Misato ミサト  [voice 30318]
+        以上、報告を終わります。
+
+#0099  Staff (female) ダミーさん  [voice 30346]
+        以上、報告を終わります。
+
+#0101  --- IF [cmd 70] go to #0102, else go to #0126
+
+======================================================================
+N008  ガギエル登場 特殊
+======================================================================
+
+#0000  --- IF [cmd 68] go to #0001, else go to #0094
+
+#0004  --- one of the next 2 lines plays  [cmd 5]
+
+#0005  Misato ミサト  [voice 30347]
+        これより戦闘結果報告を行います。
+
+#0006  Staff (female) ダミーさん  [voice 30373]
+        これより戦闘結果報告を行います。
+
+#0010  --- one of the next 2 lines plays  [cmd 5]
+
+#0011  Misato ミサト
+        第$d使徒(angel00の使徒ナンバー音声を使いまわす)
+
+#0012  Staff (female) ダミーさん
+        第$d使徒(angel00の使徒ナンバー音声を使いまわす)
+
+#0018  --- one of the next 2 lines plays  [cmd 5]
+
+#0019  Misato ミサト  [voice 30363]
+        ガギエル
+
+#0020  Staff (female) ダミーさん  [voice 30389]
+        ガギエル
+
+#0026  --- one of the next 2 lines plays  [cmd 5]
+
+#0027  Misato ミサト  [voice 30364]
+        目標はエヴァ弐号機を輸送中の
+        太平洋国連艦隊を襲撃。
+
+#0028  Staff (female) ダミーさん  [voice 30390]
+        目標はエヴァ弐号機を輸送中の
+        太平洋国連艦隊を襲撃。
+
+#0030  --- IF [cmd 22: Shinji] go to #0031, else go to #0033
+
+#0033  --- IF [cmd 22: Shinji] go to #0036, else go to #0034
+
+#0038  --- one of the next 2 lines plays  [cmd 5]
+
+#0039  Misato ミサト  [voice 30365]
+        これに対し、セカンド・チルドレン
+        惣流・アスカ・ラングレーは、
+
+#0040  Staff (female) ダミーさん  [voice 30391]
+        これに対し、セカンド・チルドレン
+        惣流・アスカ・ラングレーは、
+
+#0046  --- one of the next 2 lines plays  [cmd 5]
+
+#0047  Misato ミサト  [voice 30366]
+        エヴァ弐号機を起動し、応戦します。
+
+#0048  Staff (female) ダミーさん  [voice 30392]
+        エヴァ弐号機を起動し、応戦します。
+
+#0054  --- one of the next 2 lines plays  [cmd 5]
+
+#0055  Misato ミサト  [voice 30367]
+        しかし、Ｂ型装備による、最悪の
+        水中戦を強いられることになりました。
+
+#0056  Staff (female) ダミーさん  [voice 30393]
+        しかし、Ｂ型装備による、最悪の
+        水中戦を強いられることになりました。
+
+#0061  --- one of the next 2 lines plays  [cmd 5]
+
+#0062  Misato ミサト  [voice 30368]
+        この危機的状況を打破するため、
+
+#0063  Staff (female) ダミーさん  [voice 30394]
+        この危機的状況を打破するため、
+
+#0069  --- one of the next 2 lines plays  [cmd 5]
+
+#0070  Misato ミサト  [voice 30369]
+        国連残存戦艦二隻による
+        零距離射撃作戦を試みます。
+
+#0071  Staff (female) ダミーさん  [voice 30395]
+        国連残存戦艦二隻による
+        零距離射撃作戦を試みます。
+
+#0077  --- one of the next 2 lines plays  [cmd 5]
+
+#0078  Misato ミサト  [voice 30370]
+        作戦要綱は、弐号機が目標の口を開口
+        全艦を突入させ、艦首主砲塔の直接砲撃の後
+        さらに自爆
+
+#0079  Staff (female) ダミーさん  [voice 30396]
+        作戦要綱は、弐号機が目標の口を開口
+        全艦を突入させ、艦首主砲塔の直接砲撃の後
+        さらに自爆
+
+#0085  --- one of the next 2 lines plays  [cmd 5]
+
+#0086  Misato ミサト  [voice 30371]
+        国連軍からの協力を得ながらも、
+        かろうじて使徒を撃破する事に成功しました
+
+#0087  Staff (female) ダミーさん  [voice 30397]
+        国連軍からの協力を得ながらも、
+        かろうじて使徒を迎撃する事に成功しました
+
+#0090  --- one of the next 2 lines plays  [cmd 5]
+
+#0091  Misato ミサト  [voice 30372]
+        以上、報告を終わります。
+
+#0092  Staff (female) ダミーさん  [voice 30398]
+        以上、報告を終わります。
+
+#0094  --- IF [cmd 70] go to #0095, else go to #0139
+
+#0104  --- IF [cmd 22: Shinji] go to #0105, else go to #0107
+
+#0107  --- IF [cmd 22: Shinji] go to #0110, else go to #0108
+
+======================================================================
+N009  サンダルフォン登場 特殊
+======================================================================
+
+#0000  --- IF [cmd 68] go to #0001, else go to #0087
+
+#0004  --- one of the next 2 lines plays  [cmd 5]
+
+#0005  Misato ミサト  [voice 30399]
+        これより、Ａ－１７、
+        使徒捕獲作戦の結果報告を行います。
+
+#0006  Staff (female) ダミーさん  [voice 30425]
+        これより、Ａ－１７、
+        使徒捕獲作戦の結果報告を行います。
+
+#0010  --- one of the next 2 lines plays  [cmd 5]
+
+#0011  Misato ミサト  [voice 30400]
+        浅間山火口内にて発見された使徒を捕獲するため
+
+#0012  Staff (female) ダミーさん  [voice 30426]
+        浅間山火口内にて発見された使徒を捕獲するため
+
+#0016  --- one of the next 2 lines plays  [cmd 5]
+
+#0017  Misato ミサト  [voice 30401]
+        エヴァ弐号機で火口内に沈降、
+        目標への接触を図りました。
+
+#0018  Staff (female) ダミーさん  [voice 30427]
+        エヴァ弐号機で火口内に沈降、
+        目標への接触を図りました。
+
+#0024  --- one of the next 2 lines plays  [cmd 5]
+
+#0025  Misato ミサト
+        第$d使徒(angel00の使徒ナンバー音声を使いまわす)
+
+#0026  Staff (female) ダミーさん
+        第$d使徒(angel00の使徒ナンバー音声を使いまわす)
+
+#0030  --- one of the next 2 lines plays  [cmd 5]
+
+#0031  Misato ミサト  [voice 30417]
+        サンダルフォン
+
+#0032  Staff (female) ダミーさん  [voice 30443]
+        サンダルフォン
+
+#0036  --- one of the next 2 lines plays  [cmd 5]
+
+#0037  Misato ミサト  [voice 30418]
+        深度１７８０ｍにて、目標を発見。
+
+#0038  Staff (female) ダミーさん  [voice 30444]
+        深度１７８０ｍにて、目標を発見。
+
+#0044  --- one of the next 2 lines plays  [cmd 5]
+
+#0045  Misato ミサト  [voice 30419]
+        捕獲を試みますが、孵化が予想より早く失敗し、
+
+#0046  Staff (female) ダミーさん  [voice 30445]
+        捕獲を試みますが、孵化が予想より早く失敗し、
+
+#0056  --- one of the next 2 lines plays  [cmd 5]
+
+#0057  Misato ミサト  [voice 30420]
+        作戦を使徒殲滅に変更します。
+
+#0058  Staff (female) ダミーさん  [voice 30446]
+        作戦を使徒殲滅に変更します。
+
+#0064  --- one of the next 2 lines plays  [cmd 5]
+
+#0065  Misato ミサト  [voice 30421]
+        高温高圧という不利な状況下での
+        戦闘に苦戦を強いられますが、
+
+#0066  Staff (female) ダミーさん  [voice 30447]
+        高温高圧という不利な状況下での
+        戦闘に苦戦を強いられますが、
+
+#0070  --- one of the next 2 lines plays  [cmd 5]
+
+#0071  Misato ミサト  [voice 30422]
+        冷却液による熱膨張を利用した攻撃を敢行し、
+
+#0072  Staff (female) ダミーさん  [voice 30448]
+        冷却液による熱膨張を利用した攻撃を敢行し、
+
+#0078  --- one of the next 2 lines plays  [cmd 5]
+
+#0079  Misato ミサト  [voice 30423]
+        使徒殲滅に成功します。
+
+#0080  Staff (female) ダミーさん  [voice 30449]
+        使徒殲滅に成功します。
+
+#0083  --- one of the next 2 lines plays  [cmd 5]
+
+#0084  Misato ミサト  [voice 30424]
+        以上、報告を終わります。
+
+#0085  Staff (female) ダミーさん  [voice 30450]
+        以上、報告を終わります。
+
+#0087  --- IF [cmd 70] go to #0088, else go to #0122
+
+======================================================================
+N010  サハクィエル登場 特殊
+======================================================================
+
+#0000  --- IF [cmd 73] go to #0001, else go to #0109
+
+#0004  --- one of the next 2 lines plays  [cmd 5]
+
+#0005  Misato ミサト  [voice 30451]
+        これより戦闘結果報告を行います。
+
+#0006  Staff (female) ダミーさん  [voice 30488]
+        これより戦闘結果報告を行います。
+
+#0010  --- one of the next 2 lines plays  [cmd 5]
+
+#0011  Misato ミサト
+        第$d使徒(angel00の使徒ナンバー音声を使いまわす)
+
+#0012  Staff (female) ダミーさん
+        第$d使徒(angel00の使徒ナンバー音声を使いまわす)
+
+#0016  --- one of the next 2 lines plays  [cmd 5]
+
+#0017  Misato ミサト  [voice 30467]
+        サハクィエル
+
+#0018  Staff (female) ダミーさん  [voice 30504]
+        サハクィエル
+
+#0024  --- one of the next 2 lines plays  [cmd 5]
+
+#0025  Misato ミサト  [voice 30468]
+        インド洋上空衛星軌道上に目標を発見
+
+#0026  Staff (female) ダミーさん  [voice 30505]
+        インド洋上空衛星軌道上に目標を発見
+
+#0030  --- one of the next 2 lines plays  [cmd 5]
+
+#0031  Misato ミサト  [voice 30469]
+        Ｎ２航空爆雷の効果も空しく
+
+#0032  Staff (female) ダミーさん  [voice 30506]
+        Ｎ２航空爆雷の効果も空しく
+
+#0038  --- one of the next 2 lines plays  [cmd 5]
+
+#0039  Misato ミサト  [voice 30470]
+        目標は誤差修正しながら、
+        組織の一部を落下させ攻撃開始
+
+#0040  Staff (female) ダミーさん  [voice 30507]
+        目標は誤差修正しながら、
+        組織の一部を落下させ攻撃開始
+
+#0046  --- one of the next 2 lines plays  [cmd 5]
+
+#0047  Misato ミサト  [voice 30471]
+        ネルフ権限における特別宣言Ｄ－１７
+        を発令し、半径５０キロメートルの
+        全市民の避難を行う
+
+#0048  Staff (female) ダミーさん  [voice 30508]
+        ネルフ権限における特別宣言Ｄ－１７
+        を発令し、半径５０キロメートルの
+        全市民の避難を行う
+
+#0054  --- one of the next 2 lines plays  [cmd 5]
+
+#0055  Misato ミサト  [voice 30472]
+        予測通り、目標は
+        第３新東京市を目掛け、降下
+
+#0056  Staff (female) ダミーさん  [voice 30509]
+        予測通り、目標は
+        第３新東京市を目掛け、降下
+
+#0060  --- one of the next 2 lines plays  [cmd 5]
+
+#0061  Misato ミサト  [voice 30473]
+        成層圏より飛来する目標に対し
+
+#0062  Staff (female) ダミーさん  [voice 30510]
+        成層圏より飛来する目標に対し
+
+#0066  --- one of the next 2 lines plays  [cmd 5]
+
+#0067  Misato ミサト  [voice 30474]
+        エヴァによる直接要撃を試みました。
+
+#0068  Staff (female) ダミーさん  [voice 30511]
+        エヴァによる直接要撃を試みました。
+
+#0069  --- IF [cmd 68] go to #0070, else go to #0086
+
+#0075  --- one of the next 2 lines plays  [cmd 5]
+
+#0076  Misato ミサト  [voice 30475]
+        エヴァは見事使徒を受け止め
+
+#0077  Staff (female) ダミーさん  [voice 30512]
+        エヴァは見事使徒を受け止め
+
+#0083  --- one of the next 2 lines plays  [cmd 5]
+
+#0084  Misato ミサト  [voice 30476]
+        使徒殲滅に成功しました。
+
+#0085  Staff (female) ダミーさん  [voice 30513]
+        使徒殲滅に成功しました。
+
+#0086  --- IF [cmd 69] go to #0087, else go to #0103
+
+#0094  --- one of the next 2 lines plays  [cmd 5]
+
+#0095  Misato ミサト  [voice 30477]
+        エヴァは見事使徒を受け止め
+        使徒殲滅に成功しましたが
+
+#0096  Staff (female) ダミーさん  [voice 30514]
+        エヴァは見事使徒を受け止め
+        使徒殲滅に成功しましたが
+
+#0100  --- one of the next 2 lines plays  [cmd 5]
+
+#0101  Misato ミサト  [voice 30478]
+        パイロットを失うという
+        致命的な損害を受けてしまいました。
+
+#0102  Staff (female) ダミーさん  [voice 30515]
+        パイロットを失うという
+        致命的な損害を受けてしまいました。
+
+#0105  --- one of the next 2 lines plays  [cmd 5]
+
+#0106  Misato ミサト  [voice 30479]
+        以上、報告を終わります。
+
+#0107  Staff (female) ダミーさん  [voice 30516]
+        以上、報告を終わります。
+
+#0109  --- IF [cmd 70] go to #0110, else go to #0171
+
+#0147  --- one of the next 2 lines plays  [cmd 5]
+
+#0148  Aoba 青葉  [voice 30484]
+        エヴァ要撃ポイント、
+        予想落下地点から大きく
+        外れていきます。
+
+#0149  Staff (male) ダミーくん  [voice 30486]
+        エヴァ要撃ポイント、
+        予想落下地点から大きく
+        外れていきます。
+
+#0151  --- one of the next 2 lines plays  [cmd 5]
+
+#0152  Misato ミサト  [voice 30480]
+        そんな…！？
+        マギに要撃ポイント修正を、
+        急いで！
+
+#0153  Staff (female) ダミーさん  [voice 30517]
+        マギに要撃ポイント修正を、
+        急いで下さい！
+
+#0156  --- one of the next 2 lines plays  [cmd 5]
+
+#0157  Hyuga 日向  [voice 30482]
+        ダメです、現在のエヴァの
+        ポイントからでは間に合いません！
+
+#0158  Staff (male) ダミーくん  [voice 30487]
+        ダメです、現在のエヴァの
+        ポイントからでは間に合いません！
+
+#0160  --- one of the next 4 lines plays  [cmd 5]
+
+#0161  Misato ミサト  [voice 30481]
+        あきらめないわよ…、
+        私はあきらめないわよッ！！
+
+#0162  Aoba 青葉  [voice 30485]
+        チクショウ、
+        これで終わりなのか！？
+        全て、終りになるのかよッ！！
+
+#0163  Hyuga 日向  [voice 30483]
+        ここまでか…。
+        せめて、パイロットだけでも
+        無事であれば…。
+
+#0164  Staff (female) ダミーさん  [voice 30518]
+        もう、なす術はないの…。
+
+#0167  --- [cmd 135: 509]
+
+#0168  --- [cmd 135: 502]
+
+======================================================================
+N011  レリエル登場 特殊
+======================================================================
+
+#0000  --- IF [cmd 73] go to #0001, else go to #0174
+
+#0004  --- one of the next 2 lines plays  [cmd 5]
+
+#0005  Misato ミサト  [voice 30519]
+        これより戦闘結果報告を行います。
+
+#0006  Staff (female) ダミーさん  [voice 30551]
+        これより戦闘結果報告を行います。
+
+#0010  --- one of the next 2 lines plays  [cmd 5]
+
+#0011  Misato ミサト
+        第$d使徒(angel00の使徒ナンバー音声を使いまわす)
+
+#0012  Staff (female) ダミーさん
+        第$d使徒(angel00の使徒ナンバー音声を使いまわす)
+
+#0018  --- one of the next 2 lines plays  [cmd 5]
+
+#0019  Misato ミサト  [voice 30535]
+        レリエル
+
+#0020  Staff (female) ダミーさん  [voice 30567]
+        レリエル
+
+#0024  --- one of the next 2 lines plays  [cmd 5]
+
+#0025  Misato ミサト  [voice 30536]
+        目標は第３新東京市直上に突如出現
+
+#0026  Staff (female) ダミーさん  [voice 30568]
+        目標は第３新東京市直上に突如出現
+
+#0028  --- one of the next 2 lines plays  [cmd 5]
+
+#0029  Misato ミサト  [voice 30112]
+        これを討つべく、エヴァンゲリオン、出動。
+        参戦したのは…
+
+#0030  Staff (female) ダミーさん  [voice 30143]
+        これを討つべく、エヴァンゲリオン、出動。
+        参戦したのは…
+
+#0032  --- IF [cmd 53: 2] go to #0033, else go to #0039
+
+#0036  --- one of the next 2 lines plays  [cmd 5]
+
+#0037  Misato ミサト  [voice 30113]
+        初号機
+
+#0038  Staff (female) ダミーさん  [voice 30144]
+        初号機
+
+#0039  --- IF [cmd 53: 36] go to #0040, else go to #0046
+
+#0043  --- one of the next 2 lines plays  [cmd 5]
+
+#0044  Misato ミサト  [voice 30113]
+        初号機
+
+#0045  Staff (female) ダミーさん  [voice 30144]
+        初号機
+
+#0046  --- IF [cmd 53: 3] go to #0047, else go to #0053
+
+#0050  --- one of the next 2 lines plays  [cmd 5]
+
+#0051  Misato ミサト  [voice 30114]
+        弐号機
+
+#0052  Staff (female) ダミーさん  [voice 30145]
+        弐号機
+
+#0053  --- IF [cmd 53: 1] go to #0054, else go to #0060
+
+#0057  --- one of the next 2 lines plays  [cmd 5]
+
+#0058  Misato ミサト  [voice 30115]
+        零号機
+
+#0059  Staff (female) ダミーさん  [voice 30146]
+        零号機
+
+#0060  --- IF [cmd 53: 4] go to #0061, else go to #0067
+
+#0064  --- one of the next 2 lines plays  [cmd 5]
+
+#0065  Misato ミサト  [voice 30116]
+        参号機
+
+#0066  Staff (female) ダミーさん  [voice 30147]
+        参号機
+
+#0067  --- IF [cmd 53: 5] go to #0068, else go to #0074
+
+#0071  --- one of the next 2 lines plays  [cmd 5]
+
+#0072  Misato ミサト  [voice 30117]
+        四号機
+
+#0073  Staff (female) ダミーさん  [voice 30148]
+        四号機
+
+#0077  --- one of the next 2 lines plays  [cmd 5]
+
+#0078  Misato ミサト  [voice 30537]
+        エヴァ初号機による牽制攻撃を行うが
+
+#0079  Staff (female) ダミーさん  [voice 30569]
+        エヴァ初号機による牽制攻撃を行うが
+
+#0087  --- one of the next 2 lines plays  [cmd 5]
+
+#0088  Misato ミサト  [voice 30538]
+        目標の本体ともいえるディラックの海に飲み込まれ、
+
+#0089  Staff (female) ダミーさん  [voice 30570]
+        目標の本体ともいえるディラックの海に飲み込まれ、
+
+#0093  --- one of the next 2 lines plays  [cmd 5]
+
+#0094  Misato ミサト  [voice 30539]
+        初号機は消失します。
+
+#0095  Staff (female) ダミーさん  [voice 30571]
+        初号機は消失します。
+
+#0096  --- IF [cmd 68] go to #0097, else go to #0133
+
+#0102  --- one of the next 2 lines plays  [cmd 5]
+
+#0103  Misato ミサト  [voice 30540]
+        エヴァ初号機救出のため、強制サルベージ作戦を実行。
+
+#0104  Staff (female) ダミーさん  [voice 30572]
+        エヴァ初号機救出のため、強制サルベージ作戦を実行。
+
+#0108  --- one of the next 2 lines plays  [cmd 5]
+
+#0109  Misato ミサト  [voice 30541]
+        しかし、サルベージ作戦開始直前、
+
+#0110  Staff (female) ダミーさん  [voice 30573]
+        しかし、サルベージ作戦開始直前、
+
+#0116  --- one of the next 2 lines plays  [cmd 5]
+
+#0117  Misato ミサト  [voice 30542]
+        エヴァ初号機は自ら目標を引き裂き、脱出します。
+
+#0118  Staff (female) ダミーさん  [voice 30574]
+        エヴァ初号機は自ら目標を引き裂き、脱出します。
+
+#0124  --- one of the next 2 lines plays  [cmd 5]
+
+#0125  Misato ミサト  [voice 30543]
+        しかし、どのような方法をもって初号機が脱出できたのか？
+
+#0126  Staff (female) ダミーさん  [voice 30575]
+        しかし、どのような方法をもって初号機が脱出できたのか？
+
+#0130  --- one of the next 2 lines plays  [cmd 5]
+
+#0131  Misato ミサト  [voice 30544]
+        詳細は不明。更に現在調査中です
+
+#0132  Staff (female) ダミーさん  [voice 30576]
+        詳細は不明。更に現在調査中です
+
+#0133  --- IF [cmd 69] go to #0134, else go to #0168
+
+#0137  --- one of the next 2 lines plays  [cmd 5]
+
+#0138  Misato ミサト  [voice 30545]
+        エヴァ初号機救出のため、強制サルベージ作戦を立案。
+
+#0139  Staff (female) ダミーさん  [voice 30577]
+        エヴァ初号機救出のため、強制サルベージ作戦を立案。
+
+#0145  --- one of the next 2 lines plays  [cmd 5]
+
+#0146  Misato ミサト  [voice 30546]
+        理論上での策ではありましたが作戦は実行
+
+#0147  Staff (female) ダミーさん  [voice 30578]
+        理論上での策ではありましたが作戦は実行
+
+#0151  --- one of the next 2 lines plays  [cmd 5]
+
+#0152  Misato ミサト  [voice 30547]
+        作戦の結果、エヴァ初号機のサルベージには成功。
+
+#0153  Staff (female) ダミーさん  [voice 30579]
+        作戦の結果、エヴァ初号機のサルベージには成功。
+
+#0159  --- one of the next 2 lines plays  [cmd 5]
+
+#0160  Misato ミサト  [voice 30548]
+        しかし、不完全な虚数空間への干渉により、
+
+#0161  Staff (female) ダミーさん  [voice 30580]
+        しかし、不完全な虚数空間への干渉により、
+
+#0165  --- one of the next 2 lines plays  [cmd 5]
+
+#0166  Misato ミサト  [voice 30549]
+        他のパイロットを失うという、致命的な損害を受けてしまいました。
+
+#0167  Staff (female) ダミーさん  [voice 30581]
+        他のパイロットを失うという、致命的な損害を受けてしまいました。
+
+#0170  --- one of the next 2 lines plays  [cmd 5]
+
+#0171  Misato ミサト  [voice 30550]
+        以上、報告を終わります。
+
+#0172  Staff (female) ダミーさん  [voice 30582]
+        以上、報告を終わります。
+
+#0174  --- IF [cmd 70] go to #0175, else go to #0202
+
+======================================================================
+N012  アラエル登場 特殊
+======================================================================
+
+#0003  --- one of the next 2 lines plays  [cmd 5]
+
+#0004  Misato ミサト  [voice 30583]
+        これより戦闘結果報告を行います。
+
+#0005  Staff (female) ダミーさん  [voice 30613]
+        これより戦闘結果報告を行います。
+
+#0009  --- one of the next 2 lines plays  [cmd 5]
+
+#0010  Misato ミサト
+        第$d使徒(angel00の使徒ナンバー音声を使いまわす)
+
+#0011  Staff (female) ダミーさん
+        第$d使徒(angel00の使徒ナンバー音声を使いまわす)
+
+#0017  --- one of the next 2 lines plays  [cmd 5]
+
+#0018  Misato ミサト  [voice 30599]
+        アラエル
+
+#0019  Staff (female) ダミーさん  [voice 30629]
+        アラエル
+
+#0023  --- one of the next 2 lines plays  [cmd 5]
+
+#0024  Misato ミサト  [voice 30600]
+        目標は衛星軌道上に突如出現
+
+#0025  Staff (female) ダミーさん  [voice 30630]
+        目標は衛星軌道上に突如出現
+
+#0029  --- one of the next 2 lines plays  [cmd 5]
+
+#0030  Misato ミサト  [voice 30601]
+        超長距離射撃による対空迎撃を試みますが
+
+#0031  Staff (female) ダミーさん  [voice 30631]
+        超長距離射撃による対空迎撃を試みますが
+
+#0037  --- one of the next 2 lines plays  [cmd 5]
+
+#0038  Misato ミサト  [voice 30602]
+        出力不足のため、ＡＴフィールドを突破は不可能でした
+
+#0039  Staff (female) ダミーさん  [voice 30632]
+        出力不足のため、ＡＴフィールドを突破は不可能でした
+
+#0046  --- one of the next 2 lines plays  [cmd 5]
+
+#0047  Misato ミサト  [voice 30603]
+        この後、目標は心理攻撃を展開
+
+#0048  Staff (female) ダミーさん  [voice 30633]
+        この後、目標は心理攻撃を展開
+
+#0054  --- one of the next 2 lines plays  [cmd 5]
+
+#0055  Misato ミサト  [voice 30604]
+        パイロットは、目標の心理攻撃に苦しめられます。
+
+#0056  Staff (female) ダミーさん  [voice 30634]
+        パイロットは、目標の心理攻撃に苦しめられます。
+
+#0060  --- one of the next 2 lines plays  [cmd 5]
+
+#0061  Misato ミサト  [voice 30605]
+        この状況を打開するため、
+
+#0062  Staff (female) ダミーさん  [voice 30635]
+        この状況を打開するため、
+
+#0068  --- one of the next 2 lines plays  [cmd 5]
+
+#0069  Misato ミサト  [voice 30606]
+        「ロンギヌスの槍」の使用が決断されます。
+
+#0070  Staff (female) ダミーさん  [voice 30636]
+        「ロンギヌスの槍」の使用が決断されます。
+
+#0076  --- one of the next 2 lines plays  [cmd 5]
+
+#0077  Misato ミサト  [voice 30607]
+        結果、ロンギヌスの槍により、使徒殲滅に成功しますが、
+
+#0078  Staff (female) ダミーさん  [voice 30637]
+        結果、ロンギヌスの槍により、使徒殲滅に成功しますが、
+
+#0084  --- one of the next 2 lines plays  [cmd 5]
+
+#0085  Misato ミサト  [voice 30608]
+        槍は第一宇宙速度を突破、月軌道に移行。
+
+#0086  Staff (female) ダミーさん  [voice 30638]
+        槍は第一宇宙速度を突破、月軌道に移行。
+
+#0090  --- one of the next 2 lines plays  [cmd 5]
+
+#0091  Misato ミサト  [voice 30609]
+        ロンギヌスの槍は回収不能になりました。
+
+#0092  Staff (female) ダミーさん  [voice 30639]
+        ロンギヌスの槍は回収不能になりました。
+
+#0093  --- IF [cmd 69] go to #0094, else go to #0106
+
+#0097  --- one of the next 2 lines plays  [cmd 5]
+
+#0098  Misato ミサト  [voice 30610]
+        また、目標の心理攻撃により
+
+#0099  Staff (female) ダミーさん  [voice 30640]
+        また、目標の心理攻撃により
+
+#0103  --- one of the next 2 lines plays  [cmd 5]
+
+#0104  Misato ミサト  [voice 30611]
+        作戦終了後、パイロットは死亡、
+        致命的な損害を受けてしまいました。
+
+#0105  Staff (female) ダミーさん  [voice 30641]
+        作戦終了後、パイロットは死亡、
+        致命的な損害を受けてしまいました。
+
+#0108  --- one of the next 2 lines plays  [cmd 5]
+
+#0109  Misato ミサト  [voice 30612]
+        以上、報告を終わります。
+
+#0110  Staff (female) ダミーさん  [voice 30642]
+        以上、報告を終わります。
+
+======================================================================
+N013  ＪＡ登場 特殊
+======================================================================
+
+#0000  --- IF [cmd 68] go to #0001, else go to #0066
+
+#0004  Misato ミサト  [voice 30643]
+        これより、ＪＡ暴走事件の報告を行います
+
+#0009  Misato ミサト  [voice 30644]
+        日本重科学工業共同体が開発した
+        使徒迎撃用ロボット、ジェット・アローン、ＪＡは
+
+#0010  Misato ミサト  [voice 30645]
+        披露会場にて、起動テスト中、
+        機体が突如制御不能になり、暴走。
+
+#0020  Misato ミサト  [voice 30646]
+        制御棒の作動不能、
+        炉心融解の危険、
+        自動停止０・００００２％の確率
+
+#0023  --- IF [cmd 53: 2] go to #0024, else go to #0025
+
+#0025  --- IF [cmd 53: 36] go to #0026, else go to #0027
+
+#0029  Misato ミサト  [voice 30647]
+        以上の事から、私の独断でＪＡを停止させるべく内部に直接進入し、
+
+#0033  Misato ミサト  [voice 30648]
+        全プログラムを消去する作戦を実行します。
+
+#0039  Misato ミサト  [voice 30649]
+        しかし、プログラムは変更されており、
+
+#0045  Misato ミサト  [voice 30650]
+        プログラム消去パスワードは拒否されました。
+
+#0051  Misato ミサト  [voice 30651]
+        作戦を変更し、強制的に制御棒を動かしますが、
+
+#0055  Misato ミサト  [voice 30652]
+        それとは無関係にＪＡは活動を停止しました
+
+#0061  Misato ミサト  [voice 30653]
+        今回の事件は、何者かの手により
+        仕組まれた可能性が高いと思われます。
+
+#0064  Misato ミサト  [voice 30654]
+        以上、報告を終わります。
+
+#0070  Misato ミサト  [voice 30643]
+        これより、ＪＡ暴走事件の報告を行います
+
+#0074  Misato ミサト  [voice 30644]
+        日本重科学工業共同体が開発した
+        使徒迎撃用ロボット、ジェット・アローン、ＪＡは
+
+#0075  Misato ミサト  [voice 30645]
+        披露会場にて、起動テスト中、
+        機体が突如制御不能になり、暴走。
+
+#0080  Misato ミサト  [voice 30646]
+        制御棒の作動不能、
+        炉心融解の危険、
+        自動停止０・００００２％の確率
+
+#0083  Misato ミサト  [voice 30655]
+        しかし、ＪＡは自動停止しました
+
+#0088  Misato ミサト  [voice 30653]
+        今回の事件は、何者かの手により
+        仕組まれた可能性が高いと思われます。
+
+#0091  Misato ミサト  [voice 30654]
+        以上、報告を終わります。
+
+======================================================================
+N014  バルディエル登場 特殊
+======================================================================
+
+#0000  --- IF [cmd 68] go to #0001, else go to #0114
+
+#0004  --- one of the next 2 lines plays  [cmd 5]
+
+#0005  Misato ミサト  [voice 30656]
+        これより戦闘結果報告を行います。
+
+#0006  Staff (female) ダミーさん  [voice 30700]
+        これより戦闘結果報告を行います。
+
+#0010  --- one of the next 2 lines plays  [cmd 5]
+
+#0011  Misato ミサト
+        第$d使徒(angel00の使徒ナンバー音声を使いまわす)
+
+#0012  Staff (female) ダミーさん
+        第$d使徒(angel00の使徒ナンバー音声を使いまわす)
+
+#0016  --- one of the next 2 lines plays  [cmd 5]
+
+#0017  Misato ミサト  [voice 30672]
+        バルディエル
+
+#0018  Staff (female) ダミーさん  [voice 30716]
+        バルディエル
+
+#0024  --- one of the next 2 lines plays  [cmd 5]
+
+#0025  Misato ミサト  [voice 30673]
+        目標はエヴァ参号機の機体に潜み、
+        起動実験中にその存在が確認されました。
+
+#0026  Staff (female) ダミーさん  [voice 30717]
+        目標はエヴァ参号機の機体に潜み、
+        起動実験中にその存在が確認されました。
+
+#0034  --- one of the next 2 lines plays  [cmd 5]
+
+#0035  Misato ミサト  [voice 30674]
+        フォース・チルドレン、鈴原トウジ搭乗のまま、
+        参号機を使徒と識別、戦闘を開始。
+
+#0036  Staff (female) ダミーさん  [voice 30718]
+        フォース・チルドレン、鈴原トウジ搭乗のまま、
+        参号機を使徒と識別、戦闘を開始。
+
+#0038  --- one of the next 2 lines plays  [cmd 5]
+
+#0039  Misato ミサト  [voice 30675]
+        参戦したのは
+
+#0040  Staff (female) ダミーさん  [voice 30719]
+        参戦したのは
+
+#0042  --- IF [cmd 53: 2] go to #0043, else go to #0049
+
+#0046  --- one of the next 2 lines plays  [cmd 5]
+
+#0047  Misato ミサト  [voice 30676]
+        初号機
+
+#0048  Staff (female) ダミーさん  [voice 30720]
+        初号機
+
+#0049  --- IF [cmd 53: 36] go to #0050, else go to #0056
+
+#0053  --- one of the next 2 lines plays  [cmd 5]
+
+#0054  Misato ミサト  [voice 30676]
+        初号機
+
+#0055  Staff (female) ダミーさん  [voice 30720]
+        初号機
+
+#0056  --- IF [cmd 53: 3] go to #0057, else go to #0063
+
+#0060  --- one of the next 2 lines plays  [cmd 5]
+
+#0061  Misato ミサト  [voice 30677]
+        弐号機
+
+#0062  Staff (female) ダミーさん  [voice 30721]
+        弐号機
+
+#0063  --- IF [cmd 53: 1] go to #0064, else go to #0070
+
+#0067  --- one of the next 2 lines plays  [cmd 5]
+
+#0068  Misato ミサト  [voice 30678]
+        零号機
+
+#0069  Staff (female) ダミーさん  [voice 30722]
+        零号機
+
+#0070  --- IF [cmd 53: 4] go to #0071, else go to #0077
+
+#0074  --- one of the next 2 lines plays  [cmd 5]
+
+#0075  Misato ミサト  [voice 30679]
+        参号機
+
+#0076  Staff (female) ダミーさん  [voice 30723]
+        参号機
+
+#0077  --- IF [cmd 53: 5] go to #0078, else go to #0084
+
+#0081  --- one of the next 2 lines plays  [cmd 5]
+
+#0082  Misato ミサト  [voice 30680]
+        四号機
+
+#0083  Staff (female) ダミーさん  [voice 30724]
+        四号機
+
+#0089  --- one of the next 2 lines plays  [cmd 5]
+
+#0090  Misato ミサト  [voice 30681]
+        目標は、エヴァを操り、
+        圧倒的な強さで、その威力を
+        見せつけましたが
+
+#0091  Staff (female) ダミーさん  [voice 30725]
+        目標は、エヴァを操り、
+        圧倒的な強さで、その威力を
+        見せつけましたが
+
+#0095  --- one of the next 2 lines plays  [cmd 5]
+
+#0096  Misato ミサト  [voice 30682]
+        かろうじて、使徒殲滅に成功しました。
+
+#0097  Staff (female) ダミーさん  [voice 30726]
+        かろうじて、使徒殲滅に成功しました。
+
+#0103  --- one of the next 2 lines plays  [cmd 5]
+
+#0104  Misato ミサト  [voice 30683]
+        しかし、参号機に搭乗していた
+        パイロット、鈴原トウジは死亡
+        選出されたばかりの貴重なパイロットを失う、
+        苦い結果となりました。
+
+#0105  Staff (female) ダミーさん  [voice 30727]
+        しかし、参号機に搭乗していた
+        パイロット、鈴原トウジは死亡
+        選出されたばかりの貴重なパイロットを失う、
+        苦い結果となりました。
+
+#0106  --- IF [cmd 21: 13] go to #0107, else go to #0108
+
+#0110  --- one of the next 2 lines plays  [cmd 5]
+
+#0111  Misato ミサト  [voice 30684]
+        以上、報告を終了します。
+
+#0112  Staff (female) ダミーさん  [voice 30728]
+        以上、報告を終了します。
+
+#0114  --- IF [cmd 70] go to #0115, else go to #0180
+
+#0139  --- one of the next 2 lines plays  [cmd 5]
+
+#0140  Misato ミサト  [voice 30685]
+        活動停止…！？
+        パイロットからの応答は？
+
+#0141  Staff (female) ダミーさん  [voice 30729]
+        パイロットからの応答が
+        ありません！！
+
+#0142  --- one of the next 2 lines plays  [cmd 5]
+
+#0143  Aoba 青葉  [voice 30693]
+        駄目です、
+        エヴァ活動停止！！
+        ▽
+        パイロットからの反応も
+        ありません。
+
+#0144  Staff (male) ダミーくん  [voice 30696]
+        駄目です、
+        エヴァ活動停止！！
+        ▽
+        パイロットからの反応も
+        ありません。
+
+#0145  --- one of the next 2 lines plays  [cmd 5]
+
+#0146  Misato ミサト  [voice 30686]
+        それじゃ…、
+        パイロットは…。
+
+#0147  Staff (female) ダミーさん  [voice 30730]
+        それじゃ…、
+        パイロットは…。
+
+#0148  --- one of the next 2 lines plays  [cmd 5]
+
+#0149  Hyuga 日向  [voice 30691]
+        目標は、ここを目指しています！
+        依然、侵攻中！
+
+#0150  Staff (male) ダミーくん  [voice 30698]
+        目標は、ここを目指しています！
+        依然、侵攻中！
+
+#0151  --- one of the next 3 lines plays  [cmd 5]
+
+#0152  Misato ミサト  [voice 30687]
+        ここは危険だわ。
+        総員撤退！！
+
+#0153  Fuyutsuki 冬月  [voice 30689]
+        総員撤退しろ！
+        撤退だ！！
+
+#0154  Staff (female) ダミーさん  [voice 30731]
+        総員、撤退して下さい。
+        繰り返します、
+        総員、撤退して下さい！！
+
+#0156  --- [cmd 135: 510]
+
+#0157  --- [cmd 135: 509]
+
+#0158  --- [cmd 135: 508]
+
+#0164  --- one of the next 2 lines plays  [cmd 5]
+
+#0165  Hyuga 日向  [voice 30692]
+        わぁっ、駄目です！！
+        ま、間にあいません。
+
+#0166  Staff (male) ダミーくん  [voice 30699]
+        だ、駄目です…。
+        間に合いません…！！
+        ここまで、すぐ来ます！
+
+#0168  --- one of the next 4 lines plays  [cmd 5]
+
+#0169  Misato ミサト  [voice 30688]
+        早く、みんな逃げなさい！！
+
+#0170  Fuyutsuki 冬月  [voice 30690]
+        とうとうここまで侵入して
+        来たか…。
+
+#0171  Aoba 青葉  [voice 30695]
+        来た…、
+        あの音、間違いない…、奴だ。
+
+#0172  Staff (female) ダミーさん  [voice 30732]
+        そんな、ここまで力を
+        尽したというのに…。
+
+#0175  --- [cmd 135: 509]
+
+#0177  --- [cmd 135: 502]
+

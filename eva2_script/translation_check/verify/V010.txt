@@ -1,0 +1,417 @@
+=== FINDING 1 ===
+id: IM0202-0027    kind: Conversation    scene: IM0202 いや、なんでもないよ    speaker: Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+rows before it:
+    [IM0202-0025] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: そう見えました？↵特に、考え込んでいたわけじゃ↵ないんですけど…。 | EN: It's nothing.↵Thanks for being considerate.
+    [IM0202-0026] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: いやぁ、別に…。↵何でもないんだけどなぁ。 | EN: Did it look that way?↵I wasn't particularly↵lost in thought...
+THE ROW:
+    JP: いいえ、何でもありません。
+    EN: ...There's various stuff↵I want to sort out in my head.
+rows after it:
+    [IM0202-0028] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 何でもないよ。↵気を遣ってくれてありがとう。 | EN: No, it's nothing.
+    [IM0202-0029] Pen Pen -> anyone | JP: クァゥ、クァックァ。$m↵ペンペンは、首を横に振った。 | EN: Kwau, kwack kwa.$m↵Pen Pen shook its head.
+first reviewer says (misaligned, confidence high): JP: 'No, it's nothing.' The EN 'There's various stuff I want to sort out in my head' admits to being preoccupied, the opposite; it is the translation of Rei's IM0203-0006.
+first reviewer's suggested English: No, it's nothing.
+
+=== FINDING 2 ===
+id: IM0203-0013    kind: Conversation    scene: IM0203 うん、ちょっとね    speaker: Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+rows before it:
+    [IM0203-0011] Ritsuko -> Gendo / Fuyutsuki | JP: 気付かれましたか…。↵顔に出すつもりはなかったんですが。 | EN: You noticed... I didn't mean↵to let it show on my face.
+    [IM0203-0012] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: ちょっと…ね。 | EN: It's just...stuff.
+THE ROW:
+    JP: んー…、まあ、色々と…。
+    EN: Yeah...just a bit. ...Once you↵start thinking, it's endless.
+rows after it:
+    [IM0203-0014] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: ん、…ちょっとね。 | EN: Hmm... well, all↵sorts of things...
+    [IM0203-0015] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji | JP: はい、まあ…。↵色々事情があって。 | EN: Yes, well...↵There are various circumstances.
+first reviewer says (misaligned, confidence high): JP: 'Hmm... well, all sorts of things...' The EN ('Yeah...just a bit. ...Once you start thinking, it's endless.') is the translation of Hikari's IM0203-0022.
+first reviewer's suggested English: Hmm... well, all↵sorts of things...
+
+=== FINDING 3 ===
+id: IM0203-0021    kind: Conversation    scene: IM0203 うん、ちょっとね    speaker: Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+rows before it:
+    [IM0203-0019] Kaji -> Gendo / Fuyutsuki | JP: ええ、ちょっと…。 | EN: Yes, a bit...
+    [IM0203-0020] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: まあな、↵そりゃ…色々とあるんだ…。 | EN: Well, y'know...↵I've got...things going on...
+THE ROW:
+    JP: …はい。↵ちょっと、悩みが…。
+    EN: Yeah, well.
+rows after it:
+    [IM0203-0022] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: うん…、ちょっと。↵…考え事するとキリないのよね。 | EN: ...Yes.↵I've got a bit of a worry...
+    [IM0203-0023] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: その、考え事っちゅうか…、↵色々………。 | EN: Well, um...↵I've got things on my mind.
+first reviewer says (misaligned, confidence high): JP: '...Yes. I've got a bit of a worry...' The EN 'Yeah, well.' is the translation of Toji's IM0203-0024 and loses the worry.
+first reviewer's suggested English: ...Yes.↵I've got a bit of a worry...
+
+=== FINDING 4 ===
+id: IM0203-0022    kind: Conversation    scene: IM0203 うん、ちょっとね    speaker: Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+rows before it:
+    [IM0203-0020] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: まあな、↵そりゃ…色々とあるんだ…。 | EN: Well, y'know...↵I've got...things going on...
+    [IM0203-0021] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: …はい。↵ちょっと、悩みが…。 | EN: Yeah, well.
+THE ROW:
+    JP: うん…、ちょっと。↵…考え事するとキリないのよね。
+    EN: ...Yes.↵I've got a bit of a worry...
+rows after it:
+    [IM0203-0023] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: その、考え事っちゅうか…、↵色々………。 | EN: Well, um...↵I've got things on my mind.
+    [IM0203-0024] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: うん、まあな。 | EN: Um, lost in thought, or rather...↵all sorts of things.........
+first reviewer says (misaligned, confidence high): JP: 'Yeah... a bit. Once you start thinking, it's endless.' The EN '...Yes. I've got a bit of a worry...' is the translation of IM0203-0021.
+first reviewer's suggested English: Yeah...just a bit. ...Once you↵start thinking, it's endless.
+
+=== FINDING 5 ===
+id: IM0203-0024    kind: Conversation    scene: IM0203 うん、ちょっとね    speaker: Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+rows before it:
+    [IM0203-0022] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: うん…、ちょっと。↵…考え事するとキリないのよね。 | EN: ...Yes.↵I've got a bit of a worry...
+    [IM0203-0023] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: その、考え事っちゅうか…、↵色々………。 | EN: Well, um...↵I've got things on my mind.
+THE ROW:
+    JP: うん、まあな。
+    EN: Um, lost in thought, or rather...↵all sorts of things.........
+rows after it:
+    [IM0203-0025] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: ええ、そうなんです。↵ちょっと…。 | EN: I'm worried about something...
+    [IM0203-0026] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: まあ、その…。↵思う事があってね。 | EN: Yes, that's right.↵Just a bit...
+first reviewer says (misaligned, confidence high): JP: 'Yeah, well.' The EN ('Um, lost in thought, or rather... all sorts of things') is the translation of IM0203-0023.
+first reviewer's suggested English: Yeah, well.
+
+=== FINDING 6 ===
+id: IM0203-0025    kind: Conversation    scene: IM0203 うん、ちょっとね    speaker: Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+rows before it:
+    [IM0203-0023] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: その、考え事っちゅうか…、↵色々………。 | EN: Well, um...↵I've got things on my mind.
+    [IM0203-0024] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: うん、まあな。 | EN: Um, lost in thought, or rather...↵all sorts of things.........
+THE ROW:
+    JP: ええ、そうなんです。↵ちょっと…。
+    EN: I'm worried about something...
+rows after it:
+    [IM0203-0026] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: まあ、その…。↵思う事があってね。 | EN: Yes, that's right.↵Just a bit...
+    [IM0203-0027] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: ちょっと、↵考えるところがあって…。 | EN: ......I see.
+first reviewer says (misaligned, confidence high): JP: 'Yes, that's right. Just a bit...' The EN 'I'm worried about something...' belongs to another line.
+first reviewer's suggested English: Yes, that's right.↵Just a bit...
+
+=== FINDING 7 ===
+id: IM0203-0026    kind: Conversation    scene: IM0203 うん、ちょっとね    speaker: Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+rows before it:
+    [IM0203-0024] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: うん、まあな。 | EN: Um, lost in thought, or rather...↵all sorts of things.........
+    [IM0203-0025] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: ええ、そうなんです。↵ちょっと…。 | EN: I'm worried about something...
+THE ROW:
+    JP: まあ、その…。↵思う事があってね。
+    EN: Yes, that's right.↵Just a bit...
+rows after it:
+    [IM0203-0027] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: ちょっと、↵考えるところがあって…。 | EN: ......I see.
+    [IM0203-0028] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 悩んでるんだ…。 | EN: There's a bit I've been↵thinking over...
+first reviewer says (misaligned, confidence high): JP: 'Well, um... I've got some things on my mind.' The EN 'Yes, that's right. Just a bit...' is the translation of IM0203-0025.
+first reviewer's suggested English: Well, um...↵I've got things on my mind.
+
+=== FINDING 8 ===
+id: IM0203-0027    kind: Conversation    scene: IM0203 うん、ちょっとね    speaker: Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+rows before it:
+    [IM0203-0025] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: ええ、そうなんです。↵ちょっと…。 | EN: I'm worried about something...
+    [IM0203-0026] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: まあ、その…。↵思う事があってね。 | EN: Yes, that's right.↵Just a bit...
+THE ROW:
+    JP: ちょっと、↵考えるところがあって…。
+    EN: ......I see.
+rows after it:
+    [IM0203-0028] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 悩んでるんだ…。 | EN: There's a bit I've been↵thinking over...
+    [IM0203-0029] Pen Pen -> anyone | JP: クェ～エ～…。$m↵ペンペンは、力なく鳴いている。 | EN: Kweee~…$m↵Pen Pen cries weakly.
+first reviewer says (misaligned, confidence high): JP: 'There's a bit I've been thinking over...' The EN '......I see.' belongs to another line and does not answer the question.
+first reviewer's suggested English: There's a bit I've been↵thinking over...
+
+=== FINDING 9 ===
+id: IM0203-0028    kind: Conversation    scene: IM0203 うん、ちょっとね    speaker: Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+rows before it:
+    [IM0203-0026] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: まあ、その…。↵思う事があってね。 | EN: Yes, that's right.↵Just a bit...
+    [IM0203-0027] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: ちょっと、↵考えるところがあって…。 | EN: ......I see.
+THE ROW:
+    JP: 悩んでるんだ…。
+    EN: There's a bit I've been↵thinking over...
+rows after it:
+    [IM0203-0029] Pen Pen -> anyone | JP: クェ～エ～…。$m↵ペンペンは、力なく鳴いている。 | EN: Kweee~…$m↵Pen Pen cries weakly.
+first reviewer says (misaligned, confidence high): JP: 'I'm troubled about something...' The EN 'There's a bit I've been thinking over...' is the translation of IM0203-0027.
+first reviewer's suggested English: I'm worried about something...
+
+=== FINDING 10 ===
+id: IM0204-0026    kind: Conversation    scene: IM0204 あ、そ    speaker: Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+rows before it:
+    [IM0204-0024] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: あっそ。 | EN: Whatever.
+    [IM0204-0025] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: ふーん、そうですか。 | EN: Hmm, I see.
+THE ROW:
+    JP: そぉ？
+    EN: You were thinking pretty↵deeply, huh. It's written↵all over your face.
+rows after it:
+    [IM0204-0027] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: そうですか。 | EN: Is that so.
+    [IM0204-0028] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: そうか。 | EN: I see.
+first reviewer says (misaligned, confidence high): JP: 'Oh yeah?' (a curt acknowledgement). The EN 'You were thinking pretty deeply, huh. It's written all over your face.' is a line from the teasing conversation (IM0205).
+first reviewer's suggested English: Oh, really?
+
+=== FINDING 11 ===
+id: IM0206-0013    kind: Conversation    scene: IM0206 相談に乗ろうか？    speaker: Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+rows before it:
+    [IM0206-0011] Ritsuko -> Gendo / Fuyutsuki | JP: 私でよければ、うかがいますが。 | EN: If I'll do, I'll hear you out.
+    [IM0206-0012] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: いっしょに解決策を考えて↵あげてもいいわよ。↵どう？ | EN: I could help you think of↵a solution together.↵How about it?
+THE ROW:
+    JP: 私、相談に乗ります。↵大した事は言えないかも↵しれませんが。
+    EN: So distant.↵You could've just told me first.↵Come on, talk.
+rows after it:
+    [IM0206-0014] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 私に話してごらん。↵何か出来るかもしれないから。 | EN: I'll hear you out.↵I might not be able to say↵anything worthwhile, though.
+    [IM0206-0015] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji | JP: 相談に乗りましょうか？ | EN: Shall I hear you out?
+first reviewer says (misaligned, confidence high): JP: 'I'll hear you out. I might not be able to say anything worthwhile, though.' The EN ('So distant. You could've just told me first. Come on, talk.') is the translation of Hikari's IM0206-0022.
+first reviewer's suggested English: I'll hear you out.↵I might not be able to say↵anything worthwhile, though.
+
+=== FINDING 12 ===
+id: IM0206-0014    kind: Conversation    scene: IM0206 相談に乗ろうか？    speaker: Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+rows before it:
+    [IM0206-0012] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: いっしょに解決策を考えて↵あげてもいいわよ。↵どう？ | EN: I could help you think of↵a solution together.↵How about it?
+    [IM0206-0013] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 私、相談に乗ります。↵大した事は言えないかも↵しれませんが。 | EN: So distant.↵You could've just told me first.↵Come on, talk.
+THE ROW:
+    JP: 私に話してごらん。↵何か出来るかもしれないから。
+    EN: I'll hear you out.↵I might not be able to say↵anything worthwhile, though.
+rows after it:
+    [IM0206-0015] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji | JP: 相談に乗りましょうか？ | EN: Shall I hear you out?
+    [IM0206-0016] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 話してごらん。↵いい知恵貸してあげるよ。 | EN: Tell me about it.↵I'll lend you some good wisdom.
+first reviewer says (misaligned, confidence high): JP: 'Tell me about it. I might be able to do something.' The EN ('I'll hear you out. I might not be able to say anything worthwhile') is the translation of IM0206-0013 and turns the offer into a disclaimer.
+first reviewer's suggested English: Try telling me.↵Maybe I can do something.
+
+=== FINDING 13 ===
+id: IM0206-0021    kind: Conversation    scene: IM0206 相談に乗ろうか？    speaker: Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+rows before it:
+    [IM0206-0019] Kaji -> Gendo / Fuyutsuki | JP: 遠慮せずに、おっしゃって下さい。↵相談に乗りますから。 | EN: Don't hold back, say it, please.↵I'll listen to your concern.
+    [IM0206-0020] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 俺でよかったら、相談に乗るよ。↵ま、大した事は言えないかも↵しれんが。 | EN: If I'll do, I'll hear you out.↵Well, I might not be able to↵say anything useful, though.
+THE ROW:
+    JP: 一緒に、考えてあげましょうか？
+    EN: What is it, tell me.↵Even I can be of some use.
+rows after it:
+    [IM0206-0022] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 水臭いわね。↵最初に私に話してくれれば↵よかったのに。さ、話して。 | EN: Shall we think about it together?
+    [IM0206-0023] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: ワシ、口下手ですけど、↵相談、乗りまひょか？ | EN: Then, try telling me.↵I think I can be of some help.
+first reviewer says (misaligned, confidence high): JP: 'Shall we think about it together?' The EN ('What is it, tell me. Even I can be of some use.') is the translation of Toji's IM0206-0024.
+first reviewer's suggested English: Shall we think about it together?
+
+=== FINDING 14 ===
+id: IM0206-0022    kind: Conversation    scene: IM0206 相談に乗ろうか？    speaker: Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+rows before it:
+    [IM0206-0020] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 俺でよかったら、相談に乗るよ。↵ま、大した事は言えないかも↵しれんが。 | EN: If I'll do, I'll hear you out.↵Well, I might not be able to↵say anything useful, though.
+    [IM0206-0021] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 一緒に、考えてあげましょうか？ | EN: What is it, tell me.↵Even I can be of some use.
+THE ROW:
+    JP: 水臭いわね。↵最初に私に話してくれれば↵よかったのに。さ、話して。
+    EN: Shall we think about it together?
+rows after it:
+    [IM0206-0023] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: ワシ、口下手ですけど、↵相談、乗りまひょか？ | EN: Then, try telling me.↵I think I can be of some help.
+    [IM0206-0024] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 何や、言うてみい。↵ワシかて何かの役に立つわ。 | EN: I'm bad at talking, but↵shall I hear you out?
+first reviewer says (misaligned, confidence high): JP: 'How distant of you. You could've just told me first. Come on, talk.' The EN 'Shall we think about it together?' is the translation of IM0206-0021.
+first reviewer's suggested English: So distant.↵You could've just told me first.↵Come on, talk.
+
+=== FINDING 15 ===
+id: IM0206-0023    kind: Conversation    scene: IM0206 相談に乗ろうか？    speaker: Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+rows before it:
+    [IM0206-0021] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 一緒に、考えてあげましょうか？ | EN: What is it, tell me.↵Even I can be of some use.
+    [IM0206-0022] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 水臭いわね。↵最初に私に話してくれれば↵よかったのに。さ、話して。 | EN: Shall we think about it together?
+THE ROW:
+    JP: ワシ、口下手ですけど、↵相談、乗りまひょか？
+    EN: Then, try telling me.↵I think I can be of some help.
+rows after it:
+    [IM0206-0024] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 何や、言うてみい。↵ワシかて何かの役に立つわ。 | EN: I'm bad at talking, but↵shall I hear you out?
+    [IM0206-0025] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 相談なら乗りますよ。↵子供だと思わずに、↵言ってみてくださいよ。 | EN: Tell me anything.↵I'll be your support.
+first reviewer says (misaligned, confidence high): JP: 'I'm bad at talking, but shall I hear you out?' The EN ('Then, try telling me. I think I can be of some help.') is the translation of Kensuke's IM0206-0026.
+first reviewer's suggested English: I'm bad at talking, but↵shall I hear you out?
+
+=== FINDING 16 ===
+id: IM0206-0024    kind: Conversation    scene: IM0206 相談に乗ろうか？    speaker: Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+rows before it:
+    [IM0206-0022] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 水臭いわね。↵最初に私に話してくれれば↵よかったのに。さ、話して。 | EN: Shall we think about it together?
+    [IM0206-0023] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: ワシ、口下手ですけど、↵相談、乗りまひょか？ | EN: Then, try telling me.↵I think I can be of some help.
+THE ROW:
+    JP: 何や、言うてみい。↵ワシかて何かの役に立つわ。
+    EN: I'm bad at talking, but↵shall I hear you out?
+rows after it:
+    [IM0206-0025] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 相談なら乗りますよ。↵子供だと思わずに、↵言ってみてくださいよ。 | EN: Tell me anything.↵I'll be your support.
+    [IM0206-0026] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: じゃあ、話してみてよ。↵何か力になれると思うよ。 | EN: I'll hear you out.↵Don't think of me as a kid,↵go ahead and tell me.
+first reviewer says (misaligned, confidence high): JP: 'What is it, tell me. Even I can be of some use.' The EN 'I'm bad at talking, but shall I hear you out?' is the translation of IM0206-0023.
+first reviewer's suggested English: What is it, tell me.↵Even I can be of some use.
+
+=== FINDING 17 ===
+id: IM0206-0025    kind: Conversation    scene: IM0206 相談に乗ろうか？    speaker: Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+rows before it:
+    [IM0206-0023] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: ワシ、口下手ですけど、↵相談、乗りまひょか？ | EN: Then, try telling me.↵I think I can be of some help.
+    [IM0206-0024] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 何や、言うてみい。↵ワシかて何かの役に立つわ。 | EN: I'm bad at talking, but↵shall I hear you out?
+THE ROW:
+    JP: 相談なら乗りますよ。↵子供だと思わずに、↵言ってみてくださいよ。
+    EN: Tell me anything.↵I'll be your support.
+rows after it:
+    [IM0206-0026] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: じゃあ、話してみてよ。↵何か力になれると思うよ。 | EN: I'll hear you out.↵Don't think of me as a kid,↵go ahead and tell me.
+    [IM0206-0027] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 僕にも解決できる事かも↵しれませんよ。↵話してください。 | EN: It's fine.↵I'll manage on my own.
+first reviewer says (misaligned, confidence high): JP: 'I'll hear you out. Don't think of me as a kid, go ahead and tell me.' The EN ('Tell me anything. I'll be your support.') is the translation of Kaworu's IM0206-0028.
+first reviewer's suggested English: I'll hear you out.↵Don't think of me as a kid,↵go ahead and tell me.
+
+=== FINDING 18 ===
+id: IM0206-0026    kind: Conversation    scene: IM0206 相談に乗ろうか？    speaker: Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+rows before it:
+    [IM0206-0024] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 何や、言うてみい。↵ワシかて何かの役に立つわ。 | EN: I'm bad at talking, but↵shall I hear you out?
+    [IM0206-0025] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 相談なら乗りますよ。↵子供だと思わずに、↵言ってみてくださいよ。 | EN: Tell me anything.↵I'll be your support.
+THE ROW:
+    JP: じゃあ、話してみてよ。↵何か力になれると思うよ。
+    EN: I'll hear you out.↵Don't think of me as a kid,↵go ahead and tell me.
+rows after it:
+    [IM0206-0027] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 僕にも解決できる事かも↵しれませんよ。↵話してください。 | EN: It's fine.↵I'll manage on my own.
+    [IM0206-0028] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 何でも言ってくれよ。↵僕が力になる。 | EN: It might be something even I↵can solve.↵Please tell me.
+first reviewer says (misaligned, confidence high): JP: 'Then try telling me. I think I can be of some help.' The EN ('I'll hear you out. Don't think of me as a kid...') is the translation of IM0206-0025.
+first reviewer's suggested English: Then, try telling me.↵I think I can be of some help.
+
+=== FINDING 19 ===
+id: IM0206-0027    kind: Conversation    scene: IM0206 相談に乗ろうか？    speaker: Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+rows before it:
+    [IM0206-0025] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 相談なら乗りますよ。↵子供だと思わずに、↵言ってみてくださいよ。 | EN: Tell me anything.↵I'll be your support.
+    [IM0206-0026] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: じゃあ、話してみてよ。↵何か力になれると思うよ。 | EN: I'll hear you out.↵Don't think of me as a kid,↵go ahead and tell me.
+THE ROW:
+    JP: 僕にも解決できる事かも↵しれませんよ。↵話してください。
+    EN: It's fine.↵I'll manage on my own.
+rows after it:
+    [IM0206-0028] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 何でも言ってくれよ。↵僕が力になる。 | EN: It might be something even I↵can solve.↵Please tell me.
+    [IM0206-0029] Pen Pen -> anyone | JP: グワァ～ァ、↵グァッグァッグァッ。$m↵ペンペンは、話を聞きたいようだ。 | EN: Gwaa~,↵gwack gwack gwack.$m↵Pen Pen wants to listen.
+first reviewer says (misaligned, confidence high): JP: Kaworu offers help: 'It might be something even I can solve. Please tell me.' The EN 'It's fine. I'll manage on my own.' is a refusal line from elsewhere, the opposite of the offer.
+first reviewer's suggested English: It might be something even I↵can solve.↵Please tell me.
+
+=== FINDING 20 ===
+id: IM0207-0006    kind: Conversation    scene: IM0207 ううん、いいよ    speaker: Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+rows before it:
+    [IM0207-0004] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 別に、いいわよ。↵ホントは何て事ないから。 | EN: It's fine, really.↵It's actually nothing.
+    [IM0207-0005] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: いえ、いいんです。 | EN: No, it's fine.
+THE ROW:
+    JP: いいの。↵一人で何とかするわ。
+    EN: Oh, thank you.↵But, it's fine.
+rows after it:
+    [IM0207-0007] Misato -> Gendo / Fuyutsuki | JP: いいえ、そんな…、↵いいんです。 | EN: No, come on...↵it's fine.
+    [IM0207-0008] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: いいって、いいって！↵気にしないで。 | EN: It's fine, it's fine!↵Don't worry about it.
+first reviewer says (misaligned, confidence high): JP: 'It's fine. I'll manage on my own.' EN is the translation of Maya's IM0207-0014 ('Oh, thank you. But it's fine.').
+first reviewer's suggested English: It's fine.↵I'll manage on my own.
+
+=== FINDING 21 ===
+id: IM0207-0013    kind: Conversation    scene: IM0207 ううん、いいよ    speaker: Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+rows before it:
+    [IM0207-0011] Ritsuko -> Gendo / Fuyutsuki | JP: いえ、そこまでは…。↵大した事じゃありませんから…。 | EN: No, not that far...↵It's nothing much...
+    [IM0207-0012] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: ううん、いいわ、↵大丈夫。 | EN: No, it's okay,↵I'm fine.
+THE ROW:
+    JP: いえっ、いいんです。↵何とかなりますから…。
+    EN: I'd like to, but↵I can't explain it well,↵so another time's fine.
+rows after it:
+    [IM0207-0014] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: あら、ありがとう。↵でも、いいのよ。 | EN: No, it's fine.↵It'll work out somehow...
+    [IM0207-0015] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji | JP: はい、でも…、いいんです。↵すみません。 | EN: Yes, but...it's fine.↵Sorry.
+first reviewer says (misaligned, confidence high): JP: 'No, it's fine. It'll work out somehow...' EN is Hikari's IM0207-0022 line ('I'd like to, but I can't explain it well...').
+first reviewer's suggested English: No, it's fine.↵It'll work out somehow...
+
+=== FINDING 22 ===
+id: IM0207-0014    kind: Conversation    scene: IM0207 ううん、いいよ    speaker: Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+rows before it:
+    [IM0207-0012] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: ううん、いいわ、↵大丈夫。 | EN: No, it's okay,↵I'm fine.
+    [IM0207-0013] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: いえっ、いいんです。↵何とかなりますから…。 | EN: I'd like to, but↵I can't explain it well,↵so another time's fine.
+THE ROW:
+    JP: あら、ありがとう。↵でも、いいのよ。
+    EN: No, it's fine.↵It'll work out somehow...
+rows after it:
+    [IM0207-0015] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji | JP: はい、でも…、いいんです。↵すみません。 | EN: Yes, but...it's fine.↵Sorry.
+    [IM0207-0016] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: いいよ。↵気にしない、気にしない。 | EN: It's fine.↵Don't worry, don't worry.
+first reviewer says (misaligned, confidence high): JP: 'Oh, thank you. But it's fine.' EN is the translation of IM0207-0013 ('No, it's fine. It'll work out somehow...').
+first reviewer's suggested English: Oh, thank you.↵But it's fine.
+
+=== FINDING 23 ===
+id: IM0207-0022    kind: Conversation    scene: IM0207 ううん、いいよ    speaker: Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+rows before it:
+    [IM0207-0020] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: いや、いいよ。↵俺個人の事だしな。 | EN: No, it's fine.↵It's my own personal matter.
+    [IM0207-0021] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: いえ、いいんです。 | EN: No, it's fine.
+THE ROW:
+    JP: そうしたいけど、↵うまく話せないから↵また今度でいいわ。
+    EN: No, you don't have to go that far.↵Sorry for worrying you.
+rows after it:
+    [IM0207-0023] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: いや、そこまでしてもらわんでも↵大丈夫ですから。↵ホンマに…。 | EN: Don't mind it. I'm fine.↵When I've got something↵to discuss, I'll say so.
+    [IM0207-0024] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: いや、そこまでせんでもええわ。↵心配かけてスマンな。 | EN: No, you don't have to do that↵much, I'm fine. Really...
+first reviewer says (misaligned, confidence high): JP: 'I'd like to, but I can't explain it well, so another time is fine.' EN is Toji's IM0207-0024 line ('No, you don't have to go that far. Sorry for worrying you.').
+first reviewer's suggested English: I'd like to, but↵I can't explain it well,↵so another time's fine.
+
+=== FINDING 24 ===
+id: IM0207-0023    kind: Conversation    scene: IM0207 ううん、いいよ    speaker: Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+rows before it:
+    [IM0207-0021] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: いえ、いいんです。 | EN: No, it's fine.
+    [IM0207-0022] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: そうしたいけど、↵うまく話せないから↵また今度でいいわ。 | EN: No, you don't have to go that far.↵Sorry for worrying you.
+THE ROW:
+    JP: いや、そこまでしてもらわんでも↵大丈夫ですから。↵ホンマに…。
+    EN: Don't mind it. I'm fine.↵When I've got something↵to discuss, I'll say so.
+rows after it:
+    [IM0207-0024] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: いや、そこまでせんでもええわ。↵心配かけてスマンな。 | EN: No, you don't have to do that↵much, I'm fine. Really...
+    [IM0207-0025] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: せっかくですけど、↵いいです。↵俺、大丈夫ですよ。 | EN: I don't want to tell anyone↵this. So, sorry. Thanks,↵but I'll pass on the advice.
+first reviewer says (misaligned, confidence high): JP: 'No, you don't need to go that far for me, I'm fine. Really...' EN is Kensuke's IM0207-0026 line ('Don't mind it. I'm fine. When I've got something to discuss, I'll say so.').
+first reviewer's suggested English: No, you don't have to do that↵much for me, I'm fine.↵Really...
+
+=== FINDING 25 ===
+id: IM0207-0024    kind: Conversation    scene: IM0207 ううん、いいよ    speaker: Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+rows before it:
+    [IM0207-0022] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: そうしたいけど、↵うまく話せないから↵また今度でいいわ。 | EN: No, you don't have to go that far.↵Sorry for worrying you.
+    [IM0207-0023] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: いや、そこまでしてもらわんでも↵大丈夫ですから。↵ホンマに…。 | EN: Don't mind it. I'm fine.↵When I've got something↵to discuss, I'll say so.
+THE ROW:
+    JP: いや、そこまでせんでもええわ。↵心配かけてスマンな。
+    EN: No, you don't have to do that↵much, I'm fine. Really...
+rows after it:
+    [IM0207-0025] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: せっかくですけど、↵いいです。↵俺、大丈夫ですよ。 | EN: I don't want to tell anyone↵this. So, sorry. Thanks,↵but I'll pass on the advice.
+    [IM0207-0026] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 気にするなよ。↵大丈夫だって。↵相談があるときは、俺から言うよ。 | EN: I appreciate it, but↵it's fine.↵I'm okay.
+first reviewer says (misaligned, confidence medium): JP: 'Nah, no need to go that far. Sorry for making you worry.' EN is the translation of IM0207-0023 ('...I'm fine. Really...') and drops the apology.
+first reviewer's suggested English: No, you don't have to go that far.↵Sorry for worrying you.
+
+=== FINDING 26 ===
+id: IM0207-0025    kind: Conversation    scene: IM0207 ううん、いいよ    speaker: Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+rows before it:
+    [IM0207-0023] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: いや、そこまでしてもらわんでも↵大丈夫ですから。↵ホンマに…。 | EN: Don't mind it. I'm fine.↵When I've got something↵to discuss, I'll say so.
+    [IM0207-0024] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: いや、そこまでせんでもええわ。↵心配かけてスマンな。 | EN: No, you don't have to do that↵much, I'm fine. Really...
+THE ROW:
+    JP: せっかくですけど、↵いいです。↵俺、大丈夫ですよ。
+    EN: I don't want to tell anyone↵this. So, sorry. Thanks,↵but I'll pass on the advice.
+rows after it:
+    [IM0207-0026] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 気にするなよ。↵大丈夫だって。↵相談があるときは、俺から言うよ。 | EN: I appreciate it, but↵it's fine.↵I'm okay.
+    [IM0207-0027] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: いいんです。↵一人で考えたいんです。 | EN: What subject are you doing?↵Show me.
+first reviewer says (misaligned, confidence high): JP: 'Thanks for the offer, but it's fine. I'm okay.' EN is Kaworu's IM0207-0028 line ('I don't want to tell anyone this...').
+first reviewer's suggested English: I appreciate it, but↵it's fine.↵I'm okay.
+
+=== FINDING 27 ===
+id: IM0207-0026    kind: Conversation    scene: IM0207 ううん、いいよ    speaker: Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+rows before it:
+    [IM0207-0024] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: いや、そこまでせんでもええわ。↵心配かけてスマンな。 | EN: No, you don't have to do that↵much, I'm fine. Really...
+    [IM0207-0025] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: せっかくですけど、↵いいです。↵俺、大丈夫ですよ。 | EN: I don't want to tell anyone↵this. So, sorry. Thanks,↵but I'll pass on the advice.
+THE ROW:
+    JP: 気にするなよ。↵大丈夫だって。↵相談があるときは、俺から言うよ。
+    EN: I appreciate it, but↵it's fine.↵I'm okay.
+rows after it:
+    [IM0207-0027] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: いいんです。↵一人で考えたいんです。 | EN: What subject are you doing?↵Show me.
+    [IM0207-0028] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: この話は誰にも話したくないんだ。↵だから、ごめん。↵せっかくだけど、相談はいいよ。 | EN: It's fine.↵I want to think it over alone.
+first reviewer says (misaligned, confidence high): JP: 'Don't worry about it. I'm fine. When I need to talk, I'll tell you.' EN is the translation of IM0207-0025 ('I appreciate it, but it's fine. I'm okay.').
+first reviewer's suggested English: Don't mind it. I'm fine.↵When I've got something↵to discuss, I'll say so.
+
+=== FINDING 28 ===
+id: IM0207-0027    kind: Conversation    scene: IM0207 ううん、いいよ    speaker: Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+rows before it:
+    [IM0207-0025] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: せっかくですけど、↵いいです。↵俺、大丈夫ですよ。 | EN: I don't want to tell anyone↵this. So, sorry. Thanks,↵but I'll pass on the advice.
+    [IM0207-0026] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 気にするなよ。↵大丈夫だって。↵相談があるときは、俺から言うよ。 | EN: I appreciate it, but↵it's fine.↵I'm okay.
+THE ROW:
+    JP: いいんです。↵一人で考えたいんです。
+    EN: What subject are you doing?↵Show me.
+rows after it:
+    [IM0207-0028] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: この話は誰にも話したくないんだ。↵だから、ごめん。↵せっかくだけど、相談はいいよ。 | EN: It's fine.↵I want to think it over alone.
+    [IM0207-0029] Pen Pen -> anyone | JP: クワァ～ゥ、クァックァ。$m↵ペンペンは、首を横に振っている。 | EN: Kwaa~u, kwack kwa.$m↵Pen Pen shakes its head.
+first reviewer says (misaligned, confidence high): JP: 'It's fine. I want to think it over alone.' EN 'What subject are you doing? Show me.' is Shinji's IM0209-0003 line from another conversation.
+first reviewer's suggested English: It's fine.↵I want to think it over alone.
+
+=== FINDING 29 ===
+id: IM0207-0028    kind: Conversation    scene: IM0207 ううん、いいよ    speaker: Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+rows before it:
+    [IM0207-0026] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 気にするなよ。↵大丈夫だって。↵相談があるときは、俺から言うよ。 | EN: I appreciate it, but↵it's fine.↵I'm okay.
+    [IM0207-0027] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: いいんです。↵一人で考えたいんです。 | EN: What subject are you doing?↵Show me.
+THE ROW:
+    JP: この話は誰にも話したくないんだ。↵だから、ごめん。↵せっかくだけど、相談はいいよ。
+    EN: It's fine.↵I want to think it over alone.
+rows after it:
+    [IM0207-0029] Pen Pen -> anyone | JP: クワァ～ゥ、クァックァ。$m↵ペンペンは、首を横に振っている。 | EN: Kwaa~u, kwack kwa.$m↵Pen Pen shakes its head.
+first reviewer says (misaligned, confidence high): JP: 'I don't want to tell anyone about this. So, sorry. Thanks, but no need for advice.' EN is the translation of IM0207-0027 ('It's fine. I want to think it over alone.').
+first reviewer's suggested English: I don't want to tell anyone↵this. So, sorry. Thanks,↵but I'll pass on the advice.
+
+=== FINDING 30 ===
+id: IM0209-0003    kind: Conversation    scene: IM0209 勉強の邪魔をする    speaker: Shinji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+rows before it:
+    [IM0209-0001] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 仕事ですか？↵調べ物みたいですね…。 | EN: Work? Looks like you're↵looking something up...
+    [IM0209-0002] Shinji -> Gendo | JP: 父さん、仕事？↵見てもいい？ | EN: Father, working?↵Can I watch?
+THE ROW:
+    JP: 何の科目やってんの？↵見せてよ。
+    EN: Studying?↵Doing something so tedious.↵That's easy, isn't it.
+rows after it:
+    [IM0209-0004] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: お勉強ですか？↵私、わかるかも。↵見てあげましょうか？ | EN: Studying?↵I might understand it.↵Shall I take a look?
+    [IM0209-0005] Asuka -> Misato | JP: ふうん、勉強なの。↵確かにミサトには必要だわね。$n↵頭に入れても、すぐ知恵が↵出ていってしまいそうだし。 | EN: Hmm, studying, huh.↵Misato does certainly need it.$n↵Even if she gets it into↵her head, the knowledge↵seems to slip right out.
+first reviewer says (misaligned, confidence high): JP: 'What subject are you doing? Show me.' EN is Asuka's IM0209-0006 line ('Studying? Doing something so tedious. That's easy.').
+first reviewer's suggested English: What subject are you doing?↵Show me.

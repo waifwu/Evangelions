@@ -1,0 +1,330 @@
+=== FIX 1 ===
+id: SYS-0065    kind: System text    scene: SLPS_252.99     speaker: -
+limits: at most 7 bytes; at most 1 line of at most 5 columns; no pages
+THE ROW:
+    JP: 白雪
+    EN now: Shira
+what is wrong (wrong_term): 白雪 is the name Shirayuki (as in the sibling names in SYS-0066 to SYS-0072); 'Shira' is a truncated name.
+suggested English: Shirayuki
+
+=== FIX 2 ===
+id: SYS-0255    kind: System text    scene: SLPS_252.99     speaker: -
+limits: at most 15 bytes; at most 1 line of at most 15 columns; no pages
+THE ROW:
+    JP: マトリエル登場
+    EN now: Matarael Appear
+what is wrong (typo): Subject-verb agreement error: 'Matarael Appear' (all sibling rows use 'Appears').
+suggested English: Matarael Appears
+
+=== FIX 3 ===
+id: SYS-0365    kind: System text    scene: SLPS_252.99     speaker: -
+limits: at most 15 bytes; at most 1 line of at most 15 columns; no pages
+THE ROW:
+    JP: 動かない…
+    EN now: It wont move...
+what is wrong (typo): 'wont' is missing its apostrophe.
+suggested English: It won't move...
+
+=== FIX 4 ===
+id: SYS-0369    kind: System text    scene: SLPS_252.99     speaker: -
+limits: at most 15 bytes; at most 1 line of at most 14 columns; no pages
+THE ROW:
+    JP: 本部から撤退を
+    EN now: Withdraw to HQ
+what is wrong (wrong_meaning): 本部から撤退を means 'withdraw from HQ'; the English says 'Withdraw to HQ', the opposite direction (SYS-0535 has it right).
+second judge: confirmed as a real error. 本部から撤退を is 'withdraw from HQ'; 'Withdraw to HQ' gives the opposite direction.
+suggested English: Withdraw from HQ
+
+=== FIX 5 ===
+id: SYS-0373    kind: System text    scene: SLPS_252.99     speaker: -
+limits: at most 7 bytes; at most 1 line of at most 7 columns; no pages
+THE ROW:
+    JP: 退院
+    EN now: Release
+what is wrong (wrong_meaning): 退院 means discharge from hospital; 'Release' is vague and could be read as something else.
+second judge: a real but small inaccuracy. 退院 is discharge from hospital; 'Release' is vague and could be taken as something else, but it is a short scene label.
+suggested English: Discharged
+
+=== FIX 6 ===
+id: SYS-0484    kind: System text    scene: SLPS_252.99     speaker: -
+limits: at most 23 bytes; at most 1 line of at most 22 columns; no pages
+THE ROW:
+    JP: 093 : 合体攻撃（自爆）
+    EN now: 093 : Combo atk (blow)
+what is wrong (wrong_meaning): （自爆） means self-destruct; 'blow' does not convey this (SYS-0313 has 'selfdest').
+second judge: confirmed as a real error. （自爆） is self-destruct; 'blow' reads as a strike or hit, so the label names a different kind of attack.
+suggested English: 093 : Combo atk (self-destruct)
+
+=== FIX 7 ===
+id: SYS-0605    kind: System text    scene: SLPS_252.99     speaker: -
+limits: at most 31 bytes; at most 1 line of at most 30 columns; no pages
+THE ROW:
+    JP: 040 : ４０：君を傷つけたくない
+    EN now: 040 : 40: I will not hurt you
+what is wrong (wrong_meaning): 君を傷つけたくない is 'I don't want to hurt you' (a wish); the English 'I will not hurt you' turns it into a promise.
+second judge: a real but small inaccuracy. 君を傷つけたくない is 'I don't want to hurt you'; 'I will not hurt you' turns the wish into a promise, a small shift, and is inconsistent with line 41.
+suggested English: 040 : 40: I do not want to hurt you
+
+=== FIX 8 ===
+id: SYS-0606    kind: System text    scene: SLPS_252.99     speaker: -
+limits: at most 31 bytes; at most 1 line of at most 30 columns; no pages
+THE ROW:
+    JP: 039 : ３９：君とは戦いたくない
+    EN now: 039 : 39: I will not fight you
+what is wrong (wrong_meaning): 君とは戦いたくない is 'I don't want to fight you'; the English 'I will not fight you' turns it into a refusal/promise.
+second judge: a real but small inaccuracy. 君とは戦いたくない is 'I don't want to fight you'; 'I will not fight you' makes it a refusal, a small shift in nuance.
+suggested English: 039 : 39: I do not want to fight you
+
+=== FIX 9 ===
+id: SYS-0640    kind: System text    scene: SLPS_252.99     speaker: -
+limits: at most 31 bytes; at most 1 line of at most 30 columns; no pages
+THE ROW:
+    JP: 004 : ０４：君を傷つけたくない
+    EN now: 004 : 04: I will not hurt you
+what is wrong (wrong_meaning): 君を傷つけたくない means 'I don't want to hurt you', a wish. The English 'I will not hurt you' is a promise.
+second judge: a real but small inaccuracy. 君を傷つけたくない is a wish, 'I don't want to hurt you'; 'I will not hurt you' is a promise, a small shift.
+suggested English: 004 : 04: I do not want to hurt you
+
+=== FIX 10 ===
+id: SYS-0684    kind: System text    scene: SLPS_252.99     speaker: -
+limits: at most 31 bytes; at most 1 line of at most 29 columns; no pages
+THE ROW:
+    JP: 03 : 父と子の和解エンディング
+    EN now: 03 : Father-Son Ending
+what is wrong (omission): 父と子の和解エンディング is the father-son reconciliation ending. 'Father-Son Ending' drops 'reconciliation', which is what tells this ending apart from the others.
+suggested English: 03 : Father-Son Reconciliation Ending
+
+=== FIX 11 ===
+id: SYS-0692    kind: System text    scene: SLPS_252.99     speaker: -
+limits: at most 31 bytes; at most 1 line of at most 29 columns; no pages
+THE ROW:
+    JP: 75 : Ｎ２ミサイルデモ攻撃デモ
+    EN now: 75 : N2 mine attack demo
+what is wrong (wrong_term): The Japanese names an N2 missile (Ｎ２ミサイル). The English says 'N2 mine'.
+suggested English: 75 : N2 missile attack demo
+
+=== FIX 12 ===
+id: SYS-0747    kind: System text    scene: SLPS_252.99     speaker: -
+limits: at most 19 bytes; at most 1 line of at most 18 columns; no pages
+THE ROW:
+    JP: メモリ破壊チェック
+    EN now: Memory Check
+what is wrong (omission): メモリ破壊チェック is a memory corruption check. 'Memory Check' drops 'corruption'.
+suggested English: Memory Corruption Check
+
+=== FIX 13 ===
+id: SYS-1060    kind: System text    scene: SLPS_252.99     speaker: -
+limits: at most 11 bytes; at most 1 line of at most 10 columns; no pages
+THE ROW:
+    JP: いい気味だ
+    EN now: Serves 'em
+what is wrong (typo): いい気味だ means 'Serves them right'. The English 'Serves 'em' cuts off the idiom, so it reads as incomplete.
+suggested English: Serves 'em right
+
+=== FIX 14 ===
+id: SYS-1231    kind: System text    scene: SLPS_252.99     speaker: -
+limits: at most 7 bytes; at most 1 line of at most 6 columns; no pages
+THE ROW:
+    JP: 参考書
+    EN now: Study
+what is wrong (wrong_term): 参考書 is a reference/study book; the item name 'Study' does not read as an object.
+suggested English: Study Guide
+
+=== FIX 15 ===
+id: SYS-1288    kind: System text    scene: SLPS_252.99     speaker: -
+limits: at most 39 bytes; at most 1 line of at most 38 columns; no pages
+THE ROW:
+    JP: 生鮮食料品コーナーのスイカ。空腹を回復
+    EN now: Fresh-aisle melon. Restores hunger.
+what is wrong (wrong_meaning): スイカ is watermelon, not melon (a different fruit).
+second judge: a real but small inaccuracy. スイカ is watermelon, not melon; a different fruit, but the item's use (restores hunger) is unaffected.
+suggested English: Fresh-aisle watermelon. Restores hunger.
+
+=== FIX 16 ===
+id: SYS-1290    kind: System text    scene: SLPS_252.99     speaker: -
+limits: at most 7 bytes; at most 1 line of at most 6 columns; no pages
+THE ROW:
+    JP: スイカ
+    EN now: Melon
+what is wrong (wrong_meaning): Item name スイカ is watermelon, not melon.
+second judge: a real but small inaccuracy. Item name スイカ is watermelon; 'Melon' names a different fruit, a small inaccuracy.
+suggested English: Watermelon
+
+=== FIX 17 ===
+id: SYS-1423    kind: System text    scene: SLPS_252.99     speaker: -
+limits: at most 7 bytes; at most 1 line of at most 6 columns; no pages
+THE ROW:
+    JP: 暗殺
+    EN now: Killed
+what is wrong (wrong_meaning): Status 暗殺 means 'assassinated'; 'Killed' loses the distinction from the neighbouring 'KIA' status.
+second judge: a real but small inaccuracy. 暗殺 is 'assassinated'; 'Killed' is still distinct from 'KIA' but loses the cause of death.
+suggested English: Assassinated
+
+=== FIX 18 ===
+id: SYS-1437    kind: System text    scene: SLPS_252.99     speaker: -
+limits: at most 19 bytes; at most 1 line of at most 18 columns; no pages
+THE ROW:
+    JP: 人類補完計画の内容
+    EN now: Instrument.
+what is wrong (wrong_term): 人類補完計画の内容 (contents of the Human Instrumentality Project) is cut to 'Instrument.', which reads as the word 'instrument' rather than Instrumentality.
+suggested English: Instrumentality
+
+=== FIX 19 ===
+id: SYS-1461    kind: System text    scene: SLPS_252.99     speaker: -
+limits: at most 19 bytes; at most 1 line of at most 18 columns; no pages
+THE ROW:
+    JP: 暗殺対象がおらん
+    EN now: No assassin target
+what is wrong (wrong_meaning): 暗殺対象がおらん means there is no target to assassinate; 'assassin target' suggests a target who is an assassin.
+second judge: a real but small inaccuracy. 暗殺対象がおらん means no one to assassinate; 'assassin target' is clumsy and could mean a target who is an assassin, in a debug message.
+suggested English: No assassination target
+
+=== FIX 20 ===
+id: SYS-1602    kind: System text    scene: PROG/TITLE.BIN     speaker: -
+limits: at most 95 bytes; at most 3 lines of at most 38 columns; no pages
+THE ROW:
+    JP: 碇シンジでプレイ。　ゲーム難易度最高。↵絶望的な状況から、プレイヤは世界を↵救うことができるか。
+    EN now: Play as Shinji. Hardest mode.↵From despair, can you save↵the world? Can they be saved?
+what is wrong (addition): The Japanese only asks whether the player can save the world from a hopeless situation; 'Can they be saved?' is added.
+suggested English: Play as Shinji. Hardest mode.↵From a hopeless situation, can↵you save the world?
+
+=== FIX 21 ===
+id: SYS-1603    kind: System text    scene: PROG/TITLE.BIN     speaker: -
+limits: at most 71 bytes; at most 3 lines of at most 38 columns; no pages
+THE ROW:
+    JP: 渚カヲルでプレイ。↵タブリスは、全ての使徒を敵に回す戦いを↵選択した…。
+    EN now: Play as Kaworu Nagisa.↵Tabris turns every Angel foe.↵Selected...
+what is wrong (wrong_meaning): Japanese: 'Tabris chose a battle that makes enemies of all the Angels.' The English splits it into 'Tabris turns every Angel foe. / Selected...', which is garbled and leaves a stray, meaningless 'Selected...'.
+second judge: confirmed as a real error. The Japanese says Tabris chose a battle that makes enemies of every Angel; the English is garbled and ends with a meaningless stray 'Selected...'.
+suggested English: Play as Kaworu Nagisa.↵Tabris chose to fight↵against every Angel...
+
+=== FIX 22 ===
+id: SYS-1651    kind: System text    scene: PROG/FREE.BIN     speaker: -
+limits: at most 27 bytes; at most 2 lines of at most 14 columns; no pages
+THE ROW:
+    JP: 空気の流れて↵くる方向へ進む
+    EN now: Airflow.↵HEAD BACK
+what is wrong (wrong_meaning): The Japanese choice is 'head toward where the air is flowing from'; 'HEAD BACK' tells the player to go back, unlike the parallel 'Machinery. GO TOWARD' option.
+second judge: confirmed as a real error. 空気の流れてくる方向へ進む means 'go toward where the air flows from'; 'HEAD BACK' gives the player a different instruction than its parallel 'Machinery. GO TOWARD'.
+suggested English: Airflow.↵GO TOWARD
+
+=== FIX 23 ===
+id: SYS-1664    kind: System text    scene: PROG/FREE.BIN     speaker: -
+limits: at most 79 bytes; at most 3 lines of at most 28 columns; no pages
+THE ROW:
+    JP: 照明の明るい回廊へと抜けた。↵天井も高く、機材運搬の↵リフトが移動している…。
+    EN now: Into a bright corridor.↵High ceiling, gear hauled,↵RIDE THE MOVING LIFT...
+what is wrong (addition): The Japanese only describes equipment-hauling lifts moving about in a high-ceilinged corridor; 'RIDE THE MOVING LIFT' adds an action the text does not state.
+suggested English: Into a bright corridor.↵High ceiling; cargo lifts↵MOVE ABOUT...
+
+=== FIX 24 ===
+id: SYS-1731    kind: System text    scene: PROG/FREE.BIN     speaker: -
+limits: at most 15 bytes; at most 1 line of at most 14 columns; no pages
+THE ROW:
+    JP: いつも気になる
+    EN now: Always mind
+what is wrong (wrong_meaning): いつも気になる means the person is always on one's mind; 'Always mind' reads as 'always object to'.
+second judge: confirmed as a real error. いつも気になる in this affection ladder means the person is always on one's mind; 'Always mind' is near nonsense and reads as 'always objects', the opposite of affection.
+suggested English: Always on mind
+
+=== FIX 25 ===
+id: SYS-1749    kind: System text    scene: PROG/FREE.BIN     speaker: -
+limits: at most 7 bytes; at most 1 line of at most 7 columns; no pages
+THE ROW:
+    JP: 無関心
+    EN now: Uncared
+what is wrong (typo): 無関心 means indifferent; 'Uncared' is not a valid English word for this.
+suggested English: Indifferent
+
+=== FIX 26 ===
+id: SYS-1873    kind: System text    scene: PROG/FREE.BIN     speaker: -
+limits: at most 15 bytes; at most 1 line of at most 12 columns; no pages
+THE ROW:
+    JP: 心の迷宮予約
+    EN now: heart maze
+what is wrong (omission): 心の迷宮予約 is a reservation/booking of the Mind Labyrinth event. The English 'heart maze' drops 'reserve'.
+suggested English: Mind Labyrinth reserve
+
+=== FIX 27 ===
+id: SYS-1913    kind: System text    scene: PROG/FREE.BIN     speaker: -
+limits: at most 15 bytes; at most 1 line of at most 12 columns; no pages
+THE ROW:
+    JP: %sと%s伝えて
+    EN now: Tell %s & %s
+what is wrong (wrong_meaning): %sと%s伝えて is quotative: tell [person] that [message]. The English 'Tell %s & %s' reads as telling two people.
+second judge: a real but small inaccuracy. %sと%s伝えて is most likely quotative (tell someone that ...), so 'Tell %s & %s' as two recipients is probably wrong, but without seeing what fills the slots I cannot be sure.
+suggested English: Tell %s: %s
+
+=== FIX 28 ===
+id: SYS-1923    kind: System text    scene: PROG/FREE.BIN     speaker: -
+limits: at most 43 bytes; at most 2 lines of at most 28 columns; no pages
+THE ROW:
+    JP: そんな事より、↵喉が渇いて、頭が回らない…。
+    EN now: Forget that-↵Thirsty, head spinning...
+what is wrong (wrong_meaning): 頭が回らない means the character can't think straight because of thirst. 'Head spinning' suggests dizziness instead.
+second judge: a real but small inaccuracy. 頭が回らない means unable to think straight; 'head spinning' suggests dizziness, a small shift.
+suggested English: Forget that-↵Too thirsty to think...
+
+=== FIX 29 ===
+id: SYS-1929    kind: System text    scene: PROG/FREE.BIN     speaker: -
+limits: at most 35 bytes; at most 2 lines of at most 20 columns; no pages
+THE ROW:
+    JP: そんな事より、↵空腹で倒れそうだ…。
+    EN now: Forget that-↵Starving to faint...
+what is wrong (typo): The Japanese says the character is so hungry they might collapse. 'Starving to faint' is ungrammatical.
+suggested English: Forget that-↵So hungry I could faint...
+
+=== FIX 30 ===
+id: SYS-1937    kind: System text    scene: PROG/FREE.BIN     speaker: -
+limits: at most 15 bytes; at most 1 line of at most 15 columns; no pages
+THE ROW:
+    JP: 洞木ヒカリ
+    EN now: Hikari Horaguki
+what is wrong (wrong_term): 洞木ヒカリ is Hikari Horaki. The English misspells the surname as 'Horaguki'.
+suggested English: Hikari Horaki
+
+=== FIX 31 ===
+id: SYS-1968    kind: System text    scene: PROG/FREE.BIN     speaker: -
+limits: at most 22 bytes; at most 2 lines of at most 15 columns; no pages
+THE ROW:
+    JP: %sは、↵%sを渡した。
+    EN now: %sは、↵Handed over %s.
+what is wrong (untranslated): The Japanese says %s handed over %s. The English leaves the Japanese particle 'は、' untranslated after the first %s, so the line reads half in Japanese.
+suggested English: %s↵handed over %s.
+
+=== FIX 32 ===
+id: SYS-2114    kind: System text    scene: PROG/FREE.BIN     speaker: -
+limits: at most 7 bytes; at most 1 line of at most 6 columns; no pages
+THE ROW:
+    JP: 伸び
+    EN now: Growth
+what is wrong (wrong_meaning): In this animation list 伸び means a stretch (stretching the body). The English 'Growth' is the wrong sense.
+second judge: confirmed as a real error. In this list of character animations 伸び is a body stretch; 'Growth' names a different thing entirely.
+suggested English: Stretch
+
+=== FIX 33 ===
+id: SYS-2161    kind: System text    scene: PROG/FREE.BIN     speaker: -
+limits: at most 21 bytes; at most 1 line of at most 21 columns; no pages
+THE ROW:
+    JP: 47：コンビニ遠景
+    EN now: 47: Convenience Store
+what is wrong (omission): コンビニ遠景 is the distant view of the convenience store, matching 46 'Ritsuko Far'. The English drops 'distant view'.
+suggested English: 47: Conv. Store Far
+
+=== FIX 34 ===
+id: SYS-2210    kind: System text    scene: PROG/FREE.BIN     speaker: -
+limits: at most 15 bytes; at most 1 line of at most 14 columns; no pages
+THE ROW:
+    JP: 体育祭（欠番）
+    EN now: Sports Day
+what is wrong (omission): The Japanese marks Sports Day as unused (欠番), as the neighbouring rows do. The English drops the marker.
+suggested English: Sports Day (Del)
+
+=== FIX 35 ===
+id: SYS-2519    kind: System text    scene: PROG/FREE.BIN     speaker: -
+limits: at most 15 bytes; at most 1 line of at most 14 columns; no pages
+THE ROW:
+    JP: シンジの布団新
+    EN now: New Futon
+what is wrong (omission): The Japanese is 'Shinji's futon (new)'; the English 'New Futon' drops whose futon it is, unlike the neighbouring rows that name Rei, Misato and Asuka.
+suggested English: Shinji's Futon (New)

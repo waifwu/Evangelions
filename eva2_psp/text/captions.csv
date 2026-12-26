@@ -1,0 +1,521 @@
+﻿jp,label,caption
+歩いて移動,Walk There,Walking There
+無視する,Ignore,Ignoring
+受動者に近づく,Approach Target,Approaching Them
+ふがいない受動者を叱る,Scold Target,Scolding Them
+会話を切り上げる,End Conversation,Ending Conversation
+つれなさを嘆く,Lament Snub,Lamenting Snub
+ヘコむ,Sulk,Sulking
+照れる,Blush,Blushing
+視線を逸らす,Look Away,Looking Away
+笑いかける,Smile At,Smiling At Them
+心の迷宮に入る,Enter The Maze,Entering The Maze
+機密情報を聞き出す,Pry For Secrets,Prying For Secrets
+総司令公務室を出る,Exit Cmdr's Office,Exiting Cmdr's Office
+わからないと言う,Say I Don't Know,I Don't Know
+警告する,Warn Them,Warning Them
+話を切り上げる,Wrap It Up,Wrapping It Up
+機密情報を教える,Tell Secret Info,Telling Secret Info
+怒ってみせる,Act Angry,Acting Angry
+身を離す,Pull Away,Pulling Away
+キスする,Kiss,Kissing
+抱きしめる,Hug,Hugging
+手を握る,Hold Hand,Holding Hands
+ささやく,Whisper,Whispering
+強く抱きしめる,Hug Tightly,Hugging Tightly
+指をからめる,Lace Fingers,Lacing Fingers
+拒絶する,Reject,Rejecting
+どうしたと尋ねる,Ask What's Wrong,Asking What's Wrong
+何でもないと照れる,Blush: It's Nothing,Blushing: It's Nothing
+自分への好意を尋ねる,Ask If They Like Me,Asking If They Like Me
+自分を避ける理由を聞く,Ask Why Avoiding Me,Asking Why Avoiding Me
+何も答えない,Don't Answer,No Answer
+今はダメだと言う,Say Not Now,Not Now
+好意的に答える,Answer Warmly,Warm Answer
+嫌いだと言う,Say I Hate You,I Hate You
+嬉しいと言う,Say I'm Happy,I'm Happy
+うそつきだと言う,Call Them A Liar,Calling Them A Liar
+自分も嫌いだと言う,Say I Hate You Too,I Hate You Too
+受動者に抱きつく,Hug Target,Hugging Them
+喜んでみせる,Show Joy,Showing Joy
+たしなめる,Admonish,Admonishing
+気分良く話す,Talk Cheerfully,Talking Cheerfully
+なれなれしい態度で接する,Act Overly Familiar,Acting Overly Familiar
+そっけない返事をする,Reply Curtly,Curt Reply
+冷たい返事をする,Reply Coldly,Cold Reply
+首をかしげる,Tilt Head,Tilting Head
+受動者を心配する,Worry About Target,Worried About Them
+受動者の様子を観察する,Observe Target,Observing Them
+我に返ってあやまる,"Snap Out, Apologize","Coming To, Apologizing"
+泣きそうな顔をする,Look Ready To Cry,Looking Ready To Cry
+何でもないと言う,Say It's Nothing,It's Nothing
+暗い調子で話しかける,Talk Gloomily,Talking Gloomily
+そんな気分じゃないと言う,Say Not In The Mood,Not In The Mood
+相手の態度に腹を立てる,Get Angry At Attitude,Angry At Attitude
+上機嫌になる,Get Cheerful,Cheerful
+知らんふりをする,Play Dumb,Playing Dumb
+なぐさめの声をかける,Offer Comfort,Offering Comfort
+励ます,Cheer,Cheering
+言わなくていいと言う,Say No Need To Tell,No Need To Tell
+黙っている,Stay Silent,Staying Silent
+やっぱり何でもないと言う,Say Never Mind After All,Never Mind After All
+心配する,Worry,Worried
+変な奴と思う,Find Them Odd,Finding Them Odd
+ため息をつく,Sigh,Sighing
+突き放す,Push Away,Pushing Away
+気にするなと言う,Say Don't Worry,Don't Worry
+肩を叩く,Pat Back,Patting Back
+それとなく離れる,Quietly Distance,Quietly Backing Off
+入浴する,Take Bath,Taking A Bath
+勉強の邪魔をする,Disturb Studying,Disturbing Their Study
+文句を言う,Complain,Complaining
+黙って勉強する,Study Quietly,Studying Quietly
+椅子から立つ,Stand Up,Standing Up
+相手をする,Play Along,Playing Along
+相手は出来ないと拒む,Refuse To Humor Them,Refusing To Humor Them
+あきらめる,Give Up,Giving Up
+くつろぐ,Relax,Relaxing
+一緒にテレビを観る,Watch TV Together,Watching TV Together
+チャンネルを変える,Change Channel,Changing Channel
+番組の文句を語る,Gripe About Show,Griping About Show
+チャンネル変更に文句,Gripe About Channel,Griping About Channel
+黙ってテレビを観る,Watch TV Quietly,Watching TV Quietly
+話に興味を示す,Show Interest,Showing Interest
+自分も雑談する,Chat Too,Chatting Too
+携帯電話で所在を確認,Locate By Cell Phone,Locating By Cell Phone
+椅子に座る,Sit Down,Sitting Down
+学校の成績を尋ねる,Ask About Grades,Asking About Grades
+かなりいいと答える,Say Pretty Good,Pretty Good
+まあまあと答える,Say So-So,So-So
+悪いと答える,Say Not Good,Not Good
+最悪だと答える,Say Terrible,Terrible
+他人からの評価を気にする,Worry About Opinions,Worried About Opinions
+ふすまを開ける,Open Fusuma,Opening Fusuma
+引き戸を開ける,Open The Door,Opening The Door
+カーテンを開ける,Open Curtain,Opening Curtain
+寝言を言う,Sleep Talk,Sleep Talking
+苦笑い,Smirk,Smirking
+受動者と現状会話,Catch Up With Target,Catching Up
+小遣いを要求する,Ask For Allowance,Asking For Allowance
+小遣いを渡す,Give Allowance,Giving Allowance
+大丈夫だと安心させる,Reassure Them,Reassuring Them
+受動者に情報収集依頼,Ask Target For Intel,Asking For Intel
+礼を言う,Thank,Thanks
+照明をつける,Turn On Light,Turning On Light
+ゲンドウに耳打ちする,Whisper To Gendo,Whispering To Gendo
+意見を言う,Give View,Giving An Opinion
+異議を唱える,Object,Objection
+作戦決定を通告する,Announce The Plan,Announcing The Plan
+しぶしぶ従う,Obey Sullenly,Obeying Sullenly
+作戦を変更する,Change Plan,Changing Plan
+着席して食事をする,Sit Down And Eat,Sitting Down To Eat
+横で食事する許可を求める,Ask To Eat Beside Them,Asking To Eat Together
+了承する,Accept,Accepting
+横に座って食事する,Sit Beside And Eat,Eating Beside Them
+食事を続ける,Keep Eating,Still Eating
+決意を問いただす,Question Resolve,Questioning Resolve
+決意は変わらないと言う,Say Mind Is Made Up,Mind's Made Up
+本当はウソだと言う,Say It Was A Lie,It Was A Lie
+受動者に愚痴る,Gripe To Target,Griping
+同意する,Agree,Agreement
+疑問に思う,Wonder,Wondering
+愚痴を続ける,Keep Griping,Still Griping
+自分も黙っている,Stay Silent Too,Staying Silent Too
+本当に知りたいか尋ねる,Ask If Really Sure,Asking If Really Sure
+それとなく断る,Subtly Refuse,Subtle Refusal
+受動者に意見書を渡す,Hand Target Proposal,Handing Proposal
+意見書を受け取る,Accept Proposal,Accepting Proposal
+意見書を破り捨てる,Tear Up Proposal,Tearing Up Proposal
+意見書を受け取らない,Reject Proposal,Rejecting Proposal
+意見書を任せる,Entrust It,Entrusting It
+とりあえず受け取る,Take It For Now,Taking It For Now
+意見書を拒む,Deny Proposal,Denying Proposal
+あやまる,Apologize,Apology
+逆ギレする,Snap Back,Snapping Back
+意見書を審査する,Review Proposal,Reviewing Proposal
+ウザイので無視する,Ignore The Pest,Ignoring The Pest
+仕事中か尋ねる,Ask If Busy,Asking If Busy
+邪魔だと怒る,Snap: Go Away,Snapping: Go Away
+仕事を再開する,Resume Work,Resuming Work
+受動者と一緒に勉強,Study With Target,Studying With Them
+一緒に勉強をする,Study Together,Studying Together
+授業の復習を持ちかける,Suggest Class Review,Suggesting Class Review
+一緒に授業の復習をする,Review Class Together,Reviewing Class Together
+戦闘訓練を持ちかける,Suggest Combat Drill,Suggesting Combat Drill
+調査の協力を求める,Seek Inquiry Help,Seeking Inquiry Help
+一緒に機密情報の調査,Probe Secrets Together,Probing Secrets Together
+受動者をおだてる,Flatter Target,Flattering Them
+いい気になる,Get Cocky,Cocky
+寝ているのを見る,Watch Them Sleep,Watching Them Sleep
+トイレで用を足す,Use Toilet,Using Toilet
+呼び鈴を押す,Ring Doorbell,Ringing Doorbell
+作戦を強行する,Push Operation,Pushing Operation
+トイレを借りる,Ask To Use WC,Asking To Use WC
+テキトーに相手する,Humor Them,Humoring Them
+テレビを観る,Watch TV,Watching TV
+冷蔵庫を開ける,Open Fridge,Opening Fridge
+壁に八つ当たり,Vent On Wall,Venting On Wall
+テーブルで食事をする,Eat At The Table,Eating At The Table
+食事にあやかる,Share Meal,Sharing Meal
+考えごと,Ponder,Pondering
+寝る,Sleep,Sleeping
+勉強する,Study,Studying
+家出する,Run Away,Running Away
+他人の様子を心にとめる,Note Others' Mood,Noting Others' Mood
+さらに居留守を決め込む,Keep Pretending,Still Pretending
+招き入れる,Invite In,Inviting In
+居留守を決め込む,Pretend Not Home,Pretending Not Home
+理由をつけて断る,Make An Excuse,Making An Excuse
+立ち去る,Walk Away,Walking Away
+繰り返し叩く,Keep Knocking,Still Knocking
+食い下がる,Persist,Persisting
+ヘコみながら帰る,Leave Dejected,Leaving Dejected
+お邪魔する,Step Inside,Stepping Inside
+しぶしぶ開ける,Grudgingly Open,Grudgingly Opening
+断固拒否する,Flatly Refuse,Flat Refusal
+アイテムを差し出す,Offer Item,Offering Item
+それがどうしたと言う,Say: So What?,So What?
+プレゼントだと言う,Say It's A Gift,It's A Gift
+見せただけと言う,Say Just Showing,Just Showing
+喜んで受け取る,Gladly Accept,Gladly Accepting
+いらないと言う,Say No Thanks,No Thanks
+受け取って欲しいと言う,Ask Them To Take It,Asking Them To Take It
+しょうがなく受け取る,Accept Reluctantly,Accepting Reluctantly
+平然としている,Stay Unfazed,Unfazed
+本当はプレゼントと言う,Admit It's A Gift,Admitting It's A Gift
+拍子抜けする,Be Deflated,Deflated
+呆れて受け取る,"Sigh, Accept","Sighing, Accepting"
+本部に向かう,Head To HQ,Heading To HQ
+何しに来たかを聞く,Ask Why They Came,Asking Why They Came
+行かせて欲しいと頼む,Beg To Let Me Go,Begging To Let Me Go
+自分は役に立つと言う,Say I Can Be Useful,I Can Be Useful
+援護ぐらい出来ると言う,Say I Can Back You Up,I Can Back You Up
+出撃を許可する,Allow Sortie,Allowing Sortie
+しぶしぶ行く,Go Reluctantly,Going Reluctantly
+行かない,Don't Go,Not Going
+退院を受動者に報告,Tell Target I'm Well,Reporting Discharge
+退院した受動者を気遣う,Check On Target,Checking On Them
+状況を尋ねる,Ask How It Is,Asking How It Is
+大丈夫だと答える,Say I'm Fine,I'm Fine
+大変だったか尋ねる,Ask If It Was Hard,Asking If It Was Hard
+あまりよくないと答える,Say Not So Good,Not So Good
+微笑む,Smile,Smiling
+気をつけてと言う,Say Take Care,Take Care
+気遣うほどでもないと言う,Say It's Nothing Much,It's Nothing Much
+それなりに辛かったと言う,Say It Was Fairly Hard,It Was Fairly Hard
+愕然となる,Be Stunned,Stunned
+黙ってうなずく,Nod Silently,Nodding Silently
+気まずそうに黙る,Go Awkwardly Quiet,Awkwardly Quiet
+何を食べるか尋ねる,Ask What To Eat,Asking What To Eat
+何にするか決める,Decide On Order,Deciding On Order
+美味しいものかと尋ねる,Ask If It's Good,Asking If It's Good
+なかなかと言う,Say Not Bad,Not Bad
+おすすめはしないと言う,Don't Recommend It,Not Recommending It
+テーブルに着く,Sit At Table,Sitting At Table
+テーブルから立つ,Leave Table,Leaving Table
+おいとまする,Take Leave,Taking Leave
+受動者に軽く挨拶する,Say Hi To Target,Saying Hi
+返事をする,Respond,Response
+受動者に小遣いを渡す,Give Target Allowance,Giving Allowance
+店員に話しかける,Talk To Clerk,Talking To Clerk
+始末書を処理する,Process Report,Processing Report
+偽造書類、カードを作る,"Forge Papers, Cards","Forging Papers, Cards"
+ハッキングする,Hack,Hacking
+ジュースを買う,Buy Juice,Buying Juice
+ペンペンにかまってみる,Play With Pen Pen,Playing With Pen Pen
+不思議そうにする,Look Puzzled,Looking Puzzled
+無視して離れる,Ignore And Go,Ignoring And Go
+よしよしと頭をなでる,Pat On The Head,Patting On The Head
+皮肉を言う,Be Snide,Snide Remark
+ペンペンの事はほっとく,Leave Pen Pen Be,Leaving Pen Pen Be
+受動者にすりよる,Nuzzle Up To Target,Nuzzling
+グエと鳴く,Squawk,Squawking
+かわいいしぐさをする,Act Cute,Acting Cute
+かわいいと言う,Say It's Cute,It's Cute
+資料を渡す,Give Data,Giving Data
+情報を話す,Share Info,Sharing Info
+話をせがむ,Beg A Tale,Begging A Tale
+会話で気分転換する,Chat To Unwind,Chatting To Unwind
+話さない,Don't Talk,Not Talking
+意見書の作成,Write Proposal,Writing Proposal
+マギ端末にハッキングする,Hack MAGI Terminal,Hacking MAGI Terminal
+仕事の調子を尋ねる,Ask How Work Goes,Asking How Work Goes
+順調だと答える,Say All's Well,All's Well
+芳しくないと答える,Say Not So Well,Not So Well
+ねぎらう,Commend,Commending
+適当に相手する,Half-Listen,Half-Listening
+謙遜する,Be Modest,Modest
+大変そうだと言う,Say It Looks Tough,It Looks Tough
+状況の不安さを語る,Voice Unease,Voicing Unease
+受動者に話しかける,Talk To Target,Talking To Them
+シャワーを浴びる,Take Shower,Taking A Shower
+会話に割り込む,Butt Into Talk,Butting Into Talk
+情事を邪魔する,Interrupt Tryst,Interrupting Tryst
+険悪な会話に割り込む,Cut Into A Quarrel,Cutting Into A Quarrel
+深刻な会話を邪魔する,Interrupt Grave Talk,Interrupting Grave Talk
+業務会話に割り込む,Butt Into Work Talk,Butting Into Work Talk
+水分補給,Hydrate,Hydrating
+前回の戦闘について話す,Talk Of Last Battle,Talking Of Last Battle
+賞賛の言葉を述べる,Give Praise,Giving Praise
+善戦をたたえる,Hail Good Fight,Hailing Good Fight
+今の調子でいけと言う,Say Keep It Up,Keep It Up
+油断は禁物と助言する,Advise Vigilance,Advising Vigilance
+気を引き締めるよう忠告,Warn To Stay Sharp,Warning To Stay Sharp
+先行きの暗さをもらす,Hint At Grim Outlook,Hinting At Grim Outlook
+なんとかするよう責める,Demand They Fix It,Demanding They Fix It
+絶望の気持ちをぶつける,Vent Despair,Venting Despair
+楽勝であったと言う,Say It Was Easy,It Was Easy
+苦労せず勝てたと言う,Say Won Effortlessly,Won Effortlessly
+がんばったからと言う,Credit Hard Work,Crediting Hard Work
+苦戦は強いられたと言う,Say It Was A Tough One,It Was A Tough One
+がんばったけど…と言う,"Say: I tried, but...","I tried, but..."
+だいぶやられたと言う,Say Took A Beating,Took A Beating
+もう戦いたくないと言う,Say: No More Fighting,No More Fighting
+弱気な態度を見せる,Show Weakness,Showing Weakness
+第３新東京市は安泰と言う,Say Tokyo-3 Is Safe,Tokyo-3 Is Safe
+被害の発生を話題にする,Mention The Damage,Mentioning The Damage
+疎開の進捗を口にする,Mention Evacuation,Mentioning Evacuation
+苦戦が予想される,Expect A Hard Fight,Expecting A Hard Fight
+シンジの死を口にする,Speak Of Shinji's Death,Talk Of Shinji's Death
+アスカの死を口にする,Speak Of Asuka's Death,Talk Of Asuka's Death
+トウジの死を口にする,Speak Of Toji's Death,Talk Of Toji's Death
+カヲルの死を口にする,Mention Kaworu's Death,Talk Of Kaworu's Death
+泣き崩れる,Breakdown,Breaking Down
+死にそうな顔,Look Half-Dead,Looking Half-Dead
+絶句する,Go Silent,Speechless
+悲しく相づちをうつ,Nod Sadly,Nodding Sadly
+寂しくなるね、と言う,Say: It'll Be Lonely,It'll Be Lonely
+共感する,Sympathize,Sympathy
+反対の意見,Disagree,Disagreement
+宿題してきたか尋ねる,Ask If Homework Done,Asking If Homework Done
+してきたと言う,Say It's Done,It's Done
+やっていないと言う,Say It's Not Done,It's Not Done
+トウジに妹の様子を尋ねる,Ask Toji About Sister,Asking Toji About Sister
+調子がいいと答える,Say She's Well,She's Well
+押し黙る,Clam Up,Clamming Up
+ミサトについて聞く,Ask About Misato,Asking About Misato
+ミサトを誉める,Praise Misato,Praising Misato
+ミサトはいい人だと言う,Say Misato's Nice,Misato's Nice
+ミサトを軽くけなす,Knock Misato A Bit,Knocking Misato A Bit
+ミサトへの不満を表す,Gripe About Misato,Griping About Misato
+相づちをうつ,Nod Along,Nodding Along
+加持についてのろける,Gush About Kaji,Gushing About Kaji
+アスカの言葉に耳を傾ける,Listen To Asuka,Listening To Asuka
+加持をけなす,Knock Kaji,Knocking Kaji
+加持への不満を爆発させる,Blow Up About Kaji,Blowing Up About Kaji
+アスカに同意する,Agree With Asuka,Agreeing With Asuka
+アスカの様子を心配する,Worry About Asuka,Worried About Asuka
+ΑΤの調子を尋ねる,Ask About AT,Asking About AT
+好調であると答える,Say It's Great,It's Great
+普通であると答える,Say It's Normal,It's Normal
+調子が悪いと答える,Say It's Poor,It's Poor
+学校の様子を尋ねる,Ask About School,Asking About School
+楽しいと答える,Say It's Fun,It's Fun
+楽しくないと答える,Say It's No Fun,It's No Fun
+発破をかける,Fire Them Up,Firing Them Up
+仕事の忙しさを尋ねる,Ask If Work Is Busy,Asking If Work Is Busy
+ネルフについて質問,Ask About NERV,Asking About NERV
+ネルフについて返答,Explain NERV,Explaining NERV
+エヴァについて質問,Ask About Eva,Asking About Eva
+エヴァについて返答,Explain Eva,Explaining Eva
+使徒について質問,Ask About Angels,Asking About Angels
+使徒について返答,Explain Angels,Explaining Angels
+答えをはぐらかす,Dodge Question,Dodging Question
+人類補完計画について質問,Ask: Instrumentality,Asking: Instrumentality
+人類補完計画について返答,Explain Instrumentality,Instrumentality Answer
+ゲンドウについて尋ねる,Ask About Gendo,Asking About Gendo
+立派な人だと教える,Say He's Admirable,He's Admirable
+忙しい人だと教える,Say He's Busy,He's Busy
+最低の上司だと教える,Say He's A Lousy Boss,He's A Lousy Boss
+よくわからないと教える,Say Hard To Tell,Hard To Tell
+父の評価に相づち,Nod About Father,Nodding About Father
+シンジの態度につっこむ,Call Shinji Out,Calling Shinji Out
+しどろもどろになる,Get Flustered,Flustered
+パイロットの様子を聞く,Ask About Pilots,Asking About Pilots
+エヴァの調子を聞く,Ask About Evas,Asking About Evas
+諜報活動を牽制する,Warn Off Spying,Warning Off Spying
+誤魔化す,Cover Up,Covering Up
+身の危険をつぶやく,Murmur Of Danger,Murmuring Of Danger
+プリントの届けを依頼する,Ask To Deliver Handout,Handout Request
+プリントを託す,Give Handout,Giving Handout
+あいまいに断る,Vaguely Refuse,Vague Refusal
+がっかりする,Be Let Down,Let Down
+むげに断る,Flatly Deny,Flat Denial
+カチンとくる,Get Ticked Off,Ticked Off
+感謝して受け取る,Accept With Thanks,Accepting With Thanks
+受け取る,Take It,Taking It
+ぶっきらぼうに受け取る,Take It Curtly,Taking It Curtly
+調子が良さそうに返事する,Reply Cheerfully,Cheerful Reply
+普通に返事する,Reply Normally,Normal Reply
+調子が悪そうに返事する,Reply Weakly,Weak Reply
+ぶっきらぼうに応答する,Answer Curtly,Curt Answer
+肯定する,Say Yes,Yes
+ごまかす,Dodge,Dodging
+否定する,Say No,No
+恥じらいながら否定する,Bashfully Deny,Bashful Denial
+さりげなく切り上げる,Casually Wrap Up,Casually Wrapping Up
+気まずく切り上げる,Awkwardly Wrap Up,Awkwardly Wrapping Up
+クラスメイトに話しかける,Talk To Classmate,Talking To Classmate
+普通に会話する,Chat Normally,Chatting Normally
+いい評判を流す,Spread Praise,Spreading Praise
+悪い噂を流す,Spread Rumors,Spreading Rumors
+ネルフ職員に話しかける,Talk To NERV Staff,Talking To NERV Staff
+普通に受ける,Just Attend,Just Attending
+マジメに受ける,Pay Attention,Paying Attention
+居眠り,Doze,Dozing
+一緒に登校する,Walk To School,Walking To School
+ネルフに誘う,Invite To NERV,Inviting To NERV
+一緒に登庁する,Go In Together,Going In Together
+アイテムの交換を提案,Propose Item Swap,Proposing Item Swap
+交換を断る,Deny Swap,Denying Swap
+交換を了承する,Agree To Swap,Agreeing To Swap
+やっぱり交換をやめる,Call Off The Swap,Calling Off The Swap
+相手にアイテムを選ばせる,Let Them Pick An Item,Letting Them Pick
+欲しいアイテムを指定する,Name The Item I Want,Naming The Item I Want
+ベッドに腰掛ける,Sit On The Bed,Sitting On The Bed
+ベッドから立ち上がる,Get Up From Bed,Getting Up From Bed
+天井を見つめる,Gaze At Ceiling,Gazing At Ceiling
+誰かの事を思い出す,Think Of Someone,Thinking Of Someone
+楽しい出来事を反芻する,Relive Happy Times,Reliving Happy Times
+辛い出来事を思い出す,Recall Hard Times,Recalling Hard Times
+音楽を聴く,Play Music,Playing Music
+ビールを飲む,Drink Beer,Drinking Beer
+ベッドの人に話しかける,Talk To One In Bed,Talking To One In Bed
+応答して立ち上がる,Answer And Get Up,"Answering, Getting Up"
+追い払う,Shoo Away,Shooing Away
+ベンチに座る,Sit On Bench,Sitting On Bench
+ベンチから立ち上がる,Get Up From Bench,Getting Up From Bench
+ベンチでぼんやりくつろぐ,Laze On The Bench,Lazing On The Bench
+ジュースを飲む,Drink Juice,Drinking Juice
+隣の人に話しかける,Talk To Neighbor,Talking To Neighbor
+ベンチの人に話しかける,Talk To One On Bench,Talking To One On Bench
+テーブルでくつろぐ,Relax At Table,Relaxing At Table
+ハーモニクステストの依頼,Request Harmonics Test,Harmonics Test Request
+ハーモニクステストを断る,Refuse Harmonics Test,Refusing Harmonics Test
+ハーモニクステストを開始,Start Harmonics Test,Starting Harmonics Test
+テストに集中する,Focus On The Test,Focusing On The Test
+無心を保つ,Clear Mind,Clearing Mind
+エヴァに意識を向ける,Focus On The Eva,Focusing On The Eva
+自然体で臨む,Stay Natural,Staying Natural
+平凡な成績であると伝える,Say Results Are Average,Results Are Average
+テストの結果を叱る,Scold Over Results,Scolding Over Results
+シンクロ技能訓練の依頼,Request Sync Training,Sync Training Request
+弁当を作る,Fix Lunch,Fixing Lunch
+冷水機で水を飲む,Drink At Fountain,Drinking At Fountain
+公園の水道水を飲む,Drink At Park Tap,Drinking At Park Tap
+街から逃げ出す,Flee The City,Fleeing The City
+ぼんやりする,Space Out,Spacing Out
+自己啓発で奮起する,Psych Self Up,Psyching Self Up
+自己嫌悪で落ち込む,Sink In Self-Hate,Sinking In Self-Hate
+零号機を見る,View Unit-00,Viewing Unit-00
+初号機を見る,View Unit-01,Viewing Unit-01
+弐号機を見る,View Unit-02,Viewing Unit-02
+参号機を見る,View Unit-03,Viewing Unit-03
+四号機を見る,View Unit-04,Viewing Unit-04
+ネルフ戦力の現状を見る,View NERV Forces,Viewing NERV Forces
+ネルフ総合情報を見る,View NERV Overview,Viewing NERV Overview
+アイテムをねだる,Beg For An Item,Begging For An Item
+もじもじする,Fidget,Fidgeting
+あくびをする,Yawn,Yawning
+拳を握り締め,Clench Fists,Clenching Fists
+イライラする,Get Irritated,Irritated
+気が抜けてる,Feel Listless,Feeling Listless
+おどおどする,Act Timid,Acting Timid
+額の汗を拭く,Wipe Brow,Wiping Brow
+夕日を眺める,Watch Sunset,Watching Sunset
+くしゃみする,Sneeze,Sneezing
+財布の中を確認,Check Wallet,Checking Wallet
+商品を手に取る,Pick Up Item,Picking Up Item
+電話をかける,Make A Call,Making A Call
+携帯電話を操作,Use Cell Phone,Using Cell Phone
+立ち止まって考え事,Stop And Think,Stopping To Think
+シンクロ技能訓練を断る,Refuse Sync Training,Refusing Sync Training
+シンクロ技能訓練を開始,Start Sync Training,Starting Sync Training
+訓練に集中する,Focus On Drill,Focusing On Drill
+最近の出来事を話す,Tell Recent News,Telling Recent News
+他人の出来事を話す,Tell Others' News,Telling Others' News
+最近の愚痴を話す,Vent Recent Gripes,Venting Recent Gripes
+以前の出来事を話す,Tell Past Events,Telling Past Events
+公園トイレで用を足す,Use Park Toilet,Using Park Toilet
+駅トイレで用を足す,Use Station Toilet,Using Station Toilet
+最近の出来事を尋ねる,Ask Recent News,Asking Recent News
+最近の出来事を教える,Share Recent News,Sharing Recent News
+○○の印象を尋ねる,Ask View Of Someone,Asking View Of Someone
+印象を答える,Give Impression,Giving Impression
+今の体調を尋ねる,Ask About Health,Asking About Health
+今の体調を教える,Describe Health,Describing Health
+最近の調子を尋ねる,Ask How It's Going,Asking How It's Going
+最近の調子を教える,Say How It's Going,How It's Going
+お金をねだる,Beg For Money,Begging For Money
+お金を融通する,Lend Money,Lending Money
+○○を励ますよう頼む,Ask To Cheer Someone Up,Asking Them
+励ますことを了解する,Agree To Cheer Up,Agreeing To Cheer Up
+あいまいにごまかす,Dodge Vaguely,Dodging Vaguely
+拒否する,Refuse,Refusal
+○○と仲良くするよう頼む,Ask To Befriend Someone,Asking Them
+仲良くすることを了解する,Agree To Befriend,Agreeing To Befriend
+○○のいい評判を流す,Speak Well Of Someone,Speaking Well Of Them
+いい評判にうなずく,Nod At Praise,Nodding At Praise
+いい評判に疑問をもつ,Doubt The Praise,Doubting The Praise
+いい評判を否定する,Deny The Praise,Denying The Praise
+○○の悪い評判を流す,Spread Dirt On Someone,Spreading Dirt
+悪い評判にうなずく,Nod At Gossip,Nodding At Gossip
+悪い評判に疑問をもつ,Doubt The Gossip,Doubting The Gossip
+悪い評判を否定する,Deny The Gossip,Denying The Gossip
+不満をぶつける,Air Grievances,Airing Grievances
+黙って聞いている,Listen Silently,Listening Silently
+文句を言い返す,Complain Back,Complaining Back
+相手にしない,Ignore Them,Ignoring Them
+馬鹿にするように笑う,Laugh Mockingly,Laughing Mockingly
+ΑΤの低調を叱る,Scold Low AT,Scolding Low AT
+相手への好意を表す,Show Affection,Showing Affection
+気さくに話しかける,Chat Casually,Chatting Casually
+ΑΤの高さを感心する,Admire High AT,Admiring High AT
+受動者を見る,Look At Target,Looking At Them
+好意的な目で見る,Look Warmly,Looking Warmly
+軽く挨拶を返す,Greet Back,Greeting Back
+気まずい思いをする,Feel Awkward,Feeling Awkward
+悪意を込めて見る,Glare Spitefully,Glaring Spitefully
+睨み返す,Glare Back,Glaring Back
+相手の目つきに文句を言う,Gripe About Their Stare,Griping At Their Stare
+ムっとする,Get Miffed,Miffed
+肩を落とす,Slump,Slumping
+うなだれる,Hang Head,Hanging Head
+はにかむ,Act Shy,Acting Shy
+相手を心配する,Worry For Them,Worried For Them
+相手に不快感を持つ,Feel Put Off,Feeling Put Off
+相手に好意を感じる,Feel Fondness,Feeling Fondness
+ひるむ,Flinch,Flinching
+自滅促進プログラムの作成,Write Self-Destruct Prog,Writing Self-Destruct
+自滅促進プログラムの実行,Run Self-Destruct Prog,Running Self-Destruct
+小アラウンド開始,Start Mini-Round,Starting Mini-Round
+フリーターン再開,Resume Free Turn,Resuming Free Turn
+シールをはがす,Peel Sticker,Peeling Sticker
+シールのシートを確認,Check Sticker Sheet,Checking Sticker Sheet
+ペンペンに話しかける,Talk To Pen Pen,Talking To Pen Pen
+懸賞の応募を頼む,Ask Contest Entry,Asking Contest Entry
+京都大学出張計画書を作成,Draft Kyoto Trip Plan,Drafting Kyoto Trip Plan
+青葉に電話をかける,Call Aoba,Calling Aoba
+青葉をデートに誘う,Ask Aoba Out,Asking Aoba Out
+加持を問いただす,Interrogate Kaji,Interrogating Kaji
+ミサトを誘う,Invite Misato,Inviting Misato
+タブリスの力を解放する,Unleash Tabris' Power,Unleashing Tabris' Power
+トウジに謝りたい,Apologize To Toji,Apologizing To Toji
+トウジの容態を聞く,Ask How Toji Is,Asking How Toji Is
+ネルフ対人防衛施設の増強,Raise NERV Defenses,Raising NERV Defenses
+自販機業者の変更,Change Vending Firm,Changing Vending Firm
+ネルフ大浴場を出る,Leave NERV Baths,Leaving NERV Baths
+射撃訓練所を出る,Leave Gun Range,Leaving Gun Range
+小走りで移動,Trot Along,Trotting Along
+プリント確認,Check Handout,Checking Handout
+ゼーレＩＤの作成,Create SEELE ID,Creating SEELE ID
+特殊偽造ＩＤの作成,Create Forged ID,Creating Forged ID
+上級ネルフ職員ＩＤの作成,Create Senior NERV ID,Creating Senior NERV ID
+ネルフスタッフＩＤの作成,Create NERV Staff ID,Creating NERV Staff ID
+京都出張計画書の偽造,Forge Kyoto Trip Plan,Forging Kyoto Trip Plan
+第２支部視察計画書の偽造,Forge 2nd Branch Plan,Forging 2nd Branch Plan
+ドイツ出張計画書の偽造,Forge Germany Trip Plan,Forging Germany Plan
+南極視察計画書の偽造,Forge Antarctica Plan,Forging Antarctica Plan
+小笠原出張計画書の偽造,Forge Ogasawara Plan,Forging Ogasawara Plan
+面会許可をもらう,Get Visit Permit,Getting Visit Permit
+自宅で過ごす,Stay Home,Staying Home

@@ -1,0 +1,329 @@
+{
+ "batch": "K02",
+ "checks": [
+  {
+   "id": "F063-0103",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "F064-0072",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "F064-0087",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "F064-0104",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "F065-0063",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "F065-0078",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "F068-0006",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "F068-0015",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "F068-0017",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "F071-0021",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "F077-0033",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "F078-0033",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "F079-0033",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "F080-0033",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "F081-0047",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "F083-0064",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "F083-0071",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "F083-0079",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "F083-0080",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "F083-0086",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "F085-0052",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "A000-0008",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "A000-0009",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "A000-0031",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "A001-0008",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "A001-0009",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "A001-0045",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "A001-0046",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "A002-0040",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "A002-0041",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "A002-0117",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "A002-0118",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "A003-0007",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "A003-0008",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "A004-0008",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "A004-0009",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "A005-0008",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "A005-0009",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "A006-0008",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "A006-0009",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "A010-0010",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "A010-0011",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "A010-0100",
+   "verdict": "fix",
+   "problem": "The Japanese says the only alternative to this operation is abandoning HQ (so they must try it). 'We have no other option but to abandon HQ' says abandoning HQ is the plan, the opposite of what follows.",
+   "english": "MAGI calc puts win odds↵at 0.00001％.▽↵But the only other choice↵is to abandon HQ."
+  },
+  {
+   "id": "N000-0011",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "N000-0012",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "N001-0011",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "N001-0012",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "N002-0011",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "N002-0012",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "N002-0037",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "N002-0038",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "BB008-0023",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "BS011-0002",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  },
+  {
+   "id": "BS011-0003",
+   "verdict": "ok",
+   "problem": "",
+   "english": ""
+  }
+ ]
+}

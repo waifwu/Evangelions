@@ -1,0 +1,1810 @@
+### (continued) PROG/FREE.BIN     [System text]
+[SYS-3013]
+JP: ノック(２回)
+EN: Knock (2 Times)
+[SYS-3014]
+JP: 呼び鈴
+EN: Bell
+[SYS-3015]
+JP: 玄関自動ドア(プシュー)
+EN: Entry door (hiss)
+[SYS-3016]
+JP: 照明スイッチ
+EN: Light Switch
+[SYS-3017]
+JP: 寝る
+EN: Sleep
+[SYS-3018]
+JP: ふすまクローズ
+EN: Door close
+[SYS-3019]
+JP: ふすまオープン
+EN: Door open
+[SYS-3020]
+JP: ブラインド(洗面所に行くとき)
+EN: Blinds (Going To Washroom)
+[SYS-3021]
+JP: 床から立ちあがる
+EN: Stand Up From Floor
+[SYS-3022]
+JP: 床に座る
+EN: Sit On Floor
+[SYS-3023]
+JP: トイレノ水を流す(ジャーッ)
+EN: Flush Toilet
+[SYS-3024]
+JP: 風呂に入る(ザザーッ)
+EN: Enter Bath (Splash)
+[SYS-3025]
+JP: イスを引く
+EN: Pull Chair
+[SYS-3026]
+JP: 缶を開ける
+EN: Open Can
+[SYS-3027]
+JP: 冷蔵庫クローズ
+EN: Close Fridge
+[SYS-3028]
+JP: 冷蔵庫オープン
+EN: Open Fridge
+[SYS-3029]
+JP: 適当なTV音声
+EN: Random TV Audio
+[SYS-3030]
+JP: TVスイッチON/OFF
+EN: TV Switch On/Off
+[SYS-3031]
+JP: ○で止まります。[%d]
+EN: Stops With Circle. [%d]
+[SYS-3032]
+JP: 再生中
+EN: Playing
+[SYS-3033]
+JP: 補間中
+EN: Lerping
+[SYS-3034]
+JP: 同一記憶減衰：記憶個数で除算
+EN: Decay: div by count
+[SYS-3035]
+JP: 同一記憶減衰：強度×減衰割合の記憶個数乗
+EN: Same Memory Decay: Intensity * Decay^Count
+[SYS-9308]
+JP: 同一記憶減衰：強度×減衰割合の記憶個数乗
+EN: I... ran away back then...↵and I haven't come back since.▽↵It doesn't really click with me↵that Mother is sleeping here. When↵I don't even remember her face.
+[SYS-3036]
+JP: 待機イベント：[
+EN: Pending evt: [
+[SYS-3037]
+JP: 状態一覧
+EN: state list
+[SYS-3038]
+JP: Ｄ．強引終らせモード
+EN: D. Force End Mode
+[SYS-3039]
+JP: Ｂ．心理描写モード
+EN: B. Psychological Mode
+[SYS-3040]
+JP: Ａ．盛り上げるモード
+EN: A. Energize Mode
+[SYS-3041]
+JP: ７．キャラ掘り起こしモード
+EN: 7. Character Excavation Mode
+[SYS-3042]
+JP: ６．落ち込みモード
+EN: 6. Depression Mode
+[SYS-3043]
+JP: ５．親子鷹モード
+EN: 5. Parent & Child Mode
+[SYS-3044]
+JP: ４．学園モード
+EN: 4. School Mode
+[SYS-3045]
+JP: ３．アダルトモード
+EN: 3. Adult Mode
+[SYS-3046]
+JP: ２．ミステリアスモード
+EN: 2. Mysterious Mode
+[SYS-3047]
+JP: １．ラブコメモード
+EN: 1. Rom-Com Mode
+[SYS-3048]
+JP: ０．無し
+EN: 0. None
+[SYS-3049]
+JP: 親愛に生きよう
+EN: Live for Bonds
+[SYS-3050]
+JP: 友情に生きよう
+EN: Live for Friend
+[SYS-3051]
+JP: トイレに行きたい
+EN: Wanna Go To Toilet
+[SYS-3052]
+JP: 何もしたくない
+EN: Do nothing
+[SYS-3053]
+JP: 恋に生きたい
+EN: Live for love
+[SYS-3054]
+JP: 正義をなしたい
+EN: Serve justice
+[SYS-3055]
+JP: みんなに好かれたい
+EN: Wanna Be Liked
+[SYS-3056]
+JP: 力欲
+EN: Power
+[SYS-3057]
+JP: 名誉欲
+EN: Fame
+[SYS-3058]
+JP: 金欲
+EN: Greed
+[SYS-3059]
+JP: 物欲
+EN: Goods
+[SYS-3060]
+JP: 色欲
+EN: Lust
+[SYS-3061]
+JP: 嫌いな奴から遠ざかりたい
+EN: Wanna Avoid Hated People
+[SYS-3062]
+JP: 睡眠欲
+EN: Rest
+[SYS-3063]
+JP: 喉が渇いた
+EN: Thirsty
+[SYS-3064]
+JP: 体力を回復したい
+EN: Wanna Restore Energy
+[SYS-3065]
+JP: 欲望以外の要因
+EN: Non-desire
+[SYS-3066]
+JP: パラメータ表示：%s↵[ＡＴ %3d/%3d][お金 %6d][入院日数 %3d]↵[体力 %4d][水分 %4d][睡眠 %4d][生理 %4d]↵[清潔 %4d]↵☆ 欲望↵[体力 %4d][喉喝 %4d][睡眠 %4d][嫌遠 %4d]↵[色欲 %4d][物欲 %4d][金欲 %4d][名誉 %4d]↵[力欲 %4d][皆好 %4d][正義 %4d][恋生 %4d]↵[何無 %4d][ＷＣ %4d][友情 %4d][親愛 %4d]↵☆ 感情↵[普通 %4d][爽快 %4d][悲し %4d][怒り %4d]↵[苦痛 %4d][緊張 %4d][発情 %4d]↵[謎レベル %2d][暗殺係数 %6d]
+EN: Params：%s↵[AT %3d/%3d][Money %6d][Hosp %3d]↵[Vig %4d][Wtr %4d][Slp %4d][Bio %4d]↵[Cln %4d]↵☆ Want↵[Vigor %4d][Thrst %4d][Sleep %4d][Avoid %4d]↵[Lust  %4d][Goods %4d][Money %4d][Fame  %4d]↵[Power %4d][Liked %4d][Right %4d][Love  %4d]↵[Idle  %4d][WC    %4d][Bond  %4d][Aff   %4d]↵☆ Emotion↵[Norm %4d][Glad %4d][Sad %4d][Angr %4d]↵[Pain %4d][Tense %4d][Heat %4d]↵[Mystery %2d][Assassin %6d]
+[SYS-3067]
+JP: パラメータ表示：%s↵現在ＩＭ：%s↵選択欲望：%s↵　↵☆ 欲望基本値↵[体力 %4d][喉喝 %4d][睡眠 %4d][嫌遠 %4d]↵[色欲 %4d][物欲 %4d][金欲 %4d][名誉 %4d]↵[力欲 %4d][皆好 %4d][正義 %4d][恋生 %4d]↵[何無 %4d][ＷＣ %4d][友情 %4d][親愛 %4d]↵↵[情報 %4d][事務 %4d][白兵 %4d]↵[情報依頼 %s]
+EN: Params：%s↵Cur IM：%s↵Desire：%s↵　↵☆ Base↵[Vigor %4d][Thrst %4d][Sleep %4d][Avoid %4d]↵[Lust  %4d][Goods %4d][Money %4d][Fame  %4d]↵[Power %4d][Liked %4d][Right %4d][Love  %4d]↵[Idle  %4d][WC    %4d][Bond  %4d][Aff   %4d]↵↵[Info %4d][Admin %4d][Melee %4d]↵[Info req %s]
+[SYS-3068]
+JP: 人物評価表示　：%sから見て
+EN: Rating view　：as seen by %s
+[SYS-3069]
+JP: 機密情報表示　：%s
+EN: show secrets:%s
+[SYS-3070]
+JP: 謎レベル合計 %2d
+EN: Mystery total %2d
+[SYS-3071]
+JP: 所持品表示　　：%s
+EN: show items  :%s
+[SYS-3072]
+JP: 予約中
+EN: Queued
+[SYS-3073]
+JP: 解除
+EN: clear
+[SYS-3074]
+JP: 登場予約を解除しました。
+EN: Entry cleared.
+[SYS-3075]
+JP: もう登場済みです。
+EN: Already Appeared.
+[SYS-3076]
+JP: 登場予約を設定しました。
+EN: Appearance Reservation Set.
+[SYS-3077]
+JP: 起動済
+EN: Active
+[SYS-3078]
+JP: 未起動
+EN: Idle
+[SYS-3079]
+JP: 普通モード
+EN: Normal Mode
+[SYS-3081]
+JP: %-8sへの友情　%6d↵%-8sへの性愛　%6d↵%-8sへの親愛　%6d
+EN: %-8s Bond　%6d↵%-8s Eros　%6d↵%-8s Dear　%6d
+[SYS-3082]
+JP: 親愛評価－だけ補正
+EN: Affection - only
+[SYS-3083]
+JP: 親愛評価＋だけ補正
+EN: Affection + only
+[SYS-3084]
+JP: 性愛評価－だけ補正
+EN: Love - Only Correction
+[SYS-3085]
+JP: 性愛評価＋だけ補正
+EN: Eros + Only Correction
+[SYS-3086]
+JP: 友情評価－だけ補正
+EN: Friendship - only
+[SYS-3087]
+JP: 友情評価＋だけ補正
+EN: Friendship + only
+[SYS-3088]
+JP: ＡＴ－だけ補正
+EN: AT - only
+[SYS-3089]
+JP: ＡＴ＋だけ補正
+EN: AT + Only
+[SYS-3090]
+JP: 親愛評価－強度補正
+EN: Affection Str Corr
+[SYS-3091]
+JP: 親愛評価＋強度補正
+EN: Love+power
+[SYS-3092]
+JP: 性愛評価－強度補正
+EN: Romance Str Corr
+[SYS-3093]
+JP: 性愛評価＋強度補正
+EN: Eros Eval + Intensity
+[SYS-3094]
+JP: 友情評価－強度補正
+EN: Friendship Str Corr
+[SYS-3095]
+JP: 友情評価＋強度補正
+EN: Friend+power
+[SYS-3096]
+JP: ＡＴ－強度補正
+EN: AT Str Corr
+[SYS-3097]
+JP: ＡＴ＋強度補正
+EN: AT+power adj
+[SYS-3098]
+JP: 誰のパラメータを変更しますか？
+EN: Whose Parameters To Change?
+[SYS-3099]
+JP: どのパラメータを変更しますか？
+EN: Which Parameter To Change?
+[SYS-3100]
+JP: 誰に対して行ないますか？
+EN: Toward Whom?
+[SYS-3101]
+JP: 記憶強度倍率を％で指定して下さい
+EN: Set memory strength in %
+[SYS-3102]
+JP: 新エヴァになりました。
+EN: New Eva available.
+[SYS-3103]
+JP: 新武器が使えるようになりました。
+EN: A new weapon is available.
+[SYS-3104]
+JP: 学校がオープンしました。
+EN: The school has opened.
+[SYS-3106]
+JP: 第１７話
+EN: Episode 17
+[SYS-3107]
+JP: 第１６話
+EN: Episode 16
+[SYS-3108]
+JP: 第１５話
+EN: Episode 15
+[SYS-3109]
+JP: 第１４話
+EN: Episode 14
+[SYS-3110]
+JP: 第１３話
+EN: Episode 13
+[SYS-3111]
+JP: 第１２話
+EN: Episode 12
+[SYS-3112]
+JP: 第１１話
+EN: Episode 11
+[SYS-3113]
+JP: 第１０話
+EN: Episode 10
+[SYS-3114]
+JP: 第９話
+EN: Ep. 9
+[SYS-3115]
+JP: 第８話
+EN: Ep. 8
+[SYS-3116]
+JP: 第７話
+EN: Ep. 7
+[SYS-3117]
+JP: 第６話
+EN: Ep. 6
+[SYS-3118]
+JP: 第５話
+EN: Ep. 5
+[SYS-3119]
+JP: 第４話
+EN: Ep. 4
+[SYS-3120]
+JP: 第３話
+EN: Ep. 3
+[SYS-3121]
+JP: 第２話
+EN: Ep. 2
+[SYS-3122]
+JP: 第１話
+EN: Ep. 1
+[SYS-3123]
+JP: 変更しない
+EN: Don't Change
+[SYS-3124]
+JP: ＦＦ１０と同等
+EN: Same as FF10
+[SYS-3125]
+JP: 実験２(休業中)
+EN: Test 2 (closed)
+[SYS-3126]
+JP: デビルメイクライっぽいの
+EN: Devil May Cry-Like
+[SYS-3127]
+JP: 今までのヤツ
+EN: The Old One
+[SYS-3128]
+JP: IM362 IM359: パイロット止めたフラグ
+EN: IM362 IM359: Quit Pilot Flag
+[SYS-3129]
+JP: チュートリアルイベント実行済み
+EN: Tutorial Event Completed
+[SYS-3130]
+JP: スタートイベントを実行済み
+EN: Start Event Completed
+[SYS-3131]
+JP: event44: シンジをマンションに固定
+EN: event44: Fix Shinji To Apartment
+[SYS-3132]
+JP: event42: ゲンドウとレイ融合
+EN: event42: Gendo & Rei Merge
+[SYS-3133]
+JP: event11: イロウル戦フラグ
+EN: event11: Iruel Battle Flag
+[SYS-3134]
+JP: アスカへのお小遣い
+EN: Allowance For Asuka
+[SYS-3135]
+JP: シンジへのお小遣い
+EN: Allowance For Shinji
+[SYS-3136]
+JP: 最初のアスカへのお小遣い
+EN: Initial Allowance For Asuka
+[SYS-3137]
+JP: 最初のシンジへのお小遣い
+EN: Initial Allowance For Shinji
+[SYS-9307]
+JP: 最初のシンジへのお小遣い
+EN: Once the experiment's over,↵you'll be one of NERV's↵people too. Do your best.
+[SYS-3138]
+JP: 序盤対策：学校へ行こう
+EN: Early fix: go to school
+[SYS-3139]
+JP: 序盤対策：シンジの外出
+EN: Early fix: Shinji out
+[SYS-3140]
+JP: 序盤対策：ミサトの外出
+EN: Early fix: Misato out
+[SYS-3142]
+JP: レイマンションに行ける
+EN: Visit Rei's
+[SYS-3143]
+JP: ネルフ施設マップに行ける
+EN: Can Go To NERV Facility Map
+[SYS-3144]
+JP: 新武器(マステマ、デュアルソー)
+EN: New Weapons (Mastema
+[SYS-3145]
+JP: アメリカの支部消滅フラグ
+EN: US Branch Destroyed Flag
+[SYS-3146]
+JP: カヲルがパイロット
+EN: Kaworu Is Pilot
+[SYS-3147]
+JP: トウジがパイロット
+EN: Toji Is Pilot
+[SYS-3148]
+JP: ダミープラグ使用
+EN: Use Dummy Plug
+[SYS-3149]
+JP: ダミープラグ(開発終了した)
+EN: Dummy Plug (dev done)
+[SYS-3150]
+JP: ロンギヌスの槍：ロスト
+EN: Lance Of Longinus: Lost
+[SYS-3151]
+JP: ロンギヌスの槍(ネルフに届いた)
+EN: Lance (reached NERV)
+[SYS-3152]
+JP: Ｓ２機関
+EN: S2 Engine
+[SYS-3153]
+JP: ミサトが昇進した
+EN: Misato Promoted
+[SYS-3154]
+JP: カヲル味方
+EN: Kaworu Ally
+[SYS-3157]
+JP: 表示する
+EN: Display
+[SYS-3158]
+JP: 表示しない
+EN: Don't Display
+[SYS-3159]
+JP: 複数キャラＩＤ %08x
+EN: Multi chara ID %08x
+[SYS-3160]
+JP: 大勢の人
+EN: Crowd
+[SYS-3162]
+JP: 未変更
+EN: Same
+[SYS-3163]
+JP: 　学校
+EN: School
+[SYS-3165]
+JP: 未定義
+EN: Undef
+[SYS-3166]
+JP: 時間
+EN: Time
+[SYS-3167]
+JP: 感想
+EN: Opinion
+[SYS-3168]
+JP: 行動
+EN: Act
+[SYS-3169]
+JP: 変更
+EN: Change
+[SYS-3170]
+JP: 始末書の枚数設定(現在=%d)
+EN: set report count(now=%d)
+[SYS-3171]
+JP: ゲームクリアフラグをＯＮにして、↵タイトル画面でシナリオ選択を可能します。↵よろしいですか？
+EN: Turn ON the clear flag and↵enable scenario select on↵the title screen. Is This OK?
+[SYS-3172]
+JP: ゲームクリアフラグをＯＮにしました。↵このゲームデータをセーブすることで、↵実際に反映されます。
+EN: Clear flag turned ON.↵Saving this game data,↵It Will Be Applied.
+[SYS-3173]
+JP: 悲哀
+EN: Sorrow
+[SYS-3174]
+JP: 終了
+EN: end
+[SYS-3175]
+JP: 戦闘デバッグをＯＦＦしました
+EN: Battle debug is now OFF
+[SYS-3176]
+JP: 戦闘デバッグをＯＮしました
+EN: Battle debug is now ON
+[SYS-3177]
+JP: chara  %-8s (←→でキャラ変更)↵model  %p (%6.2f, %6.2f, %6.2f)↵motion %08x/%d↵object %p %p %p↵       %p %p↵Exist  %d(%08x) %d(%08x)↵Disp   fm %d/%4d fv %d
+EN: chara  %-8s (←→ change chara)↵model  %p (%6.2f, %6.2f, %6.2f)↵motion %08x/%d↵object %p %p %p↵       %p %p↵Exist  %d(%08x) %d(%08x)↵Disp   fm %d/%4d fv %d
+[SYS-3178]
+JP: セントラルドグマを解放しました
+EN: Central Dogma unlocked
+[SYS-3179]
+JP: 心の迷宮に誘導しました
+EN: Sent to the maze
+[SYS-3180]
+JP: アイテム満載です。
+EN: Inventory Is Full.
+[SYS-3181]
+JP: いやいい
+EN: No Thanks
+[SYS-3182]
+JP: アイテム満載にしました
+EN: Items filled up.
+[SYS-3183]
+JP: 　　　　　ミ　　　ネ　　　　レ 学コ全 自
+EN: 　　　　　Mi　　Ne　　　Re Sc St All Auto
+[SYS-3184]
+JP: 符号別集計方式
+EN: Tally by sign
+[SYS-3185]
+JP: 従来通り
+EN: As Before
+[SYS-3186]
+JP: 「%s」にしました。
+EN: Set To "%s".
+[SYS-3187]
+JP: システムヒープ状況　　　　　　　＜１／６＞
+EN: System Heap Status <1/6>
+[SYS-9309]
+JP: システムヒープ状況　　　　　　　＜１／６＞
+EN: We can't afford to↵be careless either.
+[SYS-3188]
+JP: システムヒープ状況　　　　　　　＜２／６＞
+EN: System Heap Status <2/6>
+[SYS-3189]
+JP: システムヒープ状況　　　　　　　＜３／６＞
+EN: System Heap Status <3/6>
+[SYS-3190]
+JP: システムヒープ状況　　　　　　　＜４／６＞
+EN: System Heap Status <4/6>
+[SYS-3191]
+JP: システムヒープ状況　　　　　　　＜５／６＞
+EN: System Heap Status <5/6>
+[SYS-3192]
+JP: システムヒープ状況　　　　　　　＜６／６＞
+EN: System Heap Status <6/6>
+[SYS-3193]
+JP: 補間処理入りっぱなしだったので、切りました。
+EN: Interpolation was stuck on, so it was cut.
+[SYS-3194]
+JP: !! warning !! 距離判定に異常値が設定されています。
+EN: !! warning !! range test has a bad value set.
+[SYS-3195]
+JP: !! warning !! プレイヤー判定に異常値が設定されています。
+EN: !! warning !! player test has a bad value set.
+[SYS-3196]
+JP: !! warning !! フラグ判定に異常値が設定されています。
+EN: !! warning !! flag test has a bad value set.
+[SYS-3197]
+JP: !! warning !! 場所判定に異常値が設定されています。
+EN: !! warning !! place test has a bad value set.
+[SYS-3198]
+JP: !! warning !! マップ状態判定に異常値が設定されています。
+EN: !! warning !! map-state test has a bad value set.
+[SYS-3199]
+JP: !! warning !! 能動者側パラメータ判定に異常値が設定されています。
+EN: !! warning !! actor-side param test has a bad value set.
+[SYS-3200]
+JP: !! warning !! 受動者側パラメータ判定に異常値が設定されています。
+EN: !! warning !! target-side param test has a bad value set.
+[SYS-3201]
+JP: !! warning !! 第３者パラメータ判定に異常値が設定されています。
+EN: !! warning !! third-party param test has a bad value set.
+[SYS-3202]
+JP: !! warning !! 能動者→受動者の人間関係判定に異常値が設定されています。
+EN: !! warning !! actor-to-target relationship test has a bad value set.
+[SYS-3203]
+JP: !! warning !! 受動者→能動者の人間関係判定に異常値が設定されています。
+EN: !! warning !! target-to-actor relationship test has a bad value set.
+[SYS-3204]
+JP: !! warning !! 第３者間の人間関係判定に異常値が設定されています。
+EN: !! warning !! third-party relationship test has a bad value set.
+[SYS-3205]
+JP: !! warning !! 特殊条件判定に異常値が設定されています。
+EN: !! warning !! special test has a bad value set.
+[SYS-3206]
+JP: !! warning !! シナリオ固有条件判定に異常値が設定されています。
+EN: !! warning !! scenario-specific test has a bad value set.
+[SYS-3207]
+JP: 思考矯正の対象になりました。%d
+EN: Targeted for AI fixup. %d
+[SYS-3208]
+JP: ＜設定終わり＞
+EN: <End Settings>
+[SYS-3209]
+JP: 見られているキャラ
+EN: Character Being Watched
+[SYS-3210]
+JP: 見ているキャラ
+EN: Watched char
+[SYS-3211]
+JP: 対象者
+EN: Subject
+[SYS-3212]
+JP: 自分
+EN: Self
+[SYS-3213]
+JP: 世界の謎
+EN: World Mystery
+[SYS-3214]
+JP: 戦闘
+EN: Battle
+[SYS-3215]
+JP: 情報
+EN: Info
+[SYS-3216]
+JP: 事務
+EN: Desk
+[SYS-3217]
+JP: 家事
+EN: Chores
+[SYS-3218]
+JP: 親愛
+EN: Love
+[SYS-3219]
+JP: 性愛
+EN: Eros
+[SYS-3220]
+JP: 友情
+EN: Friend
+[SYS-3221]
+JP: 人物
+EN: Person
+[SYS-3222]
+JP: （３番目に高い）
+EN: (3rd Highest)
+[SYS-3223]
+JP: （２番目に高い）
+EN: (2nd Highest)
+[SYS-3224]
+JP: （１番目に高い）
+EN: (1st Highest)
+[SYS-3225]
+JP: （絶対値）
+EN: (absolute)
+[SYS-3226]
+JP: %04d：タイトルがありません
+EN: %04d: No Title
+[SYS-3227]
+JP: 司令公務室を出る
+EN: Exit Commander Office
+[SYS-3228]
+JP: 入浴しない
+EN: Don't Bathe
+[SYS-3229]
+JP: キャンセル
+EN: Cancel
+[SYS-3230]
+JP: 使徒は %d 日後の %02d:%02d に出現する予定です。
+EN: The angel is due in %d days at %02d:%02d.
+[SYS-3231]
+JP: %sが退院できました。
+EN: %s Was Discharged.
+[SYS-3232]
+JP: 使徒 %d がエントリーされました。
+EN: Angel %d has entered.
+[SYS-3233]
+JP: %d に対してトラップをしかけます。
+EN: Setting a trap on %d.
+[SYS-3234]
+JP: %d に対してのトラップが失敗しました。
+EN: Trap on %d failed.
+[SYS-3235]
+JP: [%d] 座り時起点選択
+EN: [%d] sit origin
+[SYS-3236]
+JP: 　黒服用記憶）
+EN:  suit memory)
+[SYS-3237]
+JP: （家出の
+EN: (Runaway)
+[SYS-3238]
+JP: ２４：ジオフロント
+EN: 24: Geo Front
+[SYS-3239]
+JP: ２３：ダミープラグ
+EN: 23: Dummy Plug
+[SYS-3240]
+JP: ２２：ロンギヌスの槍
+EN: 22: Lance Of Longinus
+[SYS-3241]
+JP: ２１：サードインパクト
+EN: 21: Third Impact
+[SYS-3242]
+JP: ２０：セカンドインパクト
+EN: 20: Second Impact
+[SYS-3243]
+JP: １９：第２使徒
+EN: 19: 2nd Angel
+[SYS-3244]
+JP: １８：第１始祖民族
+EN: ???1st Ancestral
+[SYS-3245]
+JP: １７：死海文書
+EN: ???Sea Scrolls
+[SYS-3246]
+JP: １６：アダム
+EN: 16: Adam
+[SYS-3247]
+JP: １５：使徒
+EN: 15: Angels
+[SYS-3248]
+JP: １４：Ｓ２機関
+EN: 14: S2 Engine
+[SYS-3249]
+JP: １３：ΑΤフィールド
+EN: 13: AT Field
+[SYS-3250]
+JP: １２：ゼーレ
+EN: 12: SEELE
+[SYS-3251]
+JP: １１：ゲヒルン
+EN: 11: Gehirn
+[SYS-3252]
+JP: １０：人類補完計画の内容
+EN: ???Instrumentality
+[SYS-3253]
+JP: ０９：ネルフの歴史
+EN: 09: NERV History
+[SYS-3254]
+JP: ０８：ゲンドウの野望
+EN: 08: Gendo's Ambition
+[SYS-3255]
+JP: ０７：マルドゥック機関
+EN: 07: Marduk Institute
+[SYS-3256]
+JP: ０６：特務機関ネルフ
+EN: 06: Special Agency NERV
+[SYS-3257]
+JP: ０５：碇ゲンドウ
+EN: 05: Gendo Ikari
+[SYS-3258]
+JP: ０４：碇ユイ
+EN: 04: Yui Ikari
+[SYS-3259]
+JP: ０３：セカンドチルドレン
+EN: 03: Second Child
+[SYS-3260]
+JP: ０２：ＥＶＡ初号機
+EN: 02: EVA Unit-01
+[SYS-3261]
+JP: ０１：ＥＶＡの構造
+EN: 01: EVA Structure
+[SYS-3262]
+JP: 補完処理：ＴＶ
+EN: Fill: TV
+[SYS-3263]
+JP: 補完処理：一人思
+EN: Fill: Alone
+[SYS-3264]
+JP: 補完処理：食事
+EN: Fill: Meal
+[SYS-3265]
+JP: 補完処理：入浴
+EN: Fill: Bath
+[SYS-3266]
+JP: 補完処理：水分
+EN: Fill: Water
+[SYS-3267]
+JP: 補完処理：睡眠
+EN: Fill: Sleep
+[SYS-3268]
+JP: 補完処理：トイレ
+EN: Complement: Toilet
+[SYS-3269]
+JP: 「誰か見てるよ」
+EN: Someone's Watching
+[SYS-3270]
+JP: 「誰を見てる？」
+EN: Who Are You Watching?
+[SYS-3271]
+JP: 受動者達の業務
+EN: Targets' Work
+[SYS-3272]
+JP: な会話を邪魔する
+EN: Interrupt Conversation
+[SYS-3273]
+JP: 受動者達の深刻
+EN: Rcvr Serious
+[SYS-3274]
+JP: な会話に割り込む
+EN: Butt Into Serious Talk
+[SYS-3275]
+JP: 受動者達の険悪
+EN: Targets' Tense
+[SYS-3276]
+JP: 情事を邪魔する
+EN: Interrupt
+[SYS-3277]
+JP: 会話に割り込む
+EN: Butt Into Talk
+[SYS-3278]
+JP: 受動者達の
+EN: Targets'
+[SYS-3279]
+JP: シャワー
+EN: Shower
+[SYS-3280]
+JP: 受動者に近づく
+EN: Approach Target
+[SYS-3281]
+JP: 受動者に尋ねる
+EN: Ask Target
+[SYS-3282]
+JP: たわいもない話
+EN: Casual Chat
+[SYS-3283]
+JP: くれませんから…
+EN: Won't Give...
+[SYS-3284]
+JP: 使徒は待って
+EN: Angels Wait
+[SYS-3285]
+JP: あら、大変ね
+EN: Oh My
+[SYS-3286]
+JP: 邪魔したみたいね
+EN: I intruded
+[SYS-3287]
+JP: ごめん、
+EN: Sorry
+[SYS-3288]
+JP: いいんですが…
+EN: It's fine...
+[SYS-3289]
+JP: この状態が続くと
+EN: If This Continues
+[SYS-3290]
+JP: みたいね
+EN: Looks Like
+[SYS-3291]
+JP: がんばってる
+EN: Working Hard
+[SYS-3292]
+JP: はかどってないな
+EN: Not Making Progress
+[SYS-3293]
+JP: 順調ですよ
+EN: Going Well
+[SYS-3294]
+JP: 仕事の調子は？
+EN: How's Work?
+[SYS-3295]
+JP: どう、
+EN: Well?
+[SYS-3296]
+JP: 戦闘技能の訓練
+EN: Combat Training
+[SYS-3297]
+JP: 情報技能の訓練
+EN: Intel Training
+[SYS-3298]
+JP: マギ端末に
+EN: To the MAGI
+[SYS-3299]
+JP: 意見書の作成
+EN: Write Report
+[SYS-3300]
+JP: 気持ちよさそう
+EN: Feels nice
+[SYS-3301]
+JP: 悪口を言う
+EN: Speak Ill
+[SYS-3302]
+JP: 受動者の
+EN: Target's
+[SYS-3303]
+JP: 目をそらす
+EN: Look Away
+[SYS-3304]
+JP: にらみ返す
+EN: Glare Back
+[SYS-3305]
+JP: 怒りの目で見る
+EN: Glare Angrily
+[SYS-3306]
+JP: 深入りするなと
+EN: Tell Not To Pry
+[SYS-3307]
+JP: 話さない
+EN: Don't Talk
+[SYS-3308]
+JP: 気分転換する
+EN: Take A Break
+[SYS-3309]
+JP: おしゃべりして
+EN: Chat
+[SYS-3310]
+JP: 何か話をして
+EN: Start A Talk
+[SYS-3311]
+JP: 情報、ありがとう
+EN: Thanks For The Info
+[SYS-3312]
+JP: こんな情報が…
+EN: Info...
+[SYS-3313]
+JP: 資料、ありがとう
+EN: Thanks!
+[SYS-3314]
+JP: こんな資料が…
+EN: Docs...
+[SYS-3315]
+JP: ありがと
+EN: Thanks
+[SYS-3316]
+JP: 伝える
+EN: Convey
+[SYS-3317]
+JP: 伝言の内容を
+EN: Message
+[SYS-3318]
+JP: どんな伝言？
+EN: What Message?
+[SYS-3319]
+JP: 伝言を伝える
+EN: Deliver Message
+[SYS-3320]
+JP: わかってなさそう
+EN: Not getting it
+[SYS-3321]
+JP: かわいいと言う
+EN: Say Cute
+[SYS-3322]
+JP: かわいいしぐさ
+EN: Cute Gesture
+[SYS-3323]
+JP: グエと鳴く
+EN: Squawk
+[SYS-3324]
+JP: すりよる
+EN: Nuzzle
+[SYS-3325]
+JP: ほっとく
+EN: Leave Alone
+[SYS-3326]
+JP: ペンペンのことは
+EN: About Penpen
+[SYS-3327]
+JP: ちょっとさびしい
+EN: A Little Lonely
+[SYS-3328]
+JP: くびをかしげる
+EN: Tilt Head
+[SYS-3329]
+JP: 頭をなでる
+EN: Pat Head
+[SYS-3330]
+JP: よしよしと
+EN: There There
+[SYS-3331]
+JP: している
+EN: Doing
+[SYS-3332]
+JP: ふしぎそうに
+EN: Curiously
+[SYS-3333]
+JP: かまってみる
+EN: Pay Attention
+[SYS-3334]
+JP: ペンペンに
+EN: To Penpen
+[SYS-3335]
+JP: ジュースを買う
+EN: Buy Juice
+[SYS-3336]
+JP: ハッキングする
+EN: Hack
+[SYS-3337]
+JP: コンピューターに
+EN: To Computer
+[SYS-3338]
+JP: カードを作る
+EN: Make Card
+[SYS-3339]
+JP: 偽造書類、
+EN: Forged Docs
+[SYS-3340]
+JP: 副司令業務
+EN: Sub-cmdr duty
+[SYS-3341]
+JP: 司令業務
+EN: Commander Work
+[SYS-3342]
+JP: オペレータ業務
+EN: Operator Work
+[SYS-3343]
+JP: 増幅試験
+EN: Amp test
+[SYS-3344]
+JP: 変形試験
+EN: Morph test
+[SYS-3345]
+JP: の延長研究
+EN:  ext. research
+[SYS-3346]
+JP: 稼動時間
+EN: Operation Time
+[SYS-3347]
+JP: の研究
+EN:  resrch
+[SYS-3348]
+JP: 修復予算請求
+EN: Repair budget
+[SYS-3349]
+JP: 支援施設の
+EN: Support facil.
+[SYS-3350]
+JP: 補修予算請求
+EN: Fix budget
+[SYS-3351]
+JP: エヴァの
+EN: EVA's
+[SYS-3352]
+JP: 始末書を処理する
+EN: Process Report
+[SYS-3353]
+JP: 片付ける
+EN: Clean Up
+[SYS-3354]
+JP: 家で残業を
+EN: Work home
+[SYS-3355]
+JP: 清算する
+EN: Checkout
+[SYS-3356]
+JP: 店員に話しかける
+EN: Talk To Clerk
+[SYS-3357]
+JP: 買い物をする
+EN: Shopping
+[SYS-3358]
+JP: 小遣いを渡す
+EN: Give Allowance
+[SYS-3359]
+JP: 応答する
+EN: Respond
+[SYS-3360]
+JP: 軽く挨拶する
+EN: Greet Lightly
+[SYS-3361]
+JP: しましたー
+EN: Done
+[SYS-3362]
+JP: おじゃま
+EN: Excuse Me
+[SYS-3363]
+JP: 立ち上がる
+EN: Stand Up
+[SYS-3364]
+JP: テーブルに着く
+EN: Sit At Table
+[SYS-3365]
+JP: の現状を見る
+EN:  status
+[SYS-3366]
+JP: エヴァと支援施設
+EN: Eva & base
+[SYS-3367]
+JP: たじろぐ
+EN: Flinch
+[SYS-3368]
+JP: なんというか
+EN: How to say...
+[SYS-3369]
+JP: あーいや、
+EN: Ah No
+[SYS-3370]
+JP: いや
+EN: Nope
+[SYS-3371]
+JP: なんで？
+EN: Why?
+[SYS-3372]
+JP: またまた
+EN: Oh Please
+[SYS-3373]
+JP: 声をかけて
+EN: Call Out To
+[SYS-3374]
+JP: その時は
+EN: At That Time
+[SYS-3375]
+JP: そ、そうか？
+EN: Oh
+[SYS-3376]
+JP: うん
+EN: Yeah
+[SYS-3378]
+JP: そうなのよ
+EN: That's Right
+[SYS-3379]
+JP: 多いからね
+EN: There's A Lot
+[SYS-3380]
+JP: おいしいもの
+EN: Delicious Food
+[SYS-3381]
+JP: 太るもんね
+EN: Gets fat
+[SYS-3382]
+JP: おすすめはしない
+EN: I Don't Recommend It
+[SYS-3383]
+JP: なかなか
+EN: Quite
+[SYS-3384]
+JP: それ、うまいの？
+EN: Is That Good?
+[SYS-3385]
+JP: いや、なにも
+EN: No
+[SYS-3386]
+JP: 何がいいたい？
+EN: Meaning?
+[SYS-3387]
+JP: どうしようかなあ
+EN: What Should I Do
+[SYS-3388]
+JP: そうだな…
+EN: Let's See...
+[SYS-3389]
+JP: 遊びいかない？
+EN: Wanna Hang Out?
+[SYS-3390]
+JP: 今度、どこかに
+EN: Sometime
+[SYS-3391]
+JP: 何食べるの？
+EN: Eat what?
+[SYS-3392]
+JP: どうだい調子は？
+EN: How Are You Doing?
+[SYS-3393]
+JP: 「食事なの？」
+EN: Is That A Meal?
+[SYS-3394]
+JP: 言う
+EN: Speak
+[SYS-3395]
+JP: 批判めいたことを
+EN: Something Critical
+[SYS-3396]
+JP: 謎めいたことを
+EN: Cryptic
+[SYS-3397]
+JP: そうだったの
+EN: So it was
+[SYS-3398]
+JP: 謎めいた事を言う
+EN: Be cryptic
+[SYS-3399]
+JP: 心配の必要は無い
+EN: No Need To Worry
+[SYS-3400]
+JP: 黙ってうなずく
+EN: Nod Silently
+[SYS-3401]
+JP: ついて会話する
+EN: Converse About
+[SYS-3402]
+JP: 受動者と現状に
+EN: The Situation
+[SYS-3403]
+JP: 愕然となる
+EN: Be Stunned
+[SYS-3404]
+JP: な、なんのこと？
+EN: Wh-What Do You Mean?
+[SYS-3405]
+JP: きつかったかな
+EN: Too harsh?
+[SYS-3406]
+JP: そんなことないよ
+EN: That's Not True
+[SYS-3407]
+JP: 気をつけてね
+EN: Take Care
+[SYS-3408]
+JP: ほほえむ
+EN: Smile
+[SYS-3409]
+JP: しないでいい
+EN: No Need To
+[SYS-3410]
+JP: 今は気に
+EN: Don't Worry Now
+[SYS-3411]
+JP: かなりいいよ
+EN: Pretty Good
+[SYS-3412]
+JP: あまりよくないな
+EN: Not So Good
+[SYS-3413]
+JP: 私、○人目だから
+EN: I'm The ○th One
+[SYS-3414]
+JP: 大変だった？
+EN: Was It Tough?
+[SYS-3415]
+JP: 大丈夫ですよ
+EN: It's Okay
+[SYS-3416]
+JP: 状況はどう？
+EN: Status?
+[SYS-3417]
+JP: 気遣うセリフ
+EN: Concerned Line
+[SYS-3418]
+JP: 退院した受動者を
+EN: To Discharged Target
+[SYS-3419]
+JP: 受動者に報告
+EN: Report
+[SYS-3420]
+JP: 退院したことを
+EN: On discharge
+[SYS-3421]
+JP: いかない
+EN: Won't Go
+[SYS-3422]
+JP: 懸命にいく
+EN: Go Diligently
+[SYS-3423]
+JP: 出動させろ
+EN: Launch Them
+[SYS-3424]
+JP: できますよ
+EN: Can Do It
+[SYS-3425]
+JP: 援護ぐらいなら
+EN: Just backup
+[SYS-3426]
+JP: いかが？
+EN: How About?
+[SYS-3427]
+JP: パイロットは
+EN: The Pilot
+[SYS-3428]
+JP: いかせてください
+EN: Please Let Me Go
+[SYS-3429]
+JP: 呼び出しはない
+EN: No Summons
+[SYS-3430]
+JP: 司令から呼び出し
+EN: Summoned By Commander
+[SYS-3431]
+JP: どうした？
+EN: What's Wrong?
+[SYS-3432]
+JP: 本部にいく
+EN: Go To HQ
+[SYS-3433]
+JP: 戦闘に出るため
+EN: To Go To Battle
+[SYS-3434]
+JP: …使徒が出たの？
+EN: Did An Angel Appear?
+[SYS-3435]
+JP: 戦闘が…
+EN: Battle Is...
+[SYS-3436]
+JP: 言えば良いのに
+EN: Just say it
+[SYS-3437]
+JP: 最初からそう
+EN: From The Start
+[SYS-3438]
+JP: あらら……
+EN: Oh Dear...
+[SYS-3439]
+JP: プレゼントです
+EN: It's A Present
+[SYS-3440]
+JP: 嘘です、
+EN: It's A Lie
+[SYS-3441]
+JP: あっそ
+EN: Sure
+[SYS-3442]
+JP: もらってあげる
+EN: I'll Accept It
+[SYS-3443]
+JP: じゃあ、
+EN: Then
+[SYS-3444]
+JP: 喜んで見せる
+EN: Show Happiness
+[SYS-3445]
+JP: まんざらでもない
+EN: Not Entirely Unwelcome
+[SYS-3446]
+JP: とぼける
+EN: Play Dumb
+[SYS-3447]
+JP: 言わずに
+EN: Without Saying
+[SYS-3448]
+JP: そんなこと
+EN: Such things
+[SYS-3449]
+JP: うれしがる
+EN: Be Happy
+[SYS-3450]
+JP: かまをかける
+EN: Bait
+[SYS-3451]
+JP: うれしいよ
+EN: I'm Happy
+[SYS-3452]
+JP: ありがとう、
+EN: Thank You
+[SYS-3453]
+JP: いってないでしょ
+EN: Didn't Say That
+[SYS-3454]
+JP: 誰もやるなんて
+EN: No One Said So
+[SYS-3455]
+JP: はやっ！
+EN: So Fast!
+[SYS-3456]
+JP: 見せただけ
+EN: Just Showed
+[SYS-3457]
+JP: プレゼント
+EN: Present
+[SYS-3458]
+JP: いらない
+EN: Don't Want
+[SYS-3459]
+JP: テムを差し出す
+EN: Offer Item
+[SYS-3460]
+JP: 受動者にアイ
+EN: To Target Item
+[SYS-3461]
+JP: アイテムを使う
+EN: Use Item
+[SYS-3462]
+JP: だめだ、帰って
+EN: No Good
+[SYS-3463]
+JP: 渋々あける
+EN: Open Grudgingly
+[SYS-3464]
+JP: へこみながら帰る
+EN: Return Depressed
+[SYS-3465]
+JP: 分かったと伝えて
+EN: Say Understood
+[SYS-3466]
+JP: ずにあけてくれ
+EN: Open It For Me
+[SYS-3467]
+JP: そんなこと言わ
+EN: Don't Say That
+[SYS-3468]
+JP: 繰り返し叩く
+EN: Hit again
+[SYS-3469]
+JP: 立ち去る
+EN: Walk Away
+[SYS-3470]
+JP: 言って拒絶する
+EN: Say And Reject
+[SYS-3471]
+JP: 取り込み中と
+EN: Say Busy
+[SYS-3472]
+JP: 居留守を決め込む
+EN: Play Dumb
+[SYS-3473]
+JP: 招き入れる
+EN: Invite In
+[SYS-3474]
+JP: トイレ
+EN: Toilet
+[SYS-3475]
+JP: 決め込む
+EN: Decide
+[SYS-3476]
+JP: さらに居留守を
+EN: Play Dumb More
+[SYS-3477]
+JP: 心にとめる
+EN: Take To Heart
+[SYS-3478]
+JP: 他人の様子を
+EN: Others
+[SYS-3479]
+JP: 睡眠中
+EN: Asleep
+[SYS-3480]
+JP: 家出する
+EN: Run Away
+[SYS-3481]
+JP: 勉強する
+EN: Study
+[SYS-3482]
+JP: 風呂に入る
+EN: Take Bath
+[SYS-3483]
+JP: 一人思う
+EN: Think Alone
+[SYS-3484]
+JP: 食事にあやかる
+EN: Share Meal
+[SYS-3485]
+JP: 能動者の
+EN: Actor's
+[SYS-3486]
+JP: 食事をする
+EN: Eat Meal
+[SYS-3487]
+JP: 壁に八つ当たり
+EN: Vent On Wall
+[SYS-3488]
+JP: 冷蔵庫を開ける
+EN: Open Fridge
+[SYS-3489]
+JP: まあね
+EN: I Guess
+[SYS-3490]
+JP: トイレを借りる
+EN: Use Toilet
+[SYS-3491]
+JP: 作戦を強行する
+EN: Force Operation
+[SYS-3492]
+JP: 呼び鈴を押す
+EN: Ring Doorbell
+[SYS-3493]
+JP: トイレで用を足す
+EN: Use Toilet
+[SYS-3494]
+JP: 寝ている
+EN: Sleeping
+[SYS-3495]
+JP: 寝ているのを見る
+EN: Watch Sleeping
+[SYS-3496]
+JP: シニカルに笑う
+EN: Cynical Laugh
+[SYS-3497]
+JP: えらいなあ
+EN: Impressive
+[SYS-3498]
+JP: そうか、
+EN: I See
+[SYS-3499]
+JP: らしくないなあ
+EN: Not Like You
+[SYS-3500]
+JP: 質問する
+EN: Question
+[SYS-3501]
+JP: 奴でよかった…
+EN: Good it was
+[SYS-3502]
+JP: ああ、単純な
+EN: Ah
+[SYS-3503]
+JP: さらに
+EN: Further
+[SYS-3504]
+JP: つっこむ
+EN: Interject
+[SYS-3505]
+JP: 逆効果だったか…
+EN: Backfired
+[SYS-3506]
+JP: さらにおだてる
+EN: Praise More
+[SYS-3507]
+JP: ネガティブな反応
+EN: Negative Reaction
+[SYS-3508]
+JP: いい気になる
+EN: Get Cocky
+[SYS-3509]
+JP: おだてる
+EN: Praise
+[SYS-3510]
+JP: 受動者を
+EN: Target
+[SYS-3511]
+JP: ＮＰＣ学校へ行く
+EN: NPC Goes To School
+[SYS-3512]
+JP: 何も言わない
+EN: Say Nothing
+[SYS-3513]
+JP: 要らない
+EN: Don't Need
+[SYS-3514]
+JP: そんな言葉
+EN: Such Words
+[SYS-3515]
+JP: 言葉をかける
+EN: Speak Words
+[SYS-3516]
+JP: 受動者に慰めの
+EN: Comforting
+[SYS-3517]
+JP: 学校へ行く
+EN: Go To School
+[SYS-3518]
+JP: 今は駄目だ
+EN: Not Now
+[SYS-3519]
+JP: いいだろう
+EN: Fine
+[SYS-3520]
+JP: 調査に協力して
+EN: Help study
+[SYS-3521]
+JP: 一緒にしない？
+EN: Wanna Join?
+[SYS-3522]
+JP: 戦闘訓練を
+EN: Combat Training
+[SYS-3523]
+JP: 復習を持ちかける
+EN: Offer Review
+[SYS-3524]
+JP: 受動者に授業の
+EN: Lesson Review
+[SYS-3525]
+JP: 勉強やらない？
+EN: Wanna Study?
+[SYS-3526]
+JP: やだ
+EN: No way
+[SYS-3527]
+JP: そうだね
+EN: Yeah
+[SYS-3528]
+JP: 学校に行こうよ
+EN: Go school!
+[SYS-3529]
+JP: 仕事再開
+EN: Resume Work
+[SYS-3530]
+JP: 邪魔しないで！
+EN: Go away!
+[SYS-3531]
+JP: ちょっと
+EN: Hey
+[SYS-3532]
+JP: 大変なんだから
+EN: It's Tough
+[SYS-3533]
+JP: そうよ、
+EN: That's Right
+[SYS-3534]
+JP: 家でもお仕事？
+EN: Work home?
+[SYS-3535]
+JP: ヘコむペンペン
+EN: Sad Pen Pen
+[SYS-3536]
+JP: ウザイので無視
+EN: Ignore
+[SYS-3537]
+JP: 意見書を審査する
+EN: Review Report
+[SYS-3538]
+JP: トウジのＡＴ３
+EN: Toji's AT 3
+[SYS-3539]
+JP: トウジのＡＴ２
+EN: Toji's AT 2
+[SYS-3540]
+JP: トウジのＡＴ１
+EN: Toji's AT 1
+[SYS-3541]
+JP: 相田のＡＴ３
+EN: Aida's AT 3
+[SYS-3542]
+JP: 相田のＡＴ２
+EN: Aida's AT 2
+[SYS-3543]
+JP: 相田のＡＴ１
+EN: Aida's AT 1
+[SYS-3544]
+JP: アスカのＡＴ３
+EN: Asuka's AT 3
+[SYS-3545]
+JP: アスカのＡＴ２
+EN: Asuka's AT 2
+[SYS-3546]
+JP: アスカのＡＴ１
+EN: Asuka's AT 1
+[SYS-3547]
+JP: リツコのＡＴ３
+EN: Ritsuko's AT 3
+[SYS-3548]
+JP: リツコのＡＴ２
+EN: Ritsuko's AT 2
+[SYS-3549]
+JP: リツコのＡＴ１
+EN: Ritsuko's AT 1
+[SYS-3550]
+JP: ミサトのＡＴ３
+EN: Misato's AT 3
+[SYS-3551]
+JP: ミサトのＡＴ２
+EN: Misato's AT 2
+[SYS-3552]
+JP: ミサトのＡＴ１
+EN: Misato's AT 1
+[SYS-3553]
+JP: ゲンドウのＡＴ３
+EN: Gendo's AT 3
+[SYS-3554]
+JP: ゲンドウのＡＴ２
+EN: Gendo's AT 2
+[SYS-3555]
+JP: ゲンドウのＡＴ１
+EN: Gendo's AT 1
+[SYS-3556]
+JP: レイのＡＴ３
+EN: Rei's AT 3
+[SYS-3557]
+JP: レイのＡＴ２
+EN: Rei's AT 2
+[SYS-3558]
+JP: レイのＡＴ１
+EN: Rei's AT 1
+[SYS-3559]
+JP: 加持のＡＴ３
+EN: Kaji's AT 3
+[SYS-3560]
+JP: 加持のＡＴ２
+EN: Kaji's AT 2
+[SYS-3561]
+JP: 加持のＡＴ１
+EN: Kaji's AT 1
+[SYS-3562]
+JP: トウジと仲良く３
+EN: Get Along With Toji 3
+[SYS-3563]
+JP: トウジと仲良く２
+EN: Get Along With Toji 2
+[SYS-3564]
+JP: トウジと仲良く１
+EN: Get Along With Toji 1
+[SYS-3565]
+JP: ＮＰＣ相田専用
+EN: NPC Aida Only
+[SYS-3566]
+JP: 相田と仲良く３
+EN: Aida bond 3
+[SYS-3567]
+JP: 相田と仲良く２
+EN: Aida bond 2
+[SYS-3568]
+JP: 相田と仲良く１
+EN: Aida bond 1
+[SYS-3569]
+JP: ＮＰＣトウジ専用
+EN: NPC Toji Only
+[SYS-3570]
+JP: ＮＰＣヒカリ専用
+EN: NPC Hikari Only
+[SYS-3571]
+JP: リツコと仲良く３
+EN: Ritsuko bond 3
+[SYS-3572]
+JP: リツコと仲良く２
+EN: Ritsuko bond 2
+[SYS-3573]
+JP: リツコと仲良く１
+EN: Ritsuko bond 1
+[SYS-3574]
+JP: ミサトと仲良く３
+EN: Get Along With Misato 3
+[SYS-3575]
+JP: ミサトと仲良く２
+EN: Get Along With Misato 2
+[SYS-3576]
+JP: ミサトと仲良く１
+EN: Get Along With Misato 1
+[SYS-3577]
+JP: 碇と仲良く３
+EN: Ikari bond 3
+[SYS-3578]
+JP: 碇と仲良く２
+EN: Ikari bond 2
+[SYS-3579]
+JP: 碇と仲良く１
+EN: Ikari bond 1
+[SYS-3580]
+JP: アスカと仲良く３
+EN: Get Along With Asuka 3
+[SYS-3581]
+JP: アスカと仲良く２
+EN: Get Along With Asuka 2
+[SYS-3582]
+JP: アスカと仲良く１
+EN: Get Along With Asuka 1
+[SYS-3583]
+JP: ヒカリと仲良く３
+EN: Get Along With Hikari 3
+[SYS-3584]
+JP: ヒカリと仲良く２
+EN: Get Along With Hikari 2
+[SYS-3585]
+JP: ヒカリと仲良く１
+EN: Get Along With Hikari 1
+[SYS-3586]
+JP: ＮＰＣアスカ専用
+EN: NPC Asuka Only
+[SYS-3587]
+JP: 釈然としない
+EN: Not Convinced
+[SYS-3588]
+JP: …ご、ごめん
+EN: ...S-Sorry
+[SYS-3589]
+JP: 無視して離れる
+EN: Ignore/go
+[SYS-3590]
+JP: 放って離れる
+EN: Leave Alone
+[SYS-3591]
+JP: 黙る
+EN: Silent
+[SYS-3592]
+JP: やってらんない
+EN: Can't Take It
+[SYS-3593]
+JP: 逆ギレ
+EN: Snap
+[SYS-3594]
+JP: サルでも出来る
+EN: Too easy
+[SYS-3595]
+JP: 反省だけなら
+EN: Just regret
+[SYS-3596]
+JP: だめよ
+EN: No Good
+[SYS-3597]
+JP: 頑張ってみる
+EN: Will Try Hard
+[SYS-3598]
+JP: わかった
+EN: Understood
+[SYS-3599]
+JP: お願いします
+EN: Please
+[SYS-3600]
+JP: 冗談めかして言う
+EN: Say Jokingly
+[SYS-3601]
+JP: 言下に破り捨てる
+EN: Immediately Tear Up
+[SYS-3602]
+JP: おきます
+EN: Will Put
+[SYS-3603]
+JP: 目を通して
+EN: Look Through
+[SYS-3604]
+JP: 意見書を渡す
+EN: Give report
+[SYS-3605]
+JP: 必ず
+EN: Always
+[SYS-3606]
+JP: ごまかす
+EN: Fudge
+[SYS-3607]
+JP: 冗談めかして
+EN: Jokingly
+[SYS-3608]
+JP: どうしても？
+EN: No Matter What?
+[SYS-3609]
+JP: はい
+EN:  Yes 
+[SYS-3610]
+JP: 知りたいのかい？
+EN: Do You Want To Know?
+[SYS-3611]
+JP: 君は真実が
+EN: You
+[SYS-3612]
+JP: 捨て台詞
+EN: Parting Shot
+[SYS-3613]
+JP: むしゃくしゃする
+EN: Irritated
+[SYS-3614]
+JP: 気のない返事
+EN: Meh reply
+[SYS-3615]
+JP: そうなの！
+EN: Is That So!
+[SYS-3616]
+JP: そうでしょ！
+EN: Right?!
+[SYS-3617]
+JP: 自分も黙っている
+EN: Stay Silent Too
+[SYS-3618]
+JP: 愚痴を続ける
+EN: Keep griping
+[SYS-3619]
+JP: そう？
+EN: Really?
+[SYS-3620]
+JP: 受動者に愚痴る
+EN: Gripe

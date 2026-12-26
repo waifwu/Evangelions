@@ -1,0 +1,463 @@
+### DB00  人類補完計画の内容：広報公開情報   [NERV database]
+[DB-00-0]
+JP: 人類補完計画の内容：広報公開情報↵情報コード：Ｉ２Ｖ６６ＭＦＯ↵↵　該当データなし。
+EN: Instrumentality Project: Public Disclosure↵Info Code: Ｉ２Ｖ６６ＭＦＯ↵↵　No relevant data.
+
+### DB00  ＥＶＡの構造：広報公開情報   [NERV database]
+[DB-00-1]
+JP: ＥＶＡの構造：広報公開情報↵情報コード：ＬＮ７ＷＫＵ４Ｉ↵↵　ネルフが開発した、対使徒戦用の汎用人型↵決戦兵器。↵　有線の電力供給で稼動。内部電源のみでは↵５分しかもたない。
+EN: EVA Structure: Public Disclosure↵Info Code: ＬＮ７ＷＫＵ４Ｉ↵$n　A general-purpose humanoid↵decisive-battle weapon developed by↵NERV for combat against the Angels.$n　Runs on a wired power supply.↵On internal power alone it↵lasts only five minutes.
+
+### DB01  ＥＶＡの構造：一般情報   [NERV database]
+[DB-01-1]
+JP: ＥＶＡの構造：一般情報↵情報コード：ＭＩ５３Ｆ８２Ｂ↵↵　２０００年、南極で発見された第一使徒を↵もとにクローン再生したものである。↵　その意味で使徒と同じような共通機構を↵持つ。その一例が、物理域にまで影響を↵及ぼすΑΤフィールドである。↵　エヴァと使徒との違いといえば、Σ機関↵と魂がなかったことである。
+EN: EVA Structure: General Info↵Info Code: ＭＩ５３Ｆ８２Ｂ↵$n　Cloned and regenerated from the First↵Angel discovered in Antarctica in 2000.$n　In that sense it shares common↵mechanisms with the Angels.↵One example is the AT Field,$nwhich affects even the physical domain.↵　The difference between Eva and Angel is↵that Eva lacked an Σ Engine and a soul.
+
+### DB02  ＥＶＡの構造：非公開情報   [NERV database]
+[DB-02-1]
+JP: ＥＶＡの構造：非公開情報↵情報コード：０ＲＮＲＵ４５７↵↵　エヴァとは人の形を捨てた魂の入れ物で↵あり、自我の拡大＝大きな人間として具現化↵したものである。↵　エヴァを操作するにあたって、魂の入って↵いないエヴァに、魂を入れる必要があった。↵これをパイロットという。↵　だが、パイロットだけではエヴァは動か↵ない。あるいはきちんとした性能を発揮する↵事が出来ないのである。
+EN: EVA Structure: Classified↵Info Code: ０ＲＮＲＵ４５７↵$n　An Eva is a vessel for a soul that has↵cast off human form-the expansion of the↵self, made manifest as a giant human.$n　To operate an Eva, a soul↵had to be placed into the↵soulless Eva. This is the pilot.$n　But an Eva will not move on the pilot↵alone, nor perform to its proper capacity.
+
+### DB03  ＥＶＡの構造：最深度情報   [NERV database]
+[DB-03-1]
+JP: ＥＶＡの構造：最深度情報↵情報コード：ＢＫＫ３ＪＫＧＪ↵↵　エヴァ＝神の肉体と魂たる人間の間に格差↵をなくすため、コアというユニットが使われ↵た。↵　コアにはパイロットの母の魂が入れられて↵おり、これを介在して操縦が出来るのである。$n↵ＥＶＡの構造：最深度情報↵情報コード：ＢＫＫ３ＪＫＧＪ↵↵　零号機が性能的に劣っていたり、開発に難↵儀していたのはコアのシステムがうまく作ら↵れておらず、また零号機パイロット、レイに↵母がいなかったためである。
+EN: EVA Structure: Top Secret↵Info Code: ＢＫＫ３ＪＫＧＪ↵$n　To erase the gap between the Eva-a↵divine body-and the human soul,↵a unit called the core was used.$n　The pilot's mother's soul is placed in↵the core, and piloting is done through it.$nEVA Structure: Top Secret↵Info Code: ＢＫＫ３ＪＫＧＪ↵$n　Unit-00 was inferior in↵performance and troublesome to↵develop because its core system$nwas poorly built, and because Rei,↵Unit-00's pilot, had no mother.
+
+### DB00  ＥＶＡ初号機：広報公開情報   [NERV database]
+[DB-00-2]
+JP: ＥＶＡ初号機：広報公開情報↵情報コード：ＸＦ６ＯＹＶＤＰ↵↵　パイロットはサード・チルドレン、↵碇シンジ。↵テストタイプのエヴァンゲリオンである。
+EN: EVA Unit-01: Public Disclosure↵Info Code: ＸＦ６ＯＹＶＤＰ↵$n　The pilot is the Third Child, Shinji↵Ikari.↵　A test-type Evangelion.
+
+### DB01  ＥＶＡ初号機：一般情報   [NERV database]
+[DB-01-2]
+JP: ＥＶＡ初号機：一般情報↵情報コード：ＷＩＴＵＤ１ＲＳ↵↵　初号機の開発過程において、接触実験の↵被験者となったのは、シンジの母である↵碇ユイであった。↵　尚、被験者の碇ユイは、２００４年、↵自ら希望して初号機との接触実験を行い、↵命を落としている。
+EN: EVA Unit-01: General Info↵Info Code: ＷＩＴＵＤ１ＲＳ↵$n　During Unit-01's development, the↵subject of the contact experiment↵was Shinji's mother, Yui Ikari.$n　In 2004, the subject Yui Ikari, of↵her own wish, performed the contact↵experiment with Unit-01 and lost her life.
+
+### DB02  ＥＶＡ初号機：非公開情報   [NERV database]
+[DB-02-2]
+JP: ＥＶＡ初号機：非公開情報↵情報コード：Ｍ８Ｕ２ＹＶＹＮ↵↵　通常、エヴァのコアにはパイロットとの↵リンクのために、パイロットの母の魂が↵入っている。↵　初号機の場合、ユイの魂である。
+EN: EVA Unit-01: Classified↵Info Code: Ｍ８Ｕ２ＹＶＹＮ↵$n　Normally an Eva's core holds the pilot's↵mother's soul, to link with the pilot.↵　In Unit-01's case, it is Yui's soul.
+
+### DB03  ＥＶＡ初号機：最深度情報   [NERV database]
+[DB-03-2]
+JP: ＥＶＡ初号機：最深度情報↵情報コード：Ｍ０Ｚ４ＩＮＦ９↵↵　ゼーレにとっては、かねてから裏切りの↵気配があるゲンドウの息子が初号機のパイ↵ロットという事を危険視している。↵　神の魂になる存在は、思い通りになる↵存在がいいとゼーレは考えていたのである。↵　一方、ゲンドウは初号機を自分の思い↵通りになる神にしようと企てている。
+EN: EVA Unit-01: Top Secret↵Info Code: Ｍ０Ｚ４ＩＮＦ９↵$n　SEELE regards it as dangerous↵that the son of Gendo-long suspected↵of treachery-is Unit-01's pilot.$n　SEELE believed the being↵that becomes the divine soul↵should be one it can control.$n　Gendo, meanwhile, schemes to make↵Unit-01 a god that moves as he wills.
+
+### DB00  セカンド・チルドレン：広報公開情報   [NERV database]
+[DB-00-3]
+JP: セカンド・チルドレン：広報公開情報↵情報コード：９ＥＦ０ＣＺ８Ｂ↵↵　惣流・アスカ・ラングレー、エヴァ↵弐号機パイロットである。↵　国籍はアメリカだが、ドイツと日本の↵血が流れるクォーターである。↵　１４歳でドイツの大学を卒業。
+EN: Second Child: Public Disclosure↵Info Code: ９ＥＦ０ＣＺ８Ｂ↵$n　Asuka Langley Soryu, pilot of Eva↵Unit-02. 　American by nationality, but↵a quarter German and Japanese by blood.$n　Graduated a German university at age 14.
+[DB-00-9082]
+JP: セカンド・チルドレン：広報公開情報↵情報コード：９ＥＦ０ＣＺ８Ｂ↵↵　惣流・アスカ・ラングレー、エヴァ↵弐号機パイロットである。↵　国籍はアメリカだが、ドイツと日本の↵血が流れるクォーターである。↵　１４歳でドイツの大学を卒業。
+EN: turned 'em away, said I was busy 
+
+### DB01  セカンド・チルドレン：一般情報   [NERV database]
+[DB-01-3]
+JP: セカンド・チルドレン：一般情報↵情報コード：Ｙ１Ｋ０８８ＰＴ↵↵　アスカの母、惣流・キョウコ・ツェッペ↵リンがエヴァとの接触実験を行っている。↵　その結果、自分の娘を認識出来ないほど↵の重度の精神障害に陥った。
+EN: Second Child: General Info↵Info Code: Ｙ１Ｋ０８８ＰＴ↵$n　Asuka's mother, Kyoko↵Zeppelin Soryu, performed a↵contact experiment with an Eva.$n　As a result she fell into a↵severe mental disorder, unable↵even to recognize her own daughter.
+
+### DB02  セカンド・チルドレン：非公開情報   [NERV database]
+[DB-02-3]
+JP: セカンド・チルドレン：非公開情報↵情報コード：ＣＸＵＩ８ＯＢ３↵↵　母親のエヴァとの接触実験後、ほどなく↵マルドゥック機関より、アスカは弐号機↵パイロットとして選出される。
+EN: Second Child: Classified↵Info Code: ＣＸＵＩ８ＯＢ３↵$n　Soon after her mother's contact↵experiment, Asuka was selected by the↵Marduk Institute as Unit-02's pilot.
+
+### DB03  セカンド・チルドレン：最深度情報   [NERV database]
+[DB-03-3]
+JP: セカンド・チルドレン：最深度情報↵情報コード：５ＷＣＢＶ６ＦＵ↵↵　アスカの母はＥＶＡのコア実験の際に↵魂の一部、その中でも娘を愛する母性の↵部分だけがエヴァ弐号機に残った。↵　母が娘を娘と認識できなくなったのは↵そのせいである。
+EN: Second Child: Top Secret↵Info Code: ５ＷＣＢＶ６ＦＵ↵$n　During the Eva core experiment,↵only part of Asuka's mother's↵soul-the maternal part$nthat loved her daughter-remained↵in Unit-02. 　That is why↵her mother could no longer$nrecognize her daughter as her daughter.
+
+### DB00  碇ユイ：広報公開情報   [NERV database]
+[DB-00-4]
+JP: 碇ユイ：広報公開情報↵情報コード：ＤＨＤ５ＫＫＨＹ↵↵　碇シンジの母であり、ゲンドウの妻。↵２００４年に死亡、享年２７歳。
+EN: Yui Ikari: Public Disclosure↵Info Code: ＤＨＤ５ＫＫＨＹ↵$n　Shinji Ikari's mother and Gendo's wife.↵Died in 2004 at age 27.
+
+### DB01  碇ユイ：一般情報   [NERV database]
+[DB-01-4]
+JP: 碇ユイ：一般情報↵情報コード：ＲＯＭＱＢ９ＧＬ↵↵　碇ユイは、優秀な遺伝子工学の権威で↵もあった。↵　２００４年、開発中の初号機に接触↵実験を行い、その実験中に死亡したと↵される。
+EN: Yui Ikari: General Info↵Info Code: ＲＯＭＱＢ９ＧＬ↵$n　Yui Ikari was also a leading authority↵in genetic engineering. 　In 2004↵she performed a contact experiment$nwith the Unit-01 then in↵development, and is said to have↵died during that experiment.
+
+### DB02  碇ユイ：非公開情報   [NERV database]
+[DB-02-4]
+JP: 碇ユイ：非公開情報↵情報コード：ＶＫＵＦＨＲ７Ｋ↵↵　ユイは、接触実験の被験者となった事で↵初号機にその魂を宿らせる事になった。↵　シンジが初号機パイロットになったのも、↵ユイの魂が宿っているからである。
+EN: Yui Ikari: Classified↵Info Code: ＶＫＵＦＨＲ７Ｋ↵$n　By becoming the subject of the↵contact experiment, Yui came to↵house her soul within Unit-01.$n　Shinji became Unit-01's pilot precisely↵because Yui's soul dwells there.
+
+### DB03  碇ユイ：最深度情報   [NERV database]
+[DB-03-4]
+JP: 碇ユイ：最深度情報↵情報コード：６ＶＤＧＣ５Ｇ５↵↵　ユイは、ゼーレの有力者の子女の一人で↵あり、ゼーレの計画すら、それなりに理解↵出来る立場にあった。↵　ゲンドウはそれを知っており、ユイに↵近づいた。
+EN: Yui Ikari: Top Secret↵Info Code: ６ＶＤＧＣ５Ｇ５↵$n　Yui was one of the children of SEELE's↵influential figures, in a position to↵grasp even SEELE's plans to some degree.$n　Gendo knew this, and approached her.
+
+### DB00  碇ゲンドウ：広報公開情報   [NERV database]
+[DB-00-5]
+JP: 碇ゲンドウ：広報公開情報↵情報コード：ＢＧＺＧＵＪＴ２↵↵　ネルフの最高司令官であり、碇シンジの↵父である。↵　目的のためには手段を選ばない冷徹な↵性格の持ち主であり、部下からは少々苦手と↵されている。
+EN: Gendo Ikari: Public Disclosure↵Info Code: ＢＧＺＧＵＪＴ２↵$n　The supreme commander of NERV and↵Shinji Ikari's father. 　A cold,↵ruthless man who will use any means$nto his ends; his subordinates↵find him rather hard to deal with.
+
+### DB01  碇ゲンドウ：一般情報   [NERV database]
+[DB-01-5]
+JP: 碇ゲンドウ：一般情報↵情報コード：ＤＡ１Ｒ８ＡＳＰ↵↵　かつて存在したゲヒルン、人工進化研究所↵の所長を務めていた。↵　情報操作、隠蔽工作を得意とし、ネルフの↵運営資金を得るために活動する。
+EN: Gendo Ikari: General Info↵Info Code: ＤＡ１Ｒ８ＡＳＰ↵$n　He once served as director of Gehirn,↵the Artificial Evolution Laboratory.$n　Skilled in information manipulation and↵cover-ups, he works to secure NERV's↵operating funds.
+
+### DB02  碇ゲンドウ：非公開情報   [NERV database]
+[DB-02-5]
+JP: 碇ゲンドウ：非公開情報↵情報コード：Ｎ５Ｋ０Ｏ５６３↵↵　ゼーレと繋がりがある碇ユイと結婚し、↵自らもゼーレの一員となってＥ計画、人類↵補完計画、ネルフの実行責任者などの要職を↵歴任している。↵　ゼーレの構成員になったばかりの頃、↵南極へ向かった葛城調査隊の監査役をして↵いた。
+EN: Gendo Ikari: Classified↵Info Code: Ｎ５Ｋ０Ｏ５６３↵$n　He married Yui Ikari, who had↵no ties to SEELE, and himself became↵a SEELE member, holding key$nposts such as executive of↵the E Project, the Human↵Instrumentality Project, and NERV.$n　When newly a SEELE member, he↵served as auditor of the Katsuragi↵expedition that went to Antarctica.
+
+### DB03  碇ゲンドウ：最深度情報   [NERV database]
+[DB-03-5]
+JP: 碇ゲンドウ：最深度情報↵情報コード：Ｋ０５ＣＭＸＭＡ↵↵　ゲンドウは、ゼーレと同じく使徒の殲滅↵および、人類補完計画を目的としていたが、↵その実体は死んだユイと再会する事を目的と↵している。↵　ゲンドウは反逆の意志を悟られないよう↵動きつづけ、ゼーレはこれを厳しく監視し、↵場合によっては脅しをかけている。
+EN: Gendo Ikari: Top Secret↵Info Code: Ｋ０５ＣＭＸＭＡ↵$n　Like SEELE, Gendo aimed at↵the annihilation of the Angels↵and the Human Instrumentality$nProject-but his true aim is to↵avenge the dead Yui. 　Gendo↵keeps moving so his treasonous intent$ngoes unnoticed; SEELE watches him closely↵and, when needed, applies threats.
+
+### DB00  特務機関ネルフ：広報公開情報   [NERV database]
+[DB-00-6]
+JP: 特務機関ネルフ：広報公開情報↵情報コード：４８ＢＧＶ１ＬＴ↵↵　使徒の調査、研究およびその殲滅を目的と↵する国連直属の特務機関である。↵　本部は第３新東京市、アメリカに第１支部、↵第２支部、ドイツに第３支部がある。
+EN: Special Agency NERV: Public Disclosure↵Info Code: ４８ＢＧＶ１ＬＴ↵$n　A special agency under direct UN↵control, tasked with investigating,↵researching, and annihilating the Angels.$n　HQ is in Tokyo-3, with a↵1st and 2nd branch in Germany↵and a 3rd branch in America.
+
+### DB01  特務機関ネルフ：一般情報   [NERV database]
+[DB-01-6]
+JP: 特務機関ネルフ：一般情報↵情報コード：０ＫＧＶ２８ＤＨ↵↵　政府とネルフとの関係はあまりいいもので↵はなく、使徒が来るのはネルフのせいだと↵考えている。↵　ネルフの予算承認権は国連の小組織である↵人類補完委員会が持っている。
+EN: Special Agency NERV: General Info↵Info Code: ０ＫＧＶ２８ＤＨ↵$n　Relations between the government↵and NERV are not good; they think↵the Angels come because of NERV.$n　NERV's budget approval rests↵with the Human Instrumentality↵Committee, a small UN body.
+
+### DB02  特務機関ネルフ：非公開情報   [NERV database]
+[DB-02-6]
+JP: 特務機関ネルフ：非公開情報↵情報コード：１Ｗ９８Ｚ０ＱＰ↵↵　ネルフは、使途を殲滅するという目的の↵一方で、人類の進化＝神への道をも目指して↵いる。↵　両方の目的達成は、一つのキーの存在に↵よって行われる。↵　それが、エヴァである。
+EN: Special Agency NERV: Classified↵Info Code: １Ｗ９８Ｚ０ＱＰ↵$n　While NERV's purpose is to annihilate↵the Angels, it also aims at humanity's↵evolution- the path to godhood.$n　Both aims are achieved↵through the existence of a↵single key. 　That is the Eva.
+
+### DB03  特務機関ネルフ：最深度情報   [NERV database]
+[DB-03-6]
+JP: 特務機関ネルフ：最深度情報↵情報コード：ＧＬ５７ＱＮ３Ｚ↵↵　ネルフ本部は、リリスを入れた黒い月の↵中に作られている。↵　使徒がネルフ本部を目指してやって来る↵のは、ターミナルドグマにある白い巨人、↵リリスに接触するためである。↵　使徒は、アダムではなく初めからリリスを↵目指していたのである。
+EN: Special Agency NERV: Top Secret↵Info Code: ＧＬ５７ＱＮ３Ｚ↵$n　NERV HQ is built inside the Black↵Moon that contains Lilith. 　The↵Angels come for NERV HQ to make contact$nwith the white giant, Lilith,↵in Terminal Dogma. 　The Angels↵aimed for Lilith, not Adam, from$nthe very start.
+
+### DB00  マルドゥック機関：広報公開情報   [NERV database]
+[DB-00-7]
+JP: マルドゥック機関：広報公開情報↵情報コード：ＬＡ７ＺＣ５Ｕ２↵↵該当データなし。
+EN: Marduk Institute: Public Disclosure↵Info Code: ＬＡ７ＺＣ５Ｕ２↵↵　No relevant data.
+
+### DB01  マルドゥック機関：一般情報   [NERV database]
+[DB-01-7]
+JP: マルドゥック機関：一般情報↵情報コード：ＭＬ５ＢＢＫＸＩ↵↵　エヴァのパイロット選出のために、設けら↵れた人類補完委員会直属の諮問機関である。↵　非公開に活動している事もあり、組織の↵実態は不透明である。
+EN: Marduk Institute: General Info↵Info Code: ＭＬ５ＢＢＫＸＩ↵$n　An advisory body under direct↵control of the Human Instrumentality↵Committee, set up to select Eva pilots.$n　As it operates in secret, the true↵nature of the organization is opaque.
+
+### DB02  マルドゥック機関：非公開情報   [NERV database]
+[DB-02-7]
+JP: マルドゥック機関：非公開情報↵情報コード：５ＵＪＱＯ１ＭＡ↵↵　マルドゥック機関を構成する、１０８の↵関連企業はすべてダミーであり、本来その↵ような組織は存在しない。↵　マルドゥック機関からネルフに提出されて↵いた報告書は、実はネルフ内で作成されて↵いたものである。
+EN: Marduk Institute: Classified↵Info Code: ５ＵＪＱＯ１ＭＡ↵$n　The 108 affiliated firms that make up↵the Marduk Institute are all dummies;↵no such organization truly exists.$n　The reports submitted from the Marduk↵Institute to NERV were in fact drawn up↵within NERV.
+
+### DB03  マルドゥック機関：最深度情報   [NERV database]
+[DB-03-7]
+JP: マルドゥック機関：最深度情報↵情報コード：ＥＭＯ０ＧＯ１Ｚ↵↵　マルドゥック機関による適格者選抜の↵偽装が必要な理由は、適格者をゲンドウが↵任意に選ぶ際、表向きにそれを出さない↵ためにある。
+EN: Marduk Institute: Top Secret↵Info Code: ＥＭＯ０ＧＯ１Ｚ↵$n　The reason the Marduk Institute's↵screening of candidates must↵be faked is so that when$nGendo selects candidates at will,↵it need not be shown openly.
+
+### DB00  ゲンドウの野望：広報公開情報   [NERV database]
+[DB-00-8]
+JP: ゲンドウの野望：広報公開情報↵情報コード：０Ｅ９Ｖ４ＹＪＴ↵↵　特務機関ネルフの最高司令官として、↵サードインパクトを未然に防ぐため、↵使徒殲滅を目的とする。
+EN: Gendo's Ambition: Public Disclosure↵Info Code: ０Ｅ９Ｖ４ＹＪＴ↵$n　As supreme commander of Special Agency↵NERV, he aims to annihilate the Angels↵in order to forestall Third Impact.
+
+### DB01  ゲンドウの野望：一般情報   [NERV database]
+[DB-01-8]
+JP: ゲンドウの野望：一般情報↵情報コード：２ＦＬ０ＢＦＴＬ↵↵　使徒の殲滅および、人類補完計画を遂行↵する事を目的としている。
+EN: Gendo's Ambition: General Info↵Info Code: ２ＦＬ０ＢＦＴＬ↵$n　His aim is to annihilate↵the Angels and carry out the↵Human Instrumentality Project.
+
+### DB02  ゲンドウの野望：非公開情報   [NERV database]
+[DB-02-8]
+JP: ゲンドウの野望：非公開情報↵情報コード：６ＮＡＤＰＳＡ３↵↵　ゲンドウは神への道（人類補完計画）を↵目指すふりをしながら、その実体は死んだ↵ユイと再会することを目的としている。↵　ゲンドウが初号機にこだわり、初号機に↵おいて神への道を開こうとしていたのは、↵その一点を問題にしていたからであった。
+EN: Gendo's Ambition: Classified↵Info Code: ６ＮＡＤＰＳＡ３↵$n　While pretending to seek the path↵to godhood (the Instrumentality↵Project), Gendo's true$naim is to reunite with the dead Yui. 　He↵fixated on Unit-01 and sought to open the$npath to godhood through it precisely↵because that single point was his concern.
+
+### DB03  ゲンドウの野望：最深度情報   [NERV database]
+[DB-03-8]
+JP: ゲンドウの野望：最深度情報↵情報コード：Ｂ３８ＬＯ７０Ｙ↵↵　ゼーレがゼーレの意のままに扱える神を↵用意しようとしていたのに対して、ゲンドウ↵はゲンドウで、自分の思い通りに動く神を作↵ろうと、裏では己の目的のために計画を進め↵ていた。↵　ゲンドウは、復元中のアダムの欠片と融合↵し、レイ＝リリスとの融合を経て初号機との↵融合（ユイとの再会）を果たそうと思ってい↵る。
+EN: Gendo's Ambition: Top Secret↵Info Code: Ｂ３８ＬＯ７０Ｙ↵$n　Where SEELE sought to prepare↵a god it could control at will,↵Gendo for his part advanced$nhis own plan in secret, to make a↵god that moves as he wishes. 　Gendo↵intends to fuse with the fragment of$nAdam under restoration, then through↵fusion with Rei = Lilith, achieve↵fusion with Unit-01 (reunion with Yui).
+
+### DB00  ネルフの歴史：広報公開情報   [NERV database]
+[DB-00-9]
+JP: ネルフの歴史：広報公開情報↵情報コード：２５ＥＵＰＱＷＺ↵↵　使徒と呼ばれる物体に対する調査、研究↵および、殲滅を目的として国連直属の特務↵機関として２０１０年に結成された。
+EN: History of NERV: Public Disclosure↵Info Code: ２５ＥＵＰＱＷＺ↵$n　Formed in 2010 as a special↵agency under direct UN control,↵tasked with investigating,$nresearching, and annihilating the objects↵called Angels.
+
+### DB01  ネルフの歴史：一般情報   [NERV database]
+[DB-01-9]
+JP: ネルフの歴史：一般情報↵情報コード：８ＫＸＺＧ５９Ｏ↵↵　ネルフはゼーレの目的を体現する実行組織↵であり、最も重要な組織となる、ゲヒルン↵時代とは違い、半ば公然とした組織である。↵　セカンドインパクトにより、ゼーレは↵むしろ先鋭化し、強力に計画を推進し始めた。$n↵ネルフの歴史：一般情報↵情報コード：８ＫＸＺＧ５９Ｏ↵↵　ともかくも神の奇跡は本当に実在し、神に↵限りなく近い存在であるアダムも実在したの↵である。
+EN: History of NERV: General Info↵Info Code: ８ＫＸＺＧ５９Ｏ↵$n　NERV is the executive body↵that embodies SEELE's aims and↵its most vital organization;$nunlike the Gehirn era, it is a half-public↵organization.↵　Through Second Impact, SEELE grew more$nradical and began pushing its plan hard.$nHistory of NERV: General Info↵Info Code: ８ＫＸＺＧ５９Ｏ↵$n　In any case, the miracle of god truly↵existed, and Adam-a being nearly divine-↵existed as well.
+
+### DB02  ネルフの歴史：非公開情報   [NERV database]
+[DB-02-9]
+JP: ネルフの歴史：非公開情報↵情報コード：ＢＴＢＴＺＩＵ９↵↵　アダムの発見は、確信となって、ゼーレの↵背中を押した。↵　黒い月、即ち箱根の発掘とリリスの発見、↵人工進化研究所の設立とそれに続くゲヒルン↵の構築、人類限界説の流布、人類補完委員会↵の設立、使徒との戦闘をにらんだ国連主導の↵世界構築。↵　これらは、セカンドインパクトに前後して↵一斉に行われた。$n↵ネルフの歴史：非公開情報↵情報コード：ＢＴΑΤＺＩＵ９↵↵　そして、アダムの復活計画＝Ｅ計画。↵　聖書で言うアダムの肋骨から創ったという↵それは、ＥＶＡと呼ばれた。↵これらは順次行われ、そして今に続くことに↵なる。
+EN: History of NERV: Classified↵Info Code: ＢＴＢＴＺＩＵ９↵$n　The discovery of Adam became a↵conviction that spurred SEELE on. 　The↵Black Moon (the Hakone excavation) and$nthe discovery of Lilith, the↵founding of the Artificial↵Evolution Lab and Gehirn, the$nspread of the human-limit theory,↵the Human Instrumentality↵Committee, and UN-led world-$nbuilding braced for war with the Angels.↵　These were all carried out at once,↵around the time of Second Impact.$nHistory of NERV: Classified↵Info Code: ＢＴΑΤＺＩＵ９↵$n　And then, the plan to revive↵Adam = the E Project. 　Said to↵be made from Adam's rib as in the$nBible, it was called EVA. 　These were↵done in order, and continue to this day.
+
+### DB03  ネルフの歴史：最深度情報   [NERV database]
+[DB-03-9]
+JP: ネルフの歴史：最深度情報↵情報コード：１ＥＧＣＹＫ５３↵↵　人類補完委員会。↵本来は国連の小委員会でしかないそこは、↵実質上世界を手玉にとるゼーレの下部組織で↵ある。↵　この委員会は人類限界説を根拠とし、↵その対処を検討する存在として設立され、↵自前の研究機関を持つことになった。↵これを人工進化研究所という。$n↵ネルフの歴史：最深度情報↵情報コード：１ＥＧＣＹＫ５３↵↵　人工進化研究所はアダムの破片を手に入れ↵たことで、ゼーレのより強い介入を受け、↵組織体系を強化、実質上の直轄下部組織、↵秘密組織ゲヒルンとなった。↵　ゲヒルンは準備組織であり、次なる組織↵であるネルフの下地となった。↵そうして、ネルフが作られた。
+EN: History of NERV: Top Secret↵Info Code: １ＥＧＣＹＫ５３↵$n　The Human Instrumentality↵Committee. Ostensibly only↵a small UN subcommittee, it$nis in truth a subordinate arm of SEELE,↵which manipulates the world. 　Founded↵on the human-limit theory as a body$nto study countermeasures, it came to↵hold its own research institute-the↵Artificial Evolution Laboratory.$nHistory of NERV: Top Secret↵Info Code: １ＥＧＣＹＫ５３↵$n　Once the Artificial Evolution↵Lab obtained a fragment of Adam,↵it came under stronger SEELE$ninvolvement, reinforced its structure,↵and became the de facto direct↵subordinate secret organization, Gehirn.$n　Gehirn was a preparatory body, the↵foundation for the next organization,↵NERV. Thus NERV was created.
+
+### DB01  人類補完計画の内容：一般情報   [NERV database]
+[DB-01-10]
+JP: 人類補完計画の内容：一般情報↵情報コード：ＣＤＹＥ７ＰＦ２↵↵　Ｅ計画、アダム計画と並ぶネルフの三大↵計画の一つで、ゼーレがもっとも重要視する↵ものである。
+EN: Human Instrumentality Project: General↵Info Info Code: ＣＤＹＥ７ＰＦ２↵$n　One of NERV's three great projects↵alongside the E Project and the Adam↵Project, and the one SEELE values most.
+
+### DB02  人類補完計画の内容：非公開情報   [NERV database]
+[DB-02-10]
+JP: 人類補完計画の内容：非公開情報↵情報コード：ＣＥＶＥＧＱＳＮ↵↵　人類補完計画とは、不死を目指す計画で↵ある。↵　エヴァはゼーレにとって重要な存在で、↵神への道を開く一つの鍵だった。↵　なぜならそれが、神にもっとも近い↵アダムのコピーだったからである。$n↵人類補完計画の内容：非公開情報↵情報コード：ＣＥＶＥＧＱＳＮ↵↵　まだ足りないものこそいくつかあるが、↵その部分さえどうにかすれば、人は神か、↵あるいはそれに限りなく近い存在を手に↵入れることが出来ると思われた。↵　それは人の足りない部分を補完する事で↵神への道が開かれるというゼーレの教義でも↵ある。↵　人は神を拾ったら、何をするか。↵自分も神になろうと思ったのである。
+EN: Human Instrumentality Project: Classified↵Info Code: ＣＥＶＥＧＱＳＮ↵$n　The Human Instrumentality Project is↵a plan that aims at immortality. 　Eva↵was a vital existence to SEELE, one key$nto opening the path to godhood.↵　For it was a copy of Adam,↵the being nearest to god.$nHuman Instrumentality Project: Classified↵Info Code: ＣＥＶＥＧＱＳＮ↵$n　A few things were still lacking,↵but it was thought that if↵only those parts were managed,$nhumanity could obtain god, or↵a being nearly so. 　This is↵also SEELE's doctrine: that by$ncomplementing humanity's lacking parts,↵the path to godhood opens. 　What↵would people do once they picked up$ngod? They meant to become gods themselves.
+
+### DB03  人類補完計画の内容：最深度情報   [NERV database]
+[DB-03-10]
+JP: 人類補完計画の内容：最深度情報↵情報コード：ＨＨＱ１ＯＰＮＦ↵↵　使徒との戦いが行われる一方、人が神へ↵至る道も、計画化されて進んでいた。↵　それは一つにΣ機関の搭載による魂の座↵である神の肉体＝ＥＶＡの完成である。↵　次に魂の混入の後、最後に天敵であり、↵保安装置であるロンギヌスの槍を消滅させる↵事で、誰によっても滅する事の出来ない神に↵近いものが完成する。↵あるいは神そのものが。$n↵人類補完計画の内容：最深度情報↵情報コード：ＨＨＱ１ＯＰＮＦ↵↵　ゼーレはこの人の作りし神によって、↵優良な者（自分達）を神に近いところへ↵導くつもりであった。
+EN: Human Instrumentality Project: Top Secret↵Info Code: ＨＨＱ１ＯＰＮＦ↵$n　While the war with the Angels↵was fought, the path for humans to↵reach god also advanced as a plan.$n　First, the completion of the↵divine body = EVA, a seat of↵the soul via the Σ Engine.$n　Next, after the soul is mixed↵in, by finally erasing the↵Lance of Longinus-the natural$nenemy and safety device-a being near a god↵that none can destroy is completed. Or god↵itself.$nHuman Instrumentality Project: Top Secret↵Info Code: ＨＨＱ１ＯＰＮＦ↵$n　By this man-made god, SEELE↵intended to lead the superior ones↵(themselves) to a place near godhood.
+
+### DB00  ゲヒルン：広報公開情報   [NERV database]
+[DB-00-11]
+JP: ゲヒルン：広報公開情報↵情報コード：Ｉ６ＸＷＮＥ５Ｓ↵↵該当データなし。
+EN: Gehirn: Public Disclosure↵Info Code: Ｉ６ＸＷＮＥ５Ｓ↵↵　No relevant data.
+
+### DB01  ゲヒルン：一般情報   [NERV database]
+[DB-01-11]
+JP: ゲヒルン：一般情報↵情報コード：ＪＭ７ＥＰＨ４Ｑ↵↵　ネルフの前身ともいえる調査組織。↵　２０１０年、赤城ナオコがマギシステム↵を完成させると同時に解体。↵　赤城ナオコを除き、構成員は全計画の↵遂行組織としてネルフに移行した。
+EN: Gehirn: General Info↵Info Code: ＪＭ７ＥＰＨ４Ｑ↵$n　An investigative body that could be↵called NERV's predecessor. 　Dissolved↵in 2010, at the same time Naoko$nAkagi completed the MAGI system. 　Except↵for Naoko Akagi, its members moved to$nNERV as the executive↵body for all projects.
+
+### DB02  ゲヒルン：非公開情報   [NERV database]
+[DB-02-11]
+JP: ゲヒルン：非公開情報↵情報コード：ＴＵＤＳＫ９３Ｗ↵↵　ゲヒルンとは、人工進化研究所のゼーレの↵裏向きの機関の名称。↵　人工進化研究所は国連に認められた株組織↵で、人工進化の研究を表向きの目的として↵行っていた。
+EN: Gehirn: Classified↵Info Code: ＴＵＤＳＫ９３Ｗ↵$n　Gehirn was the name of the Artificial↵Evolution Lab's hidden SEELE-facing arm.$n　The Artificial Evolution Lab was a UN-↵recognized joint-stock body that conducted$nartificial-evolution↵research as its public aim.
+
+### DB03  ゲヒルン：最深度情報   [NERV database]
+[DB-03-11]
+JP: ゲヒルン：最深度情報↵情報コード：３ＦＤ９ＮＮＤＲ↵↵　ゲヒルンの目的は、アダム再生計画↵（Ｅ計画）。↵実際はコピーを作る事＝ＥＶＡを作る↵事であった。↵　そして、より実行に近づき拡大した↵スタイルとしてネルフを結成した。
+EN: Gehirn: Top Secret↵Info Code: ３ＦＤ９ＮＮＤＲ↵$n　Gehirn's aim was the Adam revival↵plan (the E Project). In reality it↵was to make a copy = to make EVA.$n　Then, as a form closer to execution and↵expanded, NERV was formed.
+
+### DB00  ゼーレ：広報公開情報   [NERV database]
+[DB-00-12]
+JP: ゼーレ：広報公開情報↵情報コード：ＸＲＹＮＩ４Ｆ６↵↵該当データなし。
+EN: SEELE: Public Disclosure↵Info Code: ＸＲＹＮＩ４Ｆ６↵↵　No relevant data.
+
+### DB01  ゼーレ：一般情報   [NERV database]
+[DB-01-12]
+JP: ゼーレ：一般情報↵情報コード：１ＡＧ８ＷＸ４Ｚ↵↵　人類補完計画を遂行するためにネルフを↵背後から操る秘密結社。↵　ネルフの資金のほとんどはここから出て↵いる。
+EN: SEELE: General Info↵Info Code: １ＡＧ８ＷＸ４Ｚ↵$n　A secret society that manipulates↵NERV from behind to carry out the↵Human Instrumentality Project.$n　Most of NERV's funds come from here.
+
+### DB02  ゼーレ：非公開情報   [NERV database]
+[DB-02-12]
+JP: ゼーレ：非公開情報↵情報コード：ＬＫ５ＸＣＧＳＰ↵↵　中世暗黒期に誕生した、秘教秘密結社。↵元は、宗教教団であった。↵　ゼーレはゆるやかに確実に勢力を伸ばし、↵ついに１９００年代中頃には最後の抵抗勢力↵を叩き潰して人類世界を裏から支配する隠然↵たる勢力となった。↵　これは２０１５年現在も続いている。
+EN: SEELE: Classified↵Info Code: ＬＫ５ＸＣＧＳＰ↵$n　An esoteric secret society born in the↵medieval dark age. Originally a religious↵order.$n　SEELE slowly but surely↵extended its power, and by↵the mid-1900s crushed the last$nresisting forces to become the hidden↵power ruling the human world from the↵shadows. 　This continues as of 2015.
+
+### DB03  ゼーレ：最深度情報   [NERV database]
+[DB-03-12]
+JP: ゼーレ：最深度情報↵情報コード：ＶＱ３Ｇ８ＶＣＢ↵↵　裏死海文書を手に入れたゼーレは、↵それまで先祖の世迷い話程度にしか思って↵いなかった教義にもう一度目を向ける事に↵なった。↵　神の奇跡を、預言という形で目の当たり↵にしたことで、信心に立ち返ったといって↵いい。$n↵ゼーレ：最深度情報↵情報コード：ＶＱ３Ｇ８ＶＣＢ↵↵　教義とはアダム・カダモンへの道、↵すなわち不老不死の神に近づく事である。
+EN: SEELE: Top Secret↵Info Code: ＶＱ３Ｇ８ＶＣＢ↵$n　Having obtained the Secret↵Dead Sea Scrolls, SEELE came to↵look once more upon the doctrine$nit had thought little more than an↵ancestral fairy tale. 　Witnessing↵the miracle of god in the form of$nprophecy, one might say↵it returned to faith.$nSEELE: Top Secret↵Info Code: ＶＱ３Ｇ８ＶＣＢ↵$n　The doctrine is the path to Adam Kadmon-↵that is, drawing near the immortal god.
+
+### DB00  ΑΤフィールド：広報公開情報   [NERV database]
+[DB-00-13]
+JP: ΑΤフィールド：広報公開情報↵情報コード：ＢＷＹＧＭ１３Ｋ↵↵　使徒とエヴァだけが発生させる事が出来る↵絶対的な物理防壁。↵　使徒のΑΤフィールドの前には、地球上の↵あらゆる通常兵器は歯が立たない。↵　使徒との戦闘においては、エヴァがΑΤ↵フィールドを中和する。
+EN: AT Field: Public Disclosure↵Info Code: ＢＷＹＧＭ１３Ｋ↵$n　An absolute physical barrier that only↵Angels and Evas can generate. 　Against↵an Angel's AT Field, no conventional$nweapon on Earth stands a chance.↵　In combat with an Angel, the↵Eva neutralizes the AT Field.
+
+### DB01  ΑΤフィールド：一般情報   [NERV database]
+[DB-01-13]
+JP: ΑΤフィールド：一般情報↵情報コード：ＲＰＨ８ＧＭＤＧ↵↵　人間にもΑΤフィールドはあるが、使徒↵ほどの強力な力を持たないと、物理力に影響↵を与えられない。
+EN: AT Field: General Info↵Info Code: ＲＰＨ８ＧＭＤＧ↵$n　Humans have AT Fields too, but↵without power as strong as an Angel's,↵they cannot affect physical force.
+
+### DB02  ΑΤフィールド：非公開情報   [NERV database]
+[DB-02-13]
+JP: ΑΤフィールド：非公開情報↵情報コード：６３ＩＩ２ＴＬＺ↵↵　魂の座が肉体で、それを決定するのが↵ΑΤフィールド＝自我（他者と隔てる心↵の壁）である。↵　人が人たりえるのは、人がそう思って↵いるからである。
+EN: AT Field: Classified↵Info Code: ６３ＩＩ２ＴＬＺ↵$n　The seat of the soul is the↵body, and what determines it↵is the AT Field = the ego (the$nwall of the heart that separates self from↵other).↵　A person is a person because the person$nthinks so.
+
+### DB03  ΑΤフィールド：最深度情報   [NERV database]
+[DB-03-13]
+JP: ΑΤフィールド：最深度情報↵情報コード：ＢＢＬＭＺＹＪＬ↵↵　ΑΤフィールドの拡大、それの極限は↵無制限の自我＝神であり、その前で人は↵自我を崩壊してＬＣＬに戻る。
+EN: AT Field: Top Secret↵Info Code: ＢＢＬＭＺＹＪＬ↵$n　The expansion of the AT↵Field, at its limit, is the↵unlimited ego = god; before it, a$nperson's ego collapses and returns to LCL.
+
+### DB00  Σ機関：広報公開情報   [NERV database]
+[DB-00-14]
+JP: Σ機関：広報公開情報↵情報コード：１ＷＷ１０Ｔ６Ｚ↵↵　該当データなし。
+EN: Σ Engine: Public Disclosure↵Info Code: １ＷＷ１０Ｔ６Ｚ↵↵　No relevant data.
+
+### DB01  Σ機関：一般情報   [NERV database]
+[DB-01-14]
+JP: Σ機関：一般情報↵情報コード：４ＰＡＳＮＷＧＦ↵↵　スーパーソレノイド機関という、使徒の↵永久動力機関である。↵　自己修復機能、変形などの生物の常識を↵超えた使徒の能力はこれによるものと思わ↵れる。
+EN: Σ Engine: General Info↵Info Code: ４ＰＡＳＮＷＧＦ↵$n　The Super Solenoid Engine, an Angel's↵perpetual power engine. 　An Angel's↵abilities beyond biological common$nsense-self-repair, transformation-are↵thought to come from this.
+
+### DB02  Σ機関：非公開情報   [NERV database]
+[DB-02-14]
+JP: Σ機関：非公開情報↵情報コード：Ｐ７ＹＮＯ２ＹＦ↵↵　Σ機関の理論は葛城博士によって提唱↵された。↵　世界は螺旋で出来ており、ＤＮＡと同じ↵その形からエネルギーを得ている。↵　ここから螺旋のエネルギー＝無尽蔵の↵エネルギーを得ようとするエンジンとして↵Σ機関の存在が構想されていた。
+EN: Σ Engine: Classified↵Info Code: Ｐ７ＹＮＯ２ＹＦ↵$n　The theory of the Σ Engine was↵proposed by Dr. Katsuragi. 　The↵world is made of spirals, and draws$nenergy from that shape, the↵same as DNA. 　The Σ Engine↵was conceived as an engine to$ndraw spiral energy =↵inexhaustible energy from this.
+
+### DB03  Σ機関：最深度情報   [NERV database]
+[DB-03-14]
+JP: Σ機関：最深度情報↵情報コード：ＦＲ０ＳＤ２６１↵↵　生命の実。↵　エヴァがアダムと同等の存在になるために↵足りない物の一つである。
+EN: Σ Engine: Top Secret↵Info Code: ＦＲ０ＳＤ２６１↵$n　The Fruit of Life.↵　One of the things Eva lacks to become a↵being equal to Adam.
+
+### DB00  使徒：広報公開情報   [NERV database]
+[DB-00-15]
+JP: 使徒：広報公開情報↵情報コード：５７２Ｃ７ＱＪＵ↵↵該当データなし。
+EN: Angels: Public Disclosure↵Info Code: ５７２Ｃ７ＱＪＵ↵↵　No relevant data.
+
+### DB01  使徒：一般情報   [NERV database]
+[DB-01-15]
+JP: 使徒：一般情報↵情報コード：Ｋ１９４ＱＧ５Ｆ↵↵　生物／非生物の概念を越えた、正体不明の↵人類の敵。↵　通常兵器による攻撃では、まったく歯が↵立たず圧倒的な攻撃力を持つ。↵　第３新東京市地下、ジオフロントにある↵ネルフ本部を目指して侵攻して来る。
+EN: Angels: General Info↵Info Code: Ｋ１９４ＱＧ５Ｆ↵$n　An enemy of humanity of unknown↵identity, beyond the concepts↵of living and non-living.$n　Conventional weapons are utterly useless↵against its overwhelming offensive power.$n　It invades toward NERV HQ in↵the Geofront beneath Tokyo-3.
+[DB-01-9084]
+JP: 使徒：一般情報↵情報コード：Ｋ１９４ＱＧ５Ｆ↵↵　生物／非生物の概念を越えた、正体不明の↵人類の敵。↵　通常兵器による攻撃では、まったく歯が↵立たず圧倒的な攻撃力を持つ。↵　第３新東京市地下、ジオフロントにある↵ネルフ本部を目指して侵攻して来る。
+EN: Alright, I'm sorry for↵pushing you too hard. Let's↵end training for today.▽↵Make sure you review↵everything I explained today↵so you don't forget it.
+
+### DB02  使徒：非公開情報   [NERV database]
+[DB-02-15]
+JP: 使徒：非公開情報↵情報コード：ＥＸＤＤＷＦＥＤ↵↵　アダムから生まれた生命こそが使徒で↵ある。↵　一方、リリスから誕生したのは人類で↵ある。↵　リリスから誕生した生物に比べて、↵巨大で単一という性質を有する生物であ↵る。↵　アダムベースの生命は、本来地球で芽↵吹き、そこで繁栄するはずの生命だった。
+EN: Angels: Classified↵Info Code: ＥＸＤＤＷＦＥＤ↵$n　The life born from Adam↵is the Angels. 　Humanity,↵meanwhile, was born from Lilith.$n　Compared to life born from Lilith, they↵are beings of a tiny and singular nature.$n　Adam-based life was originally the life↵meant to sprout and flourish on Earth.
+[DB-02-9083]
+JP: 使徒：非公開情報↵情報コード：ＥＸＤＤＷＦＥＤ↵↵　アダムから生まれた生命こそが使徒で↵ある。↵　一方、リリスから誕生したのは人類で↵ある。↵　リリスから誕生した生物に比べて、↵巨大で単一という性質を有する生物であ↵る。↵　アダムベースの生命は、本来地球で芽↵吹き、そこで繁栄するはずの生命だった。
+EN: I really can't believe it...
+
+### DB03  使徒：最深度情報   [NERV database]
+[DB-03-15]
+JP: 使徒：最深度情報↵情報コード：ＯＷ３Ｔ４２ＸＴ↵↵　一つの星に二つの生命の種はいらない、↵だから、片方は排除する。↵　裏死海文書に記された内容通りに、↵アダムベースの生命は己の生存をかけた↵生存競争を挑んできた。↵　あるものは、リリスにアクセスすること↵で全生命にリセットをかけようと、あるも↵のは何も考えず、あるものは始祖アダムを↵取り返すために。$n↵使徒：最深度情報↵情報コード：ＯＷ３Ｔ４２ＸＴ↵↵　それぞれの生存繁栄戦略の元、アダム↵ベースの生命、使徒は動き出すことに↵なった。
+EN: Angels: Top Secret↵Info Code: ＯＷ３Ｔ４２ＸＴ↵$n　One star does not need two seeds↵of life, so one is to be eliminated.↵　Just as written in the Secret Dead Sea$nScrolls, Adam-based life waged a survival↵struggle for its own existence. 　Some↵sought to reset all life by accessing$nLilith; some thought nothing; some↵sought to reclaim the progenitor Adam.$nAngels: Top Secret↵Info Code: ＯＷ３Ｔ４２ＸＴ↵$n　Under each strategy of survival↵and flourishing, the Adam-based↵life, the Angels, began to move.
+
+### DB00  アダム：広報公開情報   [NERV database]
+[DB-00-16]
+JP: アダム：広報公開情報↵情報コード：Ｖ０Ｒ９ＣＭＭ４↵↵該当データなし。
+EN: Adam: Public Disclosure↵Info Code: Ｖ０Ｒ９ＣＭＭ４↵↵　No relevant data.
+
+### DB01  アダム：一般情報   [NERV database]
+[DB-01-16]
+JP: アダム：一般情報↵情報コード：Ｙ５９Ｆ０ＮＮＵ↵↵　第一使徒。↵　ターミナルドグマで磔にされている白い↵巨人。
+EN: Adam: General Info↵Info Code: Ｙ５９Ｆ０ＮＮＵ↵$n　The First Angel. 　The white↵giant crucified in Terminal Dogma.
+
+### DB02  アダム：非公開情報   [NERV database]
+[DB-02-16]
+JP: アダム：非公開情報↵情報コード：Ａ２ＬＱ２Ｓ５Ｂ↵↵　第一始祖民族によって地球に着床した、↵生命の始源たる存在。↵　葛城調査隊により南極で発見されたが、↵調査中、Σ機関の人為的暴走により↵ばらばらの肉片となって退化した。
+EN: Adam: Classified↵Info Code: Ａ２ＬＱ２Ｓ５Ｂ↵$n　The origin of life, implanted on Earth↵by the First Ancestral Race. 　Discovered↵in Antarctica by the Katsuragi$nexpedition, but during the↵survey it degraded into scattered↵pieces of flesh through a$nman-made runaway of the Σ Engine.
+
+### DB03  アダム：最深度情報   [NERV database]
+[DB-03-16]
+JP: アダム：最深度情報↵情報コード：ＳＮ０ＸＴ２５Ｄ↵↵　アダムには魂がなかった。セカンドイン↵パクトの時、肉体がばらばらになり、魂は↵どこかに飛んでいたのである。↵　魂は後にゼーレによって回収、受肉され、↵これは渚カヲルという形になる。↵　カヲルにしてみればエヴァは自分の身体の↵一部だから、自由に扱える。ただし、中には↵入れない。なぜならその身体には、魂↵（パイロットの母の）があるからである。
+EN: Adam: Top Secret↵Info Code: ＳＮ０ＸＴ２５Ｄ↵$n　Adam had no soul. At Second↵Impact its body was scattered,↵and the soul flew off somewhere.$n　The soul was later recovered↵and incarnated by SEELE, taking↵the form of Kaworu Nagisa.$n　To Kaworu, an Eva is part of↵his own body, so he can handle↵it freely-but he cannot enter$nit, because that body holds↵a soul (a pilot's mother's).
+
+### DB00  死海文書：広報公開情報   [NERV database]
+[DB-00-17]
+JP: 死海文書：広報公開情報↵情報コード：ＸＯＸＣＯＱ７Ｉ↵↵　該当データなし。
+EN: Dead Sea Scrolls: Public Disclosure↵Info Code: ＸＯＸＣＯＱ７Ｉ↵↵　No relevant data.
+
+### DB01  死海文書：一般情報   [NERV database]
+[DB-01-17]
+JP: 死海文書：一般情報↵情報コード：８１ＬＭＲＡＢ２↵↵　使徒の出現時期が記されていた預言書、↵未来記である。
+EN: Dead Sea Scrolls: General Info↵Info Code: ８１ＬＭＲＡＢ２↵$n　A book of prophecy, a record of↵the future, in which the timing of↵the Angels' appearance was written.
+
+### DB02  死海文書：非公開情報   [NERV database]
+[DB-02-17]
+JP: 死海文書：非公開情報↵情報コード：ＧＲ０Ｃ３Ｓ６Ｐ↵↵　ゼーレは、巨額の富を持つがゆえに芸術↵や学術のパトロン集団という側面も持って↵いた。↵　人工進化研究所、ゲヒルンなどは、全て↵ゼーレの出資によるものである。↵　元が宗教教団であったためか、ゼーレは↵己の宗教の遺構調査の資金援助等も良くこな↵した。$n↵死海文書：非公開情報↵情報コード：ＧＲ０Ｃ３Ｓ６Ｐ↵↵　この中でゼーレにとっても、人類にとっ↵ても重要な転機となるものが発掘される。↵　裏死海文書である。
+EN: Dead Sea Scrolls: Classified↵Info Code: ＧＲ０Ｃ３Ｓ６Ｐ↵$n　Possessing vast wealth, SEELE↵also had a side as a patron↵group of art and scholarship.$n　The Artificial Evolution Lab, Gehirn,↵and so on were all funded by SEELE.↵　Perhaps because it began as a religious$norder, SEELE also often funded↵surveys of its religion's ruins.$nDead Sea Scrolls: Classified↵Info Code: ＧＲ０Ｃ３Ｓ６Ｐ↵$n　Among these, something was unearthed↵that became a crucial turning↵point for both SEELE and humanity.$n　The Secret Dead Sea Scrolls.
+
+### DB03  死海文書：最深度情報   [NERV database]
+[DB-03-17]
+JP: 死海文書：最深度情報↵情報コード：ＸＨＴＺ１ＳＵＢ↵↵　裏死海文書は、第一始祖民族が生命の種↵（始源の存在）と、保安装置であるロンギヌ↵スの槍の使い方を記したマニュアル、あるい↵は運用時の計画書を、宗教集団が己の教義に↵あてはめつつ写本したものである。↵　過去の計画書で今も動きつづける点では、↵預言書である。$n↵死海文書：最深度情報↵情報コード：ＸＨＴＺ１ＳＵＢ↵↵　それまでゼーレ自身は断片的にその内容、↵存在を知っていたが、まさか実際に存在し、↵意味ある預言が存在し、完全に近い形で出て↵くるとは、思ってもいなかったのである。$n↵死海文書：最深度情報↵情報コード：ＸＨＴＺ１ＳＵＢ↵↵　それはすぐさま本部に送られ、そして、↵事実自体はすぐに情報操作されて隠蔽される↵ことになった。↵　後に公表された重要でないものを死海文書、↵ゼーレが持ち去ったものを、裏死海文書と↵いう。
+EN: Dead Sea Scrolls: Top Secret↵Info Code: ＸＨＴＺ１ＳＵＢ↵$n　The Secret Dead Sea Scrolls↵are a manual, or plan of↵operation, in which the First$nAncestral Race recorded the↵use of the seed of life (the↵progenitor being) and the safety$ndevice, the Lance of↵Longinus-transcribed by a religious↵group fitting it to its own doctrine.$n　In that it is a past plan still↵in motion, it is a book of prophecy.$nDead Sea Scrolls: Top Secret↵Info Code: ＸＨＴＺ１ＳＵＢ↵$n　Until then SEELE itself knew↵its contents and existence↵only in fragments; it never$ndreamed it truly existed, that↵meaningful prophecy existed, and↵would emerge in near- complete form.$nDead Sea Scrolls: Top Secret↵Info Code: ＸＨＴＺ１ＳＵＢ↵$n　It was at once sent to HQ, and the fact↵itself was soon manipulated and concealed.$n　The unimportant ones later↵made public are called the↵Dead Sea Scrolls; those SEELE$ncarried off, the Secret Dead Sea Scrolls.
+
+### DB00  第一始祖民族：広報公開情報   [NERV database]
+[DB-00-18]
+JP: 第一始祖民族：広報公開情報↵情報コード：Ｃ９Ｍ２ＮＺ７Ｗ↵↵該当データ無し。
+EN: First Ancestral Race: Public Disclosure↵Info Code: Ｃ９Ｍ２ＮＺ７Ｗ↵↵　No relevant data.
+
+### DB01  第一始祖民族：一般情報   [NERV database]
+[DB-01-18]
+JP: 第一始祖民族：一般情報↵情報コード：ＨＢ５Ｗ６ＪＭＧ↵↵　使徒を創ったとされる存在。↵その目的の詳細は不明である。
+EN: First Ancestral Race: General Info↵Info Code: ＨＢ５Ｗ６ＪＭＧ↵$n　The beings said to have↵created the Angels. The details↵of their aim are unknown.
+
+### DB02  第一始祖民族：非公開情報   [NERV database]
+[DB-02-18]
+JP: 第一始祖民族：非公開情報↵情報コード：Ｅ８Ｙ２ＩＥ１Ｚ↵↵　最初に宇宙人がいた。↵　第一始祖民族とも言われるその人型種族は、↵銀河系の各地に生命の種をばら蒔き始めた。↵　その理由がなんだったのか、何を目指して↵いたのか今となっては、分からない。↵　はっきりしている事は複数の種がばら蒔か↵れた事である。$n↵第一始祖民族：非公開情報↵情報コード：Ｅ８Ｙ２ＩＥ１Ｚ↵↵　運の悪い事に、そのうち二つが、たま↵たま同じ星に落ちた。↵　白い月のアダム、そして黒い月のリリスで↵ある。
+EN: First Ancestral Race: Classified↵Info Code: Ｅ８Ｙ２ＩＥ１Ｚ↵$n　First there were aliens. 　That humanoid↵race, also called the First Ancestral↵Race, began scattering seeds of life$nacross the galaxy. 　What the reason was,↵what they aimed for, we cannot now know.$n　What is clear is that↵multiple seeds were scattered.$nFirst Ancestral Race: Classified↵Info Code: Ｅ８Ｙ２ＩＥ１Ｚ↵$n　By ill luck, two of them happened↵to fall on the same star. 　Adam of↵the White Moon, and Lilith of the$nBlack Moon.
+
+### DB03  第一始祖民族：最深度情報   [NERV database]
+[DB-03-18]
+JP: 第一始祖民族：最深度情報↵情報コード：ＶＥＯＫＣＱ３Ｑ↵↵　第一始祖民族は月というキャリア（運び↵屋）の中に完全なる空洞（これも月）を↵作り、そこに始源の存在という種を入れて↵宇宙に送り出した。↵　それこそが、彼らのテクノロジーであり↵また、使徒や人類からすれば、彼らは神とも↵言える。
+EN: First Ancestral Race: Top Secret↵Info Code: ＶＥＯＫＣＱ３Ｑ↵$n　The First Ancestral Race↵made a perfect hollow (also a↵moon) inside a moon carrier,$nplaced the seed-a progenitor being-within,↵and sent it into space. 　That was↵their technology; and to Angels and$nhumans, they may well be called gods.
+
+### DB00  第二使徒：広報公開情報   [NERV database]
+[DB-00-19]
+JP: 第二使徒：広報公開情報↵情報コード：ＦＸＹ１１９Ｇ８↵↵該当データなし。
+EN: Second Angel: Public Disclosure↵Info Code: ＦＸＹ１１９Ｇ８↵↵　No relevant data.
+
+### DB01  第二使徒：一般情報   [NERV database]
+[DB-01-19]
+JP: 第二使徒：一般情報↵情報コード：Ｉ２Ｔ６０ＣＬＴ↵↵　第二使徒はリリスという。↵　黒い月を運ぶ、月（地球の衛星となった）↵から来た。↵　月と地球の接触による、ジャイアント↵インパクト＝ファーストインパクトを引き↵起こした。
+EN: Second Angel: General Info↵Info Code: Ｉ２Ｔ６０ＣＬＴ↵$n　The Second Angel is called Lilith. 　It↵came from the moon (which became Earth's$nsatellite) that carries the Black Moon.↵　The contact of moon and Earth caused the↵Giant Impact = First Impact.
+
+### DB02  第二使徒：非公開情報   [NERV database]
+[DB-02-19]
+JP: 第二使徒：非公開情報↵情報コード：ＱＷＪ２５ＮＲＤ↵↵　ターミナルドグマに磔にされている白い↵巨人であり、猿やイルカ、最終形態として↵リリン、すなわち人類を生み出した。↵　なお、ＬＣＬ液体は、リリスの体液で↵ある。
+EN: Second Angel: Classified↵Info Code: ＱＷＪ２５ＮＲＤ↵$n　The white giant crucified in↵Terminal Dogma, which gave rise↵to apes, dolphins, and as a$nfinal form the Lilin-that is,↵humanity. 　Note that LCL↵fluid is Lilith's bodily fluid.
+
+### DB03  第二使徒：最深度情報   [NERV database]
+[DB-03-19]
+JP: 第二使徒：最深度情報↵情報コード：３５ＧＷＮＬ０５↵↵　リリスには魂がなかった。そして、その↵魂は、レイに宿っていた。↵　レイの肉体のコピーはいくらでも作れたが、↵レイそのものが常に一体しか存在しえなかっ↵たのはこのためである。↵　レイはユイの肉体のコピーではあっても、↵魂はそうでなかったのである。
+EN: Second Angel: Top Secret↵Info Code: ３５ＧＷＮＬ０５↵$n　Lilith had no soul. And that↵soul dwelt in Rei. 　Copies of↵Rei's body could be made without$nlimit, yet only one Rei herself could ever↵exist at a time, for this reason. 　Rei↵was a copy of Yui's body, but her soul$nwas not.
+
+### DB00  セカンドインパクト：広報公開情報   [NERV database]
+[DB-00-20]
+JP: セカンドインパクト：広報公開情報↵情報コード：ＷＫＱ２Ｑ０ＹＺ↵↵　２０００年９月１３日、南極に巨大隕石が↵落下した。↵　これによる大爆発で発生した大津波と溶け↵出した氷により、海抜は数十メートル上昇。↵南半球諸島あわせて２０億以上の人々が↵死亡。$n↵セカンドインパクト：広報公開情報↵情報コード：ＷＫＱ２Ｑ０ＹＺ↵↵　爆発のエネルギーで地軸は曲がり、地球↵規模で気象は変化し日本は常夏の国になって↵しまった。↵　このセカンドインパクトにより、世界各地↵で干ばつ、洪水、噴火や異常気象が発生。↵　各国に経済恐慌と内戦が起きた。
+EN: Second Impact: Public Disclosure↵Info Code: ＷＫＱ２Ｑ０ＹＺ↵$n　On September 13, 2000, a giant↵meteorite fell in Antarctica. 　The↵great tsunami from the explosion and the$nmelted ice raised sea levels by tens of↵meters. Across the southern-hemisphere↵islands, over two billion people died.$nSecond Impact: Public Disclosure↵Info Code: ＷＫＱ２Ｑ０ＹＺ↵$n　The explosion's energy tilted the axis,↵changing weather on a global scale, and↵Japan became a land of eternal summer.$n　This Second Impact caused↵droughts, floods, eruptions,↵and abnormal weather worldwide.$n　Economic panic and↵civil war struck nations.
+
+### DB01  セカンドインパクト：一般情報   [NERV database]
+[DB-01-20]
+JP: セカンドインパクト：一般情報↵情報コード：ＢＫＳＲＹ９ＮＯ↵↵　２０００年、人類は最初の使徒と呼称する↵人型の生命体を南極で発見。↵その調査中に原因不明の大爆発が発生した↵ものである。↵　一般に知られている隕石衝突による説は、↵情報操作されたものである。
+EN: Second Impact: General Info↵Info Code: ＢＫＳＲＹ９ＮＯ↵$n　In 2000, humanity discovered↵in Antarctica a humanoid↵life-form called the first Angel.$n　During the survey, an unexplained↵great explosion occurred. 　The↵commonly known meteorite-impact theory$nis a fabrication.
+
+### DB02  セカンドインパクト：非公開情報   [NERV database]
+[DB-02-20]
+JP: セカンドインパクト：非公開情報↵情報コード：ＸＸＣ９Ｑ１ＪＮ↵↵　セカンドインパクトの原因となった、↵第一使徒アダムは、南極で葛城調査隊に↵より発見された。↵　ゼーレによる出資で葛城調査隊はアダムと↵ロンギヌスの槍が入った白い月を発見する事↵になる。
+EN: Second Impact: Classified↵Info Code: ＸＸＣ９Ｑ１ＪＮ↵$n　The First Angel, Adam-the cause↵of Second Impact-was discovered in↵Antarctica by the Katsuragi expedition.$n　Funded by SEELE, the Katsuragi↵expedition came to discover the White Moon↵holding Adam and the Lance of Longinus.
+
+### DB03  セカンドインパクト：最深度情報   [NERV database]
+[DB-03-20]
+JP: セカンドインパクト：最深度情報↵情報コード：ＥＰＳ３５１Ｄ３↵↵　人間は、もう一つの生命の種であるアダム↵を目覚めさせてしまった。↵　葛城調査隊はロンギヌスの槍を使い必死に↵再封印しようとするが、失敗。$n↵セカンドインパクト：最深度情報↵情報コード：ＥＰＳ３５１Ｄ３↵↵　最終的にはΣ機関の人為的暴走と思わ↵れる（詳細は、調査隊が全滅しているために↵不明）現象で、完全な破局＝ΑΤフィールド↵消失による全生命のリセットとアダムベース↵の生態系構築だけは阻止される形になった。↵　これを、セカンドインパクトという。↵　この事件でアダムは、ばらばらの肉片と↵なってしまった。
+EN: Second Impact: Top Secret↵Info Code: ＥＰＳ３５１Ｄ３↵$n　Humanity awakened Adam, the↵other seed of life. 　The Katsuragi↵expedition desperately tried$nto reseal it with the Lance↵of Longinus, but failed.$nSecond Impact: Top Secret↵Info Code: ＥＰＳ３５１Ｄ３↵$n　In the end, through a phenomenon thought↵to be a man-made runaway of the Σ Engine$n(details unknown, as the↵expedition was wiped out), only↵complete catastrophe-a reset of$nall life via AT Field loss and↵an Adam-based ecosystem-was↵averted. 　This is Second Impact.$n　In this event, Adam became↵scattered pieces of flesh.
+
+### DB00  サードインパクト：広報公開情報   [NERV database]
+[DB-00-21]
+JP: サードインパクト：広報公開情報↵情報コード：５ＲＷＭＫＯ７１↵↵該当データなし。
+EN: Third Impact: Public Disclosure↵Info Code: ５ＲＷＭＫＯ７１↵↵　No relevant data.
+
+### DB01  サードインパクト：一般情報   [NERV database]
+[DB-01-21]
+JP: サードインパクト：一般情報↵情報コード：ＫＰＮＱＯＲＯＣ↵↵　ネルフ職員には使徒がターミナルドグマの↵白い巨人、アダムと接触するとセカンドイン↵パクト同等の爆発が起こると説明されている。↵　実際には人類補完計画の発動となる。
+EN: Third Impact: General Info↵Info Code: ＫＰＮＱＯＲＯＣ↵$n　NERV staff are told that if an Angel↵contacts the white giant Adam in Terminal$nDogma, an explosion equal to Second Impact↵will occur.↵　In reality it triggers the Human$nInstrumentality Project.
+
+### DB02  サードインパクト：非公開情報   [NERV database]
+[DB-02-21]
+JP: サードインパクト：非公開情報↵情報コード：ＬＱ４Ｎ６ＰＣ２↵↵　ターミナルドグマのリリス、またはアダム↵のどちらかでも使徒が接触すると、サード↵インパクトが発生するとされる。
+EN: Third Impact: Classified↵Info Code: ＬＱ４Ｎ６ＰＣ２↵$n　It is held that if an Angel↵contacts either Lilith or Adam in↵Terminal Dogma, Third Impact occurs.
+
+### DB03  サードインパクト：最深度情報   [NERV database]
+[DB-03-21]
+JP: サードインパクト：最深度情報↵情報コード：ＺＢＮＰＱＵ９０↵↵サードインパクトの正体は、人が人の境界↵を失い、人が融けることを言う。↵　生命は終末を迎え（終末の内容は不明）、↵ΑΤフィールドを失う（人間の形も維持↵出来なくなる）。
+EN: Third Impact: Top Secret↵Info Code: ＺＢＮＰＱＵ９０↵$n　The true nature of Third↵Impact is that people lose their↵boundaries and melt together.$n　Life meets its end (the content↵of that end is unknown) and↵gains its AT Field (the human$nform can no longer be maintained).
+
+### DB00  ロンギヌスの槍：広報公開情報   [NERV database]
+[DB-00-22]
+JP: ロンギヌスの槍：広報公開情報↵情報コード：２６ＪＺＨＩＴ７↵↵該当データなし。
+EN: Lance of Longinus: Public Disclosure↵Info Code: ２６ＪＺＨＩＴ７↵↵　No relevant data.
+
+### DB01  ロンギヌスの槍：一般情報   [NERV database]
+[DB-01-22]
+JP: ロンギヌスの槍：一般情報↵情報コード：８ＹＷ０ＲＱＷＮ↵↵　南極で、白い月からアダムと共に発見↵された。↵　ロンギヌスの槍は本来生命の種とセットに↵なった保安装置である。
+EN: Lance of Longinus: General Info↵Info Code: ８ＹＷ０ＲＱＷＮ↵$n　Discovered in Antarctica, together↵with Adam from the White Moon. 　The↵Lance of Longinus is originally a safety$ndevice paired with a seed of life.
+
+### DB02  ロンギヌスの槍：非公開情報   [NERV database]
+[DB-02-22]
+JP: ロンギヌスの槍：非公開情報↵情報コード：Ｘ４ＵＮ６ＵＢＵ↵↵　意志を持った槍であり、自力で移動する↵能力も持つ一種の生命体である。↵　これは神に近い＝不死の力を持った生命の↵種（始源の存在）の動きを停止させる事が↵出来るアイテムであり、生命の種（始源の↵存在）が神に及ばない、その理由でもある。↵　第一始祖民族は生命の種（始源の存在）が↵自分達の目的に沿わないときの対策として↵これを用意していた。$n↵ロンギヌスの槍：非公開情報↵情報コード：Ｘ４ＵＮ６ＵＢＵ↵↵　リリスと対になっているロンギヌスの槍は↵おそらくファーストインパクトの時の衝撃で↵リリスから抜けて離れ離れになったと思われ↵る。↵　この槍は今も見つかっていない。ひょっと↵すれば破壊されたのかもしれない。
+EN: Lance of Longinus: Classified↵Info Code: Ｘ４ＵＮ６ＵＢＵ↵$n　A spear with a will, a kind of↵life-form able to move on its own. 　It↵is an item that can halt the movement of$na seed of life (a progenitor↵being) that has near-divine =↵immortal power, and is the very$nreason such a seed falls↵short of godhood. 　The First↵Ancestral Race prepared it as a$ncountermeasure for when a seed of↵life did not follow their aims.$nLance of Longinus: Classified↵Info Code: Ｘ４ＵＮ６ＵＢＵ↵$n　The Lance paired with Lilith↵is thought to have been knocked↵loose from Lilith by the$nshock of First Impact and separated.↵　This Lance has still not been↵found. Perhaps it was destroyed.
+
+### DB03  ロンギヌスの槍：最深度情報   [NERV database]
+[DB-03-22]
+JP: ロンギヌスの槍：最深度情報↵情報コード：６ＣＹＢＢＧＱＨ↵↵　ゲンドウやゼーレが、神への道を開く↵ためにそれまでやってきたリリスの増殖を↵最終段階まで一時的に止めるために、ネルフ↵はアダムとセットになっていたロンギヌスの↵槍を、輸送する事になる。
+EN: Lance of Longinus: Top Secret↵Info Code: ６ＣＹＢＢＧＱＨ↵$n　To temporarily halt, to its final stage,↵the proliferation of Lilith that Gendo and$nSEELE had pursued to open the↵path to godhood, NERV comes to↵transport the Lance of Longinus$nthat had been paired with Adam.
+
+### DB00  ダミープラグ：広報公開情報   [NERV database]
+[DB-00-23]
+JP: ダミープラグ：広報公開情報↵情報コード：Ｊ０ＢＺＡＱ５Ｖ↵↵該当データ無し。
+EN: Dummy Plug: Public Disclosure↵Info Code: Ｊ０ＢＺＡＱ５Ｖ↵↵　No relevant data.
+
+### DB01  ダミープラグ：一般情報   [NERV database]
+[DB-01-23]
+JP: ダミープラグ：一般情報↵情報コード：ＤＪＪＢＺ３ＴＧ↵↵　ダミーシステム用に開発された、エント↵リープラグ。パイロットがいなくても、↵エヴァをパイロットがそこにいるかのように↵思わせる事で起動させる事が出来る。
+EN: Dummy Plug: General Info↵Info Code: ＤＪＪＢＺ３ＴＧ↵$n　An entry plug developed for↵the dummy system. Even without↵a pilot, it can start an$nEva by making it believe↵a pilot is present.
+
+### DB02  ダミープラグ：非公開情報   [NERV database]
+[DB-02-23]
+JP: ダミープラグ：非公開情報↵情報コード：ＦＷＦＥＲＨＯＭ↵↵　ダミープラグには、人格のコピーがされて↵いるが、魂はコピー出来ない。↵　なぜ出来ないのか、どうやればいいのか。↵それはゼーレやネルフの技術部門にとって↵神への道を探るために重要な研究テーマで↵あり、長年にわたって対処が研究されていた。↵その失敗例がユイやアスカの母である。$n↵ダミープラグ：非公開情報↵情報コード：ＦＷＦＥＲＨＯＭ↵↵　ダミープラグとはその途中で生まれて↵きたものである。
+EN: Dummy Plug: Classified↵Info Code: ＦＷＦＥＲＨＯＭ↵$n　A dummy plug copies a personality,↵but the soul cannot be copied. 　Why it↵cannot, and how it might be done, was$na vital research theme for SEELE's and↵NERV's tech divisions in seeking the↵path to godhood, studied for many years.$n　Yui and Asuka's mother↵are its failed cases.$nDummy Plug: Classified↵Info Code: ＦＷＦＥＲＨＯＭ↵$n　The dummy plug is what↵was born along that way.

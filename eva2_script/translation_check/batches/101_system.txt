@@ -1,0 +1,1810 @@
+### (continued) PROG/FREE.BIN     [System text]
+[SYS-2405]
+JP: 食事：ネルフ豪華定食29
+EN: Meal: NERV Deluxe 29
+[SYS-2406]
+JP: 食事：ネルフ豪華定食28
+EN: Meal: NERV Deluxe 28
+[SYS-2407]
+JP: 食事：ネルフ豪華定食27
+EN: Meal: NERV Deluxe 27
+[SYS-9306]
+JP: 食事：ネルフ豪華定食27
+EN: I didn't get it one bit. 
+[SYS-2408]
+JP: 食事：ネルフ豪華定食26
+EN: Meal: NERV Deluxe 26
+[SYS-2409]
+JP: 食事：ネルフ豪華定食25
+EN: Meal: NERV Deluxe 25
+[SYS-2410]
+JP: 食事：ネルフ豪華定食24
+EN: Meal: NERV Deluxe 24
+[SYS-2411]
+JP: 食事：ネルフ豪華定食23
+EN: Meal: NERV Deluxe 23
+[SYS-2412]
+JP: 食事：ネルフ豪華定食22
+EN: Meal: NERV Deluxe 22
+[SYS-2413]
+JP: 食事：ネルフ豪華定食21
+EN: Meal: NERV Deluxe 21
+[SYS-2414]
+JP: 食事：ネルフ豪華定食20
+EN: Meal: NERV Deluxe 20
+[SYS-2415]
+JP: 食事：ネルフ豪華定食19
+EN: Meal: NERV Deluxe 19
+[SYS-2416]
+JP: 食事：ネルフ豪華定食18
+EN: Meal: NERV Deluxe 18
+[SYS-2417]
+JP: 食事：ネルフ豪華定食17
+EN: Meal: NERV Deluxe 17
+[SYS-2418]
+JP: 食事：ネルフ豪華定食16
+EN: Meal: NERV Deluxe 16
+[SYS-2419]
+JP: 食事：ネルフ豪華定食15
+EN: Meal: NERV Deluxe 15
+[SYS-2420]
+JP: 食事：ネルフ豪華定食14
+EN: Meal: NERV Deluxe 14
+[SYS-2421]
+JP: 食事：ネルフ豪華定食13
+EN: Meal: NERV Deluxe 13
+[SYS-2422]
+JP: 食事：ネルフ豪華定食12
+EN: Meal: NERV Deluxe 12
+[SYS-2423]
+JP: 食事：ネルフ豪華定食11
+EN: Meal: NERV Deluxe 11
+[SYS-2424]
+JP: 食事：ネルフ豪華定食10
+EN: Meal: NERV Deluxe 10
+[SYS-2425]
+JP: 食事：ネルフ豪華定食09
+EN: Meal: NERV Deluxe 09
+[SYS-2426]
+JP: 食事：ネルフ豪華定食08
+EN: Meal: NERV Deluxe 08
+[SYS-2427]
+JP: 食事：ネルフ豪華定食07
+EN: Meal: NERV Deluxe 07
+[SYS-2428]
+JP: 食事：ネルフ豪華定食06
+EN: Meal: NERV Deluxe 06
+[SYS-2429]
+JP: 食事：ネルフ豪華定食05
+EN: Meal: NERV Deluxe 05
+[SYS-2430]
+JP: 食事：ネルフ豪華定食04
+EN: Meal: NERV Deluxe 04
+[SYS-2431]
+JP: 食事：ネルフ豪華定食03
+EN: Meal: NERV Deluxe 03
+[SYS-2432]
+JP: 食事：ネルフ豪華定食02
+EN: Meal: NERV Deluxe 02
+[SYS-2433]
+JP: 食事：ネルフ豪華定食01
+EN: Meal: NERV Deluxe 01
+[SYS-2434]
+JP: 食事：箸
+EN: Chopsticks
+[SYS-2435]
+JP: 食事：ミサトマンションご飯
+EN: Meal: Misato's Home Cooking
+[SYS-2436]
+JP: 食事：ネルフご飯
+EN: Meal: NERV Food
+[SYS-2437]
+JP: 食事：即席ラーメン
+EN: Meal: Instant Ramen
+[SYS-2438]
+JP: 食事：すうどん
+EN: Meal: Udon
+[SYS-2439]
+JP: レイの部屋予備９
+EN: Rei's Room Reserve 9
+[SYS-2440]
+JP: レイの部屋予備８
+EN: Rei's Room Reserve 8
+[SYS-2441]
+JP: レイの部屋予備７
+EN: Rei's Room Reserve 7
+[SYS-2442]
+JP: レイの部屋予備６
+EN: Rei's Room Reserve 6
+[SYS-2443]
+JP: レイの部屋予備５
+EN: Rei's Room Reserve 5
+[SYS-2444]
+JP: レイの部屋予備４
+EN: Rei's Room Reserve 4
+[SYS-2445]
+JP: 光漏れ：ミサトトイレ
+EN: Light leak: Misato WC
+[SYS-2446]
+JP: 光漏れ：レイ風呂
+EN: Light Leak: Rei Bath
+[SYS-2447]
+JP: 光漏れ：ミサト風呂
+EN: Light Leak: Misato Bath
+[SYS-2448]
+JP: レイの部屋－レイの洗面所
+EN: Rei's Room - Rei's Washroom
+[SYS-2449]
+JP: 自販機B予備4
+EN: Vending B-Res 4
+[SYS-2450]
+JP: 始末書ＬＶ３
+EN: Report LV 3
+[SYS-2451]
+JP: 始末書ＬＶ２
+EN: Report LV 2
+[SYS-2452]
+JP: 始末書ＬＶ１
+EN: Report LV 1
+[SYS-2453]
+JP: 自動販売機B6
+EN: Vending B 6
+[SYS-2454]
+JP: 自動販売機B5
+EN: Vending B 5
+[SYS-2455]
+JP: 自動販売機B4
+EN: Vending B 4
+[SYS-2456]
+JP: 自動販売機B3
+EN: Vending B 3
+[SYS-2457]
+JP: 自動販売機B2
+EN: Vending B 2
+[SYS-2458]
+JP: 自動販売機B１
+EN: Vending B 1
+[SYS-2459]
+JP: ミサト執務室始末書ペン
+EN: Misato's Report Pen
+[SYS-2460]
+JP: ミサト執務室始末書処理用
+EN: Misato Office Report Processing
+[SYS-2461]
+JP: ミサト執務室椅子
+EN: Misato's Office Chair
+[SYS-2462]
+JP: ミサト執務室ＰＣ
+EN: Misato's Office PC
+[SYS-2463]
+JP: ミサト執務室ドア
+EN: Misato Office Door
+[SYS-2464]
+JP: 食堂椅子_30
+EN: MessHall Seat30
+[SYS-2465]
+JP: 食堂椅子_29
+EN: MessHall Seat29
+[SYS-2466]
+JP: 食堂椅子_28
+EN: MessHall Seat28
+[SYS-2467]
+JP: 食堂椅子_27
+EN: MessHall Seat27
+[SYS-2468]
+JP: 食堂椅子_26
+EN: MessHall Seat26
+[SYS-2469]
+JP: 食堂椅子_25
+EN: MessHall Seat25
+[SYS-2470]
+JP: 食堂椅子_24
+EN: MessHall Seat24
+[SYS-2471]
+JP: 食堂椅子_23
+EN: MessHall Seat23
+[SYS-2472]
+JP: 食堂椅子_22
+EN: MessHall Seat22
+[SYS-2473]
+JP: 食堂椅子_21
+EN: MessHall Seat21
+[SYS-2474]
+JP: 食堂椅子_20
+EN: MessHall Seat20
+[SYS-2475]
+JP: 食堂椅子_19
+EN: MessHall Seat19
+[SYS-2476]
+JP: 食堂椅子_18
+EN: MessHall Seat18
+[SYS-2477]
+JP: 食堂椅子_17
+EN: MessHall Seat17
+[SYS-2478]
+JP: 食堂椅子_16
+EN: MessHall Seat16
+[SYS-2479]
+JP: 食堂椅子_15
+EN: MessHall Seat15
+[SYS-2480]
+JP: 食堂椅子_14
+EN: MessHall Seat14
+[SYS-2481]
+JP: 食堂椅子_13
+EN: MessHall Seat13
+[SYS-2482]
+JP: 食堂椅子_12
+EN: MessHall Seat12
+[SYS-2483]
+JP: 食堂椅子_11
+EN: MessHall Seat11
+[SYS-2484]
+JP: 食堂椅子_10
+EN: MessHall Seat10
+[SYS-2485]
+JP: 食堂椅子_09
+EN: MessHall Seat09
+[SYS-2486]
+JP: 食堂椅子_08
+EN: MessHall Seat08
+[SYS-2487]
+JP: 食堂椅子_07
+EN: MessHall Seat07
+[SYS-2488]
+JP: 食堂椅子_06
+EN: MessHall Seat06
+[SYS-2489]
+JP: 食堂椅子_05
+EN: MessHall Seat05
+[SYS-2490]
+JP: 食堂椅子_04
+EN: MessHall Seat04
+[SYS-2491]
+JP: 食堂椅子_03
+EN: MessHall Seat03
+[SYS-2492]
+JP: 食堂椅子_02
+EN: MessHall Seat02
+[SYS-2493]
+JP: 食堂椅子_01
+EN: MessHall Seat01
+[SYS-2494]
+JP: 自動販売機６
+EN: Vending Mach. 6
+[SYS-2495]
+JP: 自動販売機５
+EN: Vending Mach. 5
+[SYS-2496]
+JP: 自動販売機４
+EN: Vending Mach. 4
+[SYS-2497]
+JP: 自動販売機３
+EN: Vending Mach. 3
+[SYS-2498]
+JP: 自動販売機２
+EN: Vending Mach. 2
+[SYS-2499]
+JP: 自動販売機
+EN: Vending Machine
+[SYS-2500]
+JP: 自販機植木
+EN: Vending Plant
+[SYS-2501]
+JP: 自販機トイレ案内板
+EN: Vending Toilet Sign
+[SYS-2502]
+JP: 裏ミサト執務室始末書ペン
+EN: Back Misato Office Report Pen
+[SYS-2503]
+JP: 裏ミサト執務室始末書処理用
+EN: Back Misato Office Report Proc.
+[SYS-2504]
+JP: 裏ミサト執務室椅子
+EN: Misato's Office Chair B
+[SYS-2505]
+JP: 裏ミサト執務室ＰＣ
+EN: Back Misato Office PC
+[SYS-2506]
+JP: 裏ミサト執務室ドア
+EN: Back Misato Office Door
+[SYS-2507]
+JP: コンビニの店員
+EN: Mini-Mart Clerk
+[SYS-2508]
+JP: コンビニドア
+EN: Mini-Mart Door
+[SYS-2509]
+JP: リツコ研究室５
+EN: Ritsuko's Lab 5
+[SYS-2510]
+JP: リツコ研究室４
+EN: Ritsuko's Lab 4
+[SYS-2511]
+JP: リツコ研究室ＰＣ
+EN: Ritsuko's Lab PC
+[SYS-2512]
+JP: リツコ研究室ドア
+EN: Ritsuko's Lab Door
+[SYS-2513]
+JP: リツコ研究室椅子
+EN: Ritsuko's Lab Chair
+[SYS-2514]
+JP: 裏始末書ＬＶ３
+EN: Secret Report 3
+[SYS-2515]
+JP: 裏始末書ＬＶ２
+EN: Secret Report 2
+[SYS-2516]
+JP: 裏始末書ＬＶ１
+EN: Secret Report 1
+[SYS-2517]
+JP: ドアの光漏れ床その２
+EN: Door Light Leak Floor 2
+[SYS-2518]
+JP: レイの布団
+EN: Rei's Futon
+[SYS-2519]
+JP: シンジの布団新
+EN: New Futon
+[SYS-2520]
+JP: シンジの布団旧
+EN: Old Futon
+[SYS-2521]
+JP: ミサトの布団
+EN: Misato's Futon
+[SYS-2522]
+JP: アスカの布団
+EN: Asuka's Futon
+[SYS-2523]
+JP: ドアの光漏れ床
+EN: Light on Floor
+[SYS-2524]
+JP: ドアの光漏れ
+EN: Light from Door
+[SYS-2525]
+JP: 食事
+EN: Meal
+[SYS-2526]
+JP: 電話
+EN: Phone
+[SYS-2527]
+JP: アスカノートＰＣ土台
+EN: Asuka's Laptop Stand
+[SYS-2528]
+JP: シンジノートＰＣ土台
+EN: Shinji's Laptop Stand
+[SYS-2529]
+JP: ミサトノートＰＣ土台
+EN: Misato's Laptop Stand
+[SYS-2530]
+JP: 発令所予備５
+EN: Cmd. Reserve 5
+[SYS-2531]
+JP: 発令所椅子４
+EN: Cmd. Chair 4
+[SYS-2532]
+JP: 発令所椅子３
+EN: Cmd. Chair 3
+[SYS-2533]
+JP: 発令所椅子２
+EN: Cmd. Chair 2
+[SYS-2534]
+JP: 発令所椅子１
+EN: Cmd. Chair 1
+[SYS-2535]
+JP: 発令所ドア２
+EN: Cmd. Door 2
+[SYS-2536]
+JP: 発令所ドア１
+EN: Cmd. Door 1
+[SYS-2537]
+JP: ペンペンの寝床
+EN: Penpen's Bed
+[SYS-2538]
+JP: リビング－客間その２
+EN: Living - Guest Room 2
+[SYS-9305]
+JP: リビング－客間その２
+EN: How are you feeling now?
+[SYS-2539]
+JP: 客間：アスカの部屋
+EN: Asuka's Room
+[SYS-2540]
+JP: 客間：シンジの部屋
+EN: Shinji's Room
+[SYS-2541]
+JP: 植木・リビング
+EN: Plant (Living)
+[SYS-2542]
+JP: 植木・ダイニングキッチン
+EN: Plant (Kitchen)
+[SYS-2543]
+JP: 植木・外
+EN: Plant (Outside)
+[SYS-2544]
+JP: アスカ椅子
+EN: Asuka's Chair
+[SYS-2545]
+JP: シンジ椅子
+EN: Shinji's Chair
+[SYS-2546]
+JP: ミサト椅子
+EN: Misato's Chair
+[SYS-2547]
+JP: ミサトテレビリモコン
+EN: Misato TV Remote
+[SYS-2548]
+JP: アスカノートＰＣ
+EN: Asuka's Laptop
+[SYS-2549]
+JP: シンジノートＰＣ
+EN: Shinji's Laptop
+[SYS-2550]
+JP: ミサトノートＰＣ
+EN: Misato's Laptop
+[SYS-2551]
+JP: ミサト冷蔵庫
+EN: Misato's Fridge
+[SYS-2552]
+JP: ミサトテレビ
+EN: Misato's TV
+[SYS-2553]
+JP: キッチン－洗面所
+EN: Kitchen - Washroom
+[SYS-2554]
+JP: リビング－ミサトの部屋
+EN: Misato's Room
+[SYS-2555]
+JP: リビング－客間
+EN: Guest Room
+[SYS-2556]
+JP: リビング－納戸
+EN: Closet
+[SYS-2557]
+JP: 戦闘デバッグ・スイッチ
+EN: Battle debug switch
+[SYS-2558]
+JP: フリーモードを終了する
+EN: Exit Free Mode
+[SYS-2559]
+JP: ぱりすの実験室
+EN: Paris's Lab
+[SYS-2560]
+JP: 自由実験
+EN: Free Experiment
+[SYS-2561]
+JP: システムヒープの確認
+EN: System Heap Check
+[SYS-2562]
+JP: メモリの状態
+EN: Memory State
+[SYS-2563]
+JP: ※イベントのぞき部屋
+EN: ※Event Cutscene Room
+[SYS-2564]
+JP: ※その他
+EN: ※Other
+[SYS-2565]
+JP: ※シナリオ関係
+EN: ※Story Related
+[SYS-2566]
+JP: ※情報閲覧
+EN: ※Info Viewer
+[SYS-2567]
+JP: ※思考操作
+EN: ※Thought Ctrl
+[SYS-2568]
+JP: ※マップ関係
+EN: ※Map Related
+[SYS-2569]
+JP: ※移動関係
+EN: ※Move Related
+[SYS-2570]
+JP: ※光源関係
+EN: ※Light Related
+[SYS-2571]
+JP: ※モーション関係
+EN: ※Motion Related
+[SYS-2572]
+JP: エヴァいじり
+EN: EVA Tinkering
+[SYS-2573]
+JP: ＩＭ単体テスト
+EN: IM Unit Test
+[SYS-2574]
+JP: ＩＭ設定
+EN: IM Settings
+[SYS-2575]
+JP: 位置チェキ
+EN: Position Check
+[SYS-2576]
+JP: デバッグカメラＥＸ
+EN: Debug Camera EX
+[SYS-2577]
+JP: テレポーテーション
+EN: Teleportation
+[SYS-2578]
+JP: マル勝・デバッグカメラ　　　　　　
+EN: Marukatsu Debug Camera
+[SYS-2579]
+JP: メモリ状況
+EN: Memory Status
+[SYS-2580]
+JP: デバッグカメラ　　　　　　　　　　
+EN: Debug Camera
+[SYS-2581]
+JP: 非プレイ戦闘
+EN: Non-Play Battle
+[SYS-2582]
+JP: 戦闘イベント
+EN: Battle Event
+[SYS-2583]
+JP: 使徒登場
+EN: Angel Appears
+[SYS-2584]
+JP: エンディングのぞき
+EN: Ending Peek
+[SYS-2585]
+JP: フリーイベントのぞき
+EN: Free Event Peek
+[SYS-2586]
+JP: 開始イベントのぞき
+EN: Start Event Peek
+[SYS-2587]
+JP: メモリリーク
+EN: Memory Leak
+[SYS-2588]
+JP: メモリＰｒｉｎｔｆ
+EN: Memory Printf
+[SYS-2589]
+JP: ゲームクリアフラグの設定
+EN: Set Game Clear Flag
+[SYS-2590]
+JP: 記憶閲覧
+EN: Memory Viewer
+[SYS-2591]
+JP: 無限機構
+EN: Inf. Mechanism
+[SYS-2592]
+JP: 特殊フォント表示
+EN: Special Font Display
+[SYS-2593]
+JP: 携帯電話テスト
+EN: Phone Test
+[SYS-2594]
+JP: 顔グラを確認する
+EN: Check Face Graphics
+[SYS-2595]
+JP: ＢＧＭを止める
+EN: Stop BGM
+[SYS-2596]
+JP: モデルの変更
+EN: Change Model
+[SYS-2597]
+JP: ＩＭ編集
+EN: IM Edit
+[SYS-2598]
+JP: プレイヤー視点で時間を進める
+EN: Advance Time From Player View
+[SYS-2599]
+JP: 心の迷宮控え室
+EN: Maze Waiting Rm
+[SYS-2600]
+JP: レンダリングＯｎ／Ｏｆｆ
+EN: Rendering On/Off
+[SYS-2601]
+JP: スイッチカメラ
+EN: Switch Camera
+[SYS-2602]
+JP: カメラに近づくと半透明Ｏｎ／Ｏｆｆ
+EN: Camera Near Transparency On/Off
+[SYS-2603]
+JP: キャラがキャラを見る
+EN: Char Looks At Character
+[SYS-2604]
+JP: ふりむきテスト
+EN: Turn Test
+[SYS-2605]
+JP: 方眼用紙
+EN: Grid Paper
+[SYS-2606]
+JP: 充足度インターバル
+EN: Satiation Interval
+[SYS-2607]
+JP: 関節テスト
+EN: Joint Test
+[SYS-2608]
+JP: もしもプレイヤーを変えられたら。
+EN: If You Could Change Players.
+[SYS-2609]
+JP: 相手の方を向くかも？向かないかも？
+EN: Will They Face Each Other?
+[SYS-2610]
+JP: ＡＴ表示テスト
+EN: AT Display Test
+[SYS-2611]
+JP: 記憶会話
+EN: Memory Convo.
+[SYS-2612]
+JP: 何もしない。
+EN: Do Nothing.
+[SYS-2613]
+JP: 抱きつきテスト
+EN: Hug Test
+[SYS-2614]
+JP: 戦闘デモ
+EN: Battle Demo
+[SYS-2615]
+JP: まうごつむしゃんよか
+EN: Maugotsu Mushanyoka
+[SYS-2616]
+JP: モーションリストをＰｒｉｎｔｆ
+EN: Printf Motion List
+[SYS-2617]
+JP: ３Ｄの表示／非表示テスト
+EN: 3D show/hide test
+[SYS-2618]
+JP: 無理矢理セーブ
+EN: Force Save
+[SYS-2619]
+JP: モデリングビューワ
+EN: Modeling Viewer
+[SYS-2620]
+JP: キャラ表示／非表示テスト
+EN: Chara show/hide test
+[SYS-2621]
+JP: モーションファイル存在チェキ
+EN: Motion File Existence Check
+[SYS-2622]
+JP: 今のモーション速度を変更
+EN: Change Current Motion Speed
+[SYS-2623]
+JP: 顔アニメ強制再生
+EN: Face Anim Force Play
+[SYS-2624]
+JP: モーション速度個別設定
+EN: Motion Speed Indiv Conf
+[SYS-2625]
+JP: モーション補間時間設定
+EN: Move Interpolation Conf
+[SYS-2626]
+JP: モーション再生　　　　　　　　　　
+EN: Motion Playback
+[SYS-2627]
+JP: 光漏れシス設定
+EN: Lighting Conf
+[SYS-2628]
+JP: 電気Ｏｎ／Ｏｆｆ
+EN: Electricity On/Off
+[SYS-2629]
+JP: コンビニ店員の固定光影響設定
+EN: Mini-Mart Fixed Light Settings
+[SYS-2630]
+JP: コンビニ店員の追従光影響設定
+EN: Clerk rim light influence
+[SYS-2631]
+JP: コンビニ店員の環境光設定
+EN: Clerk ambient light
+[SYS-2632]
+JP: キャラに対する固定光源の設定
+EN: Character Fixed Light Settings
+[SYS-2633]
+JP: キャラに対する追従光自体の設定
+EN: Character Follow Light Settings
+[SYS-2634]
+JP: キャラに対する追従光の影響設定
+EN: Chara rim light influence
+[SYS-2635]
+JP: キャラに対する環境光の設定
+EN: Chara ambient light set
+[SYS-2636]
+JP: マップに対する平行光源設定
+EN: Map Parallel Light Settings
+[SYS-2637]
+JP: マップに対するアンビエントの設定　
+EN: Map Ambient Settings
+[SYS-2638]
+JP: 全体マップへ移動
+EN: Move To World Map
+[SYS-2639]
+JP: カメラ切り換え時の操作モード
+EN: Camera Switch Operation Mode
+[SYS-2640]
+JP: 横向き歩き移動速度を変える
+EN: Change Sideways Walk Speed
+[SYS-2641]
+JP: 後ろ向き歩き移動速度を変える
+EN: Change Backward Walk Speed
+[SYS-2642]
+JP: 走り移動速度を変える
+EN: Change Run Speed
+[SYS-2643]
+JP: へこみ歩行移動速度を変える
+EN: Change Depressed Walk Speed
+[SYS-2644]
+JP: 通常歩行移動速度を変える
+EN: Change Normal Walk Speed
+[SYS-2645]
+JP: ふりむき速度設定
+EN: Turn Speed Settings
+[SYS-2646]
+JP: キャラを呼び寄せる
+EN: Call Character
+[SYS-2647]
+JP: キャラ「待機場所」に移動
+EN: Move Character To Waiting Spot
+[SYS-2648]
+JP: プレイヤーの所まで歩かせる
+EN: Walk To Player
+[SYS-2649]
+JP: 目的地を指定して移動
+EN: Go to place
+[SYS-2650]
+JP: 移動テスト（同期）　　　　　　　　
+EN: Move Test (sync)
+[SYS-2651]
+JP: 移動テスト（非同期）　　　　　　　
+EN: Move Test (async)
+[SYS-2652]
+JP: 起点／マップポイント人的制限解除
+EN: Origin/Map Point Restriction Remove
+[SYS-2653]
+JP: 人物評価の計算方法を変える
+EN: Change rating formula
+[SYS-2654]
+JP: 充足度を変化させる本舗
+EN: Main Satiation Change
+[SYS-2655]
+JP: もしも時間の速さを変えられたら。　
+EN: If You Could Change Time Speed.
+[SYS-2656]
+JP: アイテム満載
+EN: Items Full
+[SYS-2657]
+JP: キャラの技能を操作する
+EN: Edit chara skills
+[SYS-2658]
+JP: キャラにアイテムを追加する
+EN: Add Item To Character
+[SYS-2659]
+JP: キャラを病院送りにする
+EN: Send chara to hospital
+[SYS-2660]
+JP: 心の迷宮への誘導
+EN: Guide To Mind Labyrinth
+[SYS-2661]
+JP: セントラルドグマ解放
+EN: Central Dogma Unlock
+[SYS-2662]
+JP: プレイヤーへの割り込みＯｎ／Ｏｆｆ
+EN: Player Interrupt On/Off
+[SYS-2663]
+JP: ＮＰＣにＩＭを実行させるかどうか
+EN: Whether NPCs Execute IM
+[SYS-2664]
+JP: キャラクターのパラメータを見る　　
+EN: View Character Parameters
+[SYS-2665]
+JP: 日付設定
+EN: Date Settings
+[SYS-2666]
+JP: ＮＰＣの起点選択編集
+EN: Edit NPC origins
+[SYS-2667]
+JP: 記憶減衰のルールを変更する
+EN: Change Memory Decay Rules
+[SYS-2668]
+JP: ＡＴを減少させる
+EN: Decrease AT
+[SYS-2669]
+JP: ＡＴを上昇させる
+EN: Increase AT
+[SYS-2670]
+JP: 思考全員リスタート
+EN: Restart All Thoughts
+[SYS-2671]
+JP: 所持金調整
+EN: Set funds
+[SYS-2672]
+JP: 感情操作
+EN: Emotion Control
+[SYS-2673]
+JP: キャラクター登場／退場
+EN: Char in/out
+[SYS-2674]
+JP: 思考操作
+EN: Edit thoughts
+[SYS-2675]
+JP: 欲望固定モード
+EN: Fix Desire Mode
+[SYS-2676]
+JP: ＡＴ／友情／性愛／親愛操作
+EN: ＡＴ／Friend／Eros／Affection
+[SYS-2677]
+JP: 充足度全回復
+EN: Refill needs
+[SYS-2678]
+JP: 充足度を変化させる全員
+EN: Change everyone's fill
+[SYS-2679]
+JP: 充足度を変化させる
+EN: Change Satiation
+[SYS-2680]
+JP: もしも時間を進める事ができたら。
+EN: If You Could Advance Time.
+[SYS-2681]
+JP: キャラモデルの状態
+EN: Character Model Status
+[SYS-2682]
+JP: 街の破壊度
+EN: City damage
+[SYS-2683]
+JP: マップエントリー一覧
+EN: Map Entry List
+[SYS-2684]
+JP: 知合い一覧
+EN: Contacts
+[SYS-2685]
+JP: １日飛ばしつつ人物評価の変化を見る
+EN: Skip 1 Day & Watch Evaluation Changes
+[SYS-2686]
+JP: 買物カゴの状態
+EN: Cart
+[SYS-2687]
+JP: 行動表示
+EN: Action Display
+[SYS-2688]
+JP: 登録されている起点情報を見る
+EN: View Registered Origin Info
+[SYS-2689]
+JP: 登録されているＩＭ情報を見る
+EN: View Registered IM Info
+[SYS-2690]
+JP: 現在位置チェック
+EN: Current Position Check
+[SYS-2691]
+JP: 記憶閲覧豪華版２
+EN: Memory Viewer Deluxe 2
+[SYS-2692]
+JP: 記憶閲覧豪華版
+EN: Memory browser+
+[SYS-2693]
+JP: 記憶容量確認
+EN: Memory usage
+[SYS-2694]
+JP: パラメータ計算の設定をする
+EN: Parameter Calculation Settings
+[SYS-2695]
+JP: 人物評価の算出記録を表示する
+EN: Show rating calc log
+[SYS-2696]
+JP: リソースチェック
+EN: Resource Check
+[SYS-2697]
+JP: 視線判定
+EN: Gaze Detection
+[SYS-2698]
+JP: カメラ固定の設定
+EN: Camera Fixed Settings
+[SYS-2699]
+JP: マップのパーツ別表示ＯＮ／ＯＦＦ
+EN: Map Parts Display On/Off
+[SYS-2700]
+JP: カメラフォーカスの高さ
+EN: Camera Focus Height
+[SYS-2701]
+JP: カメラの配置を見る眼鏡
+EN: Camera Placement Viewer
+[SYS-2702]
+JP: アンビエントマップを見る眼鏡
+EN: Ambient Map Viewer
+[SYS-2703]
+JP: 全部の判定が見える眼鏡
+EN: All Detection Viewer
+[SYS-2704]
+JP: 当たり判定が見える眼鏡
+EN: Hitbox glasses
+[SYS-2705]
+JP: エフェクト調整
+EN: Effect Tuning
+[SYS-2706]
+JP: マップポイントリロード
+EN: Map Point Reload
+[SYS-2707]
+JP: マップポイント編集
+EN: Map Point Edit
+[SYS-2708]
+JP: 小道具テスト　　　　　　　　　　
+EN: Prop Test
+[SYS-2709]
+JP: ギミックテスト　　　　　　　　　　
+EN: Gimmick Test
+[SYS-2710]
+JP: フラグチェック
+EN: Flag Check
+[SYS-2711]
+JP: フリーモード回数変更
+EN: Free Mode Count Change
+[SYS-2712]
+JP: 話数変更
+EN: Episode Change
+[SYS-2713]
+JP: 新武器を出す
+EN: Add New Weapon
+[SYS-2714]
+JP: 新エヴァを出す
+EN: Add New EVA
+[SYS-2715]
+JP: ＩＭ２２１制限解除
+EN: Unlock IM221
+[SYS-2716]
+JP: 使徒の予約
+EN: Book Angel
+[SYS-2717]
+JP: 使徒の殲滅と復活
+EN: Wipe/revive angels
+[SYS-2718]
+JP: 使徒チェック
+EN: Angel Check
+[SYS-2719]
+JP: 始末書
+EN: Report
+[SYS-2720]
+JP: イベントの発動済みと復活
+EN: Event Activation & Revival
+[SYS-2721]
+JP: イベント強制エントリー
+EN: Event Force Entry
+[SYS-2722]
+JP: イベント発生チェック
+EN: Event Occurrence Check
+[SYS-2723]
+JP: ゲーム進行モードのチェック
+EN: Game Progress Mode Check
+[SYS-2724]
+JP: シナリオ制約表示　　　　　　　　　
+EN: Scenario Constraint Display
+[SYS-2725]
+JP: 全員
+EN: All
+[SYS-2726]
+JP: いいえ
+EN:   No  
+[SYS-2727]
+JP: は　い
+EN:  Yes  
+[SYS-2728]
+JP: %sの変更
+EN: Change %s
+[SYS-2729]
+JP: ミニゲーム
+EN: Mini Game
+[SYS-2730]
+JP: バトルモード
+EN: Battle Mode
+[SYS-2731]
+JP: フリーモード
+EN: Free Mode
+[SYS-2732]
+JP: タイトル
+EN: Title
+[SYS-2733]
+JP: 次のモードを指定して下さい
+EN: Please Specify Next Mode
+[SYS-2734]
+JP: 現在時刻　%02d：%02d↵□押し続け：時間が進む。
+EN: Time now　%02d：%02d↵Hold □: time advances.
+[SYS-2735]
+JP: 通常歩き速度
+EN: Walk speed
+[SYS-2736]
+JP: へこみ歩き速度
+EN: Dent Walk Speed
+[SYS-2737]
+JP: 走り速度
+EN: Run Speed
+[SYS-2738]
+JP: 後ろ速度
+EN: Backward Speed
+[SYS-2739]
+JP: 横速度
+EN: SideSpd
+[SYS-2740]
+JP: モーション速度
+EN: Motion Speed
+[SYS-2741]
+JP: 清潔充足度
+EN: Clean level
+[SYS-2742]
+JP: 生理充足度
+EN: Physio level
+[SYS-2743]
+JP: 睡眠充足度
+EN: Sleep Satiation
+[SYS-2744]
+JP: 水分充足度
+EN: Water Satiation
+[SYS-2745]
+JP: 体力充足度
+EN: Stam. level
+[SYS-2746]
+JP: 誰の充足度をいぢりますか？
+EN: Whose Satiation To Modify?
+[SYS-2747]
+JP: どの充足度をいぢりますか？
+EN: Which Satiation To Modify?
+[SYS-2748]
+JP: どれだけいぢりますか(元の値 = %d)
+EN: How Much To Modify (Original = %d)
+[SYS-2749]
+JP: どれだけいぢりますか
+EN: How Much To Modify
+[SYS-2750]
+JP: 誰になりますか？
+EN: Who Will You Become?
+[SYS-2751]
+JP: １分経過のフレーム数設定：現在＝%d
+EN: 1 Min Frame Count Setting: Current=%d
+[SYS-2752]
+JP: ＡＴを変える
+EN: Change AT
+[SYS-2753]
+JP: 相手の方を見るシスＯＦＦ
+EN: Look At Other System OFF
+[SYS-2754]
+JP: 相手の方を見るシスＯＮ
+EN: Look At Other System ON
+[SYS-2755]
+JP: 相手の方を見るシス
+EN: Look At Other System
+[SYS-2756]
+JP: キャラ追従光
+EN: Chara Rim Light
+[SYS-2757]
+JP: 誰のモデルを使用しますか。
+EN: Whose Model To Use?
+[SYS-2758]
+JP: 無効値
+EN: bad
+[SYS-2759]
+JP: 無し
+EN: none
+[SYS-2760]
+JP: 特殊処理
+EN: special
+[SYS-2761]
+JP: 哀しみ
+EN: Sorrow
+[SYS-2762]
+JP: 見る
+EN: Look
+[SYS-2763]
+JP: 業務会話
+EN: Business Talk
+[SYS-2764]
+JP: 間が悪い
+EN: Bad Timing
+[SYS-2765]
+JP: 気まずい
+EN: Awkward
+[SYS-2766]
+JP: 情事
+EN: Affair
+[SYS-2767]
+JP: 会話
+EN: Talk
+[SYS-2768]
+JP: 緊張
+EN: Tense
+[SYS-2769]
+JP: 苦痛
+EN: Pain
+[SYS-2770]
+JP: 爽快
+EN: Great
+[SYS-2771]
+JP: 特殊処理
+EN: Special Process
+[SYS-2772]
+JP: 充足度
+EN: Hunger
+[SYS-2773]
+JP: 技能
+EN: Skill
+[SYS-2774]
+JP: 人物評価
+EN: Character Eval.
+[SYS-2775]
+JP: 固定
+EN: Fixed
+[SYS-2776]
+JP: ● %s↵表情：%-6s　インタラプト：%s↵感情：%s×%d フラグ %02x%s%s
+EN: ● %s↵Face：%-6s　Interrupt：%s↵Mood：%s×%d flag %02x%s%s
+[SYS-2777]
+JP: (起点)
+EN: (orig)
+[SYS-2778]
+JP: (システム)
+EN: (System)
+[SYS-2779]
+JP: ＜能動者側記憶＞%s
+EN: <active mem>%s
+[SYS-2780]
+JP: ＜受動者側記憶＞%s
+EN: <passive mem>%s
+[SYS-2781]
+JP: ＩＭパラメータを見る
+EN: View IM Parameters
+[SYS-2782]
+JP: 誰が見ますか。
+EN: Who Is Viewing?
+[SYS-2783]
+JP: 誰を見ますか。
+EN: Who To View?
+[SYS-2784]
+JP: 振り向き終了。
+EN: Turn finished.
+[SYS-2785]
+JP: 不可
+EN: No
+[SYS-2786]
+JP: 受動者必須
+EN: Target Required
+[SYS-2787]
+JP: 能動者必須
+EN: Actor Required
+[SYS-2788]
+JP: どちらか
+EN: Either One
+[SYS-2789]
+JP: 無制限
+EN: Inf.
+[SYS-2796]
+JP: 照明ＯＮ
+EN: Light ON
+[SYS-2797]
+JP: 照明ＯＦＦ
+EN: Light OFF
+[SYS-2798]
+JP: ＩＭ中
+EN: In IM
+[SYS-2799]
+JP: 二人きり
+EN: Just The Two
+[SYS-2800]
+JP: 一人きり
+EN: All Alone
+[SYS-2801]
+JP: ネルフ机
+EN: NERV Desk
+[SYS-2802]
+JP: 勉強机
+EN: Desk
+[SYS-2803]
+JP: テーブル
+EN: Table
+[SYS-2804]
+JP: 通常移動
+EN: Normal Movement
+[SYS-2805]
+JP:  起点選択パラメータを見る 
+EN:  View start-point params 
+[SYS-2806]
+JP: 誰をハイテンションにしますか
+EN: Who To Make High Tension?
+[SYS-2807]
+JP: 誰をヘコましますか
+EN: Who To Make Depressed?
+[SYS-2808]
+JP: プレイヤーへの割り込みを禁止にしますか。
+EN: Disable Player Interrupts?
+[SYS-2809]
+JP: カメラに近づくと半透明シスを切りますか
+EN: Disable Camera Near Transparency?
+[SYS-2810]
+JP: 誰の記憶を吐き出しマスか。
+EN: Whose Memory To Dump?
+[SYS-2811]
+JP: モーション速度設定
+EN: Motion speed set
+[SYS-2812]
+JP: 誰のモーション補間時間を設定しますか。
+EN: Whose Motion Interpolation To Set?
+[SYS-2813]
+JP: モーションを指定して下さい
+EN: Please Specify Motion
+[SYS-2814]
+JP: 補間時間を指定して下さい(前の値=%d)
+EN: Specify Interpolation (Prev=%d)
+[SYS-2815]
+JP: 誰のモーション速度を設定しますか。
+EN: Whose Motion Speed To Set?
+[SYS-2816]
+JP: 速度倍率を指定して下さい(前の値=%d)
+EN: Specify Speed Multiplier (Prev=%d)
+[SYS-2817]
+JP: どこに行きますか？
+EN: Where To Go?
+[SYS-2818]
+JP: そのマップには行けません。
+EN: Cannot Go To That Map.
+[SYS-2819]
+JP: テレポーテーション！
+EN: Teleportation!
+[SYS-2820]
+JP: 年を設定して下さい。%4d年%2d月%2d日
+EN: Set Year: %4d/%2d/%2d
+[SYS-2821]
+JP: 月を設定して下さい。%4d年%2d月%2d日
+EN: Set Month: %4d/%2d/%2d
+[SYS-2822]
+JP: 日を設定して下さい。%4d年%2d月%2d日
+EN: Set Day: %4d/%2d/%2d
+[SYS-2823]
+JP: %4d年%2d月%2d日に設定しました。
+EN: Set To %4d/%2d/%2d.
+[SYS-2824]
+JP: ベートーベン第九その2
+EN: Beethoven's 9th Part 2
+[SYS-2825]
+JP: ベートーベン第九(歓喜の歌)(イベント曲)
+EN: Beethoven's 9th (Ode To Joy) (Event)
+[SYS-2826]
+JP: Ⅱエアー(イベント曲)
+EN: Ⅱ Air (Event)
+[SYS-2827]
+JP: フリーイベント42用曲
+EN: Free Event 42 Track
+[SYS-2828]
+JP: エンディング１
+EN: Ending 1
+[SYS-2829]
+JP: ゲーム・オーバ(イベント曲)
+EN: Game Over (Event)
+[SYS-2830]
+JP: 戦闘３(戦闘、最終決戦)
+EN: Battle 3 (Combat
+[SYS-2831]
+JP: 戦闘２(戦闘、イベント関係の曲)
+EN: Battle 2 (Combat
+[SYS-2832]
+JP: 戦闘１(戦闘、使徒と遭遇したときの曲)
+EN: Battle 1 (Angel Encounter)
+[SYS-2833]
+JP: 接敵２(戦闘、イベント関係の曲)
+EN: Enemy Contact 2 (Event Tracks)
+[SYS-2834]
+JP: 接敵１(戦闘、使徒と遭遇するまでの曲)
+EN: Enemy Contact 1 (Pre-Encounter)
+[SYS-2835]
+JP: リツコのテーマ(イベント曲)
+EN: Ritsuko's Theme (Event)
+[SYS-2836]
+JP: 怪しい雰囲気の曲(イベント曲)
+EN: Suspicious Atmosphere (Event)
+[SYS-2837]
+JP: アスカのテーマ(明るいイベント曲)
+EN: Asuka's Theme (Bright Event)
+[SYS-2838]
+JP: ミサトのテーマ(明るいイベント曲)
+EN: Misato's Theme (Bright Event)
+[SYS-2839]
+JP: 切ない雰囲気の曲(イベント曲)
+EN: Melancholy Atmosphere (Event)
+[SYS-2840]
+JP: レイのテーマ(寂しいイベント曲、マップ曲)
+EN: Rei's Theme (Lonely Event/Map)
+[SYS-2841]
+JP: レイのマンション(マップ曲、環境音)
+EN: Rei's Apartment (Map
+[SYS-2842]
+JP: ネルフのテーマ(マップ曲)
+EN: NERV's Theme (Map)
+[SYS-2843]
+JP: ミサトのマンション(イベント、通常曲)
+EN: Misato's Apartment (Event
+[SYS-2844]
+JP: ワールドマップ曲
+EN: World Map Track
+[SYS-2845]
+JP: せぼね１
+EN: Spine 1
+[SYS-2846]
+JP: くび
+EN: Neck
+[SYS-2847]
+JP: ＮＰＣは移動しかできないようにしますか。
+EN: Make NPCs Only Able To Move?
+[SYS-2848]
+JP: オートプレイモードにしますか？
+EN: Enable Auto-Play Mode?
+[SYS-2849]
+JP: 追加
+EN: add
+[SYS-2850]
+JP: マップ内の適当な位置
+EN: A spot on the map
+[SYS-2851]
+JP: キャラ
+EN: Char.
+[SYS-2852]
+JP: ワールド
+EN: World
+[SYS-2853]
+JP: ガイド入力
+EN: Guide Input
+[SYS-2854]
+JP: 清潔
+EN: Clean
+[SYS-2855]
+JP: 生理
+EN: Physio
+[SYS-2856]
+JP: 睡眠
+EN: Sleep
+[SYS-2857]
+JP: 水分
+EN: Thirst
+[SYS-2858]
+JP: 体力
+EN: Stamina
+[SYS-2859]
+JP: ロスト
+EN: Lost
+[SYS-2860]
+JP: 登場済
+EN: Shown
+[SYS-2861]
+JP: 未登場
+EN: Unseen
+[SYS-2862]
+JP: %s…ロスト
+EN: %s...lost
+[SYS-2864]
+JP: 未登場には戻せません
+EN: Can't undo
+[SYS-2865]
+JP: 時田ふたたび
+EN: Tokita Again
+[SYS-2866]
+JP: シナリオ開始イベントはメモリ制限がきついです↵マップ番号４４での実行を推奨します。
+EN: The scenario-start event is tight on memory.↵Recommended To Run On Map 44.
+[SYS-2867]
+JP: これ以降↵フリーモードの動作は保証されません
+EN: Free Mode Not Guaranteed From Here
+[SYS-2868]
+JP: これ以降↵フリーモードの動作は保証されません↵戦闘イベントの動作もあんまり保証されません
+EN: From here on, Free Mode↵is not guaranteed-nor are↵battle events, really.
+[SYS-2869]
+JP: 　　　　　シアレミゲ冬リマ日青加ヒトケカペ
+EN: Shiare Mige Fuyu Rima Nichi Ao Ka Hitokekape
+[SYS-2870]
+JP: 死亡（戦死、暗殺）
+EN: Death (KIA
+[SYS-2871]
+JP: 退場（疎開）
+EN: Exit (Evac.)
+[SYS-2872]
+JP: 出場停止（入院）
+EN: Inactive (Hospitalized)
+[SYS-2873]
+JP: ちょい向きその場あるき発動角度設定
+EN: Slight Turn Walk Activation Angle
+[SYS-2874]
+JP: その場あるき発動角度設定
+EN: In-Place Walk Activation Angle
+[SYS-2875]
+JP: へこみ時走りふりむき速度設定
+EN: Depressed Run Turn Speed
+[SYS-2876]
+JP: 通常時走りふりむき速度設定
+EN: Normal Run Turn Speed
+[SYS-2877]
+JP: へこみ時歩きふりむき速度設定
+EN: Depressed Walk Turn Speed
+[SYS-9304]
+JP: へこみ時歩きふりむき速度設定
+EN: So I love them a lot. 
+[SYS-2878]
+JP: 通常時歩きふりむき速度設定
+EN: Normal Walk Turn Speed
+[SYS-2879]
+JP: 強度
+EN: Power
+[SYS-2880]
+JP: カメラの自動切り替えを有効にしますか。
+EN: Enable Auto Camera Switching?
+[SYS-2882]
+JP: Ｏｆｆ
+EN: Off
+[SYS-2883]
+JP: どこの電気をいぢりますか
+EN: Whose Lights To Modify?
+[SYS-2884]
+JP: 基準ラインの設定
+EN: Baseline Settings
+[SYS-2885]
+JP: %sのポイント設定
+EN: %s Point Settings
+[SYS-2886]
+JP: 充足度を回復します。
+EN: Restore Satiation.
+[SYS-2887]
+JP: 強引終らせ
+EN: Force End
+[SYS-2888]
+JP: 心理描写
+EN: Innter Thoughts
+[SYS-2889]
+JP: 盛り上げる
+EN: Energize
+[SYS-2890]
+JP: キャラ掘り起こし
+EN: Character Excavation
+[SYS-2891]
+JP: 落ち込み
+EN: Depression
+[SYS-2892]
+JP: 親子鷹
+EN: Family
+[SYS-2893]
+JP: 学園
+EN: School
+[SYS-2894]
+JP: アダルト
+EN: Adult
+[SYS-2895]
+JP: ミステリアス
+EN: Mysterious
+[SYS-2896]
+JP: ラブコメ
+EN: Rom-Com
+[SYS-2897]
+JP: 無効ＩＤ
+EN: Invalid ID
+[SYS-2898]
+JP: ＜%sモード＞
+EN: <%s mode>
+[SYS-2899]
+JP: モード名　　　　　[ 得点 ]
+EN: Mode name　　　[ Score ]
+[SYS-2900]
+JP: 強力アンチモード
+EN: Strong Anti-Mode
+[SYS-2901]
+JP: 微弱アンチモード
+EN: Weak Anti-Mode
+[SYS-2902]
+JP: マップポイントリロード中
+EN: Reloading Map Points
+[SYS-2903]
+JP: マップポイントを読み込みました
+EN: Map Points Loaded
+[SYS-2904]
+JP: 学校ＳＥのボリューム
+EN: School SE Volume
+[SYS-2905]
+JP: ミサト風呂エフェクトの色Ｂ(夜)
+EN: Misato Bath Effect B (Night)
+[SYS-2906]
+JP: ミサト風呂エフェクトの色Ｇ(夜)
+EN: Misato Bath Effect G (Night)
+[SYS-2907]
+JP: ミサト風呂エフェクトの色Ｒ(夜)
+EN: Misato Bath Effect R (Night)
+[SYS-2908]
+JP: ミサト風呂エフェクトの色Ｂ(昼)
+EN: Misato Bath Effect B (Day)
+[SYS-2909]
+JP: ミサト風呂エフェクトの色Ｇ(昼)
+EN: Misato Bath Effect G (Day)
+[SYS-2910]
+JP: ミサト風呂エフェクトの色Ｒ(昼)
+EN: Misato Bath Effect R (Day)
+[SYS-2911]
+JP: ノートＰＣから発せられる光の色Ｂ
+EN: Notebook PC Light Color B
+[SYS-2912]
+JP: ノートＰＣから発せられる光の色Ｇ
+EN: Notebook PC Light Color G
+[SYS-2913]
+JP: ノートＰＣから発せられる光の色Ｒ
+EN: Notebook PC Light Color R
+[SYS-2914]
+JP: テレビから発せられる光の色(青)Ｂ
+EN: TV Light Color (Blue) B
+[SYS-2915]
+JP: テレビから発せられる光の色(青)Ｇ
+EN: TV Light Color (Blue) G
+[SYS-2916]
+JP: テレビから発せられる光の色(青)Ｒ
+EN: TV Light Color (Blue) R
+[SYS-2917]
+JP: テレビから発せられる光の色(緑)Ｂ
+EN: TV Light Color (Green) B
+[SYS-2918]
+JP: テレビから発せられる光の色(緑)Ｇ
+EN: TV Light Color (Green) G
+[SYS-2919]
+JP: テレビから発せられる光の色(緑)Ｒ
+EN: TV Light Color (Green) R
+[SYS-2920]
+JP: テレビから発せられる光の色(赤)Ｂ
+EN: TV Light Color (Red) B
+[SYS-2921]
+JP: テレビから発せられる光の色(赤)Ｇ
+EN: TV Light Color (Red) G
+[SYS-2922]
+JP: テレビから発せられる光の色(赤)Ｒ
+EN: TV Light Color (Red) R
+[SYS-2923]
+JP: 夕方アンビエント青補正
+EN: Dusk ambient blue
+[SYS-2924]
+JP: 夕方アンビエント緑補正
+EN: Dusk ambient green
+[SYS-2925]
+JP: 夕方アンビエント赤補正
+EN: Dusk ambient red
+[SYS-2926]
+JP: 光の差し込み：床最大アルファ
+EN: Sunbeam: floor max alpha
+[SYS-2927]
+JP: 光の差し込み：差し込み最大アルファ
+EN: Light Insertion: Insertion Max Alpha
+[SYS-2928]
+JP: Player移動　：半径初期値(mm 単位)
+EN: Player Move: Radius Initial (mm)
+[SYS-2929]
+JP: 食事の速さ　：最高速度倍率決定(1000 倍)
+EN: Eat speed：top rate (x1000)
+[SYS-2930]
+JP: ギミック光源：減衰割合％
+EN: Gimmick Light: Decay Rate %
+[SYS-2931]
+JP: カメラ半透明：最低強度(最大127まで)
+EN: Camera alpha: min (max 127)
+[SYS-2932]
+JP: カメラ半透明：最大強度(最大127まで)
+EN: Camera alpha: max (max 127)
+[SYS-2933]
+JP: 光漏れ（影）：長さ（cm単位）
+EN: Leak (shadow): length (cm)
+[SYS-2934]
+JP: 光漏れ（床）：強度(最大127まで)
+EN: Leak (floor): power (max 127)
+[SYS-2935]
+JP: 光漏れ（漏）：強度(最大127まで)
+EN: Leak (bleed): power (max 127)
+[SYS-2936]
+JP: マンション　：雲の速さ
+EN: Apartment: Cloud Speed
+[SYS-2937]
+JP: 人物評価：割合の段階の増値
+EN: Rating: step increment
+[SYS-2938]
+JP: 人物評価：割合の段階が増える数
+EN: Rating: steps added
+[SYS-2939]
+JP: 人物評価：参照から外れる記憶の最高割合
+EN: Evaluation: Max Memory Ratio Excluded
+[SYS-2940]
+JP: 人物評価：参照から外れる記憶の最低割合
+EN: Evaluation: Min Memory Ratio Excluded
+[SYS-2941]
+JP: 登場デモその５
+EN: Appear Demo 5
+[SYS-2942]
+JP: 登場デモその４
+EN: Appear Demo 4
+[SYS-2943]
+JP: 登場デモその３
+EN: Appear Demo 3
+[SYS-2944]
+JP: 登場デモその２
+EN: Appear Demo 2
+[SYS-2945]
+JP: 登場デモその１
+EN: Appear Demo 1
+[SYS-2946]
+JP: 思考をリスタートしました。
+EN: Thoughts Restarted.
+[SYS-2947]
+JP: 食う通常
+EN: Eat Normal
+[SYS-2948]
+JP: 飲む通常
+EN: Drink Normal
+[SYS-2949]
+JP: 冷蔵庫通常
+EN: Fridge Normal
+[SYS-2950]
+JP: 食事B口通常
+EN: Meal B mouth
+[SYS-2951]
+JP: 食事B目通常
+EN: Meal B eyes
+[SYS-2952]
+JP: 食事A口通常
+EN: Meal A mouth
+[SYS-2953]
+JP: 食事A目通常
+EN: Meal A eyes
+[SYS-2954]
+JP: 伸び通常
+EN: Stretch Normal
+[SYS-2955]
+JP: キス口通常
+EN: Kiss Mouth Nrm
+[SYS-2956]
+JP: キス目通常
+EN: Kiss Eyes Nrm
+[SYS-2957]
+JP: 尿意口通常
+EN: Urge mouth
+[SYS-2958]
+JP: 尿意目通常
+EN: Urge eyes
+[SYS-2959]
+JP: 渇き口通常
+EN: Thirst mouth
+[SYS-2960]
+JP: 渇き目通常
+EN: Thirst eyes
+[SYS-2961]
+JP: 臭い口通常
+EN: Smell mouth
+[SYS-2962]
+JP: 臭い目通常
+EN: Smell eyes
+[SYS-2963]
+JP: 空腹口通常
+EN: Hunger mouth
+[SYS-2964]
+JP: 空腹目通常
+EN: Hunger eyes
+[SYS-2965]
+JP: あくび口通常
+EN: Yawn Mouth Nrm
+[SYS-2966]
+JP: あくび目通常
+EN: Yawn Eyes Nrm
+[SYS-2967]
+JP: 就寝通常
+EN: Sleep Normal
+[SYS-2968]
+JP: 抱かれ通常
+EN: Held Normal
+[SYS-2969]
+JP: 抱き返し通常
+EN: Hug Back Normal
+[SYS-2970]
+JP: 抱き通常
+EN: Hug Normal
+[SYS-2971]
+JP: 会話通常
+EN: Talk Normal
+[SYS-2972]
+JP: 口パク通常
+EN: Lip Flap Normal
+[SYS-2973]
+JP: 目パチ通常
+EN: Blink Normal
+[SYS-2974]
+JP: 表示Ｏｎ
+EN: Display On
+[SYS-2975]
+JP: 表示Ｏｆｆ
+EN: Display Off
+[SYS-2976]
+JP: 鉄板の足音(ケイジ等)
+EN: Metal footsteps
+[SYS-2977]
+JP: フロアの足音２(リバーブ)
+EN: Floor Footsteps 2 (Reverb)
+[SYS-2978]
+JP: フロアの足音１(コンビニ、ネルフ施設)
+EN: Floor Footsteps 1 (Store
+[SYS-2979]
+JP: 床の足音(ミサトのマンション等)
+EN: Floor Footsteps (Misato's Apt
+[SYS-2980]
+JP: 学校チャイム３
+EN: School Chime 3
+[SYS-2981]
+JP: 学校チャイム２
+EN: School Chime 2
+[SYS-2982]
+JP: 学校チャイム
+EN: School Chime
+[SYS-2983]
+JP: 発令所環境音
+EN: Cmd Ctr amb
+[SYS-2984]
+JP: ヒグラシゼミ
+EN: Evening Cicada
+[SYS-2985]
+JP: 小鳥のさえずり
+EN: Bird Chirping
+[SYS-2986]
+JP: ポジトロンライフル
+EN: Positron Rifle
+[SYS-2987]
+JP: パレットガン
+EN: Palette Gun
+[SYS-2988]
+JP: ハッキング(タイピング音)(loop)
+EN: Hacking (Typing) (Loop)
+[SYS-2989]
+JP: MAIGコンピュータ(環境音)(loop)
+EN: MAIG Computer (Ambient) (Loop)
+[SYS-2990]
+JP: 扉３オープン
+EN: Door 3 Open
+[SYS-2991]
+JP: 扉２オープン
+EN: Door 2 Open
+[SYS-2992]
+JP: 扉１オープン
+EN: Door 1 Open
+[SYS-2993]
+JP: 扉ロック解除音
+EN: Door unlock SFX
+[SYS-2994]
+JP: 足音(通路)
+EN: Steps (hall)
+[SYS-2995]
+JP: 冷蔵庫のジュースを取り出す
+EN: Take Juice From Fridge
+[SYS-2996]
+JP: ペンペンげっぷ
+EN: Penpen Burp
+[SYS-2997]
+JP: 扉オープン
+EN: Door Open
+[SYS-2998]
+JP: スイッチ音
+EN: Switch Sound
+[SYS-2999]
+JP: ネルフのイスを回す
+EN: Spin NERV Chair
+[SYS-3000]
+JP: イスに座る
+EN: Sit In Chair
+[SYS-3001]
+JP: ドアオープン
+EN: Door Open
+[SYS-3002]
+JP: ドアノック
+EN: Knock Door
+[SYS-3003]
+JP: シャワー音(サーー)(loop)
+EN: Shower Sound (Loop)
+[SYS-3004]
+JP: 風呂音(カコーンッ、ザブン)
+EN: Bath Sound (Splash)
+[SYS-3005]
+JP: 缶ジュース転がり(ガタゴトッ)
+EN: Can Rolling
+[SYS-3006]
+JP: ボタン押し(ピッ)
+EN: Button Press (Beep)
+[SYS-3007]
+JP: お金入れ(ガチャリン)
+EN: Coin Insert (Clink)
+[SYS-3008]
+JP: ハーモニクス試験(loop)
+EN: Harmonics Test (Loop)
+[SYS-3009]
+JP: キーボードタイプ音(loop)
+EN: Keyboard Typing (Loop)
+[SYS-3010]
+JP: コンビニ自動ドア
+EN: Store auto door
+[SYS-3011]
+JP: レジ音(清算等)
+EN: Register SFX
+[SYS-3012]
+JP: 紙を破り捨てる
+EN: Rip Paper

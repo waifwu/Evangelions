@@ -1,0 +1,10 @@
+﻿jp,was,en,id,src,note
+%%1i%%2i%%3i%%4i対応,%%1i%%2i%%3i%%4i Btns,Buttons,p11426,new,the names of four keys ran together and long ones out of the plate
+"方向キーの挙動を設定します。
+%1i%2i%3i%4iに方向キーの同位置が対応します。
+","Sets D-pad behavior.
+%1i%2i%3i%4i match the D-pad positions.
+","Sets D-pad behavior.
+Buttons: D-pad acts as the four buttons.
+",p13571,new,as above
+は　い　いいえ,Yes    No,Yes        No,,new,the marker of the second answer stands 80 pixels in; No began at 57

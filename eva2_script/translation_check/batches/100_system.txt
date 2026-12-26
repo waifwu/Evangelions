@@ -1,0 +1,1810 @@
+### (continued) PROG/FREE.BIN     [System text]
+[SYS-1804]
+JP: シンジ小遣い
+EN: Shinji's Pay
+[SYS-1805]
+JP: アスカ小遣い初回
+EN: Asuka Allowance 1
+[SYS-1806]
+JP: シンジ小遣い初回
+EN: Shinji Allowance 1
+[SYS-1807]
+JP: 使徒全滅
+EN: Angels Killed
+[SYS-1808]
+JP: レイのマンション
+EN: Rei's Apartment
+[SYS-1809]
+JP: ネルフ出現
+EN: NERV Appeared
+[SYS-1810]
+JP: 学校出現
+EN: School Appeared
+[SYS-1811]
+JP: 学校全開
+EN: School Unlocked
+[SYS-1812]
+JP: 学校登場
+EN: School Arrival
+[SYS-1813]
+JP: カヲルがパイロットになりました
+EN: Kaworu became a pilot.
+[SYS-1814]
+JP: トウジがパイロットになりました
+EN: Toji became a pilot.
+[SYS-1815]
+JP: レイ登場
+EN: Rei Appeared
+[SYS-1816]
+JP: 初回挨拶済みにしました
+EN: First greet done.
+[SYS-1817]
+JP: 怒り＋２０個
+EN: Anger +20
+[SYS-1818]
+JP: %sは腹へった。
+EN: %s is hungry.
+[SYS-1819]
+JP: ネルフスタッフを消します
+EN: Remove NERV staff.
+[SYS-1820]
+JP: 家出したくなります。
+EN: Wants to run away.
+[SYS-1821]
+JP: パイロット辞めたくなります。
+EN: Wants to quit pilot.
+[SYS-1822]
+JP: 皆トイレに行きたくなります。
+EN: All need to go to toilet.
+[SYS-1823]
+JP: ＡＭ８：００にしました
+EN: Set time to 8:00 AM.
+[SYS-1824]
+JP: 意見書を受け取りました
+EN: Received suggestion.
+[SYS-1825]
+JP: 初回挨拶
+EN: First Greeting
+[SYS-1826]
+JP: 伝言
+EN: Message
+[SYS-1827]
+JP: 心の迷宮３５
+EN: Mind Lab 35
+[SYS-1828]
+JP: 学校準備２２３
+EN: Schl Prep 223
+[SYS-1829]
+JP: 携帯電話２３８
+EN: Cell Phone 238
+[SYS-1830]
+JP: ネルフ食堂３４１－３４５
+EN: NERV Mess 341-345
+[SYS-1831]
+JP: パイロット辞め家出３５８－３６４
+EN: Quit Pilot Run 358-364
+[SYS-1832]
+JP: 家出５９８
+EN: Run Away 598
+[SYS-1833]
+JP: 発令所椅子関係
+EN: Command Chair
+[SYS-1834]
+JP: トイレ症候群
+EN: Toilet Syndrome
+[SYS-1835]
+JP: 意見書
+EN: Report
+[SYS-1836]
+JP: セントラルドグマ出現。
+EN: Central Dogma found.
+[SYS-1837]
+JP: %sと、なかよくなります。
+EN: Became friendly w/ %s.
+[SYS-1838]
+JP: 心の迷宮でＴＶエンディングに分岐します。
+EN: Mind Labyrinth branches to TV ED.
+[SYS-1839]
+JP: 学園全開
+EN: School Unlocked
+[SYS-1840]
+JP: アメリカ旅行
+EN: Trip to USA
+[SYS-1841]
+JP: オーロラ見物
+EN: Aurora Tour
+[SYS-1842]
+JP: 小笠原出張
+EN: Ogasawara Trip
+[SYS-1843]
+JP: ドイツに行きたいか
+EN: Wanna go Germany?
+[SYS-1844]
+JP: %sを入手しました。
+EN: Obtained %s.
+[SYS-1845]
+JP: 暗殺系の条件を設定します
+EN: Set assassin conditions.
+[SYS-1846]
+JP: いろいろダメージを受けます
+EN: Sustains various damage.
+[SYS-1847]
+JP: %sはダメージを受けた。
+EN: %s took damage.
+[SYS-1848]
+JP: ＩＭ準備
+EN: IM Prep
+[SYS-1849]
+JP: ＴＶ－ＥＤ準備
+EN: TV-ED Prep
+[SYS-1850]
+JP: パパらぶ
+EN: Love Papa
+[SYS-1851]
+JP: ドグマ出現
+EN: Dogma Found
+[SYS-1852]
+JP: 人物操作
+EN: Char Control
+[SYS-1853]
+JP: ＡＴ操作
+EN: A.T. Control
+[SYS-1854]
+JP: レイ交換
+EN: Rei Swap
+[SYS-1855]
+JP: 技能アップ
+EN: Skill Up
+[SYS-1856]
+JP: フラグ操作
+EN: Flag Control
+[SYS-1857]
+JP: 街破壊度
+EN: City Damage
+[SYS-1858]
+JP: ゼーレ怒る
+EN: SEELE Angry
+[SYS-1859]
+JP: 出張
+EN: Away
+[SYS-1860]
+JP: ダメージ処理
+EN: Damage Calc
+[SYS-1861]
+JP: 会話タイプ：通常会話
+EN: Talk type: normal
+[SYS-1862]
+JP: 会話タイプ：伏線会話 (%d)
+EN: Talk type: foreshadow (%d)
+[SYS-1863]
+JP: 学校チェック会話[%s](%d,%d)
+EN: School check talk[%s](%d,%d)
+[SYS-1864]
+JP: 学校あり
+EN: School On
+[SYS-1865]
+JP: 学校無し
+EN: School Off
+[SYS-1866]
+JP: 今の気分
+EN: Your mood?
+[SYS-1867]
+JP: 体調はどう？
+EN: How are you?
+[SYS-1868]
+JP: ○○って↵どんな人？
+EN: What's ○○↵like?
+[SYS-1869]
+JP: 今、何を↵したい気分
+EN: What do you↵feel like?
+[SYS-1870]
+JP: 誰について↵尋ねますか？
+EN: Ask about↵whom?
+[SYS-1871]
+JP: %sが、近づいてきた。
+EN: %s came near.
+[SYS-1872]
+JP: im0035 心の迷宮に誰かいる
+EN: im0035 someone in the maze
+[SYS-1873]
+JP: 心の迷宮予約
+EN: heart maze
+[SYS-1874]
+JP: グエッ
+EN: Gah!
+[SYS-1875]
+JP: シンジのお母さん
+EN: Shinji's Mother
+[SYS-1876]
+JP: シンジのおかん
+EN: Shinji's Mom
+[SYS-1877]
+JP: ユイ君
+EN: Yui-kun
+[SYS-1878]
+JP: ユイ
+EN: Yui
+[SYS-1879]
+JP: シンジ君のお母さん
+EN: Shinji's Mother
+[SYS-1880]
+JP: 碇君のお母さん
+EN: Ikari's Mother
+[SYS-1881]
+JP: シンジのママ
+EN: Shinji's Mama
+[SYS-1882]
+JP: 母さん
+EN: Mother
+[SYS-1883]
+JP: 碇君のお父さん
+EN: Ikari's Father
+[SYS-1884]
+JP: シンジのおとんの目的
+EN: Shinji's Dad's Goal
+[SYS-1885]
+JP: 碇君のお父さんの目的
+EN: Ikari's Father's Goal
+[SYS-1886]
+JP: 碇の目的
+EN: Ikari's Goal
+[SYS-1887]
+JP: 私の目的
+EN: My Goal
+[SYS-1888]
+JP: 碇司令の目的
+EN: Cmdr's Goal
+[SYS-1889]
+JP: 碇司令のたくらみ
+EN: Commander's Scheme
+[SYS-1890]
+JP: 父さんの目的
+EN: Father's Goal
+[SYS-1891]
+JP: ○○と仲良くして
+EN: Befriend ○○
+[SYS-1892]
+JP: メッセージを↵伝えて
+EN: A message:↵Tell them
+[SYS-1893]
+JP: アイテムの催促
+EN: Request Item
+[SYS-1894]
+JP: お金の融通
+EN: Ask For Money
+[SYS-1895]
+JP: 戻る
+EN: Back
+[SYS-1896]
+JP: 世界の謎アイテム
+EN: Secret World Item
+[SYS-1897]
+JP: なんかプレゼント
+EN: Give a Present
+[SYS-1898]
+JP: 食べ物
+EN: Food
+[SYS-1899]
+JP: 気を付けて
+EN: Be Careful
+[SYS-1900]
+JP: 嫌い
+EN: Dislike
+[SYS-1901]
+JP: 目障りだ
+EN: Eyesore
+[SYS-1902]
+JP: 興味がない
+EN: Not interested
+[SYS-1903]
+JP: 気になる
+EN: Curious
+[SYS-1904]
+JP: １００
+EN: 100
+[SYS-1905]
+JP: ７００
+EN: 700
+[SYS-1906]
+JP: ２万
+EN: 20000
+[SYS-1907]
+JP: ３万
+EN: 30000
+[SYS-1908]
+JP: ４万
+EN: 40000
+[SYS-1909]
+JP: ５万
+EN: 50000
+[SYS-1910]
+JP: ４０００
+EN: 4000
+[SYS-1911]
+JP: ２０００
+EN: 2000
+[SYS-1912]
+JP: １０００
+EN: 1000
+[SYS-1913]
+JP: %sと%s伝えて
+EN: Tell %s & %s
+[SYS-1914]
+JP: 誰と
+EN: W/ Whom
+[SYS-1915]
+JP: 今後について
+EN: Future plans
+[SYS-1916]
+JP: 人間関係の相談
+EN: Rel. advice
+[SYS-1917]
+JP: 恋愛相談
+EN: Love advice
+[SYS-1918]
+JP: 自分に自信がない
+EN: Lacking confidence
+[SYS-1919]
+JP: 渡すアイテムを↵選んで下さい
+EN: Item to give:↵Please select
+[SYS-1920]
+JP: そんな事より、↵不潔で落ちつかない…。
+EN: Forget that-↵Dirty and unsettled...
+[SYS-1921]
+JP: そんな事より、↵トイレに行かないと…。
+EN: Forget that-↵Restroom break...
+[SYS-1922]
+JP: そんな事より、↵眠くて意欲が湧かない…。
+EN: Forget that-↵Too tired to care...
+[SYS-1923]
+JP: そんな事より、↵喉が渇いて、頭が回らない…。
+EN: Forget that-↵Thirsty, head spinning...
+[SYS-1924]
+JP: そんな事より、↵空腹でやる気が起きない…。
+EN: Forget that-↵Hungry and unmotivated...
+[SYS-1925]
+JP: そんな事より、シャワーでも浴びて↵清潔にならないと…。
+EN: Forget that, shower first-↵Need to clean up...
+[SYS-1926]
+JP: そんな事より、↵トイレの事しか考えられない…。
+EN: Forget that-↵Only think of bathroom...
+[SYS-1927]
+JP: そんな事より、↵眠くて何も考えられない…。
+EN: Forget that-↵Too sleepy to think...
+[SYS-1928]
+JP: そんな事より、↵喉が渇いて死にそうだ…。
+EN: Forget that-↵Dying of thirst...
+[SYS-1929]
+JP: そんな事より、↵空腹で倒れそうだ…。
+EN: Forget that-↵Starving to faint...
+[SYS-1930]
+JP: 学校で学校生活を行い↵そして放課後になった。
+EN: School days pass,↵And after school arrived.
+[SYS-1931]
+JP: テレビの表示を切替える
+EN: Switch the TV channel.
+[SYS-1932]
+JP: サード・チルドレン
+EN: Third Child
+[SYS-1933]
+JP: ファースト・チルドレン
+EN: First Child
+[SYS-1934]
+JP: 碇総司令
+EN: Commander Ikari
+[SYS-1935]
+JP: 冬月副司令
+EN: V. Fuyutsuki
+[SYS-1936]
+JP: 特殊監査部、加持リョウジ
+EN: Spec. Audit, Ryoji Kaji
+[SYS-1937]
+JP: 洞木ヒカリ
+EN: Hikari Horaguki
+[SYS-1938]
+JP: 相田ケンスケ
+EN: Kensuke Aida
+[SYS-1939]
+JP: フィフス・チルドレン
+EN: Fifth Child
+[SYS-1940]
+JP: 謎の人
+EN: Unknown
+[SYS-1941]
+JP: フォース・チルドレン
+EN: Fourth Child
+[SYS-1942]
+JP: 鈴原トウジ
+EN: Toji Suzuhara
+[SYS-1943]
+JP: 第１発令所
+EN: 1st Command
+[SYS-1944]
+JP: 第七ケイジ
+EN: Cage 7
+[SYS-1945]
+JP: 葛城三佐の執務室
+EN: Maj. Katsuragi Office
+[SYS-1946]
+JP: 葛城一尉の執務室
+EN: Capt. Katsuragi Office
+[SYS-1947]
+JP: 赤木博士の研究室
+EN: Dr. Akagi's Lab
+[SYS-1948]
+JP: ネルフ内食堂
+EN: NERV Cafeteria
+[SYS-1949]
+JP: 自動販売機コーナー
+EN: Vending Machines
+[SYS-1950]
+JP: 葛城三佐の自宅
+EN: Katsuragi Home
+[SYS-1951]
+JP: 葛城一尉の自宅
+EN: Katsuragi Home
+[SYS-1952]
+JP: ファースト・チルドレン宅
+EN: First Child's Home
+[SYS-1953]
+JP: 市内のコンビニ
+EN: City Store
+[SYS-1954]
+JP: ネルフ施設内を移動中
+EN: Moving in NERV
+[SYS-1955]
+JP: 第壱中学校
+EN: 1st Jr High
+[SYS-1956]
+JP: 第３新東京市を移動中
+EN: Moving in Tokyo-3
+[SYS-1957]
+JP: 自宅で待機中
+EN: Waiting at Home
+[SYS-1958]
+JP: ネルフ内宿舎で待機中
+EN: Standing by in Dorm
+[SYS-1959]
+JP: どこか
+EN: Unknown
+[SYS-1960]
+JP: 所在を確認
+EN: Check Location
+[SYS-1961]
+JP: 中央病院に入院中
+EN: Hospitalized at Central
+[SYS-1962]
+JP: %sが裏部屋の椅子に座った。
+EN: %s sat in the back room.
+[SYS-1963]
+JP: cid==chr_ミサト
+EN: cid==chr_Misato
+[SYS-1964]
+JP: ☆ IM-0239 座席を確保できないのであきらめますた…
+EN: ☆ IM-0239 could not reserve a seat, giving up...
+[SYS-1965]
+JP: %sを見つけた。
+EN: Found %s.
+[SYS-1966]
+JP: アイテムがいっぱいなので持つことができない。
+EN: Inventory full, cannot carry.
+[SYS-1967]
+JP: 何も見つからない。
+EN: Found nothing.
+[SYS-1968]
+JP: %sは、↵%sを渡した。
+EN: %sは、↵Handed over %s.
+[SYS-1969]
+JP: テレビのリモコン
+EN: TV Remote
+[SYS-1970]
+JP: つめ切り
+EN: Nail Clippers
+[SYS-1971]
+JP: ちり紙
+EN: Tissue
+[SYS-1972]
+JP: 台布巾
+EN: Cloth
+[SYS-1973]
+JP: つまようじ
+EN: Toothpick
+[SYS-1974]
+JP: %sの、%sに対する人物評価
+EN: %s's opinion on %s
+[SYS-1975]
+JP: 評価できる相手が存在しません。
+EN: No target to evaluate.
+[SYS-1976]
+JP: 明り消す
+EN: Lights off
+[SYS-1977]
+JP: 明り付ける
+EN: Lights on
+[SYS-1978]
+JP: すうどん
+EN: Plain Udon
+[SYS-1979]
+JP: のり定食
+EN: Nori Meal
+[SYS-1980]
+JP: 目玉焼き定食
+EN: Fried Egg Meal
+[SYS-1981]
+JP: ネルフＡ定食
+EN: NERV Set A
+[SYS-1982]
+JP: ネルフ豪華定食
+EN: NERV Deluxe Set
+[SYS-1984]
+JP: 食事[%s]が選択
+EN: meal[%s] pick
+[SYS-1985]
+JP: %sは、街を出た…。↵そして、二度とネルフに戻って↵来ることはなかった…。
+EN: %s left the city...↵and never came back↵to NERV...
+[SYS-1986]
+JP: 入る
+EN: Enter
+[SYS-1987]
+JP: 入らない
+EN: Do Not Enter
+[SYS-1988]
+JP: ジュースを飲む
+EN: Drink Juice
+[SYS-1989]
+JP: ビールを飲む
+EN: Drink Beer
+[SYS-1990]
+JP: 冷蔵庫を閉める
+EN: Close Fridge
+[SYS-1991]
+JP: テーブル%d番
+EN: Table No.%d
+[SYS-1992]
+JP: あてもなく↵さまよう
+EN: Aimlessly↵Wander
+[SYS-1993]
+JP: 家に戻る
+EN: Return Home
+[SYS-1994]
+JP: IM-0599: 睡眠時間は %d 時間です。
+EN: IM-0599: slept %d hours.
+[SYS-1995]
+JP: 眠り続ける
+EN: Keep Sleeping
+[SYS-1996]
+JP: 起きる
+EN: Wake Up
+[SYS-1997]
+JP: %sが%sを気にした。
+EN: %s noticed %s.
+[SYS-1998]
+JP: IM0627: %sが%sを使用しました。
+EN: IM0627: %s used %s.
+[SYS-1999]
+JP: 見せるアイテムを↵選んで下さい
+EN: Item to show:↵Please select
+[SYS-2000]
+JP: %sから%sへニュース生成成功%s－＞%s
+EN: News %s to %s created OK %s->%s
+[SYS-2001]
+JP: おかしな会話番号
+EN: Bad talk number
+[SYS-2002]
+JP: 支払わない
+EN: Do Not Pay
+[SYS-2003]
+JP: 支払う
+EN: Pay
+[SYS-2004]
+JP: レジの前は混雑しているようだ。
+EN: Register area is crowded.
+[SYS-2005]
+JP: リツコ研究---------------------------------------im%04d  成功確率 %d/%d
+EN: Ritsuko research---------------------------im%04d  success %d/%d
+[SYS-2006]
+JP: ゼーレＩＤの作成
+EN: Create Seele ID
+[SYS-2007]
+JP: 特殊偽造ＩＤ↵の作成
+EN: Forged ID↵Create
+[SYS-2008]
+JP: 上級ネルフ職員↵ＩＤの作成
+EN: Sr. NERV↵Create ID
+[SYS-2009]
+JP: ネルフスタッフ↵ＩＤの作成
+EN: NERV Staff↵Create ID
+[SYS-2010]
+JP: 京都出張計画書↵の偽造
+EN: Kyoto Plan↵Forging
+[SYS-2011]
+JP: 第２支部視察↵計画書の偽造
+EN: 2nd Branch↵Forge Plan
+[SYS-2012]
+JP: ドイツ出張計画書↵の偽造
+EN: Germany Plan↵Forge
+[SYS-2013]
+JP: 南極視察計画書↵の偽造
+EN: Antarctic↵Forge
+[SYS-2014]
+JP: 小笠原出張計画書↵の偽造
+EN: Ogasawara↵Forge
+[SYS-2015]
+JP: 現在、偽造可能な書類、ＩＤカードはありません。
+EN: No documents or IDs currently forgeable.
+[SYS-2016]
+JP: 暗号の解析と解除
+EN: Crack & Decrypt
+[SYS-2017]
+JP: データ改ざん箇所↵の検証
+EN: Tampered data↵Verify
+[SYS-2018]
+JP: データベースの↵閲覧
+EN: Database↵View
+[SYS-2019]
+JP: 持ち物がいっぱいです。
+EN: Inventory is full.
+[SYS-2020]
+JP: 事務技能： (%d)
+EN: desk skill:(%d)
+[SYS-2021]
+JP: 補正数値： (%d)
+EN: adj value: (%d)
+[SYS-2022]
+JP: 乱数獲得： (%d)
+EN: rand roll: (%d)
+[SYS-2023]
+JP: ＞意見書の作成に成功！ (%d)
+EN: >Report created OK! (%d)
+[SYS-2024]
+JP: ＞意見書の作成に失敗！
+EN: >Report failed!
+[SYS-2025]
+JP: ＥＶＡ修理効率の↵見直し
+EN: EVA repair eff.↵Review
+[SYS-2026]
+JP: ＥＶＡ支援施設の↵修復効率の見直し
+EN: EVA support fac.↵Review repair eff.
+[SYS-2027]
+JP: ネルフ対人防衛↵施設の増強
+EN: NERV defenses↵Upgrade facility
+[SYS-2028]
+JP: 自販機商品の↵納入業者を変更
+EN: Vending↵Change supplier
+[SYS-2029]
+JP: 関係各所に↵作業指示を出す
+EN: To depts.↵Issue work order
+[SYS-2030]
+JP: 意見書を↵ごみ箱に捨てる
+EN: Report↵Throw in trash
+[SYS-2031]
+JP: ＭＡＧＩへ↵ハッキング
+EN: To MAGI↵Hacking
+[SYS-2032]
+JP: 割込セリフが見つからない
+EN: Interrupt line missing
+[SYS-2033]
+JP: 戦闘引数が不正です。
+EN: Bad battle argument.
+[SYS-2034]
+JP: 次の使徒は %d(%s) です。
+EN: Next angel is %d(%s).
+[SYS-2035]
+JP: データを受信しました。↵ファイルサイズ：%d bytes↵何かキーを押して下さい。
+EN: Data received.↵File size: %d bytes↵Press any key.
+[SYS-2036]
+JP: 無効なデータです。
+EN: Invalid data.
+[SYS-2037]
+JP: 変身できません %d
+EN: Cannot transform %d
+[SYS-2038]
+JP: 入れ替えを行ないます。%d
+EN: Swapping. %d
+[SYS-2039]
+JP: 庵野モードが強制設定されました。[%d->%d]
+EN: Anno mode was forced. [%d->%d]
+[SYS-2040]
+JP: [Ctrl ] イロウル戦処理
+EN: [Ctrl ] Ireul Battle
+[SYS-2041]
+JP: [Ctrl ] もうだめぽ警告処理
+EN: [Ctrl ] Panic Warning
+[SYS-2042]
+JP: [Ctrl ] ＡＩコントローラ
+EN: [Ctrl ] AI Controller
+[SYS-2043]
+JP: [Ctrl ] ＩＭフロー処理
+EN: [Ctrl ] IM Flow
+[SYS-2044]
+JP: [Ctrl ] イベントエントリー
+EN: [Ctrl ] Event Entry
+[SYS-2045]
+JP: [Ctrl ] 使徒エントリー
+EN: [Ctrl ] Angel Entry
+[SYS-2046]
+JP: [model] 移動パラメータ
+EN: [model] Move Params
+[SYS-2047]
+JP: [model] マップスイッチ処理
+EN: [model] Map Switching
+[SYS-2048]
+JP: [model] ギミック(論理層)
+EN: [model] Gimmick (logic)
+[SYS-2049]
+JP: [model] キャラ(論理層)
+EN: [model] Chara (logic)
+[SYS-2050]
+JP: [model] マップ(論理層)
+EN: [model] Map (logic)
+[SYS-2051]
+JP: [model] ２Ｄマップ関係
+EN: [model] 2D Map Stuff
+[SYS-2052]
+JP: [view ] キャラ(表示層)
+EN: [view ] Chara (draw)
+[SYS-2053]
+JP: [view ] マップ(表示層)
+EN: [view ] Map (draw)
+[SYS-2054]
+JP: [view ] ギミック(表示層)
+EN: [view ] Gimmick (draw)
+[SYS-2055]
+JP: [view ] 属性データ
+EN: [view ] Attr Data
+[SYS-2056]
+JP: [shell] ゲームデータ
+EN: [shell] Game Data
+[SYS-2057]
+JP: [debug] デバッグシステム
+EN: [debug] Debug System
+[SYS-2058]
+JP: Abort が成立しました。
+EN: Abort accepted.
+[SYS-2059]
+JP: カーテン(左)
+EN: Curtain (L)
+[SYS-2060]
+JP: カーテン(右)
+EN: Curtain (R)
+[SYS-2061]
+JP: 会話受け
+EN: Dialogue Recv
+[SYS-2062]
+JP: 始末書／処理開始→中→終了
+EN: Report / Start->Mid->End
+[SYS-2063]
+JP: 早歩き
+EN: Jog
+[SYS-2064]
+JP: 勉強／仕事開始→中→終了（研究室）
+EN: Study/Work Start->Mid->End (Lab)
+[SYS-2065]
+JP: 勉強／仕事開始→中→終了（学校）
+EN: Study/Work Start->Mid->End (School)
+[SYS-2066]
+JP: リラックス１のみ
+EN: Relax 1 Only
+[SYS-2067]
+JP: ＰＣ走り→リラックス
+EN: PC Run -> Relax
+[SYS-2068]
+JP: ＰＣ歩き最初→リラックス
+EN: PC Walk Start -> Relax
+[SYS-2069]
+JP: ＰＣ歩き→リラックス
+EN: PC Walk -> Relax
+[SYS-2070]
+JP: リラックス→リラックス
+EN: Relax -> Relax
+[SYS-2071]
+JP: 会話→リラックス
+EN: Talk -> Relax
+[SYS-2072]
+JP: アイテムを渡す
+EN: Give Item
+[SYS-2073]
+JP: 椅子に座る開始→中→立ち（研究室）
+EN: Sit Start->Mid->Stand (Lab)
+[SYS-2074]
+JP: 椅子に座る開始→中→立ち（学校）
+EN: Sit Start->Mid->Stand (Sch)
+[SYS-2075]
+JP: 調べる
+EN: Inspect
+[SYS-2076]
+JP: おかずを食う（食堂）
+EN: Eat Side (Cafeteria)
+[SYS-2077]
+JP: おかずを食う（マンション）
+EN: Eat Side (Apt)
+[SYS-2078]
+JP: テレビ会話
+EN: TV Talk
+[SYS-2079]
+JP: ネルフ仕事
+EN: NERV Work
+[SYS-2080]
+JP: いろいろ食う
+EN: Eat Various
+[SYS-2081]
+JP: スウィッチ
+EN: Switch
+[SYS-2082]
+JP: 足踏み（へこみ・右）
+EN: Step (Dep/R)
+[SYS-2083]
+JP: 足踏み（通常・右）
+EN: Step (Norm/R)
+[SYS-2084]
+JP: 歩き・右足止まり（へこみ）ＮＰＣ
+EN: Walk-Stop R (Dep) NPC
+[SYS-2085]
+JP: 歩き・右足止まり（へこみ）ＰＣ
+EN: Walk-Stop R (Dep) PC
+[SYS-2086]
+JP: 歩き・右足止まり（通常）ＮＰＣ
+EN: Walk-Stop R (Norm) NPC
+[SYS-2087]
+JP: 歩き・右足止まり（通常）ＰＣ
+EN: Walk-Stop R (Norm) PC
+[SYS-2088]
+JP: 足踏み（へこみ・左）
+EN: Step (Dep/L)
+[SYS-2089]
+JP: 足踏み（通常・左）
+EN: Step (Norm/L)
+[SYS-2090]
+JP: 抱かれる・暴れ（ペンペン専用）
+EN: Held/Thrash (Penpen)
+[SYS-2091]
+JP: カニ歩き（右）
+EN: Sidestep (R)
+[SYS-2092]
+JP: カニ歩き（左）
+EN: Sidestep (L)
+[SYS-2093]
+JP: 階段降り
+EN: Go Down Stairs
+[SYS-2094]
+JP: 階段昇り
+EN: Go Up Stairs
+[SYS-2095]
+JP: ペンペンを撫でる
+EN: Pet Penpen
+[SYS-2096]
+JP: ペンペンを抱き上げる
+EN: Pick Up Penpen
+[SYS-2097]
+JP: しゃがむ
+EN: Crouch
+[SYS-2098]
+JP: 風呂をのぞく
+EN: Peep Bath
+[SYS-2099]
+JP: いろいろ飲む
+EN: Drink Various
+[SYS-2100]
+JP: 冷蔵庫（取って飲む）
+EN: Fridge (Get/Drink)
+[SYS-2101]
+JP: 冷蔵庫（何も取らない）
+EN: Fridge (Take Nothing)
+[SYS-2102]
+JP: 自販機で缶ジュースを買う
+EN: Buy Can at Vending
+[SYS-2103]
+JP: 携帯電話を掛ける・受ける
+EN: Call/Receive Phone
+[SYS-2104]
+JP: 食事Ｂ
+EN: Meal B
+[SYS-2105]
+JP: 食事Ａ
+EN: Meal A
+[SYS-2106]
+JP: 料理する
+EN: Cook
+[SYS-2107]
+JP: TVを観る
+EN: Watch TV
+[SYS-2108]
+JP: 床に座る開始→中→終了
+EN: Floor Sit Start->End
+[SYS-2109]
+JP: 一緒に勉強／仕事
+EN: Study/Work Together
+[SYS-2110]
+JP: 勉強／仕事開始→中→終了
+EN: Study/Work Start->Mid->End
+[SYS-2111]
+JP: 椅子に座る開始→中→立ち（ネルフ）
+EN: Sit Start->Mid->Stand (NERV)
+[SYS-2112]
+JP: 椅子に座る中→立ち（心の迷宮）
+EN: Sit Mid->Stand (Mind Labyrinth)
+[SYS-2113]
+JP: 椅子に座る開始→中→立ち
+EN: Sit Start->Mid->Stand
+[SYS-2114]
+JP: 伸び
+EN: Growth
+[SYS-2115]
+JP: 寝開始→寝中→寝終了
+EN: Sleep Start->Mid->End
+[SYS-2116]
+JP: キスされる（下）
+EN: Get Kissed (Low)
+[SYS-2117]
+JP: キスされる（中）
+EN: Get Kissed (Mid)
+[SYS-2118]
+JP: キスされる（上）
+EN: Get Kissed (High)
+[SYS-2119]
+JP: キスする（下）
+EN: Kiss (Low)
+[SYS-2120]
+JP: キスする（中）
+EN: Kiss (Mid)
+[SYS-2121]
+JP: キスする（上）
+EN: Kiss (High)
+[SYS-2122]
+JP: 身を離す（後ろ歩き）
+EN: Step Back (Walk)
+[SYS-2123]
+JP: 抱かれる（中・下）
+EN: Be Held (Mid/Low)
+[SYS-2124]
+JP: 抱かれる（上）
+EN: Be Held (High)
+[SYS-2125]
+JP: 抱き返し（下）
+EN: Hug Back (Low)
+[SYS-2126]
+JP: 抱き返し（中）
+EN: Hug Back (Mid)
+[SYS-2127]
+JP: 抱き返し（上）
+EN: Hug Back (Hi)
+[SYS-2128]
+JP: 抱きつき（下）
+EN: Hug (Low)
+[SYS-2129]
+JP: 抱きつき（中）
+EN: Hug (Mid)
+[SYS-2130]
+JP: 抱きつき（上）
+EN: Hug (High)
+[SYS-2131]
+JP: 壁を叩く／蹴る
+EN: Hit/Kick Wall
+[SYS-2132]
+JP: 扉開き（左）
+EN: Open Door (L)
+[SYS-2133]
+JP: 扉開き（右）
+EN: Open Door (R)
+[SYS-2134]
+JP: アイテムを持つ
+EN: Hold Item
+[SYS-2135]
+JP: おしっこプルプル（充足率０～９）
+EN: Peeing Shiver (Sat 0-9)
+[SYS-2136]
+JP: 喉が渇いた（充足率０～９）
+EN: Thirsty (Sat 0-9)
+[SYS-2137]
+JP: 臭いかな？（充足率０～９）
+EN: Stinky? (Sat 0-9)
+[SYS-2138]
+JP: お腹空いたーっ！！（充足率０～９）
+EN: So Hungry!! (Sat 0-9)
+[SYS-2139]
+JP: あくびをする（充足率０～９）
+EN: Yawn (Sat 0-9)
+[SYS-2140]
+JP: 笑い（会話中）
+EN: Laugh (Talk)
+[SYS-2141]
+JP: 考え込み
+EN: Ponder
+[SYS-2142]
+JP: 驚き（会話中）
+EN: Surprise (Talk)
+[SYS-2143]
+JP: 泣き（会話中）
+EN: Cry (Talk)
+[SYS-2144]
+JP: 怒り・しかり（会話中）
+EN: Anger/Scold (Talk)
+[SYS-2145]
+JP: 会話（ネルフ）
+EN: Talk (NERV)
+[SYS-2146]
+JP: 会話（基本）
+EN: Talk (Basic)
+[SYS-2147]
+JP: 走るPC
+EN: Run PC
+[SYS-2148]
+JP: 歩き（へこみ）NPC
+EN: Walk (Dep) NPC
+[SYS-2149]
+JP: 歩き（へこみ）PC
+EN: Walk (Dep) PC
+[SYS-2150]
+JP: 歩き（通常）NPC
+EN: Walk (Norm) NPC
+[SYS-2151]
+JP: 歩き（通常）PC
+EN: Walk (Norm) PC
+[SYS-2152]
+JP: リラックス５（へこみ２）
+EN: Relax 5 (Dep 2)
+[SYS-2153]
+JP: リラックス４（へこみ１）
+EN: Relax 4 (Dep 1)
+[SYS-2154]
+JP: リラックス３（通常３）
+EN: Relax 3 (Norm 3)
+[SYS-2155]
+JP: リラックス２（通常２）
+EN: Relax 2 (Norm 2)
+[SYS-2156]
+JP: リラックス１（通常１）
+EN: Relax 1 (Norm 1)
+[SYS-2157]
+JP: 立ち（へこみ）
+EN: Stand (Dep)
+[SYS-2158]
+JP: 立ち（通常）
+EN: Stand (Norm)
+[SYS-2159]
+JP: 走り→立ち（通常）
+EN: Run -> Stand (Norm)
+[SYS-2160]
+JP: 電灯
+EN: Light
+[SYS-2161]
+JP: 47：コンビニ遠景
+EN: 47: Convenience Store
+[SYS-2162]
+JP: 46：リツコ遠景
+EN: 46: Ritsuko Far
+[SYS-2163]
+JP: 45：予備（８）
+EN: 45: Reserve (8)
+[SYS-2164]
+JP: 44：予備（７）
+EN: 44: Reserve (7)
+[SYS-2165]
+JP: 43：リツコ入り口
+EN: 43: Ritsuko Entrance
+[SYS-2166]
+JP: 42：ミサト玄関
+EN: 42: Misato Hall
+[SYS-2167]
+JP: 41：レイ玄関
+EN: 41: Rei Entry
+[SYS-2168]
+JP: 40：予備
+EN: 40: Reserve
+[SYS-2169]
+JP: 39：予備
+EN: 39: Reserve
+[SYS-2170]
+JP: 38：マンション外部
+EN: 38: Apt Exterior
+[SYS-2171]
+JP: 37：ベランダ（アスカ部屋視点）
+EN: 37: Balcony (Asuka View)
+[SYS-2172]
+JP: 36：ベランダ（ミサト部屋視点）
+EN: 36: Balcony (Misato View)
+[SYS-2173]
+JP: 35：ベランダ（リビング視点）
+EN: 35: Balcony (Living View)
+[SYS-2174]
+JP: 34：自室
+EN: 34: Own Room
+[SYS-2175]
+JP: 33：自宅
+EN: 33: Home
+[SYS-2176]
+JP: 32：ネルフ施設マップ
+EN: 32: NERV Facility Map
+[SYS-2177]
+JP: 31：全体マップ
+EN: 31: World Map
+[SYS-2178]
+JP: 30：予備（５）
+EN: 30: Reserve (5)
+[SYS-2179]
+JP: 29：予備（４）
+EN: 29: Reserve (4)
+[SYS-2180]
+JP: 28：予備（３）
+EN: 28: Reserve (3)
+[SYS-2181]
+JP: 27：裏ミサト執務室
+EN: 27: Back Misato Office
+[SYS-2182]
+JP: 26：Ｅｖａケイジ
+EN: 26: Eva Cage
+[SYS-2183]
+JP: 25：心の迷宮
+EN: 25: Labyrinth
+[SYS-2184]
+JP: 24：ハイキョ
+EN: 24: Ruins
+[SYS-2185]
+JP: 23：コンビニ
+EN: 23: Conv. Store
+[SYS-2186]
+JP: 22：学校廊下
+EN: 22: School Hall
+[SYS-2187]
+JP: 21：２－Ａ教室
+EN: 21: Class 2-A
+[SYS-2188]
+JP: 20：レイ家洗面所
+EN: 20: Rei Washroom
+[SYS-2189]
+JP: 19：レイの部屋
+EN: 19: Rei's Room
+[SYS-2190]
+JP: 18：セントラルドグマ
+EN: 18: Central Dogma
+[SYS-2191]
+JP: 17：ネルフ大浴場
+EN: 17: NERV Bathhouse
+[SYS-2192]
+JP: 16：カヲルの宿舎
+EN: 16: Kaworu's Dorm
+[SYS-2193]
+JP: 15：自販機コーナーＢ
+EN: 15: Vending Corner B
+[SYS-2194]
+JP: 14：自販機コーナーＡ
+EN: 14: Vending Corner A
+[SYS-2195]
+JP: 13：加持の個室
+EN: 13: Kaji's Room
+[SYS-2196]
+JP: 12：リツコの研究室
+EN: 12: Ritsuko's Lab
+[SYS-2197]
+JP: 11：ネルフ食堂
+EN: 11: NERV Cafe
+[SYS-2198]
+JP: 10：ミサトの執務室
+EN: 10: Misato's Office
+[SYS-2199]
+JP: 09：発令所
+EN: 09: Cmd Center
+[SYS-2200]
+JP: 08：総司令公務室
+EN: 08: Commander Office
+[SYS-2201]
+JP: 07：ミサト家洗面所
+EN: 07: Misato Washroom
+[SYS-2202]
+JP: 06：ミサトの部屋
+EN: 06: Misato's Room
+[SYS-2203]
+JP: 05：アスカの部屋
+EN: 05: Asuka's Room
+[SYS-2204]
+JP: 04：新シンジの部屋
+EN: 04: New Shinji Room
+[SYS-2205]
+JP: 03：旧シンジの部屋
+EN: 03: Old Shinji Room
+[SYS-2206]
+JP: 02：ダイニングキッチン
+EN: 02: Dining Kitchen
+[SYS-2207]
+JP: 01：リビング
+EN: 01: Living Room
+[SYS-2208]
+JP: やっぱやめた。
+EN: Never mind.
+[SYS-2209]
+JP: ダミーテキスト(欠番)
+EN: Dummy text (unused)
+[SYS-2210]
+JP: 体育祭（欠番）
+EN: Sports Day
+[SYS-2211]
+JP: プールで泳ぐ(欠番)
+EN: Swim in Pool (Del)
+[SYS-2212]
+JP: あなたはパイロットですか？　Ｙ／Ｎ
+EN: Are you a pilot? Y/N
+[SYS-2213]
+JP: ＜終了＞
+EN: <End>
+[SYS-2214]
+JP: ジュース8
+EN: Juice 8
+[SYS-2215]
+JP: ジュース7
+EN: Juice 7
+[SYS-2216]
+JP: ジュース6
+EN: Juice 6
+[SYS-2217]
+JP: ジュース5
+EN: Juice 5
+[SYS-2218]
+JP: ジュース4
+EN: Juice 4
+[SYS-2219]
+JP: ジュース3
+EN: Juice 3
+[SYS-2220]
+JP: ジュース2
+EN: Juice 2
+[SYS-2221]
+JP: レイの鏡の向こう：照明スイッチ
+EN: Rei Mirror Side: Light Switch
+[SYS-2222]
+JP: レイの部屋：照明スイッチ
+EN: Rei's Room: Light Switch
+[SYS-2223]
+JP: レイキッチン：照明スイッチ
+EN: Rei Kitchen: Light Switch
+[SYS-2224]
+JP: レイ風呂：照明スイッチ
+EN: Rei Bath: Light Switch
+[SYS-2225]
+JP: ミサトの部屋：照明スイッチ
+EN: Misato's Room: Light Switch
+[SYS-2226]
+JP: 客間：照明スイッチ
+EN: Guest Rm: Light Switch
+[SYS-2227]
+JP: 納戸：照明スイッチ
+EN: Closet: Light Switch
+[SYS-2228]
+JP: ミサトキッチン：照明スイッチ
+EN: Misato Kitchen: Light Switch
+[SYS-2229]
+JP: リビング：照明スイッチ
+EN: Living: Light Switch
+[SYS-2230]
+JP: テレビの台
+EN: TV Stand
+[SYS-2231]
+JP: レイマンション：照明スイッチ
+EN: Rei's Apt: Light Switch
+[SYS-2232]
+JP: ミサトマンション：照明スイッチ
+EN: Misato's Apt: Light Switch
+[SYS-2233]
+JP: 学校ノートＰＣ：トウジ
+EN: School Note PC: Toji
+[SYS-2234]
+JP: 学校ノートＰＣ：シンジ
+EN: School Note PC: Shinji
+[SYS-2235]
+JP: 学校ノートＰＣ：ケンスケ
+EN: School Note PC: Kensuke
+[SYS-2236]
+JP: 学校ノートＰＣ：アスカ
+EN: School Note PC: Asuka
+[SYS-2237]
+JP: 学校ノートＰＣ：ヒカリ
+EN: School Note PC: Hikari
+[SYS-2238]
+JP: ミサト冷蔵庫の光
+EN: Misato's Fridge Light
+[SYS-2239]
+JP: 学校のイス：トウジ
+EN: School Chair: Toji
+[SYS-2240]
+JP: 学校のイス：シンジ
+EN: School Chair: Shinji
+[SYS-2241]
+JP: 学校のイス：ケンスケ
+EN: School Chair: Kensuke
+[SYS-2242]
+JP: 学校のイス：アスカ
+EN: School Chair: Asuka
+[SYS-2243]
+JP: 学校のイス：ヒカリ
+EN: School Chair: Hikari
+[SYS-2244]
+JP: 食事：ネルフ添え物30
+EN: Meal: NERV Side 30
+[SYS-2245]
+JP: 食事：ネルフ添え物29
+EN: Meal: NERV Side 29
+[SYS-2246]
+JP: 食事：ネルフ添え物28
+EN: Meal: NERV Side 28
+[SYS-2247]
+JP: 食事：ネルフ添え物27
+EN: Meal: NERV Side 27
+[SYS-2248]
+JP: 食事：ネルフ添え物26
+EN: Meal: NERV Side 26
+[SYS-2249]
+JP: 食事：ネルフ添え物25
+EN: Meal: NERV Side 25
+[SYS-2250]
+JP: 食事：ネルフ添え物24
+EN: Meal: NERV Side 24
+[SYS-2251]
+JP: 食事：ネルフ添え物23
+EN: Meal: NERV Side 23
+[SYS-2252]
+JP: 食事：ネルフ添え物22
+EN: Meal: NERV Side 22
+[SYS-2253]
+JP: 食事：ネルフ添え物21
+EN: Meal: NERV Side 21
+[SYS-9303]
+JP: 食事：ネルフ添え物21
+EN: Yeah, he's really a cheerful guy↵underneath, isn't he.
+[SYS-2254]
+JP: 食事：ネルフ添え物20
+EN: Meal: NERV Side 20
+[SYS-2255]
+JP: 食事：ネルフ添え物19
+EN: Meal: NERV Side 19
+[SYS-2256]
+JP: 食事：ネルフ添え物18
+EN: Meal: NERV Side 18
+[SYS-9301]
+JP: 食事：ネルフ添え物18
+EN: AT is like a mood. Fun things↵raise it, unpleasant things lower↵it. But moods fade over time.▽↵That's why AT changes on↵its own. It returns to↵your "neutral" AT value.
+[SYS-2257]
+JP: 食事：ネルフ添え物17
+EN: Meal: NERV Side 17
+[SYS-2258]
+JP: 食事：ネルフ添え物16
+EN: Meal: NERV Side 16
+[SYS-2259]
+JP: 食事：ネルフ添え物15
+EN: Meal: NERV Side 15
+[SYS-2260]
+JP: 食事：ネルフ添え物14
+EN: Meal: NERV Side 14
+[SYS-2261]
+JP: 食事：ネルフ添え物13
+EN: Meal: NERV Side 13
+[SYS-2262]
+JP: 食事：ネルフ添え物12
+EN: Meal: NERV Side 12
+[SYS-2263]
+JP: 食事：ネルフ添え物11
+EN: Meal: NERV Side 11
+[SYS-2264]
+JP: 食事：ネルフ添え物10
+EN: Meal: NERV Side 10
+[SYS-2265]
+JP: 食事：ネルフ添え物09
+EN: Meal: NERV Side 09
+[SYS-2266]
+JP: 食事：ネルフ添え物08
+EN: Meal: NERV Side 08
+[SYS-2267]
+JP: 食事：ネルフ添え物07
+EN: Meal: NERV Side 07
+[SYS-9302]
+JP: 食事：ネルフ添え物07
+EN: Shinji-kun, that's phantom↵pain! Unit-01 still has↵durability, stay calm!
+[SYS-2268]
+JP: 食事：ネルフ添え物06
+EN: Meal: NERV Side 06
+[SYS-2269]
+JP: 食事：ネルフ添え物05
+EN: Meal: NERV Side 05
+[SYS-2270]
+JP: 食事：ネルフ添え物04
+EN: Meal: NERV Side 04
+[SYS-2271]
+JP: 食事：ネルフ添え物03
+EN: Meal: NERV Side 03
+[SYS-2272]
+JP: 食事：ネルフ添え物02
+EN: Meal: NERV Side 02
+[SYS-2273]
+JP: 食事：ネルフ添え物01
+EN: Meal: NERV Side 01
+[SYS-2274]
+JP: 食事：ミサト添え物08
+EN: Meal: Misato Side 08
+[SYS-2275]
+JP: 食事：ミサト添え物07
+EN: Meal: Misato Side 07
+[SYS-2276]
+JP: 食事：ミサト添え物06
+EN: Meal: Misato Side 06
+[SYS-2277]
+JP: 食事：ミサト添え物05
+EN: Meal: Misato Side 05
+[SYS-2278]
+JP: 食事：ミサト添え物04
+EN: Meal: Misato Side 04
+[SYS-2279]
+JP: 食事：ミサト添え物03
+EN: Meal: Misato Side 03
+[SYS-2280]
+JP: 食事：ミサト添え物02
+EN: Meal: Misato Side 02
+[SYS-2281]
+JP: 食事：ミサト添え物01
+EN: Meal: Misato Side 01
+[SYS-2282]
+JP: 食事：残り物08
+EN: Meal: Extras 08
+[SYS-2283]
+JP: 食事：残り物07
+EN: Meal: Extras 07
+[SYS-2284]
+JP: 食事：残り物06
+EN: Meal: Extras 06
+[SYS-2285]
+JP: 食事：残り物05
+EN: Meal: Extras 05
+[SYS-2286]
+JP: 食事：残り物04
+EN: Meal: Extras 04
+[SYS-2287]
+JP: 食事：残り物03
+EN: Meal: Extras 03
+[SYS-2288]
+JP: 食事：残り物02
+EN: Meal: Extras 02
+[SYS-2289]
+JP: 食事：残り物01
+EN: Meal: Extras 01
+[SYS-2290]
+JP: 食事：レンジでチン08
+EN: Meal: Microwave 08
+[SYS-2291]
+JP: 食事：レンジでチン07
+EN: Meal: Microwave 07
+[SYS-2292]
+JP: 食事：レンジでチン06
+EN: Meal: Microwave 06
+[SYS-2293]
+JP: 食事：レンジでチン05
+EN: Meal: Microwave 05
+[SYS-2294]
+JP: 食事：レンジでチン04
+EN: Meal: Microwave 04
+[SYS-2295]
+JP: 食事：レンジでチン03
+EN: Meal: Microwave 03
+[SYS-2296]
+JP: 食事：レンジでチン02
+EN: Meal: Microwave 02
+[SYS-2297]
+JP: 食事：レンジでチン01
+EN: Meal: Microwave 01
+[SYS-2298]
+JP: 食事：おかず２品08
+EN: Meal: 2 Sides 08
+[SYS-2299]
+JP: 食事：おかず２品07
+EN: Meal: 2 Sides 07
+[SYS-2300]
+JP: 食事：おかず２品06
+EN: Meal: 2 Sides 06
+[SYS-2301]
+JP: 食事：おかず２品05
+EN: Meal: 2 Sides 05
+[SYS-2302]
+JP: 食事：おかず２品04
+EN: Meal: 2 Sides 04
+[SYS-2303]
+JP: 食事：おかず２品03
+EN: Meal: 2 Sides 03
+[SYS-2304]
+JP: 食事：おかず２品02
+EN: Meal: 2 Sides 02
+[SYS-2305]
+JP: 食事：おかず２品01
+EN: Meal: 2 Sides 01
+[SYS-2306]
+JP: 食事：おかず１品08
+EN: Meal: 1 Side 08
+[SYS-2307]
+JP: 食事：おかず１品07
+EN: Meal: 1 Side 07
+[SYS-2308]
+JP: 食事：おかず１品06
+EN: Meal: 1 Side 06
+[SYS-2309]
+JP: 食事：おかず１品05
+EN: Meal: 1 Side 05
+[SYS-2310]
+JP: 食事：おかず１品04
+EN: Meal: 1 Side 04
+[SYS-2311]
+JP: 食事：おかず１品03
+EN: Meal: 1 Side 03
+[SYS-2312]
+JP: 食事：おかず１品02
+EN: Meal: 1 Side 02
+[SYS-2313]
+JP: 食事：おかず１品01
+EN: Meal: 1 Side 01
+[SYS-2314]
+JP: 食事：のり定食30
+EN: Meal: Nori Set 30
+[SYS-2315]
+JP: 食事：のり定食29
+EN: Meal: Nori Set 29
+[SYS-2316]
+JP: 食事：のり定食28
+EN: Meal: Nori Set 28
+[SYS-2317]
+JP: 食事：のり定食27
+EN: Meal: Nori Set 27
+[SYS-2318]
+JP: 食事：のり定食26
+EN: Meal: Nori Set 26
+[SYS-2319]
+JP: 食事：のり定食25
+EN: Meal: Nori Set 25
+[SYS-2320]
+JP: 食事：のり定食24
+EN: Meal: Nori Set 24
+[SYS-2321]
+JP: 食事：のり定食23
+EN: Meal: Nori Set 23
+[SYS-2322]
+JP: 食事：のり定食22
+EN: Meal: Nori Set 22
+[SYS-2323]
+JP: 食事：のり定食21
+EN: Meal: Nori Set 21
+[SYS-2324]
+JP: 食事：のり定食20
+EN: Meal: Nori Set 20
+[SYS-2325]
+JP: 食事：のり定食19
+EN: Meal: Nori Set 19
+[SYS-2326]
+JP: 食事：のり定食18
+EN: Meal: Nori Set 18
+[SYS-2327]
+JP: 食事：のり定食17
+EN: Meal: Nori Set 17
+[SYS-2328]
+JP: 食事：のり定食16
+EN: Meal: Nori Set 16
+[SYS-2329]
+JP: 食事：のり定食15
+EN: Meal: Nori Set 15
+[SYS-2330]
+JP: 食事：のり定食14
+EN: Meal: Nori Set 14
+[SYS-2331]
+JP: 食事：のり定食13
+EN: Meal: Nori Set 13
+[SYS-2332]
+JP: 食事：のり定食12
+EN: Meal: Nori Set 12
+[SYS-2333]
+JP: 食事：のり定食11
+EN: Meal: Nori Set 11
+[SYS-2334]
+JP: 食事：のり定食10
+EN: Meal: Nori Set 10
+[SYS-2335]
+JP: 食事：のり定食09
+EN: Meal: Nori Set 09
+[SYS-2336]
+JP: 食事：のり定食08
+EN: Meal: Nori Set 08
+[SYS-2337]
+JP: 食事：のり定食07
+EN: Meal: Nori Set 07
+[SYS-2338]
+JP: 食事：のり定食06
+EN: Meal: Nori Set 06
+[SYS-2339]
+JP: 食事：のり定食05
+EN: Meal: Nori Set 05
+[SYS-2340]
+JP: 食事：のり定食04
+EN: Meal: Nori Set 04
+[SYS-2341]
+JP: 食事：のり定食03
+EN: Meal: Nori Set 03
+[SYS-2342]
+JP: 食事：のり定食02
+EN: Meal: Nori Set 02
+[SYS-2343]
+JP: 食事：のり定食01
+EN: Meal: Nori Set 01
+[SYS-2344]
+JP: 食事：目玉焼き定食30
+EN: Meal: Fried Egg Set 30
+[SYS-2345]
+JP: 食事：目玉焼き定食29
+EN: Meal: Fried Egg Set 29
+[SYS-2346]
+JP: 食事：目玉焼き定食28
+EN: Meal: Fried Egg Set 28
+[SYS-2347]
+JP: 食事：目玉焼き定食27
+EN: Meal: Fried Egg Set 27
+[SYS-2348]
+JP: 食事：目玉焼き定食26
+EN: Meal: Fried Egg Set 26
+[SYS-2349]
+JP: 食事：目玉焼き定食25
+EN: Meal: Fried Egg Set 25
+[SYS-2350]
+JP: 食事：目玉焼き定食24
+EN: Meal: Fried Egg Set 24
+[SYS-2351]
+JP: 食事：目玉焼き定食23
+EN: Meal: Fried Egg Set 23
+[SYS-2352]
+JP: 食事：目玉焼き定食22
+EN: Meal: Fried Egg Set 22
+[SYS-2353]
+JP: 食事：目玉焼き定食21
+EN: Meal: Fried Egg Set 21
+[SYS-2354]
+JP: 食事：目玉焼き定食20
+EN: Meal: Fried Egg Set 20
+[SYS-2355]
+JP: 食事：目玉焼き定食19
+EN: Meal: Fried Egg Set 19
+[SYS-2356]
+JP: 食事：目玉焼き定食18
+EN: Meal: Fried Egg Set 18
+[SYS-2357]
+JP: 食事：目玉焼き定食17
+EN: Meal: Fried Egg Set 17
+[SYS-2358]
+JP: 食事：目玉焼き定食16
+EN: Meal: Fried Egg Set 16
+[SYS-2359]
+JP: 食事：目玉焼き定食15
+EN: Meal: Fried Egg Set 15
+[SYS-2360]
+JP: 食事：目玉焼き定食14
+EN: Meal: Fried Egg Set 14
+[SYS-2361]
+JP: 食事：目玉焼き定食13
+EN: Meal: Fried Egg Set 13
+[SYS-2362]
+JP: 食事：目玉焼き定食12
+EN: Meal: Fried Egg Set 12
+[SYS-2363]
+JP: 食事：目玉焼き定食11
+EN: Meal: Fried Egg Set 11
+[SYS-2364]
+JP: 食事：目玉焼き定食10
+EN: Meal: Fried Egg Set 10
+[SYS-2365]
+JP: 食事：目玉焼き定食09
+EN: Meal: Fried Egg Set 09
+[SYS-2366]
+JP: 食事：目玉焼き定食08
+EN: Meal: Fried Egg Set 08
+[SYS-2367]
+JP: 食事：目玉焼き定食07
+EN: Meal: Fried Egg Set 07
+[SYS-2368]
+JP: 食事：目玉焼き定食06
+EN: Meal: Fried Egg Set 06
+[SYS-2369]
+JP: 食事：目玉焼き定食05
+EN: Meal: Fried Egg Set 05
+[SYS-2370]
+JP: 食事：目玉焼き定食04
+EN: Meal: Fried Egg Set 04
+[SYS-2371]
+JP: 食事：目玉焼き定食03
+EN: Meal: Fried Egg Set 03
+[SYS-2372]
+JP: 食事：目玉焼き定食02
+EN: Meal: Fried Egg Set 02
+[SYS-2373]
+JP: 食事：目玉焼き定食01
+EN: Meal: Fried Egg Set 01
+[SYS-2374]
+JP: 食事：ネルフA定食30
+EN: Meal: NERV Set A 30
+[SYS-2375]
+JP: 食事：ネルフA定食29
+EN: Meal: NERV Set A 29
+[SYS-2376]
+JP: 食事：ネルフA定食28
+EN: Meal: NERV Set A 28
+[SYS-2377]
+JP: 食事：ネルフA定食27
+EN: Meal: NERV Set A 27
+[SYS-2378]
+JP: 食事：ネルフA定食26
+EN: Meal: NERV Set A 26
+[SYS-2379]
+JP: 食事：ネルフA定食25
+EN: Meal: NERV Set A 25
+[SYS-2380]
+JP: 食事：ネルフA定食24
+EN: Meal: NERV Set A 24
+[SYS-2381]
+JP: 食事：ネルフA定食23
+EN: Meal: NERV Set A 23
+[SYS-2382]
+JP: 食事：ネルフA定食22
+EN: Meal: NERV Set A 22
+[SYS-2383]
+JP: 食事：ネルフA定食21
+EN: Meal: NERV Set A 21
+[SYS-2384]
+JP: 食事：ネルフA定食20
+EN: Meal: NERV Set A 20
+[SYS-2385]
+JP: 食事：ネルフA定食19
+EN: Meal: NERV Set A 19
+[SYS-2386]
+JP: 食事：ネルフA定食18
+EN: Meal: NERV Set A 18
+[SYS-2387]
+JP: 食事：ネルフA定食17
+EN: Meal: NERV Set A 17
+[SYS-2388]
+JP: 食事：ネルフA定食16
+EN: Meal: NERV Set A 16
+[SYS-2389]
+JP: 食事：ネルフA定食15
+EN: Meal: NERV Set A 15
+[SYS-2390]
+JP: 食事：ネルフA定食14
+EN: Meal: NERV Set A 14
+[SYS-2391]
+JP: 食事：ネルフA定食13
+EN: Meal: NERV Set A 13
+[SYS-2392]
+JP: 食事：ネルフA定食12
+EN: Meal: NERV Set A 12
+[SYS-2393]
+JP: 食事：ネルフA定食11
+EN: Meal: NERV Set A 11
+[SYS-2394]
+JP: 食事：ネルフA定食10
+EN: Meal: NERV Set A 10
+[SYS-2395]
+JP: 食事：ネルフA定食09
+EN: Meal: NERV Set A 09
+[SYS-2396]
+JP: 食事：ネルフA定食08
+EN: Meal: NERV Set A 08
+[SYS-2397]
+JP: 食事：ネルフA定食07
+EN: Meal: NERV Set A 07
+[SYS-2398]
+JP: 食事：ネルフA定食06
+EN: Meal: NERV Set A 06
+[SYS-2399]
+JP: 食事：ネルフA定食05
+EN: Meal: NERV Set A 05
+[SYS-2400]
+JP: 食事：ネルフA定食04
+EN: Meal: NERV Set A 04
+[SYS-2401]
+JP: 食事：ネルフA定食03
+EN: Meal: NERV Set A 03
+[SYS-2402]
+JP: 食事：ネルフA定食02
+EN: Meal: NERV Set A 02
+[SYS-2403]
+JP: 食事：ネルフA定食01
+EN: Meal: NERV Set A 01
+[SYS-2404]
+JP: 食事：ネルフ豪華定食30
+EN: Meal: NERV Deluxe 30

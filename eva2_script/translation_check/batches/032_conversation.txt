@@ -1,0 +1,1090 @@
+### (continued) IM0010  答える   [Conversation]
+[IM0010-0335] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 何となく…、つらい気分なんだ。
+EN: Somehow... I'm feeling pained.
+[IM0010-0336] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: ちょっと、何となしに↵つらいような気分なんです…。
+EN: I'm feeling a little pained,↵somehow...
+[IM0010-0337] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ちょっと、何となしに↵つらいような気分なんだ…。
+EN: I'm feeling a little pained,↵somehow...
+[IM0010-0338] Kaji -> Gendo / Fuyutsuki
+JP: そうですね…。↵多少、今はつらい気分ですよ。
+EN: Well... I'm in a bit of↵a pained mood right now.
+[IM0010-0339] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そうだな…。↵多少、今はつらい気分だな。
+EN: Well... I'm in a bit of↵a pained mood right now.
+[IM0010-0340] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: つらい気分…。↵何となく…ですけど。
+EN: A pained mood...↵I'm feeling a bit pained, somehow.
+[IM0010-0341] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: つらい気分…。↵何となーく、つらい気分なの。
+EN: A pained mood...↵I'm feeling a bit pained, somehow.
+[IM0010-0342] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 何か、布団の中から出たない↵ような…、少し、つらい気分ですわ。
+EN: It's like... I don't want↵to get out of bed... I'm↵feeling a bit pained.
+[IM0010-0343] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 何か…、布団の中から出たない↵ような…、少しつらい気分やわ。
+EN: It's like... I don't want↵to get out of bed... I'm↵feeling a bit pained.
+[IM0010-0344] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 何も考えたくないような…、↵ちょっと、つらい気分なんです…。
+EN: It's like I don't want to↵think about anything...↵I'm feeling a bit pained...
+[IM0010-0345] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 何も考えたくないような…、↵ちょっと、つらい気分なんだ…。
+EN: It's like I don't want to↵think about anything...↵I'm feeling a bit pained...
+[IM0010-0346] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: いつもよりは…、↵今は、何だかつらい気分です…。
+EN: More than usual... I guess I'm↵in a bit of a pained mood now...
+[IM0010-0347] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: いつもよりは…、↵今は何だかつらい気分なのかな…。
+EN: More than usual... I guess I'm↵in a bit of a pained mood now...
+[IM0010-0348] Pen Pen -> anyone
+JP: クゥ～ゥ、クュ。$m↵ペンペンは、↵何となくつらい気分のようだ。
+EN: Kuu~uu, kyu.$m↵Pen-Pen seems to be in a↵somewhat pained mood.
+[IM0010-0349] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: ちょっとだけ、緊張してます。
+EN: I'm just a little nervous.
+[IM0010-0350] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ちょっとだけ、緊張しているよ。
+EN: I'm just a little nervous.
+[IM0010-0351] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 少し緊張しています。↵でも、全然平気です。
+EN: I'm a little nervous.↵But I'm totally fine.
+[IM0010-0352] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 少し緊張してる…。↵な～んてね、全然平気よ。
+EN: I'm a little nervous...↵Just kidding, I'm totally fine.
+[IM0010-0353] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: いつもより、脈拍が早いので↵少し緊張していると思います。
+EN: My pulse is faster than usual,↵so I think I'm a bit nervous.
+[IM0010-0354] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: いつもより脈が早いわ。↵…少し、緊張しているんだと思う。
+EN: My pulse is faster than usual.↵...I think I'm a bit nervous.
+[IM0010-0355] Misato -> Gendo / Fuyutsuki
+JP: 少し緊張しています。↵気にするほどではないので、↵大丈夫ですが…。
+EN: I'm a little nervous.↵It's not enough to worry about,↵so I'm fine...
+[IM0010-0356] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 少し緊張しているみたい。↵気にするほどじゃないから、↵大丈夫よ…。
+EN: I seem a little nervous.↵It's not enough to worry about,↵so I'm fine...
+[IM0010-0357] Gendo -> anyone
+JP: 少し緊張している。
+EN: I'm a little nervous.
+[IM0010-0358] Fuyutsuki -> anyone
+JP: ああ、少し緊張しているかも↵しれない。
+EN: Ah, I might be a↵little nervous.
+[IM0010-0359] Ritsuko -> Gendo / Fuyutsuki
+JP: 少し…、緊張しています。
+EN: I'm a little... nervous.
+[IM0010-0360] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 少し…、緊張してるわ。
+EN: I'm a little... nervous.
+[IM0010-0361] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: こう、ちょっと…、↵少し緊張している感じですね。
+EN: Well, a bit...↵I guess I feel a little nervous.
+[IM0010-0362] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: こう、ちょっと…、↵少し、緊張している感じかな。
+EN: Well, a bit...↵I guess I feel a little nervous.
+[IM0010-0363] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: 落ち着かないような感じ…、↵少し、緊張していますから…。
+EN: I feel a bit restless...↵Because I'm a little nervous...
+[IM0010-0364] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 落ち着かないような感じ…、↵少し、緊張しているからね…。
+EN: I feel a bit restless...↵Because I'm a little nervous...
+[IM0010-0365] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: そんなに…じゃないんですけど、↵ちょっと緊張していますね。
+EN: It's not that much, but↵I'm a little nervous.
+[IM0010-0366] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そんなに…じゃないんだけど、↵ちょっと緊張しているよ。
+EN: It's not that much, but↵I'm a little nervous.
+[IM0010-0367] Kaji -> Gendo / Fuyutsuki
+JP: そうですね、↵多少、緊張しています。
+EN: Well,↵I am somewhat nervous.
+[IM0010-0368] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そうだな、↵多少、緊張しているかもな。
+EN: Well,↵I might be somewhat nervous.
+[IM0010-0369] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 少し…、緊張しています。
+EN: I'm a little nervous.
+[IM0010-0370] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 少し…、緊張しているかな。
+EN: I guess... I'm a little nervous.
+[IM0010-0371] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 少し、緊張しとります。↵嫌な感じはないです。
+EN: I'm a bit nervous.↵It doesn't feel bad.
+[IM0010-0372] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 少し緊張しとるわ。↵嫌な感じは、せえへんけどな。
+EN: I'm a bit nervous.↵It doesn't feel bad, though.
+[IM0010-0373] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: ちょこっとだけ、緊張してます。
+EN: I'm a tiny bit nervous.
+[IM0010-0374] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ちょこっとだけ、緊張してるかな。
+EN: I'm a tiny bit nervous.
+[IM0010-0375] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 少し緊張しています。↵いい感じですよ…。
+EN: I'm a little nervous.↵It feels good...
+[IM0010-0376] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 少し緊張しているけれど、↵いい感じだよ…。
+EN: I'm a little nervous, but↵it feels good...
+[IM0010-0377] Pen Pen -> anyone
+JP: グワッ。$m↵ペンペンは、↵少し緊張しているようだ。
+EN: Gwa.$m↵Pen-Pen seems to be↵a little nervous.
+[IM0010-0378] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: ちょっと、↵おかしな気分なんです。↵顔が赤くなって…。
+EN: I feel a bit...↵strange. My face↵is turning red...
+[IM0010-0379] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ちょっと、↵おかしな気分なんだよ。↵顔が赤くなって…。
+EN: I feel a bit...↵strange. My face↵is turning red...
+[IM0010-0380] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 胸が苦しいような…。↵でも、この気持ちに浸ってたい↵ような、不思議な心地いい感じ。
+EN: My chest feels tight...↵But, I want to bask in this↵strange, pleasant feeling.
+[IM0010-0381a] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu
+JP: 胸が苦しいの…。でも、↵この気持ちに浸ってたいような↵不思議な心地いい感じもする…。
+EN: My chest feels tight... But,↵I feel like I want to bask in↵this strange, pleasant feeling...
+[IM0010-0381b] Asuka -> Pen Pen
+JP: 胸が苦しいの…。でも、↵この気持ちに浸ってたいような↵不思議な心地いい感じもする…。
+EN: My heart feels tight... But,↵I feel like I want to bask in↵this strange, pleasant feeling...
+[IM0010-0382] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: どきどきして、もやもやする…。↵押さえのきかない、↵もう一人の自分がいる感じです。
+EN: Heart's pounding, feeling hazy...↵It feels like there's another me↵I can't control.
+[IM0010-0383] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: どきどきして、もやもやして…。↵押さえのきかないもう一人の自分が↵いる感じ。…嫌な気持ちじゃない。
+EN: Heart's pounding, feeling↵hazy... It feels like there's$n↵another me I can't control...↵It's not a bad feeling.
+[IM0010-0384] Misato -> Gendo / Fuyutsuki
+JP: そういえば、↵少し、気恥ずかしい感じが…。↵どうしたのかしら、私…。
+EN: Come to think of it,↵I feel a bit self-conscious...↵I wonder what's wrong with me...
+[IM0010-0385] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そういえば、↵少し、気恥ずかしい感じ…。↵私ってばどうしたのかしら…。
+EN: Come to think of it,↵I feel a bit self-conscious...↵I wonder what's wrong with me...
+[IM0010-0386] Gendo -> anyone
+JP: 心中に感情が生じて広がる感じだ。
+EN: Emotions are rising and↵spreading in my heart.
+[IM0010-0387] Fuyutsuki -> anyone
+JP: この歳になって、このような感情を↵持つ事はないと思っていたが…。↵恥ずかしいような気持ちだよ。
+EN: I didn't think I'd have these↵emotions at my age...↵I feel quite embarrassed.
+[IM0010-0388] Ritsuko -> Gendo / Fuyutsuki
+JP: 何だか自然と、↵照れくさい感じに↵なってしまうんです…。
+EN: I just naturally end up↵feeling self-conscious...
+[IM0010-0389] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 何だか自然と、↵照れくさい感じに↵なってしまうの…。
+EN: I just naturally end up↵feeling self-conscious...
+[IM0010-0390] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: ワクワクするような感じで、↵はにかんじゃうような気持ちです。
+EN: I'm feeling excited, like I want↵to be shy...
+[IM0010-0391] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ワクワクするような感じで、↵はにかんじゃうような気持ちなの。↵…ウフフ。
+EN: I'm feeling excited, like I want↵to be shy... Hehe.
+[IM0010-0392] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: 何だか、恥かしくって…、↵決まりが悪い感じですね。
+EN: I feel so embarrassed...↵It's quite awkward.
+[IM0010-0393] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 何だか恥かしくって…、↵決まりが悪い感じだよ。
+EN: I feel so embarrassed...↵It's quite awkward.
+[IM0010-0394] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: 少々、照れくさいような↵変な気持ちです。
+EN: I'm feeling a bit shy↵and strange.
+[IM0010-0395] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 少々、照れくさいような↵変な気持ちなんだよ。
+EN: I'm feeling a bit shy↵and strange.
+[IM0010-0396] Kaji -> Gendo / Fuyutsuki
+JP: いや、顔に出ていないか↵気になるんですけど…。↵…こう、気恥ずかしい気持ちがして。
+EN: I'm worried it's showing↵on my face...↵...I feel so self-conscious.
+[IM0010-0397] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: いや、顔に出ていないか↵気になるんだけど…。↵…こう、気恥ずかしい気持ちなんだ。
+EN: I'm worried it's showing↵on my face...↵...I feel so self-conscious.
+[IM0010-0398] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: その…少し、恥ずかしい気持ちです。↵フワフワしたような、変な気持ち。
+EN: Um... I'm feeling a little↵shy. It's a strange,↵light and fluffy feeling.
+[IM0010-0399] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: その…、少し恥ずかしい気持ちなの。↵フワフワしたような、変な気持ち。
+EN: Um... I'm feeling a little↵shy. It's a strange,↵light and fluffy feeling.
+[IM0010-0400] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 何ちゅうか、照れくさいような、↵くすぐったいような感じですわ。
+EN: How should I put it... I feel shy,↵almost like I'm being tickled.
+[IM0010-0401] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 何ちゅうか、照れくさいような、↵くすぐったいような感じやわ。
+EN: How should I put it... I feel shy,↵almost like I'm being tickled.
+[IM0010-0402] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 何となく、浮き足立つ感じで。↵それから、↵少し恥ずかしい気持ちなのかな。
+EN: I'm feeling a bit restless.↵Maybe I'm also a little shy.
+[IM0010-0403] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: …浮き足立つっていうのかな。↵何だろう、やっぱり少し恥ずかしい↵気持ちもあるみたいだし…。
+EN: I guess you could say I'm↵restless. For some reason,↵I feel a bit shy too...
+[IM0010-0404] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: ちょっとだけ、↵気恥ずかしい気持ちなんです。↵でも、ワクワクするんです。
+EN: I feel just a tiny↵bit self-conscious.↵But I'm also excited.
+[IM0010-0405] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ちょっとだけ気恥ずかしい気持ち。↵でも、ワクワクするんだ。
+EN: I feel just a tiny↵bit self-conscious.↵But I'm also excited.
+[IM0010-0406] Pen Pen -> anyone
+JP: グュ～ァァ～！！↵グュァ、グュァ、グュァッ！！$m↵ペンペンは、少し発情気味のようだ。
+EN: Gyoooaaaa!! Gya, gya, gyatt!!$m↵Pen-Pen seems to be↵a little bit in heat.
+[IM0010-0407] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 難しいですね…。↵自分でもこう、今どんな気持ちか↵よくわからないんです…。
+EN: It's difficult...↵I'm not even sure how I'm feeling↵right now myself...
+[IM0010-0408] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 難しいな…。↵自分でもこう、今どんな気持ちか↵よくわからないんだ…。
+EN: It's difficult...↵I'm not even sure how I'm feeling↵right now myself...
+[IM0010-0409] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 今の気分、…今の…気分？↵どうでしょう？↵自分でもよくわかりません…。
+EN: My current mood? ...Current...↵mood... I wonder. I don't↵really know myself...
+[IM0010-0410] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 今の気分？　…今の…気分…。↵どうなんだろう？↵自分でもよくわからないもん…。
+EN: My current mood? ...Current...↵mood... I wonder. I don't↵really know myself...
+[IM0010-0411] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 今は…、今は、複雑な気持ち…。↵うまく言えません…。
+EN: Right now... I have complex↵feelings right now... I can't↵put it into words well...
+[IM0010-0412] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 今は…、今は複雑な気持ち…。↵うまく言えないわ…。
+EN: Right now... I have complex↵feelings right now... I can't↵put it into words well...
+[IM0010-0413] Misato -> Gendo / Fuyutsuki
+JP: うまくは言えないのですが、↵一言で言えるような、↵そんな単純な気分じゃないんです…。
+EN: I can't put it into words well,↵but it's not a simple mood that↵can be summed up in one word...
+[IM0010-0414] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: うまくは言えないんだけれど、↵一言で言えるような、↵そんな単純な気分じゃないのよ…。
+EN: I can't put it into words well,↵but it's not a simple mood that↵can be summed up in one word...
+[IM0010-0415] Gendo -> anyone
+JP: とても複雑な気分だ…。
+EN: I'm in a very complex mood...
+[IM0010-0416] Fuyutsuki -> anyone
+JP: せっかく聞いてくれたが、↵何と言っていいのか…。↵複雑な気分なんだよ…。
+EN: Thanks for asking, but I'm↵not sure what to say...↵I'm in a complex mood...
+[IM0010-0417] Ritsuko -> Gendo / Fuyutsuki
+JP: どう伝えればよいのでしょう？↵とにかく、複雑な気分なんです。
+EN: I wonder how I should↵convey it? Anyway, I'm↵just in a complex mood.
+[IM0010-0418] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: どう言えばいいのかしら？↵とにかく、複雑な気分なのよ。
+EN: I wonder how I should↵say it? Anyway, I'm↵just in a complex mood.
+[IM0010-0419] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 有り体に言えば、複雑…な気分です。↵それしか言いようがなくって。
+EN: To be frank, I guess I'm in↵a... complex mood. That's↵really the only way to say it.
+[IM0010-0420] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 有り体に言えば、複雑…な気分？↵それしか、言いようがなくって…。
+EN: To be frank, I guess I'm in a...↵complex mood? That's really↵the only way to say it...
+[IM0010-0421] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: 説明しにくいですね…。↵言ってしまえば、↵複雑な気持ちなんですけど…。
+EN: It's hard to explain...↵Put simply, it's a↵complex feeling, but...
+[IM0010-0422] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 説明しにくいね…。↵言ってしまえば、↵複雑な気持ちなんだけど…。
+EN: It's hard to explain...↵Put simply, it's a↵complex feeling, but...
+[IM0010-0423] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: どう、言い表したらいいか↵迷うんですけど…。↵複雑な気持ちなんですよ。
+EN: I'm unsure how to describe it...↵I'm in a complex mood.
+[IM0010-0424] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: どう、言い表したらいいか↵迷うんだけど…。↵複雑な気持ちなんだよ。
+EN: I'm unsure how to describe it...↵I'm in a complex mood.
+[IM0010-0425] Kaji -> Gendo / Fuyutsuki
+JP: 今ですか？↵その、何といいましょうか、↵複雑な気持ちなんですよ。
+EN: Right now?↵Um, how should I say...↵I'm in a complex mood.
+[IM0010-0426] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 今の気持ち？↵その、何というか…、↵複雑な気持ちなんだよ。
+EN: My current feelings?↵Um, how should I say...↵I'm in a complex mood.
+[IM0010-0427] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: こう言うと、適当に聞こえるかも↵しれませんが…、↵複雑な気持ちなんです。
+EN: This might sound casual,↵but... I'm in a complex mood.
+[IM0010-0428] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: こう言うと、適当に聞こえるかも↵しれないけど…、複雑な気持ちなの。
+EN: This might sound casual,↵but... I'm in a complex mood.
+[IM0010-0429] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 気分、気分…？↵なんちゅーか…その、↵複雑な気持ちなんですわ…。
+EN: My mood? Mood...↵well, how should I put it,↵I'm just in a complex mood...
+[IM0010-0430] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 気分？　気分…。↵なんちゅーかその、↵複雑な気持ちやわ…。
+EN: My mood? Mood...↵well, how should I put it,↵I'm just in a complex mood...
+[IM0010-0431] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: いい言葉が見付からないなぁ。↵とにかくこう、↵複雑な気持ちなんですよ。
+EN: I can't find the right words.↵Anyway, I'm just in a↵complex mood.
+[IM0010-0432] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: いい言葉が見付からないなぁ。↵とにかくこう、↵複雑な気持ちなんだよ。
+EN: I can't find the right words.↵Anyway, I'm just in a↵complex mood.
+[IM0010-0433a] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya
+JP: 複雑な気分です…。↵自分でもよくわからないような、↵複雑な気分なんです。
+EN: A complex mood...↵I'm in a complex mood that I↵don't even understand myself.
+[IM0010-0433b] Kaworu -> Hyuga / Aoba / Kaji
+JP: 複雑な気分です…。↵自分でもよくわからないような、↵複雑な気分なんです。
+EN: It's a complex mood...↵I'm in a complex mood that I don't↵even understand myself.
+[IM0010-0434a] Kaworu -> Shinji / Asuka / Rei
+JP: 複雑な気分…。↵自分でもよくわからないような、↵複雑な気分なんだよ。
+EN: A complex mood...↵I'm in a complex mood that I↵don't even understand myself.
+[IM0010-0434b] Kaworu -> Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 複雑な気分…。↵自分でもよくわからないような、↵複雑な気分なんだよ。
+EN: A complex mood...↵I'm in a complex mood that I don't↵even understand myself.
+[IM0010-0435] Pen Pen -> anyone
+JP: クェ…。$m↵ペンペンは、複雑な気持ちのようだ。
+EN: Kue...$m↵Pen-Pen seems to have↵complex feelings.
+[IM0010-0436] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: きっと…、↵心が弱いんだと思います。
+EN: I'm sure... it's because↵I have a weak heart.
+[IM0010-0437] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: きっと…、↵心が弱いんだと思うよ。
+EN: I'm sure... it's because↵I have a weak heart.
+[IM0010-0438] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 心が弱い感じですね。↵傷つきやすいし。
+EN: Isn't it because your heart is↵weak? You're quite easily hurt.
+[IM0010-0439] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 心が弱いんじゃないの？↵傷つきやすいしさぁ。
+EN: Isn't it because your↵heart is weak? You're quite↵easily hurt, after all.
+[IM0010-0440] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 心が、弱いんだと思います。
+EN: I think my heart is weak.
+[IM0010-0441] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 心が、弱いんだと思うの。
+EN: I think my heart is weak.
+[IM0010-0442] Misato -> Gendo / Fuyutsuki
+JP: そうですね、↵結構、心に弱いところが↵あるようですけど。
+EN: Well, it seems I have quite a↵few weak spots in my heart.
+[IM0010-0443] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そうね、↵結構、心に弱いところが↵あるみたいだけど。
+EN: Well, it seems I have quite a↵few weak spots in my heart.
+[IM0010-0444] Gendo -> anyone
+JP: あいつは、心が弱い。
+EN: That guy has a weak heart.
+[IM0010-0445a] Fuyutsuki -> Shinji
+JP: ああ、あいつは、↵弱い心の持ち主だよ。
+EN: Yeah, that guy possesses↵a weak heart.
+[IM0010-0445b] Fuyutsuki -> Asuka / Rei / Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ああ、あいつは、↵弱い心の持ち主だよ。
+EN: Yeah, that guy has a weak heart.
+[IM0010-0446] Ritsuko -> Gendo / Fuyutsuki
+JP: …あれは、↵心が弱いように思いますが…。
+EN: ...I think his heart↵is a bit weak, but...
+[IM0010-0447] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: …あれは、↵心が弱いように思うけれど…。
+EN: ...I think his heart is↵a bit weak, though...
+[IM0010-0448] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 心が、弱いんじゃないですか？↵そう思いますけど。
+EN: Isn't his heart weak?↵That's what I believe.
+[IM0010-0449] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 心が、弱いんじゃない？↵私は、そう思うんだけれど。
+EN: Isn't his heart weak? At↵least, that's what I think.
+[IM0010-0450] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: 心が弱いんでしょうね…。↵そういうところを、よく見ますが…。
+EN: He probably has a weak heart...↵I see signs of it often, anyway...
+[IM0010-0451] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 心が弱いんだろうな…。↵そういうところを、よく見るよ…。
+EN: He probably has a weak heart...↵I see signs of it often...
+[IM0010-0452] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: 心が弱いんじゃないかな？↵そう思いますけど…。
+EN: Maybe his heart is weak? That's↵what I think, at least...
+[IM0010-0453] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 心が弱いんじゃないかな？↵俺は、そう思うけどね…。
+EN: Maybe his heart is weak? That's↵what I think, at least...
+[IM0010-0454] Kaji -> Gendo / Fuyutsuki
+JP: 人より、心が弱いんですよ。↵とてももろい…。
+EN: His heart is weaker than↵most. It's very fragile...
+[IM0010-0455] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 人より心が弱いんだよ。↵とてももろい…。
+EN: His heart is weaker than↵most. It's very fragile...
+[IM0010-0456] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: ちょっと、心が弱いなって。↵そう思うんですけど…。
+EN: I just feel like his heart is a↵bit weak. That's my impression...
+[IM0010-0457] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ちょっと、心が弱いなって。↵そう思うんだけど…。
+EN: I just feel like his heart is a↵bit weak. That's my impression...
+[IM0010-0458] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 何かー…何か、ワシから見て、↵心が弱いんやと思うんですけど。
+EN: Well... as I see it, I reckon↵his heart is a bit weak.
+[IM0010-0459] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 何かなー、ワシから見て、↵心が弱いんやと思うんやけどな。
+EN: Well, as I see it, I reckon↵his heart is a bit weak.
+[IM0010-0460] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 繊細…というか、↵まあ、心が弱いんだと思います。
+EN: Fragile... or rather, well,↵I think his heart is weak.
+[IM0010-0461] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 繊細…というか、↵ま、心が弱いんだと思うよ。
+EN: Fragile... or rather, well,↵I think his heart is weak.
+[IM0010-0462] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 見た感じ、↵心が弱いんだと思いますけど。
+EN: From the looks of it, I↵think his heart is weak.
+[IM0010-0463] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 見た感じ、↵心が弱いんだと思うけど。
+EN: From the looks of it, I↵think his heart is weak.
+[IM0010-0464] Pen Pen -> anyone
+JP: クゥァ？$m↵ペンペンは、首を傾げた。
+EN: Kwaa?$m↵Pen Pen tilts his head.
+[IM0010-0465] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: もう、まるで駄目な感じですね。↵目も当てられませんよ。
+EN: It's just completely↵hopeless. I can't even look.
+[IM0010-0466] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: もう、まるで駄目な感じ。↵目も当てられないよ。
+EN: It's just completely↵hopeless. I can't even look.
+[IM0010-0467] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: もう、駄目なヤツなんですよ。↵そんなに気になるんですか？
+EN: He's just a hopeless guy. Are↵you really that interested?
+[IM0010-0468] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: もう、駄目なヤツよ～。↵そんなに気になるの？
+EN: He's just a hopeless guy. Are↵you really that interested?
+[IM0010-0469] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あまり気にもしません。↵駄目な印象ばかり受けます。
+EN: I don't really care. I only↵have a bad impression of him...
+[IM0010-0470] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あまり気にもしないわ。↵駄目な印象しかないもの…。
+EN: I don't really care. I only↵have a bad impression of him...
+[IM0010-0471] Misato -> Gendo / Fuyutsuki
+JP: 見た感じ、↵とにかく駄目というしか↵ない感じですね。
+EN: From the looks of it, I can↵only say he's just no good.
+[IM0010-0472] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 見た感じ、↵とにかく駄目というしか↵ない感じね。
+EN: From the looks of it, I can↵only say he's just no good.
+[IM0010-0473] Gendo -> anyone
+JP: 駄目な奴だ。
+EN: He's a hopeless guy.
+[IM0010-0474] Fuyutsuki -> anyone
+JP: ああ、あいつは、↵とにかく駄目な奴だ。
+EN: Yeah, he's just a hopeless guy,↵no matter how you look at it.
+[IM0010-0475] Ritsuko -> Gendo / Fuyutsuki
+JP: いい加減な…↵駄目な人という感じがします。
+EN: Irresponsible... he feels↵like a hopeless person.
+[IM0010-0476] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: いい加減な…↵駄目な人という感じがするわ。
+EN: Irresponsible... he feels↵like a hopeless person.
+[IM0010-0477] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: とにかく、駄目な人ですよ。
+EN: Anyway, he's a hopeless person.
+[IM0010-0478] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: とにかく、駄目な人よ。
+EN: Anyway, he's a hopeless person.
+[IM0010-0479] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: 何にしても、駄目な奴ですよ。
+EN: In any case, he's a hopeless guy.
+[IM0010-0480] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 何にしても、駄目な奴だよ。
+EN: In any case, he's a hopeless guy.
+[IM0010-0481] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: ああ、↵本当に駄目な奴だと思いますよ。
+EN: Yeah, I really think↵he's a hopeless guy.
+[IM0010-0482] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ああ、↵本当に駄目な奴だと思うよ。
+EN: Yeah, I really think↵he's a hopeless guy.
+[IM0010-0483] Kaji -> Gendo / Fuyutsuki
+JP: ああ、あれね…、↵あんな奴もそういませんよ。
+EN: Ah, that guy... you don't↵find many guys like that.
+[IM0010-0484] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ああ、あれね…、↵あんな奴もそういないよ。
+EN: Ah, that guy... you don't↵find many guys like that.
+[IM0010-0485] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: まるで、↵駄目な人って感じですけど…。
+EN: I feel like he's just a↵completely hopeless person...
+[IM0010-0486] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: まるで、↵駄目な人って感じがするけど…。
+EN: I feel like he's just a↵completely hopeless person...
+[IM0010-9097] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: まるで、↵駄目な人って感じがするけど…。
+EN: Everything is as reported.↵I have nothing more to state.
+[IM0010-0487] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: ああ、ホンマにアカン、↵駄目な奴っすわー。
+EN: Ah, he's really no↵good, a hopeless guy.
+[IM0010-0488] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ああ、ホンマにアカン、↵駄目な奴やわ。
+EN: Ah, he's really no↵good, a hopeless guy.
+[IM0010-0489] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: ああ、駄目駄目ですよ。↵本当に何をしても駄目なんですから。
+EN: Ah, no good, no good.↵Really, nothing I do works out.
+[IM0010-0490] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ああ、駄目駄目だよ。↵本当に何をしても駄目なんだから。
+EN: Ah, no good, no good.↵Really, nothing I do works out.
+[IM0010-9098] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ああ、駄目駄目だよ。↵本当に何をしても駄目なんだから。
+EN: I wonder what happened, they↵seemed in quite a rush...▽↵Maybe they're about to↵be late for something?
+[IM0010-0491] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あまり良くない印象しかないですね。↵何かいいところってありました？
+EN: I've only got a not-so-good↵impression. Did they↵have any good points?
+[IM0010-0492] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あまり良くない印象しかないね。↵何かいいところってあったかな？
+EN: I've only got a not-so-good↵impression. Did they↵have any good points?
+[IM0010-0494] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 普通の人ですよ。
+EN: They're an ordinary person.
+[IM0010-0495] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 普通の人だよ。
+EN: O-Oh, thank you.
+[IM0010-0496] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 普通の人なんじゃないですか？
+EN: They're an ordinary↵person, aren't they?
+[IM0010-0497] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 普通の人なんじゃない？
+EN: Thank you...
+[IM0010-0498] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 普通の人だと思いますけど。
+EN: I think they're an↵ordinary person, though.
+[IM0010-0499] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 普通の人だと思うけど。
+EN: ...Thank you.
+[IM0010-0500] Misato -> Gendo / Fuyutsuki
+JP: ああ、普通の人ですよ。
+EN: Ah, they're an ordinary person.
+[IM0010-0501] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ああ、普通の人よ。
+EN: Ah, an ordinary person.
+[IM0010-0502] Gendo -> anyone
+JP: 普通の人だ。
+EN: An ordinary person.
+[IM0010-0503] Fuyutsuki -> anyone
+JP: いや、普通の人だよ。
+EN: No, he's an ordinary person.
+[IM0010-0504] Ritsuko -> Gendo / Fuyutsuki
+JP: 別に、普通の人ですよ。
+EN: They're just an ordinary person.
+[IM0010-0505] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 別に、普通の人よ。
+EN: Just an ordinary person.
+[IM0010-0506] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: うーん、↵普通の人ですよ。
+EN: Hmm,↵they're an ordinary person.
+[IM0010-0507] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: うーん、↵普通の人みたいよ。
+EN: Hmm,↵they seem like an ordinary person.
+[IM0010-0509] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ああ、普通の人だよ。
+EN: Ah, they're an ordinary person.
+[IM0010-0510] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: ただの普通の人ですよ。
+EN: They're just an ordinary person.
+[IM0010-0511] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ただの普通の人だけど…。
+EN: Just an ordinary person, but...
+[IM0010-0512] Kaji -> Gendo / Fuyutsuki
+JP: 普通の人ですよ。↵何か、気になる事でも？
+EN: An ordinary person.↵Something on your mind?
+[IM0010-0513] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 普通の人だよ。↵何か、気になるのかい？
+EN: An ordinary person. Are↵you curious about them?
+[IM0010-0514] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: えっと、普通の人ですけど…。
+EN: Um, they're an↵ordinary person, but...
+[IM0010-0515] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: えっと、普通の人だけど…。
+EN: Um, they're an↵ordinary person, but...
+[IM0010-0516] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: はぁ？↵普通の人ですよ？
+EN: Huh? They're an↵ordinary person, y'know?
+[IM0010-0517] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: はぁ？↵普通の人やで？
+EN: Huh? They're an↵ordinary person, y'know?
+[IM0010-0518] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: どう見たって、普通の人ですけど。
+EN: No matter how you↵look at it, they're an↵ordinary person, though.
+[IM0010-0519] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: どう見たって、普通の人じゃん。
+EN: No matter how you look at it,↵they're an ordinary person.
+[IM0010-0520] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 僕は、普通の人だと↵思いますけど…。
+EN: I think they're an ordinary↵person, though...
+[IM0010-0521] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 僕は、普通の人と思うな。
+EN: I think they're an↵ordinary person.
+[IM0010-0523] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そうですね。↵なかなかの実力を持った人だと↵思いますよ。
+EN: That's right.↵I think they're someone with↵quite a bit of ability.
+[IM0010-0524] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そうだね。↵なかなかの実力を持った人だと↵思うよ。
+EN: That's right.↵I think they're someone with↵quite a bit of ability.
+[IM0010-0525] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 私は、↵結構やる人だと思いますけど…。
+EN: I think they're a↵pretty capable person...
+[IM0010-0526] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 私は、↵結構やる人だと思うけど。
+EN: I think they're↵pretty capable.
+[IM0010-0527] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 実力のある人だと思います。
+EN: I think they're a capable person.
+[IM0010-0528] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 実力を持った人だと思うわ。
+EN: I think they're someone↵with real ability.
+[IM0010-0529] Misato -> Gendo / Fuyutsuki
+JP: ええ、なかなかの実力者ですよ。
+EN: Yes, they're quite capable.
+[IM0010-0530] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ええ、なかなかの実力者よ。↵気になる？
+EN: Yes, quite capable.↵Curious?
+[IM0010-0531] Gendo -> anyone
+JP: 奴は、なかなかの実力者だ。
+EN: He's quite a capable man.
+[IM0010-0532] Fuyutsuki -> anyone
+JP: ふむ、あいつは、↵実力を持っている奴だよ。
+EN: Hmm, he's someone who↵possesses real ability.
+[IM0010-0533] Ritsuko -> Gendo / Fuyutsuki
+JP: そうですね…。↵なかなかの力量を持った↵実力者ですわ。
+EN: Right...↵They're a capable person with↵quite a bit of skill.
+[IM0010-0534] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そうね…。↵なかなかの力量を持った↵実力者よ。
+EN: Well… a person of↵considerable ability.
+[IM0010-0535] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 私の目から見ても、↵なかなかの実力者ですよ。
+EN: Even to my eye,↵they're quite capable.
+[IM0010-0536] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 私の目から見ても、↵なかなかの実力者よ。
+EN: Even to my eye,↵they're quite capable.
+[IM0010-0537] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: ああ、あれは本当に↵実力を持った人ですよ。
+EN: Ah, that person really has↵real ability.
+[IM0010-0538] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ああ、あれは本当に↵実力を持った人なんだよ。
+EN: Ah, that one's someone with↵real ability.
+[IM0010-0539] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: 実力者ですよ。↵周りもそう思っているんじゃ↵ないですかね？
+EN: They're a capable person.↵Don't the people around them↵think so too, I wonder?
+[IM0010-0540] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 実力者だよ！↵周りもそう思っているんじゃ↵ないかな？
+EN: A capable person!↵I bet everyone else↵thinks so too, right?
+[IM0010-0541] Kaji -> Gendo / Fuyutsuki
+JP: 気になりますか？↵これがなかなか実力を持った奴でね。
+EN: Curious? This one's got quite↵a bit of ability, you know.
+[IM0010-0542] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 気になるかい？↵これがなかなか実力を持った奴でね。
+EN: Curious? This one's quite↵capable.
+[IM0010-0543] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 相当な実力者なんじゃ↵ないんですか？
+EN: Aren't they quite↵capable?
+[IM0010-0544] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 相当な実力者なんじゃないの？
+EN: Aren't they quite capable?
+[IM0010-0545] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: ああいうのを↵実力者って言うんやないですか？
+EN: Isn't that what you call↵a capable person?
+[IM0010-0546] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ああいうのを↵実力者って言うんちゃうか？
+EN: Isn't that what you call↵a capable person?
+[IM0010-0547] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: え？↵実力を持った人だと思いますよ。
+EN: Huh? I think they're↵someone with real ability.
+[IM0010-0548] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: え？↵実力を持った人だと思うよ。
+EN: Huh? I think they're↵someone with real ability.
+[IM0010-0549] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 思ったより、↵実力を持った人ですよね。
+EN: They're more capable↵than I thought.
+[IM0010-0550] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 思ったより、実力を持った人だよね。
+EN: They're more capable↵than I thought.
+[IM0010-0552] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 恐ろしい人ですよね。↵人を寄せ付けない感じで。
+EN: A frightening person.↵Keeps people at bay.
+[IM0010-0553] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 恐ろしい人…。↵人を寄せ付けない感じでさ。
+EN: A terrifying person...↵Like he just pushes everyone away.
+[IM0010-9099] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 恐ろしい人…。↵人を寄せ付けない感じでさ。
+EN: Angel entered the↵Geofront! Still advancing!
+[IM0010-0554] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 話しかけづらいですよね。↵何か、怖い感じがして…。
+EN: Hard to approach.↵Something scary about↵them…
+[IM0010-0555] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 話しかけづらいよねー。↵何か恐い感じでさあ…。
+EN: He's hard to talk to,↵isn't he? There's something↵scary about him-...
+[IM0010-0556] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 近寄るのをためらうほど、↵恐ろしい感じがします。
+EN: I feel a sense of dread so great,↵I hesitate to approach.
+[IM0010-0557] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 近寄るのをためらうほど、↵恐ろしい感じがするわ。
+EN: I feel a sense of dread so great,↵I hesitate to approach.
+[IM0010-0558] Misato -> Gendo / Fuyutsuki
+JP: 威圧されるような…、↵そんな、恐ろしい感じがします。
+EN: Like being intimidated... I get↵that kind of frightening feel.
+[IM0010-0559] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 威圧されるような…、↵そんな恐ろしい感じがするわ。
+EN: It feels like... such a↵terrifying, intimidating presence.
+[IM0010-0560] Gendo -> anyone
+JP: あいつは恐ろしい奴だ…。
+EN: He's a terrifying guy...
+[IM0010-0561] Fuyutsuki -> anyone
+JP: ああ、奴は恐ろしい奴だよ。
+EN: Yeah, he's a terrifying guy.
+[IM0010-0562] Ritsuko -> Gendo / Fuyutsuki
+JP: 興味があるんですか？↵とても恐ろしい人です。
+EN: Are you interested?↵They're a very frightening person.
+[IM0010-0563] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 興味がある？↵とても恐ろしい人よ。
+EN: Are you interested?↵He's a very terrifying person.
+[IM0010-0564] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あの人には…、↵何だか、恐ろしさを感じます。
+EN: From that person...↵I somehow feel a sense of terror.
+[IM0010-0565] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あの人には…、↵何だか、恐ろしさを感じるわ。
+EN: From that person...↵I somehow feel a sense of terror.
+[IM0010-0566] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: ああ、恐ろしげな感じが↵しますよね…。
+EN: Ah, they give off a↵scary feel, huh...
+[IM0010-0567] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ああ、恐ろしげな感じがするよ…。↵そう思わない？
+EN: Ah, they give off a scary vibe...↵Don't you think so?
+[IM0010-0568] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: いや、何となく↵恐ろしい人なんじゃないかって↵思います。
+EN: No, I somehow get the feeling↵they're a scary person.
+[IM0010-0569] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: いや、何となく↵恐ろしい人なんじゃないかって↵思うんだけど。
+EN: No, I just can't help but think↵he might be a terrifying person.
+[IM0010-0570] Kaji -> Gendo / Fuyutsuki
+JP: ああ、おっそろしいですよ。↵側に寄ると、よくわかりますよ。
+EN: Ah, they're terrifying. Get↵close and you'll see it clearly.
+[IM0010-0571] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ああ、おっそろしい奴さ。↵側に寄ると、それがよくわかるよ。
+EN: Yeah, he's a terrifying guy.↵You can really tell when you get↵close to him.
+[IM0010-0572] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 何だか、恐ろしい人…って↵気がします。
+EN: I have a feeling that... he's↵a terrifying person.
+[IM0010-0573] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 何だか、恐ろしい人…って↵気がするんだけど。
+EN: I have a feeling that... he's↵a terrifying person.
+[IM0010-0574] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: めっちゃおっそろし～感じ↵しますわ。
+EN: They give off a super↵scary feeling.
+[IM0010-0575] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: めっちゃおっそろし～感じ↵するわ。
+EN: They give off a super↵scary feeling.
+[IM0010-0576] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 何だか近寄りがたい雰囲気。↵恐ろしさを感じます。
+EN: He has an unapproachable air.↵I feel a sense of terror.
+[IM0010-0577] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 何だか近寄りがたい雰囲気。↵恐ろしさを感じるよ。
+EN: He has an unapproachable air.↵I feel a sense of terror.
+[IM0010-0578] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 僕は…、何だか恐ろしい人なんじゃ↵ないかと思うんですよね。
+EN: I...somehow think they might be↵a scary person.
+[IM0010-0579] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 僕は…、何だか恐ろしい人なんじゃ↵ないかと思うんだよね。
+EN: I...somehow think they might be↵a scary person.
+[IM0010-0581] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: ああ、可哀相な人なんですよ。
+EN: Ah, they're a pitiable person.
+[IM0010-0582] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ああ、可哀相な人だよ。
+EN: Ah, they're a pitiable person.
+[IM0010-0583] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そうねぇ、↵可哀相な人だと思いますよ。
+EN: Well, I think they're↵a pitiable person.
+[IM0010-0584] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そうねぇ、↵可哀相な人だと思うわ。
+EN: Yeah,↵I think they're a pitiable person.
+[IM0010-0585] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: ええ、あの人は↵とても可哀相な人なんです。
+EN: Yes, that person is↵a very pitiable person.
+[IM0010-0586] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ええ、あの人は、↵とても可哀相な人なの。
+EN: Yes, that person is↵a very pitiable person.
+[IM0010-0587] Misato -> Gendo / Fuyutsuki
+JP: 可哀相な人なんですよ。
+EN: They're a pitiable person.
+[IM0010-0588] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そう、可哀相な人なのよ。
+EN: Yes, a pitiable person.
+[IM0010-0589] Gendo -> anyone
+JP: ああ、あいつは可哀相な奴だ。
+EN: Ah, he's a pitiful guy.
+[IM0010-0590] Fuyutsuki -> anyone
+JP: ああ、奴には同情がたえないよ。↵可哀相でね…。
+EN: Ah, I can't help but feel sympathy↵for him. It's so pitiful...
+[IM0010-0591] Ritsuko -> Gendo / Fuyutsuki
+JP: とても可哀相な人なんです。
+EN: They're a very pitiable person.
+[IM0010-0592] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: とても可哀相な人よ。↵あなたは知ってる？
+EN: A very pitiable person.↵Did you know?
+[IM0010-0593] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あの…、↵見ていて、↵とても可哀相に思います。
+EN: Um...↵watching them, I feel↵so sorry for them.
+[IM0010-0594] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あのね…、↵見ていて、とても可哀相に思うわ。
+EN: Hey... watching them,↵I feel so sorry for them.
+[IM0010-0595] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: 僕も同情しますよ。↵本当に可哀相なんです。
+EN: I sympathize too.↵They're really pitiable.
+[IM0010-0596] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 僕も同情するよ。↵本当に可哀相なんだ。
+EN: I sympathize too.↵They really are pitiable.
+[IM0010-0597] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: いや、可哀相な人なんですよ。↵そう思いませんか？
+EN: No, they're a pitiable person.↵Don't you think so?
+[IM0010-0598] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: いや、可哀相な人だよ。↵そう思わない？
+EN: No, they're a pitiable person.↵Don't you think so?
+[IM0010-0599] Kaji -> Gendo / Fuyutsuki
+JP: こういうのも何ですが、↵可哀相な人なんですよ。
+EN: It's not my place to say, but↵they're a pitiable person.
+[IM0010-0600] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: こういうのも何だが、↵可哀相な人なんだよ。
+EN: Odd to say, but they're a↵pitiable person.
+[IM0010-0601] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: とても、可哀相な人ですよ。
+EN: They're a very pitiable person.
+[IM0010-0602] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: とても、可哀相な人なのよ。
+EN: They're a very pitiable person.
+[IM0010-0603] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 言いにくいけど…、↵可哀相な人なんですよ…。
+EN: It's hard to say, but...↵they're a pitiable person...
+[IM0010-0604] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 言いにくいけど…、↵可哀相な人なんやで…。
+EN: It's hard to say, but...↵they're a pitiable person...
+[IM0010-0605] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 可哀相な人なんだと思います。
+EN: I think they're a pitiable person.
+[IM0010-0606] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 俺、可哀相な人なんだと思うよ。
+EN: I think they're a pitiable person.
+[IM0010-0607] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 見ているとふびんで…。↵可哀相な人ですよね。
+EN: Watching them is pitiful...↵They're a pitiable↵person, aren't they.
+[IM0010-0608] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 見ているとふびんで…。↵可哀相な人だよね。
+EN: Watching them is pitiful...↵They're a pitiable↵person, aren't they.
+[IM0010-0609] Pen Pen -> anyone
+JP: クワァ～、クワァ～↵クァクァクァ！$m↵ペンペンは、いきいきと話している。
+EN: Kwaaa, kwaaa↵kwa kwa kwa!$m↵Pen Pen is chattering↵away happily.
+[IM0010-0610] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 不器用なだけで、いい人ですよ。
+EN: Just clumsy, but a good person.
+[IM0010-0611] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 不器用なだけで、いい人なんだよ。
+EN: He's just awkward, but a good guy.
+[IM0010-0612] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: んー、ちょっと不器用なのかな。↵悪い人とかじゃないですよ。
+EN: Hmm, maybe a bit clumsy.↵Not a bad person or anything.
+[IM0010-0613] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: んー、ちょっと不器用なのかな。↵悪い人じゃない…。
+EN: Hmm, maybe a bit clumsy.↵Not a bad person...
+[IM0010-0614] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 不器用な人なんだと思います。
+EN: I think they're a clumsy person.
+[IM0010-0615] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: きっと、不器用なんじゃ↵ないかしら。
+EN: I'm sure they're clumsy,↵maybe.
+[IM0010-0616] Misato -> Gendo / Fuyutsuki
+JP: ああ見えて、結構不器用なんですよ。
+EN: They may look like that,↵but they're pretty clumsy.
+[IM0010-0617] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ああ見えて、結構不器用なのよ。
+EN: For all they seem,↵they're rather clumsy.
+[IM0010-0618] Gendo -> anyone
+JP: そうだな、少しばかり不器用だ。
+EN: True, he's a bit clumsy.
+[IM0010-0619] Fuyutsuki -> anyone
+JP: 奴か…？↵多少、不器用なところがあるな。
+EN: Him...?↵He has some clumsy tendencies.
+[IM0010-0620] Ritsuko -> Gendo / Fuyutsuki
+JP: まあ、↵不器用な方じゃないんですか？
+EN: Well, aren't they↵on the clumsy side?
+[IM0010-0621] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: まあ、不器用な方じゃない？
+EN: Well, aren't they the↵clumsy sort?
+[IM0010-0622] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: ちょっと、↵不器用なところがありますよね。
+EN: They've got a bit of a↵clumsy side, don't they.
+[IM0010-0623] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ちょっと、↵不器用なところがあるよね。
+EN: They've got a bit of a↵clumsy side, don't they.
+[IM0010-0624] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: ま、不器用な人なんでしょうね。
+EN: Well, they're probably↵a clumsy person.
+[IM0010-0625] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ま、不器用な人なんだろうな。
+EN: Well, they're probably↵a clumsy person.
+[IM0010-0626] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: 勝手にそう思っているんですけど、↵不器用な人なんだと思います。
+EN: I just think so on my own, but↵I think they're a clumsy person.
+[IM0010-0627] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 勝手にそう思っているんだけど、↵不器用な人なんだと思うよ。
+EN: This is just my own take, but↵I think they're a clumsy person.
+[IM0010-0628] Kaji -> Gendo / Fuyutsuki
+JP: きっと、↵不器用なんじゃないですかね。↵他人と接する事に。
+EN: Surely they're clumsy, I'd say.↵At dealing with others.
+[IM0010-0629] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: きっと、不器用なんじゃないかね。↵他人と接する事に。
+EN: Surely they're clumsy at↵dealing with others.
+[IM0010-0630] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 何だかわかるんです。↵きっと、不器用な人なんですよ。
+EN: Somehow I get it.↵They're surely a clumsy person.
+[IM0010-0631] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 何だかわかるんだけど。↵きっと、不器用な人なのよ。
+EN: Somehow I get it.↵They're surely a clumsy person.
+[IM0010-0632] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 人付き合いとか、↵上手やなさそうやし…、↵何か不器用なんちゃいますか？
+EN: They don't seem good at dealing↵with people... aren't they↵kind of clumsy?
+[IM0010-0633] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 人付き合いとか、↵上手やなさそうやし…、↵何か不器用なんちゃう？
+EN: They don't seem good at dealing↵with people... aren't they↵kind of clumsy?
+[IM0010-0634] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 意外と不器用な人なんですよね…。
+EN: They're surprisingly↵a clumsy person...
+[IM0010-0635] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 意外と不器用な人なんだよね…。
+EN: They're surprisingly↵a clumsy person...
+[IM0010-0636] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 不器用なんですよ。↵きっと、本人も↵気にしてるんじゃないですか？
+EN: They're clumsy.↵I'm sure they're↵self-conscious about it too, no?
+[IM0010-0637] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 不器用なんだよ。↵きっと、本人も↵気にしてるんじゃないかな？
+EN: They're clumsy.↵I'm sure they're↵self-conscious about it too, no?
+[IM0010-0639] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 何か、可愛い感じの人ですよね？
+EN: They've got kind of↵a cute feel, right?
+[IM0010-0640] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 何か、可愛い感じがするよね？
+EN: They've got kind of a↵cute feel, don't they?
+[IM0010-0641] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 可愛い人なんじゃないですか？
+EN: Aren't they a cute person?
+[IM0010-0642] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 可愛い人なんじゃない？
+EN: Aren't they a cute person?
+[IM0010-0643] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 明るくて、可愛い人だと思います。
+EN: I think they're a↵cheerful, cute person.
+[IM0010-0644] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 明るくて、可愛い人だと思うわ。
+EN: I think they're a↵cheerful, cute person.
+[IM0010-0645] Misato -> Gendo / Fuyutsuki
+JP: 結構、可愛いところが↵ありますよね？
+EN: They've got a pretty cute↵side, right?
+[IM0010-0646] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 結構、可愛いところが↵あるじゃない？
+EN: They've got a rather cute↵side, don't they?
+[IM0010-0647] Gendo -> anyone
+JP: まあ、可愛い奴だ。
+EN: Well, he's a cute guy.
+[IM0010-0648] Fuyutsuki -> anyone
+JP: なかなか可愛いところが↵あると思うが。
+EN: I think he has some rather↵charming points.
+[IM0010-0649] Ritsuko -> Gendo / Fuyutsuki
+JP: あら、可愛い人ですよ？
+EN: Oh, they're a cute↵person, you know?
+[IM0010-0650] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あら、可愛い人よ？↵あなた、知らないの？
+EN: Oh, a cute person, you↵know? Didn't you know?
+[IM0010-0651] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: なんだかんだ言って、↵可愛いところ、ありますよ。
+EN: Say what you will, they've↵got a cute side.
+[IM0010-0652] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: なんだかんだ言って、↵可愛いところ、あるのよ。
+EN: Say what you will, they've↵got a cute side.
+[IM0010-0653] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: 可愛いじゃないですか。↵見ていて飽きませんよ。
+EN: They're cute, aren't they.↵I don't tire of watching them.
+[IM0010-0654] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 可愛いじゃないか。↵見ていて飽きないよ。
+EN: Aren't they cute.↵I never tire of watching.
+[IM0010-0655] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: こう言うと↵怒られるかもしれませんが、↵可愛い人だと思いますよ。
+EN: Saying this might get me scolded,↵but I think they're a cute person.
+[IM0010-0656] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: こう言うと怒られるかもしれないが、↵可愛い人だよ。
+EN: I might get scolded for saying↵this, but they're a cute person.
+[IM0010-0657] Kaji -> Gendo / Fuyutsuki
+JP: なかなか可愛げがある人だとは↵思いますが…。
+EN: I do think they're a person↵with some cuteness, though...
+[IM0010-0658] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: なかなか可愛げがある人とは↵思うけど…。
+EN: I do think they're quite↵endearing…
+[IM0010-0659] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 可愛い人ですよね。↵何だか、こっちまで明るくなる↵感じの人ですよ。
+EN: They're a cute person.↵Somehow they're the type who↵makes you feel cheerful too.
+[IM0010-0660] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 可愛い人よね。↵何だか、こっちまで明るくなる感じ。
+EN: They're a cute person. Somehow↵they make me feel cheerful too.
+[IM0010-0661] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: まあ、可愛い感じやないですか？
+EN: Well, don't they have a cute feel?
+[IM0010-0662] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: まあ、可愛い感じするやん？
+EN: Well, they've got↵a cute feel, right?
+[IM0010-0663] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あれでも、なかなか↵可愛いところがありますよね。↵人に好かれるタイプかな。
+EN: Even so, they've got quite a↵cute side, don't they.↵The type people like, maybe.
+[IM0010-0664] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あれでもなかなか↵可愛いところがあるよねぇ。↵人に好かれるタイプかな。
+EN: Even so, they've got quite a↵cute side, don't they.↵The type people like, maybe.
+[IM0010-0665] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 何をやっても許せるって言うか、↵お茶目な人ですね。↵可愛い人というべきかな。
+EN: You can forgive them anything.↵A playful sort. Endearing, I↵suppose you'd say.
+[IM0010-0666] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 何をやっても許せるって言うか、↵お茶目な人だよ。↵可愛い人というべきかな。
+EN: You can forgive them anything.↵A playful sort. Endearing, I↵suppose you'd say.
+[IM0010-0668] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: …僕には優しいですよ。↵何でだろう…？
+EN: ...They're kind to me.↵Why is that, I wonder...?
+[IM0010-0669] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: …僕には優しいよ。↵何でだろう…？
+EN: ...They're kind to me.↵Why is that...?
+[IM0010-0670] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 私には優しいんですよ。
+EN: They're kind to me.
+[IM0010-0671] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そうね、↵私には優しいみたいだけど…。
+EN: Well, they seem to be↵kind to me, though...
+[IM0010-0672] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そう…、いつも、↵私には優しいです…。
+EN: Yes... they're always↵kind to me...
+[IM0010-0673] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そう…、いつも、↵私には優しいの…。
+EN: Yes... they're always↵kind to me...
+[IM0010-0674] Misato -> Gendo / Fuyutsuki
+JP: 私には、とても優しいんですけどね。
+EN: They're very kind to me, though.
+[IM0010-0675] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 私には優しくしてくれるのよ。
+EN: They're kind to me.
+[IM0010-0676] Gendo -> anyone
+JP: 私に対しては、↵よくしてくれているようだ…。
+EN: As for me,↵he seems to treat me well...
+[IM0010-0677] Fuyutsuki -> anyone
+JP: 私には、↵親切にしてもらっているよ…。
+EN: As for me,↵he treats me with kindness...
+[IM0010-0678] Ritsuko -> Gendo / Fuyutsuki
+JP: 私には、優しい人なんですよ。
+EN: They're a kind person to me.
+[IM0010-0679] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そうね、私には優しいわよ。
+EN: Well, they're kind to me.
+[IM0010-0680] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 私には、優しいんですよ…。
+EN: They're kind to me...
+[IM0010-0681] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 私には、優しいのよ。
+EN: They're kind to me.
+[IM0010-0682] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: ええ、僕には優しいですよ。
+EN: Yes, they're kind to me.
+[IM0010-0683] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ああ、僕には優しいよ。
+EN: Ah, they're kind to me.
+[IM0010-0684] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: 俺には、何か優しいんですよねー…。
+EN: They're kind of kind to me~...
+[IM0010-0685] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 何かさ、俺には優しいんだよね…。
+EN: Y'know, they're kind to me...
+[IM0010-0686] Kaji -> Gendo / Fuyutsuki
+JP: そういえば…、↵私には優しいみたいなんです。
+EN: Come to think of it...↵they seem kind to me.
+[IM0010-0687] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そういえば…、↵俺には優しいんだよな。
+EN: Come to think… they're↵kind to me.
+[IM0010-0688] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 私には…優しい人ですね。
+EN: To me...they're a kind person.
+[IM0010-0689] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 私には…優しい人なのよね。
+EN: To me...they're a kind person.
+[IM0010-0690] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そうですなぁ…、↵ワシには、えらく↵優しいみたいですけど…。
+EN: Well...↵they seem awfully kind↵to me, though...
+[IM0010-0691] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そやなぁ…、↵ワシにはえらく↵優しいみたいなんやけど…。
+EN: Well...↵they seem awfully kind↵to me, though...
+[IM0010-0692] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: ああ、あのですね、↵俺には、何だか優しいんですよ。
+EN: Ah, you see,↵they're somehow kind to me.
+[IM0010-0693] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ああ、俺には優しいんだぜ。
+EN: Ah, they're kind to me, y'know.
+[IM0010-0694] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そういえば、僕には優しいですよね。
+EN: Come to think of it, they're↵kind to me, aren't they.
+[IM0010-0695] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そういえば、僕には優しいんだ。
+EN: Come to think of it,↵they're kind to me.
+[IM0010-0697] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: …ああ、孤独な人ですよ…。
+EN: ...Ah, they're a lonely person...
+[IM0010-0698] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 孤独なんだよ、いつも…。
+EN: They're lonely, always...

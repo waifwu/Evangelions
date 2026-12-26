@@ -1,0 +1,465 @@
+=== FINDING 1 ===
+id: F001-0102    kind: Free mode event    scene: F001 ミサトの昇進    speaker: Hikari
+rows before it:
+    [F001-0098] Rei | JP: ええ。 | EN: Yes.
+    [F001-0099] Shinji | JP: フライドポテトばかり食べてるね。↵他にも取ろうか？ | EN: You're only eating French fries.↵Shall I get you something else?
+    [F001-0100] Rei | JP: いいの、これで。 | EN: It's fine, this is enough.
+THE ROW:
+    JP: そろそろ帰る時間かな…。↵相田君も、家で心配してるんじゃ↵ない？
+    EN: I guess it's time to go home...↵Isn't Aida-kun worried at home?
+rows after it:
+    [F001-0103] Kensuke | JP: いや、今夜は俺一人なの。↵いつもの事さ。↵大概、家にいても一人なんだ。 | EN: No, I'm alone tonight.↵It's the usual. I'm usually↵alone when I'm home.
+    [F001-0104] Hikari | JP: ご飯とかは？ | EN: What about your meals?
+    [F001-0105] Kensuke | JP: 適当に買ってすませるよ。↵だけど、今日は楽しいな。↵こんな風にみんなで食事ってのが。 | EN: I just buy something suitable.↵But, today is fun. Eating↵like this with everyone.
+first reviewer says (wrong_meaning, confidence medium): Hikari is speaking to Kensuke: 相田君も、家で心配してるんじゃない？ asks whether his family at home will be worried about him. The English makes Aida a third person who is himself worried, which also makes his reply ('No, I'm alone tonight') confusing.
+first reviewer's suggested English: I guess it's time to go home...↵Won't your family be worried↵about you, Aida-kun?
+
+=== FINDING 2 ===
+id: F027-0103    kind: Free mode event    scene: F027 暗殺４（暗殺阻止）    speaker: Kaji
+rows before it:
+    [F027-0100] Maya | JP: もしかして…。▽↵どうしよう、助けないと…。 | EN: Could it be...▽↵What to do, gotta save them...
+    [F027-0101] Hyuga | JP: 奴等だ、…くそっ。↵奴等をまくにはどうすればいい…？ | EN: It's them... damn it.↵How do I lose them...?
+    [F027-0102] Aoba | JP: まだ間に合う。↵奴等が狙っているのは、きっと…。 | EN: Still in time. Their↵target must be...
+THE ROW:
+    JP: このままでは殺されるな。↵先回りするか。
+    EN: I'll be killed at this rate.↵Should I head them off?
+rows after it:
+    [F027-0104] Toji | JP: ひょっとしたら、↵ひょっとするかもしれへん…。↵後、つけてみな…。 | EN: Just maybe, it↵might actually be...▽↵Try following them...
+    [F027-0105] Kaworu | JP: 彼等が探しているのは、↵もしかして…。 | EN: The one they're looking↵for, could it be...
+    [F027-0111] Narration | JP: 黒服の男を追うと、↵$aをつけているようだった。▽↵危険を察知し、↵急いで$aに駆け寄った。 | EN: Following the man in black, he↵seemed to be tailing $a.▽↵Sensing danger, hurried↵over to $a.
+first reviewer says (wrong_meaning, confidence medium): In this scene Kaji has just passed a man in black who is stalking someone else; このままでは殺されるな means the target will be killed at this rate. The English says Kaji himself will be killed.
+first reviewer's suggested English: They'll be killed at this rate.↵Should I head them off?
+
+=== FINDING 3 ===
+id: F057-0046    kind: Free mode event    scene: F057 ケンスケ    speaker: Rei
+rows before it:
+    [F057-0042] Kensuke | JP: パパと久しぶりに外食するんだ。↵二人で食事なんてめったにないから↵とびきりおいしいのを食べようって。 | EN: I'm eating out with Dad soon.↵We rarely get to, so I want↵to find something great.
+    [F057-0044] Shinji | JP: へえ、いいなぁ。 | EN: Heh, sounds nice.
+    [F057-0045] Asuka | JP: へー、この中華の店とか↵どお？ | EN: Hey, how about this Chinese place?
+THE ROW:
+    JP: そう、そうなの。
+    EN: Yes, that's the one.
+rows after it:
+    [F057-0047] Hikari | JP: いいわね、家族との食事が↵一番楽しいもの。 | EN: How nice. Family↵dinners are the best.
+    [F057-0048] Toji | JP: へー、↵ワイ、こんなこじゃれた店↵行った事ないわ…。▽↵商店街のお好み焼きか、↵焼き肉くらいかのー。 | EN: I've never been to↵a fancy place...▽↵Just local shops or BBQ.
+    [F057-0049] Kaworu | JP: へぇ、それはいい事だね。 | EN: Heh, that's a good thing.
+first reviewer says (wrong_meaning, confidence high): Rei is reacting to Kensuke saying he will eat out with his father: そう、そうなの means 'I see, is that so.' The English 'Yes, that's the one.' makes no sense here and suggests she is pointing out a restaurant.
+first reviewer's suggested English: I see. Is that so.
+
+=== FINDING 4 ===
+id: F068-0006    kind: Free mode event    scene: F068 出張第２支部 Ｓ２機関    speaker: Narration
+rows before it:
+    [F068-0003] Narration | JP: 出張計画書の内容に従い、↵アメリカへ出張した。 | EN: I went to America on↵business as planned.
+THE ROW:
+    JP: 現地の技術者の話を↵色々と聴いてまわった。▽↵話によると、↵Σ機関の研究は実験段階にまで↵こぎつけているらしい。▽↵Σ機関の安定性が保証できれば、↵いつでも実験に入れるとの事だった。
+    EN: I spoke to various engineers.▽↵According to them, the↵Sigma research has reached↵the experimental stage.▽↵If stability is guaranteed, they↵can start experiments anytime.
+rows after it:
+    [F068-0010] Narration | JP: 出張計画書の内容に従い、↵アメリカ支部跡を視察した。 | EN: I visited the former U.S.↵branch site as planned.
+    [F068-0013] Narration | JP: かつてネルフ、アメリカ支部で↵あったその場所には巨大な↵クレーターだけが残されていた…。 | EN: At the site where NERV's U.S.↵branch once stood, nothing↵but a giant crater remained...
+    [F068-0015] Narration | JP: ネルフ本部で入手した↵Σ機関に関する資料を風にまいた。▽↵その書類はバラバラに、↵空高く舞い上がっていった。 | EN: I scattered the Sigma docs↵from HQ into the wind.▽↵The papers broke apart,↵flying high into the sky.
+first reviewer says (wrong_term, confidence high): Σ機関 is the font stand-in for the S² Engine (S2機関, as in the scene title). The English renders it as 'Sigma research', so the player does not know the S² Engine is meant.
+first reviewer's suggested English: I spoke to various engineers.▽↵According to them, S² Engine↵research has reached↵the experimental stage.▽↵If its stability is guaranteed, they↵can start experiments anytime.
+
+=== FINDING 5 ===
+id: F068-0015    kind: Free mode event    scene: F068 出張第２支部 Ｓ２機関    speaker: Narration
+rows before it:
+    [F068-0006] Narration | JP: 現地の技術者の話を↵色々と聴いてまわった。▽↵話によると、↵Σ機関の研究は実験段階にまで↵こぎつけているらしい。▽↵Σ機関の安定性が保証できれば、↵いつでも実験に入れるとの事だった。 | EN: I spoke to various engineers.▽↵According to them, the↵Sigma research has reached↵the experimental stage.▽↵If stability is guaranteed, they↵can start experiments anytime.
+    [F068-0010] Narration | JP: 出張計画書の内容に従い、↵アメリカ支部跡を視察した。 | EN: I visited the former U.S.↵branch site as planned.
+    [F068-0013] Narration | JP: かつてネルフ、アメリカ支部で↵あったその場所には巨大な↵クレーターだけが残されていた…。 | EN: At the site where NERV's U.S.↵branch once stood, nothing↵but a giant crater remained...
+THE ROW:
+    JP: ネルフ本部で入手した↵Σ機関に関する資料を風にまいた。▽↵その書類はバラバラに、↵空高く舞い上がっていった。
+    EN: I scattered the Sigma docs↵from HQ into the wind.▽↵The papers broke apart,↵flying high into the sky.
+rows after it:
+    [F068-0017] Narration | JP: Σ機関に関する情報が、↵非公開情報にあがりました。 | EN: Information on the Sigma Project↵was raised to confidential status.
+    [F068-0022] Narration | JP: しかし、有効な情報を↵得ることはできなかった。 | EN: However, I could not↵obtain any useful info.
+first reviewer says (wrong_term, confidence high): Σ機関 is the S² Engine. The English says 'the Sigma docs' instead of the S² Engine documents.
+first reviewer's suggested English: I scattered the S² Engine docs↵from HQ into the wind.▽↵The papers broke apart,↵flying high into the sky.
+
+=== FINDING 6 ===
+id: F068-0017    kind: Free mode event    scene: F068 出張第２支部 Ｓ２機関    speaker: Narration
+rows before it:
+    [F068-0010] Narration | JP: 出張計画書の内容に従い、↵アメリカ支部跡を視察した。 | EN: I visited the former U.S.↵branch site as planned.
+    [F068-0013] Narration | JP: かつてネルフ、アメリカ支部で↵あったその場所には巨大な↵クレーターだけが残されていた…。 | EN: At the site where NERV's U.S.↵branch once stood, nothing↵but a giant crater remained...
+    [F068-0015] Narration | JP: ネルフ本部で入手した↵Σ機関に関する資料を風にまいた。▽↵その書類はバラバラに、↵空高く舞い上がっていった。 | EN: I scattered the Sigma docs↵from HQ into the wind.▽↵The papers broke apart,↵flying high into the sky.
+THE ROW:
+    JP: Σ機関に関する情報が、↵非公開情報にあがりました。
+    EN: Information on the Sigma Project↵was raised to confidential status.
+rows after it:
+    [F068-0022] Narration | JP: しかし、有効な情報を↵得ることはできなかった。 | EN: However, I could not↵obtain any useful info.
+first reviewer says (wrong_term, confidence high): Σ機関 is the S² Engine, a database topic. The English names the topic 'the Sigma Project', which matches no established term.
+first reviewer's suggested English: Information on the S² Engine↵was raised to confidential status.
+
+=== FINDING 7 ===
+id: BS094-0008    kind: Battle event    scene: BS094 ＪＡ２登場    speaker: Asuka
+rows before it:
+    [BS094-0004] Toji (pilot slot) | JP: くっそー、勝てるんかホンマに…。 | EN: Damn it, can we really win...?
+    [BS094-0005] Toji (pilot slot) | JP:  | EN: 
+THE ROW:
+    JP: 向こうはΣ機関搭載か…。↵勝てるかしら…。
+    EN: They have the Sigma Engine,↵huh...? Can we win this...?
+rows after it:
+    [BS094-0009] Asuka | JP:  | EN: 
+    [BS094-0012] Shinji | JP: ９機…、↵どう考えたって不利だ…。 | EN: 9 units... No matter how you look↵at it, we're at a disadvantage.
+    [BS094-0013] Shinji | JP:  | EN: 
+first reviewer says (wrong_term, confidence high): Σ機関 is the S² Engine (Σ is a font stand-in for S²). The English calls it the 'Sigma Engine', which is not an Evangelion term.
+first reviewer's suggested English: They have an S² Engine,↵huh...? Can we win this...?
+
+=== FINDING 8 ===
+id: BK048-0000    kind: Kaworu battle dialogue    scene: BK048 カヲルの敵意２０％状態アナウンス（セントラルドグマ戦）    speaker: Kaworu
+THE ROW:
+    JP: 僕にあったのは、↵…希望という絶望。▽↵人類がたどるべきだった道は↵絶望という希望…。▽↵シンジ君、僕も君が好きだったよ、↵君と希望を見つめたかった…。↵そうする事が出来れば…。
+    EN: What I had was... a↵hope called despair.▽↵The path humanity should↵have followed was a↵hope called despair...▽↵Shinji-kun, I liked you too.↵I wanted to gaze upon hope with↵you... If only I could have...
+first reviewer says (wrong_meaning, confidence high): The Japanese contrasts 希望という絶望 (a despair called hope, which is what Kaworu had) with 絶望という希望 (a hope called despair, humanity's path). The English renders both as 'a hope called despair', so the first half is reversed and the contrast is lost.
+first reviewer's suggested English: What I had was... a↵despair called hope.▽↵The path humanity should↵have followed was a↵hope called despair...▽↵Shinji-kun, I liked you too.↵I wanted to gaze upon hope with↵you... If only I could have...
+
+=== FINDING 9 ===
+id: E002-0097    kind: Ending    scene: E002 劇場版エンディング    speaker: Aoba
+rows before it:
+    [E002-0093] Staff (female) | JP: ………。 | EN: ......
+    [E002-0094] Misato | JP: 奴等の狙いはここよ。↵次はこっちに来るわ…。 | EN: Their target is here.↵They'll come for us next...
+    [E002-0096] Hyuga | JP: ………。▽↵わかりました、↵心の準備は出来ています。 | EN: .......▽↵Understood, I am↵prepared mentally.
+THE ROW:
+    JP: ………。▽↵わかりました、↵ここを渡すくらいなら…。
+    EN: .......▽↵Understood, if it's to↵give this place up...
+rows after it:
+    [E002-0098] Maya | JP: …。▽↵覚悟は、出来ています。 | EN: ...▽↵I am prepared.
+    [E002-0099] Staff (female) | JP: ………。▽↵あなたの決断に従います。 | EN: .......▽↵I will follow your decision.
+    [E002-0100] Misato | JP: ありがとう…。 | EN: Thank you...
+first reviewer says (wrong_meaning, confidence medium): ここを渡すくらいなら means "rather than hand this place over...": Aoba agrees to the self-destruct sooner than surrender HQ. The English "if it's to give this place up" suggests the opposite.
+first reviewer's suggested English: .......▽↵Understood. Better that than↵handing this place over...
+
+=== FINDING 10 ===
+id: E002-0208    kind: Ending    scene: E002 劇場版エンディング    speaker: SEELE 01
+rows before it:
+    [E002-0199] Narration | JP: その時、白く細い巨大な人の↵シルエットが発令所に姿を↵あらわした。▽↵それは、レイへと姿を変えた↵リリスであった。▽↵そのシルエットは、何事もない↵ように壁をすり抜けながら↵ジオフロント外へ向かって歩み出た。 | EN: At that moment, a white and↵slender giant human silhouette↵appeared in the command center.▽↵It was Lilith, having↵transformed into Rei.↵The silhouette walked out▽↵toward outside the Geofront,↵passing through the wall↵as if nothing was there.
+    [E002-0202] Narration | JP: リリスは、一度空を仰ぎ、そして↵ゆっくりと、水をすくうように↵初号機を手の中に納めた。 | EN: Lilith looked up at the↵sky once, and then slowly,↵as if scooping water,▽↵placed Unit-01 into her hands.
+    [E002-0204] Narration | JP: リリスは、一度空を仰ぎ、↵そしてゆっくりと、↵水をすくうように手を重ねた。▽↵リリスが、優しく微笑みかけると、↵その手の中に失われた初号機が↵姿をあらわした。 | EN: Lilith looked up at the sky once,↵and then slowly, placed her hands↵together as if scooping water.▽↵When Lilith smiled gently,↵the Unit-01 that had been↵lost appeared in her hands.
+THE ROW:
+    JP: 渚カヲル…、↵己が存在、魂はこの時のために…。↵道標となりて、魂を導くがいい。
+    EN: Nagisa Kaworu... my existence↵and soul were for this moment...▽↵Become a signpost↵and guide the souls.
+rows after it:
+    [E002-0211] Kaworu | JP: …リリンがリリスに還る時が。↵いや、そのほとんどは無へと帰する。▽↵一部の選ばれし民を除いて…。 | EN: ...The time for Lilin to↵return to Lilith. No, most↵of it returns to nothing.▽↵Except for a chosen few...
+    [E002-0233] Maya | JP: エヴァシリーズ、Σ機関を解放。↵これは、セカンドインパクトの↵初期現象と同じだわ！！▽↵アンチΑΤフィールド、↵物質化します。 | EN: Eva series, Σ Engine released.↵This is the same as the initial↵Second Impact phenomena!!▽↵Anti-A.T. Field, materializing.
+    [E002-0234] Hyuga | JP: エヴァシリーズ、Σ機関を解放。↵これは、セカンドインパクトの↵初期現象と同じだ！！▽↵アンチΑΤフィールド、↵物質化します。 | EN: Eva series, Σ Engine released.↵This is the same as the initial↵Second Impact phenomena!!▽↵Anti-A.T. Field, materializing.
+first reviewer says (wrong_meaning, confidence medium): SEELE is addressing Kaworu: 己が存在、魂 is his own existence and soul ("your existence and soul were for this moment"). The English "my existence and soul" has SEELE talking about itself.
+first reviewer's suggested English: Nagisa Kaworu... your existence↵and soul were for this moment...▽↵Become a signpost↵and guide the souls.
+
+=== FINDING 11 ===
+id: DRAFT-BS999-0090    kind: Draft or test    scene: BS999     speaker: Misato
+rows before it:
+    [DRAFT-BS999-0087] Kaworu | JP: こちら、四号機。↵目標を肉眼で確認しました！ | EN: This is Unit-04. Target↵confirmed visually!
+    [DRAFT-BS999-0088] Misato | JP: カヲル君、任せたわよ。 | EN: Kaworu-kun, I'm counting on you.
+    [DRAFT-BS999-0089] Misato | JP: 了解、カヲル君。↵使徒からの攻撃が来るタイミングに↵注意して。 | EN: Understood, Kaworu-kun. Watch for↵the timing of the Angel's attacks.
+THE ROW:
+    JP: カヲル君、慎重に。↵後はあなたの腕を信じるわ。
+    EN: I'm counting on Unit-04!
+rows after it:
+    [DRAFT-BS999-0091] Misato | JP: いいわよ、カヲル君。↵迎撃準備は出来ているでしょうね？ | EN: Understood. Carefully↵enter combat mode.
+    [DRAFT-BS999-0092] Fuyutsuki | JP: 四号機に任せたぞ！ | EN: Target passed Unit-01's↵interception line!
+    [DRAFT-BS999-0093] Staff (female) | JP: 了解しました。↵注意して戦闘体制に入って下さい。 | EN: Target passed Unit-01's↵interception line!
+first reviewer says (misaligned, confidence high): Misato tells Kaworu to be careful and that she trusts his skill; the English is Fuyutsuki's 'I'm counting on Unit-04!' (the next row's line).
+first reviewer's suggested English: Kaworu-kun, be careful.↵I'll trust your skill for the rest.
+
+=== FINDING 12 ===
+id: DRAFT-BS999-0091    kind: Draft or test    scene: BS999     speaker: Misato
+rows before it:
+    [DRAFT-BS999-0088] Misato | JP: カヲル君、任せたわよ。 | EN: Kaworu-kun, I'm counting on you.
+    [DRAFT-BS999-0089] Misato | JP: 了解、カヲル君。↵使徒からの攻撃が来るタイミングに↵注意して。 | EN: Understood, Kaworu-kun. Watch for↵the timing of the Angel's attacks.
+    [DRAFT-BS999-0090] Misato | JP: カヲル君、慎重に。↵後はあなたの腕を信じるわ。 | EN: I'm counting on Unit-04!
+THE ROW:
+    JP: いいわよ、カヲル君。↵迎撃準備は出来ているでしょうね？
+    EN: Understood. Carefully↵enter combat mode.
+rows after it:
+    [DRAFT-BS999-0092] Fuyutsuki | JP: 四号機に任せたぞ！ | EN: Target passed Unit-01's↵interception line!
+    [DRAFT-BS999-0093] Staff (female) | JP: 了解しました。↵注意して戦闘体制に入って下さい。 | EN: Target passed Unit-01's↵interception line!
+    [DRAFT-BS999-0094] Misato | JP: 迎撃開始ラインに入ったわ。↵さあ、２人の連係プレーを↵とくと見せてあげなさい！ | EN: ...It's coming. Calm down,↵if I do this calmly...
+first reviewer says (misaligned, confidence high): Misato asks Kaworu whether he is ready to intercept; the English is the staff line 'Understood. Carefully enter combat mode.'
+first reviewer's suggested English: All right, Kaworu-kun.↵You're ready to intercept, I trust?
+
+=== FINDING 13 ===
+id: DRAFT-BS999-0092    kind: Draft or test    scene: BS999     speaker: Fuyutsuki
+rows before it:
+    [DRAFT-BS999-0089] Misato | JP: 了解、カヲル君。↵使徒からの攻撃が来るタイミングに↵注意して。 | EN: Understood, Kaworu-kun. Watch for↵the timing of the Angel's attacks.
+    [DRAFT-BS999-0090] Misato | JP: カヲル君、慎重に。↵後はあなたの腕を信じるわ。 | EN: I'm counting on Unit-04!
+    [DRAFT-BS999-0091] Misato | JP: いいわよ、カヲル君。↵迎撃準備は出来ているでしょうね？ | EN: Understood. Carefully↵enter combat mode.
+THE ROW:
+    JP: 四号機に任せたぞ！
+    EN: Target passed Unit-01's↵interception line!
+rows after it:
+    [DRAFT-BS999-0093] Staff (female) | JP: 了解しました。↵注意して戦闘体制に入って下さい。 | EN: Target passed Unit-01's↵interception line!
+    [DRAFT-BS999-0094] Misato | JP: 迎撃開始ラインに入ったわ。↵さあ、２人の連係プレーを↵とくと見せてあげなさい！ | EN: ...It's coming. Calm down,↵if I do this calmly...
+    [DRAFT-BS999-0095] Fuyutsuki | JP: 勝敗の鍵は、君達２人の活躍に↵かかっている。↵任せたぞ。 | EN: Alright, let's go!
+first reviewer says (misaligned, confidence high): Fuyutsuki says 'I'm counting on Unit-04!'; the English is an unrelated report that the target passed Unit-01's interception line.
+first reviewer's suggested English: I'm counting on Unit-04!
+
+=== FINDING 14 ===
+id: DRAFT-BS999-0093    kind: Draft or test    scene: BS999     speaker: Staff (female)
+rows before it:
+    [DRAFT-BS999-0090] Misato | JP: カヲル君、慎重に。↵後はあなたの腕を信じるわ。 | EN: I'm counting on Unit-04!
+    [DRAFT-BS999-0091] Misato | JP: いいわよ、カヲル君。↵迎撃準備は出来ているでしょうね？ | EN: Understood. Carefully↵enter combat mode.
+    [DRAFT-BS999-0092] Fuyutsuki | JP: 四号機に任せたぞ！ | EN: Target passed Unit-01's↵interception line!
+THE ROW:
+    JP: 了解しました。↵注意して戦闘体制に入って下さい。
+    EN: Target passed Unit-01's↵interception line!
+rows after it:
+    [DRAFT-BS999-0094] Misato | JP: 迎撃開始ラインに入ったわ。↵さあ、２人の連係プレーを↵とくと見せてあげなさい！ | EN: ...It's coming. Calm down,↵if I do this calmly...
+    [DRAFT-BS999-0095] Fuyutsuki | JP: 勝敗の鍵は、君達２人の活躍に↵かかっている。↵任せたぞ。 | EN: Alright, let's go!
+    [DRAFT-BS999-0096] Staff (female) | JP: エヴァ両機、迎撃開始ラインに↵入りました！ | EN: It's okay... I can do↵this, I can do it well...
+first reviewer says (misaligned, confidence high): The staff line is 'Understood. Please carefully enter combat mode.'; the English is a report that the target passed Unit-01's interception line.
+first reviewer's suggested English: Understood. Carefully↵enter combat mode.
+
+=== FINDING 15 ===
+id: DRAFT-BS999-0094    kind: Draft or test    scene: BS999     speaker: Misato
+rows before it:
+    [DRAFT-BS999-0091] Misato | JP: いいわよ、カヲル君。↵迎撃準備は出来ているでしょうね？ | EN: Understood. Carefully↵enter combat mode.
+    [DRAFT-BS999-0092] Fuyutsuki | JP: 四号機に任せたぞ！ | EN: Target passed Unit-01's↵interception line!
+    [DRAFT-BS999-0093] Staff (female) | JP: 了解しました。↵注意して戦闘体制に入って下さい。 | EN: Target passed Unit-01's↵interception line!
+THE ROW:
+    JP: 迎撃開始ラインに入ったわ。↵さあ、２人の連係プレーを↵とくと見せてあげなさい！
+    EN: ...It's coming. Calm down,↵if I do this calmly...
+rows after it:
+    [DRAFT-BS999-0095] Fuyutsuki | JP: 勝敗の鍵は、君達２人の活躍に↵かかっている。↵任せたぞ。 | EN: Alright, let's go!
+    [DRAFT-BS999-0096] Staff (female) | JP: エヴァ両機、迎撃開始ラインに↵入りました！ | EN: It's okay... I can do↵this, I can do it well...
+    [DRAFT-BS999-0097] Shinji | JP: …こ、こちら初号機。↵エヴァ三号機を肉眼で確認しました。▽↵まさか、敵の使徒って…。↵あの、三号機…！？ | EN: Target passed Unit-02's↵interception line!
+first reviewer says (misaligned, confidence high): Misato says they have entered the interception line and tells the two to show off their teamwork; the English is a pilot's 'It's coming. Calm down...' line.
+first reviewer's suggested English: We're at the interception line.↵Now, show us what you two↵can do together!
+
+=== FINDING 16 ===
+id: DRAFT-BS999-0095    kind: Draft or test    scene: BS999     speaker: Fuyutsuki
+rows before it:
+    [DRAFT-BS999-0092] Fuyutsuki | JP: 四号機に任せたぞ！ | EN: Target passed Unit-01's↵interception line!
+    [DRAFT-BS999-0093] Staff (female) | JP: 了解しました。↵注意して戦闘体制に入って下さい。 | EN: Target passed Unit-01's↵interception line!
+    [DRAFT-BS999-0094] Misato | JP: 迎撃開始ラインに入ったわ。↵さあ、２人の連係プレーを↵とくと見せてあげなさい！ | EN: ...It's coming. Calm down,↵if I do this calmly...
+THE ROW:
+    JP: 勝敗の鍵は、君達２人の活躍に↵かかっている。↵任せたぞ。
+    EN: Alright, let's go!
+rows after it:
+    [DRAFT-BS999-0096] Staff (female) | JP: エヴァ両機、迎撃開始ラインに↵入りました！ | EN: It's okay... I can do↵this, I can do it well...
+    [DRAFT-BS999-0097] Shinji | JP: …こ、こちら初号機。↵エヴァ三号機を肉眼で確認しました。▽↵まさか、敵の使徒って…。↵あの、三号機…！？ | EN: Target passed Unit-02's↵interception line!
+    [DRAFT-BS999-0098] Asuka | JP: 来たわ…。▽↵こちら、弐号機。↵肉眼で目標を確認。▽↵チッ、プラグが排出されてない↵みたいね…。 | EN: Target passed Unit-02's↵interception line!
+first reviewer says (misaligned, confidence high): Fuyutsuki says victory depends on the two pilots and he is counting on them; the English is 'Alright, let's go!'.
+first reviewer's suggested English: Victory rests on what↵you two can do.↵I'm counting on you.
+
+=== FINDING 17 ===
+id: DRAFT-BS999-0096    kind: Draft or test    scene: BS999     speaker: Staff (female)
+rows before it:
+    [DRAFT-BS999-0093] Staff (female) | JP: 了解しました。↵注意して戦闘体制に入って下さい。 | EN: Target passed Unit-01's↵interception line!
+    [DRAFT-BS999-0094] Misato | JP: 迎撃開始ラインに入ったわ。↵さあ、２人の連係プレーを↵とくと見せてあげなさい！ | EN: ...It's coming. Calm down,↵if I do this calmly...
+    [DRAFT-BS999-0095] Fuyutsuki | JP: 勝敗の鍵は、君達２人の活躍に↵かかっている。↵任せたぞ。 | EN: Alright, let's go!
+THE ROW:
+    JP: エヴァ両機、迎撃開始ラインに↵入りました！
+    EN: It's okay... I can do↵this, I can do it well...
+rows after it:
+    [DRAFT-BS999-0097] Shinji | JP: …こ、こちら初号機。↵エヴァ三号機を肉眼で確認しました。▽↵まさか、敵の使徒って…。↵あの、三号機…！？ | EN: Target passed Unit-02's↵interception line!
+    [DRAFT-BS999-0098] Asuka | JP: 来たわ…。▽↵こちら、弐号機。↵肉眼で目標を確認。▽↵チッ、プラグが排出されてない↵みたいね…。 | EN: Target passed Unit-02's↵interception line!
+    [DRAFT-BS999-0099] Rei | JP: こちら、零号機。↵目標を肉眼で確認…。 | EN: It's here, my turn!!
+first reviewer says (misaligned, confidence high): Staff reports both Evas have entered the interception line; the English is Shinji's 'It's okay... I can do this'.
+first reviewer's suggested English: Both Evas have entered↵the interception line!
+
+=== FINDING 18 ===
+id: DRAFT-BS999-0097    kind: Draft or test    scene: BS999     speaker: Shinji
+rows before it:
+    [DRAFT-BS999-0094] Misato | JP: 迎撃開始ラインに入ったわ。↵さあ、２人の連係プレーを↵とくと見せてあげなさい！ | EN: ...It's coming. Calm down,↵if I do this calmly...
+    [DRAFT-BS999-0095] Fuyutsuki | JP: 勝敗の鍵は、君達２人の活躍に↵かかっている。↵任せたぞ。 | EN: Alright, let's go!
+    [DRAFT-BS999-0096] Staff (female) | JP: エヴァ両機、迎撃開始ラインに↵入りました！ | EN: It's okay... I can do↵this, I can do it well...
+THE ROW:
+    JP: …こ、こちら初号機。↵エヴァ三号機を肉眼で確認しました。▽↵まさか、敵の使徒って…。↵あの、三号機…！？
+    EN: Target passed Unit-02's↵interception line!
+rows after it:
+    [DRAFT-BS999-0098] Asuka | JP: 来たわ…。▽↵こちら、弐号機。↵肉眼で目標を確認。▽↵チッ、プラグが排出されてない↵みたいね…。 | EN: Target passed Unit-02's↵interception line!
+    [DRAFT-BS999-0099] Rei | JP: こちら、零号機。↵目標を肉眼で確認…。 | EN: It's here, my turn!!
+    [DRAFT-BS999-0100] Kaworu | JP: こちら、四号機…。↵目標である使徒を肉眼で確認…。 | EN: Come on, I'll be the↵one to finish you off!!
+first reviewer says (misaligned, confidence high): Shinji reports seeing Unit-03 with his own eyes and realises the enemy Angel is Unit-03; the English is 'Target passed Unit-02's interception line!'.
+first reviewer's suggested English: Th-this is Unit-01. I have↵visual on Eva Unit-03.▽↵Don't tell me the Angel is...↵Unit-03...!?
+
+=== FINDING 19 ===
+id: DRAFT-BS999-0098    kind: Draft or test    scene: BS999     speaker: Asuka
+rows before it:
+    [DRAFT-BS999-0095] Fuyutsuki | JP: 勝敗の鍵は、君達２人の活躍に↵かかっている。↵任せたぞ。 | EN: Alright, let's go!
+    [DRAFT-BS999-0096] Staff (female) | JP: エヴァ両機、迎撃開始ラインに↵入りました！ | EN: It's okay... I can do↵this, I can do it well...
+    [DRAFT-BS999-0097] Shinji | JP: …こ、こちら初号機。↵エヴァ三号機を肉眼で確認しました。▽↵まさか、敵の使徒って…。↵あの、三号機…！？ | EN: Target passed Unit-02's↵interception line!
+THE ROW:
+    JP: 来たわ…。▽↵こちら、弐号機。↵肉眼で目標を確認。▽↵チッ、プラグが排出されてない↵みたいね…。
+    EN: Target passed Unit-02's↵interception line!
+rows after it:
+    [DRAFT-BS999-0099] Rei | JP: こちら、零号機。↵目標を肉眼で確認…。 | EN: It's here, my turn!!
+    [DRAFT-BS999-0100] Kaworu | JP: こちら、四号機…。↵目標である使徒を肉眼で確認…。 | EN: Come on, I'll be the↵one to finish you off!!
+    [DRAFT-BS999-0101] Fuyutsuki | JP: …勝ったな。 | EN: Too bad for you. You're↵going to be defeated by me!!
+first reviewer says (misaligned, confidence high): Asuka confirms the target visually and notes the plug has not been ejected; the English is 'Target passed Unit-02's interception line!'.
+first reviewer's suggested English: It's here...▽↵This is Unit-02.↵Visual on target.▽↵Tch, looks like the plug↵wasn't ejected...
+
+=== FINDING 20 ===
+id: DRAFT-BS999-0099    kind: Draft or test    scene: BS999     speaker: Rei
+rows before it:
+    [DRAFT-BS999-0096] Staff (female) | JP: エヴァ両機、迎撃開始ラインに↵入りました！ | EN: It's okay... I can do↵this, I can do it well...
+    [DRAFT-BS999-0097] Shinji | JP: …こ、こちら初号機。↵エヴァ三号機を肉眼で確認しました。▽↵まさか、敵の使徒って…。↵あの、三号機…！？ | EN: Target passed Unit-02's↵interception line!
+    [DRAFT-BS999-0098] Asuka | JP: 来たわ…。▽↵こちら、弐号機。↵肉眼で目標を確認。▽↵チッ、プラグが排出されてない↵みたいね…。 | EN: Target passed Unit-02's↵interception line!
+THE ROW:
+    JP: こちら、零号機。↵目標を肉眼で確認…。
+    EN: It's here, my turn!!
+rows after it:
+    [DRAFT-BS999-0100] Kaworu | JP: こちら、四号機…。↵目標である使徒を肉眼で確認…。 | EN: Come on, I'll be the↵one to finish you off!!
+    [DRAFT-BS999-0101] Fuyutsuki | JP: …勝ったな。 | EN: Too bad for you. You're↵going to be defeated by me!!
+    [DRAFT-BS999-0102] Gendo | JP: ああ…。 | EN: Target passed Unit-00's↵interception line!
+first reviewer says (misaligned, confidence high): Rei reports visual confirmation of the target from Unit-00; the English is 'It's here, my turn!!'.
+first reviewer's suggested English: This is Unit-00.↵Visual on target...
+
+=== FINDING 21 ===
+id: DRAFT-BS999-0100    kind: Draft or test    scene: BS999     speaker: Kaworu
+rows before it:
+    [DRAFT-BS999-0097] Shinji | JP: …こ、こちら初号機。↵エヴァ三号機を肉眼で確認しました。▽↵まさか、敵の使徒って…。↵あの、三号機…！？ | EN: Target passed Unit-02's↵interception line!
+    [DRAFT-BS999-0098] Asuka | JP: 来たわ…。▽↵こちら、弐号機。↵肉眼で目標を確認。▽↵チッ、プラグが排出されてない↵みたいね…。 | EN: Target passed Unit-02's↵interception line!
+    [DRAFT-BS999-0099] Rei | JP: こちら、零号機。↵目標を肉眼で確認…。 | EN: It's here, my turn!!
+THE ROW:
+    JP: こちら、四号機…。↵目標である使徒を肉眼で確認…。
+    EN: Come on, I'll be the↵one to finish you off!!
+rows after it:
+    [DRAFT-BS999-0101] Fuyutsuki | JP: …勝ったな。 | EN: Too bad for you. You're↵going to be defeated by me!!
+    [DRAFT-BS999-0102] Gendo | JP: ああ…。 | EN: Target passed Unit-00's↵interception line!
+    [DRAFT-BS999-0103] Gendo | JP: そろそろだな…。 | EN: Target passed Unit-00's↵interception line!
+first reviewer says (misaligned, confidence high): Kaworu reports visual confirmation of the Angel from Unit-04; the English is a taunt about finishing someone off.
+first reviewer's suggested English: This is Unit-04...↵Visual on the target Angel...
+
+=== FINDING 22 ===
+id: DRAFT-BS999-0101    kind: Draft or test    scene: BS999     speaker: Fuyutsuki
+rows before it:
+    [DRAFT-BS999-0098] Asuka | JP: 来たわ…。▽↵こちら、弐号機。↵肉眼で目標を確認。▽↵チッ、プラグが排出されてない↵みたいね…。 | EN: Target passed Unit-02's↵interception line!
+    [DRAFT-BS999-0099] Rei | JP: こちら、零号機。↵目標を肉眼で確認…。 | EN: It's here, my turn!!
+    [DRAFT-BS999-0100] Kaworu | JP: こちら、四号機…。↵目標である使徒を肉眼で確認…。 | EN: Come on, I'll be the↵one to finish you off!!
+THE ROW:
+    JP: …勝ったな。
+    EN: Too bad for you. You're↵going to be defeated by me!!
+rows after it:
+    [DRAFT-BS999-0102] Gendo | JP: ああ…。 | EN: Target passed Unit-00's↵interception line!
+    [DRAFT-BS999-0103] Gendo | JP: そろそろだな…。 | EN: Target passed Unit-00's↵interception line!
+    [DRAFT-BS999-0104] Shinji | JP: どうしたんだ、↵動かない、動かないよ…。 | EN: Understood. Unit-00,↵heading to intercept.
+first reviewer says (misaligned, confidence high): Fuyutsuki says '...We've won.'; the English is a taunt 'Too bad for you. You're going to be defeated by me!!'.
+first reviewer's suggested English: ...We've won.
+
+=== FINDING 23 ===
+id: DRAFT-BS999-0102    kind: Draft or test    scene: BS999     speaker: Gendo
+rows before it:
+    [DRAFT-BS999-0099] Rei | JP: こちら、零号機。↵目標を肉眼で確認…。 | EN: It's here, my turn!!
+    [DRAFT-BS999-0100] Kaworu | JP: こちら、四号機…。↵目標である使徒を肉眼で確認…。 | EN: Come on, I'll be the↵one to finish you off!!
+    [DRAFT-BS999-0101] Fuyutsuki | JP: …勝ったな。 | EN: Too bad for you. You're↵going to be defeated by me!!
+THE ROW:
+    JP: ああ…。
+    EN: Target passed Unit-00's↵interception line!
+rows after it:
+    [DRAFT-BS999-0103] Gendo | JP: そろそろだな…。 | EN: Target passed Unit-00's↵interception line!
+    [DRAFT-BS999-0104] Shinji | JP: どうしたんだ、↵動かない、動かないよ…。 | EN: Understood. Unit-00,↵heading to intercept.
+    [DRAFT-BS999-0105] Asuka | JP: 動かない…。↵動かないの、動いてくれないの！ | EN: Target passed Unit-03's↵interception line!
+first reviewer says (misaligned, confidence high): Gendo answers 'Yes...'; the English is a report that the target passed Unit-00's interception line.
+first reviewer's suggested English: Yes...
+
+=== FINDING 24 ===
+id: DRAFT-BS999-0103    kind: Draft or test    scene: BS999     speaker: Gendo
+rows before it:
+    [DRAFT-BS999-0100] Kaworu | JP: こちら、四号機…。↵目標である使徒を肉眼で確認…。 | EN: Come on, I'll be the↵one to finish you off!!
+    [DRAFT-BS999-0101] Fuyutsuki | JP: …勝ったな。 | EN: Too bad for you. You're↵going to be defeated by me!!
+    [DRAFT-BS999-0102] Gendo | JP: ああ…。 | EN: Target passed Unit-00's↵interception line!
+THE ROW:
+    JP: そろそろだな…。
+    EN: Target passed Unit-00's↵interception line!
+rows after it:
+    [DRAFT-BS999-0104] Shinji | JP: どうしたんだ、↵動かない、動かないよ…。 | EN: Understood. Unit-00,↵heading to intercept.
+    [DRAFT-BS999-0105] Asuka | JP: 動かない…。↵動かないの、動いてくれないの！ | EN: Target passed Unit-03's↵interception line!
+    [DRAFT-BS999-0106] Rei | JP: 駄目…、動かない…。↵私には…、動かせない。 | EN: Target passed Unit-03's↵interception line!
+first reviewer says (misaligned, confidence high): Gendo says 'It's almost time...'; the English is a report that the target passed Unit-00's interception line.
+first reviewer's suggested English: It's almost time...
+
+=== FINDING 25 ===
+id: DRAFT-BS999-0104    kind: Draft or test    scene: BS999     speaker: Shinji
+rows before it:
+    [DRAFT-BS999-0101] Fuyutsuki | JP: …勝ったな。 | EN: Too bad for you. You're↵going to be defeated by me!!
+    [DRAFT-BS999-0102] Gendo | JP: ああ…。 | EN: Target passed Unit-00's↵interception line!
+    [DRAFT-BS999-0103] Gendo | JP: そろそろだな…。 | EN: Target passed Unit-00's↵interception line!
+THE ROW:
+    JP: どうしたんだ、↵動かない、動かないよ…。
+    EN: Understood. Unit-00,↵heading to intercept.
+rows after it:
+    [DRAFT-BS999-0105] Asuka | JP: 動かない…。↵動かないの、動いてくれないの！ | EN: Target passed Unit-03's↵interception line!
+    [DRAFT-BS999-0106] Rei | JP: 駄目…、動かない…。↵私には…、動かせない。 | EN: Target passed Unit-03's↵interception line!
+    [DRAFT-BS999-0107] Toji | JP: 動かへん…。↵ああ、何でや…。↵何で動かへんのや…。 | EN: Alright, it's my turn!
+first reviewer says (misaligned, confidence high): Shinji says 'What's wrong? It won't move'; the English is 'Understood. Unit-00, heading to intercept.'
+first reviewer's suggested English: What's wrong? It won't↵move... it won't move!
+
+=== FINDING 26 ===
+id: DRAFT-BS999-0105    kind: Draft or test    scene: BS999     speaker: Asuka
+rows before it:
+    [DRAFT-BS999-0102] Gendo | JP: ああ…。 | EN: Target passed Unit-00's↵interception line!
+    [DRAFT-BS999-0103] Gendo | JP: そろそろだな…。 | EN: Target passed Unit-00's↵interception line!
+    [DRAFT-BS999-0104] Shinji | JP: どうしたんだ、↵動かない、動かないよ…。 | EN: Understood. Unit-00,↵heading to intercept.
+THE ROW:
+    JP: 動かない…。↵動かないの、動いてくれないの！
+    EN: Target passed Unit-03's↵interception line!
+rows after it:
+    [DRAFT-BS999-0106] Rei | JP: 駄目…、動かない…。↵私には…、動かせない。 | EN: Target passed Unit-03's↵interception line!
+    [DRAFT-BS999-0107] Toji | JP: 動かへん…。↵ああ、何でや…。↵何で動かへんのや…。 | EN: Alright, it's my turn!
+    [DRAFT-BS999-0108] Kaworu | JP: そんな、動かない…。↵僕に動かせないなんて…。↵なぜだ…！！ | EN: Well then, time to show↵you what I'm made of!!
+first reviewer says (misaligned, confidence high): Asuka says the unit won't move; the English is 'Target passed Unit-03's interception line!'.
+first reviewer's suggested English: It won't move...↵It won't move, it won't work!
+
+=== FINDING 27 ===
+id: DRAFT-BS999-0106    kind: Draft or test    scene: BS999     speaker: Rei
+rows before it:
+    [DRAFT-BS999-0103] Gendo | JP: そろそろだな…。 | EN: Target passed Unit-00's↵interception line!
+    [DRAFT-BS999-0104] Shinji | JP: どうしたんだ、↵動かない、動かないよ…。 | EN: Understood. Unit-00,↵heading to intercept.
+    [DRAFT-BS999-0105] Asuka | JP: 動かない…。↵動かないの、動いてくれないの！ | EN: Target passed Unit-03's↵interception line!
+THE ROW:
+    JP: 駄目…、動かない…。↵私には…、動かせない。
+    EN: Target passed Unit-03's↵interception line!
+rows after it:
+    [DRAFT-BS999-0107] Toji | JP: 動かへん…。↵ああ、何でや…。↵何で動かへんのや…。 | EN: Alright, it's my turn!
+    [DRAFT-BS999-0108] Kaworu | JP: そんな、動かない…。↵僕に動かせないなんて…。↵なぜだ…！！ | EN: Well then, time to show↵you what I'm made of!!
+    [DRAFT-BS999-0109] Maya | JP: パイロットのシンクロ率が↵低すぎます！↵…これではエヴァは稼動しません！ | EN: Heh, someone like that...↵I'll beat the living↵daylights out of them!!
+first reviewer says (misaligned, confidence high): Rei says it won't move and she can't move it; the English is 'Target passed Unit-03's interception line!'.
+first reviewer's suggested English: No good... it won't move...↵I... can't move it.
+
+=== FINDING 28 ===
+id: DRAFT-BS999-0107    kind: Draft or test    scene: BS999     speaker: Toji
+rows before it:
+    [DRAFT-BS999-0104] Shinji | JP: どうしたんだ、↵動かない、動かないよ…。 | EN: Understood. Unit-00,↵heading to intercept.
+    [DRAFT-BS999-0105] Asuka | JP: 動かない…。↵動かないの、動いてくれないの！ | EN: Target passed Unit-03's↵interception line!
+    [DRAFT-BS999-0106] Rei | JP: 駄目…、動かない…。↵私には…、動かせない。 | EN: Target passed Unit-03's↵interception line!
+THE ROW:
+    JP: 動かへん…。↵ああ、何でや…。↵何で動かへんのや…。
+    EN: Alright, it's my turn!
+rows after it:
+    [DRAFT-BS999-0108] Kaworu | JP: そんな、動かない…。↵僕に動かせないなんて…。↵なぜだ…！！ | EN: Well then, time to show↵you what I'm made of!!
+    [DRAFT-BS999-0109] Maya | JP: パイロットのシンクロ率が↵低すぎます！↵…これではエヴァは稼動しません！ | EN: Heh, someone like that...↵I'll beat the living↵daylights out of them!!
+    [DRAFT-BS999-0110] Staff (female) | JP: パイロットのシンクロ率が↵低すぎます！↵…これではエヴァは稼動しません！ | EN: Target passed Unit-04's↵interception line!
+first reviewer says (misaligned, confidence high): Toji asks why the unit won't move; the English is 'Alright, it's my turn!'.
+first reviewer's suggested English: It won't move...↵Aw, why...↵Why won't it move...
+
+=== FINDING 29 ===
+id: DRAFT-BS999-0108    kind: Draft or test    scene: BS999     speaker: Kaworu
+rows before it:
+    [DRAFT-BS999-0105] Asuka | JP: 動かない…。↵動かないの、動いてくれないの！ | EN: Target passed Unit-03's↵interception line!
+    [DRAFT-BS999-0106] Rei | JP: 駄目…、動かない…。↵私には…、動かせない。 | EN: Target passed Unit-03's↵interception line!
+    [DRAFT-BS999-0107] Toji | JP: 動かへん…。↵ああ、何でや…。↵何で動かへんのや…。 | EN: Alright, it's my turn!
+THE ROW:
+    JP: そんな、動かない…。↵僕に動かせないなんて…。↵なぜだ…！！
+    EN: Well then, time to show↵you what I'm made of!!
+rows after it:
+    [DRAFT-BS999-0109] Maya | JP: パイロットのシンクロ率が↵低すぎます！↵…これではエヴァは稼動しません！ | EN: Heh, someone like that...↵I'll beat the living↵daylights out of them!!
+    [DRAFT-BS999-0110] Staff (female) | JP: パイロットのシンクロ率が↵低すぎます！↵…これではエヴァは稼動しません！ | EN: Target passed Unit-04's↵interception line!
+    [DRAFT-BS999-0111] Maya | JP: パイロットのシンクロ率が↵低すぎます！▽↵…これでは、同時荷重攻撃は↵不可能です！ | EN: Target passed Unit-04's↵interception line!
+first reviewer says (misaligned, confidence high): Kaworu is shocked that he can't move the unit; the English is 'Well then, time to show you what I'm made of!!'.
+first reviewer's suggested English: No, it won't move...↵That I can't move it...↵Why...!!
+
+=== FINDING 30 ===
+id: DRAFT-BS999-0109    kind: Draft or test    scene: BS999     speaker: Maya
+rows before it:
+    [DRAFT-BS999-0106] Rei | JP: 駄目…、動かない…。↵私には…、動かせない。 | EN: Target passed Unit-03's↵interception line!
+    [DRAFT-BS999-0107] Toji | JP: 動かへん…。↵ああ、何でや…。↵何で動かへんのや…。 | EN: Alright, it's my turn!
+    [DRAFT-BS999-0108] Kaworu | JP: そんな、動かない…。↵僕に動かせないなんて…。↵なぜだ…！！ | EN: Well then, time to show↵you what I'm made of!!
+THE ROW:
+    JP: パイロットのシンクロ率が↵低すぎます！↵…これではエヴァは稼動しません！
+    EN: Heh, someone like that...↵I'll beat the living↵daylights out of them!!
+rows after it:
+    [DRAFT-BS999-0110] Staff (female) | JP: パイロットのシンクロ率が↵低すぎます！↵…これではエヴァは稼動しません！ | EN: Target passed Unit-04's↵interception line!
+    [DRAFT-BS999-0111] Maya | JP: パイロットのシンクロ率が↵低すぎます！▽↵…これでは、同時荷重攻撃は↵不可能です！ | EN: Target passed Unit-04's↵interception line!
+    [DRAFT-BS999-0112] Staff (female) | JP: パイロットのシンクロ率が↵低すぎます！▽↵…これでは、同時荷重攻撃は↵不可能です！ | EN: It's my turn, then.
+first reviewer says (misaligned, confidence high): Maya reports the pilot's sync rate is too low for the Eva to operate; the English is a threat to beat someone up.
+first reviewer's suggested English: Pilot sync rate too↵low! The Eva can't operate!

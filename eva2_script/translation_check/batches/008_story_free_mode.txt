@@ -1,0 +1,774 @@
+### F006  アメリカ支部消滅   [Free mode event]
+[F006-0010] Hyuga
+JP: 大変ですよ！↵アメリカ支部で事故が発生しました。▽↵奇異な事ですが、アメリカ支部が↵数時間前に跡形もなく消滅したとの↵事です。▽↵詳しく説明をしますので、↵まずはモニターを↵見ていただきます。
+EN: It's an emergency! An accident↵occurred at the American Branch.▽↵Strange as it is, the American↵Branch vanished without a↵trace several hours ago.▽↵I will explain in detail, so↵first please look at the monitor.
+[F006-0011] Aoba
+JP: あっ、いらしてたんですか？▽↵大変ですよ、↵アメリカ支部が数時間前に↵跡形もなく消滅したとの事です。▽↵詳しく説明をしますので、↵まずはモニターを↵見ていただきます。
+EN: Ah, you were here?▽↵It's an emergency! The American↵Branch vanished without a↵trace several hours ago.▽↵I will explain in detail, so↵first please look at the monitor.
+[F006-0012] Maya
+JP: どこにいらしてたんですか？↵アメリカ支部で事故発生ですよ。▽↵アメリカ支部が数時間前に突然↵跡形もなく消滅したとの事です。▽↵詳しく説明をしますので、↵まずはこちらのモニターへ、どうぞ。
+EN: Where were you? An accident↵occurred at the American Branch.▽↵It vanished without a trace↵suddenly several hours ago.▽↵I will explain in detail, so↵please look at this monitor first.
+[F006-0013] Staff (female)
+JP: アメリカ支部で事故が発生しました。↵アメリカ支部が数時間前に↵跡形もなく消滅したとの事です。▽↵詳しく説明をしますので、↵まずはモニターを↵見ていただきます。
+EN: An accident occurred at the↵American Branch. It vanished↵without a trace several hours ago.▽↵I will explain in detail, so↵first please look at the monitor.
+[F006-0017] Hyuga
+JP: これは、現在のアメリカ支部の↵状態です。↵静止衛星から確認しました。▽↵エヴァンゲリオン四号機ならびに↵半径８９キロ以内の関連研究施設は↵全て消滅しました。▽↵数千の人間も同じく…。
+EN: This is the current state↵of the American Branch. I↵confirmed it from a satellite.▽↵Eva Unit-04 and all research↵facilities within an 89-km↵radius have vanished.▽↵Thousands of people too...
+[F006-0018] Aoba
+JP: これは、現在のアメリカ支部の↵状態です。↵静止衛星から確認しました。▽↵エヴァンゲリオン四号機ならびに↵半径８９キロ以内の関連研究施設は↵全て消滅しました。▽↵数千の人間も同じく…。
+EN: This is the current state↵of the American Branch. I↵confirmed it from a satellite.▽↵Eva Unit-04 and all research↵facilities within an 89-km↵radius have vanished.▽↵Thousands of people too...
+[F006-0019] Maya
+JP: これは、現在のアメリカ支部の↵状態です。↵静止衛星から確認しました。▽↵エヴァンゲリオン四号機ならびに↵半径８９キロ以内の関連研究施設は↵全て消滅しました。▽↵数千の人間も同じく…。
+EN: This is the current state↵of the American Branch. I↵confirmed it from a satellite.▽↵Eva Unit-04 and all research↵facilities within an 89-km↵radius have vanished.▽↵Thousands of people too...
+[F006-0020] Staff (female)
+JP: これは、現在のアメリカ支部の↵状態です。↵静止衛星から確認しました。▽↵エヴァンゲリオン四号機ならびに↵半径８９キロ以内の関連研究施設は↵全て消滅しました。▽↵数千の人間も同じく…。
+EN: This is the current state↵of the American Branch. I↵confirmed it from a satellite.▽↵Eva Unit-04 and all research↵facilities within an 89-km↵radius have vanished.▽↵Thousands of people too...
+[F006-0023] Hyuga
+JP: おそらくは、ドイツで修復した↵Σ機関の搭載実験中の事故と↵思われますが…。▽↵それにしても、爆発ではなく、↵消滅とは…。
+EN: Most likely an accident during↵the test fitting of the Σ Engine↵repaired in Germany...▽↵Even so, not an explosion,↵but a disappearance...
+[F006-0024] Aoba
+JP: おそらくは、ドイツで修復した↵Σ機関の搭載実験中の事故と↵思われます。▽↵それにしても、爆発ではなく、↵消滅とは一体…。
+EN: Most likely an accident during↵the test fitting of the Σ Engine↵repaired in Germany.▽↵Even so, not an explosion↵but a disappearance...↵What on earth happened?
+[F006-0025] Maya
+JP: おそらくは、ドイツで修復した↵Σ機関の搭載実験中の事故と↵思われますが…。▽↵それにしても、このクレーター、↵爆発ではなく、↵消滅によって出来たと…。
+EN: Most likely an accident during↵the test fitting of the Σ Engine↵repaired in Germany...▽↵Even so, this crater...↵not made by an explosion,↵but by something vanishing...
+[F006-0026] Staff (female)
+JP: おそらくは、ドイツで修復した↵Σ機関の搭載実験中の事故と↵思われますが…。▽↵ええ、繰り返しますがこれは、↵爆発ではなく、消滅したものです。
+EN: Most likely an accident during↵the test fitting of the Σ Engine↵repaired in Germany...▽↵Yes, I repeat: this was not↵an explosion. Something↵simply vanished.
+[F006-0043] Misato
+JP: どこ行ってたの？↵あなたの留守中に事故発生よ。▽↵数時間前にアメリカ支部が↵跡形もなく消滅したのよ。
+EN: Where were you? An accident↵occurred while you were away.▽↵The American Branch vanished↵without a trace several hours ago.
+[F006-0044] Ritsuko
+JP: どこに行ってたの？↵あなたの留守中に↵事故が発生したのよ。▽↵アメリカ支部が数時間前に↵跡形もなく消滅したのよ。
+EN: Where were you? An accident↵occurred while you were away.▽↵The American Branch vanished↵without a trace several hours ago.
+[F006-0045] Staff (male)
+JP: あなたの不在時に事故が↵発生しました。▽↵アメリカ支部が数時間前に↵跡形もなく消滅。▽↵原因は新型動力機関の暴走だと↵思われます。
+EN: An accident occurred↵while you were away.▽↵The American Branch vanished↵without a trace several hours ago.▽↵The cause is likely a↵runaway new power engine.
+[F006-9025] Staff (male)
+JP: あなたの不在時に事故が↵発生しました。▽↵アメリカ支部が数時間前に↵跡形もなく消滅。▽↵原因は新型動力機関の暴走だと↵思われます。
+EN: About the Unit-01 matter,↵probably SEELE is...↵No, it's nothing.
+[F006-0049] Misato
+JP: 見て…、静止衛星からの映像。↵これが、現在のアメリカ支部の↵状態よ。▽↵エヴァンゲリオン四号機ならびに↵半径８９キロ以内の関連研究施設は↵全て消滅。▽↵数千の人間も同じくね…。
+EN: Look... footage from a stationary↵satellite. This is the current↵state of the American Branch.▽↵Eva Unit-04 and all research↵facilities within an 89-km↵radius have vanished.▽↵Thousands of people too...
+[F006-0050] Ritsuko
+JP: 静止衛星からの映像よ。↵これが現在のアメリカ支部。▽↵エヴァンゲリオン四号機ならびに↵半径８９キロ以内の関連研究施設は↵全て消滅。▽↵数千の人間も同じくね…。
+EN: Footage from a stationary↵satellite. This is the↵current American Branch.▽↵Eva Unit-04 and all research↵facilities within an 89-km↵radius have vanished.▽↵Thousands of people too...
+[F006-0051] Staff (male)
+JP: これは、現在のアメリカ支部の↵状態です。↵静止衛星から確認しました。▽↵エヴァンゲリオン四号機ならびに↵半径８９キロ以内の関連研究施設は↵全て消滅しました。▽↵数千の人間も同じく…。
+EN: This is the current state↵of the American Branch. I↵confirmed it from a satellite.▽↵Eva Unit-04 and all research↵facilities within an 89-km↵radius have vanished.▽↵Thousands of people too...
+[F006-0054] Misato
+JP: おそらくは、ドイツで修復した↵Σ機関の搭載実験中の↵事故でしょうね…。▽↵それにしても、このクレーター、↵爆発ではなく、消滅によって↵出来たものなの…。
+EN: Most likely an accident during↵the test fitting of the Σ Engine↵repaired in Germany...▽↵Even so, this crater...↵not made by an explosion,↵but by something vanishing...
+[F006-0055] Ritsuko
+JP: おそらくは、ドイツで修復した↵Σ機関の搭載実験中の↵事故でしょうね…。▽↵それにしても、このクレーター、↵爆発ではなく、消滅によって↵出来たものなの…。▽↵施設や、四号機は…、↵多分ディラックの海に↵飲み込まれたんだと思うわ。
+EN: Most likely an accident during↵the test fitting of the Σ Engine↵repaired in Germany...▽↵Even so, this crater...↵not made by an explosion,↵but by something vanishing...▽↵The facility and Unit-04...↵I think they were swallowed↵by the Dirac Sea.
+[F006-0056] Staff (male)
+JP: おそらくは、ドイツで修復した↵Σ機関の搭載実験中の↵事故でしょう。▽↵このクレーター、爆発ではなく、↵消滅によって出来たものとは…。↵いや、信じられませんね…。
+EN: Most likely an accident during↵the test fitting of the Σ Engine↵repaired in Germany.▽↵This crater, made not by an↵explosion but by something↵vanishing...▽↵No... I can't believe it...
+
+### F007  参号機到着   [Free mode event]
+[F007-0003] Toji
+JP: 何で、何でワシなんですか？
+EN: Why, why does it have to be me?
+[F007-0005] Ritsuko
+JP: パイロットは↵誰でもいいというわけじゃないの。▽↵あなたが選ばれたのは、↵あなたにそのパイロットの↵素質が認められたからよ。
+EN: It's not that just↵anyone can be a pilot.▽↵You were chosen because↵you were recognized for↵having that pilot aptitude.
+[F007-0006] Staff (female)
+JP: 我々ネルフの組織による↵マルドゥック機関により、↵パイロットの選出を行います。▽↵今回は、あなたがその素質を↵見込まれて選ばれる運びと↵なりました。
+EN: We will select pilots via the NERV↵organization's Marduk Institute.▽↵This time, you were chosen↵for being recognized↵for that aptitude.
+[F007-0007] Toji
+JP: そっか、シンジの奴…、↵好きでなったんやないって↵こういう事やったんか…。
+EN: I see, so Shinji-kun... he↵didn't become one because he↵wanted to... that's what it was.
+[F007-0009] Ritsuko
+JP: あなたのお父さんには、↵既に許可をいただいています。▽↵この件について、↵引き受けてもらえるかしら？
+EN: We have already received↵permission from your father.▽↵Can you accept this assignment?
+[F007-0010] Staff (female)
+JP: あなたのお父さまには、こちらから↵許可をいただいております。▽↵この件について、↵お引き受けしていただけますか？
+EN: We have received permission↵from your father.▽↵Will you accept this assignment?
+[F007-0011] Toji
+JP: ほな…、▽↵ほな、ワシの入院中の妹…、↵本部の医学部に転院させて↵もらえますか…。
+EN: Well... Well, can you transfer↵my hospitalized little sister...↵to the headquarters medical dept?
+[F007-0013] Ritsuko
+JP: お安い御用よ。
+EN: That's easy.
+[F007-0014] Staff (female)
+JP: わかりました。↵手続きはこちらですべて、↵行います。
+EN: Understood. We will handle↵all the procedures here.
+[F007-0015] Toji
+JP: これで、妹が治るんやったら…。↵ワシの命なんぞ、惜しくないわ。
+EN: If this will cure my↵little sister... I don't↵care about my own life.
+[F007-0022] Misato
+JP: 鈴原くんじゃない。↵時間までまだ早いのに…。
+EN: Isn't that Suzuhara-kun? It's↵still early for the time...
+[F007-0023] Misato
+JP: あっ、わかった～！↵私を迎えに来てくれたんでしょ～。
+EN: Ah, I get it~! You came to↵pick me up, didn't you~?
+[F007-0024] Ritsuko
+JP: 鈴原くん？↵ちょうどよかったわね、↵私は今から出るところだったの。▽↵このまま一緒に松代へ行く？
+EN: Suzuhara-kun? That was good↵timing, I was just about to leave.▽↵Shall we go to↵Matsushiro together?
+[F007-0025] Staff (female)
+JP: 鈴原くん…、↵松代へは現地集合に↵なっていたはずだけど…。▽↵ああ、遊びに来たのね。↵私はもう用事が済んだから本部へ↵戻るけど、ちゃんと松代へ行くのよ。
+EN: Suzuhara-kun... we were↵supposed to meet at Matsushiro↵in person, weren't we... Ah, you▽↵came to hang out. I'm done with my↵business, so I'm returning to HQ,↵but go to Matsushiro properly.
+[F007-0026] Toji
+JP: は、はあ…。
+EN: Y-yeah...
+[F007-0033] Misato
+JP: じゃ、今日はこれから↵松代まで出張に出かけるから、↵後は任せたわよ。
+EN: Well, I'm going on a business↵trip to Matsushiro, so I'm↵leaving the rest to you.
+[F007-0035] Shinji
+JP: そっか、松代で↵起動実験なんですよね。↵じゃ、気をつけて。
+EN: I see, the activation↵experiment is in Matsushiro,↵right? Then, take care.
+[F007-9027] Shinji
+JP: そっか、松代で↵起動実験なんですよね。↵じゃ、気をつけて。
+EN: was told secret info and thanked 
+[F007-0036] Asuka
+JP: チェ、ミサトがいないと↵ペンペンが夜泣きするのよね…。
+EN: Geez, if Misato isn't here,↵Pen Pen will cry at night...
+[F007-0037] Rei
+JP: 新しいエヴァが来たのね…。
+EN: So a new Eva has arrived...
+[F007-0038] Misato
+JP: そういや、クレンジング↵買っとくの忘れた！↵あぁん、この忙しい時に…。
+EN: Come to think of it, I forgot↵to buy cleansing supplies! Ugh,↵at a busy time like this...
+[F007-0039] Ritsuko
+JP: ミサト、忘れ物！↵ホント、そそっかしいわね。↵早く、行くわよ。
+EN: Misato, you forgot↵something! Really, you're so↵careless. Hurry, let's go.
+[F007-0040] Kaji
+JP: フォース・チルドレンも同行か。↵荒れそうだな…。
+EN: The Fourth Child is coming↵too? It's going to be rough...
+[F007-0041] Hikari
+JP: …。
+EN: ...
+[F007-0042] Kensuke
+JP: そういやトウジのやつ、↵今日はどこにいったんだ？
+EN: Come to think of it,↵where did Toji go today?
+[F007-0052] Ritsuko
+JP: ねえ、ここに鈴原くん↵いるかしら？
+EN: Hey, is Suzuhara-kun↵here by any chance?
+[F007-0053] Staff (female)
+JP: こちらに鈴原トウジくんは↵来ていませんか？
+EN: Has Toji Suzuhara-kun come here?
+[F007-0055] Shinji
+JP: いいえ、ここには…。
+EN: No, he is not here...
+[F007-0056] Shinji
+JP: 何でトウジを探してるんだろ？
+EN: Why are they looking for Toji?
+[F007-0057] Asuka
+JP: えー、いませんよー。▽↵………。▽↵もしかして、エヴァ参号機が↵到着したのかしら…。
+EN: Uh-uh, he's not here.▽↵.........▽↵Could it be that Eva↵Unit-03 has arrived...
+[F007-0058] Rei
+JP: ここにはいませんが…。▽↵…そう、↵新しいエヴァが来たのね…。
+EN: He's not here but...▽↵...I see, a new Eva has arrived...
+[F007-0059] Ritsuko
+JP: ………。▽↵ここにもいないか…。↵まったく困った子ね…。
+EN: .........▽↵He's not here either...↵What a troublesome kid.
+[F007-0060] Kaji
+JP: ここにはいないぞ。▽↵フォース・チルドレンも同行か、↵こいつは荒れそうだな…。
+EN: He's not here.▽↵The Fourth Child is coming↵too? It's going to be rough...
+[F007-0061] Hikari
+JP: いえ、今日は見てませんよ。▽↵どうしてあの人、↵鈴原を探してるんだろ…。
+EN: No, I haven't seen him today.▽↵Why is that person↵looking for Suzuhara...
+[F007-0062] Kensuke
+JP: いいえ、いませんよ。▽↵何でトウジを探しているんだろう。↵…まさか。
+EN: No, he's not here.▽↵Why are they looking for↵Toji? ...Could it be.
+[F007-0068] Narration
+JP: …ふと、鈴原トウジを思い出した。↵それだけだった。
+EN: ...Suddenly, I remembered↵Toji Suzuhara. That was all.
+[F007-0076] Misato
+JP: フォース・チルドレン、↵到着しました。↵これより起動実験を開始します。
+EN: The Fourth Child has↵arrived. We will now begin↵the activation experiment.
+[F007-0077] Ritsuko
+JP: フォース・チルドレン、↵到着しました。↵これより起動実験を開始します。
+EN: The Fourth Child has↵arrived. We will now begin↵the activation experiment.
+[F007-0078] Staff (female)
+JP: フォース・チルドレン、↵到着しました。↵起動実験の開始、お願いします。
+EN: The Fourth Child has↵arrived. Please begin the↵activation experiment.
+[F007-0082] Shinji
+JP: エヴァ参号機のパイロット、↵どんな子供かな…？
+EN: I wonder what kind of child↵the Eva Unit-03 pilot is...?
+[F007-0083] Asuka
+JP: 知らないわよ、そんなの！
+EN: I don't know that!
+[F007-0086] Kensuke
+JP: なあシンジ、やっぱエヴァの↵パイロットってなりたくて↵なれるもんじゃないのかな…。
+EN: Hey Shinji, I guess you↵can't just become an Eva↵pilot because you want to...
+[F007-0087] Shinji
+JP: なりたくなくても、↵なってしまうって事もあるよ…。
+EN: Sometimes you become one↵even if you don't want to...
+[F007-0090] Hikari
+JP: わたし、明日鈴原のお弁当↵作ってあげるんだ…。↵食べてくれるかな…。
+EN: I'm going to make a bento↵for Suzuhara tomorrow...↵I wonder if he'll eat it...
+[F007-0091] Asuka
+JP: …。
+EN: ...
+[F007-0100] Matsushiro staff
+JP: エントリープラグ挿入、↵メインロック解除。
+EN: Entry plug inserted,↵main lock released.
+[F007-0104] Hyuga
+JP: もう実験が始まってる時間だろうな。
+EN: It's probably time for↵the experiment to start.
+[F007-0105] Aoba
+JP: 慌ててこちらによこしてきた機体だ。↵一筋縄ではいかないんじゃないかな。
+EN: It's a machine they hurriedly↵sent over. I wonder if it↵won't be easily handled.
+[F007-0109] Kaji
+JP: フォース・チルドレンが↵この子と言うことは、↵エヴァ参号機のコアは…。
+EN: If this child is the↵Fourth Child, then↵Eva Unit-03's core is...
+[F007-0110] Maya
+JP: …そんなこと私には分かりません！
+EN: ...I don't know↵anything about that!
+[F007-0120] Ritsuko
+JP: 順調ね。↵これなら、即、実戦も可能だわ。
+EN: It's going well. At this rate,↵immediate combat is possible.
+[F007-0121] Misato
+JP: 思ったより順調のようね。↵中の彼は、今どんな気持ち↵なのかしらね。
+EN: It seems to be going better↵than I thought. I wonder how↵he's feeling inside right now.
+[F007-0122] Staff (female)
+JP: ここまでは全て順調です。↵これより、作業をフェイズ２へ↵移行します。
+EN: Everything is going well so↵far. We are now moving to↵Phase 2 of the operation.
+[F007-0128] Matsushiro staff
+JP: 中枢神経に異常発生。
+EN: Abnormalities in the↵central nervous system.
+[F007-0130] Ritsuko
+JP: 実験中止、回路切断！！
+EN: Abort experiment, cut circuits!!
+[F007-0131] Misato
+JP: 起動実験中止、全神経接続カット！
+EN: Abort activation experiment,↵cut all neural connections!
+[F007-0132] Staff (female)
+JP: 起動実験中止、回路切断！！
+EN: Abort activation↵experiment, cut circuits!!
+[F007-0134] Matsushiro staff
+JP: 駄目です、神経切断失敗！
+EN: It's no use, neural cut failed!
+[F007-0136] Ritsuko
+JP: 緊急活動停止信号を発信！↵エントリープラグを強制射出！
+EN: Send emergency stop signal!↵Forcibly eject entry plug!
+[F007-0137] Misato
+JP: 緊急活動停止信号を発信！↵エントリープラグを強制射出！
+EN: Send emergency stop signal!↵Forcibly eject entry plug!
+[F007-0138] Staff (female)
+JP: 緊急活動停止信号を発信！↵エントリープラグを強制射出！
+EN: Send emergency stop signal!↵Forcibly eject entry plug!
+[F007-0140] Matsushiro staff
+JP: 駄目です！↵停止信号及びプラグ排出コード↵認識されません！
+EN: It's no use! Stop signal and plug↵ejection code not recognized!
+[F007-0141] Matsushiro staff
+JP: 参号機より高エネルギー反応、↵加速度的に高まっています！！
+EN: High energy reaction from Unit-03,↵it's increasing exponentially!!
+[F007-0143] Misato
+JP: 何ですって！
+EN: What did you say!
+[F007-0144] Ritsuko
+JP: 何ですって！！
+EN: What did you say!!
+[F007-0145] Staff (female)
+JP: 早く、本部へ連絡を！！
+EN: Hurry, contact headquarters!!
+[F007-0163] Aoba
+JP: 松代より入電！↵エヴァ参号機が暴走した模様。
+EN: Incoming from Matsushiro! It seems↵Eva Unit-03 has gone berserk.
+[F007-0164] Staff (male)
+JP: 松代より入電！↵エヴァ参号機が暴走した模様です。
+EN: Incoming from Matsushiro! It seems↵Eva Unit-03 has gone berserk.
+[F007-0166] Hyuga
+JP: 現場のスタッフは無事のようです！↵至急本部に帰還して下さい！
+EN: The staff on site↵seem safe! Return to↵headquarters immediately!
+[F007-0167] Staff (male)
+JP: 現場のスタッフは無事のようです！↵至急本部に帰還して下さい！
+EN: The staff on site↵seem safe! Return to↵headquarters immediately!
+[F007-0169] Maya
+JP: エヴァ参号機のパルス、↵確認出来ません！
+EN: Cannot confirm Eva Unit-03 pulse!
+[F007-0170] Staff (male)
+JP: エヴァ参号機のパルス、↵確認不可！
+EN: Cannot confirm pulse↵from Eva Unit-03!
+[F007-0175] Aoba
+JP: 松代より巨大な物体が↵こちらに向かっています！
+EN: A giant object is heading↵this way from Matsushiro!
+[F007-0176] Staff (male)
+JP: タイヘンです！↵松代より巨大な物体が↵こちらに向かっています！
+EN: It's terrible! A giant object is↵heading this way from Matsushiro!
+[F007-0180] Hyuga
+JP: こいつはエヴァ参号機…。↵いえ、使徒のパターンを↵示しています！！
+EN: This is Eva Unit-03... No,↵it's showing Angel patterns!!
+[F007-0181] Staff (male)
+JP: エヴァ参号機です…。↵パターン青、エヴァ参号機↵使徒と判別されました！！
+EN: It's Eva Unit-03... Pattern↵Blue, Eva Unit-03 has been↵identified as an Angel!!
+[F007-0184] Gendo
+JP: エヴァ参号機は現時刻をもって破棄。↵目標を使徒と識別して対処する。↵迎撃地点にエヴァ全機緊急配置！
+EN: Eva Unit-03 is abandoned as of↵this moment. Identify target↵as Angel and deal with it.▽↵Deploy all Evas to intercept!
+[F007-0185] Fuyutsuki
+JP: エヴァ参号機は現時刻をもって破棄。↵目標を使徒と識別して対処する。↵迎撃地点にエヴァ全機緊急配置！
+EN: Eva Unit-03 is abandoned as of↵this moment. Identify target↵as Angel and deal with it.▽↵Deploy all Evas to intercept!
+[F007-9026] Fuyutsuki
+JP: エヴァ参号機は現時刻をもって破棄。↵目標を使徒と識別して対処する。↵迎撃地点にエヴァ全機緊急配置！
+EN: The details are unknown, and it is↵currently under further investigation.
+[F007-0186] Staff (male)
+JP: エヴァ参号機は現時刻をもって破棄。↵目標を使徒と識別して対処します。↵迎撃地点にエヴァ全機緊急配置！
+EN: Eva Unit-03 is abandoned as of↵this moment. Identify target↵as Angel and deal with it.▽↵Deploy all Evas to intercept!
+[F007-0192] Matsushiro staff
+JP: エントリープラグ固定完了。▽↵第一次接続開始。
+EN: Entry plug fixation complete.▽↵First connection start.
+[F007-0197] Ritsuko
+JP: 機体、パイロットともに↵期待出来そうね。
+EN: I have high hopes for both↵the unit and the pilot.
+[F007-0198] Misato
+JP: しょっぱなから素質を↵見せ付けてくれるじゃないの。▽↵でも、本人はどんな気持ちで↵いるのかしらね？
+EN: He's showing his aptitude↵right from the start.▽↵But, I wonder how↵he feels about this?
+[F007-0199] Staff (female)
+JP: Ａ１０神経接続、異常無し。↵ここまでは全て順調です。
+EN: A10 neural connection normal.↵Everything is going well so far.
+[F007-0201] Matsushiro staff
+JP: 絶対境界線突破、↵双方向回線開きます。▽↵ハーモニクス正常、↵シンクロ率算出します。
+EN: Absolute boundary breached,↵opening bidirectional lines.▽↵Harmonics normal,↵calculating sync rate.
+[F007-0203] Ritsuko
+JP: さて、問題はここから。↵調子、どうかしら？
+EN: Now, the problem is from here.↵I wonder how it's going?
+[F007-0204] Misato
+JP: シンクロ率、どう？
+EN: How is the sync rate?
+[F007-0205] Staff (female)
+JP: 結果報告をお願いします。
+EN: Please report the results.
+[F007-0207] Matsushiro staff
+JP: 現在、シンクロ率８。↵シンクロ率、にぶいながらも↵引き続き上昇を続けています。
+EN: Currently, sync rate↵is 8. Sync rate is low,↵but continuing to rise.
+[F007-0210] Ritsuko
+JP: まあ、最初はこんなものね。
+EN: Well, this is normal at first.
+[F007-0211] Misato
+JP: ま、初めてじゃ、こんなものよねぇ。
+EN: Well, it's normal for↵the first time, isn't it?
+[F007-0212] Staff (female)
+JP: 引き続き、経過を報告して下さい。
+EN: Please continue to↵report your progress.
+[F007-0213] Matsushiro staff
+JP: 全神経、いい感じで↵つながっています。
+EN: All nerves are connecting nicely.
+[F007-0217] Matsushiro staff
+JP: …シンクロ率、起動値クリア！
+EN: ...Sync rate, activation↵value cleared!
+[F007-0221] Ritsuko
+JP: ＯＫ、テスト終了よ。↵それじゃあ、参号機は↵本部へ納入します。
+EN: OK, test is over. Then, we↵will deliver Unit-03 to HQ.
+[F007-0222] Misato
+JP: 無事実験終了、これで一安心ね。↵エヴァ参号機とトウジくん、↵ネルフはあなた達を歓迎するわ。
+EN: The experiment ended safely, so↵that's a relief. NERV welcomes↵you, Eva Unit-03 and Toji-kun.
+[F007-0223] Staff (female)
+JP: 了解。↵実験を終了します。▽↵参号機とパイロットを↵本部へ輸送します。
+EN: Understood. Experiment ended.▽↵We will transport Unit-03↵and the pilot to HQ.
+[F007-0229] Shinji
+JP: ト、トウジが↵エヴァのパイロット！？
+EN: T-Toji is an Eva pilot!?
+[F007-0230] Asuka
+JP: ウーソーーーーーー！↵何で、こんな奴が↵エヴァのパイロットなのよ！
+EN: No way~~~~~! Why is a guy↵like him an Eva pilot!
+[F007-0231] Rei
+JP: …。
+EN: ...
+[F007-0232] Kaworu
+JP: よろしく。
+EN: Nice to meet you.
+[F007-0234] Misato
+JP: と、いうわけで、今後の作戦には↵トウジくんにも加わってもらうわ。
+EN: So, that's it, I'll have Toji-kun↵join in on future operations.
+[F007-0235] Ritsuko
+JP: と、いうわけなの。↵今後の作戦にはトウジくんにも↵加わってもらうわ。
+EN: That's how it is. I'll↵have Toji-kun join in↵on future operations.
+[F007-0236] Staff (female)
+JP: 以上、説明した通りです。↵今後の作戦にはトウジくんにも↵加わってもらいます。
+EN: That is as explained.↵I'll have Toji-kun join↵in on future operations.
+[F007-0237] Toji
+JP: 挨拶の前に…あの、あの…、↵トイレどこ…？▽↵こない広いところ、よう歩かんわ。
+EN: Before the greeting... um,↵um, where is the bathroom...?▽↵It's such a big place,↵I can't walk around here.
+[F007-0239] Misato
+JP: 突き当たりを右よ。▽↵フフ、緊張気味みたいね。
+EN: At the end of the↵hallway to the right.▽↵Fufu, you look a bit nervous.
+[F007-0240] Ritsuko
+JP: あら、緊張が解けたのね。↵突き当たりを右に行ったらあるわよ。
+EN: Oh, you've relaxed. It's at the↵end of the hall to the right.
+[F007-0241] Staff (female)
+JP: ああ、突き当たりを↵右に行けばありますよ。↵緊張が解けたんですね。
+EN: Ah, you'll find it if you go↵to the end of the hall to the↵right. I see you've relaxed.
+[F007-0242] Toji
+JP: あーはははアカーン……、↵もる～～～～～～～～～！！
+EN: Ahahaha, I can't hold it...↵I'm about to pee~~~~~!!
+[F007-0244] Shinji
+JP: ここもにぎやかになるね。
+EN: It's going to get lively here too.
+[F007-0245] Asuka
+JP: ゲヒン…。
+EN: Gross...
+[F007-0246] Rei
+JP: …。
+EN: ...
+[F007-0247] Kaworu
+JP: フフフ、僕も付き合って↵こようかな。
+EN: Fufufu, I wonder if I↵should go along too.
+
+### F008  バルディエル登場   [Free mode event]
+[F008-0004] Toji
+JP: 何や、ワイのエヴァだけ、↵ぎょーさん汚れとるやないか。↵感じわる…文句言うたろ。
+EN: What's this? My Eva is all↵filthy, isn't it. That's↵annoying... I'll complain.
+[F008-0005] Toji
+JP: ちょー、ワイのエヴァ↵めっちゃ汚いやないですか。↵洗浄かけて掃除したって下さいよ。
+EN: Hey, my Eva is super dirty.↵Please wash it and clean it up.
+[F008-0006] Narration
+JP: 整備員が一所懸命↵エヴァを洗いました。↵綺麗になっていい気分です。
+EN: The maintenance crew washed↵the Eva carefully. It feels↵good now that it's clean.
+[F008-0016] Toji
+JP: なあ、ワイのエヴァ、なんか汚いな↵思って掃除しとったら、赤いカビ↵みたいなのがはえとったんや。▽↵キレイに掃除したら、↵なくなってもうたけどな。
+EN: Hey, I thought my Eva was↵somewhat dirty, so when I cleaned↵it, I found red mold on it.▽↵When I cleaned it well,↵it vanished though.
+[F008-0017] Toji
+JP: 他のエヴァも汚いから、↵掃除するとええわ。
+EN: The other Evas are dirty too,↵so you should clean them.
+[F008-0019] Shinji
+JP: カビ？↵エヴァにカビなんてねぇ。▽↵でも、気持ち悪いし、↵誰かに言って掃除してもらうよ。
+EN: Mold? There's no mold on an Eva.▽↵But it's gross, so I'll↵tell someone to clean it.
+[F008-0020] Asuka
+JP: ほんとにィ～？↵私の弐号機がカビにやられたなんて↵事になったらいい恥さらしよ。▽↵ちょっと、整備員に文句言って↵掃除してもらうわ！
+EN: Are you serious~? It would↵be embarrassing if my↵Unit-02 was attacked by mold.▽↵I'm going to complain↵to the maintenance crew↵and have them clean it!
+[F008-0021] Rei
+JP: そう、ありがとう。↵整備の人に言って掃除してもらうわ。
+EN: I see, thanks. I'll tell the↵maintenance people to clean it.
+[F008-0022] Kaworu
+JP: 僕の機体も見ておくよ。↵とりあえず、掃除はしてもらう↵事にするよ。
+EN: I'll keep an eye on my unit too.↵For now, I'll have them clean it.
+[F008-0036] Toji
+JP: あのー、ワイのエヴァ、なんか汚いな↵思って掃除しとったら、赤いカビ↵みたいのがはえとったんですケド。▽↵キレイに掃除したら、↵なくなってもうたんです。▽↵他のエヴァも汚いから、↵掃除するとええですよ。
+EN: Um, I thought my Eva was↵somewhat dirty, so when I cleaned↵it, I found red mold on it.▽↵When I cleaned it well, it↵vanished. The other Evas are dirty↵too, so you should clean them.
+[F008-0038] Misato
+JP: やぁ～だ、バッチィ。↵でも、すぐ洗浄するように↵言わなきゃね。▽↵すぐ、手配するわ。
+EN: Nooo, that's filthy. But I have to↵tell them to wash it immediately.▽↵I'll arrange it right away.
+[F008-0039] Gendo
+JP: わかった、↵整備班の方には伝えておく。
+EN: Understood, I will convey↵it to the maintenance team.
+[F008-0040] Fuyutsuki
+JP: そうか。↵すぐに整備班を呼んで始末させよう。
+EN: I see. I'll call the maintenance↵team immediately to dispose of it.
+[F008-0041] Ritsuko
+JP: そう、わかったわ。↵些細な事でもエヴァに↵何かあったらいけないからね。
+EN: I see, understood. It wouldn't↵do if anything happened to the↵Eva, even if it's a small thing.
+[F008-0042] Maya
+JP: ええっ、本当？↵大変、整備班に言って↵汚れを除去してもらうわね。
+EN: Eh, really? That's terrible,↵I'll tell the maintenance↵crew to remove the dirt.
+[F008-0043] Hyuga
+JP: 整備班もずさんだなぁ。↵わかった、こっちからもう一度↵清掃を申し出てみるよ。
+EN: The maintenance crew is sloppy.↵Understood, I'll offer to have↵it cleaned again from my end.
+[F008-0044] Aoba
+JP: エヴァの機体にカビ？▽↵おかしいな…、↵とにかく整備の方には↵除去するように言っとくよ。
+EN: Mold on the Eva unit?▽↵That's strange... Anyway, I'll↵tell maintenance to remove it.
+[F008-0045] Kaji
+JP: アレにカビが生えるってのは↵異常な事なんだぞ。▽↵見間違いかもしれんが念のため、↵清掃を頼んでおくよ。
+EN: It's abnormal for↵mold to grow on that.▽↵It might be a mistake,↵but just in case, I'll↵ask for it to be cleaned.
+[F008-0052] Ritsuko
+JP: 来たわねトウジくん、↵じゃあ、エヴァ参号機の起動実験、↵始めるわよ。
+EN: You've arrived, Toji-kun.↵Alright, let's start the Eva↵Unit-03 activation experiment.
+[F008-0053] Maya
+JP: 来たわねトウジくん。↵エヴァ参号機の起動実験、↵行うわよ。▽↵がんばってネ。
+EN: You've arrived, Toji-kun.↵We'll conduct the Eva Unit-03↵activation experiment.▽↵Good luck.
+[F008-0054] Staff (female)
+JP: トウジ君、↵エヴァ参号機の起動実験、↵行うわよ。
+EN: Toji-kun, we'll conduct the Eva↵Unit-03 activation experiment.
+[F008-0056] Toji
+JP: こう、ジメジメしとると、↵あまり気が進まんなあ。
+EN: It's so humid, I don't↵really feel like it.
+[F008-0061] Ritsuko
+JP: ではトウジくん、始めるわよ。▽↵第一次接続開始…、↵起動用システム作動…、↵稼働電圧臨界…、
+EN: Then, Toji-kun, let's start.▽↵First connection start...↵activation system active...↵voltage critical...
+[F008-0062] Maya
+JP: ではトウジくん、始めるわね。▽↵第一次接続開始…、↵起動用システム作動…、↵稼働電圧臨界…、
+EN: Then, Toji-kun, let's start.▽↵First connection start...↵activation system active...↵voltage critical...
+[F008-0063] Staff (female)
+JP: ではトウジ君、始めます。▽↵第一次接続開始…、↵起動用システム作動…、↵稼働電圧臨界…、
+EN: Then, Toji-kun, let's start.▽↵First connection start...↵activation system active...↵voltage critical...
+[F008-0068] Staff (male)
+JP: 神経パルス良好、基準値クリア…。
+EN: Neural pulse good,↵standard value cleared...
+[F008-0070] Staff (male)
+JP: 待って下さい、▽↵…パルス、突然逆流をはじめました！
+EN: Please wait... Pulse, it has↵suddenly started to backflow!
+[F008-0076] Ritsuko
+JP: 実験中止！！↵全神経接続…カット！
+EN: Experiment abort!! All↵neural connections... cut!
+[F008-0077] Maya
+JP: 実験中止！！↵全神経接続…カット！
+EN: Experiment abort!! All↵neural connections... cut!
+[F008-0078] Staff (female)
+JP: 実験中止！！↵全神経接続…カット！
+EN: Experiment abort!! All↵neural connections... cut!
+[F008-0080] Staff (male)
+JP: 駄目です、↵体内に高エネルギー反応！
+EN: No good, high energy↵reaction inside the body!
+[F008-0098] Hyuga
+JP: ケイジ内で使徒の反応あり、↵エヴァ参号機が発信源です！
+EN: Angel reaction in the cage,↵Eva Unit-03 is the source!
+[F008-0099] Maya
+JP: エヴァ参号機、コントロール不能、↵エントリープラグも射出出来ません！
+EN: Eva Unit-03, out of control,↵entry plug cannot be ejected!
+[F008-0101] Gendo
+JP: エヴァ参号機をケイジから射出しろ。
+EN: Eject Eva Unit-03 from the cage.
+[F008-0103] Maya
+JP: パイロットが乗ったままです！！
+EN: The pilot is still inside!!
+[F008-0104] Gendo
+JP: かまわん、射出だ。↵エヴァンゲリオン参号機は現時刻を↵持って破棄、目標を使徒と識別する。
+EN: It doesn't matter, eject it.▽↵Eva Unit-03 is abandoned↵as of this moment, identify↵the target as an Angel.
+[F008-0122] Misato
+JP: エヴァ参号機が起動実験中に↵使徒の寄生により暴走。▽↵現在参号機は地上に射出。↵これより迎撃の用意に入ります。↵戦闘配置についてちょうだい！
+EN: Eva Unit-03 went berserk during↵the activation experiment.▽↵Unit-03 is currently↵ejected to the surface.▽↵We will now prepare to intercept.↵Please get to combat stations!
+[F008-0123] Ritsuko
+JP: エヴァ参号機が起動実験中に↵暴走を始めたわ。↵使徒に寄生されたようなの。▽↵参号機は地上に射出、↵迎撃の用意に入るから急いで↵戦闘配置についてちょうだい！
+EN: Eva Unit-03 started going berserk↵during the activation experiment.▽↵It seems it was↵parasitized by an Angel.▽↵Unit-03 is ejected to the surface,↵we are preparing to intercept,↵so hurry to combat stations!
+[F008-0124] Staff (female)
+JP: エヴァ参号機が起動実験中に↵暴走しました。▽↵現在参号機は地上に射出、↵使徒に寄生された模様。▽↵現在ネルフは戦闘態勢に↵入っています。▽↵急いで戦闘配置にお願いします。
+EN: Eva Unit-03 went berserk during↵the activation experiment.▽↵Unit-03 is currently ejected↵to the surface, it seems↵parasitized by an Angel.▽↵NERV is currently↵in combat readiness.▽↵Please hurry to combat stations.
+[F008-0141] Hyuga
+JP: エヴァ参号機、↵起動実験中に暴走しました。▽↵おそらく使徒に寄生されたものだと↵思われます。▽↵参号機は地上に射出、現在ネルフは↵戦闘態勢に入っています。↵急いで戦闘配置にお願いします。
+EN: Eva Unit-03 went rogue↵during its activation test!▽↵It is believed to have↵been infected by an Angel.▽↵Unit-03 has been launched↵to the surface, and NERV↵is currently battle-ready.▽↵Please report to your↵combat station immediately!
+[F008-0142] Aoba
+JP: エヴァ参号機、↵起動実験中に暴走しました。▽↵おそらく使徒に寄生されたものだと↵思われます。▽↵参号機は地上に射出、現在ネルフは↵戦闘態勢に入っています。↵急いで戦闘配置にお願いします。
+EN: Eva Unit-03 went rogue↵during its activation test!▽↵It is believed to have↵been infected by an Angel.▽↵Unit-03 has been launched↵to the surface, and NERV↵is currently battle-ready.▽↵Please report to your↵combat station immediately!
+[F008-0143] Maya
+JP: エヴァ参号機、↵起動実験中に暴走しました。▽↵おそらく使徒に寄生されたものだと↵思われます。▽↵参号機は地上に射出、現在ネルフは↵戦闘態勢に入っています。↵急いで戦闘配置にお願いします。
+EN: Eva Unit-03 went rogue↵during its activation test!▽↵It is believed to have↵been infected by an Angel.▽↵Unit-03 has been launched↵to the surface, and NERV↵is currently battle-ready.▽↵Please report to your↵combat station immediately!
+[F008-0144] Staff (male)
+JP: エヴァ参号機、↵起動実験中に暴走しました。▽↵おそらく使徒に寄生されたものだと↵思われます。▽↵参号機は地上に射出、現在ネルフは↵戦闘態勢に入っています。↵急いで戦闘配置にお願いします。
+EN: Eva Unit-03 went rogue↵during its activation test!▽↵It is believed to have↵been infected by an Angel.▽↵Unit-03 has been launched↵to the surface, and NERV↵is currently battle-ready.▽↵Please report to your↵combat station immediately!
+[F008-0161] Ritsuko
+JP: エヴァの調子が悪いって↵言ってたじゃない？▽↵機体の洗浄の後、再チェックしたら↵調子よくなってたのよ。↵何だったのかしらね？
+EN: Didn't you say the Eva↵wasn't in good condition?▽↵After washing the unit and↵re-checking, it got better.↵I wonder what that was about?
+[F008-0162] Misato
+JP: あっ、そうそう。↵エヴァの調子が悪いって↵言ってたじゃない？▽↵機体の洗浄の後、再チェックしたら↵調子よくなってたそうよ。↵一体、何が原因だったのかしらね？
+EN: Ah, that's right. Didn't you say↵the Eva wasn't in good condition?▽↵I heard it got better after↵washing and re-checking the unit.↵I wonder what the cause was?
+[F008-0163] Staff (female)
+JP: エヴァの調子が悪いって↵言ってたでしょう？▽↵機体の洗浄の後、再チェックしたら↵調子がよくなっていたんですよ。↵何だったんでしょうね？
+EN: You said the Eva wasn't↵in good condition, right?▽↵After washing and re-checking↵the unit, it became better.↵I wonder what it was?
+[F008-0176] Maya
+JP: エヴァの調整値に誤差があったので、↵原因を調べていたのですが、↵とうとうわからずじまいです。▽↵今は誤差もなく、↵異常な個所は見られません。▽↵何だったんでしょうね、↵機体の洗浄後に再チェックをしたら↵元に戻っていたんですけど。
+EN: There was an error in the↵Eva's adjustment values,↵so I was investigating▽↵the cause, but I never found↵it. Now there are no errors,↵and no abnormal parts are seen.▽↵I wonder what it was, it↵returned to normal after↵checking it after washing.
+[F008-0177] Hyuga
+JP: エヴァの調整値に誤差があったので、↵原因を調べていたのですが、↵とうとうわからずじまいです。▽↵今は誤差もなく、↵異常な個所は見られませんが…。▽↵何だったんでしょうね、↵機体の洗浄後に再チェックをしたら↵元に戻っていたんですけど。
+EN: There was an error in the↵Eva's adjustment values,↵so I was investigating▽↵the cause, but I never found it.↵Now there are no errors, and↵no abnormal parts are seen...▽↵I wonder what it was, it↵returned to normal after↵checking it after washing.
+[F008-0178] Aoba
+JP: エヴァの調整値に誤差があったので、↵原因を調べていたのですが、↵とうとうわからずじまいです。▽↵今は誤差もなく、↵異常な個所は見られません。▽↵何だったんでしょうね、↵機体の洗浄後に再チェックをしたら↵元に戻っていたんですけど。
+EN: There was an error in the↵Eva's adjustment values,↵so I was investigating▽↵the cause, but I never found↵it. Now there are no errors,↵and no abnormal parts are seen.▽↵I wonder what it was, it↵returned to normal after↵checking it after washing.
+[F008-0179] Staff (male)
+JP: エヴァの調整値に誤差があったので、↵原因を調べていたのですが、↵とうとうわからずじまいです。▽↵今は誤差もなく、↵異常な個所は見られません。▽↵何だったんでしょうね、↵機体の洗浄後に再チェックをしたら↵元に戻っていたんですけど。
+EN: There was an error in the↵Eva's adjustment values,↵so I was investigating▽↵the cause, but I never found↵it. Now there are no errors,↵and no abnormal parts are seen.▽↵I wonder what it was, it↵returned to normal after↵checking it after washing.
+
+### F009  四号機をカヲルが召喚   [Free mode event]
+[F009-0007] Kaworu
+JP: やあ、君かい。▽↵ちょっと付き合って↵もらえるかな…？
+EN: Hey, it's you.▽↵Can you come with me for a bit...?
+[F009-0008] Kaworu
+JP: 今日は君に、面白いものを↵見せてあげたいんだ。
+EN: Today, I want to show you↵something interesting.
+[F009-0010] Shinji
+JP: 僕に…？
+EN: Me...?
+[F009-0011] Asuka
+JP: なーに？↵あんたの面白いって、↵何かたかがしれてそうなんだけど。
+EN: What? Your idea of interesting↵probably isn't much.
+[F009-0012] Rei
+JP: あなたが…？
+EN: You...?
+[F009-0013] Toji
+JP: 何や、ちょっとやそっとの芸じゃ↵ワイは納得せえへんで。↵で、何見せてもらえるんや？
+EN: What is it? I won't be impressed↵by just any trick. So, what↵are you going to show me?
+[F009-0017] Kaworu
+JP: さ、ここからが良く見えるよ。↵紹介しよう、僕達の新しい仲間だ。
+EN: Now, you can see well↵from here. Allow me to↵introduce our new companion.
+[F009-0021] Narration
+JP: カヲルは、空に向かって↵手を差し出すと指を鳴らした。
+EN: Kaworu reached out his hand toward↵the sky and snapped his fingers.
+[F009-0029] Maya
+JP: 大変です、本部直上に↵マイナスエネルギー電子が↵集中しています！
+EN: Emergency! Negative-energy↵electrons are concentrating↵directly over HQ!
+[F009-0030] Hyuga
+JP: 大変です、本部直上に↵マイナスエネルギー電子が↵集中しています！
+EN: Emergency! Negative-energy↵electrons are concentrating↵directly over HQ!
+[F009-0031] Aoba
+JP: 大変です、本部直上に↵マイナスエネルギー電子が↵集中しています！
+EN: Emergency! Negative-energy↵electrons are concentrating↵directly over HQ!
+[F009-0032] Staff (female)
+JP: 大変です、本部直上に↵マイナスエネルギー電子が↵集中しています！
+EN: Emergency! Negative-energy↵electrons are concentrating↵directly over HQ!
+[F009-0034] Fuyutsuki
+JP: どうした、何事だ！
+EN: What happened? What's going on!
+[F009-0035] Ritsuko
+JP: 負のエネルギー？↵まさか、ディラックの海！
+EN: Negative energy? No↵way, the Dirac Sea!
+[F009-0036] Misato
+JP: え、一体どうゆうコトなの！？
+EN: Eh, what on earth does this mean!?
+[F009-0037] Staff (male)
+JP: 状況を引き続き↵モニターして下さい！
+EN: Continue monitoring the situation!
+[F009-0039] Maya
+JP: 本部上空に巨大な物体出現！使徒？
+EN: A massive object has↵appeared directly above↵HQ! Is it an Angel?!
+[F009-0040] Hyuga
+JP: 本部上空に巨大な物体出現！使徒？
+EN: A massive object has↵appeared directly above↵HQ! Is it an Angel?!
+[F009-0041] Aoba
+JP: 本部上空に巨大な物体出現！使徒？
+EN: A massive object has↵appeared directly above↵HQ! Is it an Angel?!
+[F009-0042] Staff (female)
+JP: 本部上空に巨大な物体出現！使徒？
+EN: A massive object has↵appeared directly above↵HQ! Is it an Angel?!
+[F009-0075] Shinji
+JP: な、あ、あれは一体…？
+EN: Wh-what is that...?
+[F009-0076] Asuka
+JP: 何アレ！？↵エヴァ…？
+EN: What's that!? Eva...?
+[F009-0077] Rei
+JP: あれはエヴァ、四号機…。
+EN: That is Eva, Unit-04...
+[F009-0078] Toji
+JP: お、お、おい！！↵ありゃエヴァやんけ！
+EN: W-w-wait!! That's an Eva!
+[F009-0079] Kaworu
+JP: 面白かったかい？▽↵そう、これはアメリカ第２支部の↵消滅と共にディラックの海に消えた↵エヴァ四号機さ。▽↵彼とはいつも呼び合っていた…。↵だから、僕が呼んだんだ。
+EN: Was it interesting? Yes,↵this is Eva Unit-04 that↵vanished into the Dirac▽↵Sea along with the American↵Branch. I was always calling↵out to him... So, I called him.
+[F009-0096] Kaworu
+JP: やあ、君かい。▽↵ちょっと付き合って↵もらえるかな…？
+EN: Hey, it's you.▽↵Can you come with me for a bit...?
+[F009-0097] Kaworu
+JP: 今日は君に、面白いものを↵見せてあげたいんだ。
+EN: Today, I want to show you↵something interesting.
+[F009-0099] Shinji
+JP: 僕に…？
+EN: Me...?
+[F009-0100] Rei
+JP: あなたが…？
+EN: You...?
+[F009-0101] Toji
+JP: 何や、ちょっとやそっとの芸じゃ↵ワイは納得せえへんで。↵で、何見せてもらるんや？
+EN: What is it? I won't be impressed↵by just any trick. So, what↵are you going to show me?
+[F009-0102] Asuka
+JP: なーに？↵あんたの面白いって、↵何かたかがしれてそうなんだけど。
+EN: What? Your idea of interesting↵probably isn't much.
+[F009-0106] Kaworu
+JP: さ、ここからが良く見えるよ。↵紹介しよう、僕達の新しい仲間だ。
+EN: Now, you can see well↵from here. Allow me to↵introduce our new companion.
+[F009-0116] Maya
+JP: 大変です、本部直上に↵マイナスエネルギー電子が↵集中しています！
+EN: Emergency! Negative-energy↵electrons are concentrating↵directly over HQ!
+[F009-0117] Hyuga
+JP: 大変です、本部直上に↵マイナスエネルギー電子が↵集中しています！
+EN: Emergency! Negative-energy↵electrons are concentrating↵directly over HQ!
+[F009-0118] Aoba
+JP: 大変です、本部直上に↵マイナスエネルギー電子が↵集中しています！
+EN: Emergency! Negative-energy↵electrons are concentrating↵directly over HQ!
+[F009-0119] Staff (female)
+JP: 大変です、本部直上に↵マイナスエネルギー電子が↵集中しています！
+EN: Emergency! Negative-energy↵electrons are concentrating↵directly over HQ!
+[F009-0121] Fuyutsuki
+JP: どうした、何事だ！
+EN: What happened? What's going on!
+[F009-0122] Ritsuko
+JP: 負のエネルギー？↵まさか、ディラックの海！
+EN: Negative energy? No↵way, the Dirac Sea!
+[F009-0123] Misato
+JP: え、一体どうゆうコトなの！？
+EN: Eh, what on earth does this mean!?
+[F009-0124] Staff (male)
+JP: 状況を引き続きモニターして↵下さい！
+EN: Continue monitoring the situation!
+[F009-0131] Maya
+JP: 本部上空に巨大な物体出現！使徒？
+EN: A massive object has↵appeared directly above↵HQ! Is it an Angel?!
+[F009-0132] Hyuga
+JP: 本部上空に巨大な物体出現！使徒？
+EN: A massive object has↵appeared directly above↵HQ! Is it an Angel?!
+[F009-0133] Aoba
+JP: 本部上空に巨大な物体出現！使徒？
+EN: A massive object has↵appeared directly above↵HQ! Is it an Angel?!
+[F009-0134] Staff (female)
+JP: 本部上空に巨大な物体出現！使徒？
+EN: A massive object has↵appeared directly above↵HQ! Is it an Angel?!
+[F009-0157] Misato
+JP: あれは、四号機！？↵そ、そんな馬鹿な…。
+EN: That's Unit-04!?↵T-that's ridiculous...
+[F009-0158] Fuyutsuki
+JP: あれは、アメリカ支部と共に消滅した↵エヴァ四号機じゃないのか…。
+EN: Isn't that Eva Unit-04,↵which vanished with↵the American Branch...
+[F009-0159] Ritsuko
+JP: そんな、ディラックの海から↵四号機が現われるなんて！
+EN: To think Unit-04 would↵appear from the Dirac Sea!
+[F009-0160] Gendo
+JP: …。
+EN: ...
+[F009-0164] Maya
+JP: …な、渚カヲル君より入電。▽↵エヴァ四号機は↵気に入ってもらえたか↵とのことですが…。
+EN: ...A-A message from Nagisa Kaworu.▽↵He wants to know if Unit-04↵is to your liking...
+[F009-0165] Hyuga
+JP: …な、渚カヲル君より入電。▽↵エヴァ四号機は↵気に入ってもらえたか↵とのことですが…。
+EN: ...A-A message from Nagisa Kaworu.▽↵He wants to know if Unit-04↵is to your liking...
+[F009-0166] Aoba
+JP: …な、渚カヲル君より入電。▽↵エヴァ四号機は↵気に入ってもらえたか↵とのことですが…。
+EN: ...A-A message from Nagisa Kaworu.▽↵He wants to know if Unit-04↵is to your liking...
+[F009-0167] Staff (female)
+JP: …な、渚カヲル君より入電。▽↵エヴァ四号機は↵気に入ってもらえたか↵とのことですが…。
+EN: ...A-A message from Nagisa Kaworu.▽↵He wants to know if Unit-04↵is to your liking...
+[F009-0169] Misato
+JP: 渚くんが…。
+EN: Nagisa-kun is...
+[F009-0170] Ritsuko
+JP: まさか、彼はディラックの海までも↵操作出来るというの…。
+EN: No way, is he capable↵of manipulating even↵the Dirac Sea...?
+[F009-0171] Gendo
+JP: …。
+EN: ...
+[F009-0179] Narration
+JP: なぜか、ふとそこに↵渚カヲルがいたような気がした。
+EN: For some reason, I suddenly felt↵like Nagisa Kaworu was there.
+
+### F010  初号機凍結   [Free mode event]
+[F010-0004] Gendo
+JP: これより、エヴァ初号機の起動は↵凍結する。↵委員会の別命があるまではだ。
+EN: From now on, the activation↵of Eva Unit-01 is frozen.▽↵Until further orders↵from the Committee.
+[F010-0005] Fuyutsuki
+JP: エヴァ初号機の使用は当面凍結する。↵すまんな、委員会を納得させる↵ジェスチャーだよ…。
+EN: Eva Unit-01 will be frozen for↵the time being. Sorry, it's a↵gesture to appease the Committee.
+[F010-0006] Misato
+JP: 人類補完委員会の命により、↵現時刻をもって初号機は凍結、以後↵指示があるまで無期凍結とします。
+EN: By order of the↵Human Instrumentality↵Committee, effective▽↵now, Unit-01 is↵frozen indefinitely.
+[F010-0007] Ritsuko
+JP: 委員会の指示で、↵これより初号機の使用は↵無期凍結になります。
+EN: Per the Committee's orders,↵Unit-01 will be frozen↵indefinitely from now on.
+[F010-0008] Staff (male)
+JP: 委員会の指示により、↵今後エヴァ初号機の使用は↵凍結されます。
+EN: Per the Committee's↵orders, Unit-01 will↵be frozen from now on.
+[F010-0010] Gendo
+JP: これで委員会の奴も、↵少しは大人しくなるだろう。
+EN: With this, those Committee↵guys should quiet down a bit.
+[F010-0011] Fuyutsuki
+JP: 凍結だけで納得するとは思えんがね。▽↵まあ、あれは不慮の事故だと↵言うしかないが。
+EN: I don't think they'll be↵convinced by a freeze alone.▽↵Well, we have no choice but to↵call it an unfortunate accident.
+[F010-0013] Misato
+JP: この先も使徒は↵攻めて来るというのに。↵…まいったわね。
+EN: Even though Angels will↵continue to attack from↵now on... This is tough.
+[F010-0014] Ritsuko
+JP: 仕方ないわよ。↵あんな騒ぎの後だもの。
+EN: It can't be helped. It's after a↵commotion like that, after all.
+[F010-0018] Asuka
+JP: 初号機がなくったって、大丈夫よ。↵どうせ、上もそう判断したんでしょ。
+EN: It's fine even without Unit-01.↵Anyway, that's what the↵higher-ups decided, right?
+[F010-0019] Rei
+JP: ………。
+EN: ......
+[F010-0023] Hyuga
+JP: この時期タダでさえ大変だと↵いうのに、凍結だなんて、↵納得出来ないな。
+EN: Even though it's already↵tough during this time, a↵freeze... I can't accept this.
+[F010-0024] Maya
+JP: でも私達、エヴァについてまだ↵知らない事が多すぎるんです。▽↵そう判断をするしか、↵なかったんだと思います…。
+EN: But we still know too↵little about the Evas.▽↵I think they had no choice↵but to decide that...
+[F010-0027] Narration
+JP: 以後、エヴァ初号機は↵戦闘に参加出来ません。
+EN: From now on, Eva Unit-01↵cannot participate in combat.

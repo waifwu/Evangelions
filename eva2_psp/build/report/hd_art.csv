@@ -1,0 +1,2524 @@
+id,path,name,w,h,noise_removal,colour_error,detail,kept
+ffda1b2cf284921a,btdemo/angel.har,01_eva3 .hpt,256,128,medium,0.57,8.62,99%
+f9d55f4857d4d992,btdemo/angel.har,02_eva3 .hpt,32,32,medium,1.06,13.39,100%
+0cf8a796dcfe613d,btdemo/angel.har,03_hara .hpt,128,64,medium,0.71,5.26,100%
+05eb6bcb856422eb,btdemo/angel.har,04_mune .hpt,128,128,medium,0.46,11.49,100%
+53673894251f4136,btdemo/angel.har,05_katac.hpt,32,32,medium,0.58,2.92,98%
+d8ee2ff0f2cafcd6,btdemo/angel.har,07_kubi .hpt,128,128,medium,0.47,7.23,100%
+30adf0275b1b817e,btdemo/angel.har,08_karad.hpt,128,128,medium,0.31,4.00,99%
+c477cfa003eb4c82,btdemo/angel.har,12_katad.hpt,64,32,none,0.19,3.57,97%
+4aac43e7d4cc0177,btdemo/angel.har,13_eva0 .hpt,128,128,medium,0.21,7.57,102%
+459439a8fe2a91cc,btdemo/angel.har,13_uder .hpt,128,128,medium,1.10,18.18,101%
+352bf282e30d381b,btdemo/angel.har,14_eva0 .hpt,64,64,medium,0.45,10.91,102%
+7267174bfad13759,btdemo/angel.har,14_te_ko.hpt,64,64,medium,0.45,7.92,99%
+bc36809fb5e80c3e,btdemo/angel.har,15_etc  .hpt,128,128,none,0.35,5.60,100%
+abe1fd1d1f5e1981,btdemo/angel.har,15_eva0 .hpt,64,64,medium,0.43,10.88,101%
+b4dd70db74fd261d,btdemo/angel.har,15_kao_a.hpt,128,128,medium,0.37,4.59,99%
+b6a9a4242e3af11f,btdemo/angel.har,15_kao_a.hpt,128,128,medium,0.37,4.59,99%
+4e453177318fff8c,btdemo/angel.har,15_kao_b.hpt,128,128,medium,0.37,4.55,99%
+34f73cb7f3a1956a,btdemo/angel.har,15_kao_b.hpt,128,128,medium,0.34,3.92,99%
+62b72a586c027631,btdemo/angel.har,15_kao_c.hpt,128,128,medium,0.38,4.47,99%
+8107bd708d3579d0,btdemo/angel.har,15_kao_c.hpt,128,128,medium,0.37,4.76,99%
+c6a2144e056d9602,btdemo/angel.har,15_kao_c.hpt,128,128,medium,0.35,4.06,99%
+49c1a78b469f563e,btdemo/angel.har,15_kao_d.hpt,128,128,medium,0.38,4.52,99%
+0650dc1cefccf50e,btdemo/angel.har,15_kao_d.hpt,128,128,medium,0.37,4.55,99%
+0b96cf0c8ecec9ec,btdemo/angel.har,15_kao_d.hpt,128,128,medium,0.33,3.95,99%
+efdce75e705b8bd3,btdemo/angel.har,15_kutu_.hpt,128,128,medium,0.36,0.69,116%
+73dc8eb41d71dd34,btdemo/angel.har,15_leg  .hpt,128,256,none,0.41,1.72,97%
+f95a5756bd616aa6,btdemo/angel.har,15_te_hi.hpt,64,64,medium,0.95,6.78,98%
+dddfdd8c989c006c,btdemo/angel.har,15_uwagi.hpt,256,256,medium,0.48,7.35,99%
+dee00adfb107bfab,btdemo/angel.har,16_eva0 .hpt,32,64,medium,1.40,9.67,99%
+fd3edb45f22e694f,btdemo/angel.har,16_udel .hpt,128,128,medium,1.08,18.19,101%
+5e7ed94f56ba925b,btdemo/angel.har,17_hiza .hpt,64,128,medium,0.21,5.72,103%
+8f6a664e2f4dce32,btdemo/angel.har,18_asi  .hpt,128,256,medium,0.41,2.94,96%
+da9874644233a11a,btdemo/angel.har,18_asi  .hpt,128,256,medium,0.38,5.72,102%
+4f242a54f6b81c89,btdemo/angel.har,19_asi_k.hpt,64,32,medium,0.81,8.10,101%
+1551169b44720f08,btdemo/angel.har,19_asi_k.hpt,64,32,medium,0.51,11.98,101%
+5792717fc03adf15,btdemo/angel.har,20_katae.hpt,32,64,medium,0.30,5.35,99%
+325eb42976083b2d,btdemo/angel.har,21_asi_k.hpt,128,64,medium,0.09,1.22,100%
+c022f62966be8251,btdemo/angel.har,21_asi_k.hpt,128,64,medium,0.15,3.70,102%
+e4e2f20e140732de,btdemo/angel.har,22_asi_u.hpt,32,64,medium,1.42,9.85,98%
+1fa070cdb9698064,btdemo/angel.har,23_eva0 .hpt,128,32,none,0.11,1.06,99%
+23d010437c47e50a,btdemo/angel.har,24_kataf.hpt,64,64,none,0.16,1.49,95%
+03a1ff8a9f91992e,btdemo/angel.har,25_bardi.hpt,128,128,medium,0.94,15.05,98%
+efbc440d64e4a9a3,btdemo/angel.har,arm     .hpt,256,256,medium,0.53,10.95,100%
+6e527d3ffc638b4e,btdemo/angel.har,atama   .hpt,256,128,medium,0.53,5.88,100%
+51bad04e532acddf,btdemo/angel.har,blood_a .hpt,32,32,medium,0.71,0.94,45%
+b2c122827ef984a3,btdemo/angel.har,blood_b .hpt,32,32,medium,0.37,6.49,101%
+914f5a0702bee13b,btdemo/angel.har,body    .hpt,256,256,medium,0.68,9.92,101%
+800c94b0a95ba905,btdemo/angel.har,body_sk .hpt,128,128,medium,1.03,10.72,102%
+a9d21ec20afd2818,btdemo/angel.har,bottom  .hpt,256,128,medium,0.62,6.79,98%
+86f69821bde3aef5,btdemo/angel.har,bubble_a.hpt,128,128,medium,0.50,6.64,98%
+49bed485506a8229,btdemo/angel.har,bubble_c.hpt,128,128,medium,0.51,6.82,100%
+9bd9f2f7422deeac,btdemo/angel.har,cd_60   .hpt,256,256,medium,0.14,1.96,99%
+ffdcdcf6a44de2a5,btdemo/angel.har,cd_61   .hpt,256,256,medium,0.12,1.96,98%
+a59437b2b1394272,btdemo/angel.har,dogu_01 .hpt,256,256,medium,0.21,0.33,88%
+0606c404b00cef61,btdemo/angel.har,gaghiel1.hpt,256,256,medium,0.48,4.83,97%
+120bde2e296c2cd9,btdemo/angel.har,gaghiel2.hpt,128,64,medium,0.66,12.23,99%
+0b3c313430d2119c,btdemo/angel.har,israfel0.hpt,32,32,medium,1.31,24.53,99%
+87c57bdaae9c373b,btdemo/angel.har,israfel0.hpt,32,32,medium,1.04,17.78,101%
+c115188655e41e21,btdemo/angel.har,israfel1.hpt,32,32,medium,0.49,16.62,100%
+1e087bfc4765d788,btdemo/angel.har,israfel2.hpt,128,128,medium,0.33,5.89,101%
+315be329bbed1d78,btdemo/angel.har,israfel2.hpt,128,128,medium,0.43,9.87,100%
+518f10c0d742961e,btdemo/angel.har,israfel2.hpt,128,128,medium,0.37,5.84,102%
+789e78920256490c,btdemo/angel.har,israfel3.hpt,128,128,medium,0.48,2.53,103%
+4912dabd21dca0eb,btdemo/angel.har,israfel3.hpt,128,128,medium,0.36,4.43,99%
+3151b146f7a880ca,btdemo/angel.har,israfel3.hpt,128,128,medium,0.43,2.57,103%
+bb8dac544f675949,btdemo/angel.har,israfel4.hpt,64,64,medium,0.60,17.54,101%
+b2ef28db6fcea8b6,btdemo/angel.har,israfel4.hpt,64,64,medium,0.91,28.91,99%
+f0172e326e43c322,btdemo/angel.har,israfel4.hpt,64,64,medium,0.73,17.81,101%
+1de0120a942b081d,btdemo/angel.har,israfel5.hpt,256,256,medium,0.34,3.38,100%
+6071c6430c679296,btdemo/angel.har,israfel5.hpt,256,256,medium,0.28,3.56,100%
+b1a963c7f0f0980c,btdemo/angel.har,israfel5.hpt,256,256,medium,0.31,2.38,100%
+3a4867c840d0cd48,btdemo/angel.har,ja1     .hpt,256,256,medium,0.74,12.85,99%
+5dbcc4d8a2b10798,btdemo/angel.har,ja2     .hpt,256,256,medium,0.65,12.06,100%
+2fa62cb206f8b3d8,btdemo/angel.har,ja3     .hpt,256,128,medium,0.51,6.93,99%
+2f65ba454f08dc9a,btdemo/angel.har,kaimen00.hpt,128,128,medium,0.54,6.60,101%
+09b342563869a663,btdemo/angel.har,kaimen01.hpt,128,128,medium,0.56,6.32,100%
+a3ce078eb156c12f,btdemo/angel.har,kaimen02.hpt,128,128,medium,0.53,6.10,101%
+9dc33a95803c22b2,btdemo/angel.har,kaimen03.hpt,128,128,medium,0.52,6.03,101%
+1ee63278e08261ba,btdemo/angel.har,kaimen04.hpt,128,128,medium,0.53,6.06,100%
+49820e62a178979c,btdemo/angel.har,kaimen05.hpt,128,128,medium,0.53,6.01,101%
+709e303327c1bfb5,btdemo/angel.har,kaimen06.hpt,128,128,medium,0.54,6.09,101%
+fc36ef31eec0152f,btdemo/angel.har,kaimen07.hpt,128,128,medium,0.56,6.20,100%
+6f8b14c9400916bf,btdemo/angel.har,kaimen08.hpt,128,128,medium,0.52,6.26,101%
+dd0c03d8753bcff9,btdemo/angel.har,kaimen09.hpt,128,128,medium,0.52,6.28,101%
+07e04ef1135c8aa9,btdemo/angel.har,kaimen10.hpt,128,128,medium,0.54,6.33,101%
+56db3dfc5003835b,btdemo/angel.har,kaimen11.hpt,128,128,medium,0.56,6.43,100%
+25b6d8cf5a7761ea,btdemo/angel.har,kaimen12.hpt,128,128,medium,0.54,6.48,100%
+eb77563f0f923d4f,btdemo/angel.har,kaimen13.hpt,128,128,medium,0.53,6.48,101%
+b7d833d31bc2320e,btdemo/angel.har,kaimen14.hpt,128,128,medium,0.55,6.59,100%
+ef9ed70510390175,btdemo/angel.har,kaimen15.hpt,128,128,medium,0.53,6.61,101%
+9548ad1a3284b169,btdemo/angel.har,kata    .hpt,64,64,medium,0.64,6.61,102%
+3b2c57ef3b726e1c,btdemo/angel.har,kaworu01.hpt,128,128,medium,0.71,12.01,99%
+97538e162320edfd,btdemo/angel.har,lava    .hpt,256,128,medium,0.48,2.64,95%
+0d2e230502ae6397,btdemo/angel.har,leg     .hpt,128,128,medium,0.54,13.07,100%
+3dd58bafac5e16d6,btdemo/angel.har,leliel  .hpt,256,128,medium,2.10,47.08,101%
+649872197e76b614,btdemo/angel.har,magmaflo.hpt,256,256,medium,1.29,14.53,100%
+97abdd12ed4a1862,btdemo/angel.har,matriel0.hpt,128,128,medium,0.62,7.80,99%
+3cff0e9a2a1a5e3f,btdemo/angel.har,matriel0.hpt,128,128,medium,0.68,10.29,99%
+42168aef8f23726c,btdemo/angel.har,matriel0.hpt,64,16,none,0.33,2.62,99%
+396cff22fc6552e5,btdemo/angel.har,matriel0.hpt,256,256,none,0.35,3.16,97%
+d80e1b9c7ff31870,btdemo/angel.har,munamoto.hpt,128,64,medium,0.82,16.05,100%
+48228dd90baea8f6,btdemo/angel.har,no_5_01 .hpt,128,128,medium,0.46,5.95,99%
+1bcf44a552c8e5c9,btdemo/angel.har,no_5_02 .hpt,128,64,medium,0.92,18.32,99%
+e01e8f8c6b68248d,btdemo/angel.har,pipe    .hpt,128,256,medium,1.06,12.28,98%
+b5414d3a92a834a0,btdemo/angel.har,sachiel0.hpt,32,64,medium,0.91,6.77,98%
+b16e121d8ff745ac,btdemo/angel.har,sachiel0.hpt,128,128,medium,0.60,8.18,98%
+ab90a189c44be4a3,btdemo/angel.har,sachiel0.hpt,128,128,medium,0.32,5.43,100%
+9fe2c6d80dcb0483,btdemo/angel.har,sachiel0.hpt,64,64,medium,0.34,2.48,98%
+b8f1d88ecf61baee,btdemo/angel.har,sachiel0.hpt,64,64,medium,0.48,8.43,99%
+abfa0ab38ad015e6,btdemo/angel.har,sachiel0.hpt,32,32,none,0.30,1.65,99%
+452d5bf8fab1bce4,btdemo/angel.har,sachiel0.hpt,128,128,medium,0.55,7.31,99%
+4dd5608e7bc59ab2,btdemo/angel.har,sachiel0.hpt,128,128,medium,0.36,6.78,99%
+28ef360b270ff139,btdemo/angel.har,sachiel1.hpt,64,128,medium,0.55,4.32,97%
+e34d042efd6ae3b6,btdemo/angel.har,sachiel1.hpt,32,32,medium,0.53,10.43,98%
+b2b06d83aca0f8e1,btdemo/angel.har,sachiel1.hpt,32,32,medium,0.25,0.92,97%
+50b71227928f613b,btdemo/angel.har,sachiel1.hpt,64,64,medium,0.81,12.11,99%
+c7f22bb9f81f9c41,btdemo/angel.har,sandalph.hpt,256,256,medium,0.30,3.78,98%
+16092e3bfb86f5b9,btdemo/angel.har,sandalph.hpt,256,128,medium,0.42,4.50,98%
+45f66f5dbc258a5f,btdemo/angel.har,sandalph.hpt,128,64,medium,0.48,4.04,96%
+0a4b0b46abaf0e51,btdemo/angel.har,se      .hpt,64,64,medium,0.67,14.44,101%
+7824616486c98a0c,btdemo/angel.har,shamshel.hpt,256,256,medium,0.40,3.80,98%
+06aaa2c412d9573a,btdemo/angel.har,shamshel.hpt,256,256,medium,0.36,2.15,98%
+120b349f51467776,btdemo/angel.har,shamshel.hpt,256,256,medium,0.37,4.22,98%
+3990301b5dfab85a,btdemo/angel.har,shamshel.hpt,128,128,medium,0.52,0.65,57%
+d9920b1a5fbe3317,btdemo/angel.har,shamshel.hpt,64,64,medium,0.28,2.14,100%
+17f10d88ebd0617b,btdemo/angel.har,shamshel.hpt,128,64,none,0.28,4.05,99%
+5a389c90206f6872,btdemo/angel.har,sky02   .hpt,128,256,medium,0.69,11.30,98%
+8098e524ce2de5ad,btdemo/angel.har,sky03   .hpt,128,256,medium,0.55,7.39,98%
+e3fb150c292ce072,btdemo/angel.har,t_50    .hpt,256,256,none,0.18,1.04,95%
+09adcb2a0bd635de,btdemo/angel.har,t_60    .hpt,128,128,none,0.10,1.06,98%
+a25288c0d8fd799e,btdemo/angel.har,t_70    .hpt,128,128,none,3.22,19.61,99%
+7d26f8c4708f823f,btdemo/angel.har,t_71    .hpt,128,128,none,0.54,16.04,100%
+1cbf7bb05357b0e9,btdemo/angel.har,t_73    .hpt,128,128,interpolated,1.28,21.68,98%
+d6aa475e1c0de2c1,btdemo/angel.har,t_76    .hpt,64,64,medium,4.01,25.17,100%
+d696f4ee2ea91c1e,btdemo/angel.har,t_77    .hpt,128,128,medium,0.65,10.90,102%
+a7a8d41e754f3637,btdemo/angel.har,waki    .hpt,32,64,medium,2.53,22.10,96%
+1a7236ca3257e6b9,btdemo/angel.har,zeruel01.hpt,256,256,medium,0.23,4.67,100%
+3ba37f8bf2930365,btdemo/angel.har,zeruel02.hpt,256,256,medium,0.28,10.63,100%
+a19290c392533993,btdemo/bdemo.har,afterima.hpt,64,64,medium,0.61,0.99,54%
+146dbf17275e6ed7,btdemo/bdemo.har,atf00   .hpt,128,32,medium,1.18,12.54,100%
+1db2661292c43479,btdemo/bdemo.har,atf00   .hpt,128,32,medium,1.18,12.52,100%
+a17e0cd25c9bae98,btdemo/bdemo.har,atf01   .hpt,128,32,none,0.46,10.17,98%
+2f10de7ef4437bec,btdemo/bdemo.har,atfield0.hpt,64,128,medium,0.47,6.33,99%
+7ed3344e687aeb5e,btdemo/bdemo.har,atfield0.hpt,64,128,medium,0.96,23.74,99%
+b0b12b6a907b73ab,btdemo/bdemo.har,atfield0.hpt,64,128,medium,1.18,27.91,99%
+025657df626b6388,btdemo/bdemo.har,atfield0.hpt,64,128,medium,0.74,17.01,99%
+7b2fc48a1ed3154e,btdemo/bdemo.har,atfield0.hpt,64,128,medium,1.14,27.64,99%
+e7b858380e172f2e,btdemo/bdemo.har,atfield0.hpt,64,128,medium,0.77,17.98,99%
+9afa9168264d03f2,btdemo/bdemo.har,atfield0.hpt,64,128,medium,0.49,6.61,99%
+bc6368d3d9d7eb24,btdemo/bdemo.har,atfield0.hpt,64,128,medium,0.74,17.20,99%
+d20f992edbb23016,btdemo/bdemo.har,atfield0.hpt,64,128,medium,1.05,25.31,99%
+77433466ec88262b,btdemo/bdemo.har,atfield0.hpt,64,128,medium,0.72,15.91,99%
+0aa7c1cf30fcd534,btdemo/bdemo.har,atfield1.hpt,64,128,medium,0.40,3.37,98%
+172233907375557f,btdemo/bdemo.har,atfield1.hpt,64,128,medium,0.60,6.63,98%
+70ac395d781fc47b,btdemo/bdemo.har,atfield1.hpt,64,128,medium,0.70,12.13,99%
+5edb5bebeace90a7,btdemo/bdemo.har,atfield1.hpt,64,128,medium,0.53,6.35,98%
+cdd6f3df5611eb5a,btdemo/bdemo.har,blood   .hpt,32,32,medium,0.26,0.97,84%
+5d45e3a18abdfd86,btdemo/bdemo.har,conector.hpt,128,128,medium,0.64,5.23,98%
+bef5958441c33962,btdemo/bdemo.har,dagger  .hpt,128,128,medium,0.40,8.97,101%
+360c513df48b3ede,btdemo/bdemo.har,dualsaw1.hpt,256,128,medium,0.87,15.95,100%
+5777d7dece628950,btdemo/bdemo.har,dualsaw2.hpt,64,16,medium,0.70,12.24,101%
+903ed689448ad17d,btdemo/bdemo.har,electric.hpt,256,256,medium,0.30,4.54,102%
+83c1671b1268cd0c,btdemo/bdemo.har,electric.hpt,256,256,medium,0.27,3.79,102%
+a636a07ec230aaf8,btdemo/bdemo.har,flash_00.hpt,128,32,medium,0.91,6.46,103%
+c3bcb21c28f023ed,btdemo/bdemo.har,flash_01.hpt,128,32,medium,0.93,5.52,101%
+2500918f95b71661,btdemo/bdemo.har,flash_02.hpt,16,64,medium,1.08,17.86,100%
+5cb9c8ab3b82d546,btdemo/bdemo.har,impact00.hpt,128,32,medium,0.76,18.50,100%
+9fd64ff696d1ff1b,btdemo/bdemo.har,impact01.hpt,128,32,medium,0.75,16.18,99%
+be70bb0c35b213ea,btdemo/bdemo.har,impact05.hpt,64,64,medium,0.86,9.04,96%
+4bad828aa18ef1e1,btdemo/bdemo.har,impact06.hpt,64,64,medium,0.77,8.21,97%
+62d31b4ee2df8f71,btdemo/bdemo.har,impact07.hpt,64,64,medium,0.65,7.50,96%
+563796f72eca5da9,btdemo/bdemo.har,impact08.hpt,64,64,medium,0.63,6.70,96%
+f86879d664f10bfd,btdemo/bdemo.har,impact09.hpt,64,64,medium,0.62,6.11,96%
+4160f9824c56a687,btdemo/bdemo.har,impact10.hpt,64,64,medium,0.82,6.90,95%
+711138fe1c2ca09b,btdemo/bdemo.har,impact11.hpt,64,64,medium,0.77,8.24,97%
+06548594d032745f,btdemo/bdemo.har,impact12.hpt,64,64,medium,0.71,9.02,98%
+b04f66df6942b787,btdemo/bdemo.har,impact13.hpt,64,64,medium,1.73,9.56,100%
+e3f373d57cc40d31,btdemo/bdemo.har,impact14.hpt,64,64,medium,1.68,10.24,100%
+4221aa929622c6ba,btdemo/bdemo.har,impact15.hpt,64,64,medium,1.97,9.32,99%
+80b83059ebd05e8d,btdemo/bdemo.har,impact16.hpt,64,64,medium,1.22,8.82,100%
+06c2ffced3fd92a8,btdemo/bdemo.har,impact17.hpt,64,64,medium,1.34,7.41,100%
+2198617a27838eee,btdemo/bdemo.har,impact18.hpt,64,64,medium,1.44,7.40,101%
+1d31f7e76bd105fe,btdemo/bdemo.har,impact19.hpt,64,64,medium,1.08,8.17,101%
+a15c57b33465f009,btdemo/bdemo.har,impact20.hpt,64,64,medium,1.83,10.62,100%
+8d2e14384a9179e5,btdemo/bdemo.har,kage    .hpt,128,128,medium,0.00,0.00,100%
+b5c8bccae872c777,btdemo/bdemo.har,knife1  .hpt,128,128,medium,0.56,11.74,100%
+d84948e35cdd1905,btdemo/bdemo.har,knife2  .hpt,128,128,medium,0.82,13.96,100%
+cdd54695e60e3388,btdemo/bdemo.har,kousen00.hpt,64,64,medium,2.45,20.60,96%
+eb70f14c9f1c2adb,btdemo/bdemo.har,kousen01.hpt,64,64,medium,2.22,20.07,96%
+afe1b5d23a3974f7,btdemo/bdemo.har,kousen02.hpt,64,64,none,0.69,19.21,99%
+ef0c9edda592283c,btdemo/bdemo.har,kousen03.hpt,64,64,none,0.72,18.80,99%
+743631144b8221c8,btdemo/bdemo.har,kousen04.hpt,64,64,medium,1.91,18.29,97%
+fc7b61e689d7f9f9,btdemo/bdemo.har,kousen05.hpt,64,64,none,0.70,17.58,99%
+cbc38b420a5f1a74,btdemo/bdemo.har,kousen06.hpt,64,64,none,0.66,18.32,99%
+d0cfc457e90fa9f4,btdemo/bdemo.har,kousen07.hpt,64,64,none,0.71,19.24,99%
+244c3707404cdbcb,btdemo/bdemo.har,kousen08.hpt,64,64,none,0.74,20.39,99%
+6eed3dcfeca18eb2,btdemo/bdemo.har,kousen09.hpt,64,64,none,0.71,21.01,99%
+9dcba8a81c59ae74,btdemo/bdemo.har,kousen10.hpt,64,64,medium,2.51,21.62,96%
+69c172d141fab931,btdemo/bdemo.har,kousen11.hpt,64,64,none,0.72,20.82,99%
+a8c85a4b96f121fc,btdemo/bdemo.har,kousen12.hpt,64,64,medium,2.37,20.61,95%
+b51cfd4843d22a54,btdemo/bdemo.har,kousen13.hpt,64,64,medium,2.33,20.56,96%
+2c757b3acc6d40ee,btdemo/bdemo.har,kousen14.hpt,64,64,medium,1.81,20.79,97%
+c58c87ab8c2919e7,btdemo/bdemo.har,kousen15.hpt,64,64,medium,2.24,20.35,96%
+055f4cc32152f809,btdemo/bdemo.har,laser   .hpt,256,256,none,0.27,4.81,99%
+c401d3ef62b2c091,btdemo/bdemo.har,laser00 .hpt,64,64,medium,1.53,9.56,97%
+c9569005b443d2ce,btdemo/bdemo.har,laser01 .hpt,64,64,medium,1.68,9.15,96%
+3950ddff33ddb718,btdemo/bdemo.har,laser02 .hpt,64,64,medium,1.60,8.62,97%
+a4a884e90aa2dbd1,btdemo/bdemo.har,laser03 .hpt,64,64,none,0.20,8.35,99%
+56fca6b61fc72fe8,btdemo/bdemo.har,laser04 .hpt,64,64,none,0.19,8.36,99%
+32e9dc6c77ad4231,btdemo/bdemo.har,laser05 .hpt,64,64,none,0.20,8.41,99%
+6deeb6c79f944c3e,btdemo/bdemo.har,laser06 .hpt,64,64,medium,1.32,8.36,99%
+827c9cc68e04ead2,btdemo/bdemo.har,laser07 .hpt,64,64,medium,1.21,8.87,97%
+7b9e29f0be91843b,btdemo/bdemo.har,magoroku.hpt,128,128,medium,1.39,16.96,100%
+c37a92894e9661a1,btdemo/bdemo.har,mastena .hpt,256,256,medium,0.62,14.02,100%
+8a7517193355a3ff,btdemo/bdemo.har,muzzle_a.hpt,64,64,medium,0.70,17.75,100%
+a62211255933b05a,btdemo/bdemo.har,muzzle_a.hpt,64,64,medium,0.72,19.04,99%
+1ab73de246bb10fe,btdemo/bdemo.har,muzzle_a.hpt,64,64,medium,0.73,17.67,100%
+4acee8b5d626fe3b,btdemo/bdemo.har,muzzle_a.hpt,64,64,medium,0.83,21.40,99%
+afab64b7b91ca797,btdemo/bdemo.har,muzzle_a.hpt,64,64,medium,0.80,20.59,99%
+e38437c43e6fde69,btdemo/bdemo.har,muzzle_a.hpt,32,64,medium,0.73,19.72,100%
+bab47666c8b7a86b,btdemo/bdemo.har,muzzle_a.hpt,32,64,medium,0.76,21.48,100%
+d77726fa9fd1bb38,btdemo/bdemo.har,muzzle_a.hpt,32,64,medium,0.91,18.94,100%
+6d44c8b709e88e00,btdemo/bdemo.har,muzzle_a.hpt,32,64,medium,0.71,20.75,100%
+0a3c946d1cd9f94f,btdemo/bdemo.har,muzzle_a.hpt,32,64,medium,0.73,19.29,101%
+c6e2819f10977ab0,btdemo/bdemo.har,muzzle_b.hpt,64,64,medium,0.26,5.97,100%
+85770512a4158e38,btdemo/bdemo.har,muzzle_b.hpt,64,64,medium,0.51,9.13,100%
+d2592b61237868ea,btdemo/bdemo.har,muzzle_b.hpt,64,64,medium,0.52,13.36,100%
+817fe60b1ede8bee,btdemo/bdemo.har,muzzle_b.hpt,64,64,medium,0.85,14.98,99%
+92158eef2a9b286f,btdemo/bdemo.har,muzzle_b.hpt,64,64,medium,1.85,14.98,99%
+a6929ac8560a74a0,btdemo/bdemo.har,muzzle_b.hpt,32,64,medium,0.78,20.10,101%
+09dcd67d2631000f,btdemo/bdemo.har,muzzle_b.hpt,32,64,medium,0.84,20.54,101%
+529cf2fb05d6130b,btdemo/bdemo.har,muzzle_b.hpt,32,64,medium,0.70,19.55,100%
+521e84b438b4054d,btdemo/bdemo.har,n2missil.hpt,64,64,medium,3.11,35.08,106%
+04832e6ecdb48893,btdemo/bdemo.har,p_sniper.hpt,256,128,medium,0.77,13.55,100%
+7d117ca3f23ca16f,btdemo/bdemo.har,palette .hpt,256,128,medium,0.41,8.86,100%
+753479862ddba3b9,btdemo/bdemo.har,particle.hpt,16,16,medium,0.91,30.30,99%
+b6cfaac9e722b727,btdemo/bdemo.har,particle.hpt,16,16,medium,1.00,7.71,102%
+53dd16287f3bf4b4,btdemo/bdemo.har,pexpl_a .hpt,256,384,medium,0.28,3.96,99%
+a045d830fbe1c257,btdemo/bdemo.har,pexpl_a3.hpt,256,384,medium,0.27,3.96,99%
+eee3acba3dc9acc5,btdemo/bdemo.har,pexpl_b .hpt,256,256,medium,0.40,6.71,100%
+5f92c5c77885b076,btdemo/bdemo.har,positron.hpt,256,128,medium,1.05,19.91,101%
+2e24d05004ae7186,btdemo/bdemo.har,psmoke  .hpt,256,512,medium,0.19,2.06,100%
+3601ca5281f240a1,btdemo/bdemo.har,sachielr.hpt,128,128,medium,1.83,8.45,107%
+21c3a4e8b84881a4,btdemo/bdemo.har,sachielr.hpt,128,128,medium,0.34,2.85,99%
+a175a1af9fbe7245,btdemo/bdemo.har,shockwav.hpt,256,256,medium,0.33,2.23,102%
+b23aa4efb7c3ae17,btdemo/bdemo.har,shockwav.hpt,256,256,medium,2.73,25.68,99%
+50b021d8af840c10,btdemo/bdemo.har,shockwav.hpt,128,64,medium,1.04,21.08,102%
+2028cc14e92b7f4b,btdemo/bdemo.har,shockwav.hpt,64,64,medium,0.72,15.27,103%
+26e7930e02b1fec9,btdemo/bdemo.har,shockwav.hpt,256,64,none,0.60,20.56,100%
+51003bd372fdfbb5,btdemo/bdemo.har,sniperri.hpt,128,128,medium,0.60,8.82,99%
+4c8a056153da1f59,btdemo/bdemo.har,spear   .hpt,128,128,medium,0.89,7.01,96%
+5bc24f9fd047fb52,btdemo/bdemo.har,spear2  .hpt,128,128,medium,0.62,5.72,103%
+0f0c37b64f6b8e2f,btdemo/bdemo.har,sword   .hpt,256,64,medium,0.62,8.89,100%
+0285564c44d74a6b,btdemo/bdemo.har,x_ray   .hpt,128,128,medium,0.81,13.40,98%
+9213a179b4843fd7,btdemo/bdemo.har,youkai  .hpt,16,16,medium,0.54,10.92,100%
+c0b16a4d48315612,btdemo/bmap.har,k_45    .hpt,64,64,medium,2.73,16.85,96%
+7cfecb50243ef5b1,btdemo/bmap.har,k_46    .hpt,64,64,none,0.57,15.34,98%
+027749c7673402d5,btdemo/bmap.har,k_50    .hpt,256,256,medium,0.40,7.54,99%
+e20955ed702398dc,btdemo/bmap.har,k_75    .hpt,64,128,medium,1.35,20.63,98%
+0cbf720b306d097f,btdemo/bmap.har,ps_02   .hpt,64,32,interpolated,1.04,22.29,98%
+10a7bdfdd7d9da41,btdemo/bmap.har,ritu_09 .hpt,128,128,medium,1.10,14.95,99%
+75122c12f72f1b7d,btdemo/bmap.har,t_36    .hpt,64,128,medium,0.59,13.04,102%
+1f0723b5096af533,btdemo/bmap.har,t_55    .hpt,64,64,medium,0.12,1.51,100%
+1d9bee36cb8de8bb,btdemo/bmap.har,t_77    .hpt,128,128,medium,0.34,6.95,102%
+6913009e51520c7c,btdemo/bmap.har,t_97    .hpt,128,256,medium,0.14,0.18,105%
+7d53f1ef387432d2,btdemo/bmap.har,t_98    .hpt,128,256,medium,0.32,0.35,63%
+a4c45aa21647c03c,btdemo/bmap.har,t_99    .hpt,128,256,medium,0.19,0.19,110%
+eafc3a5a512c5c72,btdemo/eva.har,01_eva2 .hpt,256,128,medium,1.24,16.61,99%
+d41eede829f60af2,btdemo/eva.har,01_eva4 .hpt,256,128,medium,0.74,9.54,100%
+6dfa0e84752c38c9,btdemo/eva.har,01_kao  .hpt,128,128,medium,0.35,9.41,100%
+a32a1f53c7fdc528,btdemo/eva.har,01_kao  .hpt,128,128,medium,0.49,6.53,100%
+6d819b03e8bf5b56,btdemo/eva.har,01_kao  .hpt,128,128,medium,0.48,6.53,100%
+38b91e15e8acdd7c,btdemo/eva.har,02_atama.hpt,128,128,medium,0.60,8.05,99%
+a304442580cfc9ed,btdemo/eva.har,02_kao2 .hpt,128,64,medium,0.48,14.51,100%
+f5ef2e7e4676736e,btdemo/eva.har,02_kao2 .hpt,128,64,medium,0.49,14.53,100%
+2d2a31fcfd053947,btdemo/eva.har,03_hara .hpt,128,64,medium,1.08,12.65,97%
+458b7553102424ff,btdemo/eva.har,03_hara .hpt,128,64,medium,1.33,11.90,97%
+bcd848c43c6f1ede,btdemo/eva.har,03_hara .hpt,128,64,medium,1.05,12.87,102%
+0e405215520e06c8,btdemo/eva.har,03_hara .hpt,128,64,medium,0.82,8.65,102%
+5f15f612dec1e4a8,btdemo/eva.har,03_hara .hpt,128,64,medium,1.33,11.83,97%
+852e91fe6aa1bab6,btdemo/eva.har,04_mune .hpt,128,128,medium,0.64,13.17,99%
+9ab7d9ff58182021,btdemo/eva.har,04_mune .hpt,128,128,medium,0.62,15.13,101%
+cc788c8aba189d98,btdemo/eva.har,04_mune .hpt,128,128,medium,0.54,13.75,100%
+7ebdd805ce26cac5,btdemo/eva.har,04_sebon.hpt,128,128,medium,0.64,14.64,100%
+47db8fcae6cc5c84,btdemo/eva.har,04_sebon.hpt,64,128,medium,0.65,12.80,100%
+fc556a25fe3a7004,btdemo/eva.har,04_sebon.hpt,128,128,medium,0.64,14.62,100%
+64eeb2f83b4a792a,btdemo/eva.har,05_kataC.hpt,32,32,medium,0.75,4.31,104%
+fa12d114fdfef348,btdemo/eva.har,05_kataC.hpt,32,32,medium,0.76,17.33,99%
+649a5678ef2bf446,btdemo/eva.har,05_udeR .hpt,128,128,medium,0.52,15.32,101%
+f7e09f01090cbb1e,btdemo/eva.har,06_udeL .hpt,128,128,medium,0.51,15.36,101%
+847efd8af445f3bf,btdemo/eva.har,07_kubi .hpt,128,128,medium,0.47,9.19,100%
+dc4b942d713c336e,btdemo/eva.har,07_kubi .hpt,128,128,medium,0.67,12.38,101%
+8d10077447193b34,btdemo/eva.har,07_kubi .hpt,128,128,medium,0.51,9.28,101%
+f82388c5642d8055,btdemo/eva.har,07_kubi .hpt,128,128,medium,0.50,8.00,101%
+5813d91e406504a9,btdemo/eva.har,07_kubi .hpt,64,128,medium,0.44,14.48,100%
+01b84bca87801f11,btdemo/eva.har,07_kubi .hpt,128,128,medium,0.67,12.36,100%
+a5e9894f6945b4cb,btdemo/eva.har,08_karad.hpt,128,128,medium,0.46,8.12,100%
+8c229daea72be7ab,btdemo/eva.har,08_karad.hpt,128,128,medium,0.56,8.46,100%
+472e6cd1fd141478,btdemo/eva.har,08_karad.hpt,128,128,medium,0.47,8.76,100%
+25f5e74239ded11d,btdemo/eva.har,08_karad.hpt,128,128,medium,0.46,6.46,101%
+c25de27081f035f1,btdemo/eva.har,08_karad.hpt,64,128,medium,0.63,9.48,100%
+2cfb4e47fa92d7e6,btdemo/eva.har,08_karad.hpt,128,128,medium,0.57,8.45,100%
+60180f391e816af2,btdemo/eva.har,09_camer.hpt,32,32,medium,2.83,28.66,100%
+9e0cedcf8aaa7080,btdemo/eva.har,09_kata .hpt,64,128,medium,0.54,9.55,102%
+d2bbf76e352ded24,btdemo/eva.har,10_kata2.hpt,128,64,medium,0.27,1.18,101%
+aa2ff3f16734326d,btdemo/eva.har,10_sense.hpt,64,64,medium,0.49,18.31,100%
+ac977257823d8a7f,btdemo/eva.har,11_atama.hpt,64,128,medium,0.58,10.78,101%
+96d8fc4d60ceb2cc,btdemo/eva.har,11_kata3.hpt,32,64,medium,0.52,4.75,103%
+d97a31765849a3c3,btdemo/eva.har,12_cockp.hpt,64,64,medium,0.79,12.39,100%
+4a2771789af580e2,btdemo/eva.har,12_cockp.hpt,64,64,medium,0.85,12.37,100%
+6cc936273245291d,btdemo/eva.har,12_kataD.hpt,64,32,medium,0.59,7.67,97%
+a3b9ac6760968998,btdemo/eva.har,12_kataD.hpt,64,32,medium,0.52,5.66,102%
+73445ff0a6704728,btdemo/eva.har,12_kataD.hpt,64,32,medium,0.40,4.51,101%
+9de8a79290f364f0,btdemo/eva.har,13_mune .hpt,64,64,medium,0.41,3.47,98%
+e0d1d4ae9c092d8a,btdemo/eva.har,13_udeR .hpt,128,128,medium,0.74,15.47,101%
+d304ec6e80c63c94,btdemo/eva.har,13_udeR .hpt,128,128,medium,0.74,15.61,102%
+78293209bb95d5b4,btdemo/eva.har,13_udeR .hpt,128,128,medium,1.14,16.89,101%
+5fe246c2e45a3822,btdemo/eva.har,13_udeR .hpt,128,128,medium,1.35,20.17,101%
+656d4a91b6b98d14,btdemo/eva.har,13_udeR .hpt,128,128,medium,1.18,20.23,102%
+30b361eb66ebb074,btdemo/eva.har,14_te_ko.hpt,64,64,medium,1.54,12.92,100%
+f85d2b1033047c61,btdemo/eva.har,14_te_ko.hpt,64,64,medium,1.77,14.58,100%
+84519f06d18a0d53,btdemo/eva.har,14_te_ko.hpt,64,64,medium,0.84,10.82,99%
+34b2d6b3401a24e9,btdemo/eva.har,14_te_ko.hpt,64,64,medium,1.88,9.67,98%
+e97ae2a4c6fe1882,btdemo/eva.har,15_te_hi.hpt,64,64,medium,2.13,14.38,100%
+39f85839653fe5ef,btdemo/eva.har,15_te_hi.hpt,64,64,medium,2.34,17.63,99%
+9e4cd43af71e1038,btdemo/eva.har,15_te_hi.hpt,64,64,medium,2.16,8.79,99%
+ea95d927ad3b493d,btdemo/eva.har,15_te_hi.hpt,64,64,medium,2.13,9.36,97%
+2a06c67568f28903,btdemo/eva.har,16_core .hpt,32,32,medium,0.52,6.97,101%
+dbace1c2a5209025,btdemo/eva.har,16_udeL .hpt,128,128,medium,0.73,15.44,101%
+fad559abb2ec6e02,btdemo/eva.har,16_udeL .hpt,128,128,medium,0.75,15.63,102%
+a703bd15c36d0f41,btdemo/eva.har,16_udeL .hpt,128,128,medium,1.13,16.98,101%
+45a8101a9290a5ab,btdemo/eva.har,16_udeL .hpt,128,128,medium,1.38,20.16,101%
+3c80b41d18a1f382,btdemo/eva.har,16_udeL .hpt,128,128,medium,1.16,20.26,102%
+e425adf422299cf1,btdemo/eva.har,17_eva0 .hpt,32,64,medium,0.68,6.48,102%
+14434c10f8803ef3,btdemo/eva.har,17_hiza .hpt,32,64,medium,0.78,14.04,100%
+63bd6f2e1176657e,btdemo/eva.har,17_hiza .hpt,32,64,medium,0.63,5.06,103%
+53e0214f07a66820,btdemo/eva.har,17_hiza .hpt,32,64,medium,0.43,6.78,102%
+6e514d6951c2637f,btdemo/eva.har,18_ashi .hpt,128,256,medium,0.90,6.31,98%
+45e1675dd1d42575,btdemo/eva.har,18_asi  .hpt,128,256,medium,0.68,6.60,99%
+cacc8197e7ec0f95,btdemo/eva.har,18_asi  .hpt,128,256,medium,0.66,6.59,97%
+26226a60025d3ff6,btdemo/eva.har,18_asi  .hpt,128,256,medium,0.90,7.66,99%
+8cc7c6f5ebfd9e07,btdemo/eva.har,19_asi_k.hpt,64,32,medium,0.78,12.07,99%
+ff258b7938e7a30c,btdemo/eva.har,19_asi_k.hpt,64,32,medium,0.61,14.56,102%
+94f1a80feefff46d,btdemo/eva.har,19_asi_k.hpt,64,32,medium,1.02,14.99,101%
+2702ffa38ce06b2d,btdemo/eva.har,19_asi_k.hpt,64,32,medium,0.86,9.84,100%
+b2118f760ca3cebc,btdemo/eva.har,20_atama.hpt,64,64,medium,1.20,6.31,97%
+5008f26f518bb4f2,btdemo/eva.har,20_atama.hpt,64,64,medium,1.19,6.21,97%
+89dbc6b231a82612,btdemo/eva.har,20_kataE.hpt,32,64,medium,0.42,4.98,98%
+1e4fdbce41214837,btdemo/eva.har,20_kataE.hpt,32,64,medium,0.48,4.61,98%
+6dc3aef49702814f,btdemo/eva.har,20_kataE.hpt,32,64,medium,0.19,5.69,100%
+8d1f9c13997d107c,btdemo/eva.har,21_asi_k.hpt,128,64,medium,0.35,3.07,104%
+94a9f4ebc1e6abf4,btdemo/eva.har,21_asi_k.hpt,128,64,medium,0.17,1.84,101%
+c5310450577a13ce,btdemo/eva.har,21_eva0 .hpt,128,64,medium,0.22,2.71,99%
+c3206e289fd3e95f,btdemo/eva.har,22_ashiu.hpt,32,64,medium,1.42,9.83,98%
+cad534147c1a4b9a,btdemo/eva.har,22_asi_u.hpt,32,64,medium,1.40,9.68,99%
+0aa1fa95287d08df,btdemo/eva.har,23_eva0 .hpt,128,32,none,0.21,2.84,97%
+f3457dccf877d213,btdemo/eva.har,23_eva0 .hpt,128,32,medium,0.67,5.16,104%
+1742f3f7c20a0b2f,btdemo/eva.har,23_eva0 .hpt,128,32,medium,0.38,2.30,108%
+681e0c89038461e7,btdemo/eva.har,23_eva0 .hpt,128,32,medium,0.27,2.44,102%
+3a8b44b34d0e5adc,btdemo/eva.har,24_kataF.hpt,64,64,medium,0.56,4.47,98%
+42c7b2b2711f8a5e,btdemo/eva.har,24_kataF.hpt,64,64,medium,0.62,3.55,111%
+b66b26c2e9a17ee3,btdemo/eva.har,24_kataF.hpt,64,64,medium,0.55,4.47,102%
+aea3c3427f69b537,btdemo/eva.har,25_cockp.hpt,64,64,medium,1.16,12.18,100%
+709aa26c5587a8cc,btdemo/eva.har,25_cockp.hpt,64,64,medium,0.78,12.46,103%
+243a4de46abd3c10,btdemo/eva.har,25_cockp.hpt,64,64,medium,0.48,5.35,99%
+84336d784fc04cca,btdemo/eva.har,25_cockp.hpt,64,64,medium,0.86,8.02,102%
+b4564804ff0ff4d9,btdemo/eva.har,26_eye  .hpt,32,32,medium,1.06,32.05,102%
+ff0f4d8d425ffee1,btdemo/eva.har,26_eye  .hpt,32,32,medium,1.13,32.04,102%
+45d2e929b0f004fc,btdemo/eva.har,26_eye_c.hpt,32,32,medium,1.68,24.17,99%
+f2cfc23ca789e5a5,btdemo/eva.har,31_tooth.hpt,128,64,medium,1.31,21.94,99%
+4f3a4ec741d60bab,btdemo/eva.har,c_02    .hpt,128,64,medium,1.77,12.41,97%
+3dd764b0ffc8bf24,btdemo/eva.har,c_03    .hpt,256,256,medium,0.65,8.91,97%
+bd63b907e09426df,btdemo/eva.har,c_05    .hpt,256,256,medium,0.44,5.14,96%
+cbf08a86d3210d90,btdemo/eva.har,c_06    .hpt,256,256,medium,1.10,14.03,99%
+3817858cfd61e4f8,btdemo/eva.har,c_07    .hpt,256,256,medium,1.04,16.95,99%
+011e076537c7dbf5,btdemo/eva.har,c_08    .hpt,256,256,medium,0.92,12.43,99%
+c4a8cc9cca67c3f1,btdemo/eva.har,c_09    .hpt,256,256,medium,1.22,17.56,98%
+62f690d817a34f2d,btdemo/eva.har,c_10    .hpt,256,256,medium,1.05,17.00,99%
+70d3d830daa52e49,btdemo/eva.har,c_14    .hpt,256,256,medium,0.42,6.10,103%
+5900af79e27ca903,btdemo/eva.har,c_15    .hpt,256,256,medium,0.80,6.69,103%
+e42ea34b2ff5ad03,btdemo/eva.har,electric.hpt,256,256,none,0.16,2.28,99%
+6e4bf42b9fe256b9,btdemo/eva.har,electric.hpt,256,256,medium,0.30,3.22,97%
+a75d41947865d978,btdemo/eva.har,electric.hpt,256,256,medium,0.22,1.81,97%
+e5b9b27c05ba873b,btdemo/eva.har,f04_kata.hpt,256,256,medium,0.59,12.03,99%
+3b8751c4a6bacd2d,btdemo/eva.har,f04_kata.hpt,256,256,medium,0.52,10.41,99%
+ca833ece6886b8f2,btdemo/eva.har,f05_ude .hpt,256,256,medium,0.66,9.90,99%
+24f64ffb2c32f460,btdemo/eva.har,f06_mune.hpt,64,64,medium,0.51,10.55,100%
+9ebb35e5fc197e02,btdemo/eva.har,f06_mune.hpt,64,64,medium,0.41,10.65,100%
+0f1933b2851d7109,btdemo/eva.har,f07_mune.hpt,128,128,medium,0.75,7.55,99%
+85dd76a8bfc6d344,btdemo/eva.har,f08_ita .hpt,32,64,medium,0.69,18.64,100%
+f3498876b353b5fc,btdemo/eva.har,f09_moyo.hpt,256,256,medium,0.48,7.70,99%
+aceba64fd9ac9108,btdemo/eva.har,f10_mou .hpt,256,256,medium,0.31,4.73,100%
+2e797a2f32768ef4,btdemo/eva.har,f13_leg .hpt,256,256,medium,0.43,7.57,100%
+e4f299c0218d08c6,btdemo/eva.har,f13_leg .hpt,256,256,medium,0.45,7.16,99%
+6886aea562b4df22,btdemo/eva.har,f14_foot.hpt,128,128,medium,0.61,13.43,99%
+503032de0aa79a97,btdemo/eva.har,f15_hiza.hpt,64,64,medium,0.54,11.64,100%
+ae11224e5ae04813,btdemo/eva.har,f16_fcov.hpt,64,32,medium,0.51,7.91,100%
+c0e4eea42242912b,btdemo/eva.har,f17_hand.hpt,128,128,medium,0.40,8.64,100%
+18bbd311b6932c9c,btface/p01.har,p01_31_1.zpt,128,132,medium,0.91,25.27,99%
+cecae4e09583aa84,btface/p01.har,p01_31_2.zpt,128,132,medium,0.92,25.46,99%
+e4922b7c573fd052,btface/p01.har,p01_31_3.zpt,128,132,medium,0.92,25.55,99%
+0f8ffd2a087baae9,btface/p01.har,p01_31_4.zpt,128,132,medium,0.91,25.11,99%
+6acf8d3dbcf60c69,btface/p01.har,p01_31_5.zpt,128,132,medium,0.89,24.64,99%
+98ae1400a82bd8e9,btface/p01.har,p01_32_1.zpt,128,132,medium,0.88,25.06,99%
+2834bf1b9b25c6e3,btface/p01.har,p01_32_2.zpt,128,132,medium,0.89,25.19,99%
+690c7bc07c7609a7,btface/p01.har,p01_32_3.zpt,128,132,medium,0.90,25.26,99%
+b22e5866d033c8b8,btface/p01.har,p01_32_4.zpt,128,132,medium,0.88,25.11,99%
+8fdecdd0625cbd22,btface/p01.har,p01_32_5.zpt,128,132,medium,0.87,24.77,99%
+1d53d6386583fbea,btface/p01.har,p01_33_1.zpt,128,132,medium,0.87,23.91,100%
+93cd54e899e865e6,btface/p01.har,p01_34_1.zpt,128,132,medium,0.95,19.39,99%
+4611b489b6e70444,btface/p01.har,p01_35_1.zpt,128,132,medium,0.90,25.87,99%
+88db0f3ca119dcfa,btface/p01.har,p01_35_2.zpt,128,132,medium,0.93,26.39,99%
+7c1ccb1eba689316,btface/p01.har,p01_35_3.zpt,128,132,medium,0.94,26.77,99%
+640d511be4431cf3,btface/p01.har,p01_36_1.zpt,128,132,medium,0.87,23.89,100%
+159102fbe6b381d0,btface/p01.har,p01_37_1.zpt,128,132,medium,0.95,18.51,99%
+6531351995f311a0,btface/p01.har,p01_38_1.zpt,128,132,medium,0.90,25.32,99%
+2cec521bfcf12120,btface/p01.har,p01_38_2.zpt,128,132,medium,0.90,25.36,99%
+4a3178b10594a389,btface/p01.har,p01_38_3.zpt,128,132,medium,0.91,25.41,99%
+862e25f92aa9dd7e,btface/p01.har,p01_38_4.zpt,128,132,medium,0.90,25.25,99%
+6c11c5ab13fd7d75,btface/p01.har,p01_38_5.zpt,128,132,medium,0.88,24.77,99%
+5ae2dfbc04e42a09,btface/p01.har,p01_39_1.zpt,128,132,medium,0.90,25.07,99%
+d2c0862ddf797975,btface/p01.har,p01_39_2.zpt,128,132,medium,0.91,25.24,99%
+7dff3392ac6fd709,btface/p01.har,p01_39_3.zpt,128,132,medium,0.91,25.33,99%
+74b60c6e109c7c43,btface/p01.har,p01_39_4.zpt,128,132,medium,0.90,25.05,99%
+4ec0d226221bb194,btface/p01.har,p01_39_5.zpt,128,132,medium,0.88,24.47,99%
+5bb4f4c41da0f7b7,btface/p01.har,p01_40_1.zpt,128,132,medium,0.89,24.72,99%
+33ee9df40b649a30,btface/p01.har,p01_40_2.zpt,128,132,medium,0.89,24.93,99%
+017d108330baaf8e,btface/p01.har,p01_40_3.zpt,128,132,medium,0.90,24.97,99%
+650917674c9836f0,btface/p01.har,p01_40_4.zpt,128,132,medium,0.89,24.83,99%
+82f1e622c0812b41,btface/p01.har,p01_40_5.zpt,128,132,medium,0.88,24.62,99%
+8ec4bc480b74c05a,btface/p01.har,p01_43_1.zpt,128,132,medium,0.86,24.43,99%
+932f017287c21563,btface/p01.har,p01_43_2.zpt,128,132,medium,0.87,24.57,99%
+ac0b23944f931a41,btface/p01.har,p01_43_3.zpt,128,132,medium,0.87,24.63,99%
+06c69a52f8cc2edb,btface/p01.har,p01_43_4.zpt,128,132,medium,0.86,24.40,99%
+941ab157f6a976d7,btface/p01.har,p01_43_5.zpt,128,132,medium,0.85,24.14,99%
+be87c8884d1d121c,btface/p01.har,p01_44_1.zpt,128,132,medium,0.87,23.90,99%
+3eb2c0e9eb5cc290,btface/p01.har,p01_45_1.zpt,128,132,medium,0.95,24.73,99%
+c39ea0f5a9cb9f48,btface/p01.har,p01_45_2.zpt,128,132,medium,0.96,24.78,99%
+fb597f397e3c0631,btface/p01.har,p01_45_3.zpt,128,132,medium,0.96,24.80,99%
+b37d6d9529014a8c,btface/p01.har,p01_45_4.zpt,128,132,medium,0.95,24.65,99%
+59f1de80cad95af8,btface/p01.har,p01_45_5.zpt,128,132,medium,0.94,24.18,99%
+dc1db4faa52e8b77,btface/p01.har,p01_46_1.zpt,128,132,medium,0.95,24.56,99%
+6e275850ae6d2818,btface/p01.har,p01_46_2.zpt,128,132,medium,0.96,24.73,99%
+61064ae74fa675d2,btface/p01.har,p01_46_3.zpt,128,132,medium,0.97,24.83,99%
+5446ddec5191d236,btface/p01.har,p01_46_4.zpt,128,132,medium,0.95,24.55,99%
+6a4484181bbf67c4,btface/p01.har,p01_46_5.zpt,128,132,medium,0.93,23.96,99%
+d85a187272712702,btface/p01.har,p01_47_1.zpt,128,132,medium,0.97,25.56,99%
+2bb89f4187bfba73,btface/p01.har,p01_47_2.zpt,128,132,medium,1.00,26.04,99%
+ecfad946b310d330,btface/p01.har,p01_47_3.zpt,128,132,medium,1.00,26.40,99%
+292584282d9bae53,btface/p02.har,p02_31_1.zpt,128,132,medium,1.13,26.11,99%
+694c8734e707653d,btface/p02.har,p02_31_2.zpt,128,132,medium,1.14,26.31,99%
+edd5489de9a94a59,btface/p02.har,p02_31_3.zpt,128,132,medium,1.13,26.37,99%
+20311fda8cc958f4,btface/p02.har,p02_31_4.zpt,128,132,medium,1.11,26.02,99%
+f3eb47650cddd907,btface/p02.har,p02_31_5.zpt,128,132,medium,1.09,25.58,99%
+3345d92e5c7a27bc,btface/p02.har,p02_32_1.zpt,128,132,medium,1.12,26.38,99%
+1b08f9a1a7d1a8ec,btface/p02.har,p02_32_2.zpt,128,132,medium,1.13,26.48,99%
+440d05d59ccf75b0,btface/p02.har,p02_32_3.zpt,128,132,medium,1.12,26.55,99%
+4d2453ffc81d62ff,btface/p02.har,p02_32_4.zpt,128,132,medium,1.11,26.44,99%
+48552d1f2ae5f94c,btface/p02.har,p02_32_5.zpt,128,132,medium,1.09,26.14,99%
+9bd8f1880200447c,btface/p02.har,p02_33_1.zpt,128,132,medium,1.02,24.87,99%
+b09303b47519364d,btface/p02.har,p02_34_1.zpt,128,132,medium,0.92,17.74,99%
+1fbb740ab7457ee9,btface/p02.har,p02_35_1.zpt,128,132,medium,1.23,26.18,99%
+6afd611ddfb791ad,btface/p02.har,p02_35_2.zpt,128,132,medium,1.29,26.57,99%
+18405bdab576c675,btface/p02.har,p02_39_1.zpt,128,132,medium,1.08,26.14,99%
+e1f58609c6434201,btface/p02.har,p02_39_2.zpt,128,132,medium,1.09,26.31,99%
+d3da849c603f0f6f,btface/p02.har,p02_39_3.zpt,128,132,medium,1.09,26.40,99%
+ab6effe664214bbd,btface/p02.har,p02_39_4.zpt,128,132,medium,1.09,26.02,99%
+d997636ec38b59d0,btface/p02.har,p02_39_5.zpt,128,132,medium,1.06,25.57,99%
+3f5c1de61619e600,btface/p02.har,p02_40_1.zpt,128,132,medium,1.12,25.88,99%
+817dfc050280f210,btface/p02.har,p02_40_2.zpt,128,132,medium,1.15,26.11,99%
+fbf48d8a28d17b69,btface/p02.har,p02_40_3.zpt,128,132,medium,1.16,26.10,99%
+d5638a25ffde460c,btface/p02.har,p02_40_4.zpt,128,132,medium,1.14,25.95,99%
+260e2ad8b21f58db,btface/p02.har,p02_40_5.zpt,128,132,medium,1.13,25.84,99%
+719a71568067f30e,btface/p02.har,p02_41_1.zpt,128,132,medium,1.07,25.63,99%
+543e5b3cf4776acb,btface/p02.har,p02_41_2.zpt,128,132,medium,1.07,25.87,99%
+27933bceec8496ff,btface/p02.har,p02_41_3.zpt,128,132,medium,1.07,26.01,99%
+5e52a1c15ad4bf5b,btface/p02.har,p02_41_4.zpt,128,132,medium,1.06,25.49,99%
+36409fa3c20c3d84,btface/p02.har,p02_41_5.zpt,128,132,medium,1.04,25.19,99%
+64af59802729fd44,btface/p02.har,p02_42_1.zpt,128,132,medium,1.05,25.02,99%
+8a173ff6d2916fdf,btface/p02.har,p02_42_2.zpt,128,132,medium,1.06,25.25,99%
+8c2a06da408099ad,btface/p02.har,p02_42_3.zpt,128,132,medium,1.07,25.37,99%
+e5fcc77d7a057028,btface/p02.har,p02_42_4.zpt,128,132,medium,1.05,25.04,99%
+0b47911b647a783e,btface/p02.har,p02_42_5.zpt,128,132,medium,1.04,24.94,99%
+980b1925a75f6a72,btface/p02.har,p02_43_1.zpt,128,132,medium,1.09,25.81,99%
+7e0dd246b4858c16,btface/p02.har,p02_43_2.zpt,128,132,medium,1.10,25.89,99%
+c37cd4ae66ea8346,btface/p02.har,p02_43_3.zpt,128,132,medium,1.10,25.95,99%
+a0c486a2798acdc2,btface/p02.har,p02_43_4.zpt,128,132,medium,1.09,25.74,99%
+5821327b36d2b7cc,btface/p02.har,p02_43_5.zpt,128,132,medium,1.08,25.70,99%
+88ac6973b3a7a51d,btface/p02.har,p02_44_1.zpt,128,132,medium,1.10,25.34,99%
+5a3f517b9c0aae76,btface/p03.har,p03_31_1.zpt,128,132,medium,1.10,28.73,99%
+afa4e70aa063624c,btface/p03.har,p03_31_2.zpt,128,132,medium,1.10,28.85,99%
+7143f5bedf868567,btface/p03.har,p03_31_3.zpt,128,132,medium,1.10,28.90,99%
+3b11da101177c7c5,btface/p03.har,p03_31_4.zpt,128,132,medium,1.09,28.63,99%
+b3f86197135050c0,btface/p03.har,p03_31_5.zpt,128,132,medium,1.07,28.32,99%
+82950061965f1dab,btface/p03.har,p03_32_1.zpt,128,132,medium,1.09,28.44,99%
+1f9beac8565989ad,btface/p03.har,p03_32_2.zpt,128,132,medium,1.09,28.57,99%
+47138d81cdcde912,btface/p03.har,p03_32_3.zpt,128,132,medium,1.09,28.58,99%
+fe9be40e40d7dbc1,btface/p03.har,p03_32_4.zpt,128,132,medium,1.08,28.45,99%
+6c051d4d775cbb64,btface/p03.har,p03_32_5.zpt,128,132,medium,1.07,28.14,99%
+ec5193c7211eb71d,btface/p03.har,p03_33_1.zpt,128,132,medium,0.96,24.31,99%
+141ff63226a9480a,btface/p03.har,p03_34_1.zpt,128,132,medium,1.08,21.92,100%
+5db8341c0c1cf1e4,btface/p03.har,p03_35_1.zpt,128,132,medium,1.11,29.68,99%
+f523c670da4e4764,btface/p03.har,p03_35_2.zpt,128,132,medium,1.11,29.57,99%
+76e27944c044f587,btface/p03.har,p03_35_3.zpt,128,132,medium,1.10,29.42,99%
+03c49fbcc6fbe200,btface/p03.har,p03_40_1.zpt,128,132,medium,1.08,28.29,99%
+8f59d55f52ac756b,btface/p03.har,p03_40_2.zpt,128,132,medium,1.09,28.42,99%
+0bc7ad1ae0372010,btface/p03.har,p03_40_3.zpt,128,132,medium,1.08,28.44,99%
+d7049982ec407d4d,btface/p03.har,p03_40_4.zpt,128,132,medium,1.08,28.39,99%
+3d1500111c8a1dd3,btface/p03.har,p03_40_5.zpt,128,132,medium,1.07,28.10,99%
+5f7421dca7807bf6,btface/p03.har,p03_43_1.zpt,128,132,medium,1.08,28.64,99%
+827fe7b836e178d9,btface/p03.har,p03_43_2.zpt,128,132,medium,1.09,28.71,99%
+9ad382345b92c7f7,btface/p03.har,p03_43_3.zpt,128,132,medium,1.09,28.77,99%
+92a6cb56c9358162,btface/p03.har,p03_43_4.zpt,128,132,medium,1.08,28.63,99%
+fe3f2f3001bd22b4,btface/p03.har,p03_43_5.zpt,128,132,medium,1.07,28.37,99%
+56580c26f579f1af,btface/p03.har,p03_44_1.zpt,128,132,medium,1.06,28.77,99%
+7df2197d1592c409,btface/p13.har,p13_31_1.zpt,128,132,medium,0.82,20.91,99%
+ca3a7a2f26169713,btface/p13.har,p13_31_2.zpt,128,132,medium,0.82,21.24,99%
+12ed8c1a246c5cee,btface/p13.har,p13_31_3.zpt,128,132,medium,0.84,21.43,99%
+c9277fa192107666,btface/p13.har,p13_31_4.zpt,128,132,medium,0.82,20.92,99%
+f5ed45050f761ef0,btface/p13.har,p13_31_5.zpt,128,132,medium,0.81,20.68,99%
+875e667f14abb141,btface/p13.har,p13_32_1.zpt,128,132,medium,0.81,20.90,99%
+9d44783599dccff4,btface/p13.har,p13_32_2.zpt,128,132,medium,0.83,21.11,99%
+69dee6457ad58f08,btface/p13.har,p13_32_3.zpt,128,132,medium,0.83,21.25,99%
+2d966b534e8034e8,btface/p13.har,p13_32_4.zpt,128,132,medium,0.82,20.96,99%
+e704b6ab1bbe647a,btface/p13.har,p13_32_5.zpt,128,132,medium,0.80,20.74,99%
+a7ea0b668a692568,btface/p13.har,p13_33_1.zpt,128,132,medium,0.82,21.08,99%
+1fa14c54b12ee182,btface/p13.har,p13_34_1.zpt,128,132,medium,0.80,16.30,99%
+b481a8c8aba928ff,btface/p13.har,p13_35_1.zpt,128,132,medium,0.83,21.31,99%
+8c8b7883ae6879d6,btface/p13.har,p13_35_2.zpt,128,132,medium,0.86,22.08,99%
+5d2de49010c0d93b,btface/p13.har,p13_35_3.zpt,128,132,medium,0.87,22.52,99%
+d69975795389acaa,btface/p13.har,p13_39_1.zpt,128,132,medium,0.82,21.10,99%
+4ebcf90b4579d87f,btface/p13.har,p13_39_2.zpt,128,132,medium,0.84,21.58,99%
+653d1fb2ee4bdac9,btface/p13.har,p13_39_3.zpt,128,132,medium,0.86,22.02,99%
+212aef1384d62598,btface/p13.har,p13_39_4.zpt,128,132,medium,0.81,21.00,99%
+ce70d502c4926ab3,btface/p13.har,p13_39_5.zpt,128,132,medium,0.81,20.66,99%
+c396c45fdea29a4c,btface/p13.har,p13_40_1.zpt,128,132,medium,0.84,21.48,99%
+f72f6ab1db4c0e81,btface/p13.har,p13_40_2.zpt,128,132,medium,0.85,21.72,99%
+918ffe0a88604228,btface/p13.har,p13_40_3.zpt,128,132,medium,0.85,21.89,99%
+1123674208c48905,btface/p13.har,p13_40_4.zpt,128,132,medium,0.84,21.37,99%
+43ffe035030ddbe4,btface/p13.har,p13_40_5.zpt,128,132,medium,0.83,21.25,99%
+d9c350a9b814c5ee,btface/p13.har,p13_41_1.zpt,128,132,medium,0.84,22.05,99%
+5d2fc2e1e1439402,btface/p13.har,p13_41_2.zpt,128,132,medium,0.86,22.24,99%
+e6f72269635a6e53,btface/p13.har,p13_41_3.zpt,128,132,medium,0.85,22.22,99%
+9a7e5cf1ee020a5f,btface/p13.har,p13_41_4.zpt,128,132,medium,0.83,21.89,99%
+87cf857663b8c161,btface/p13.har,p13_41_5.zpt,128,132,medium,0.82,21.52,99%
+f38f55bed9e044f6,btface/p13.har,p13_42_1.zpt,128,132,medium,0.79,20.24,99%
+b3c39695d4ec522e,btface/p13.har,p13_42_2.zpt,128,132,medium,0.81,20.53,99%
+050aff97e0e7ac52,btface/p13.har,p13_42_3.zpt,128,132,medium,0.81,20.73,99%
+955026288216ba24,btface/p13.har,p13_42_4.zpt,128,132,medium,0.79,20.22,99%
+f8fb6359e2411818,btface/p13.har,p13_42_5.zpt,128,132,medium,0.78,20.11,99%
+8afa917a03477644,btface/p13.har,p13_43_1.zpt,128,132,medium,0.81,20.13,99%
+c3edb97517055b37,btface/p13.har,p13_43_2.zpt,128,132,medium,0.81,20.32,99%
+725d2ae68cb054e7,btface/p13.har,p13_43_3.zpt,128,132,medium,0.82,20.47,99%
+b24f010dc0fce0f2,btface/p13.har,p13_43_4.zpt,128,132,medium,0.80,20.09,99%
+91021c2daa5d2d75,btface/p13.har,p13_43_5.zpt,128,132,medium,0.81,20.00,99%
+31053addc1f7c74b,btface/p13.har,p13_44_1.zpt,128,132,medium,0.76,19.75,99%
+839d1f38f3a7abcb,btface/p15.har,p15_31_1.zpt,128,132,medium,0.97,25.65,99%
+d0d44b714e6787d7,btface/p15.har,p15_31_2.zpt,128,132,medium,0.98,25.93,99%
+291461c89d49a7f6,btface/p15.har,p15_31_3.zpt,128,132,medium,0.98,25.99,99%
+4c4f4643fddcf3e5,btface/p15.har,p15_31_4.zpt,128,132,medium,0.97,25.65,99%
+d228f7c6cc8c6bc4,btface/p15.har,p15_31_5.zpt,128,132,medium,0.96,25.44,99%
+376b796a226c1da4,btface/p15.har,p15_32_1.zpt,128,132,medium,0.96,25.08,99%
+d8eace824be17471,btface/p15.har,p15_32_2.zpt,128,132,medium,0.97,25.26,99%
+e914bf0c82930e66,btface/p15.har,p15_32_3.zpt,128,132,medium,0.97,25.35,99%
+062a3176f40981a7,btface/p15.har,p15_32_4.zpt,128,132,medium,0.95,25.10,99%
+91181f6353b88c78,btface/p15.har,p15_32_5.zpt,128,132,medium,0.94,24.97,99%
+1acdf54fae3a896c,btface/p15.har,p15_33_1.zpt,128,132,medium,0.93,23.65,99%
+12b936059ee0cb19,btface/p15.har,p15_34_1.zpt,128,132,medium,1.01,19.71,100%
+76eeab2ee4cba224,btface/p15.har,p15_35_1.zpt,128,132,medium,0.97,25.61,99%
+b780807d6cfc79ac,btface/p15.har,p15_35_2.zpt,128,132,medium,0.97,25.55,99%
+32a43ac1893d2b30,btface/p15.har,p15_35_3.zpt,128,132,medium,0.95,25.24,99%
+12b7aa4314e95aad,btface/p15.har,p15_39_1.zpt,128,132,medium,0.95,24.70,99%
+d70afca380bd6e32,btface/p15.har,p15_39_2.zpt,128,132,medium,0.95,24.77,99%
+d314a250b342c854,btface/p15.har,p15_39_3.zpt,128,132,medium,0.95,24.84,99%
+6fc4311f69730cbb,btface/p15.har,p15_39_4.zpt,128,132,medium,0.95,24.75,99%
+3b644a1a2a2a2e01,btface/p15.har,p15_39_5.zpt,128,132,medium,0.93,24.51,99%
+7e451609dad1290c,btface/p15.har,p15_40_1.zpt,128,132,medium,0.96,25.00,99%
+54e2282a652d529d,btface/p15.har,p15_40_2.zpt,128,132,medium,0.96,25.19,99%
+1fe317159b52cd7f,btface/p15.har,p15_40_3.zpt,128,132,medium,0.96,25.24,99%
+cd623afd2c50c408,btface/p15.har,p15_40_4.zpt,128,132,medium,0.95,25.14,99%
+aa9ed0cca6e002ec,btface/p15.har,p15_40_5.zpt,128,132,medium,0.94,25.06,99%
+e45570656ede173d,btface/p15.har,p15_43_1.zpt,128,132,medium,0.98,25.66,99%
+8f6835a5038b31fa,btface/p15.har,p15_43_2.zpt,128,132,medium,0.98,25.84,99%
+88ab6c3c22f1a430,btface/p15.har,p15_43_3.zpt,128,132,medium,0.98,25.84,99%
+5b62cc22a8aedc50,btface/p15.har,p15_43_4.zpt,128,132,medium,0.98,25.69,99%
+f9816857df87ddbc,btface/p15.har,p15_43_5.zpt,128,132,medium,0.96,25.41,99%
+bd55980a14d6035e,btface/p15.har,p15_44_1.zpt,128,132,medium,0.95,25.60,99%
+52d7f81c16dbbc72,btl/b2event.har,fs_21_01.zpt,80,100,medium,1.28,24.90,100%
+db3172578b53ed77,btl/b2event.har,fs_62_01.zpt,80,100,medium,1.07,26.79,100%
+74df8e434e984765,btl/b2event.har,fs_63_01.zpt,80,100,medium,1.13,26.21,100%
+83f464bf865babfe,btl/b2event.har,fs_64_01.zpt,80,100,medium,0.96,24.35,100%
+ae87390cb190d469,btl/b2event.har,fs_65_01.zpt,80,100,medium,2.24,26.65,99%
+0deffa885e98a8b7,btl/b2event.har,fs_66_01.zpt,80,100,medium,2.28,26.50,99%
+929208f4178b082a,btl/b2event.har,fs_67_01.zpt,80,100,medium,2.06,27.67,99%
+41c813cda813b745,btl/b2event.har,fs_69_01.zpt,80,100,medium,0.85,21.48,99%
+ebda30d5aadf3f09,btl/b2event.har,fs_70_01.zpt,80,100,medium,1.76,24.31,100%
+e5678cdc28ef438e,btl/bm_magma.har,s_01    .hpt,128,128,medium,1.75,25.50,98%
+8c5fdaa18baebeae,btl/bm_magma.har,s_02    .hpt,128,128,medium,1.64,25.43,99%
+d5a56b383fcbed86,btl/bm_magma.har,s_03    .hpt,128,128,medium,1.59,25.41,99%
+2abaa0cd9467e803,btl/bm_magma.har,s_04    .hpt,128,128,medium,1.58,25.53,98%
+a0aad529dd59e874,btl/bm_magma.har,s_05    .hpt,128,128,medium,1.63,25.66,99%
+deb61f95312c1676,btl/bm_magma.har,s_06    .hpt,128,128,medium,1.08,15.06,99%
+f3270ac746f6d6b7,btl/bm_magma.har,s_07    .hpt,128,128,medium,0.94,12.80,98%
+8166a3db568d7d63,btl/bm_magma.har,s_08    .hpt,128,128,medium,0.85,13.68,99%
+5e04b9746b2dacb7,btl/bm_magma.har,s_09    .hpt,128,128,medium,1.01,13.50,98%
+8af1b27f60c21e5b,btl/bm_magma.har,s_10    .hpt,128,128,medium,0.96,15.02,99%
+b8ed43659f762853,btl/bm_magma.har,s_11    .hpt,128,128,medium,1.09,21.09,99%
+8da9cd4aad4b02f3,btl/bm_magma.har,s_12    .hpt,128,128,medium,1.37,19.09,97%
+25a59bab32a00d87,btl/bm_magma.har,s_13    .hpt,128,128,medium,1.28,18.80,97%
+139d84554ed2de85,btl/bm_magma.har,s_14    .hpt,128,128,medium,0.97,14.75,99%
+bbadf7b25f4a2c02,btl/bm_magma.har,s_15    .hpt,128,128,medium,2.01,26.77,99%
+113001af94ee797a,btl/bm_sea.har,ga01    .hpt,128,128,medium,4.29,18.87,107%
+f78084276d0a395d,btl/bm_sea.har,ga02    .hpt,128,128,medium,4.08,17.02,107%
+d333f8a301067cea,btl/bm_sea.har,ga03    .hpt,128,128,medium,3.82,16.20,107%
+7249dfd72cd19071,btl/bm_sea.har,ga04    .hpt,128,128,medium,3.89,16.50,105%
+fe640e1f6a8e3edf,btl/bm_sea.har,ga05    .hpt,128,128,medium,3.43,14.06,106%
+a9cbcd45dc22e602,btl/bm_sea.har,ga06    .hpt,128,128,medium,3.39,13.85,105%
+eefe0775f61a1767,btl/bm_sea.har,ga07    .hpt,128,128,medium,3.72,17.09,106%
+d4713258a8775d24,btl/bm_sea.har,ga08    .hpt,128,128,medium,4.49,17.33,106%
+b8d8e2c4a5ad3452,btl/bm_sea.har,ga09    .hpt,128,128,medium,3.73,14.90,106%
+a0860a2eeb9d5e71,btl/bm_sea.har,ga10    .hpt,128,128,medium,2.29,15.25,102%
+19b639ad4010b397,btl/bm_sea.har,ga11    .hpt,128,128,medium,2.84,13.64,106%
+77758b6e702ffa92,btl/bm_sea.har,ga12    .hpt,128,128,medium,4.51,17.40,105%
+9c4cff66d51513ef,btl/bm_sea.har,ga13    .hpt,128,128,medium,4.63,17.75,104%
+914d5131f5679648,btl/bm_sea.har,ga14    .hpt,128,128,medium,4.52,17.44,106%
+27f515a7984b525e,btl/bm_sea.har,ga15    .hpt,128,128,medium,4.57,17.35,106%
+9482bed158e693ad,btl/bm_sea.har,ga16    .hpt,128,128,medium,3.91,17.10,107%
+b0393abbdf18b8cb,btl/brief.har,fm033a  .hpt,480,272,medium,0.60,10.25,99%
+3772ba207eb29351,btl/btl2.har,wk_st00 .zpt,482,40,medium,0.03,0.08,100%
+a9eb8172b56748a2,btl/btl2d.har,b_atbar0.hpt,224,16,medium,0.17,0.00,79424612%
+c34449489ad4998a,btl/btl2d.har,b_name03.hpt,256,416,medium,0.45,7.24,96%
+678de095df212fc0,btl/btl2d.har,bugyo1  .hpt,64,64,medium,0.14,0.00,352079%
+6f3d7fcb53df9aa3,btl/btl2d.har,bugyo2  .hpt,84,84,medium,1.24,17.85,98%
+01b87b7ef6abc974,btl/btl2d.har,bugyo3  .hpt,84,84,medium,1.23,16.06,98%
+1ea19005f1f4a06b,btl/btl2d.har,cross00 .hpt,64,64,medium,1.02,4.53,99%
+19d1b2b8ca66cc9e,btl/btl2d.har,cross01 .hpt,128,128,medium,1.96,11.55,95%
+4d3e49ae5d718d98,btl/btl2d.har,dome    .hpt,256,256,medium,0.33,4.45,99%
+0b617d90bb6677db,btl/btl2d.har,explo   .hpt,256,256,medium,0.43,6.70,100%
+2bd2c57c016d78f2,btl/btl2d.har,gauge00 .hpt,24,10,medium,0.74,57.63,100%
+d17922cb2d9a7596,btl/btl2d.har,gauge01 .hpt,24,10,medium,1.44,23.77,100%
+8834fdb4c6f7e3f0,btl/btl2d.har,gauge02 .hpt,24,10,medium,1.28,22.06,101%
+e8add58ffb89b767,btl/btl2d.har,guide   .hpt,96,40,medium,1.65,24.03,99%
+ffc53244dfb0656c,btl/btl2d.har,live00  .hpt,480,32,medium,0.21,0.21,80%
+dde15913b6b395b8,btl/btl2d.har,rslt_bg .hpt,480,272,medium,0.22,0.78,109%
+8fc712e0469f984f,btl/btl2d.har,smap00  .hpt,122,210,medium,2.56,24.51,102%
+af5bd1e0aa95707d,btl/btl2d.har,u_atf_01.hpt,32,32,medium,1.65,32.84,99%
+95dacaa9476175fd,btl/btl2d.har,u_atf_02.hpt,32,32,medium,1.91,20.37,101%
+cdaaed95e747e10f,btl/btl2d.har,wk_st02 .hpt,482,40,medium,0.03,0.00,375976%
+b1486b460af64cbc,btl/btl2d.har,wk_ue01 .hpt,482,40,medium,0.03,0.00,375976%
+fcd6adfffa16b2bf,btl/btl2d.har,wk_yk   .hpt,128,272,medium,0.29,4.49,96%
+001ef0a94cad1282,btl/eyecat.har,icatch03.hpt,480,272,medium,5.41,21.50,95%
+f1b2398c1ebc2588,btl/eyecat.har,icatch04.hpt,480,272,medium,1.52,20.93,100%
+71c1634d5a1025e4,btl/eyecat.har,icatch05.hpt,480,272,medium,2.31,21.10,98%
+5ca5bb7a85f5417b,btl/eyecat.har,icatch06.hpt,480,272,medium,2.56,13.05,101%
+ec580f46e0cc7ee9,btl/eyecat.har,icatch07.hpt,344,272,medium,0.20,2.00,97%
+c113bd0051ac66ea,btl/eyecat.har,icatch08.hpt,344,272,medium,0.18,1.84,95%
+b93fde4f540748d3,btl/eyecat.har,icatch09.hpt,344,272,medium,0.19,1.99,97%
+f151516de4c2e443,btl/eyecat.har,icatch10.hpt,344,272,medium,0.12,1.45,100%
+0264990ca3c86703,btl/geofront.har,bm_13   .hpt,32,32,medium,0.36,10.97,101%
+1b2499b640f41b2e,btl/geofront.har,g_10    .hpt,128,128,medium,5.08,40.04,103%
+137e0cf0003e2833,btl/geofront.har,g_11    .hpt,128,128,medium,3.97,32.35,104%
+b9cfeb2c82a2421c,btl/geofront.har,g_12    .hpt,128,128,medium,4.18,34.08,104%
+6df402df532ac02b,btl/geofront.har,g_13    .hpt,128,128,medium,4.17,33.96,104%
+adb964c0a43067f5,btl/geofront.har,g_14    .hpt,128,128,medium,3.88,32.09,104%
+6848655b9b755a21,btl/geofront.har,g_15    .hpt,128,128,medium,3.81,35.55,99%
+9fd81542abb56cdd,btl/geofront.har,g_16    .hpt,128,128,medium,3.47,33.81,99%
+ffc4b17e663c29a5,btl/geofront.har,g_17    .hpt,128,128,medium,4.21,36.26,100%
+800df714a3b272a0,btl/geofront.har,g_18    .hpt,128,128,medium,4.29,37.30,99%
+1c7326866617b533,btl/geofront.har,g_19    .hpt,128,128,medium,5.31,39.90,101%
+2bbed7e98a5b95d0,btl/geofront.har,g_20    .hpt,128,128,medium,4.05,34.41,98%
+c4751d7dee11a47c,btl/geofront.har,g_21    .hpt,128,128,medium,4.57,37.48,99%
+c2fcf3d4c799fe84,btl/geofront.har,g_22    .hpt,128,128,medium,5.35,40.52,100%
+3b3847bf5f09be18,btl/geofront.har,g_23    .hpt,128,128,medium,2.73,28.94,95%
+30adb1e96badb2f0,btl/geofront.har,g_24    .hpt,128,128,medium,1.46,15.61,95%
+b4ae4536be1a0524,btl/geofront.har,g_25    .hpt,128,128,medium,2.10,23.27,95%
+c44e702609957ad7,btl/geofront.har,g_26    .hpt,128,128,medium,2.54,27.32,95%
+0312ca00a6b179a6,btl/geofront.har,g_27    .hpt,128,128,medium,1.50,16.78,95%
+bd2d24943ed0d1a3,btl/geofront.har,g_28    .hpt,128,128,none,1.12,16.06,97%
+3ee1d84931a7d2c6,btl/geofront.har,g_29    .hpt,128,128,none,1.13,15.72,96%
+b29744f62196cfd3,btl/geofront.har,g_30    .hpt,128,128,medium,2.17,23.18,96%
+2929bf83332e8b1b,btl/geofront.har,g_32    .hpt,128,128,medium,3.49,33.85,96%
+811bb607bb711b1c,btl/geofront.har,g_33    .hpt,128,128,medium,1.40,16.47,96%
+af0de11a19f0af54,btl/geofront.har,g_34    .hpt,128,128,medium,2.60,24.86,97%
+7fd0ef5e36f43a9c,btl/geofront.har,g_35    .hpt,128,128,medium,3.91,32.33,100%
+726ff948ad0078b4,btl/geofront.har,g_36    .hpt,128,128,medium,1.27,15.39,96%
+7713968c3c2f19c7,btl/geofront.har,g_37    .hpt,128,128,medium,3.67,33.30,98%
+52cae4dfee3c9ef2,btl/geofront.har,g_39    .hpt,128,128,medium,1.61,21.32,96%
+c506ae8e80eb2c36,btl/geofront.har,g_51    .hpt,128,128,medium,3.95,33.74,104%
+2ee2f617a3024dea,btl/geofront.har,g_52    .hpt,128,128,medium,3.17,29.40,103%
+252bd1303efbda80,btl/geofront.har,g_53    .hpt,128,128,medium,3.82,33.15,104%
+ae9b36ad51b07242,btl/geofront.har,g_54    .hpt,128,128,medium,3.70,32.05,103%
+962955a510bea855,btl/mission.har,mchara01.hpt,240,56,medium,1.86,35.46,100%
+e53402f349180462,btl/mission.har,pilot00 .hpt,248,160,medium,0.92,23.06,100%
+35586aac2415c808,btl/newtokyo.har,b_47    .hpt,32,32,medium,2.04,39.80,102%
+c30880551a05ba8e,btl/newtokyo.har,bm_10   .hpt,128,128,medium,1.22,15.87,98%
+e9d914eb7f3f4d19,btl/newtokyo.har,bm_11   .hpt,32,32,medium,0.42,15.70,101%
+d83f657a077e1507,btl/newtokyo.har,bm_12   .hpt,128,128,medium,1.44,18.04,98%
+ffc4be0c6a6e7cd5,btl/newtokyo.har,bm_15   .hpt,128,128,medium,2.44,29.45,96%
+2418bbb472f61dd9,btl/newtokyo.har,bm_16   .hpt,128,128,medium,2.58,30.54,96%
+2ca272c117dcdafe,btl/newtokyo.har,bm_17   .hpt,128,128,medium,3.36,13.94,107%
+dab5963428130ce3,btl/newtokyo.har,bm_18   .hpt,128,128,medium,3.93,16.32,107%
+58ac3886d72e6986,btl/newtokyo.har,bm_19   .hpt,128,128,medium,1.56,18.19,99%
+c8e0444c63aedccf,btl/newtokyo.har,bm_20   .hpt,128,128,medium,4.67,15.76,111%
+b0beb1f5775b3ee1,btl/newtokyo.har,bm_21   .hpt,128,128,medium,1.88,22.29,97%
+7bb38a8c0ea9d975,btl/newtokyo.har,bm_22   .hpt,128,128,medium,2.05,23.64,97%
+25d536db64031602,btl/newtokyo.har,bm_23   .hpt,128,128,none,3.06,41.08,95%
+ed2c6b448d609bc4,btl/newtokyo.har,bm_24   .hpt,128,128,none,2.82,35.96,94%
+94459ad3d7cd1cec,btl/newtokyo.har,bm_25   .hpt,128,128,none,2.88,40.81,95%
+f96a47858391fa34,btl/newtokyo.har,bm_26   .hpt,128,128,none,2.53,35.07,95%
+802ff8f2db8fcae7,btl/newtokyo.har,bm_27   .hpt,128,128,none,3.05,46.90,96%
+78efe469facd2c1d,btl/newtokyo.har,bm_28   .hpt,128,128,none,3.27,48.27,96%
+28edabfcde7fdfab,btl/newtokyo.har,bm_29   .hpt,128,128,medium,2.68,33.67,95%
+e39d53d6ddfd7806,btl/newtokyo.har,bm_30   .hpt,128,128,none,2.61,44.84,96%
+9a54d6e3dd434f19,btl/newtokyo.har,bm_50   .hpt,128,128,medium,2.47,18.54,100%
+13c91d9248041a4a,btl/newtokyo.har,bm_51   .hpt,128,128,medium,1.18,13.67,98%
+09d89911d34e41a0,btl/newtokyo.har,bm_52   .hpt,128,128,none,2.89,38.96,94%
+f37b4be06ec40aee,btl/newtokyo.har,bm_53   .hpt,128,128,none,2.97,38.76,95%
+1938354132f326f9,btl/newtokyo.har,bm_54   .hpt,128,128,none,2.66,37.39,95%
+a2eeaa74fa555e77,btl/newtokyo.har,bm_60   .hpt,128,128,medium,1.59,35.71,103%
+6345368aa4bc7de2,btl/sahaqui.har,point_0 .hpt,256,256,medium,0.41,12.90,100%
+b016a77616820557,btl/sahaqui.har,point_1 .hpt,256,256,medium,0.44,6.51,99%
+267ef94dfe6c1d47,btl/simula.har,geofron0.hpt,480,272,medium,1.74,19.48,97%
+31187d65b1b21513,btl/simula.har,geofron1.hpt,480,272,medium,1.23,16.63,97%
+a3a215372fb1f133,btl/study.har,study05 .hpt,98,256,medium,0.37,14.03,100%
+05cbce6347eb0560,btl/study.har,study07 .hpt,394,180,medium,0.31,4.75,98%
+23d71ff09ebfb3c1,btl/study.har,study08 .hpt,189,256,medium,0.52,6.36,97%
+d737fb12e1308430,btl/study.har,study10 .hpt,180,140,none,0.28,9.56,99%
+b2a44107d6065a64,btl/study.har,study15 .hpt,90,30,medium,0.60,10.21,101%
+57e103323d129102,btl/tabris.har,b_s01   .hpt,256,256,medium,0.14,8.43,99%
+1bea950f72332126,btl/tabris.har,b_s02   .hpt,256,256,medium,0.13,8.50,99%
+c24f3b00312a95d2,btl/tabris.har,bk04901 .zpt,480,272,medium,0.51,7.07,98%
+a92b92cbf80e4712,btl/tabris.har,bk04902 .zpt,480,272,medium,0.43,4.17,98%
+e272254f77b100a0,btl/tabris.har,cd_60   .hpt,64,64,medium,0.90,5.85,97%
+3e990a13327a1579,btl/tabris.har,cd_61   .hpt,64,64,medium,1.18,5.88,98%
+3428a152973795da,btl/tabris.har,e002_06a.zpt,480,272,medium,0.31,3.44,95%
+f1671c8f2814c496,btl/tabris.har,e002_06b.zpt,480,272,medium,0.32,3.83,96%
+21d0f9b1b256856e,btl/tabris.har,e002_06c.zpt,480,272,medium,0.34,4.28,96%
+6ab8f66eb034b901,btl/tabris.har,e002_06d.zpt,480,272,medium,0.38,5.26,97%
+a82a84e267e48897,btl/tabris.har,e002_06e.zpt,480,272,medium,0.39,5.49,97%
+a2b99694cbe6d74a,btl/tabris.har,e002_06f.zpt,480,272,medium,0.39,5.54,97%
+373f0470ff93ca2e,btl/tabris.har,e002_06g.zpt,480,272,medium,0.42,5.79,96%
+fe5b4a6df237aafc,btl/tabris.har,e002_06h.zpt,480,272,medium,0.41,5.80,96%
+b271d15660d4add0,btl/tabris.har,e002_06i.zpt,480,272,medium,0.41,5.77,96%
+1f3d753760a2b2dc,btl/tabris.har,e002_06j.zpt,480,272,medium,0.40,5.74,96%
+38097cb37e8023ee,btl/tabris.har,e002_06k.zpt,480,272,medium,0.40,5.75,96%
+bf1edc73269e335b,btl/tabris.har,e002_06l.zpt,480,272,medium,0.41,5.78,96%
+a3bd8ff018159683,btl/tabris.har,e002_06m.zpt,480,272,medium,0.42,5.48,96%
+af71f8cd80e7ffa3,btl/tabris.har,e002_06n.zpt,480,272,medium,0.41,5.79,96%
+8b7255cad8dc69fe,btl/tabris.har,f074_01a.zpt,480,272,medium,0.33,5.24,99%
+7aa5b381c883d55d,chara/aoba00.har,10_kao_a.hpt,128,128,medium,0.40,5.40,100%
+631bf21502c680b6,chara/aoba00.har,10_kao_a.hpt,128,128,medium,0.40,5.58,100%
+2d9e6fcf7fdba5f6,chara/aoba00.har,10_kao_a.hpt,128,128,medium,0.36,4.91,100%
+be1d74fd8062617d,chara/aoba00.har,10_kao_b.hpt,128,128,medium,0.38,5.45,100%
+76d2e9e6446d4c46,chara/aoba00.har,10_kao_b.hpt,128,128,medium,0.39,5.58,100%
+f3e99a9d7212e399,chara/aoba00.har,10_kao_b.hpt,128,128,medium,0.34,4.77,100%
+31502ed99f0df7d2,chara/aoba00.har,10_kao_c.hpt,128,128,medium,0.42,5.38,100%
+c863ae6c81bebb4c,chara/aoba00.har,10_kao_c.hpt,128,128,medium,0.39,5.59,100%
+776f35a4fccc033e,chara/aoba00.har,10_kao_c.hpt,128,128,medium,0.38,4.96,100%
+9d12a57bfbad26a1,chara/aoba00.har,10_kao_d.hpt,128,128,medium,0.41,5.53,100%
+9787e48a07d2e9eb,chara/aoba00.har,10_kao_d.hpt,128,128,medium,0.41,5.72,100%
+e46acbae62ba8b57,chara/aoba00.har,10_kao_d.hpt,128,128,medium,0.37,5.06,99%
+9e939b27c810bb3f,chara/aoba00.har,10_kao_e.hpt,128,128,medium,0.40,5.99,100%
+e8e58ce8d56b1fd7,chara/aoba00.har,10_kao_f.hpt,128,128,medium,0.37,5.23,100%
+4d4c370f7bd47d98,chara/aoba00.har,aoba00  .hpt,128,128,medium,0.91,14.86,98%
+02167cf4eae4730b,chara/aoba01.har,aoba    .hpt,128,128,medium,0.93,14.84,98%
+2402728abf3e7d02,chara/asuka00.har,02_kao_a.hpt,128,128,medium,0.42,6.42,99%
+489a5656b8aba5df,chara/asuka00.har,02_kao_a.hpt,128,128,medium,0.42,5.77,99%
+aa527e7cde9807c5,chara/asuka00.har,02_kao_a.hpt,128,128,medium,0.40,5.35,99%
+922ef859e9a75b57,chara/asuka00.har,02_kao_b.hpt,128,128,medium,0.42,6.45,99%
+610c53cb74d5c8f4,chara/asuka00.har,02_kao_b.hpt,128,128,medium,0.42,6.07,99%
+3c4ad88713fcb52d,chara/asuka00.har,02_kao_b.hpt,128,128,medium,0.39,5.62,99%
+4bf3de9c291b77b8,chara/asuka00.har,02_kao_c.hpt,128,128,medium,0.42,6.18,99%
+f18038384ee5ac70,chara/asuka00.har,02_kao_c.hpt,128,128,medium,0.42,6.09,99%
+86404b31fa061f75,chara/asuka00.har,02_kao_c.hpt,128,128,medium,0.39,5.64,99%
+224b8efb1014901c,chara/asuka00.har,02_kao_d.hpt,128,128,medium,0.43,5.86,98%
+6299128a43b33534,chara/asuka00.har,02_kao_d.hpt,128,128,medium,0.42,6.01,99%
+0bf9e8f08bd61e7f,chara/asuka00.har,02_kao_d.hpt,128,128,medium,0.39,5.55,99%
+c1bdee0fc317d159,chara/asuka00.har,02_kao_e.hpt,128,128,medium,0.44,6.56,99%
+1114be51f575a84e,chara/asuka00.har,02_kao_f.hpt,128,128,medium,0.42,6.24,99%
+cba21afb3d4e3c7e,chara/asuka00.har,asuka   .hpt,128,128,medium,0.67,13.37,99%
+6bf4a93b6ba49268,chara/asuka01.har,asuka01 .hpt,128,128,medium,0.68,13.73,99%
+e44ea6cfabb4a07a,chara/asuka02.har,asuka02 .hpt,128,128,medium,0.70,13.57,99%
+b8a068610a98ce8f,chara/fuyu01.har,06_kao_a.hpt,128,128,medium,0.42,4.74,99%
+e0e1788d636da6c8,chara/fuyu01.har,06_kao_a.hpt,128,128,medium,0.44,5.04,99%
+3d33eb0a7e312bd8,chara/fuyu01.har,06_kao_a.hpt,128,128,medium,0.44,4.59,100%
+9f9d4e93429be75d,chara/fuyu01.har,06_kao_b.hpt,128,128,medium,0.45,4.41,100%
+0894fccf76589f9d,chara/fuyu01.har,06_kao_b.hpt,64,64,medium,0.82,7.01,99%
+619bd1f679666485,chara/fuyu01.har,06_kao_b.hpt,64,64,medium,0.81,6.88,98%
+e749af829c8c6eb6,chara/fuyu01.har,06_kao_c.hpt,128,128,medium,0.43,4.62,99%
+5ab104fa1e2b0605,chara/fuyu01.har,06_kao_c.hpt,128,128,medium,0.46,4.94,99%
+275572fec2f68765,chara/fuyu01.har,06_kao_c.hpt,128,128,medium,0.44,4.61,100%
+26c205c331a0c508,chara/fuyu01.har,06_kao_d.hpt,128,128,medium,0.44,4.59,99%
+68e6fb2ef5f8cc45,chara/fuyu01.har,06_kao_d.hpt,128,128,medium,0.47,5.05,100%
+f7910676f6bac4e7,chara/fuyu01.har,06_kao_d.hpt,128,128,medium,0.59,4.60,100%
+a697652f2f576357,chara/fuyu01.har,06_kao_e.hpt,128,128,medium,0.43,5.41,99%
+e9d9165bce6b9d95,chara/fuyu01.har,06_kao_f.hpt,128,128,medium,0.43,4.36,99%
+70d43e4a34b6e77b,chara/fuyu01.har,fuyutuki.hpt,128,128,medium,0.60,9.30,99%
+a0cdfbd6b67ecf88,chara/gendo00.har,05_kao_a.hpt,128,128,medium,0.43,7.13,99%
+271abf4b2fd1b00b,chara/gendo00.har,05_kao_a.hpt,128,128,medium,0.42,6.46,99%
+9696ead7bba9c5ac,chara/gendo00.har,05_kao_b.hpt,128,128,medium,0.44,7.40,99%
+ec3c1516818605fb,chara/gendo00.har,05_kao_b.hpt,128,128,medium,0.44,7.21,99%
+783767225bf6882f,chara/gendo00.har,05_kao_b.hpt,128,128,medium,0.42,6.70,99%
+e4db6184b0eca60b,chara/gendo00.har,05_kao_c.hpt,128,128,medium,0.42,7.04,99%
+eb422c8eb1149a94,chara/gendo00.har,05_kao_c.hpt,64,64,medium,0.58,11.16,99%
+ec5475425a9daa1e,chara/gendo00.har,05_kao_c.hpt,64,64,medium,0.54,10.79,99%
+44a4f8944f786676,chara/gendo00.har,05_kao_d.hpt,128,128,medium,0.44,7.04,99%
+cc7bb27935096b39,chara/gendo00.har,05_kao_f.hpt,128,128,medium,0.44,7.01,99%
+99fa5849c168abec,chara/gendo00.har,gendo00 .hpt,128,128,medium,0.77,9.36,99%
+a6aad3e3fd09f2bd,chara/gendo01.har,gendo   .hpt,128,128,medium,0.76,9.39,99%
+2a5c571112b16e7a,chara/hikari00.har,12_kao_a.hpt,128,128,medium,0.42,7.55,99%
+02ef13e7509ce742,chara/hikari00.har,12_kao_a.hpt,128,128,medium,0.41,7.17,99%
+2bad7991f691c0ee,chara/hikari00.har,12_kao_a.hpt,128,128,medium,0.37,5.92,99%
+57972be12f975c47,chara/hikari00.har,12_kao_b.hpt,128,128,medium,0.43,7.44,99%
+980b18fe96ebfcd5,chara/hikari00.har,12_kao_b.hpt,128,128,medium,0.41,7.14,99%
+d24c14ff0dac2a87,chara/hikari00.har,12_kao_b.hpt,128,128,medium,0.37,6.14,99%
+b76d53590ed4e08d,chara/hikari00.har,12_kao_c.hpt,128,128,medium,0.42,7.72,99%
+d9db558ae7ac4c12,chara/hikari00.har,12_kao_c.hpt,128,128,medium,0.41,7.38,99%
+3e50bb00e38e99e5,chara/hikari00.har,12_kao_c.hpt,128,128,medium,0.38,6.21,99%
+abcb7dc56bd1d113,chara/hikari00.har,12_kao_d.hpt,128,128,medium,0.43,7.43,99%
+5994d8dd5c6186c5,chara/hikari00.har,12_kao_d.hpt,128,128,medium,0.41,7.14,99%
+8464cfb34fc4c116,chara/hikari00.har,12_kao_d.hpt,128,128,medium,0.38,5.91,99%
+d27bf3d6a6d55e38,chara/hikari00.har,12_kao_e.hpt,128,128,medium,0.43,7.90,99%
+1c46a69942c2f46a,chara/hikari00.har,12_kao_f.hpt,128,128,medium,0.42,7.44,99%
+8b25abdc742b7312,chara/hikari00.har,hikari  .hpt,128,128,medium,0.58,12.65,99%
+3f94386b2ec548ce,chara/hikari01.har,hikari01.hpt,128,128,medium,0.57,12.91,100%
+a82e5b2522e4d9d0,chara/hikari02.har,hikari02.hpt,128,128,medium,0.59,13.02,99%
+e285e449a663a3bc,chara/hyuga01.har,09_kao_a.hpt,128,128,medium,0.39,7.96,100%
+e7751c3f44fbc978,chara/hyuga01.har,09_kao_a.hpt,128,128,medium,0.38,8.06,100%
+792dec929cee9cb7,chara/hyuga01.har,09_kao_a.hpt,128,128,medium,0.35,7.12,100%
+1f02cc7d777f3e23,chara/hyuga01.har,09_kao_b.hpt,128,128,medium,0.39,8.01,100%
+e99ba5b40a5dd702,chara/hyuga01.har,09_kao_b.hpt,128,128,medium,0.38,8.03,100%
+b1fd667e238310a9,chara/hyuga01.har,09_kao_b.hpt,128,128,medium,0.36,7.24,100%
+9cb8c18ba351a773,chara/hyuga01.har,09_kao_c.hpt,128,128,medium,0.40,7.84,100%
+e3e734ba78c19c82,chara/hyuga01.har,09_kao_c.hpt,128,128,medium,0.39,8.02,100%
+04817770f928a4e1,chara/hyuga01.har,09_kao_c.hpt,128,128,medium,0.36,7.24,100%
+2d30ef08e5d1d587,chara/hyuga01.har,09_kao_d.hpt,128,128,medium,0.39,8.02,100%
+df45345c56bfc12c,chara/hyuga01.har,09_kao_d.hpt,128,128,medium,0.39,8.03,100%
+58b6c153f75f88ea,chara/hyuga01.har,09_kao_d.hpt,128,128,medium,0.36,7.10,100%
+a9aa4ff49f8add36,chara/hyuga01.har,09_kao_e.hpt,128,128,medium,0.44,9.22,100%
+36acffc94ded0217,chara/hyuga01.har,09_kao_f.hpt,128,128,medium,0.39,7.91,100%
+6ffd790983c0efeb,chara/hyuga01.har,hyuga   .hpt,128,128,medium,0.86,14.70,99%
+1a98ec1e977af6f9,chara/kage.har,90000fff.zpt,128,128,medium,0.00,0.00,100%
+385ee2c6b2198a0e,chara/kaji00.har,11_kao_a.hpt,128,128,medium,0.46,8.64,99%
+0943f353e6ffabc4,chara/kaji00.har,11_kao_a.hpt,64,64,medium,0.65,11.97,99%
+9537279acced9b20,chara/kaji00.har,11_kao_a.hpt,128,128,medium,0.45,8.71,99%
+2fd615560840fe53,chara/kaji00.har,11_kao_b.hpt,128,128,medium,0.46,8.91,99%
+b794529d7e4a5604,chara/kaji00.har,11_kao_b.hpt,128,128,medium,0.47,9.17,99%
+e2bce0378bf07320,chara/kaji00.har,11_kao_b.hpt,128,128,medium,0.45,8.90,99%
+04acdbfac1ce7310,chara/kaji00.har,11_kao_c.hpt,128,128,medium,0.45,8.49,99%
+6ee9d081d1da13ca,chara/kaji00.har,11_kao_c.hpt,128,128,medium,0.46,9.07,99%
+59c5ecb6929ad37e,chara/kaji00.har,11_kao_c.hpt,128,128,medium,0.45,8.86,99%
+b6e8bc6c92f16459,chara/kaji00.har,11_kao_d.hpt,128,128,medium,0.46,8.60,99%
+d1f3f54078b7a9df,chara/kaji00.har,11_kao_d.hpt,128,128,medium,0.46,9.00,99%
+470afe3281bf7060,chara/kaji00.har,11_kao_d.hpt,128,128,medium,0.45,8.58,99%
+fa29783592b50745,chara/kaji00.har,11_kao_e.hpt,128,128,medium,0.48,9.72,99%
+e60660dd7bf5ca56,chara/kaji00.har,11_kao_f.hpt,128,128,medium,0.45,8.58,99%
+7f602c0523711041,chara/kaji00.har,kaji_00 .hpt,128,128,medium,0.73,12.67,99%
+75f128cc2ef508ac,chara/kaji01.har,kaji_01 .hpt,128,128,medium,0.70,12.06,99%
+74e116c8f8825939,chara/kaworu00.har,15_kao_a.hpt,128,128,medium,0.37,4.55,99%
+30b970561280ab2a,chara/kaworu00.har,15_kao_a.hpt,128,128,medium,0.37,4.61,99%
+161ba3e87b83cc89,chara/kaworu00.har,15_kao_a.hpt,128,128,medium,0.34,3.96,99%
+ffc9f2eb69ec91f8,chara/kaworu00.har,15_kao_e.hpt,128,128,medium,0.38,5.02,99%
+d7e59f6a1c8d59ac,chara/kaworu00.har,15_kao_f.hpt,128,128,medium,0.37,4.59,99%
+1cf0554093a43d4c,chara/kaworu00.har,kaworu  .hpt,128,128,medium,0.71,11.98,99%
+ebc24b8323b4d0d1,chara/kensu00.har,14_kao_a.hpt,128,128,medium,0.43,7.04,99%
+0b839a3f4bdc32af,chara/kensu00.har,14_kao_a.hpt,128,128,medium,0.42,6.97,99%
+78b619efb8b5cb05,chara/kensu00.har,14_kao_a.hpt,128,128,medium,0.39,6.19,99%
+d6c64da609e3c763,chara/kensu00.har,14_kao_b.hpt,128,128,medium,0.43,7.10,99%
+5c023ac22056de40,chara/kensu00.har,14_kao_b.hpt,128,128,medium,0.42,7.02,99%
+9c107ea7fb0c03d0,chara/kensu00.har,14_kao_b.hpt,128,128,medium,0.39,6.26,99%
+6c68ce7b670bcd04,chara/kensu00.har,14_kao_c.hpt,128,128,medium,0.42,7.07,99%
+094b043ac59188ce,chara/kensu00.har,14_kao_c.hpt,128,128,medium,0.41,6.98,99%
+4ad38fd5b496bfee,chara/kensu00.har,14_kao_c.hpt,128,128,medium,0.40,6.22,99%
+7b7ba1c0a5529d93,chara/kensu00.har,14_kao_d.hpt,128,128,medium,0.43,6.87,99%
+ca8b9f957396a78e,chara/kensu00.har,14_kao_d.hpt,128,128,medium,0.42,6.84,99%
+ff0b3a675b0934d5,chara/kensu00.har,14_kao_d.hpt,128,128,medium,0.39,6.10,99%
+5c647798735ff25b,chara/kensu00.har,14_kao_e.hpt,128,128,medium,0.46,7.75,99%
+64ca2b9f53c89827,chara/kensu00.har,14_kao_f.hpt,128,128,medium,0.42,6.97,99%
+a4e16a23d0ed352f,chara/kensu00.har,kensuke .hpt,128,128,medium,0.65,11.83,99%
+6e1293acfd7cf384,chara/kensu01.har,kensuke0.hpt,128,128,medium,0.67,11.95,99%
+f315d00559e0881c,chara/maya01.har,08_kao_a.hpt,128,128,medium,0.39,7.47,100%
+f89cf32f32987083,chara/maya01.har,08_kao_a.hpt,128,128,medium,0.38,6.95,100%
+c6ab5da18f66cfd5,chara/maya01.har,08_kao_a.hpt,128,128,medium,0.34,6.33,100%
+06e906a8ef632e63,chara/maya01.har,08_kao_b.hpt,128,128,medium,0.39,7.32,100%
+dd8ae09ca6f8b519,chara/maya01.har,08_kao_b.hpt,128,128,medium,0.38,6.84,100%
+e141656c749b5796,chara/maya01.har,08_kao_b.hpt,128,128,medium,0.34,6.14,100%
+5e368f11a8e6116c,chara/maya01.har,08_kao_c.hpt,128,128,medium,0.39,7.23,100%
+43f45b50d1989b89,chara/maya01.har,08_kao_c.hpt,128,128,medium,0.38,6.90,100%
+346f29a96efaa488,chara/maya01.har,08_kao_c.hpt,128,128,medium,0.35,6.37,100%
+b27b1b1be2031921,chara/maya01.har,08_kao_d.hpt,128,128,medium,0.41,7.31,99%
+2aa52aa5e22f4595,chara/maya01.har,08_kao_d.hpt,128,128,medium,0.38,6.93,100%
+3c94196b6a43a551,chara/maya01.har,08_kao_d.hpt,128,128,medium,0.35,6.37,100%
+3543f8e862a01557,chara/maya01.har,08_kao_e.hpt,128,128,medium,0.40,7.76,100%
+be2ae0449c282d8a,chara/maya01.har,08_kao_f.hpt,128,128,medium,0.40,7.48,100%
+05d1d76913525e6a,chara/maya01.har,ibuki   .hpt,128,128,medium,0.71,12.38,98%
+3ec0d0d18131eaca,chara/misato00.har,04_kao_a.hpt,128,128,medium,0.39,6.87,99%
+48478d6fc78a55cf,chara/misato00.har,04_kao_a.hpt,128,128,medium,0.37,6.11,99%
+23c96db5548b3d89,chara/misato00.har,04_kao_a.hpt,128,128,medium,0.35,5.73,99%
+560a25cbd9d76b77,chara/misato00.har,04_kao_b.hpt,64,64,medium,0.53,8.29,99%
+3e8d4b25ccd9c3d9,chara/misato00.har,04_kao_b.hpt,64,64,medium,0.56,9.11,99%
+dcce8c3c7da1eefc,chara/misato00.har,04_kao_b.hpt,64,64,medium,0.58,9.32,99%
+5a5035c5eab6ce0f,chara/misato00.har,04_kao_c.hpt,128,128,medium,0.39,6.25,99%
+e30c6a302211256c,chara/misato00.har,04_kao_c.hpt,128,128,medium,0.40,6.45,99%
+15638b7940dcc1cd,chara/misato00.har,04_kao_c.hpt,128,128,medium,0.36,5.84,99%
+5da939e16e77fc67,chara/misato00.har,04_kao_d.hpt,128,128,medium,0.39,6.58,99%
+0fbec315707fcbfd,chara/misato00.har,04_kao_d.hpt,128,128,medium,0.38,6.24,99%
+dbe7028c6a08e044,chara/misato00.har,04_kao_d.hpt,128,128,medium,0.36,6.07,99%
+c04f21d36cb8bcba,chara/misato00.har,04_kao_e.hpt,128,128,medium,0.40,6.88,99%
+ec426083af137b3c,chara/misato00.har,04_kao_f.hpt,128,128,medium,0.38,6.91,99%
+87832b7cf3f22a30,chara/misato00.har,misato  .hpt,128,128,medium,0.88,12.85,99%
+7bf8c6a83706d4fd,chara/misato01.har,misato01.hpt,128,128,medium,0.89,12.95,99%
+ca4cb7dabd28894f,chara/penpen00.har,16_kao_a.hpt,64,64,medium,0.64,13.34,100%
+baf4f6037cc5d1c4,chara/penpen00.har,16_kao_a.hpt,64,64,medium,0.65,13.07,100%
+cbdb3775fc3419d2,chara/penpen00.har,16_kao_a.hpt,64,64,medium,0.59,12.66,100%
+91e3aaf5afd16527,chara/penpen00.har,penpen  .hpt,128,128,medium,0.42,11.02,100%
+c75a1aa508034cd1,chara/rei00.har,03_kao_a.hpt,128,128,medium,0.36,4.84,98%
+d84db4f23b063789,chara/rei00.har,03_kao_a.hpt,128,128,medium,0.35,4.74,98%
+790b106fb26a2579,chara/rei00.har,03_kao_a.hpt,128,128,medium,0.33,4.06,98%
+e4a9164f96ec598f,chara/rei00.har,03_kao_b.hpt,128,128,medium,0.36,5.07,98%
+3295550e36df8edd,chara/rei00.har,03_kao_b.hpt,128,128,medium,0.37,5.00,98%
+10b8f15aa20bfb9e,chara/rei00.har,03_kao_b.hpt,128,128,medium,0.32,4.31,98%
+e5961f4d4d1ea617,chara/rei00.har,03_kao_c.hpt,128,128,medium,0.43,5.03,98%
+ce99d870b2ed0fd5,chara/rei00.har,03_kao_c.hpt,128,128,medium,0.36,5.24,98%
+ac66bbfe80977407,chara/rei00.har,03_kao_c.hpt,128,128,medium,0.32,4.57,98%
+49fde163a5a90d8b,chara/rei00.har,03_kao_d.hpt,128,128,medium,0.43,4.91,98%
+f6cdae57c3158c51,chara/rei00.har,03_kao_d.hpt,128,128,medium,0.39,5.06,98%
+d98a4033156334f5,chara/rei00.har,03_kao_d.hpt,128,128,medium,0.37,4.31,98%
+b57376d3d1d13255,chara/rei00.har,03_kao_e.hpt,128,128,medium,0.36,5.50,99%
+8bfc3db29559d4a7,chara/rei00.har,03_kao_f.hpt,128,128,medium,0.36,4.81,98%
+fe71b60bfe384399,chara/rei00.har,ayanami .hpt,128,128,medium,0.56,12.18,99%
+2bb6c088691018fc,chara/rei01.har,ayanami0.hpt,128,128,medium,0.60,13.00,99%
+5bbd3533e6ff1cc6,chara/rei02.har,ayanami0.hpt,128,128,medium,0.60,13.05,99%
+39832839069428e9,chara/rituko00.har,17_kao_a.hpt,128,128,medium,0.44,8.05,100%
+853ed8257ca4af6b,chara/rituko00.har,17_kao_a.hpt,128,128,medium,0.43,7.44,100%
+8c2595dad0f6714f,chara/rituko00.har,17_kao_a.hpt,128,128,medium,0.41,6.92,100%
+24f5d7164931a149,chara/rituko00.har,17_kao_b.hpt,128,128,medium,0.44,8.11,100%
+f8ad30889a3fd292,chara/rituko00.har,17_kao_b.hpt,128,128,medium,0.43,7.39,100%
+2f4868d93b582dc0,chara/rituko00.har,17_kao_b.hpt,128,128,medium,0.40,7.20,100%
+7b9689dd0ef51785,chara/rituko00.har,17_kao_c.hpt,128,128,medium,0.44,7.78,100%
+5aa156dafcbd9336,chara/rituko00.har,17_kao_c.hpt,128,128,medium,0.43,7.41,100%
+6c4f465e28817402,chara/rituko00.har,17_kao_c.hpt,128,128,medium,0.40,6.92,100%
+bc420b933a74ea03,chara/rituko00.har,17_kao_d.hpt,128,128,medium,0.46,7.75,100%
+9f433d674914eb2d,chara/rituko00.har,17_kao_d.hpt,128,128,medium,0.43,7.27,100%
+b2d28aa88269ed6a,chara/rituko00.har,17_kao_d.hpt,128,128,medium,0.40,6.83,100%
+15eec0653767c509,chara/rituko00.har,17_kao_e.hpt,128,128,medium,0.45,8.39,100%
+ad228990b89a14a6,chara/rituko00.har,17_kao_f.hpt,128,128,medium,0.44,7.93,100%
+892a67ef3dc79b43,chara/rituko00.har,rituko  .hpt,128,128,medium,0.68,9.13,99%
+80e11008c8897f22,chara/rituko01.har,07_kao_f.hpt,128,128,medium,0.44,7.91,100%
+7d87c98a1a1ff6be,chara/rituko01.har,rituko01.hpt,128,128,medium,0.68,12.32,99%
+a9f180bf65a60403,chara/rituko02.har,rituko02.hpt,128,128,medium,0.68,9.19,99%
+45509fea1148305d,chara/shinji00.har,01_kao_a.hpt,128,128,medium,0.38,5.65,99%
+9300d497a3398c1a,chara/shinji00.har,01_kao_a.hpt,128,128,medium,0.37,5.18,99%
+3bec4f8242d4cd99,chara/shinji00.har,01_kao_a.hpt,128,128,medium,0.35,4.43,99%
+7dfc42112e7a4506,chara/shinji00.har,01_kao_b.hpt,128,128,medium,0.35,4.08,99%
+2af10af0495b6df5,chara/shinji00.har,01_kao_b.hpt,64,64,medium,0.83,7.44,99%
+1bc386a167adb615,chara/shinji00.har,01_kao_b.hpt,64,64,medium,0.79,7.60,98%
+9d1e69c347cac824,chara/shinji00.har,01_kao_c.hpt,128,128,medium,0.37,5.39,99%
+3eac281abb1da116,chara/shinji00.har,01_kao_c.hpt,128,128,medium,0.39,5.54,99%
+1de3079ac17f6fd2,chara/shinji00.har,01_kao_c.hpt,128,128,medium,0.34,5.19,99%
+e4d0cc110661a145,chara/shinji00.har,01_kao_d.hpt,128,128,medium,0.36,5.08,99%
+0f55bd27a829803f,chara/shinji00.har,01_kao_d.hpt,128,128,medium,0.37,5.18,99%
+18063bcd1dd113e7,chara/shinji00.har,01_kao_d.hpt,128,128,medium,0.34,4.69,99%
+49358a1ba3f9df57,chara/shinji00.har,01_kao_e.hpt,128,128,medium,0.39,6.52,99%
+4235a712801f5ecf,chara/shinji00.har,01_kao_f.hpt,128,128,medium,0.38,5.58,99%
+6f9d27d583ae1f4e,chara/shinji00.har,shinji  .hpt,128,128,medium,0.66,11.71,99%
+8cbf4c0f0f49a992,chara/shinji01.har,shinji01.hpt,128,128,medium,0.69,12.03,99%
+763a2a3f030d9992,chara/touji00.har,13_kao_a.hpt,128,128,medium,0.42,7.21,99%
+d1ab0a8cb6c27107,chara/touji00.har,13_kao_a.hpt,64,64,medium,0.61,11.94,99%
+338a1e06d809048e,chara/touji00.har,13_kao_a.hpt,128,128,medium,0.40,7.14,99%
+ba7983ab5cdbfe65,chara/touji00.har,13_kao_b.hpt,128,128,medium,0.43,7.49,99%
+abb7e69b033794cb,chara/touji00.har,13_kao_b.hpt,128,128,medium,0.43,7.75,100%
+3e17cc7279cf72ac,chara/touji00.har,13_kao_b.hpt,128,128,medium,0.41,7.42,100%
+63e89ef89a31cf2a,chara/touji00.har,13_kao_c.hpt,128,128,medium,0.42,7.21,100%
+6020aaef60100b70,chara/touji00.har,13_kao_c.hpt,128,128,medium,0.43,7.56,99%
+4cb255ffa2d6c4f6,chara/touji00.har,13_kao_c.hpt,128,128,medium,0.41,7.49,99%
+5890a354641b258a,chara/touji00.har,13_kao_d.hpt,128,128,medium,0.42,7.48,99%
+0750e2ce99bd4a00,chara/touji00.har,13_kao_d.hpt,128,128,medium,0.41,7.28,99%
+5a49de13b8cde267,chara/touji00.har,13_kao_e.hpt,128,128,medium,0.45,8.85,99%
+9e97e9ea2a34095a,chara/touji00.har,13_kao_f.hpt,128,128,medium,0.42,7.19,100%
+9fdd69d8d8011a47,chara/touji00.har,touji   .hpt,128,128,medium,0.66,11.24,99%
+d63768a35a853ce9,chara/touji01.har,touji01 .hpt,128,128,medium,0.73,12.55,99%
+46f9614c0945fafb,event/a000.har,a000_01a.zpt,480,272,medium,0.33,7.39,99%
+ac133f67b3f90434,event/a000.har,a000_02a.zpt,480,272,medium,0.78,12.60,98%
+8c2cce3db15a9b2d,event/a000.har,a000_02e.zpt,480,272,medium,0.86,15.53,98%
+a2db1d1dea0ebe28,event/a000.har,a000_02n.zpt,480,272,medium,0.86,10.37,97%
+96f02c3fb65a600b,event/a000.har,a000_03a.zpt,480,272,medium,0.66,8.53,97%
+120a2dda25305558,event/a000.har,a000_04a.zpt,480,272,medium,0.79,13.61,98%
+73441cd9143aafb7,event/a000.har,a000_05a.zpt,480,272,medium,0.77,13.07,98%
+cb041840965ea7fd,event/a000.har,a000_05e.zpt,480,272,medium,0.89,16.93,98%
+fb2a2baf19dc5131,event/a000.har,a000_05n.zpt,480,272,medium,0.72,11.29,97%
+84581dd0c3f2c6af,event/a000.har,ev099_01.zpt,480,272,medium,0.29,12.92,100%
+109f3f141d596000,event/a000.har,ev099_02.zpt,480,272,medium,0.31,13.29,100%
+7bc7886cb8b0fbd5,event/a000.har,f008_01a.zpt,480,272,medium,0.43,5.17,98%
+238eec3d7c186487,event/a000.har,s005_03a.zpt,480,272,medium,0.81,11.14,98%
+4c40e439b774888d,event/a001.har,a001_01a.zpt,480,272,medium,0.70,12.86,99%
+56d54802ff97d36e,event/a001.har,a001_01e.zpt,480,272,medium,0.79,13.33,98%
+a5dc2eacf5324453,event/a001.har,a001_01n.zpt,480,272,medium,0.66,12.19,99%
+540f0e45c69f84d4,event/a001.har,a001_02a.zpt,480,272,medium,0.68,11.04,99%
+ecce077308a2f200,event/a001.har,a001_02e.zpt,480,272,medium,0.60,11.38,98%
+617b49fc13dfd1e0,event/a001.har,a001_02n.zpt,480,272,medium,0.67,11.09,99%
+d680645e3543c866,event/a001.har,s004_03a.zpt,480,272,medium,0.92,11.80,98%
+3f6788a3992ef0c0,event/a002.har,a002_01a.zpt,480,272,medium,0.66,9.92,98%
+da455a9d847e6f7a,event/a002.har,a002_01e.zpt,480,272,medium,0.66,12.03,98%
+8204dec2c54c3a16,event/a002.har,a002_01n.zpt,480,272,medium,0.75,11.68,98%
+3a35664611ca5dec,event/a002.har,a002_02a.zpt,480,272,medium,0.69,12.55,98%
+4054f9bf04b351ec,event/a002.har,a002_02e.zpt,480,272,medium,0.77,14.54,98%
+7b7f6e0cd2bb0bd5,event/a002.har,a002_02n.zpt,480,272,medium,0.84,13.00,98%
+fad004e2d45a9a40,event/a002.har,a002_03a.zpt,480,272,medium,0.79,11.90,98%
+c7189d0f68aa5ef3,event/a002.har,a002_03e.zpt,480,272,medium,0.73,11.54,98%
+217f829dcc277240,event/a002.har,a002_03n.zpt,480,272,medium,0.82,12.83,98%
+fae831ca772cdc60,event/a002.har,a002_04a.zpt,480,272,medium,0.33,8.51,100%
+4931396aaa6caa00,event/a002.har,e001_15a.zpt,480,272,medium,0.36,4.23,98%
+2f9763ba2101115e,event/a002.har,f013_10a.zpt,480,272,medium,0.57,7.42,98%
+1ea5132708a871aa,event/a002.har,fm008a  .zpt,480,272,medium,0.42,4.26,98%
+604bd73d64222179,event/a002.har,fm033a  .zpt,480,272,medium,0.56,10.17,99%
+ff022a6a0fdb6ae8,event/a003.har,a003_01a.zpt,480,272,medium,0.63,12.51,98%
+a5544d54b5d9d5c2,event/a003.har,a003_01e.zpt,480,272,medium,0.75,14.97,98%
+516000db736991b9,event/a003.har,a003_01n.zpt,480,272,medium,0.62,11.03,98%
+4d8c02770e956cc4,event/a003.har,f088_01a.zpt,480,272,medium,0.65,9.36,98%
+d2871606f70dd006,event/a004.har,a004_01a.zpt,480,272,medium,0.77,12.01,98%
+19b27398aa7087bd,event/a004.har,a004_01e.zpt,480,272,medium,0.94,19.52,99%
+06405a1e13d27556,event/a004.har,a004_01n.zpt,480,272,medium,0.75,13.06,98%
+03f9770de35260b9,event/a004.har,a004_02a.zpt,480,272,medium,0.87,15.04,99%
+35fbfabb8bdedca4,event/a004.har,a004_02e.zpt,480,272,medium,0.93,15.95,98%
+8c5c06dbc94846a4,event/a004.har,a004_02n.zpt,480,272,medium,0.87,14.22,99%
+40e43a1222ca8187,event/a005.har,a005_01a.zpt,480,272,medium,0.76,12.03,98%
+cca9bc60298f39e3,event/a005.har,a005_01e.zpt,480,272,medium,0.73,12.77,98%
+086f237a9cbbfa8c,event/a005.har,a005_01n.zpt,480,272,medium,0.70,12.08,98%
+4faed1b9f14ef65b,event/a005.har,a005_02a.zpt,480,272,medium,0.51,9.35,98%
+2ab75ef102af6858,event/a005.har,a005_02e.zpt,480,272,medium,0.73,11.95,98%
+c4f60248c17dfffa,event/a005.har,a005_02n.zpt,480,272,medium,0.70,9.66,97%
+c1f3dc319bc8c994,event/a005.har,a005_04a.zpt,480,272,medium,0.77,9.36,98%
+fbf6e21f5297d3f4,event/a005.har,a005_04e.zpt,480,272,medium,0.89,15.12,98%
+60c98b1ddae41fd7,event/a005.har,a005_04n.zpt,480,272,medium,0.95,13.63,98%
+553b26568394e257,event/a005.har,a005_05a.zpt,480,272,medium,0.53,10.08,100%
+079c252999737992,event/a006.har,a006_01a.zpt,480,272,medium,0.50,7.23,98%
+671642b975344eaf,event/a006.har,a006_01e.zpt,480,272,medium,0.52,9.23,98%
+1f6315542e63237e,event/a006.har,a006_01n.zpt,480,272,medium,0.65,10.97,98%
+5f3d5242f1acad48,event/a007.har,a007_01a.zpt,480,272,medium,0.34,8.50,99%
+dca34c5f68333359,event/a007.har,a007_02a.zpt,480,272,medium,0.44,8.57,99%
+31a1c3fefc9a55e5,event/a007.har,a007_03a.zpt,480,272,medium,0.52,16.75,99%
+bfaa399c0a03a18c,event/a007.har,a007_04a.zpt,480,272,medium,0.69,13.42,99%
+2cb6d6116837a60f,event/a007.har,a007_07a.zpt,480,272,medium,0.53,9.34,98%
+b27e85fae71bab13,event/a007.har,f011_05a.zpt,480,272,medium,0.65,7.60,97%
+9dc2973dd8ef5a4e,event/a007.har,f011_06a.zpt,480,272,medium,0.48,8.22,98%
+7ca75ba914eae006,event/a010.har,a010_01a.zpt,480,272,medium,0.96,16.73,99%
+31035062bfa6729a,event/a010.har,a010_01b.zpt,480,272,medium,0.67,10.88,98%
+cdab408fa9700cbf,event/a010.har,a010_02a.zpt,480,272,medium,0.73,9.73,98%
+98067596d7edfc19,event/a010.har,a010_03a.zpt,480,272,medium,1.33,22.28,98%
+9cee466221902907,event/a011.har,a011_01a.zpt,480,272,medium,0.68,18.19,100%
+45cde9123cfc19e0,event/a012.har,a012_01a.zpt,480,272,medium,0.72,10.57,98%
+d436793582201e9b,event/a012.har,b016_03a.zpt,480,272,medium,0.38,9.52,99%
+3e25a7f0399c473f,event/b2s04.har,b2saha01.zpt,480,272,medium,0.64,8.10,98%
+2485f64aa68bb321,event/b2s04.har,b2saha02.zpt,480,272,medium,0.66,11.25,99%
+390c7fd5dca49b2f,event/b2s05.har,b2saha03.zpt,480,272,medium,0.53,9.30,99%
+b0a3bac0d8d47042,event/b2s06.har,b2saha04.zpt,480,272,none,0.30,5.15,99%
+a3dcab46cf5790f3,event/b2s07.har,b2saha05.zpt,480,272,medium,0.61,6.96,98%
+51ef8b286a21bade,event/b2s08.har,b2saha06.zpt,480,272,medium,0.64,10.83,99%
+2d3a1b27e60cdeea,event/b2s09.har,b2saha07.zpt,480,272,medium,0.60,7.42,98%
+9b4a7352fbef9022,event/b2s12.har,b091_01a.zpt,480,272,medium,0.30,2.32,98%
+f6e11468e4c33202,event/b2s13.har,b091_02a.zpt,480,272,medium,0.45,7.75,99%
+915b7b101e61a61c,event/b2s14.har,b008_01a.zpt,480,272,medium,0.31,6.15,99%
+37cdef31e2bfa6d0,event/b2s17.har,b2arae01.zpt,480,272,medium,0.91,26.93,100%
+b052c7cdd3c67b24,event/b2s28.har,b2gagi02.zpt,480,272,medium,0.36,3.93,100%
+0891960c99fd75a6,event/b2s28.har,b2gagi05.zpt,480,272,medium,0.85,21.63,99%
+d749e53ab8e2d14f,event/b2s31.har,b2gagi03.zpt,480,272,none,0.38,2.87,99%
+73c9c1889a75aaab,event/b2s31.har,b2gagi04.zpt,480,272,medium,0.59,7.37,98%
+b7c6547d1bf4cdf3,event/b2s32.har,a009_01a.zpt,480,272,medium,0.78,11.12,98%
+c1ec0018ae7f8781,event/b2s32.har,a009_02a.zpt,480,272,medium,0.35,3.16,98%
+f1da4d0af24d539a,event/b2s32.har,a009_03a.zpt,480,272,medium,0.45,4.62,98%
+dcf5451f15113324,event/b2s32.har,a009_04a.zpt,480,272,medium,0.85,17.50,98%
+ca347bf438c8ad4f,event/b2s32.har,a009_04b.zpt,480,272,medium,1.20,19.91,98%
+4b0ac204ddbc193c,event/b2s32.har,a009_04c.zpt,480,272,medium,0.90,17.29,98%
+4e17cf18d3a1300e,event/b2s32.har,a009_04d.zpt,480,272,medium,0.96,17.43,98%
+ca2c79f615beb867,event/b2s32.har,b2sand01.zpt,480,272,medium,0.24,4.64,99%
+b4585aa2b8ffeae6,event/b2s35.har,b2sand02.zpt,480,272,medium,0.41,5.06,99%
+5c73712e933932f9,event/b2s37.har,b2sand03.zpt,480,272,medium,0.22,4.27,100%
+19cd74756ce24eef,event/b2s37.har,b2sand04.zpt,480,272,medium,0.18,5.73,101%
+fe3f473cf68c27da,event/b2s38.har,b2sand05.zpt,480,272,medium,0.32,4.45,99%
+8a75c32539e23c2a,event/b2s38.har,b2sand06.zpt,480,272,medium,0.27,5.57,99%
+68073e83c3530a5f,event/b2s48.har,b2sand07.zpt,480,272,medium,0.19,2.90,98%
+1453bcf96469d3fa,event/bs001.har,f067_01a.zpt,480,272,medium,0.18,0.69,112%
+c5d9bfb165007f43,event/bs002.har,im066000.zpt,480,272,medium,0.52,5.67,97%
+24ed7ecd26b0a896,event/bs004.har,b004_01a.zpt,480,272,medium,0.35,2.72,100%
+65ae37a273732877,event/bs004.har,b004_02a.zpt,480,272,medium,0.38,5.13,100%
+0bdfb5c527510362,event/bs004.har,b004_03a.zpt,480,272,medium,0.53,4.84,98%
+7a88ffaecefef26a,event/bs004.har,b004_04a.zpt,480,272,medium,0.34,5.53,100%
+9c0a0c22da14d51e,event/bs004.har,b004_08a.zpt,480,272,medium,0.66,12.63,98%
+fd5a4729204f7eb6,event/bs004.har,b004_09a.zpt,480,272,medium,0.43,9.48,100%
+458f385501405f2f,event/bs004.har,b004_10a.zpt,480,272,medium,0.21,5.48,100%
+15a3f37aba488659,event/bs004.har,f087_01a.zpt,480,272,medium,0.42,9.27,99%
+361a9012b2fdf075,event/bs006.har,b006_01a.zpt,480,272,medium,0.77,10.24,98%
+8e7cfc143318935e,event/bs006.har,b006_02a.zpt,480,272,medium,0.74,12.18,97%
+9348cd0d99bc6728,event/bs006.har,b006_03a.zpt,480,272,medium,0.74,20.66,99%
+3cef1d747d89d7fe,event/bs016.har,a007_05a.zpt,480,272,medium,0.30,7.45,100%
+134f19e21d9615bf,event/bs016.har,b016_01a.zpt,480,272,medium,0.29,5.48,99%
+b91b22ded1bf99e5,event/bs016.har,b016_02a.zpt,480,272,medium,0.33,5.56,101%
+840ebd0c6c5d5134,event/bs017.har,b017_01a.zpt,480,272,medium,0.28,5.40,100%
+de0c508241b7a0b1,event/bs017.har,b017_03a.zpt,480,272,medium,0.31,8.14,100%
+abfd19eeab1d328a,event/bs017.har,b017_04a.zpt,480,272,medium,0.26,8.32,100%
+818e225fa869725d,event/bs017.har,b017_05a.zpt,480,272,medium,0.35,2.48,100%
+74e1f4af87b97032,event/bs017.har,b017_06a.zpt,480,272,medium,0.80,13.65,98%
+7774c9686f4d3dd7,event/bs018.har,b018_01a.zpt,480,272,medium,0.55,13.93,99%
+8aefacc82dde3adb,event/bs018.har,b018_01e.zpt,480,272,medium,0.73,13.07,98%
+f9e9f5751525dfd1,event/bs018.har,b018_01n.zpt,480,272,medium,0.71,12.55,98%
+fd605e077ebdeb41,event/bs019.har,b019_01a.zpt,480,272,medium,0.41,6.87,99%
+f9038d0f8553a6c0,event/bs020.har,b020_01a.zpt,480,272,medium,0.29,3.57,100%
+7f225a1b03e5bb95,event/bs021.har,b021_01a.zpt,480,272,medium,0.64,11.19,98%
+75bb4b0d48bbeb5c,event/bs087.har,b087_01a.zpt,480,272,medium,0.61,9.33,99%
+66a1ac5b5ac095b1,event/bs087.har,b087_02a.zpt,480,272,medium,0.61,10.61,99%
+927683bff485ba91,event/bs087.har,b087_03a.zpt,480,272,medium,0.63,9.10,98%
+9015847fa51b7402,event/bs087.har,b087_04a.zpt,480,272,medium,0.41,7.41,100%
+6deb2c19c0198d7f,event/bs087.har,b087_05a.zpt,480,272,medium,0.42,6.91,100%
+d121fdbcb87f2fc0,event/bs087.har,b087_06a.zpt,480,272,medium,0.56,8.11,98%
+d2929edc2d1feab1,event/bs088.har,b094_03a.zpt,480,272,medium,0.51,8.14,98%
+a1071ff021d78a3c,event/bs088.har,b094_03e.zpt,480,272,medium,0.56,10.59,99%
+0ed9321c9814704b,event/bs088.har,b094_03n.zpt,480,272,medium,0.42,5.52,96%
+d3565f01ba4b8367,event/bs094.har,b094_01a.zpt,480,272,medium,0.30,8.84,100%
+ec1d2548ef7d10e8,event/bs094.har,b094_02a.zpt,480,272,medium,0.55,7.70,97%
+a3cfd0b32117e3f1,event/bs094.har,b094_02e.zpt,480,272,medium,0.90,15.73,98%
+58276f4ca97371d3,event/bs094.har,b094_02n.zpt,480,272,medium,0.75,12.15,98%
+bd8d5187d3e87575,event/bs095.har,b005_01a.zpt,480,272,medium,0.79,11.85,97%
+44b7c4a2635ab1b8,event/cev0100.har,f014_01a.zpt,480,272,medium,0.69,5.58,96%
+3fa4cd7ee82f3434,event/cev0102.har,c010201 .zpt,480,272,medium,0.50,9.33,99%
+1761030acbde7304,event/cev0102.har,c010202 .zpt,480,272,medium,0.55,10.10,99%
+0cd7f905ae92264b,event/cev0102.har,c010203 .zpt,480,272,medium,0.33,7.41,99%
+b3bb88aa27e1dcd8,event/cev0102.har,f007_01a.zpt,480,272,medium,0.84,17.02,99%
+a8fa6d466d40de89,event/cev0102.har,f088_03a.zpt,480,272,medium,0.64,9.22,98%
+5d53c29d2b08451b,event/cev0103.har,c010301 .zpt,480,272,medium,0.73,11.47,99%
+ebeaae86df2cd36e,event/cev0103.har,f051_01c.zpt,480,272,medium,0.61,9.68,98%
+2981bb53c3c807d8,event/cev0104.har,c010401 .zpt,480,272,medium,0.47,10.56,99%
+dd56a12177070a6f,event/cev0104.har,c010402 .zpt,480,272,medium,0.68,12.25,98%
+ff9a3a4824874cf6,event/cev0104.har,f002_01a.zpt,480,272,medium,0.49,5.20,98%
+d1d14bee2d304a48,event/cev0105.har,c010501 .zpt,480,272,medium,0.96,13.08,98%
+8923d2c99dd18048,event/cev0105.har,c010502 .zpt,480,272,medium,0.82,14.05,99%
+4ebb40fe52bcc09a,event/cev0105.har,f050_01a.zpt,480,272,medium,0.60,8.14,98%
+3a05f017f23c4d39,event/cev0106.har,c010601 .zpt,480,272,medium,0.61,7.83,97%
+da41bf952c9dd864,event/cev0106.har,c010602 .zpt,480,272,medium,0.74,9.31,97%
+8ecf6143eef2d3f2,event/cev0106.har,c010603 .zpt,480,272,medium,0.59,7.62,98%
+1fb99c298d82d68f,event/cev0107.har,c010701 .zpt,480,272,medium,0.48,7.56,99%
+37b8acdc28374270,event/cev0107.har,c010702 .zpt,480,272,medium,0.50,10.78,99%
+3970c2cfadad8f37,event/cev0107.har,c010703 .zpt,480,272,medium,0.43,4.41,97%
+354dccb68679c29c,event/cev0108.har,c010801 .zpt,480,272,medium,0.59,12.37,99%
+66a9ae51d7814733,event/cev0108.har,c010802 .zpt,480,272,medium,0.51,6.46,97%
+cf00676f5612d670,event/cev0109.har,c010901 .zpt,480,272,medium,0.68,10.94,98%
+7476de409ccdca89,event/cev0109.har,c010902 .zpt,480,272,medium,0.76,11.11,98%
+412b1e11558f2f22,event/cev0110.har,c011001 .zpt,480,272,medium,0.79,12.05,98%
+cada2d0a75212f42,event/cev0110.har,c011002 .zpt,480,272,medium,0.63,7.47,97%
+3cc26128715cafbe,event/cev0110.har,f051_01a.zpt,480,272,medium,0.58,8.31,98%
+56e59336c8dd867f,event/cev0111.har,c011101 .zpt,480,272,medium,0.56,8.32,98%
+3c12aceffa28cc3b,event/cev0111.har,ev060502.zpt,480,272,none,0.32,4.16,99%
+46040ce0749813b3,event/cev0112.har,c011201 .zpt,480,272,medium,0.63,11.60,99%
+fccdd849f131997f,event/cev0113.har,c011301 .zpt,480,272,medium,0.57,10.94,99%
+e933c37ebec5b882,event/cev0113.har,c011303 .zpt,480,272,medium,0.59,6.99,98%
+41db2c48e9f0b244,event/cev0113.har,f001_06a.zpt,480,272,medium,0.49,5.93,98%
+ff4ac60dfe0e1d88,event/cev0114.har,c011401 .zpt,480,272,medium,0.89,11.10,99%
+36e3a0d2b0d46324,event/cev0115.har,c011501 .zpt,480,272,medium,0.80,10.37,98%
+c2c13bcb498e9374,event/cev0115.har,c011502 .zpt,480,272,medium,0.57,9.09,98%
+b65dcb00c0f5f96b,event/cev0116.har,c011602 .zpt,480,272,none,0.11,1.07,98%
+b96212660c5548f5,event/cev0116.har,f042_04a.zpt,480,272,medium,0.71,7.89,97%
+53c51e74be53c036,event/cev0116.har,f042_04e.zpt,480,272,medium,0.83,12.36,98%
+006bdae8fd745cef,event/cev0116.har,f042_04n.zpt,480,272,medium,0.73,10.89,99%
+1cc6fada3a7252ba,event/cev0116.har,f042_05a.zpt,480,272,none,0.34,2.17,98%
+7445ed1e8e9f7f20,event/cev0116.har,f042_05b.zpt,480,272,none,0.20,1.10,96%
+92c3994fb363e968,event/cev0116.har,f042_06a.zpt,480,272,medium,0.41,3.37,96%
+a3b4ba36ef9d6f6a,event/cev0116.har,f042_07a.zpt,480,272,medium,0.53,5.67,97%
+f3c07dda94071e22,event/cev0116.har,f042_09a.zpt,480,272,medium,0.45,6.06,97%
+08941877ca29bc12,event/cev0116.har,f042_10a.zpt,480,272,medium,0.46,4.73,98%
+a9529bb53c2075a8,event/cev0116.har,f042_11a.zpt,480,272,medium,0.42,3.84,97%
+acd0efab9ce097d4,event/cev0116.har,f042_12a.zpt,480,272,medium,0.42,3.73,97%
+e01157370f54fff0,event/cev0116.har,f042_13a.zpt,480,272,medium,0.46,6.42,98%
+ecc14bb43857bf24,event/cev0116.har,f042_14a.zpt,480,272,medium,0.49,0.86,55%
+7dcd1006f1477a06,event/cev0116.har,f063_01a.zpt,480,272,medium,0.51,8.56,98%
+e247b98bfe6f7e78,event/cev0117.har,c011601 .zpt,480,272,medium,0.45,8.18,99%
+e0cd4508ccc2aa59,event/cev0201.har,s002_02a.zpt,480,272,medium,0.73,13.61,99%
+8fca9a6ed478d0b6,event/cev0201.har,s002_03a.zpt,480,272,medium,0.56,12.51,99%
+86a90f7e926b6843,event/cev0201.har,s002_04a.zpt,480,256,none,0.34,2.74,98%
+c528072f62400d85,event/cev0201.har,s002_05a.zpt,480,272,medium,0.76,5.95,96%
+3d8e5bada4419adf,event/cev0201.har,s002_06a.zpt,480,272,medium,0.63,5.44,96%
+84e91a2b08f66fc2,event/cev0201.har,s002_07a.zpt,480,272,none,0.33,4.03,99%
+d0ecc94b1d3a2518,event/cev0201.har,s002_08a.zpt,480,272,medium,0.50,8.47,99%
+a9f273c2be262af2,event/cev0201.har,s002_09a.zpt,480,272,medium,0.54,7.07,98%
+3412f241d3784d0d,event/cev0201.har,s002_10a.zpt,480,272,medium,0.52,14.83,99%
+8258345ba5eb33f4,event/cev0201.har,s002_12a.zpt,480,272,medium,0.64,5.21,96%
+50555a5712b662c9,event/cev0201.har,s002_13a.zpt,480,272,medium,0.78,13.14,99%
+f516b83096d27ac0,event/cev0201.har,t060201 .zpt,480,272,medium,0.64,9.12,98%
+25dd2984ac4bb518,event/cev0202.har,f001_02a.zpt,480,272,medium,0.71,9.81,98%
+235b44874a069cd8,event/cev0202.har,f014_02a.zpt,480,272,medium,0.38,6.60,100%
+8ef6b3b383808b81,event/cev0204.har,c020401 .zpt,480,272,none,0.35,4.38,98%
+0f6f429b0f275f45,event/cev0204.har,c020402 .zpt,480,272,medium,0.43,5.34,98%
+9825d5bd746057d5,event/cev0204.har,f045_01a.zpt,480,272,medium,0.50,5.93,98%
+3335ca2c6942aba4,event/cev0205.har,c142001 .zpt,480,272,medium,0.40,6.42,99%
+ed4dc6f78c649c64,event/cev0207.har,c020701 .zpt,480,272,medium,0.31,2.85,96%
+eadb069354f5c78c,event/cev0207.har,c020702 .zpt,480,272,medium,0.51,6.52,98%
+7e54c00582089e7d,event/cev0210.har,c021001 .zpt,480,272,none,0.36,5.04,99%
+bfd9afbeb7258910,event/cev0210.har,e002_01a.zpt,480,272,medium,0.51,16.84,99%
+3d4f84cbc7d78a57,event/cev0210.har,e002_02a.zpt,480,272,medium,0.41,4.05,97%
+bb50061cfaaec6c5,event/cev0210.har,e002_03a.zpt,480,272,none,0.35,2.82,99%
+868d8ba121800ead,event/cev0210.har,e002_04a.zpt,480,272,medium,0.81,15.67,98%
+b88687169d16cbfa,event/cev0210.har,e002_05a.zpt,480,272,medium,0.36,2.33,96%
+1af093b4f540fea0,event/cev0210.har,e002_05b.zpt,480,272,medium,0.57,3.38,97%
+124f1ee0dab73bb6,event/cev0210.har,e002_05c.zpt,480,272,medium,0.45,6.50,98%
+6fbcee9639c60693,event/cev0210.har,e002_05d.zpt,480,272,medium,0.48,7.81,99%
+c0441da4a51d966d,event/cev0210.har,ev003501.zpt,480,272,none,0.36,4.23,98%
+4cf6da0542e9b627,event/cev0301.har,f046_01a.zpt,480,272,medium,0.54,5.76,97%
+10e6372eee83c37b,event/cev0301.har,s003_01a.zpt,480,256,medium,0.47,3.49,96%
+172c8bc5fe0e6430,event/cev0301.har,s003_02a.zpt,480,256,medium,0.65,17.62,101%
+24211380e7fed6e2,event/cev0301.har,s003_03a.zpt,480,256,medium,0.51,1.00,69%
+761f964faca2c093,event/cev0301.har,s003_04a.zpt,480,272,none,0.38,1.95,97%
+cbfa1919eb5c4e6a,event/cev0301.har,s003_04b.zpt,480,272,none,0.39,2.36,98%
+ace0179cea2b5010,event/cev0301.har,s003_04c.zpt,480,272,none,0.39,2.82,98%
+0dfd91352de1c3cb,event/cev0301.har,s003_04d.zpt,480,272,medium,0.49,3.82,95%
+19c8b0bee5807be1,event/cev0301.har,s003_04e.zpt,480,272,medium,0.50,4.07,96%
+906a2cbb7e29ae2d,event/cev0301.har,s003_04f.zpt,480,272,medium,0.52,4.25,96%
+bad2c90e5644fabe,event/cev0301.har,s003_04g.zpt,480,272,medium,0.54,4.35,95%
+be6a07772413cb12,event/cev0301.har,s003_04h.zpt,480,272,medium,0.53,4.40,96%
+46013db6e5d4650d,event/cev0301.har,s003_04i.zpt,480,272,medium,0.54,4.39,96%
+28d856f62a859a5f,event/cev0301.har,s003_04j.zpt,480,272,medium,0.53,4.37,96%
+d12682bbaa563a65,event/cev0301.har,s003_04k.zpt,480,272,medium,0.53,4.39,96%
+d0f7088cc99693d9,event/cev0301.har,s003_04l.zpt,480,272,medium,0.54,4.42,96%
+f104cc38d1b51dcb,event/cev0301.har,s003_04m.zpt,480,272,medium,0.53,4.14,95%
+5288521ffddf601c,event/cev0301.har,s003_04n.zpt,480,272,medium,0.53,4.39,96%
+ec68badc093a978c,event/cev0303.har,e001_01a.zpt,480,272,medium,0.38,6.61,99%
+f9135962c92fe840,event/cev0303.har,f016_01a.zpt,480,272,medium,0.37,3.35,102%
+2c26293de46467fd,event/cev0303.har,f016_02a.zpt,480,272,medium,0.40,4.59,98%
+3896369a5d96f676,event/cev0303.har,f016_03a.zpt,480,272,medium,0.30,2.76,97%
+3374ef41953b2d0b,event/cev0305.har,t130502 .zpt,480,272,medium,0.52,7.83,99%
+b0397c5bd6548037,event/cev0306.har,f074_02a.zpt,480,272,medium,0.21,0.71,91%
+591eb7d4025ea16a,event/cev0308.har,c030801 .zpt,480,272,medium,0.69,9.31,98%
+e0e30f03aa497560,event/cev0308.har,c030802 .zpt,480,272,medium,0.59,7.78,98%
+737963e62ebd55b0,event/cev0308.har,c030803 .zpt,480,272,medium,0.44,6.57,99%
+a65d1722344bd05f,event/cev0308.har,c030804 .zpt,480,272,medium,0.57,6.14,97%
+62593e9368d44027,event/cev0308.har,c030805 .zpt,480,272,medium,0.57,6.54,97%
+988427482523a7e9,event/cev0309.har,c030901 .zpt,480,272,medium,0.63,5.91,97%
+6a37e7cc33ef44c6,event/cev0309.har,c030902 .zpt,480,272,medium,0.73,8.42,97%
+7ccb621acb8f748d,event/cev0309.har,f042_15a.zpt,480,272,medium,0.48,3.09,96%
+8f91f676e5949a86,event/cev0401.har,c040101 .zpt,480,272,medium,0.43,4.39,97%
+16201b81e0d05514,event/cev0401.har,s001_01a.zpt,480,256,medium,0.57,8.17,99%
+f5ad337da82138ac,event/cev0401.har,s001_02a.zpt,480,272,medium,0.47,8.10,99%
+19b072606a555174,event/cev0401.har,s001_07a.zpt,480,272,medium,0.64,8.09,98%
+4581240513a7bd60,event/cev0401.har,s001_08a.zpt,480,272,medium,0.54,10.28,99%
+caab11c7d97b3c68,event/cev0401.har,s001_09a.zpt,480,256,medium,0.50,11.18,99%
+42388a024d3918fa,event/cev0401.har,s001_15a.zpt,480,256,medium,0.21,3.36,101%
+ce0fbdcffb3060fe,event/cev0401.har,s005_01a.zpt,480,256,medium,0.55,12.40,99%
+f3c2ffa901e3ec20,event/cev0401.har,s005_02a.zpt,480,256,medium,0.34,6.22,98%
+4615713fea5e55bd,event/cev0402.har,c040201 .zpt,480,272,medium,0.56,6.57,97%
+710bbd1c2edb2a47,event/cev0402.har,f001_05a.zpt,480,272,medium,0.48,5.92,98%
+ebe51b73380fff7d,event/cev0404.har,f015_01a.zpt,480,272,none,0.23,1.13,95%
+ea40888598ce149c,event/cev0405.har,f020_01a.zpt,480,272,none,0.17,2.88,99%
+d2263b8f47c81cd0,event/cev0405.har,f024_03a.zpt,480,272,medium,0.54,5.29,97%
+7bd15d332325379e,event/cev0405.har,f042_08a.zpt,480,272,medium,0.45,4.92,97%
+ffabd3266f2641d5,event/cev0405.har,f054_01c.zpt,480,272,medium,0.58,6.98,97%
+0eef692f7094fee0,event/cev0501.har,f018_01a.zpt,480,272,medium,0.45,5.25,99%
+0cc682c59096f7a5,event/cev0501.har,f018_02a.zpt,480,272,medium,0.37,5.00,98%
+491732b8af1e4dc9,event/cev0501.har,f018_03a.zpt,480,272,medium,0.32,6.39,99%
+0684fc641eacfaea,event/cev0501.har,f040_01a.zpt,480,272,medium,0.64,8.85,97%
+91448f559c378cc5,event/cev0501.har,f040_02a.zpt,480,272,medium,0.51,3.90,99%
+dfd427994b12a829,event/cev0601.har,c060101 .zpt,480,272,medium,0.39,6.69,99%
+4a12f6dab9312563,event/cev0601.har,c060102 .zpt,480,272,medium,0.51,7.22,98%
+69e028526be49c53,event/cev0601.har,c060103 .zpt,480,272,medium,0.69,9.10,98%
+e48f8de670ac451c,event/cev0601.har,c060104 .zpt,480,272,medium,0.68,9.08,98%
+fa5876db6976757f,event/cev0601.har,c060105 .zpt,480,272,medium,0.36,9.52,99%
+f8d8c4c7dbef4714,event/cev0601.har,c060106 .zpt,480,272,medium,0.57,8.63,99%
+119e0ac5d2fd0321,event/cev0602.har,f048_02a.zpt,480,272,medium,0.43,4.74,97%
+22419d907e90a161,event/cev0602.har,s010_01a.zpt,480,272,medium,0.22,1.20,100%
+c865918bedbf7afa,event/cev0604.har,s001_11a.zpt,480,272,medium,0.68,7.40,98%
+b43b2fb0b56897e2,event/cev0606.har,t120102 .zpt,480,272,medium,0.78,9.64,98%
+794dd2d7840da92b,event/cev0608.har,e001_05a.zpt,480,272,medium,0.52,6.96,98%
+3e4c9ff7cc4687d1,event/cev0613.har,c061301 .zpt,480,272,medium,0.42,3.03,96%
+96902defb5f0efb1,event/cev0617.har,c061701 .zpt,480,272,medium,0.43,4.09,97%
+4c4270f8ab272fae,event/cev0703.har,c070301 .zpt,480,272,medium,0.53,5.41,96%
+a06ea7a4f66c7649,event/cev0703.har,f015_05a.zpt,480,256,medium,0.54,5.74,97%
+b2164128b4d58dc3,event/cev0703.har,pspeb01e.zpt,480,272,medium,0.52,6.97,98%
+054aec1b25bea7b8,event/cev0703.har,pspeb01n.zpt,480,272,medium,0.41,3.88,96%
+e17ee174be00d8b7,event/cev0703.har,pspeb02a.zpt,480,272,medium,0.65,7.85,97%
+d85dba922ac4a829,event/cev0703.har,pspeb02e.zpt,480,272,medium,0.48,5.95,98%
+f3684fdf079b8e8d,event/cev0703.har,pspeb02n.zpt,480,272,medium,0.44,5.17,98%
+f6e6c971a7ac146c,event/cev0703.har,pspeb03a.zpt,480,272,medium,0.83,11.90,98%
+3fd640c12a88f5d9,event/cev0703.har,pspeb03e.zpt,480,272,medium,0.61,8.71,98%
+9a9f90ef7698817c,event/cev0703.har,pspeb03n.zpt,480,272,medium,0.51,4.66,97%
+8d5fa9351e682973,event/cev0703.har,pspeb04a.zpt,480,272,medium,0.80,10.37,98%
+e82916452c900f45,event/cev0703.har,pspeb04e.zpt,480,272,medium,0.83,11.80,98%
+8f21a8f9eba7327d,event/cev0703.har,pspeb04n.zpt,480,272,medium,0.70,8.06,98%
+4ce96a618b757781,event/cev0703.har,pspeb05a.zpt,480,272,medium,0.83,15.56,98%
+84f8b52c7bcc263f,event/cev0703.har,pspeb05e.zpt,480,272,medium,0.70,7.49,99%
+1f2e2b0f4592bcef,event/cev0703.har,pspeb05n.zpt,480,272,medium,0.47,3.41,96%
+032b4086d76b596c,event/cev0706.har,t120501 .zpt,480,272,medium,0.73,6.15,98%
+a7b484ef107ab04d,event/cev0710.har,c071001 .zpt,480,272,medium,0.42,5.56,98%
+0bf9f1d80370d379,event/cev0801.har,e001_17a.zpt,480,272,none,0.32,3.63,99%
+12d9a7fcef4ade45,event/cev0805.har,c080501 .zpt,480,272,medium,0.54,7.72,99%
+20a6e66a6f772dc0,event/cev0805.har,c080503 .zpt,480,272,none,0.39,3.69,98%
+3df07e46e0894c54,event/cev0805.har,c080504 .zpt,480,272,medium,0.50,5.66,98%
+7c9eed3aab17d08e,event/cev0810.har,c081001 .zpt,480,272,medium,0.63,11.56,98%
+9941ae058ed6a6cd,event/cev0810.har,c081002 .zpt,480,272,medium,0.91,12.82,98%
+61140eba5cb3eb30,event/cev0813.har,c081301 .zpt,480,272,medium,0.60,9.17,99%
+b03c4dac140c597c,event/cev0817.har,c081801 .zpt,480,272,medium,0.67,12.69,99%
+5048904f87a2f983,event/cev0901.har,e001_18a.zpt,480,272,medium,0.46,8.31,99%
+0e932edf5fc494d6,event/cev0903.har,c090301 .zpt,480,272,none,0.31,2.25,99%
+51755c209f42d6b2,event/cev1001.har,c100101 .zpt,480,272,medium,0.54,8.08,99%
+48042cc072d781d1,event/cev1001.har,e001_19a.zpt,480,272,medium,0.45,4.67,96%
+ca2c69965d0e971d,event/cev1001.har,f012_03a.zpt,480,272,medium,0.69,8.54,97%
+791b4e6b3ffc4caf,event/cev1003.har,c100301 .zpt,480,272,medium,0.85,11.09,98%
+d5bcc7cda38b4710,event/cev1003.har,f044_01a.zpt,480,272,medium,0.98,14.91,98%
+cfc564ef2930df2c,event/cev1005.har,c100501 .zpt,480,272,medium,0.63,6.92,97%
+2c4e6a9a8db4b270,event/cev1007.har,c100701 .zpt,480,272,medium,1.17,14.25,98%
+0e31482e3f1eacd5,event/cev1013.har,c101301 .zpt,480,272,medium,1.03,17.02,99%
+bc19b5fb6df441bc,event/cev1013.har,c101302 .zpt,480,272,medium,0.69,9.50,99%
+f054488905e182ee,event/cev1013.har,c101303 .zpt,480,272,medium,0.51,8.11,99%
+85b13ae73865e067,event/cev1013.har,c101305 .zpt,480,272,medium,0.59,9.98,99%
+9dfbc9380a41f83b,event/cev1106.har,c110601 .zpt,480,272,medium,0.63,11.64,98%
+4a467f9bee372c89,event/cev1106.har,f047_03a.zpt,480,272,medium,0.76,9.13,97%
+bc8b21edf248726b,event/cev1201.har,c120101 .zpt,480,272,medium,0.44,7.87,99%
+0b95fffd81ca27cb,event/cev1203.har,f056_01a.zpt,480,272,medium,1.05,14.63,99%
+3d8f9910899836a4,event/cev1204.har,f056_02a.zpt,480,256,medium,0.73,8.89,99%
+7f1e775736d2a124,event/cev1206.har,f037_04a.zpt,480,256,medium,0.74,10.71,97%
+b2aef9538658b0ad,event/cev1207.har,c120702 .zpt,480,272,medium,0.78,11.38,98%
+19d32448f71aa841,event/cev1207.har,ev048601.zpt,480,272,medium,0.61,7.94,97%
+cf7ba0f30ee18d80,event/cev1210.har,f042_01a.zpt,480,272,medium,1.20,21.34,98%
+089ad59ebf712626,event/cev1211.har,c121101 .zpt,480,272,medium,0.48,6.99,98%
+ae8a28e3edc125d3,event/cev1211.har,e001_09a.zpt,480,272,medium,0.34,1.15,102%
+4bfb695b9032b0e6,event/cev1211.har,e001_09b.zpt,480,272,medium,0.19,0.32,91%
+0c0060ad26cc0412,event/cev1211.har,e001_10a.zpt,480,272,medium,0.40,1.85,105%
+3b703ece11855b6e,event/cev1211.har,e002_08a.zpt,480,272,medium,1.19,17.62,98%
+78d330b5f76cae38,event/cev1212.har,c120701 .zpt,480,272,medium,0.59,4.33,96%
+a086d200cb398015,event/cev1212.har,c120703 .zpt,480,272,medium,0.68,7.22,98%
+7b78d6c8dd550d31,event/cev1301.har,f030_01a.zpt,480,272,medium,0.45,6.09,97%
+8b8dcb453f034ca0,event/cev1308.har,c130801 .zpt,480,272,none,0.19,1.77,98%
+12a558a36dc0d9c0,event/cev1308.har,c130802 .zpt,480,272,medium,0.40,4.48,99%
+856dde34172724ed,event/cev1308.har,c130803 .zpt,480,272,medium,0.47,5.39,98%
+3d1b3eb8dd93abaa,event/cev1309.har,n000_02a.zpt,480,256,medium,0.90,12.69,97%
+fd7a16f734779c7d,event/cev1309.har,n000_08a.zpt,480,256,medium,0.85,12.35,97%
+43fe4880a6890704,event/cev1309.har,n005_01a.zpt,480,256,medium,0.89,11.55,97%
+ee352602ded76095,event/cev1309.har,n005_02a.zpt,480,256,medium,0.77,10.97,97%
+d14bb9939be38435,event/cev1309.har,n005_04a.zpt,480,256,medium,0.60,11.82,98%
+b2fe6559f35b51e2,event/cev1309.har,n005_05a.zpt,480,256,medium,0.71,9.83,97%
+6ed80496defa1b9d,event/cev1313.har,c131301 .zpt,480,272,medium,0.57,11.15,99%
+eebaf16561d5e16c,event/cev1409.har,t050102 .zpt,480,272,medium,0.65,8.05,97%
+44a9951112110fd3,event/cev1417.har,f007_03a.zpt,480,272,medium,0.72,9.77,98%
+2d0986050480e377,event/cev1417.har,f007_05a.zpt,480,272,medium,0.33,6.00,100%
+c3fd3545d0ff794a,event/cev1417.har,f007_06a.zpt,480,272,medium,3.26,26.93,99%
+9335f352d034d4cf,event/cev1417.har,f007_14a.zpt,480,272,medium,0.50,13.24,100%
+fa0ab62688350138,event/cev1417.har,f007_14b.zpt,480,272,medium,0.58,13.60,100%
+71947d2643013e1b,event/cev1417.har,f007_14c.zpt,480,272,medium,0.59,13.58,100%
+99ca3c01210d58be,event/cev1418.har,a014_01a.zpt,480,272,medium,0.69,12.01,97%
+f9c53ef3c4831080,event/cev1418.har,a014_02a.zpt,480,272,medium,0.67,11.28,98%
+4bdd55ef46ebf273,event/cev1418.har,f007_07a.zpt,480,272,medium,0.54,15.94,100%
+7ca80460ea821a75,event/cev1418.har,f007_08a.zpt,480,272,medium,0.49,8.75,99%
+fa69989eb26a8c4a,event/cev1418.har,f007_09a.zpt,480,272,medium,0.47,6.40,99%
+d8119e4540822c8c,event/cev1418.har,f007_11a.zpt,480,272,medium,0.46,5.39,98%
+d5a42cf83d2dbd21,event/cev1423.har,c142302 .zpt,480,272,medium,0.42,3.65,97%
+ccff89175c21be8d,event/cev1427.har,c142701 .zpt,480,272,medium,0.64,8.13,98%
+32cab2ee392ae287,event/cev1427.har,c142702 .zpt,480,272,medium,0.49,5.37,97%
+82ce8b20e2e43ea1,event/cev1427.har,c142703 .zpt,480,272,medium,0.60,9.26,99%
+3c35716ce7b969f2,event/cev1501.har,n007_01a.zpt,480,256,medium,0.76,10.09,97%
+8873451022349217,event/cev1501.har,n007_02a.zpt,480,272,medium,0.62,11.62,98%
+ccacc512d75236e6,event/cev1501.har,n007_03a.zpt,480,256,medium,0.89,12.33,98%
+f5b7019a82222e62,event/cev1501.har,n007_04a.zpt,480,256,medium,0.73,9.86,97%
+d7e3122ec77b73f8,event/cev1501.har,s007_01a.zpt,480,256,medium,0.79,10.78,97%
+1436f38e4463f493,event/cev1504.har,f023_02a.zpt,480,272,none,0.20,1.55,96%
+ba1086f13e7a1ad2,event/cev1506.har,c150601 .zpt,480,272,medium,0.38,3.20,96%
+8823249ab73dba02,event/cev1506.har,c150602 .zpt,480,272,medium,0.55,9.96,98%
+afee954ea8d987a2,event/cev1506.har,c150603 .zpt,480,272,medium,0.62,7.38,98%
+6b1aebe0ce35eec4,event/cev1601.har,c160101 .zpt,480,272,medium,0.86,13.41,98%
+0d240bccb8aeb54a,event/cev1601.har,f002_02a.zpt,480,272,medium,0.84,13.74,100%
+4f44261a076a0702,event/cev1601.har,f002_04a.zpt,480,272,medium,0.40,4.24,97%
+76ac44deedb86ccd,event/cev1606.har,c160102 .zpt,480,272,medium,0.45,7.66,99%
+8c85e6faea20cc7b,event/cev1607.har,c160701 .zpt,480,272,medium,0.51,10.44,98%
+55e9969cad6640b6,event/cev1607.har,c161701 .zpt,480,272,medium,0.60,10.10,99%
+183302b8e32755f4,event/cev1607.har,f002_03a.zpt,480,272,medium,0.54,5.76,98%
+bc61720c5750d371,event/cev1607.har,f002_05a.zpt,480,272,medium,0.41,4.93,101%
+0988035c361a30b2,event/cev1607.har,f002_06a.zpt,480,272,medium,0.95,12.35,98%
+6010cf53fc8c847d,event/e001.har,e001_02a.zpt,480,272,medium,0.49,4.96,97%
+b634c3859a95d041,event/e001.har,e001_03a.zpt,480,272,medium,0.60,9.22,99%
+1516383bfd268f29,event/e001.har,e001_04a.zpt,480,272,medium,0.52,5.74,97%
+314b7da88ad3d3c4,event/e001.har,e001_06a.zpt,480,272,medium,0.35,4.05,98%
+57b9a4aefea906d4,event/e001.har,e001_07a.zpt,480,272,medium,0.46,7.14,99%
+8346535d752b4f74,event/e001.har,e001_08a.zpt,480,272,medium,0.47,5.64,99%
+8d2c976ec635f754,event/e001.har,e001_10b.zpt,480,272,medium,0.28,0.79,84%
+e4c44050bac31375,event/e001.har,e001_11a.zpt,480,272,medium,0.35,6.70,100%
+0f096e7ff9ac42b6,event/e001.har,e001_12a.zpt,480,272,medium,0.36,3.62,97%
+bad23fa821b269c1,event/e001.har,e001_16a.zpt,480,272,medium,0.69,13.61,99%
+f4e5773c7bf6de86,event/e001.har,e001_20a.zpt,480,272,medium,0.57,5.59,96%
+8e7498d9c6526b6a,event/e001.har,e002_12a.zpt,480,272,medium,0.34,3.69,98%
+e8c1fe633a90e89d,event/e001.har,f024_01a.zpt,480,272,medium,0.39,2.19,106%
+ca56121cd918ec12,event/e001.har,f050_02b.zpt,480,272,medium,0.41,4.32,98%
+9e1532d384aab9cc,event/e001.har,f053_01a.zpt,480,272,medium,0.38,5.71,100%
+8b68d249fd49846f,event/e001.har,f058_01a.zpt,480,272,medium,0.56,6.05,99%
+a1f32691cbd14b00,event/e001.har,f060_01a.zpt,480,272,medium,0.57,8.98,98%
+814b0c4c4a6ab914,event/e001.har,f087_02a.zpt,480,272,none,0.36,5.45,99%
+777a582eb2310a12,event/e002.har,e002_07a.zpt,480,272,none,0.36,2.70,98%
+70e7c257700fe631,event/e002.har,e002_09a.zpt,480,272,medium,0.65,5.60,99%
+8418362e39e80708,event/e002.har,e002_10a.zpt,480,272,medium,0.41,6.21,99%
+5fa0df80306e22e2,event/e002.har,e002_11a.zpt,480,272,medium,0.55,7.25,98%
+a6239521948114bb,event/e002.har,e002_13a.zpt,480,272,medium,0.35,5.58,99%
+c006e0423c2da4c0,event/e002.har,e002_14a.zpt,480,272,none,0.14,2.86,99%
+5854c68cc0dd47ac,event/e002.har,e002_15a.zpt,480,272,medium,0.35,1.41,100%
+8f4788639b99a9e7,event/e002.har,e002_16a.zpt,480,272,medium,0.37,2.45,97%
+a70601ef588a48aa,event/e002.har,e002_17a.zpt,480,272,medium,0.32,1.32,99%
+fafe7863169ad41b,event/e002.har,e002_18a.zpt,480,272,medium,0.37,2.74,98%
+01cc5d4f2df54370,event/e002.har,e002_19a.zpt,480,272,medium,0.43,7.44,98%
+d263998b64e6f9f4,event/e002.har,e002_19b.zpt,480,272,medium,0.76,11.72,99%
+808d80858b77026f,event/e003.har,e003_01a.zpt,480,272,medium,0.89,8.47,97%
+781c6c9e3a3c9238,event/e003.har,e003_02a.zpt,480,272,medium,0.52,7.15,98%
+0eba21b89246bab7,event/e003.har,e003_03a.zpt,480,272,medium,0.54,7.54,98%
+35e7503a486bdf23,event/e003.har,e003_04a.zpt,480,272,medium,0.83,7.03,97%
+e35118c20f1a9ab0,event/e004.har,e002_20a.zpt,480,272,medium,0.48,6.20,98%
+7dca0401de5ab1c2,event/f000.har,f009_01a.zpt,480,272,medium,0.68,2.61,96%
+b1a1650bf722d590,event/f000.har,f009_03a.zpt,480,272,medium,0.45,2.22,101%
+016cf5235e7b317a,event/f000.har,f009_04a.zpt,480,272,medium,0.39,3.51,98%
+338531839c0faeab,event/f000.har,f009_05a.zpt,480,272,medium,0.37,7.22,99%
+796aef8ba618aa99,event/f000.har,f009_06a.zpt,480,272,medium,0.43,6.65,98%
+56f32309df786dbd,event/f000.har,f013_11a.zpt,480,272,medium,0.54,18.52,101%
+aeea9f84dfbd529e,event/f000.har,f013_11b.zpt,480,272,medium,0.45,15.60,100%
+832766affefc5279,event/f000.har,f013_11c.zpt,480,272,medium,0.45,12.90,101%
+b14786abdd05a318,event/f000.har,f013_11d.zpt,480,272,medium,0.36,9.98,101%
+2be105897f6de8ec,event/f000.har,f015_07a.zpt,480,256,none,0.14,1.29,97%
+01be6f7e5bd87689,event/f000.har,f015_08a.zpt,480,272,none,0.25,1.85,98%
+2e2ab147ec903b61,event/f001.har,f001_01a.zpt,480,272,medium,0.37,8.33,100%
+942d2fb9fc762213,event/f001.har,f001_03a.zpt,480,272,medium,0.58,14.93,99%
+a181fe6e71b1a79a,event/f001.har,f001_04a.zpt,480,272,medium,0.52,3.17,102%
+e09c270f5d293783,event/f003.har,f003_02a.zpt,480,272,medium,0.75,12.69,98%
+c0cc0fe7ed6dc8f5,event/f003.har,f003_03a.zpt,480,272,medium,0.70,11.04,98%
+80ae20988839cb43,event/f003.har,f003_04a.zpt,480,272,medium,0.66,9.88,98%
+a9e08814ee3ccb2b,event/f003.har,f003_05a.zpt,480,272,medium,0.84,10.61,97%
+4d6356f6873d447a,event/f003.har,f003_06a.zpt,480,272,medium,1.05,14.23,98%
+54e5a144132d29e5,event/f003.har,f003_07a.zpt,480,272,medium,0.66,9.26,97%
+a8ac26da9f108ab3,event/f004.har,f004_01a.zpt,480,272,medium,0.88,10.45,96%
+fad47a85e4f24715,event/f004.har,f004_02a.zpt,480,272,medium,0.55,5.42,96%
+36bcc530fe6499e6,event/f005.har,s002_01a.zpt,480,272,medium,0.75,9.96,98%
+79433cb88315df1a,event/f005.har,s002_11a.zpt,480,272,medium,0.50,12.52,99%
+6aead7fd3a83939b,event/f006.har,f006_01a.zpt,480,272,medium,0.44,4.06,99%
+cdafcdbd3a04b5f1,event/f006.har,f006_02a.zpt,480,272,medium,0.89,10.05,96%
+21b8a87c86cc49dd,event/f009.har,f009_01b.zpt,480,272,medium,0.58,10.69,99%
+514bdd62e1045486,event/f009.har,f009_03b.zpt,480,272,medium,0.63,9.90,99%
+7fd39a0041d57915,event/f009.har,f009_04b.zpt,480,272,medium,0.50,9.76,98%
+1fa3b107ff6a8f19,event/f009.har,f009_05b.zpt,480,272,medium,0.46,11.32,99%
+27d481e2adeec5aa,event/f009.har,f009_06b.zpt,480,272,medium,0.59,10.78,98%
+a78faa5928125c1b,event/f009.har,f009_07a.zpt,480,272,medium,0.56,4.77,97%
+3cbee21b8664ca89,event/f009.har,f009_07b.zpt,480,272,medium,0.77,11.82,98%
+67c993f8fb339c9e,event/f009.har,f009_08a.zpt,480,272,none,0.19,2.27,99%
+eec061693e4b5a75,event/f009.har,f009_08b.zpt,480,272,medium,0.64,10.78,99%
+455ce702d5534692,event/f009.har,f051_01b.zpt,480,272,medium,0.67,9.29,97%
+e096ffbacd6529ad,event/f011.har,f011_01a.zpt,480,272,medium,0.82,9.93,97%
+003d5dd109b9196d,event/f011.har,f011_02a.zpt,480,272,medium,0.78,22.32,99%
+29f5e3d4e179b022,event/f011.har,f011_02b.zpt,480,272,medium,0.85,22.44,99%
+af871e9892e0c047,event/f011.har,f011_02c.zpt,480,272,medium,0.73,20.38,100%
+ad00fd5800647155,event/f011.har,f011_03a.zpt,480,272,medium,1.09,14.17,101%
+ff29b69699f176e2,event/f011.har,f011_04a.zpt,480,272,medium,0.68,12.47,100%
+22856e1f4f10b752,event/f012.har,f012_01a.zpt,480,272,medium,0.63,7.58,98%
+5f8e7715a65e0e0f,event/f012.har,f012_02a.zpt,480,272,medium,1.34,28.77,98%
+a31607ce27f6afc4,event/f013.har,f013_01a.zpt,480,272,medium,0.53,7.32,97%
+78728117853f93c0,event/f013.har,f013_02a.zpt,480,272,medium,0.83,14.93,99%
+c27042bbc97bf5d6,event/f013.har,f013_03a.zpt,480,272,medium,0.53,11.40,99%
+ddb7b2471e817294,event/f013.har,f013_04a.zpt,480,272,medium,0.71,14.38,99%
+15431cac2ea5b796,event/f013.har,f013_05a.zpt,480,272,medium,0.56,6.74,97%
+169e77739991eb31,event/f013.har,f013_06a.zpt,480,272,medium,0.52,5.22,98%
+59fe4551effe9858,event/f013.har,f013_06b.zpt,480,272,medium,0.53,5.30,98%
+a4bf2a6638e03cc7,event/f013.har,f013_12a.zpt,480,272,none,0.37,3.08,99%
+a2533b11bb5b21fe,event/f015.har,f015_02a.zpt,480,256,none,0.14,1.90,97%
+6c5ade6088430c1d,event/f015.har,f015_03a.zpt,480,272,none,0.20,2.26,97%
+7d17fdca5ad5f229,event/f015.har,f015_04a.zpt,480,256,none,0.06,1.19,96%
+7e0b156fcb23170e,event/f015.har,f015_06a.zpt,480,256,none,0.30,1.41,98%
+5673dd810dad4821,event/f015.har,f015_09a.zpt,480,272,medium,0.34,0.72,76%
+41f21ee13e5f691a,event/f021.har,n012_04a.zpt,480,256,medium,0.89,12.66,97%
+142b62a2739468db,event/f023.har,f023_01a.zpt,480,272,none,0.40,3.06,98%
+aaae2423c51bb0e7,event/f023.har,f023_02b.zpt,480,272,none,0.23,1.89,97%
+412fd88dbd64ff06,event/f023.har,f023_02c.zpt,480,272,none,0.25,2.30,97%
+e33b2306a2db0a88,event/f023.har,f023_02d.zpt,480,272,none,0.23,1.85,96%
+c356c388618e562e,event/f024.har,f024_02a.zpt,480,272,medium,0.40,4.06,97%
+b3bb7637386afedd,event/f029.har,f029_02a.zpt,480,272,medium,0.58,8.89,98%
+cc1a0b920e23cec8,event/f030.har,f030_02a.zpt,480,272,none,0.38,4.27,98%
+89dc7d97678ac4c6,event/f035.har,f035_01a.zpt,480,272,medium,0.57,7.49,98%
+d0ee3b6b25939746,event/f035.har,f035_02a.zpt,480,272,medium,0.60,8.70,97%
+6835c79c13e4accf,event/f035.har,f035_03a.zpt,480,272,medium,0.38,5.69,98%
+f7119d8749f9e0b1,event/f036.har,f036_01a.zpt,480,272,medium,0.38,8.38,99%
+63b9a0125bac524c,event/f036.har,f044_02a.zpt,480,272,medium,0.64,8.70,98%
+a017f24689cdbd9c,event/f036.har,f088_02a.zpt,480,272,medium,0.52,5.94,98%
+3b0988e63bae1a33,event/f036.har,im060502.zpt,480,272,none,0.30,2.80,99%
+f75dcfb70ad179a6,event/f038.har,f038_01a.zpt,480,272,medium,0.25,6.33,99%
+a3e33845c6995ada,event/f038.har,f038_02a.zpt,480,272,medium,0.32,6.85,99%
+b18dc74f5f91743f,event/f038.har,f038_03a.zpt,480,272,medium,0.21,4.89,99%
+0ef139395f9f4443,event/f038.har,f038_04a.zpt,480,272,medium,0.23,5.25,99%
+273042fe0e7d1561,event/f038.har,f038_05a.zpt,480,272,medium,0.17,3.76,99%
+0cef74e3ad89de03,event/f038.har,f038_06a.zpt,480,272,medium,0.20,5.04,99%
+4b89eddfb5b317c7,event/f038.har,f038_07a.zpt,480,272,medium,0.25,6.41,99%
+bb954115773eb811,event/f038.har,f038_08a.zpt,480,272,medium,0.25,5.01,99%
+c5a19760c3f00a40,event/f038.har,f038_09a.zpt,480,272,medium,0.24,5.48,100%
+bd416900d103d37b,event/f038.har,f038_10a.zpt,480,272,medium,0.24,5.26,100%
+384197c98d03aff7,event/f038.har,f038_11a.zpt,480,272,medium,0.25,5.96,100%
+2432eacd1bed3fae,event/f038.har,f038_12a.zpt,480,272,medium,0.20,3.49,99%
+c4dc0b4b4a520b3c,event/f038.har,f038_13a.zpt,480,272,medium,0.16,3.21,100%
+7f3e2733c1f8daac,event/f038.har,f038_14a.zpt,480,272,medium,0.20,3.92,100%
+b78b53a61c160d21,event/f039.har,f039_01a.zpt,480,272,medium,0.42,5.75,99%
+2f20a653105dd812,event/f042.har,f042_03a.zpt,480,272,medium,0.49,7.25,98%
+a210ae852f942670,event/f042.har,f042_16a.zpt,480,272,medium,0.25,5.01,100%
+ede530b572421478,event/f042.har,f042_17a.zpt,480,272,medium,0.53,7.72,100%
+db854b6b41bf4095,event/f042.har,f042_18a.zpt,480,272,medium,0.49,11.21,100%
+4f172a949362346e,event/f042.har,f042_19a.zpt,480,272,medium,0.49,5.54,97%
+3349ab46d38efbca,event/f042.har,f042_20a.zpt,480,272,none,0.34,1.24,95%
+ab5b1812e217fbcc,event/f042.har,f054_01b.zpt,480,272,medium,0.54,6.44,97%
+b37fc217b66ae639,event/f046.har,f046_02a.zpt,480,272,medium,0.45,3.47,96%
+0456515d2ebfb8d6,event/f046.har,im057602.zpt,480,272,none,0.35,2.78,98%
+c072f15bf5513500,event/f047.har,f047_01a.zpt,480,272,none,0.25,2.30,99%
+b3012319805da3bd,event/f047.har,f047_02a.zpt,480,272,none,0.30,1.68,98%
+92e91821c7c476fd,event/f047.har,f047_04a.zpt,480,272,medium,0.63,6.58,96%
+a27a4aeed942c3b0,event/f048.har,f048_01a.zpt,480,272,medium,0.73,8.05,98%
+361fc446f13d1651,event/f050.har,f050_02a.zpt,480,272,medium,0.34,2.87,98%
+8fe1d608a9d6153e,event/f050.har,f050_03a.zpt,480,272,medium,0.34,3.76,98%
+fda9394db34fff87,event/f052.har,f052_01a.zpt,480,272,medium,0.47,3.63,96%
+47ecb0cd2d1f8e80,event/f052.har,f052_02a.zpt,480,272,none,0.30,2.50,100%
+97bea6cd4dd9fe08,event/f054.har,f054_01a.zpt,480,272,medium,0.97,13.03,99%
+fe7f2d8c609bc230,event/f058.har,f054_01d.zpt,480,272,medium,0.90,12.39,97%
+2841fdde06eff33b,event/f058.har,f058_02a.zpt,480,272,medium,0.62,5.95,97%
+77ba487c9bc536e4,event/f058.har,f058_03a.zpt,480,272,medium,0.53,4.47,96%
+76314aaffbc5243b,event/f061.har,f061_01a.zpt,480,272,medium,0.47,4.18,97%
+e5d65013fabc22eb,event/f067.har,f067_02a.zpt,480,272,medium,0.65,10.43,97%
+1368ea65847520c1,event/f068.har,f068_01a.zpt,480,272,medium,0.62,9.66,97%
+57a3fec1859f8e46,event/f068.har,f068_01b.zpt,480,272,medium,0.74,10.00,97%
+83fcc04dd5acd99b,event/f069.har,f069_01a.zpt,480,272,medium,0.57,9.98,97%
+76c650b2ccaf4537,event/f070.har,f070_01a.zpt,480,272,medium,0.67,10.08,97%
+ba761f2f0fc1227b,event/f071.har,f071_01a.zpt,480,272,medium,0.60,10.68,97%
+0cd61899a31727bb,event/f072.har,f072_01a.zpt,480,272,medium,0.64,13.55,99%
+95836248c3b3f4ea,event/f072.har,f072_02a.zpt,480,272,none,0.08,1.46,98%
+2b3643edb3251a68,event/f073.har,f073_01a.zpt,480,272,medium,0.52,7.79,99%
+26e2f4a99119e6e6,event/f073.har,f073_02a.zpt,480,272,none,0.11,1.82,99%
+8365c7d91cfad11f,event/f075.har,f075_01a.zpt,480,272,medium,0.30,1.64,100%
+2af0de9f6a1eae32,event/f075.har,f075_02a.zpt,480,272,medium,0.24,0.92,108%
+a0dfb42059acbb5b,event/f076.har,f076_01a.zpt,480,272,medium,0.37,3.74,96%
+a7a7d4c38855535d,event/f076.har,f076_02a.zpt,480,272,medium,0.21,0.56,119%
+8e455cbb19f22a49,event/f077.har,f077_01a.zpt,480,272,medium,0.37,7.59,99%
+d643862abae3c5e8,event/f077.har,f077_02a.zpt,480,272,medium,0.49,10.88,100%
+a8aa1b9f124dc0b3,event/f077.har,f080_02a.zpt,480,272,medium,0.55,11.48,100%
+f9309003689ece06,event/f077.har,f080_02b.zpt,480,272,medium,0.46,8.12,102%
+1bf77328287e187d,event/f078.har,f080_03a.zpt,480,272,medium,0.59,13.09,100%
+5350e1959965c5c5,event/f079.har,f077_03a.zpt,480,272,medium,0.37,4.80,99%
+28e268096cd0b3f0,event/f079.har,f080_04a.zpt,480,272,medium,0.64,12.77,100%
+e05909fae06504f0,event/f080.har,f077_04a.zpt,480,272,medium,0.33,3.77,99%
+250c0f6853ff9cb5,event/f080.har,f080_01a.zpt,480,272,medium,0.50,7.40,102%
+5f36f7a36119ad49,event/f081.har,f081_01a.zpt,480,272,medium,0.49,10.30,100%
+d91addf354b3fef5,event/f081.har,f081_02a.zpt,480,272,medium,0.34,3.87,104%
+5ee3437491910c34,event/f081.har,f081_03a.zpt,480,272,medium,0.55,10.64,100%
+3b06302cc3d16e2f,event/f086.har,f086_04a.zpt,480,272,medium,0.45,3.87,97%
+a270aa125caa88f6,event/f088.har,f088_04a.zpt,480,272,medium,0.49,5.77,97%
+34baa15291910e9d,event/f088.har,f088_05a.zpt,480,272,medium,0.58,8.04,98%
+37e09e05db3566d3,event/f089.har,f089_01a.zpt,480,272,medium,0.42,6.33,100%
+e8f4811849b77afb,event/f090.har,f090_01a.zpt,480,272,medium,0.48,5.54,98%
+be61ac96f393f3a0,event/f092.har,f092_01a.zpt,480,272,medium,1.03,11.98,98%
+92c706d01699de0f,event/f094.har,f094_01a.zpt,480,272,medium,0.38,5.13,98%
+84dc8c66f76c52e7,event/f094.har,f094_02a.zpt,480,272,medium,0.59,14.58,99%
+c411df9548c392c7,event/f095.har,f095_01a.zpt,480,272,medium,0.63,6.48,96%
+9eeee50edca3b2b1,event/levent.har,b2reri01.zpt,480,272,medium,0.27,3.62,100%
+3472b6aa0a43b075,event/levent.har,b2reri02.zpt,480,272,medium,0.27,3.19,100%
+1778f8766dc975ce,event/levent.har,b2reri03.zpt,480,272,medium,0.23,2.95,101%
+8f9020a28ff9dbba,event/levent.har,b2reri04.zpt,480,272,medium,0.21,3.81,100%
+77658c5136b5ceca,event/levent.har,b2reri05.zpt,480,272,medium,0.16,2.46,101%
+28450745637220a4,event/levent.har,b2reri06.zpt,480,272,medium,0.31,3.21,101%
+e1e5c0c4033386e5,event/levent.har,b2reri08.zpt,480,272,medium,0.27,7.48,100%
+c64ab1e04b0d25fd,event/levent.har,b2reri09.zpt,480,272,medium,0.44,6.35,98%
+b74f78df2fefedcf,event/levent.har,b2reri10.zpt,480,272,medium,0.18,3.44,101%
+3815691e46bbf7ab,event/levent.har,b2reri11.zpt,480,272,medium,0.74,8.57,99%
+3d0cd164cfc5735d,event/levent.har,b2reri12.zpt,480,272,medium,0.61,6.82,98%
+086337f36b100f52,event/levent.har,b2reri13.zpt,480,272,medium,0.63,7.46,98%
+491faf10e45ab3ce,event/levent.har,b2reri14.zpt,480,272,medium,0.70,8.06,98%
+1c35b45dfeedc856,event/levent.har,b2reri15.zpt,480,272,medium,0.67,7.29,98%
+82e321aa3d4efc09,event/levent.har,b2reri16.zpt,480,272,medium,0.65,8.26,98%
+bde14b4b1df698dd,event/levent.har,b2reri17.zpt,480,272,medium,0.66,7.24,98%
+cf3f7f850c2b028e,event/levent.har,btl_reri.zpt,288,24,medium,0.95,25.77,101%
+1bf0c96689b17940,event/levent.har,f009_02a.zpt,480,272,medium,0.36,3.73,99%
+cce6464c61af966b,event/mybg.zpt,mybg.zpt,480,256,medium,0.20,7.80,101%
+f17c3d32d40889ab,event/n000.har,n000_01a.zpt,480,256,medium,0.61,8.16,97%
+b8fc1808013acd24,event/n000.har,n000_03a.zpt,480,256,medium,1.00,13.67,97%
+66456892205ef056,event/n000.har,n000_04a.zpt,480,256,medium,0.91,13.64,97%
+6684c87ab74ecbcf,event/n000.har,n000_05a.zpt,480,256,medium,0.88,11.95,97%
+15550774a4afee88,event/n000.har,n000_06a.zpt,480,256,medium,0.76,8.89,97%
+a20d809fd90f7179,event/n000.har,n000_07a.zpt,480,256,medium,0.86,11.59,97%
+5a2671c939a65bb7,event/n000.har,n000_09a.zpt,480,256,medium,0.85,11.97,98%
+4c42b04de28c5492,event/n000.har,n000_10a.zpt,480,256,medium,0.86,13.18,97%
+f7299638c42c00d5,event/n001.har,n001_01a.zpt,480,256,medium,0.87,12.09,97%
+84a44b363fc4d7d5,event/n001.har,n001_02a.zpt,480,256,medium,0.76,9.91,97%
+da9d972df827658b,event/n002.har,n002_01a.zpt,480,256,medium,0.89,11.26,97%
+554938550ea164d4,event/n002.har,n002_02a.zpt,480,256,medium,0.81,11.93,97%
+77fecb97f6c886ce,event/n002.har,n002_03a.zpt,480,256,medium,0.85,11.77,97%
+8cbe32a6a3cb8806,event/n003.har,n003_01a.zpt,480,256,medium,0.86,11.77,97%
+76becfaf8b3e8019,event/n003.har,n003_02a.zpt,480,256,medium,0.81,8.53,98%
+f509eed9f24ca49a,event/n003.har,n003_04a.zpt,480,256,medium,0.99,12.31,97%
+057e729b905eb2df,event/n003.har,n003_05a.zpt,480,256,medium,0.82,11.14,97%
+b767f2c1856b5aed,event/n003.har,n003_06a.zpt,480,256,medium,0.81,10.92,98%
+20a63d81b2bb3312,event/n003.har,n003_07a.zpt,480,256,medium,0.82,11.27,97%
+f0e12c246c2a5f29,event/n003.har,n003_08a.zpt,480,256,medium,0.87,11.69,97%
+0f018cb9e17a0d96,event/n003.har,n003_09a.zpt,480,256,medium,0.96,13.13,97%
+25b7fb92924dd9a4,event/n003.har,n003_10a.zpt,480,256,medium,0.82,10.73,97%
+8d3cb87c8935ae32,event/n004.har,n004_01a.zpt,480,256,medium,0.90,14.62,98%
+b41a17ce676fe2db,event/n004.har,n004_02a.zpt,480,256,medium,0.83,12.93,97%
+1a93f59f2b1d2a8a,event/n005.har,n005_03a.zpt,480,256,medium,0.79,11.08,97%
+45074520a25b2ecf,event/n006.har,n006_01a.zpt,480,256,medium,0.83,9.86,97%
+1dc83863fe52a8a5,event/n006.har,n006_02a.zpt,480,256,medium,0.82,8.63,98%
+6d033ef2ea270591,event/n006.har,n006_03a.zpt,480,256,medium,0.76,9.82,97%
+91fb3d7edc03cf7e,event/n007.har,n007_05a.zpt,480,256,medium,0.87,11.31,97%
+d4dd6b2e15372c19,event/n008.har,n008_01a.zpt,480,272,medium,0.77,12.67,98%
+606375fdb5def489,event/n008.har,n008_02a.zpt,480,256,medium,0.91,12.32,97%
+a39558c936d1d174,event/n008.har,n008_03a.zpt,480,272,medium,0.79,20.61,99%
+c7a254ed4880b785,event/n008.har,n008_04a.zpt,480,256,medium,0.92,11.80,97%
+a7be5bdf88aefbd4,event/n008.har,n008_05a.zpt,480,256,medium,0.99,12.14,97%
+08bfd8d5d5fc2d39,event/n008.har,n008_06a.zpt,480,256,medium,0.78,8.79,98%
+9168dd8138b2e7b2,event/n008.har,n008_09a.zpt,480,272,medium,0.69,11.24,98%
+c3fab55a938e2add,event/n008.har,n008_10a.zpt,480,272,medium,0.85,14.42,98%
+b78bfded95505005,event/n008.har,n008_11a.zpt,480,272,medium,0.80,13.63,98%
+152c9efb9911dba6,event/n008.har,n008_13a.zpt,480,256,medium,0.98,14.60,97%
+97d95b5966b6c7ce,event/n009.har,n009_01a.zpt,480,256,medium,0.90,11.58,97%
+93d2461534a9283d,event/n009.har,n009_02a.zpt,480,272,medium,0.72,10.97,97%
+94d3898e16c0cb72,event/n009.har,n009_03a.zpt,480,256,medium,0.88,10.75,96%
+665ae6fd7ae29b0b,event/n009.har,n009_04a.zpt,480,256,medium,0.86,13.23,98%
+252e32ddc573583d,event/n009.har,n009_04b.zpt,480,256,medium,0.92,13.04,97%
+6fd28bdfa5cdbe31,event/n009.har,n009_04c.zpt,480,256,medium,0.89,13.18,97%
+011a5c823adbfd21,event/n009.har,n009_04d.zpt,480,256,medium,0.85,12.65,98%
+b002ca25252479c6,event/n010.har,n010_01a.zpt,480,256,medium,0.90,10.94,97%
+5ce3741fd14222cf,event/n010.har,n010_02a.zpt,480,256,medium,0.77,11.63,98%
+b9ffa72ef27232e8,event/n010.har,n010_03a.zpt,480,256,medium,0.79,9.75,98%
+098a5b957c536322,event/n010.har,n010_04a.zpt,480,256,medium,0.85,12.52,97%
+a951c597604e8a83,event/n010.har,n010_05a.zpt,480,256,medium,0.79,9.94,97%
+ce463ff5bcfac867,event/n010.har,n010_07a.zpt,480,256,medium,0.78,9.94,97%
+683f5ad9e284c9a3,event/n010.har,n010_08a.zpt,480,256,medium,0.80,10.32,97%
+671a6cd5aed515c8,event/n011.har,n011_01a.zpt,480,256,medium,0.74,12.58,98%
+e79922f685ffe635,event/n011.har,n011_02a.zpt,480,256,medium,0.91,12.12,98%
+f5ac926b811741ba,event/n011.har,n011_03a.zpt,480,256,medium,0.90,11.19,96%
+ff3888c610e17891,event/n011.har,n011_04a.zpt,480,256,medium,0.82,16.11,98%
+d5e3c766667d3e5c,event/n012.har,n012_01a.zpt,480,256,medium,0.87,11.41,97%
+222e4c37b9426f3a,event/n012.har,n012_02a.zpt,480,256,medium,0.77,8.69,97%
+154e67c043a99a08,event/n012.har,n012_03a.zpt,480,256,medium,0.94,11.82,97%
+d64e9ec510054abc,event/n012.har,n012_05a.zpt,480,256,medium,0.81,9.97,97%
+d27ff6765a452788,event/n012.har,n012_06a.zpt,480,256,medium,0.82,11.19,97%
+87dea5a5f3100e62,event/n012.har,n012_07a.zpt,480,256,medium,0.79,23.34,99%
+0c0663a490593be8,event/n013.har,n013_01a.zpt,480,256,medium,0.83,11.66,97%
+2e235133e60c66e1,event/n013.har,n013_02a.zpt,480,256,medium,0.90,11.06,97%
+0bf4cd284229c403,event/n013.har,n013_03a.zpt,480,272,medium,0.55,11.19,99%
+f009761335a74190,event/n013.har,n013_04a.zpt,480,272,medium,0.79,12.25,97%
+e79d7b4a8365904e,event/n013.har,n013_05a.zpt,480,256,medium,0.90,12.01,97%
+98f17c0a919b38f6,event/n013.har,n013_06a.zpt,480,256,medium,0.88,11.90,97%
+aab89f2ef9cb5cd2,event/n013.har,n013_07a.zpt,480,256,medium,0.68,10.20,97%
+f53f11c00dd48220,event/n013.har,n013_08a.zpt,480,256,medium,0.77,10.36,97%
+44d85416b5819266,event/n013.har,n013_08b.zpt,480,256,medium,0.77,10.40,97%
+f1e4d8f699379123,event/n013.har,n013_09a.zpt,480,272,medium,0.76,15.62,98%
+459e0499503c8b1d,event/n014.har,n014_01a.zpt,480,256,medium,0.83,10.88,97%
+1baf9690a86d20d3,event/n014.har,n014_02a.zpt,480,256,medium,0.99,12.99,97%
+dac04153c61308b2,event/n014.har,n014_03a.zpt,480,256,medium,0.90,12.60,97%
+4a9c2edafcaec099,event/n014.har,n014_04a.zpt,480,272,medium,0.77,14.04,98%
+fecaa5fab51a4a20,event/n014.har,n014_05a.zpt,480,256,medium,0.88,12.16,97%
+10eca76ac8a2bc60,event/n015.har,n015_01b.zpt,480,256,medium,0.92,13.85,98%
+5bf741124ba60bea,event/n015.har,n015_02a.zpt,480,256,medium,0.88,12.46,97%
+8b7b41b358ed8271,event/tev0101.har,s001_03a.zpt,480,272,medium,0.31,6.20,99%
+476088a6a0bbb167,event/tev0101.har,s001_04a.zpt,480,272,medium,0.67,14.14,99%
+ae194ed88fad9bc6,event/tev0101.har,s001_05a.zpt,480,272,medium,0.90,12.60,98%
+0371f0ecd325a1b2,event/tev0101.har,s001_06a.zpt,480,272,medium,0.72,11.72,98%
+fd8a3488300527f2,event/tev0101.har,s001_10a.zpt,480,272,medium,0.47,11.57,99%
+cd7c4eea0eab6c4e,event/tev0101.har,t010101 .zpt,480,272,medium,0.77,11.76,98%
+20899a95159c0852,event/tev0101.har,t010102 .zpt,480,272,medium,0.77,19.86,100%
+d123a7ccc7b6b40d,event/tev0101.har,t010103 .zpt,480,272,medium,0.78,10.57,98%
+1a45d48e686e6a63,event/tev0101.har,t010104 .zpt,480,272,medium,0.56,8.04,98%
+1429ea5366d49101,event/tev0101.har,t010105 .zpt,480,272,medium,0.82,15.51,98%
+6d1a5790067df041,event/tev0206.har,map73a  .zpt,480,272,medium,0.71,10.01,98%
+9c0258507333e480,event/tev0207.har,fm017a  .zpt,480,272,none,0.34,2.57,98%
+43973cec0eb1c4a1,event/tev0215.har,t020201 .zpt,480,272,medium,1.20,19.03,98%
+173791cb9d6e2220,event/tev0301.har,t030101 .zpt,480,272,medium,0.55,7.60,98%
+5d2cd903cd68d206,event/tev0302.har,t030201 .zpt,480,272,medium,0.49,17.41,100%
+9a32289e674d8337,event/tev0302.har,t030202 .zpt,480,272,medium,0.50,5.11,97%
+0a1c226241754c0c,event/tev0402.har,t040201 .zpt,480,272,medium,0.61,9.05,99%
+3656e0545cdad3a0,event/tev0403.har,t040302 .zpt,480,272,medium,0.46,6.40,99%
+db718b32165b3797,event/tev0405.har,t040501 .zpt,480,272,medium,0.84,13.65,99%
+de596a1ef56841e5,event/tev0405.har,t040701 .zpt,480,272,medium,1.01,15.75,98%
+b09b5e20517bda16,event/tev0411.har,t041101 .zpt,480,272,medium,0.56,7.25,99%
+b236cddded07133d,event/tev0411.har,t041102 .zpt,480,272,medium,0.50,7.88,99%
+3d00d5df5dee99f0,event/tev0411.har,t041103 .zpt,480,272,medium,0.50,6.66,98%
+9785186940a862e2,event/tev0501.har,t050101 .zpt,480,272,medium,0.51,9.32,98%
+becc15fec6792ac3,event/tev0501.har,t050201 .zpt,480,272,medium,0.48,15.85,100%
+57c992cd8ff9ebd0,event/tev0501.har,t050202 .zpt,480,272,medium,0.45,4.39,98%
+a4337f04b82a2128,event/tev0503.har,ev033102.zpt,480,272,medium,0.72,8.52,98%
+971f6004dc648a7d,event/tev0506.har,f007_02a.zpt,480,272,medium,0.43,4.56,97%
+3355e0f4988d844d,event/tev0506.har,f013_08a.zpt,480,272,medium,0.36,7.52,100%
+0d371597dcf32802,event/tev0506.har,f013_09a.zpt,480,272,medium,0.45,6.64,99%
+5629c8494d70659f,event/tev0506.har,t050601 .zpt,480,272,medium,0.48,8.49,105%
+f5ff55e388de4e45,event/tev0506.har,t050602 .zpt,480,272,medium,0.47,7.60,100%
+e122fda0b683a1d1,event/tev1003.har,t100301 .zpt,480,272,medium,0.60,6.05,98%
+dd0e97f74304894e,event/tev1004.har,t100402 .zpt,480,272,medium,0.37,9.55,100%
+79ccd82fc7ac32cb,event/tev1101.har,t110201 .zpt,480,272,medium,0.50,10.27,99%
+c53ffd2ad4bf0561,event/tev1201.har,t120101 .zpt,480,272,medium,2.41,18.07,96%
+6d08ff4984b305d1,event/tev1206.har,t120601 .zpt,480,272,medium,0.37,7.82,100%
+44329328f5962a8a,event/tev1305.har,t130501 .zpt,480,272,medium,0.40,5.86,98%
+9d2742115113e60c,event/tev1309.har,t130102 .zpt,480,272,medium,0.63,12.63,98%
+8c4214005bf3db15,event/tev1309.har,t131001 .zpt,480,272,medium,0.41,4.99,98%
+7df53a89b3f64891,event/tev1403.har,t140301 .zpt,480,272,medium,0.53,6.69,98%
+d8fc8dd01a641a43,event/tev1403.har,t140302 .zpt,480,272,medium,0.59,6.73,98%
+125f810d0204fa62,event/tev1405.har,t140501 .zpt,480,272,medium,0.67,10.45,99%
+ab53b53b34a53095,event/tev1503.har,b001_01a.zpt,480,272,medium,0.37,4.30,98%
+d3aeffbd53fdbf5d,event/tev1503.har,t150602 .zpt,480,272,medium,0.42,2.38,103%
+28fd1b2660bea24a,event/tev1505.har,t150501 .zpt,480,272,medium,0.68,9.46,98%
+72a40bf14e16125b,event/tev1506.har,t150601 .zpt,480,272,medium,0.74,12.52,99%
+e0c4884350ab4daf,event/tev1507.har,t150701 .zpt,480,272,medium,0.33,4.41,99%
+cb8466fd8f9427f8,event/tev1601.har,ev033112.zpt,480,272,medium,0.31,5.75,99%
+217d24602dac36b1,event/tev1603.har,t160301 .zpt,480,272,medium,0.39,11.31,99%
+01a71a174b573b1f,event/tev1801.har,s004_01a.zpt,480,272,medium,0.50,5.19,97%
+8633e71d1d6cd609,event/tev1804.har,t180401 .zpt,480,272,medium,0.35,2.71,95%
+07ab75dd254fb66d,event/tev1804.har,t180402 .zpt,480,272,medium,0.29,2.73,97%
+fb6aa321a932c1da,event/tev1903.har,t190301 .zpt,480,272,medium,0.47,4.84,98%
+fa3e614bba63f022,event/tev1903.har,t190302 .zpt,480,272,medium,0.53,7.08,98%
+eaf3187e388a7ea4,event/tev1904.har,a007_06a.zpt,480,272,medium,0.36,8.83,99%
+5c1eea7261b64bbe,event/tev1904.har,t190401 .zpt,480,272,medium,0.44,4.79,98%
+34791016437cc742,event/tev1904.har,t190402 .zpt,480,272,medium,0.45,3.72,96%
+1725d79512afec5d,event/tev1904.har,t190403 .zpt,480,272,medium,0.22,3.76,100%
+a56c4bfa29b99b73,event/tev1904.har,t190404 .zpt,480,272,medium,0.44,8.88,99%
+c5726ed4abe8a227,event/tev1904.har,t190405 .zpt,480,272,medium,0.48,4.72,98%
+565e13d825e3e117,event/tev1904.har,t190406 .zpt,480,272,medium,0.49,4.69,98%
+d8d2c148e673e3a4,event/tev1904.har,t190407 .zpt,480,272,medium,0.64,5.62,98%
+f5447c20f93173ea,event/tev1905.har,t190501 .zpt,480,272,medium,0.67,7.25,97%
+50184b509766be83,event/tev1905.har,t190502 .zpt,480,272,medium,0.44,7.69,99%
+7e7a15dfb11c9ff5,face/f01_12.har,f01_12_1.hpt,282,320,medium,0.26,6.95,99%
+ed9209e427704b0f,face/f01_12.har,f01_12_2.hpt,160,180,medium,0.56,15.60,99%
+4420c6fe60ae843a,face/f01_20.har,f01_20_1.hpt,282,320,medium,0.23,2.86,100%
+e80c051800a59e0d,face/f01_21.har,f01_21_1.hpt,282,320,medium,0.45,5.57,99%
+d59fa7c753c71d3c,face/f01_22.har,f01_22_1.hpt,282,320,medium,0.43,5.24,99%
+0441464506de4350,face/f01_23.har,f01_23_1.hpt,282,320,medium,0.60,7.43,98%
+5402ee9f625ba510,face/f01_24.har,f01_24_1.hpt,282,320,medium,0.98,11.87,99%
+89e8f32482f88afb,face/f01_25.har,f01_25_1.hpt,282,320,none,0.56,11.87,99%
+333e771713eb5c3d,face/f01_26.har,f01_26_1.hpt,282,320,none,0.83,16.30,100%
+d09734520a2afc39,face/f02_20.har,f02_20_1.hpt,282,320,medium,0.32,3.35,101%
+2441c2bf61d987a2,face/f02_21.har,f02_21_1.hpt,282,320,medium,0.46,5.88,98%
+4e0e2e6e6bd1a1d2,face/f02_22.har,f02_22_1.hpt,282,320,medium,0.43,5.39,99%
+c9d2c9c9f740090c,face/f02_23.har,f02_23_1.hpt,282,320,medium,0.60,7.85,98%
+0a0ca92a2f7a99ab,face/f02_24.har,f02_24_1.hpt,282,320,medium,1.07,13.41,99%
+43275ef381e16a51,face/f02_25.har,f02_25_1.hpt,282,320,none,0.60,13.11,99%
+92ee62b343dd275b,face/f02_26.har,f02_26_1.hpt,282,320,none,0.90,17.94,100%
+5fc257fb637d85f2,face/f03_12.har,f03_12_1.hpt,282,320,medium,0.33,4.10,99%
+9216a9d191cf7f48,face/f03_12.har,f03_12_2.hpt,160,180,medium,0.67,15.96,99%
+6835543bfc9fa3ba,face/f03_20.har,f03_20_1.hpt,282,320,medium,0.23,3.16,100%
+d5318ec2d2da6aab,face/f03_21.har,f03_21_1.hpt,282,320,medium,0.43,5.53,98%
+95c36572845a3160,face/f03_22.har,f03_22_1.hpt,282,320,medium,0.41,4.89,99%
+42248ff1f4a6801c,face/f03_23.har,f03_23_1.hpt,282,320,medium,0.56,7.15,99%
+77d39079752437d5,face/f03_24.har,f03_24_1.hpt,282,320,medium,1.53,10.38,97%
+668bfaa52897be41,face/f03_25.har,f03_25_1.hpt,282,320,none,0.53,11.25,99%
+293a97611a7a9332,face/f03_26.har,f03_26_1.hpt,282,320,none,0.75,14.16,100%
+c6253012d4d78f0a,face/f08_13.har,f08_13_1.hpt,282,320,medium,0.26,5.35,99%
+d9fb5c8b18020749,face/f08_13.har,f08_13_2.hpt,160,180,medium,0.59,14.77,99%
+f8ec65c3355446a5,face/f10_12.har,f10_12_1.hpt,282,320,medium,0.27,6.40,99%
+58b806854fbd7df1,face/f10_12.har,f10_12_2.hpt,160,180,medium,0.71,17.26,99%
+facccbe0631d9b79,face/f13_10.har,f13_10_1.hpt,282,320,medium,0.26,4.79,99%
+0dad81e78f122bbf,face/f13_10.har,f13_10_2.hpt,160,180,medium,0.55,15.21,99%
+a59a465f7afe8939,face/f13_11.har,f13_11_1.hpt,282,320,medium,0.26,4.79,99%
+cbe190bebc9d270a,face/f13_11.har,f13_11_2.hpt,160,180,medium,0.57,14.15,99%
+228a169198dee165,face/f13_12.har,f13_12_1.hpt,282,320,medium,0.23,5.04,99%
+e50cfdde462fa63a,face/f13_12.har,f13_12_2.hpt,160,180,medium,0.66,15.91,99%
+1b7a21198f5d2a2e,face/f13_20.har,f13_20_1.hpt,282,320,medium,0.27,3.12,100%
+4494a19668fdb2e9,face/f13_21.har,f13_21_1.hpt,282,320,medium,0.46,5.62,98%
+af399411ba821a56,face/f13_22.har,f13_22_1.hpt,282,320,medium,0.45,5.44,99%
+d9246721f659517c,face/f13_23.har,f13_23_1.hpt,282,320,medium,0.67,6.09,99%
+3450e122a9fd3363,face/f13_24.har,f13_24_1.hpt,282,320,medium,1.19,11.02,98%
+450619b48101ef7b,face/f13_25.har,f13_25_1.hpt,282,320,none,0.58,12.42,99%
+e1dcf59cd40adecc,face/f13_26.har,f13_26_1.hpt,282,320,none,0.80,15.73,100%
+b8928a18466124f5,face/f15_04.har,f15_04_1.hpt,282,320,medium,0.80,9.55,98%
+69292e4d4b5aa670,face/f15_04.har,f15_04_2.hpt,160,180,medium,0.65,16.48,99%
+4543e5b8a8a84eea,face/f15_09.har,f15_09_1.hpt,282,320,medium,0.72,8.28,98%
+9921932012841438,face/f15_09.har,f15_09_2.hpt,160,180,medium,0.52,13.69,99%
+aa449a5456d9c55a,face/f15_20.har,f15_20_1.hpt,282,320,medium,0.26,3.48,100%
+a6883c0b4f379a54,face/f15_21.har,f15_21_1.hpt,282,320,medium,0.51,6.17,98%
+5e504ffaa12cff2b,face/f15_22.har,f15_22_1.hpt,282,320,medium,0.48,5.72,99%
+ddbe29f977a43da3,face/f15_23.har,f15_23_1.hpt,282,320,medium,0.69,8.44,99%
+54e35d4d648e76e7,face/f15_24.har,f15_24_1.hpt,282,320,medium,1.10,13.33,99%
+26352f5e04555989,face/f15_25.har,f15_25_1.hpt,282,320,none,0.61,13.00,99%
+e7cdfcf43b614257,face/f15_26.har,f15_26_1.hpt,282,320,none,0.94,18.30,100%
+0a75271cd7509f1b,face/f15_30.har,f15_30_2.hpt,160,180,medium,0.00,0.00,100%
+24168d85600ccda1,face/f16_10.har,f16_10_2.hpt,160,240,medium,0.71,16.40,99%
+54d97a143773efa2,game/cmnbtn.har,btn     .zpt,64,16,medium,1.15,23.48,101%
+bd5ebdb9cc99e9de,game/dogma.har,dogma_a1.hpt,480,256,none,0.36,2.21,98%
+974b3a9708a745aa,game/dogma.har,dogma_a2.hpt,480,256,none,0.39,2.73,98%
+4444d8136722c02e,game/dogma.har,dogma_a3.hpt,480,256,none,0.37,3.17,98%
+cbb4a07eff5303d5,game/dogma.har,dogma_a4.hpt,480,256,medium,0.44,3.25,95%
+ca51efc28617fdf8,game/dogma.har,dogma_a5.hpt,480,256,none,0.35,3.20,98%
+e0a6eb454695f0a4,game/dogma.har,dogma_a6.hpt,480,256,medium,0.45,2.71,96%
+e7eb1fc3997ebae0,game/dogma.har,dogma_a7.hpt,480,256,medium,0.47,5.86,98%
+f9bde899aaa2d4dd,game/dogma.har,dogma_a8.hpt,480,256,medium,0.44,4.83,97%
+b9e282993fd866e4,game/dogma.har,dogma_a9.hpt,480,256,medium,0.46,5.23,97%
+648ca2eafac428da,game/dogma.har,dogma_b1.hpt,480,256,none,0.38,2.16,98%
+9f1d8f269b11417a,game/dogma.har,dogma_b2.hpt,480,256,medium,0.49,5.14,98%
+d8ed9efdeb8c5bfe,game/dogma.har,dogma_b3.hpt,480,256,medium,0.18,1.77,101%
+6ca8372fe4004f06,game/dogma.har,dogma_c1.hpt,480,256,medium,0.53,5.13,98%
+e5957f5cfe3d9e84,game/dogma.har,dogma_d1.hpt,480,256,none,0.28,2.97,98%
+0ce32efc8d2f3772,game/dogma.har,dogma_e1.hpt,512,256,none,0.27,4.11,99%
+ba6fdea3d8b4f43f,game/dogma.har,dogma_f1.hpt,512,256,none,0.31,2.98,99%
+90437ccad502cd4b,game/dogma.har,dogma_g1.hpt,512,256,medium,0.45,4.41,96%
+e39832766c79bf16,game/dogma.har,dogma_h1.hpt,512,256,medium,0.48,5.65,97%
+8143da96b22c2082,game/dogma.har,dogma_i1.hpt,512,256,medium,0.42,4.48,97%
+3343128ac9ee6830,game/dogma.har,dogma_j1.hpt,512,256,medium,0.42,0.98,76%
+66eabffac61b4054,game/dogma.har,dogma_k1.hpt,480,256,none,0.35,1.86,98%
+070478930e506fbc,game/endbg.har,endbg   .hpt,256,256,medium,0.56,5.34,100%
+e8cca905702b3829,game/free.har,arrow01 .zpt,22,22,medium,0.02,0.00,288627%
+51c521e966371187,game/free.har,arrow02 .zpt,22,22,medium,0.08,1.70,100%
+9ddedb307bdde011,game/free.har,arrow03 .zpt,22,22,medium,0.00,0.00,94095%
+9275a77cfcd4fe2f,game/free.har,arrow04 .zpt,22,22,medium,0.00,0.00,100%
+bbd749149a171728,game/free.har,arrow05 .zpt,22,22,medium,0.04,0.89,101%
+538074b2885ce607,game/free.har,arrow06 .zpt,22,22,medium,0.07,0.85,102%
+d44be733a5a92c3b,game/free.har,arrow07 .zpt,22,22,medium,0.00,0.00,100%
+618f33a29b5bf2cc,game/free.har,btl_kaiw.zpt,482,160,medium,0.13,2.00,103%
+9cc970e106bd8581,game/free.har,button01.zpt,22,22,medium,0.70,29.37,100%
+459440a0ef305230,game/free.har,button02.zpt,22,22,medium,0.59,15.91,101%
+7f4687d1f3f00ca4,game/free.har,button03.zpt,22,22,medium,1.25,31.63,102%
+4af329f69338d97a,game/free.har,button04.zpt,22,22,medium,0.68,21.34,100%
+d407204c1e9ec530,game/free.har,fs_00_01.zpt,80,100,medium,0.78,19.22,100%
+5f97e961cbaf933e,game/free.har,fs_01_01.zpt,80,100,medium,0.99,23.87,99%
+d05f33836cb27e69,game/free.har,fs_02_01.zpt,80,100,medium,2.33,26.03,99%
+ec60e1f211135c75,game/free.har,fs_03_01.zpt,80,100,medium,1.95,26.11,99%
+e39b0337ae154c60,game/free.har,fs_04_01.zpt,80,100,medium,1.94,27.30,100%
+3bf71b8db0775d55,game/free.har,fs_05_01.zpt,80,100,medium,1.08,26.13,99%
+493d5bce0f43896c,game/free.har,fs_06_01.zpt,80,100,medium,2.09,26.21,99%
+726bb2b7b10ae02b,game/free.har,fs_07_01.zpt,80,100,medium,2.23,23.58,99%
+e364cbc7a2231bf6,game/free.har,fs_08_01.zpt,80,100,medium,1.06,24.16,100%
+cb75965b444e5589,game/free.har,fs_09_01.zpt,80,100,medium,1.05,27.90,99%
+5a8971387dc487a0,game/free.har,fs_10_01.zpt,80,100,medium,0.99,24.15,100%
+d7cb4a1373d4270b,game/free.har,fs_11_01.zpt,80,100,medium,1.04,24.87,99%
+de213f38054d9b38,game/free.har,fs_12_01.zpt,80,100,medium,1.10,25.33,100%
+1f9b397100188023,game/free.har,fs_13_01.zpt,80,100,medium,0.90,21.80,100%
+836a6a6ec11eccaa,game/free.har,fs_14_01.zpt,80,100,medium,1.54,24.14,100%
+51527e83b88e40ca,game/free.har,fs_15_01.zpt,80,100,medium,2.16,23.29,100%
+62a592929d29f906,game/free.har,fs_16_01.zpt,80,100,medium,1.24,31.13,100%
+013a2bad69c7703d,game/free.har,fs_17_01.zpt,80,100,medium,1.31,24.86,100%
+0285597626ea78cc,game/free.har,fs_18_01.zpt,80,100,medium,1.43,22.88,100%
+fbd0dec1f4a63cc3,game/free.har,fs_19_01.zpt,80,100,medium,1.24,24.59,100%
+cc1d8024278cad27,game/free.har,mface   .zpt,192,224,medium,1.86,38.63,100%
+bf27886e78f7d032,game/free.har,rela00  .zpt,288,144,medium,1.74,15.77,100%
+e6184b14e0e07275,game/free.har,rela02  .zpt,292,214,medium,0.28,8.23,102%
+186996fcb3665bbd,game/free.har,rela03  .zpt,454,156,medium,0.19,5.32,102%
+44f1058e7f4cc8e9,game/free.har,sys05   .zpt,296,96,medium,0.00,0.00,126%
+5b38492b22880901,game/free.har,sys07   .zpt,88,32,medium,1.37,32.18,101%
+8c256f73e560edbb,game/free.har,sys08   .zpt,56,24,medium,1.38,29.39,100%
+f998ea56d24d2ef1,game/free.har,sys09   .zpt,482,64,medium,0.23,8.39,102%
+f252f2b4aec63631,game/free.har,sys10   .zpt,176,104,medium,0.72,17.89,102%
+7ecf1418f86bcc18,game/gmkobj1.har,liv_02  .hpt,256,256,medium,0.40,5.86,98%
+674628f17d05e1ce,game/gmkobj1.har,liv_03  .hpt,256,256,medium,0.65,9.57,99%
+449b27cf881b689f,game/gmkobj1.har,liv_06  .hpt,128,128,medium,0.35,3.09,99%
+e33cb37fac218e38,game/gmkobj1.har,liv_09  .hpt,128,64,medium,0.42,4.29,99%
+760cf560bee8eeef,game/gmkobj1.har,stv_01  .hpt,128,64,medium,0.45,4.19,97%
+c448f2a862b51869,game/gmkobj1.har,stv_02  .hpt,128,64,medium,0.44,4.69,97%
+54208203e11e9a81,game/gmkobj1.har,stv_03  .hpt,128,64,medium,0.44,5.57,98%
+695e9d8022ec1e55,game/gmkobj1.har,stv_04  .hpt,128,64,medium,0.45,5.99,98%
+837491e9a68ef370,game/gmkobj1.har,stv_05  .hpt,128,64,medium,0.45,6.44,98%
+8a810fa6bec46b87,game/gmkobj1.har,stv_06  .hpt,128,64,medium,0.44,7.33,98%
+3e4ec705a600b126,game/gmkobj1.har,stv_07  .hpt,128,64,medium,0.46,8.31,99%
+c0b7ae2a67a71732,game/gmkobj1.har,stv_08  .hpt,128,64,medium,0.46,9.00,99%
+7c417c5f89eaf089,game/gmkobj1.har,stv_09  .hpt,128,64,medium,0.44,9.68,99%
+058d483bcc2b6946,game/gmkobj1.har,stv_10  .hpt,128,64,medium,0.42,10.63,99%
+d438f757179b4bab,game/gmkobj1.har,tv_01   .hpt,128,64,medium,0.56,4.33,96%
+98f442199a1510b1,game/ja.har,b_a00   .hpt,512,56,medium,0.25,6.05,99%
+bab7c6158cd5cdc0,game/ja.har,b_e     .hpt,512,56,medium,0.30,6.22,100%
+b0fda635c5f559e5,game/ja.har,b_e01   .hpt,170,56,medium,0.20,3.95,98%
+eeb2f5d9a7364d1c,game/ja.har,b_ja    .hpt,150,56,medium,0.18,3.14,98%
+2ca55fc6b49bf2f9,game/ja.har,b_stat0 .hpt,200,31,none,0.21,2.02,96%
+288917fdb63401c2,game/ja.har,b_stat1 .hpt,200,31,none,0.17,1.87,96%
+75cd027841b3c3ef,game/ja.har,f013_11a.hpt,480,272,medium,0.54,18.41,100%
+d88d376af00f249a,game/ja.har,f013_11b.hpt,480,272,medium,0.45,15.49,100%
+4a8d652a2deb510a,game/ja.har,f013_11c.hpt,480,272,medium,0.43,12.83,101%
+633ae77ba5749a48,game/ja.har,f013_11d.hpt,480,272,medium,0.33,9.92,101%
+2a52177067ff6b0b,game/ja.har,f013_12a.hpt,480,272,none,0.37,3.16,99%
+8fb24b62a050f84b,game/ja.har,f013_13a.hpt,480,272,medium,0.41,4.43,97%
+dc6bf16c4790110f,game/ja.har,f013_13b.hpt,480,272,medium,0.39,4.43,97%
+e243891d31268a54,game/ja.har,guide   .hpt,96,40,medium,1.68,24.07,99%
+fbefdc09ded2d6b6,game/ja.har,ja_map00.hpt,256,256,medium,0.73,19.54,100%
+610a2450ea494401,game/ja.har,ja_map01.hpt,256,256,medium,0.66,16.96,100%
+2e026266667b640d,game/ja.har,ja_map02.hpt,256,256,medium,0.72,16.58,100%
+67c8e81ca9961328,game/ja.har,ja_map03.hpt,256,256,medium,0.72,18.30,100%
+195b11dc583e64c4,game/ja.har,ja_map04.hpt,256,256,medium,0.71,16.97,100%
+bfcade7c35c6c7a8,game/ja.har,ja_map05.hpt,256,256,medium,0.70,16.71,100%
+fdfa21674008b0c2,game/ja.har,ja_map06.hpt,256,256,medium,0.75,18.52,100%
+9a9acf7913554141,game/ja.har,ja_map07.hpt,256,256,medium,0.70,17.70,100%
+8872ed83c794fab1,game/myroom.har,myroom01.zpt,512,448,medium,0.26,0.55,103%
+7e65ec7df4d9ce14,game/myroom.har,myroom02.zpt,512,448,medium,0.11,0.20,130%
+70f6f8a5b041e944,game/nervback.har,nervbg0 .hpt,128,128,medium,0.57,11.27,100%
+009c74e1f0b93f40,game/nervback.har,nervbg0 .hpt,128,128,medium,0.76,5.48,101%
+32eb63114e22a38e,game/nervback.har,nervbg1 .hpt,128,128,medium,0.51,14.82,99%
+427669e8acde8d9d,game/nervback.har,nervbg1 .hpt,128,128,medium,0.35,6.59,102%
+858fbf05f95d83b3,game/nervback.har,nervbg2 .hpt,128,128,medium,0.58,11.31,100%
+4697a4981bab323c,game/nervmap.har,wmap08a .zpt,192,136,medium,0.98,13.46,99%
+0cdffb4f8e70139f,game/nervmap.har,wmap09a .zpt,192,136,medium,1.29,19.49,99%
+e983c57456a6f61a,game/nervmap.har,wmap10a .zpt,192,136,medium,0.85,10.80,98%
+a82a8cd018bba9f8,game/nervmap.har,wmap11a .zpt,192,136,medium,1.12,14.89,98%
+de4e1c842165f2c5,game/nervmap.har,wmap12a .zpt,192,136,medium,1.15,17.92,98%
+52018c6885ee28ce,game/nervmap.har,wmap13a .zpt,192,136,medium,1.07,15.12,98%
+d227ec675856cdd4,game/nervmap.har,wmap14a .zpt,192,136,medium,1.15,18.84,98%
+06c72ecdc07c14c1,game/nervmap.har,wmap17a .zpt,192,136,medium,0.95,10.85,97%
+c0eda1f18f242a2a,game/nervmap.har,wmap18a .zpt,192,136,medium,0.89,12.00,99%
+07966c880a36d433,game/nervmap.har,wmap26a .zpt,192,136,medium,1.29,17.71,99%
+ada908a0123a24d2,game/nervmap.har,wmap26b .zpt,192,136,medium,1.15,14.97,99%
+2b87bfcc6bd23664,game/nervmap.har,wmap28a .zpt,192,136,medium,0.67,11.54,102%
+606aa74c8176b25d,game/nervmap.har,wmap31a .zpt,192,136,medium,1.56,25.21,98%
+3d57fc7cbaaefbe6,game/nervmap.har,wmap51a .zpt,192,136,medium,1.41,20.99,99%
+d7df2d5ddec651c6,game/nervmap.har,wmap52a .zpt,192,136,medium,1.22,17.67,99%
+41bc9b35066197e5,game/nervmap.har,wmap53a .zpt,192,136,medium,1.11,16.09,99%
+7e012b79b5e5976e,game/nervmap.har,wmap54a .zpt,192,136,medium,1.17,17.43,99%
+a9a6c5cbbba2dc10,game/nervmap.har,wmap73a .zpt,192,136,medium,1.27,20.09,98%
+9ca5efc4091f2277,game/nervmap.har,wmap74a .zpt,192,136,medium,1.17,19.63,99%
+75f7ec46ddac0037,game/nervmap.har,wmap75a .zpt,192,136,medium,1.12,17.53,98%
+4e2c5d97a54f86b8,game/nervmap.har,wmap76a .zpt,192,136,medium,1.17,18.41,98%
+50cf66c057071670,game/pulse.har,pulse02 .zpt,176,136,medium,0.37,6.03,100%
+ddd92533864857c5,game/pulse.har,pulse03 .zpt,482,56,medium,0.36,7.57,101%
+963916ceab46b489,game/shop.har,conframe.zpt,92,48,medium,0.20,5.81,101%
+693dabbeaad77011,game/shop.har,nervback.zpt,512,448,medium,0.09,0.72,104%
+86bf375e09e9ed5d,game/staff01.har,titlebg .hpt,256,256,medium,0.19,4.25,98%
+c738f1c38f8085a2,game/system.har,90000fff.zpt,32,32,medium,0.00,0.00,100%
+580c113c76135dba,game/system.har,btn00   .hpt,20,20,medium,1.69,36.77,100%
+129c2e5ccd1fb006,game/system.har,btn01   .hpt,20,20,medium,1.91,35.40,100%
+4ca9d9a3a40b09f2,game/system.har,btn02   .hpt,20,20,medium,1.73,37.89,101%
+fe976c1731dc72ef,game/system.har,btn03   .hpt,20,20,medium,2.18,37.29,101%
+9bb537a43ff012af,game/system.har,tuto2   .hpt,400,80,medium,0.64,18.14,101%
+4f10a6634fc770dc,game/system.har,tuto3   .hpt,322,70,medium,0.28,9.06,102%
+a18581dd6e947e1d,game/title.har,10th    .hpt,480,272,medium,0.07,4.61,100%
+f78ff84c81ed5006,game/title.har,alfa    .hpt,480,272,medium,0.20,6.24,101%
+e51513fe53fbbe92,game/title.har,bandai  .hpt,118,115,medium,0.93,21.37,101%
+77d620df1104a2d3,game/title.har,scn02   .hpt,272,56,medium,0.26,19.75,100%
+5665faf0ce536ab8,game/title.har,scn_c01 .hpt,248,282,medium,0.40,11.56,99%
+8b20e355904c9dbc,game/title.har,scn_c02 .hpt,248,282,medium,0.60,16.33,99%
+b59ea426f842a866,game/title.har,scn_c03 .hpt,248,282,medium,0.47,12.49,99%
+cca94a3289dcb82e,game/title.har,scn_c04 .hpt,248,282,medium,0.58,16.68,99%
+0da9e329294ac082,game/title.har,scn_c05 .hpt,248,282,medium,0.40,13.60,99%
+acb929deb0a31b3b,game/title.har,scn_c06 .hpt,248,282,medium,0.47,14.66,99%
+5aa1b4e2c9351229,game/title.har,scn_c07 .hpt,248,282,medium,0.56,15.38,99%
+8f2a0d56dc445d9f,game/title.har,scn_c08 .hpt,248,282,medium,0.46,12.63,99%
+96ea1e9647d21243,game/title.har,scn_c09 .hpt,248,282,medium,0.48,14.29,99%
+372584e2d7373773,game/title.har,scn_c10 .hpt,248,282,medium,0.51,14.30,99%
+ca560ac686e377f7,game/title.har,scn_c11 .hpt,248,282,medium,0.46,13.08,99%
+1cda96e9babc09ca,game/title.har,scn_c12 .hpt,248,282,medium,0.47,14.10,99%
+a0923b2239e8c605,game/title.har,scn_c13 .hpt,248,282,medium,0.43,12.94,99%
+0707309cefbb20d0,game/title.har,scn_c14 .hpt,248,282,medium,0.46,13.05,99%
+1328af8af0b5fb55,game/title.har,scn_c15 .hpt,248,282,medium,0.56,13.86,99%
+f29d8056a7ccc44f,game/title.har,scn_c16 .hpt,248,282,medium,0.35,9.77,100%
+c09e0ec5c5d3690d,game/title.har,scn_n01 .hpt,248,282,medium,0.42,11.69,99%
+f870fc85c1d2fb14,game/title.har,scn_n02 .hpt,248,282,medium,0.59,16.38,99%
+03ab66f1bd61b211,game/title.har,scn_n03 .hpt,248,282,medium,0.57,12.56,99%
+285ecc51269c3dfb,game/title.har,scn_n04 .hpt,248,282,medium,0.59,16.70,99%
+22000e2387c5896d,game/title.har,scn_n05 .hpt,248,282,medium,0.40,13.68,100%
+739eaa37f4096610,game/title.har,scn_n06 .hpt,248,282,medium,0.47,14.45,99%
+a79e9bc5d7477b79,game/title.har,scn_n07w.hpt,248,282,medium,0.59,15.52,99%
+f1eab2779cdc0347,game/title.har,scn_n08 .hpt,248,282,medium,0.47,12.43,99%
+fc41927b2a3c41de,game/title.har,scn_n09 .hpt,248,282,medium,0.54,14.99,99%
+6c76f849d63f52e8,game/title.har,scn_n10 .hpt,248,282,medium,0.51,14.33,99%
+e7bda2e7a09fd663,game/title.har,scn_n11 .hpt,248,282,medium,0.45,13.12,99%
+71370aac123aeed3,game/title.har,scn_n12 .hpt,248,282,medium,0.49,14.30,99%
+d43d8d9ef45c2f51,game/title.har,scn_n13 .hpt,248,282,medium,0.39,11.85,99%
+1851d0ca280f5a5f,game/title.har,scn_n14 .hpt,248,282,medium,0.45,12.95,100%
+895c71f1033d92ae,game/title.har,scn_n15 .hpt,248,282,medium,0.56,13.52,99%
+5a20152009ba5022,game/title.har,scn_n16 .hpt,248,282,medium,0.37,9.87,99%
+d544ba8284d4699a,game/title.har,title   .hpt,256,256,medium,1.31,22.51,99%
+dd9cd8ea93930cd4,game/titlebg.har,titlebg .hpt,256,256,medium,0.42,7.27,99%
+2e22ae32fd0146fa,game/wmap.har,wmapxx  .zpt,192,136,medium,1.71,13.86,95%
+5c85400ecc110316,game/worldmap.har,wmap01a .zpt,192,136,medium,1.37,24.97,99%
+b740723640d71f67,game/worldmap.har,wmap19a .zpt,192,136,medium,1.12,18.38,99%
+41ed7911ff5bd88f,game/worldmap.har,wmap21a .zpt,192,136,medium,1.17,17.67,98%
+52facf41086c59fc,game/worldmap.har,wmap23a .zpt,192,136,medium,0.99,15.58,98%
+fea9e4cc717d7c15,game/worldmap.har,wmap24a .zpt,192,136,medium,1.08,15.59,98%
+50546eaaed9bb19e,game/worldmap.har,wmap32a .zpt,192,136,medium,1.03,14.27,99%
+435c4a300d4d38c5,game/worldmap.har,wmap33a .zpt,192,136,medium,1.16,15.96,99%
+3b0618916ab9e5f3,game/worldmap.har,wmap49a .zpt,192,136,medium,1.43,18.92,98%
+4de815b736f8ec98,game/worldmap.har,wmap50a .zpt,192,136,medium,1.56,22.70,98%
+9261e3a38790d804,im/im003501.zpt,im003501.zpt,512,272,none,0.32,1.69,96%
+1764bf21a01ab49c,im/im020001.zpt,im020001.zpt,480,272,none,0.33,4.28,99%
+250085d71eba3380,im/im033101.zpt,im033101.zpt,340,250,medium,0.44,7.84,98%
+9e217e964eac28a8,im/im033111.zpt,im033111.zpt,480,272,medium,0.29,5.55,99%
+5c0dfc09cbe08306,im/im033113.zpt,im033113.zpt,480,272,medium,0.50,8.39,99%
+c6e745249a4a1f4c,im/im033114.zpt,im033114.zpt,480,272,medium,0.36,5.22,98%
+c42cf51e7e534b97,im/im033115.zpt,im033115.zpt,480,272,medium,0.42,6.34,98%
+8f9991355f06f3ec,im/im035901.zpt,im035901.zpt,480,272,none,0.37,2.95,98%
+5393653afeff91ca,im/im035902.zpt,im035902.zpt,480,272,medium,0.30,3.25,97%
+61c1f227352a478e,im/im035903.zpt,im035903.zpt,480,272,none,0.17,1.43,97%
+19223f06f00016b1,im/im036103.zpt,im036103.zpt,512,256,medium,0.58,4.07,96%
+dafb0b434443486e,im/im036104.zpt,im036104.zpt,512,256,medium,0.57,4.29,96%
+d6e6dfa2f630a8d8,im/im036105.zpt,im036105.zpt,512,256,none,0.37,3.46,99%
+0d7e2d260391265e,im/im036106.zpt,im036106.zpt,512,256,none,0.33,2.36,97%
+896f093ac50c71d0,im/im036107.zpt,im036107.zpt,512,256,medium,0.51,4.32,96%
+430b3af951b0e25c,im/im036108.zpt,im036108.zpt,512,256,medium,0.49,5.33,97%
+8a45bf748966bef2,im/im036109.zpt,im036109.zpt,512,256,medium,0.63,6.98,96%
+e11c8d4a72d0bdc7,im/im036110.zpt,im036110.zpt,512,256,medium,0.44,3.42,96%
+5475c478d5f2f869,im/im036111.zpt,im036111.zpt,512,256,medium,0.98,16.85,98%
+d1cd7718842c7b3f,im/im036112.zpt,im036112.zpt,512,256,medium,0.51,6.08,97%
+16426317fde4caf4,im/im036113.zpt,im036113.zpt,512,256,none,0.28,1.19,97%
+9942bbd08a99c505,im/im036114.zpt,im036114.zpt,512,256,medium,0.65,5.93,97%
+a4d805511808d792,im/im036115.zpt,im036115.zpt,512,256,medium,0.51,4.86,97%
+89df414605b35f42,im/im036116.zpt,im036116.zpt,512,256,none,0.28,2.64,98%
+acd3d1e9ff9300d5,im/im036117.zpt,im036117.zpt,512,256,none,0.40,2.39,98%
+05b8330f5259f46b,im/im048601.zpt,im048601.zpt,480,272,medium,0.54,6.28,97%
+1512626154124c2a,im/im050401.zpt,im050401.zpt,480,272,medium,0.53,0.60,50%
+47c39859e2fc8d72,im/im050402.zpt,im050402.zpt,480,272,medium,1.62,24.91,100%
+1c2664b3227ab1e0,im/im050403.zpt,im050403.zpt,480,272,medium,0.84,12.78,99%
+453a5a9969caa08f,im/im050404.zpt,im050404.zpt,480,272,medium,0.58,11.10,101%
+c751c5345ff1be22,im/im050405.zpt,im050405.zpt,480,272,medium,0.72,11.55,99%
+6ece72f1bf073218,im/im050406.zpt,im050406.zpt,480,272,medium,0.47,6.79,100%
+0d251ac39cea0421,im/im050407.zpt,im050407.zpt,480,272,medium,0.48,8.37,100%
+99eeca50e1f0c0f0,im/im050408.zpt,im050408.zpt,480,272,medium,0.79,10.26,99%
+17c94f05610b7ead,im/im057601.zpt,im057601.zpt,480,272,medium,0.66,8.71,98%
+1da3c6b95f7ca4c6,im/im059501.zpt,im059501.zpt,480,272,medium,0.46,5.73,97%
+b30efe4aae9a7c06,im/im059502.zpt,im059502.zpt,480,272,medium,0.52,6.83,98%
+97eab85c8d1d7517,im/im059503.zpt,im059503.zpt,480,272,medium,0.34,5.72,99%
+69cf0e2754513c0c,im/im059504.zpt,im059504.zpt,480,272,medium,0.45,3.99,96%
+273f195c497dd990,im/im059801.zpt,im059801.zpt,480,272,medium,0.58,7.99,97%
+408f3b1209da5b49,im/im059802.zpt,im059802.zpt,480,272,medium,0.60,8.60,98%
+e2f96c0572d734b8,im/im059803.zpt,im059803.zpt,480,272,medium,0.63,7.89,97%
+ab95ea8950fbb489,im/im060501.zpt,im060501.zpt,480,272,medium,0.56,10.16,98%
+900a112909cd0613,im/im090901.zpt,im090901.zpt,480,272,medium,0.48,6.06,98%
+26a200192eb19239,im/im124000a.zpt,im124000a.zpt,480,256,medium,0.41,5.52,98%
+7262c375e0aacacc,im/im124001a.zpt,im124001a.zpt,480,256,medium,0.53,7.26,98%
+a367250199e93e1f,im/im124001b.zpt,im124001b.zpt,480,256,medium,0.51,6.93,98%
+121ad05b164cd351,im/im124001c.zpt,im124001c.zpt,480,256,medium,0.51,6.86,98%
+9881c390fea87f43,im/im124002a.zpt,im124002a.zpt,480,256,medium,0.61,8.14,98%
+8e76c91979bce5b6,im/im124002b.zpt,im124002b.zpt,480,256,medium,0.60,7.80,98%
+7b2153faf657da7c,im/im124002c.zpt,im124002c.zpt,480,256,medium,0.56,6.61,98%
+403b17d090e9e02c,im/im124003a.zpt,im124003a.zpt,480,256,medium,0.70,10.99,99%
+61222e7b76b99b4c,im/im124003b.zpt,im124003b.zpt,480,256,medium,0.69,10.66,99%
+42715f88ca6db870,im/im124003c.zpt,im124003c.zpt,480,256,medium,0.68,10.13,99%
+e4867e361d80e3f5,im/im124012a.zpt,im124012a.zpt,480,256,medium,0.56,7.90,98%
+158e25d3c610b89b,im/im124012b.zpt,im124012b.zpt,480,256,medium,0.55,7.46,98%
+078ff958cbb9cfb4,im/im124012c.zpt,im124012c.zpt,480,256,medium,0.53,7.28,98%
+740ca7d054d15688,im/im124013a.zpt,im124013a.zpt,480,256,medium,0.57,7.58,98%
+ac9e57a620476ddc,im/im124013b.zpt,im124013b.zpt,480,256,medium,0.56,7.31,98%
+1860561b5fdbdd8b,im/im124013c.zpt,im124013c.zpt,480,256,medium,0.55,6.94,98%
+36c078afa21f4cc0,im/im124014a.zpt,im124014a.zpt,480,256,medium,0.56,7.48,99%
+90bbdfb637154161,im/im124014b.zpt,im124014b.zpt,480,256,medium,0.55,7.27,98%
+e723f71f8d03f847,im/im124014c.zpt,im124014c.zpt,480,256,medium,0.54,7.03,98%
+036e6a13882e71d4,im/im124015a.zpt,im124015a.zpt,480,256,medium,0.54,7.72,98%
+752791d6e4e58ecf,im/im124015b.zpt,im124015b.zpt,480,256,medium,0.54,7.49,98%
+ae683947731f559b,im/im124015c.zpt,im124015c.zpt,480,256,medium,0.52,7.01,98%
+9bded1ad1160925b,im/im124401a.zpt,im124401a.zpt,480,256,medium,0.62,8.69,98%
+4dbeb7e542ebe900,im/im124401b.zpt,im124401b.zpt,480,256,medium,0.60,8.30,98%
+ebc5c568b29eee6f,im/im124401c.zpt,im124401c.zpt,480,256,medium,0.58,7.64,98%
+9ec20e2a0e61f2a3,im/im124402a.zpt,im124402a.zpt,480,256,medium,0.68,10.01,98%
+a0f5013daf1ac461,im/im124402b.zpt,im124402b.zpt,480,256,medium,0.66,9.39,98%
+c8bdefa34001c467,im/im124402c.zpt,im124402c.zpt,480,256,medium,0.62,7.89,98%
+ddf32912905e3030,im/im124403a.zpt,im124403a.zpt,480,256,medium,0.57,7.52,99%
+6bdc01baf059bd1b,im/im124403b.zpt,im124403b.zpt,480,256,medium,0.54,6.91,99%
+3176801eb45c8b08,im/im124412a.zpt,im124412a.zpt,480,256,medium,0.65,9.61,98%
+5814c00156c024fd,im/im124412b.zpt,im124412b.zpt,480,256,medium,0.64,9.01,98%
+b73c8981bc018cad,im/im124412c.zpt,im124412c.zpt,480,256,medium,0.63,8.81,98%
+8e0cad3ce0ff81c9,im/im124413a.zpt,im124413a.zpt,480,256,medium,0.63,8.42,98%
+b2f8e7bdfdd0f8bb,im/im124413b.zpt,im124413b.zpt,480,256,medium,0.62,8.13,98%
+80beaa673bab7cdc,im/im124413c.zpt,im124413c.zpt,480,256,medium,0.60,7.97,98%
+60b777f02a1e2c0a,im/im124414a.zpt,im124414a.zpt,480,256,medium,0.55,6.80,98%
+10277d34d788e7e3,im/im124414b.zpt,im124414b.zpt,480,256,medium,0.50,5.56,98%
+43dd9dde6aeae7aa,im/im124414c.zpt,im124414c.zpt,480,256,medium,0.49,5.29,98%
+601c8e28f2a01ce6,im/im124415a.zpt,im124415a.zpt,480,256,medium,0.59,7.89,98%
+2eded07427367ca7,im/im124415b.zpt,im124415b.zpt,480,256,medium,0.58,7.66,98%
+6aae7e31e55d3ae1,im/im124415c.zpt,im124415c.zpt,480,256,medium,0.55,6.85,98%
+e88022f6bbffc21f,im/im124501a.zpt,im124501a.zpt,480,256,medium,0.60,8.36,98%
+1d376742d50a3d98,im/im124501b.zpt,im124501b.zpt,480,256,medium,0.59,8.07,98%
+feae01e570ce5ead,im/im124501c.zpt,im124501c.zpt,480,256,medium,0.57,7.82,98%
+9be052e4c978e2f5,im/im124502a.zpt,im124502a.zpt,480,256,medium,0.71,10.37,99%
+fa8edf73a1f64b0b,im/im124502b.zpt,im124502b.zpt,480,256,medium,0.70,10.10,99%
+fbd2ebd0e65a41f5,im/im124502c.zpt,im124502c.zpt,480,256,medium,0.68,9.61,99%
+f15e307e108fe2d3,im/im124503a.zpt,im124503a.zpt,480,256,medium,0.55,6.40,98%
+57c272a038a6d6d4,im/im124503b.zpt,im124503b.zpt,480,256,medium,0.55,6.00,98%
+998eedf4006027b9,im/im124503c.zpt,im124503c.zpt,480,256,medium,0.56,6.03,98%
+320bb2ab9c031940,im/im124512a.zpt,im124512a.zpt,480,256,medium,0.66,9.30,99%
+f106f38dcdd2c3ac,im/im124512b.zpt,im124512b.zpt,480,256,medium,0.66,9.14,99%
+3cd31658eda506c8,im/im124512c.zpt,im124512c.zpt,480,256,medium,0.65,9.03,99%
+84d2ac93f4fd7865,im/im124513a.zpt,im124513a.zpt,480,256,medium,0.54,7.13,98%
+639d9a583ac80094,im/im124513b.zpt,im124513b.zpt,480,256,medium,0.53,6.96,98%
+969a8a54f8e58ac0,im/im124513c.zpt,im124513c.zpt,480,256,medium,0.52,6.58,98%
+90c48004d294909a,im/im124514a.zpt,im124514a.zpt,480,256,medium,0.61,9.21,98%
+60b837bc1ef59e84,im/im124514b.zpt,im124514b.zpt,480,256,medium,0.61,8.89,98%
+7cb494472ce0d809,im/im124514c.zpt,im124514c.zpt,480,256,medium,0.57,7.69,98%
+a4768add1ce0dd23,im/im124515a.zpt,im124515a.zpt,480,256,medium,0.47,5.76,98%
+c9c690750798ff81,im/im124515b.zpt,im124515b.zpt,480,256,medium,0.46,5.55,98%
+d4c500e16cae177c,im/im1600.har,c160201 .zpt,480,272,medium,0.84,17.62,100%
+93c5532ed14e9244,im/im1600.har,c160202 .zpt,480,272,medium,0.50,12.87,100%
+0498dd7417ebcb68,im/im1600.har,c160203 .zpt,480,272,medium,0.47,7.23,99%
+e7404c70a9b7476a,im/im1600.har,im1601a .zpt,480,272,medium,0.53,17.63,101%
+788cc23982e2a18a,im/im1600.har,im1601c .zpt,66,54,medium,2.27,45.98,101%
+6bd0b0702f09d371,map/issue.har,i_70    .hpt,64,128,medium,0.74,6.93,99%
+6a8b7a281bd3e930,map/issue.har,i_71    .hpt,128,128,medium,2.61,38.20,102%
+f51b61ff9415aae4,map/issue.har,i_72    .hpt,64,128,medium,1.52,12.89,98%
+08b3ff2d23a0c09c,map/issue.har,i_73    .hpt,64,128,medium,0.82,8.41,99%
+be241b8ad470d5c9,map/issue.har,i_74    .hpt,256,256,none,1.67,30.90,98%
+d549def5175c3a5d,map/issue.har,i_91    .hpt,128,128,medium,1.67,17.85,96%
+05c8c8f472f97364,map/issue.har,i_92    .hpt,128,128,medium,0.78,10.99,98%
+29fbe1613cc91e00,map/issue.har,i_93    .hpt,128,128,medium,1.01,14.21,98%
+8b6cec9882b2e2fb,map/issue.har,nr_b16  .hpt,32,32,medium,0.43,9.61,101%
+46ee8d21fc9bfaa3,map/mansion.har,bath20  .hpt,128,128,medium,0.99,16.98,99%
+78ed9ef0aa829954,map/mansion.har,bath24  .hpt,128,128,medium,1.28,14.55,98%
+04d49b0dad85cdb8,map/mansion.har,d_06    .hpt,256,256,medium,1.57,18.04,98%
+c3ef78a9de1c9d24,map/mansion.har,d_08    .hpt,128,128,medium,1.07,15.38,100%
+65c3606a3f89b72d,map/mansion.har,d_10    .hpt,128,64,medium,1.01,6.73,101%
+15ff4b2ddb66ece1,map/mansion.har,d_19    .hpt,32,32,medium,1.52,19.97,101%
+424ce526f3b7f533,map/mansion.har,d_42    .hpt,128,128,medium,0.96,15.14,99%
+da0b0d7666a47ef2,map/mansion.har,d_45    .hpt,128,128,medium,1.12,8.28,100%
+0fda99b42dc508a7,map/mansion.har,d_47    .hpt,128,128,medium,1.24,19.41,99%
+5cf05137a733d7ac,map/mansion.har,d_80    .hpt,128,128,none,0.34,6.01,100%
+b928450575b3bfc3,map/mansion.har,liv_07  .hpt,32,32,medium,0.34,1.39,96%
+a43806becfc385e2,map/mansion.har,liv_41  .hpt,128,128,medium,1.04,17.21,99%
+ced7b410846ce8b1,map/mansion.har,liv_53  .hpt,128,128,medium,0.83,14.28,99%
+66a1cfe6b775e350,map/mansion.har,m_41    .hpt,128,128,medium,1.22,19.52,99%
+adc0ec46b6ad864d,map/mansion.har,m_51    .hpt,128,128,medium,1.16,19.56,99%
+7e8c7c7a7595a7ba,map/mansion.har,m_70    .hpt,128,128,medium,0.72,10.16,98%
+3bdf6b6860b441f0,map/mansion.har,m_71    .hpt,128,128,medium,0.66,10.44,98%
+5e907ae23880e2c8,map/mansion.har,m_72    .hpt,128,128,medium,1.32,20.53,98%
+e722e457001b5579,map/mansion.har,m_73    .hpt,128,128,medium,0.79,7.75,100%
+2855efebf750f505,map/mansion.har,m_roof01.hpt,32,32,medium,0.59,5.10,96%
+11a6288eadab1b21,map/mansion.har,m_sash01.hpt,128,128,medium,1.29,20.22,99%
+a7c39b02ac8e7ba3,map/mansion.har,m_wall01.hpt,128,128,none,0.39,2.60,97%
+6641f265cd80e227,map/mansion.har,mm01    .hpt,64,128,medium,0.56,4.13,96%
+ab66eabc19f8ad2d,map/mansion.har,out_01  .hpt,128,128,medium,1.11,15.83,98%
+baefaf2eef093a13,map/mansion.har,out_04  .hpt,64,64,medium,0.68,6.66,98%
+535e0998d3c8ab3d,map/mansion.har,s_04    .hpt,128,128,medium,0.93,12.65,99%
+f51d1cd982b99e75,map/mansion.har,s_52    .hpt,128,128,medium,0.65,10.52,99%
+9a1b4133174d9d29,map/mansion.har,s_62    .hpt,128,128,medium,0.82,11.02,99%
+c4607e2b00c69024,map/map08.har,fm008a  .hpt,480,272,medium,0.47,4.30,97%
+aa25483716f1ede6,map/map10.har,fm010a  .hpt,512,448,none,0.26,2.54,99%
+a5fb85049cd9b02d,map/map17.har,fm017a  .hpt,480,272,none,0.38,3.14,98%
+f3eddd142d9f2e27,map/map69.har,kousen  .zpt,512,512,medium,0.65,6.20,97%
+ad3ecdadc5348e26,map/map69.har,map69a  .zpt,480,272,medium,0.95,12.29,98%
+74df91b78e404fef,map/map69.har,map69b  .zpt,480,272,medium,0.48,7.05,99%
+32afbfb5f2cfc642,map/map69.har,map69c  .zpt,480,272,medium,0.92,12.26,98%
+0eafd44c4e111ebe,map/map69.har,map69c01.zpt,176,104,medium,1.31,20.04,99%
+57a5f048d71d1d4b,map/map69.har,map69c02.zpt,176,104,medium,1.77,28.17,100%
+3c0f10f10e22e804,map/map69.har,map69c03.zpt,176,104,medium,1.46,29.09,100%
+f4aa5cddff9733a1,map/map69.har,map69c12.zpt,176,104,medium,1.52,26.28,99%
+070b1d678efd4be3,map/map69.har,map69c13.zpt,176,104,medium,1.22,19.00,100%
+9a7ecabea6e3d6ac,map/map69.har,map69c14.zpt,176,104,medium,1.20,18.34,99%
+832305a3bb0677a5,map/map69.har,map69c15.zpt,176,104,medium,1.03,17.53,99%
+cf6b924612e9fd1a,map/map69.har,map69d  .zpt,480,272,medium,0.50,7.09,99%
+b14ca944967b116f,map/map69.har,map69e  .zpt,480,272,medium,0.98,11.97,97%
+3c170bdfccce7ae2,map/map69.har,map69f  .zpt,480,272,medium,0.53,6.86,98%
+cf81a1bcadf5be4c,map/map70.har,map70a  .zpt,480,272,medium,0.66,5.89,97%
+d4dee83733b2619c,map/map70.har,map70b  .zpt,38,101,medium,1.81,21.95,99%
+3f2e1a4448b8e85e,map/map70.har,map70c01.zpt,24,68,medium,0.96,16.27,99%
+1913af262bbdc7f0,map/map70.har,map70c02.zpt,24,68,medium,1.21,24.75,100%
+d755a92a682d287f,map/map70.har,map70c03.zpt,24,68,medium,1.13,26.18,100%
+1bf53f0c80440c2b,map/map70.har,map70c04.zpt,24,68,medium,1.16,26.67,100%
+8dddadca12d9b658,map/map70.har,map70c05.zpt,24,68,medium,1.06,11.35,99%
+08a8687251757537,map/map70.har,map70c06.zpt,24,68,medium,0.66,10.07,99%
+dac75a10fa0a04a4,map/map70.har,map70c07.zpt,24,68,medium,1.21,26.19,100%
+b816a27389abe055,map/map70.har,map70c08.zpt,24,68,medium,1.03,19.44,100%
+65c332f9aaef88c7,map/map70.har,map70c09.zpt,24,68,medium,1.41,28.26,100%
+ea0a60c6bd850169,map/map70.har,map70c10.zpt,24,68,medium,1.32,31.35,100%
+47e48669d4d6eeb5,map/map70.har,map70c11.zpt,24,68,medium,1.07,16.08,99%
+4e65f4a845e59937,map/map70.har,map70c13.zpt,24,68,medium,1.04,14.80,99%
+5ac7b6ea97749aac,map/map70.har,map70c15.zpt,24,68,medium,0.98,16.90,99%
+3798efbdbf78edc9,map/map71.har,map71a  .hpt,480,272,medium,0.73,8.60,98%
+324b65e0f11025e8,map/map73.har,map73a  .hpt,480,272,medium,0.72,10.11,97%
+16ccc2bfb848d142,map/mapgmk00.har,boa_beer.hpt,32,32,medium,1.49,14.47,101%
+3ae330b597045520,map/mapgmk00.har,f_asuka .hpt,64,128,medium,2.10,14.80,97%
+1847018be0ec7fe6,map/mapgmk00.har,f_misato.hpt,128,256,medium,0.47,3.37,99%
+09961071946f0ea3,map/mapgmk00.har,f_sinji .hpt,128,256,medium,0.33,2.70,96%
+be6f0076dafd6231,map/mapgmk00.har,hasi    .hpt,64,64,medium,0.46,2.92,97%
+643460519fa4df7e,map/mapgmk00.har,juice_00.hpt,32,32,medium,1.04,25.00,100%
+92ff7c137ef8e875,map/mapgmk00.har,juice_01.hpt,32,32,medium,1.48,24.26,100%
+bdec09018f78674a,map/mapgmk00.har,juice_02.hpt,32,32,medium,1.65,24.43,100%
+e14a9b0c0b981851,map/mapgmk00.har,juice_03.hpt,32,32,medium,1.99,24.54,100%
+62d16a68ea86eb51,map/mapgmk00.har,juice_04.hpt,32,32,medium,1.02,24.98,99%
+7f78cfb78b3c57fa,map/mapgmk00.har,juice_05.hpt,32,32,medium,3.35,25.14,99%
+00ec7ea3761b0be4,map/mapgmk00.har,juice_06.hpt,32,32,medium,2.53,24.61,99%
+244245c24682df67,map/mapgmk00.har,juice_07.hpt,32,32,medium,1.78,23.57,100%
+147ba32343aba62d,map/mapgmk00.har,keitai  .hpt,32,32,medium,2.73,17.06,103%
+876b006ccd899a65,map/mapgmk00.har,rice    .hpt,64,64,medium,0.95,13.85,99%
+dc83cb89edf0917d,map/mapgmk00.har,syokuzai.hpt,128,128,medium,1.12,9.78,98%
+c2f57e7d2da35215,map/mapgmk00.har,syokuzai.hpt,128,128,medium,1.21,11.16,100%
+1c29b83281aa2e5a,map/mapobj01.har,a_01    .hpt,32,32,none,0.41,2.41,98%
+15b0a4556278746f,map/mapobj01.har,a_03    .hpt,256,256,medium,0.52,9.32,99%
+681cb2b3afba9989,map/mapobj01.har,a_11    .hpt,128,128,medium,0.67,11.10,99%
+a7d20d7c7070080a,map/mapobj01.har,a_11    .hpt,128,64,medium,1.13,14.74,98%
+e01a07913bb4cdf0,map/mapobj01.har,a_75    .hpt,128,128,medium,1.19,19.31,99%
+e72386163230c585,map/mapobj01.har,cl_25   .hpt,32,64,medium,1.27,11.63,100%
+5e14d408c64ddc70,map/mapobj01.har,d_08    .hpt,256,256,medium,0.79,12.65,100%
+e329f347a0ffa64f,map/mapobj01.har,d_16    .hpt,64,128,none,0.46,3.96,99%
+72c97a08cc429840,map/mapobj01.har,d_50    .hpt,64,128,medium,1.18,15.36,99%
+7d8a1fb3446c4e24,map/mapobj01.har,j_16    .hpt,128,64,medium,1.48,30.50,99%
+b858c9adaa321deb,map/mapobj01.har,liv_03  .hpt,256,256,medium,0.65,9.57,99%
+11a2db4c87daf9a5,map/mapobj01.har,liv_04  .hpt,64,64,medium,1.28,28.98,99%
+b09bd1955aff9c72,map/mapobj01.har,liv_06  .hpt,64,64,medium,0.29,3.33,97%
+f99f73901436d6e2,map/mapobj01.har,liv_09  .hpt,128,64,medium,0.42,4.29,99%
+9487cb6dc02b7336,map/mapobj01.har,m_41    .hpt,128,128,medium,1.27,20.44,99%
+53ed771dd2c56ecc,map/mapobj01.har,m_70    .hpt,128,128,medium,0.69,9.89,98%
+a8ee492de7fa8df0,map/mapobj01.har,m_72    .hpt,128,128,medium,1.33,20.60,98%
+334bb4fabb4e7c47,map/mapobj01.har,m_sash01.hpt,128,128,medium,1.22,19.10,100%
+d248c3f8fffb2f6a,map/mapobj01.har,pc_01   .hpt,64,64,medium,1.75,27.82,101%
+7ae6644b877f086b,map/mapobj01.har,pc_01   .hpt,64,64,medium,1.75,27.82,101%
+79bedb7749ad9ce1,map/mapobj01.har,pc_02   .hpt,64,64,medium,1.55,27.71,101%
+f5e14cd493351215,map/mapobj01.har,pc_02   .hpt,64,64,medium,1.55,27.71,101%
+abf0e5d7894a3e4c,map/mapobj01.har,pc_x01  .hpt,128,128,medium,0.51,4.76,99%
+7b1f32407401dae6,map/mapobj01.har,pen2food.hpt,64,64,medium,1.20,19.31,98%
+0bb56153d51f2179,map/mapobj01.har,remo_con.hpt,32,32,medium,0.63,4.17,102%
+9073eb6d3de16d45,map/mapobj01.har,reyfood .hpt,128,64,medium,1.05,15.09,98%
+fba3c30e3401a721,map/mapobj01.har,s_05    .hpt,256,256,medium,0.76,13.41,99%
+c8c520bacce86a1c,map/mapobj01.har,s_05    .hpt,256,256,medium,0.63,11.19,99%
+37bd6ed34820dff1,map/mapobj01.har,sara01  .hpt,128,128,medium,0.68,10.30,98%
+d0ea7fc4adcdbc6f,map/mapobj01.har,sgm_01  .hpt,128,128,medium,0.79,9.36,98%
+cf753065f7ab956a,map/mapobj01.har,slit_03 .hpt,64,64,none,0.41,2.54,97%
+8fc64a1a9b52f5f3,map/mapobj01.har,slit_03 .hpt,64,64,none,0.40,2.84,100%
+195abc06d4ab34e1,map/mapobj01.har,slit_04 .hpt,64,64,medium,2.92,22.80,99%
+fe607edd718d4e25,map/mapobj01.har,spc_01  .hpt,64,64,medium,0.70,0.96,72%
+3db4e15e87e5a54f,map/mapobj01.har,spc_01  .hpt,64,64,medium,0.70,0.96,72%
+2e8134d1a10b3d2e,map/mapobj01.har,spc_02  .hpt,64,64,none,0.40,2.78,97%
+42db96646359cb45,map/mapobj01.har,spc_02  .hpt,64,64,none,0.40,2.78,97%
+e5442831a3907433,map/mapobj01.har,spc_03  .hpt,64,64,medium,0.57,5.54,96%
+dfcaff6ec5a8bfc1,map/mapobj01.har,spc_03  .hpt,64,64,medium,0.57,5.54,96%
+f0d64dcf25680a22,map/mapobj01.har,spc_04  .hpt,64,64,medium,0.64,8.03,97%
+85ff6462fdf620e6,map/mapobj01.har,spc_04  .hpt,64,64,medium,0.64,8.03,97%
+a13bdfa2cecbf991,map/mapobj01.har,spc_05  .hpt,64,64,medium,0.71,10.64,98%
+ce94da601e6f2fa4,map/mapobj01.har,spc_05  .hpt,64,64,medium,0.71,10.64,98%
+74702308afafa446,map/mapobj01.har,spc_06  .hpt,64,64,medium,1.23,18.56,98%
+f541cafde6724b7d,map/mapobj01.har,spc_06  .hpt,64,64,medium,1.23,18.56,98%
+4c0aed5bc75a292f,map/mapobj01.har,spc_07  .hpt,64,64,medium,1.28,20.03,98%
+54b3237207d1e478,map/mapobj01.har,spc_07  .hpt,64,64,medium,1.28,20.03,98%
+3c9e091586a1f47a,map/mapobj01.har,spc_08  .hpt,64,64,medium,1.35,21.44,98%
+445b6dbeaf64b4ea,map/mapobj01.har,spc_08  .hpt,64,64,medium,1.35,21.44,98%
+a5c388ca69b8e969,map/mapobj01.har,spc_09  .hpt,64,64,medium,1.42,22.94,98%
+bedbc59414b00215,map/mapobj01.har,spc_09  .hpt,64,64,medium,1.42,22.94,98%
+af1e149b3253f6c6,map/mapobj01.har,spc_10  .hpt,64,64,medium,1.57,26.00,98%
+b2c108c36f11edbd,map/mapobj01.har,spc_10  .hpt,64,64,medium,1.57,26.00,98%
+4e37dda03fe411f0,map/mapobj01.har,stv_01  .hpt,128,64,medium,0.45,4.19,97%
+ee9e5b36b67e1822,map/mapobj01.har,stv_02  .hpt,128,64,medium,0.68,14.10,99%
+6061c8c56ddc0683,map/mapobj01.har,stv_03  .hpt,128,64,medium,0.55,10.84,99%
+0fca9555e757a22d,map/mapobj01.har,stv_04  .hpt,128,64,medium,0.69,19.11,99%
+cd7c25e57dcfeb3b,map/mapobj01.har,stv_11  .hpt,128,64,medium,0.29,6.54,99%
+796553f43589a8db,map/mapobj01.har,stv_12  .hpt,128,64,medium,0.35,5.19,99%
+9c8dc5fa46f79428,map/mapobj01.har,stv_13  .hpt,128,64,medium,0.31,3.74,99%
+8f9165156dd4ba75,map/mapobj01.har,sw_01   .hpt,64,64,medium,0.31,3.56,101%
+12966ab458843b17,map/mapobj01.har,syokuzai.hpt,128,128,medium,1.31,22.11,98%
+b96a5685864bae30,map/mapobj01.har,tv_b01  .hpt,64,64,medium,0.39,0.48,77%
+1dbfcf4c231edd84,map/mapobj01.har,tv_b01  .hpt,64,64,medium,0.39,0.48,77%
+75b3cc3fa6bd9c16,map/mapobj01.har,tv_b02  .hpt,64,64,medium,0.45,0.55,83%
+d074a014a05aff55,map/mapobj01.har,tv_b02  .hpt,64,64,medium,0.45,0.55,83%
+43800e3871154892,map/mapobj01.har,tv_g01  .hpt,64,64,medium,0.40,0.48,83%
+ef84de6310c3c645,map/mapobj01.har,tv_g02  .hpt,64,64,medium,0.45,0.57,85%
+54e8ce7703c3996c,map/mapobj01.har,tv_o01  .hpt,64,64,medium,0.39,0.48,80%
+b638108284648e1a,map/mapobj01.har,tv_o02  .hpt,64,64,medium,0.42,0.57,83%
+b84e19df47cf4b67,map/mapobj09.har,15_kao_a.hpt,64,64,medium,0.61,6.22,97%
+05f7ab64b8f55d9d,map/mapobj09.har,disp_01 .hpt,64,128,medium,2.60,49.35,100%
+edc10cfccca6ce6f,map/mapobj09.har,disp_02 .hpt,64,128,medium,2.61,49.64,100%
+be984e2ccbce8438,map/mapobj09.har,disp_03 .hpt,64,64,medium,2.42,32.35,102%
+ae83c94189cff1c0,map/mapobj09.har,i_23    .hpt,32,64,none,0.58,4.36,99%
+ee236fa09f11f567,map/mapobj09.har,i_37    .hpt,64,64,none,0.33,1.29,98%
+47108440a13c3461,map/mapobj09.har,i_38    .hpt,64,64,none,0.24,3.13,101%
+ecbe722bf998f50d,map/mapobj09.har,i_39    .hpt,128,128,medium,0.22,2.64,101%
+062922ce3744cd49,map/mapobj10.har,alc_01  .hpt,128,128,medium,1.15,12.95,100%
+5c5a0274b7694fa5,map/mapobj10.har,ap01    .hpt,64,128,none,0.68,15.16,99%
+feea94229a9ad68b,map/mapobj10.har,misa_pen.hpt,32,32,medium,1.70,22.92,98%
+a803192b374ac2bc,map/mapobj10.har,ritu_09 .hpt,128,128,medium,0.77,11.07,99%
+cd906990476c6b2e,map/mapobj10.har,ritu_13 .hpt,128,128,none,0.54,5.27,100%
+7ec388c2ee36e743,map/mapobj10.har,ritu_34 .hpt,64,64,medium,1.35,9.05,101%
+63a307f4795ff832,map/mapobj11.har,sho_05  .hpt,128,128,medium,0.89,18.28,99%
+592d635ad1d32f2d,map/mapobj12.har,ritu_07 .hpt,64,64,medium,0.84,12.40,100%
+6024133742827fa4,map/mapobj13.har,nl01    .hpt,32,32,medium,0.35,15.51,101%
+83d0296381279eb4,map/mapobj13.har,nr_s30  .hpt,64,64,medium,0.76,12.88,99%
+ccfd01b28f0f9f5d,map/mapobj14.har,01_nerv_.hpt,128,128,medium,0.71,12.53,98%
+d2b1b24f0a5d89fd,map/mapobj14.har,01_nerv_.hpt,128,128,medium,0.70,12.33,99%
+1248ad3ae296ce87,map/mapobj14.har,01_nerv_.hpt,128,128,medium,0.82,13.72,98%
+1da7d5fbdb5372c0,map/mapobj14.har,01nerv_m.hpt,128,128,medium,0.87,14.57,99%
+22604a998444c91b,map/mapobj14.har,30_kao_a.hpt,64,64,medium,0.87,12.45,100%
+e24865e332c9a994,map/mapobj14.har,30_kao_a.hpt,64,64,medium,0.67,13.09,99%
+afb51f7d65df6585,map/mapobj14.har,30_kao_a.hpt,64,64,medium,0.60,12.53,99%
+4dc8b20a31ce2a3b,map/mapobj14.har,31_kao_a.hpt,64,64,medium,0.79,10.64,100%
+d48dd5459b844fb3,map/mapobj14.har,31_kao_a.hpt,64,64,medium,0.70,10.94,99%
+2b1cb7c627449885,map/mapobj14.har,31_kao_a.hpt,64,64,medium,0.57,11.01,99%
+20413527e4f2417d,map/mapobj14.har,32_kao_a.hpt,64,64,medium,0.81,9.78,98%
+40d787718a68fb2a,map/mapobj14.har,32_kao_a.hpt,64,64,medium,0.64,9.43,98%
+97369f241d313817,map/mapobj14.har,32_kao_a.hpt,64,64,medium,0.58,8.47,98%
+b702c48c950935dd,map/mapobj14.har,33_kao_a.hpt,64,64,medium,0.78,9.62,99%
+2baa05c55e60e52b,map/mapobj14.har,33_kao_a.hpt,64,64,medium,0.62,9.38,98%
+7e473cbe453946a7,map/mapobj14.har,33_kao_a.hpt,64,64,medium,0.55,8.26,98%
+70862e8d9f0e2b4b,map/mapobj14.har,j_01    .hpt,256,256,medium,0.68,11.07,101%
+f795676b2952ff2c,map/mapobj14.har,j_05    .hpt,256,256,medium,1.29,23.77,100%
+d8e5891459f1e739,map/mapobj14.har,j_06    .hpt,64,64,none,0.44,1.61,102%
+cfd5fcbbbc3cb5a9,map/mapobj14.har,j_08    .hpt,128,128,medium,0.60,11.88,101%
+63448465f1057bdd,map/mapobj14.har,j_10    .hpt,128,128,medium,1.93,24.45,99%
+db649b04b59cdf37,map/mapobj14.har,j_19    .hpt,128,128,medium,1.72,31.93,100%
+b4aef34f04428d63,map/mapobj14.har,j_75    .hpt,128,128,none,0.60,12.76,99%
+97353d05819795e0,map/mapobj14.har,j_76    .hpt,128,128,medium,2.62,29.14,98%
+9293737df60d9889,map/mapobj14.har,jihan_b0.hpt,64,64,medium,1.45,39.59,101%
+42c35334f2f926f7,map/mapobj14.har,jihan_b0.hpt,64,64,medium,2.52,42.04,103%
+75ec85898518e50f,map/mapobj14.har,jihan_b0.hpt,64,64,medium,1.77,42.84,101%
+285970971b82d96a,map/mapobj19.har,d_16    .hpt,64,128,none,0.46,3.96,99%
+3ed2d6cd25419726,map/mapobj19.har,rei_10  .hpt,128,128,medium,0.60,10.09,99%
+0aaad9fb7c226b00,map/mapobj21.har,02_stud_.hpt,128,128,medium,0.70,12.85,99%
+ce71096314482b76,map/mapobj21.har,34_kao_a.hpt,64,64,medium,0.81,8.47,98%
+3bbb4ff74d804055,map/mapobj21.har,34_kao_a.hpt,64,64,medium,0.77,8.30,98%
+ee9901c2eda34c0b,map/mapobj21.har,34_kao_a.hpt,64,64,medium,0.61,7.74,98%
+ee9339984bfabeee,map/mapobj21.har,35_kao_a.hpt,64,64,medium,0.50,8.25,99%
+c244d0ba45c20b8f,map/mapobj21.har,35_kao_a.hpt,64,64,medium,0.50,8.56,99%
+cdec963e7ebc6317,map/mapobj21.har,35_kao_a.hpt,64,64,medium,0.50,8.77,99%
+0c79b99e1c41157c,map/mapobj21.har,36_kao_a.hpt,64,64,medium,0.96,10.65,99%
+4f53ab255f55ca71,map/mapobj21.har,36_kao_a.hpt,64,64,medium,0.74,10.37,99%
+25f387b964d46ec0,map/mapobj21.har,36_kao_a.hpt,64,64,medium,0.72,10.11,99%
+b1d55345d6436b98,map/mapobj21.har,37_kao_a.hpt,64,64,medium,0.61,10.47,98%
+f866ad4127a74b56,map/mapobj21.har,37_kao_a.hpt,64,64,medium,0.58,10.02,98%
+d48431e44db51fb2,map/mapobj21.har,37_kao_a.hpt,64,64,medium,0.54,9.10,98%
+7159ce5127989909,map/mapobj21.har,cl_07   .hpt,32,32,medium,1.06,13.20,101%
+35a80a76ba41854e,map/mapobj21.har,cl_86   .hpt,256,256,medium,1.67,14.87,98%
+4ae5323115e77c4d,map/mapobj21.har,cl_87   .hpt,256,256,medium,2.29,25.91,98%
+49d4acff7b0565d8,map/mapobj21.har,cl_96   .hpt,256,256,medium,0.50,5.04,97%
+a0515735ef419f05,map/mapobj21.har,sky01   .hpt,256,256,none,0.06,1.16,100%
+65cb61549f770de6,map/mapobj21.har,sky02   .hpt,64,128,medium,0.35,5.24,99%
+cf50dc5a60bd84a8,map/mapobj21.har,stud_boy.hpt,128,128,medium,0.68,12.03,99%
+5ebe5f71ec89c79a,map/mapobj21.har,stud_gir.hpt,128,128,medium,0.54,12.05,100%
+dd35591796bd2ccb,map/mapobj21.har,stud_gir.hpt,128,128,medium,0.58,12.40,100%
+7e8d61668fab0177,map/mapobj21.har,sw_02   .hpt,64,64,medium,0.46,3.40,101%
+01e50883c7fc5dba,map/mapobj23.har,18_kao_a.hpt,128,128,medium,0.43,6.41,99%
+5f358ce29d4118bb,map/mapobj23.har,18_kao_a.hpt,128,128,medium,0.39,6.24,99%
+ff8a26a37f839824,map/mapobj23.har,18_kao_a.hpt,128,128,medium,0.36,5.92,99%
+ad3bf95b2e38ca95,map/mapobj23.har,c_33    .hpt,64,64,medium,1.74,17.01,99%
+0435d0c33402d4c2,map/mapobj23.har,c_83    .hpt,64,128,medium,1.95,34.17,98%
+025f4f0a0d54cf36,map/mapobj23.har,c_84    .hpt,128,128,medium,2.75,35.10,97%
+b37bcaa9bff577c8,map/mapobj23.har,c_85    .hpt,128,128,medium,3.53,40.77,96%
+ddf847c6f767e253,map/mapobj23.har,tenin   .hpt,128,128,medium,1.07,19.69,100%
+25e76656422da8c6,map/mapobj24.har,c_10    .hpt,256,64,medium,0.52,5.25,97%
+b628396f6fa72e04,map/mapobj24.har,shine01 .hpt,64,64,none,0.40,5.76,102%
+3bda769d439a9988,map/mapobj24.har,wave01  .hpt,64,64,medium,1.71,10.74,100%
+52ddecadabe668d9,map/mapobj26.har,cg_25   .hpt,128,128,none,0.16,1.79,95%
+45f26ea1ca60b5de,map/mapobj26.har,cg_26   .hpt,64,64,medium,0.83,15.82,97%
+4bd5a88642aa9b49,map/mapobj26.har,cg_60   .hpt,64,64,medium,0.55,2.32,100%
+041f0c5ffd67fa6b,map/mapobj26.har,cg_61   .hpt,64,64,medium,0.19,1.63,97%
+c6022c28b51e2d9d,map/mapobj26.har,cg_62   .hpt,128,128,none,0.62,19.30,99%
+2cf8fc711b80c2f2,map/mapobj26.har,e01_11  .hpt,128,128,medium,1.37,12.86,98%
+b311dd7b833486d4,map/mapobj26.har,e01_20  .hpt,128,128,medium,1.45,15.34,97%
+4bc283976f4fe1a5,map/mapobj26.har,e01_30  .hpt,128,32,medium,2.31,11.49,95%
+14051807e5b0c590,map/mapobj26.har,env_a01 .hpt,128,128,medium,0.53,4.42,102%
+e2ee1174182d3a6f,map/mapobj48.har,cl_86   .hpt,256,256,medium,1.73,15.25,97%
+130fe6030a22cf21,map/mapobj48.har,cl_87   .hpt,256,256,medium,2.39,26.16,97%
+64e676f121160ed7,map/mapobj48.har,rf10    .hpt,64,128,none,0.48,7.28,100%
+bbe57ba4920809a3,map/mapobj48.har,tm_05   .hpt,256,128,none,0.25,2.34,97%
+4aad14edf80d35ef,map/mapobj48.har,tm_06   .hpt,256,128,none,0.24,2.16,97%
+2e3b6bc19985af18,map/mapobj48.har,tm_07   .hpt,256,128,none,0.24,2.02,97%
+822780a7a21ddad2,map/mapobj48.har,tm_08   .hpt,256,128,none,0.23,1.93,98%
+70fb93f70a5f0d5f,map/mapobj48.har,tm_09   .hpt,256,128,none,0.22,1.97,98%
+7aafafcea08f0f98,map/mapobj49.har,pk10    .hpt,128,128,medium,1.29,17.35,99%
+a9769dd57b430dc6,map/mapobj49.har,pk15    .hpt,128,128,medium,1.05,14.55,98%
+015842e855e84402,map/mapobj49.har,pk17    .hpt,128,128,none,1.13,36.11,99%
+32112632ef4a404f,map/mapobj49.har,pk51    .hpt,128,64,medium,1.75,20.75,99%
+f6d646de5c83ec71,map/mapobj49.har,splash  .hpt,256,128,medium,0.33,3.72,96%
+7a06bdb88cbf6a89,map/mapobj50.har,nr_b50  .hpt,64,32,medium,2.92,20.29,101%
+522db89b6e669917,map/mapobj51.har,e00_11  .hpt,128,128,medium,0.84,9.29,99%
+b7e7b99907c375bc,map/mapobj51.har,e00_12  .hpt,128,128,medium,1.38,13.80,98%
+256b1f7181ccfa17,map/mapobj51.har,e00_30  .hpt,128,32,medium,1.17,10.51,97%
+e738110bbfdaa6b4,map/mapobj52.har,e02_11  .hpt,128,128,medium,1.59,17.24,98%
+f19e7d980227ed53,map/mapobj52.har,e02_20  .hpt,128,128,medium,0.72,7.62,98%
+157883ef0252b0dd,map/mapobj52.har,e02_30  .hpt,128,32,none,0.51,10.77,99%
+111f2376237bec91,map/mapobj53.har,e03_11  .hpt,128,128,medium,0.76,8.54,98%
+b0eea02b1aa906bc,map/mapobj53.har,e03_20  .hpt,128,128,medium,0.69,7.06,99%
+53f823ced0ecf2e6,map/mapobj53.har,e03_30  .hpt,128,32,medium,1.00,7.43,96%
+3abd13f12568a9c5,map/mapobj54.har,e04_11  .hpt,128,128,medium,1.01,14.75,97%
+a03605cca3ee6521,map/mapobj54.har,e04_20  .hpt,128,128,medium,0.80,10.05,97%
+2f80a59c8e07fe6f,map/mapobj54.har,e04_30  .hpt,128,32,medium,1.60,11.41,96%
+fe2538ecc0752730,map/mapobj74.har,nr_b00  .hpt,64,64,none,0.39,7.88,99%
+d7e794cb8777f698,map/mapobj74.har,nr_b01  .hpt,128,128,none,0.60,9.67,101%
+10aab9e13d0e1bb0,map/mapobj74.har,nr_b03  .hpt,128,128,medium,0.54,6.83,98%
+72d2fedfea4b7f0b,map/mapobj74.har,nr_b05  .hpt,128,128,medium,0.76,10.69,99%
+2c8f6174204c1327,map/mapobj74.har,nr_b09  .hpt,64,64,medium,0.41,3.77,103%
+fc676462a609364c,map/mapobj74.har,nr_b11  .hpt,64,128,none,0.45,5.15,100%
+3de1e02a2bf9a7ab,map/mapobj74.har,nr_b13  .hpt,128,128,none,0.30,2.46,98%
+d42c0ec0d66baf05,map/mapobj74.har,nr_b15  .hpt,128,128,none,0.33,4.86,101%
+ae8ef9150a8baa05,map/mapobj74.har,nr_b16  .hpt,32,32,medium,0.34,5.33,102%
+47abdde0aea551db,map/mapobj74.har,r_fuy01 .hpt,128,128,medium,1.37,21.23,99%
+3a68118ecaefd3f7,map/mapobj74.har,r_ge01  .hpt,128,128,medium,1.20,19.82,99%
+0b9bb1e80d22831f,map/mapobj74.har,ritu_13 .hpt,128,128,none,0.38,5.73,100%
+9c76e51a7aaca3c2,map/mapobj75.har,box01   .hpt,128,64,none,0.94,23.98,99%
+8f8d0020d0f1a481,map/mapobj75.har,box02   .hpt,128,64,none,1.46,15.46,101%
+f21e0f92d760b82f,map/mapobj75.har,box03   .hpt,128,64,medium,2.77,17.62,96%
+20dcc9898aa31406,map/mapobj75.har,n_hyn01 .hpt,128,128,medium,1.56,23.92,99%
+e329a3e994cfe9ac,map/mapobj75.har,n_kaj01 .hpt,128,128,medium,1.48,25.06,100%
+8dfd0b95dbb3898c,map/mapobj75.har,nr_s00  .hpt,64,64,medium,0.53,10.89,101%
+008632f736cc7c39,map/mapobj75.har,nr_s01  .hpt,128,128,medium,2.10,12.15,97%
+ecad04bb511b72f9,map/mapobj75.har,nr_s02  .hpt,128,128,medium,0.59,4.87,98%
+f6852ca2c9f2adf2,map/mapobj75.har,nr_s03  .hpt,128,128,none,0.73,9.06,99%
+db7fdbb94f32132c,map/mapobj75.har,nr_s05  .hpt,128,128,medium,0.82,11.74,99%
+0cf6876b068b7371,map/mapobj75.har,nr_s06  .hpt,64,128,medium,2.80,19.64,101%
+9db6a24d774948a8,map/mapobj75.har,nr_s09  .hpt,64,64,medium,0.60,6.15,99%
+fe8ba230e2eabe4b,map/mapobj75.har,nr_s11  .hpt,64,128,medium,0.53,11.42,100%
+00f9cf4294a1b715,map/mapobj75.har,nr_s13  .hpt,128,128,none,0.73,4.40,102%
+93770959fbf1002e,map/mapobj75.har,r_ao01  .hpt,128,128,medium,2.09,26.35,99%
+7456aa121382e8fc,map/mapobj75.har,r_ao02  .hpt,128,128,none,0.45,11.50,100%
+631b144d5c4487df,map/mapobj75.har,r_asu01 .hpt,128,128,medium,1.84,28.64,98%
+f486c31773ad5afc,map/mapobj75.har,r_m01   .hpt,128,128,medium,1.23,15.06,98%
+110734243507672c,map/mapobj75.har,r_m02   .hpt,128,128,medium,2.66,33.65,98%
+b454baeaefa4f64a,map/mapobj75.har,r_ma01  .hpt,128,128,medium,1.80,29.47,99%
+87df48dd95e3644e,map/mapobj75.har,r_rit01 .hpt,128,128,medium,1.74,27.18,99%
+7b9f48dcd5457c60,map/mapobj75.har,r_rit02 .hpt,128,128,medium,1.50,14.39,97%
+fd5d8a26caa81176,map/x_10.har,ritu_02 .hpt,64,128,medium,1.70,5.45,96%
+a43a1d1e60d939e0,map/x_10.har,ritu_09 .hpt,128,128,medium,0.75,10.82,100%
+0ff87d4ae55df0f5,map/x_10.har,ritu_11 .hpt,64,128,none,0.44,5.32,99%
+d7a5683aa600ca69,map/x_10.har,ritu_12 .hpt,64,128,none,0.39,7.92,100%
+5e6a1586767c512d,map/x_10.har,ritu_13 .hpt,128,128,none,0.39,5.30,100%
+5ded1f6ad0b32640,map/x_10.har,ritu_14 .hpt,128,128,none,0.41,3.15,102%
+3bff52f506b1ca8e,map/x_10.har,ritu_15 .hpt,128,128,none,0.43,3.17,102%
+388a64622f4d020f,map/x_10.har,ritu_16 .hpt,128,64,medium,3.06,25.81,97%
+ce3bd0794458efb9,map/x_10.har,ritu_17 .hpt,64,64,medium,1.64,8.84,97%
+b8dba54290d9d481,map/x_10.har,ritu_18 .hpt,64,128,medium,1.21,9.96,100%
+613eb3f857f32ff0,map/x_10.har,ritu_19 .hpt,64,128,medium,0.78,6.26,99%
+1281e5fc827e9bd5,map/x_10.har,ritu_20 .hpt,64,64,none,0.69,10.70,101%
+e17ae7035f6d91fa,map/x_10.har,ritu_21 .hpt,32,32,medium,0.20,4.24,101%
+cbcf41cee2898a54,map/x_10.har,ritu_23 .hpt,64,64,medium,1.69,7.03,100%
+99c4ea62f237650a,map/x_10.har,ritu_30 .hpt,64,64,none,1.23,25.71,99%
+74fe8bf920cc2dad,map/x_11.har,sho_01  .hpt,64,128,medium,0.57,7.29,97%
+64e36f89721e0c7a,map/x_11.har,sho_04  .hpt,64,64,medium,0.69,5.77,96%
+ddd3256a5a576ae1,map/x_11.har,sho_70  .hpt,64,128,medium,0.60,6.50,97%
+a99aac90690cd0ef,map/x_11.har,sho_71  .hpt,256,256,medium,1.17,13.19,98%
+c4725cf1ff203895,map/x_11.har,sho_72  .hpt,64,64,none,0.45,2.62,97%
+58ae75ca8b235c5b,map/x_11.har,sho_73  .hpt,64,64,medium,0.56,5.19,96%
+ab6b54efeca7bf62,map/x_11.har,sho_74  .hpt,64,64,none,0.44,2.44,97%
+c66eed3304aea736,map/x_11.har,sho_80  .hpt,64,128,medium,0.12,1.23,102%
+2edb6f5dcbc68eb7,map/x_12.har,ritu_07 .hpt,64,64,medium,1.14,18.16,100%
+0f8fc3ef841c67d5,map/x_12.har,ritu_11 .hpt,64,128,none,0.45,5.27,99%
+20deea787a001e9f,map/x_12.har,ritu_21 .hpt,32,32,medium,0.20,4.24,101%
+7efb05b2e5da2f53,map/x_13.har,nk01    .hpt,128,128,medium,0.86,11.71,99%
+ddfcbd4add4a0b2b,map/x_13.har,nk02    .hpt,64,128,none,0.42,5.66,99%
+5f91d628ca64fefb,map/x_13.har,nk05    .hpt,128,128,medium,0.67,6.23,99%
+0b1008d96089d01d,map/x_13.har,nk10    .hpt,64,64,medium,1.65,15.17,98%
+1ffec7b7b78638a8,map/x_13.har,nk11    .hpt,64,128,medium,0.71,10.45,99%
+638e6e58aed76262,map/x_14.har,j_03    .hpt,64,64,medium,0.71,3.88,98%
+2fa90b48ea713151,map/x_14.har,j_71    .hpt,64,128,medium,0.71,6.16,100%
+9bd4a354f87e017d,map/x_14.har,j_72    .hpt,128,64,medium,0.74,10.49,98%
+a8546ed824726eea,map/x_14.har,j_77    .hpt,64,128,none,0.30,1.06,106%
+cfc6bbe8cbe6e4aa,map/x_14.har,ro_01   .hpt,64,128,medium,0.61,9.97,100%
+ed009407996c66e6,map/x_14.har,ro_03   .hpt,64,128,medium,1.48,13.57,99%
+0e5f028f284248c4,map/x_14.har,ro_06   .hpt,128,128,medium,0.94,3.91,101%
+d1bfa0ca8361ce8c,map/x_14.har,ro_21   .hpt,64,128,medium,0.85,15.67,99%
+473e6ff693a8845c,map/x_19.har,rei_06  .hpt,64,64,medium,0.58,3.37,96%
+a05286dbc8c80b58,map/x_19.har,rei_11  .hpt,128,128,medium,0.95,10.59,97%
+20e79b6f12170dd1,map/x_19.har,rei_15  .hpt,128,128,medium,1.28,10.57,97%
+d4d00b55c5cd6baf,map/x_19.har,rei_18  .hpt,128,128,medium,0.41,2.07,96%
+179c0ed1b44545d2,map/x_19.har,rei_22  .hpt,64,128,medium,1.89,10.55,99%
+e5431e3ab993e592,map/x_19.har,rei_70  .hpt,256,256,medium,1.88,17.11,97%
+9ad4af7c7c77529e,map/x_19.har,rei_71  .hpt,128,128,medium,0.47,4.49,99%
+7bdcaf56b7459a92,map/x_19.har,rei_72  .hpt,128,256,none,0.40,2.62,98%
+c3ba417bedfcb8e3,map/x_19.har,rei_73  .hpt,128,128,medium,0.40,2.43,96%
+7a7a9f6debdb7798,map/x_21.har,cl_23   .hpt,64,64,none,0.76,3.61,96%
+881f2934ca33dbb1,map/x_21.har,cl_70   .hpt,32,32,none,0.32,1.77,97%
+558bfcf9639df004,map/x_21.har,cl_71   .hpt,32,64,medium,0.51,5.37,98%
+fbf1035fc0c6c6d6,map/x_21.har,cl_72   .hpt,32,128,medium,0.50,3.36,96%
+d5e9e5fd7a671d47,map/x_21.har,cl_73   .hpt,64,64,none,0.33,1.51,98%
+857ab0d82c9ddd91,map/x_21.har,cl_74   .hpt,32,64,medium,0.64,9.34,99%
+24f87523fd892871,map/x_21.har,cl_76   .hpt,128,128,medium,1.17,12.78,98%
+2326ccb0156b414d,map/x_21.har,cl_77   .hpt,128,128,medium,0.99,16.61,100%
+0cd6e693fc5ebd0a,map/x_21.har,cl_78   .hpt,128,128,medium,1.14,14.63,98%
+20bf7550d97a4510,map/x_21.har,cl_79   .hpt,128,128,medium,1.19,16.32,98%
+03c750c714fc9a50,map/x_23.har,c_01    .hpt,64,64,medium,0.78,6.48,96%
+56994bee51a591d0,map/x_23.har,c_03    .hpt,32,32,none,0.53,7.21,98%
+ffc674dfcc69507c,map/x_23.har,c_71    .hpt,256,256,medium,1.38,19.64,98%
+e15b6dd97853e02c,map/x_23.har,c_75    .hpt,64,128,none,0.41,7.78,98%
+5e960fe7b212e289,map/x_23.har,c_78    .hpt,128,128,medium,1.72,20.64,98%
+84e48faba2318f89,map/x_23.har,c_80    .hpt,128,128,none,0.51,10.85,100%
+3b0179bfd9182833,map/x_23.har,c_81    .hpt,128,128,none,0.57,12.04,99%
+221af2442c943fc2,map/x_23.har,c_82    .hpt,128,128,none,0.54,12.50,99%
+7cc3d00d6083fa3f,map/x_24.har,c_01    .hpt,128,64,none,0.69,7.66,102%
+6afb318989007837,map/x_24.har,c_02    .hpt,128,128,medium,1.41,9.71,98%
+894689f14330ae5a,map/x_24.har,c_03    .hpt,64,64,medium,0.50,2.70,97%
+e742c0dcf1f06b63,map/x_24.har,c_04    .hpt,128,128,medium,0.86,13.42,100%
+1b421a36c231fd65,map/x_24.har,c_07    .hpt,128,128,medium,0.98,12.39,99%
+1d692e8fe9e0249a,map/x_24.har,c_08    .hpt,64,64,medium,0.86,6.44,96%
+8657669df0b84617,map/x_24.har,c_09    .hpt,64,64,medium,0.58,4.96,97%
+2150324484c2da12,map/x_24.har,c_11    .hpt,128,64,none,0.63,10.52,99%
+37a238165f652366,map/x_24.har,c_12    .hpt,128,128,medium,1.08,8.13,98%
+4a702937596dfae8,map/x_24.har,c_13    .hpt,64,64,none,0.50,11.29,100%
+d436ffbeb450676d,map/x_24.har,c_14    .hpt,128,64,medium,1.45,15.40,98%
+f9b67bfd26af80f8,map/x_24.har,c_15    .hpt,64,64,none,0.37,3.47,98%
+b832b6bb510cc401,map/x_24.har,c_16    .hpt,64,64,medium,0.64,4.03,101%
+e9b1e2597a9494d5,map/x_25.har,tx2505  .hpt,128,128,medium,0.91,8.88,97%
+048bde468bafdd4e,map/x_40.har,cg_16   .hpt,64,128,none,1.06,22.30,98%
+fb4fa2120e3015c2,map/x_40.har,cg_50   .hpt,128,128,medium,1.24,9.30,96%
+d355dc6f52575771,map/x_40.har,cg_51   .hpt,64,128,medium,1.81,10.11,99%
+a9aa6da9d190f32f,map/x_40.har,cg_55   .hpt,64,128,medium,3.53,19.13,98%
+ab57c3df68129079,map/x_40.har,cg_56   .hpt,128,128,medium,1.12,11.20,98%
+1f8e51cc31e0b899,map/x_48.har,rf02    .hpt,128,128,medium,1.65,17.64,98%
+3724ba76e978a147,map/x_48.har,rf03    .hpt,128,64,medium,0.95,12.42,97%
+f83698d66bd506c8,map/x_48.har,rf06    .hpt,128,128,none,1.22,8.57,100%
+a1a7c43381fa0ce3,map/x_48.har,rf08    .hpt,256,256,medium,1.58,12.73,98%
+3c59d4650d790cff,map/x_48.har,rf09    .hpt,128,64,medium,1.31,11.04,98%
+47e8146e1f92b33c,map/x_48.har,rf11    .hpt,128,64,none,0.46,3.50,99%
+b8d2339210757a17,map/x_49.har,pk02    .hpt,128,64,medium,0.94,9.91,98%
+0b8dd3f974105451,map/x_49.har,pk04    .hpt,256,256,medium,1.70,20.27,97%
+169db1e413718fd4,map/x_49.har,pk08    .hpt,128,128,medium,2.48,16.82,95%
+eab6763be891995c,map/x_50.har,y01     .hpt,64,128,none,1.11,14.55,100%
+3dab455919f15ef2,map/x_50.har,y04     .hpt,256,256,medium,1.15,17.04,98%
+1f36a8004623533a,map/x_50.har,y07     .hpt,128,256,medium,0.96,12.84,96%
+6c6fc12c590397a1,map/x_50.har,y08     .hpt,128,64,medium,1.36,15.09,98%
+88a40bf9fb03c9b8,map/x_50.har,y09     .hpt,256,128,medium,1.75,22.30,98%
+fd590fce09bc2e0f,map/x_50.har,y11     .hpt,128,64,none,0.77,20.85,100%
+5dfecd7ee4fa55d8,map/x_50.har,y12     .hpt,128,128,medium,1.56,27.75,99%
+52432a2fad4cc872,map/x_50.har,y20     .hpt,64,128,none,1.31,12.90,99%
+abba4b951ffb4644,map/x_50.har,y21     .hpt,64,64,none,0.65,10.96,99%
+93ffc0712c75c2b6,map/x_74.har,ro_01   .hpt,64,128,medium,2.59,10.49,95%
+2ac3fcc6482bbae6,map/x_74.har,ro_04   .hpt,128,128,none,0.35,7.17,100%
+702ee25f42f4fbe5,map/x_74.har,ro_08   .hpt,64,128,medium,2.91,17.25,98%
+8a51838271d874e7,map/x_74.har,ro_20   .hpt,64,128,none,0.37,10.90,101%
+0e6ef66fd518d7a8,map/x_74.har,roc_01  .hpt,128,128,medium,0.85,7.87,100%
+33c605cf1f6e9930,map/x_75.har,ros_01  .hpt,128,128,medium,0.59,7.80,101%
+0bb3ae422478ec98,map/x_76.har,rop_01  .hpt,128,128,medium,0.53,7.66,101%
+4ab7bc0043e04e2b,btdemo/angel.har,t_74    .hpt,64,128,not enlarged,,,
+fc3ce095ad6f2560,btdemo/angel.har,t_75    .hpt,128,128,not enlarged,,,
+71563754e2c2f7b8,btdemo/bmap.har,geo_04  .hpt,64,64,not enlarged,,,
+af827ceab949513e,btdemo/bmap.har,geo_78  .hpt,256,256,not enlarged,,,
+4475ba06d9268c8f,btdemo/bmap.har,geo_80  .hpt,256,256,not enlarged,,,
+d74b5e32b998fc0f,btdemo/bmap.har,geo_81  .hpt,256,256,not enlarged,,,
+6149ed3c63ccf349,btdemo/bmap.har,k_61    .hpt,64,64,not enlarged,,,
+a2176764ef0dd2b9,btdemo/bmap.har,k_71    .hpt,128,128,not enlarged,,,
+bf5c942f6281e53f,btdemo/bmap.har,k_73    .hpt,64,64,not enlarged,,,
+f75600457abf4fc3,event/cev1210.har,f042_02a.zpt,480,272,not enlarged,,,
+27752d5a09cff0c7,event/levent.har,lelibg01.zpt,480,272,not enlarged,,,
+1ccfa722fd40e4f0,event/levent.har,lelibg02.zpt,480,272,not enlarged,,,
+25ab4cdeee195177,event/levent.har,lelibg03.zpt,480,272,not enlarged,,,
+ad59cb7fdf6602f3,event/levent.har,lelibg04.zpt,480,272,not enlarged,,,
+79d3f1153feef302,event/levent.har,lelibg05.zpt,480,272,not enlarged,,,
+1b63cb5b321e4c44,event/levent.har,lelibg06.zpt,480,272,not enlarged,,,
+018c1030293caa00,game/pulse.har,pulse01 .zpt,16,272,not enlarged,,,
+852c51856c337e45,game/system.har,dbgfont .zmt,128,96,not enlarged,,,
+3f53af79ebe8c0df,map/mapobj10.har,alc_02  .hpt,64,64,not enlarged,,,
+7a1bf7ccc4a51ef8,map/mapobj24.har,se01    .hpt,64,64,not enlarged,,,
+301c6ad57a54bbaa,map/mapobj24.har,se02    .hpt,64,64,not enlarged,,,
+47e6e6b9d771ffe9,map/mapobj24.har,se03    .hpt,64,64,not enlarged,,,
+5954a2c1ff6986b0,map/mapobj24.har,se04    .hpt,64,64,not enlarged,,,
+9dca9e75fbc4e609,map/mapobj24.har,se05    .hpt,64,64,not enlarged,,,
+877ff37ac91b5015,map/mapobj24.har,se06    .hpt,64,64,not enlarged,,,
+ff65354b3d7542eb,map/mapobj24.har,se07    .hpt,64,64,not enlarged,,,
+0e8ede889410b8d7,map/mapobj24.har,se08    .hpt,64,64,not enlarged,,,
+794ca17a4dffe491,map/mapobj24.har,se09    .hpt,64,64,not enlarged,,,
+33af208477379afb,map/mapobj24.har,se10    .hpt,64,64,not enlarged,,,
+4e9835abd9a80529,map/mapobj49.har,pk14    .hpt,256,128,not enlarged,,,
+0db9786410234ca3,map/mapobj49.har,pk53    .hpt,64,64,not enlarged,,,
+976f11ba8db599b6,map/x_24.har,c_06    .hpt,128,128,not enlarged,,,
+f9dcaf46fd4bcfe9,map/x_48.har,y05     .hpt,128,128,not enlarged,,,
+ae0cd6343a296958,map/x_49.har,pk01    .hpt,128,64,not enlarged,,,
+8246f1c88513e42e,map/x_50.har,y03     .hpt,64,128,not enlarged,,,
+74163ffe24493a8e,map/x_50.har,y05     .hpt,128,128,not enlarged,,,

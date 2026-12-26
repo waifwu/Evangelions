@@ -1,0 +1,58 @@
+﻿jp,was,en,id,src,note
+"入院する妹の為に、自分が
+出来る事…。全てを尽くして
+得られた現実とは…？","For his sick sister he does
+all he can... But what
+reality awaits him...?","For his sister in hospital,
+he gives his all... And what
+reality awaits...?",p35304,new,"入院する妹: she is in hospital, not sick"
+発令所,Bridge,Command,p35337,PS2,"発令所 is the command center, not a bridge"
+難しい漢字タイトルの缶茶。水分を回復,Canned tea. Restores hydration.,Tea w/ hard-to-read name. Hydration.,p35643,PS2,dropped the hard-kanji name that describes the tea
+絵が小綺麗な漫画雑誌,Neat Manga Mag,Manga Mag w/ Neat Art,p35658,PS2,"小綺麗 describes the art, not the magazine"
+渚くん,Kaworu,Nagisa,p35948,PS2,"渚 is the surname Nagisa, not the given name Kaworu"
+渚くんのエヴァ,Kaworu's Eva,Nagisa's Eva,p35960,PS2,"渚 is the surname Nagisa, not the given name Kaworu"
+"超長距離狙撃の必殺
+攻撃、移動速度は
+極端に低下","Ultra-range
+sniper; move speed
+drops.","Ultra-range
+sniper; move speed
+drops sharply.",p36090,PS2,"極端に dropped: speed drops drastically, not just drops"
+"真正面へ強力な
+近接攻撃、しばらく
+敵が移動不能","Strong frontal
+melee; briefly
+immobilizes foe.","Strong frontal
+melee; stuns foe
+for a while.",p36182,PS2,"しばらく is 'for a while', not 'briefly' (that is 一瞬)"
+受動者に意見書を渡す,Hand Over Report,Hand Over Proposal,p36469,new,"意見書 is a proposal, as elsewhere in the game"
+意見書を受け取る,Accept Report,Accept Proposal,p36470,new,"意見書 is a proposal, as elsewhere in the game"
+意見書を破り捨てる,Tear Up Report,Tear Up Proposal,p36471,new,"意見書 is a proposal, as elsewhere in the game"
+意見書を受け取らない,Reject Report,Reject Proposal,p36472,new,"意見書 is a proposal, as elsewhere in the game"
+意見書を任せる,Entrust Report,Entrust It,p36473,new,"意見書 is a proposal, not a report; no room for the word"
+意見書を拒む,Refuse Report,Refuse Proposal,p36476,new,"意見書 is a proposal, as elsewhere in the game"
+意見書を審査する,Review Report,Review Proposal,p36480,PS2,"意見書 is a proposal, as elsewhere in the game"
+話をせがむ,Beg To Tell,Beg A Tale,p36613,new,"話をせがむ is pestering them to talk, not begging to tell"
+１７：死海文書,???Sea Scrolls,17: DS Scrolls,p36656,PS2,number and Dead lost: page 17 is the Dead Sea Scrolls
+出張自動販売機,Trip: vending,Mobile Vending,p37117,PS2,"出張 here is an on-call vending machine, not a trip"
+始末書を１０枚追加しました。,Added 10 Reports.,Added 10 incident reports.,p37134,PS2,"始末書 is an incident report, not the 意見書 Report"
+心の迷宮３５,Mind Lab 35,Mind Maze 35,p37386,PS2,迷宮 is a labyrinth; Lab reads as laboratory
+暗殺系の条件を設定します,Set assassin conditions.,Set assassination conds.,p37445,PS2,"暗殺系 is assassination-related, not conditions of an assassin"
+断られて、ヘコんだこと,"refused, felt down","was refused, felt down",p37804,new,"断られて: I was the one refused, not the one refusing"
+家出したこと,left home,ran away,p37892,new,"家出 is running away from home, not moving out"
+出撃要請をしたこと,asked to sortie,sortie requested,p37916,new,I requested their sortie; English read as the patient asking
+と頼んだこと,I begged,I asked,p37920,new,"頼んだ is asked, not begged"
+に、仕事の邪魔をした,: sorry I bugged,": bugged you at work,",p38026,new,head carried the whole remark so the tail lost its verb
+と謝ったこと,you at work,I apologized,p38027,new,謝った (apologized) was missing from this piece
+に、弱気な態度を,: showed weakness,": weak side,",p38056,new,head held the verb so the tail lost it
+見せたこと,to them,showed it,p38057,new,見せた (showed) was missing from this piece
+と話したこと,we talked,I told them,p38119,new,"に...と話した is told them, not a mutual talk"
+の諜報活動を牽制した,'s spying: checked it,'s spying: curbed it,p38210,new,"牽制 is kept in check, not looked into"
+に、一緒に登校しよう,: go to school,": ""let's go to school""",p38276,new,一緒に dropped: it is an invitation to go together
+と一緒に登校したこと,: went to school,: to school together,p38277,new,一緒に dropped: went to school with them
+eva:初号機真・暴走,eva:U-01 berserk,eva:U-01 true bsrk,p38770,PS2,真・暴走 is true berserk; 'true' dropped
+eva:初号機真・暴走　移動,eva:U-01 bsrk move,eva:U-01 true bsrk move,p38771,PS2,真・暴走 is true berserk; 'true' dropped
+初号機真・暴走,U01 Berserk,U01 True Bsrk,p38872,PS2,真・暴走 is true berserk; 'true' dropped
+初号機真・暴走　移動,U01 Berserk Move,U01 True Berserk Move,p38873,PS2,真・暴走 is true berserk; 'true' dropped
+誰も私を守ってくれないの,Will no one protect me?,No one will protect me,p39117,new,"Japanese is a statement (no question mark), not a question"
+各機の配置はこんな感じよ,Here's each unit's setup,Here's where each unit goes,p39289,PS2,"配置 is placement of the units, not their setup/equipment"

@@ -1,0 +1,3143 @@
+﻿jp,was,en,id,src,note
+"１
+ゲヒルン：一般情報
+
+　ネルフの前身ともいえる調査組織。
+　２０１０年、赤木ナオコ博士によってマギシステム完成。
+　それと同時にゲヒルンは解体される。
+　赤木ナオコを除き、構成員は全計画の遂行組織として特務
+機関ネルフに移行した。
+","1
+Gehirn: General Info
+
+A research body that could be called NERV's parent.
+In 2010 Dr. Naoko Akagi completed the MAGI system, and
+Gehirn was dissolved at the same time.
+Except for Naoko Akagi, its members moved to NERV, the
+special agency to carry out all projects.
+","1
+Gehirn: General Info
+
+A research body that was in effect NERV's predecessor.
+In 2010 Dr. Naoko Akagi completed the MAGI system, and
+Gehirn was dissolved at the same time.
+Except for Naoko Akagi, its members moved to NERV, the
+special agency to carry out all projects.
+",g35206,new,"前身 is predecessor, not parent organization"
+"３
+チュートリアルの使い方
+このゲームは基本的なプレイは簡単ですが、より高度なプ
+レイを行うためには、様々なシステムを把握し、使いこな
+す必要があります。$n
+しかし、まずはゲームに慣れて下さい。
+そのプレイの中で、様々なシステムに関するより深い理解
+が必要となるでしょう。$n
+そのときに、このチュートリアルを活用して下さい。
+はじめから全てを理解してプレイすることは不可能です。
+まずは「はじめに」の項目に一通り目を通すだけでかまい
+ません。
+","3
+Using the Tutorial
+The basics of this game are simple, but to play at a higher
+level you need to grasp and master its many systems.$n
+But first, get used to the game.
+As you play, you will need a deeper understanding of its
+various systems.$n
+That is when to use this tutorial.
+No one can understand it all from the start. For now, just
+read through the ""Getting Started"" entries once.
+","3
+Using the Tutorial
+The basics of this game are simple, but to play at a higher
+level you need to grasp and master its many systems.$n
+But first, get used to the game.
+As you play, you will need a deeper understanding of its
+various systems.$n
+That is when to use this tutorial.
+No one can understand it all from the start. For now, just
+read through the ""First Steps"" entries once.
+",g35261,new,"はじめに is the tutorial section named ""First Steps"" in the menu"
+"４
+人間関係
+人間関係は、△ボタンでのシステムメニューの「人間関係」
+にて確認できます。
+人間関係は、相手への関心（横軸）と、相手への好意（縦
+軸）で表現されます。$n
+関心と好意は、相手へ何かしら行動を行うことで、その行
+動に応じて変化します。
+変化の様子は、人間関係の変化履歴としてポイントとして
+残ります。$n
+関心と好意は変化後、元の場所に戻ろうとします。
+これは、人間関係の表に表示されている透明の楕円が、円
+の形に戻ろうとするのにひきづられるためです。
+人間関係はすぐに変化させることはできませんので、長い
+スパンで仲良くなってください。$n
+また関心と好意は、関心は無し、好意は普通のポイントへ
+とゆっくり変化しています。
+長いことコミュニケーションを行わないキャラとは疎遠に
+なってしまうので注意してください。
+","4
+Relationships
+You can check relationships under ""Relationships"" in the
+system menu (the △ button).
+A relationship is shown as interest (horizontal) and liking
+(vertical).$n
+Interest and liking change according to the actions you take
+toward someone.
+Each change is kept as a point in the relationship change
+history.$n
+After changing, interest and liking try to return to where they
+were.
+This is because the clear ellipse on the relationship chart is
+pulled back toward a circle.
+Relationships cannot change quickly, so get close over the long
+term.$n
+Interest and liking also drift slowly toward the point of no
+interest and neutral liking.
+Beware: you will drift apart from those you do not talk to for
+long.
+","4
+Relationships
+You can check relationships under ""Relations"" in the
+system menu (the △ button).
+A relationship is shown as interest (horizontal) and liking
+(vertical).$n
+Interest and liking change according to the actions you take
+toward someone.
+Each change is kept as a point in the relationship change
+history.$n
+After changing, interest and liking try to return to where they
+were.
+This is because they are dragged along as the clear ellipse
+on the chart tries to return to a circle.
+Relationships cannot change quickly, so get close over the long
+term.$n
+Interest and liking also drift slowly toward the point of no
+interest and neutral liking.
+Beware: you will drift apart from those you do not talk to for
+long.
+",g35269,new,"menu item is ""Relations""; values are dragged by the ellipse, not the ellipse pulled"
+"３
+感情の変化
+キャラには２７の感情があり、行った行動、受けた行動に
+よって感情は変化します。
+感情の変化は会話後の人間関係変化情報で確認でき、シス
+テムメニューのステータスでも確認できます。$n
+感情は時間とともに「平穏」の感情に戻って行きます。
+感情により、制限される行動、実行できるようになる行動
+などがあります。$n
+またプレイヤー以外のキャラは、感情によっても欲望に修
+正が発生します。
+感情が「怒り」のキャラにはしばらく話し掛けないなどの
+配慮が必要です。
+","3
+Changing Emotions
+Characters have 27 emotions, which change with the actions
+they take and receive.
+You can see emotion changes in the relationship info after a
+talk, and in Status in the system menu.$n
+Over time, emotions return to ""Calm.""
+Some actions are restricted, and some become possible,
+depending on emotion.$n
+For characters other than yours, emotions also adjust their
+desires.
+Show some consideration, such as not talking to an ""Angry""
+character for a while.
+","3
+Changing Emotions
+Characters have 27 emotions, which change with the actions
+they take and receive.
+You can see emotion changes in the relationship info after a
+talk, and in Status in the system menu.$n
+Over time, emotions return to ""Calm.""
+Some actions are restricted, and some become possible,
+depending on emotion.$n
+For characters other than yours, emotions also adjust their
+desires.
+Show some consideration, such as not talking to a
+character in ""Anger"" for a while.
+",g35273,new,"怒り is the emotion named ""Anger"" in the game"
+"２
+アイテム入手方法
+アイテムは、コンビニで購入することで入手できます。
+他のキャラに「アイテムをねだる」や「アイテムの交換を
+提案」を行い、入手することもできます。
+他のキャラがアイテムをプレゼントしてくれる場合もあり
+ます。$n
+一部のアイテムは「弁当を作る」などで入手できます。
+","2
+Getting Items
+Items can be bought at the convenience store.
+You can also get them by using ""Beg for Item"" or ""Offer
+Item Trade"" on other characters.
+Other characters may also give you items as presents.$n
+Some items are obtained through actions such as ""Make
+Lunch.""
+","2
+Getting Items
+Items can be bought at the convenience store.
+You can also get them by using ""Beg For An Item"" or
+""Propose Item Swap"" on other characters.
+Other characters may also give you items as presents.$n
+Some items are obtained through actions such as ""Pack
+Lunch.""
+",g35282,new,"command names are ""Beg For An Item"", ""Propose Item Swap"", ""Pack Lunch"""
+"零号機、行きます…。
+","Unit-00, launching...
+","Unit-00, going in...
+",s00016,PS2,"attack cry; 行きます is going in, not launching (sortie)"
+"僕は違う！
+ただ、君とは戦いたくないだけだ！
+","No, I'm not! I just
+don't want to fight you!
+","I'm not like that! I just
+don't want to fight you!
+",s00353,PS2,"僕は違う denies being so; 'No, I'm not' answers nothing"
+"捨てた、捨てたんだ！
+みんな僕を！！
+君も！！
+","You abandoned me! Everyone
+abandons me! You too!!
+","They abandoned me, they did!
+Everyone did!! You too!!
+",s00361,PS2,"subject of 捨てた is everyone, past tense; not 'you'"
+"………。▽
+すべてはリリンの流れのままに。▽
+………………。
+","...Everything flows as
+it does for Lilin. ...
+","...Everything goes with
+the flow of the Lilin. ...
+",s00378,PS2,"リリンの流れ is the Lilin's flow, not flow 'for' Lilin"
+"ええ、先程の攻撃もあの目らしき
+ところから発せられた、不可視の
+破壊光線によるものと思われます。
+","Right. The previous attack
+also appears to have come
+from those eye-like organs...▽
+An invisible particle beam.
+","Right. The previous attack
+also appears to have come
+from those eye-like organs...▽
+An invisible destructive beam.
+",s00481,PS2,"破壊光線 is a destructive beam, not the particle beam (加粒子砲)"
+"あれが、戦闘形態か？
+","So this is its battle
+configuration...
+","Is that its combat form?
+",s00492,PS2,question turned into a statement
+"国連艦隊より緊急入電！
+太平洋上にて新型エヴァの部品を
+搬送中、突如使徒が出現。▽
+襲撃を受けた模様です！
+","Priority dispatch
+from the UN Fleet!▽
+An Angel appeared while hauling
+Eva components over the Pacific!
+They're taking heavy fire!
+","Priority dispatch
+from the UN Fleet!▽
+An Angel appeared while they were
+hauling new Eva parts over the
+Pacific! It apparently attacked them!
+",s00506,PS2,"新型 (new-model) Eva dropped; attack reported as past, not ongoing"
+"使徒は新型エヴァの部品を破壊！
+その後、姿を消したようです。
+","The Angel destroyed the Eva parts!
+It seems to have vanished after.
+","The Angel destroyed the new
+Eva parts! It seems to have
+vanished afterward.
+",s00510,PS2,新型 (new-model) Eva parts dropped
+"反対する理由はない。
+やりたまえ、葛城君。
+","No reason to object.
+Proceed, Katsuragi.
+","No reason to object.
+Proceed, Katsuragi-kun.
+",s00535,PS2,honorific -kun on 葛城君 dropped
+"た、食べられたの！？
+","D-did it eat her!?
+","D-did it eat us!?
+",s00890,new,"Shinji is riding in Unit-02 with Asuka: it ate them, not her"
+"そろそろだな…。
+","It's about time...
+","It's almost time...
+",s01157,PS2,"そろそろ is 'nearly time', not 'it's overdue'"
+"やったか！
+","We did it!
+","Did we get them?!
+",s01281,PS2,"やったか is a question, not a statement of victory"
+"副司令は、私が守ります…。
+","I'll protect the Sub-commander...
+","Sub-commander...
+I'll protect you...
+",s01305,PS2,Rei addresses Fuyutsuki; not third person
+"迎撃開始ラインに入ったわ。
+さあ、２人の連係プレーを
+とくと見せてあげなさい！
+","You've entered the intercept
+line. Now show me what
+your teamwork can do!
+","You've entered the intercept
+line. Now show them what
+your teamwork can do!
+",s01767,PS2,"見せてあげなさい: show the enemy, not Misato ('show me')"
+"使徒の加粒子砲には
+十分気をつけるのよ！
+","Be very careful of the
+Angel's particle cannon!
+","Be very careful of the
+Angel's particle beam!
+",s01994,PS2,"加粒子砲 is the fixed term particle beam, not particle cannon"
+"そりゃそうよね、無理ないわ。
+使徒が接近するまでの間って、
+時間が長く感じるでしょ。▽
+そんな時は%1iボタンを押して！▽
+「退屈しのぎに何か話す」を
+選べるわ。▽
+何か話せば、自然と
+緊張もほぐれるわよ。
+","Of course you are, that's normal.
+The time until the Angel arrives
+feels so long, doesn't it?▽
+Press the %1i button then! You
+can select 'Talk to kill time.'▽
+Talking will naturally
+help you loosen up.
+","Of course you are, that's normal.
+The time until the Angel arrives
+feels so long, doesn't it?▽
+Press the %1i button then! You
+can select 'Chat To Kill Time.'▽
+Talking will naturally
+help you loosen up.
+",s02080,PS2,"command name is the menu's Chat To Kill Time, not Talk to kill time"
+"そんな、このまま
+子供を殺すわけにはいかない！！
+","No, I can't just let the
+child be killed like this!!
+","No, we can't just kill the
+child like this!!
+",s02115,PS2,JP: we can't kill the child; EN made NERV a bystander
+"僕にあったのは、
+…希望という絶望。▽
+人類がたどるべきだった道は
+絶望という希望…。▽
+シンジ君、僕も君が好きだったよ、
+君と希望を見つめたかった…。
+そうする事が出来れば…。
+","What I had was...▽
+a hope called despair. The path
+humanity should have taken
+was a despair called hope...▽
+Shinji-kun, I liked you too.
+I wanted to face hope with you...
+If only we could have...
+","What I had was...
+a despair called hope.▽
+The path humanity should have
+taken was a hope called despair...▽
+Shinji-kun, I liked you too.
+I wanted to face hope with you...
+If only we could have...
+",s02386,PS2,希望という絶望 / 絶望という希望 reversed; page marks restored
+"わ、オジーが来とるやん。
+アカン、マジメしとかんと
+カミナリ落ちるわ。
+","Whoa, my old man's here.
+Crap, gotta act serious or
+he's gonna blow his top.
+","Whoa, Gramps is here.
+Crap, gotta act serious or
+he's gonna blow his top.
+",s02570,new,"オジー is Toji's grandpa, not his father (おとん)"
+"…へ？
+",…Eh?,"...Eh?
+",s02869,PS2,non-ASCII ellipsis replaced with ASCII dots
+"そうなのだ。
+トウジは密かにマメに家事を
+するヤツなのだ。▽
+そのくせ、「掃除なんか
+男のするもんやあらへん」などと
+公言してはばからない。▽
+そういって当番を堂々とサボるので
+女子に呆れられている。
+","It's true.
+Toji secretly does a lot of
+housework.▽
+Yet he openly declares stuff like,
+""Cleanin' ain't a man's job.""▽
+He uses that to boldly skip his
+chores, so the girls are fed up
+with him.
+","It's true.
+Toji secretly does a lot of
+housework.▽
+Yet he openly declares stuff like,
+""Cleanin' ain't a man's job.""▽
+He uses that to boldly skip cleaning
+duty, so the girls are fed up
+with him.
+",s02883,new,"当番 is (school) cleaning duty, not chores; 'chores' contradicted the housework line"
+"…勝ったか。
+","...We won?
+","...So we've won.
+",s03042,PS2,"勝ったか is Fuyutsuki's quiet statement, not a question"
+"ママに会ったような気がする。
+柔らかくて暖かいママの腕の中。▽
+知らないのに。
+抱きしめられた事なんて
+一度もないのに。▽
+確かに残るママの腕の感触。
+","I feel like I met Mama.
+Soft and warm in Mama's arms.▽
+Even though I never knew her.
+Even though she never
+once held me.▽
+But the feel of Mama's arms
+is still there.
+","I feel like I met Mama.
+Soft and warm in Mama's arms.▽
+Even though I don't know that.
+Even though I was never
+once held by her.▽
+But the feel of Mama's arms
+is still there.
+",s03179,new,"知らないのに: she doesn't know that warmth, not that she never knew her mother"
+"また、私を見てる。
+私が私を見ている。▽
+私は何？
+私は今、どんなモノなの…？ 
+","I am watching myself again.
+I am watching me.▽
+What am I?
+What kind of thing am I now...?
+","Someone is watching me again.
+I am watching myself.▽
+What am I?
+What kind of thing am I now...?
+",s03270,new,"first line is someone watching me again, not me watching myself"
+"そうですな。
+今やエヴァの存在までも
+周知の事実となってしまった。▽
+今日まで隠蔽していた
+ネルフの組織活動も
+ある程度は、公開せざるを得ない。
+","Indeed. Even Eva's existence
+is now public knowledge.▽
+NERV's hidden operations
+must now be made public too.
+","Indeed. Even Eva's existence
+is now public knowledge.▽
+NERV's hidden operations, too,
+must be made public to some extent.
+",s03408,PS2,ある程度は (to some extent) dropped
+"はい、どうぞ。
+",Here you go.,"Yes, come in.
+",s03426,PS2,"answer to a knock at the door, not handing something over"
+"心を明らかにするのは、
+こんな事なのかもしれないな…。
+","Perhaps this is what it means
+to lay one's heart bare...
+","Perhaps this is what it means
+for the mind to become clear...
+",s03523,new,"心を明らかにする is clarity of mind, not baring one's heart"
+"いえ、ありがとう。
+いつも、悪いわね。
+","No, thank you.
+Sorry to always ask this of you.
+","No, I didn't. Thank you.
+Sorry to always ask this of you.
+",s03822,new,"いえ answers ""did you know?""; English read as a refusal"
+"優秀な上司。▽
+僕は嘘を言った。▽
+もちろん、彼女は優秀な上司だ。▽
+ただ、勇気がなくて
+僕はその言葉を使ってしまった。▽
+本当はすぐにでも、
+抱きしめるべきだったのかも
+しれない。
+","An excellent superior.▽
+I lied.▽
+Of course she is an excellent
+superior.▽
+But I lacked the courage, so I
+hid behind those words.▽
+What I really should have done
+was hold her right then.
+","An excellent superior.▽
+I lied.▽
+Of course she is an excellent
+superior.▽
+But I lacked the courage, so I
+hid behind those words.▽
+Maybe what I really should have
+done was hold her right then.
+",s03843,new,"かもしれない hedge dropped: it was 'maybe should have', not certain"
+"碇司令から、こっちに
+出向の辞令が出てね。▽
+こっちの特殊監査部に
+配属されたのさ。▽
+ま、仲良くしようや、
+昔みたいにね。
+","Commander Ikari assigned me
+to a temporary transfer here.▽
+I'm attached to Special Inspection.▽
+Well, let's get along,
+just like old times.
+","Commander Ikari assigned me
+to a temporary transfer here.▽
+I'm attached to the Special
+Inspection Department here.▽
+Well, let's get along,
+just like old times.
+",s04030,PS2,特殊監査部 is the Special Inspection Department; こっちの 'here' dropped
+"それ、千羽鶴？
+妹に作ったの？
+","Are those paper cranes?
+Did you make them for her?
+","Are those paper cranes?
+Did you make them for your sister?
+",s04142,PS2,"妹に is his sister; ""her"" had no antecedent"
+"くるくると様々な色の鶴が、
+願いを乗せて舞う。▽
+金色の鶴が２、３度きらりと光り、
+風に吹き飛ばされていった。
+","The multi-colored cranes
+danced in the air.▽
+A golden one shimmered as it
+was carried off by the wind.
+","Cranes of every color twirled
+through the air, carrying wishes.▽
+A golden one glinted two or three
+times, then the wind blew it away.
+",s04149,PS2,dropped 願いを乗せて (carrying wishes) and ２、３度 (two or three times)
+"妹に悪いと思いながらも、
+折鶴を広げた。
+折り紙には妹の願いが書いてある。
+","Feeling bad for my sister,
+I unfolded the crane anyway.
+Her wish was written on the paper.
+","Feeling guilty toward my sister,
+I unfolded the crane anyway.
+Her wish was written on the paper.
+",s04165,new,"妹に悪い is guilt toward her for prying, not pity"
+"戦略自衛隊が、ここを
+占拠するために侵攻してきたのよ。
+ここも危ないわ…。▽
+発令所に戻るわよ、
+ちょっと待ってなさい。
+","The Strategic Self-Defense Force
+has invaded to occupy this place.
+It's dangerous here too...▽
+We're going back to the command
+center. Wait here a moment.
+","The JSSDF has invaded
+to occupy this place.
+It's dangerous here too...▽
+We're going back to the command
+center. Wait here a moment.
+",s04205,new,"戦略自衛隊 is ""JSSDF"" per guide and ctx s03013"
+"戦略自衛隊が
+ここを占拠するために
+侵攻してきたんだ。▽
+とにかく発令所まで戻ろう。
+ちょっと待って…。
+","The Strategic Self-Defense Force
+has invaded to occupy this place.▽
+Anyway, let's get back to the
+command center. Wait a second...
+","The JSSDF has invaded
+to occupy this place.▽
+Anyway, let's get back to the
+command center. Wait a second...
+",s04207,PS2,"戦略自衛隊 is ""JSSDF"" per guide and ctx s03013"
+"戦略自衛隊が
+ここを占拠するために
+侵攻してきやがったんだ。▽
+発令所へ急ごう。
+ちょっと待ってな…。
+","The Strategic Self-Defense
+Force has come to seize this
+place, damn them.▽
+Let's hurry to the command
+center. Hang on a sec...
+","The JSSDF has come to seize
+this place, damn them.▽
+Let's hurry to the command
+center. Hang on a sec...
+",s04209,PS2,"戦略自衛隊 is ""JSSDF"" per guide and ctx s03013"
+"戦略自衛隊が、ここを
+占拠するために侵攻してきたの。
+あちこちで交戦してるわ。▽
+行きましょう、発令所に。
+ちょっと連絡するから待っててね。
+","The Strategic Self-Defense Force
+has invaded to occupy this place.
+There's fighting everywhere.▽
+Let's go to the command center.
+Wait while I call in, okay?
+","The JSSDF has invaded
+to occupy this place.
+There's fighting everywhere.▽
+Let's go to the command center.
+Wait while I call in, okay?
+",s04211,new,"戦略自衛隊 is ""JSSDF"" per guide and ctx s03013"
+"エヴァ量産機が９体、
+投入されたわ。▽
+あなたには今から、
+これを全て殲滅してもらうわ。
+","Nine Eva Mass Production
+units have been deployed.▽
+I need you to go out
+and annihilate them all.
+","Nine Mass Production Evas
+have been deployed.▽
+I need you to go out
+and annihilate them all.
+",s04219,PS2,"量産機 is ""Mass Production Eva"" per guide"
+"エヴァ量産機が
+ここへ投入されたらしい。▽
+君にはすまないが、エヴァで
+すべて消滅させて欲しい。
+数は…、９体だそうだ。
+","It seems the Eva Mass Production
+units have been deployed here.▽
+I'm sorry to ask this, but I want
+you to destroy them all with the
+Eva. There are... nine of them.
+","It seems the Mass Production Evas
+have been deployed here.▽
+I'm sorry to ask this, but I want
+you to destroy them all with the
+Eva. There are... nine of them.
+",s04221,PS2,"量産機 is ""Mass Production Eva"" per guide"
+"今、エヴァ量産機を発令所の方で
+確認したそうなの。
+全部で９機。▽
+あなたには、エヴァに乗って
+量産機エヴァシリーズを
+全部殲滅して欲しいの。
+","The command center has
+confirmed the Eva Mass
+Production units. Nine in total.▽
+I need you to get in the Eva and
+annihilate the entire Eva Series.
+","The command center has
+confirmed the Mass Production
+Evas. Nine in total.▽
+I need you to get in the Eva and
+annihilate the entire Eva Series.
+",s04222,PS2,"量産機 is ""Mass Production Eva"" per guide"
+"リツコがフロアに設置された
+爆破装置に手をかけた。▽
+自分が遠くに行ったのを確認して、
+パスワードを入力する。
+","Ritsuko reached for the explosive
+device installed on the floor.▽
+After confirming they
+were a safe distance away,
+she entered the password.
+","Ritsuko reached for the explosive
+device installed on the floor.▽
+After confirming I was a safe
+distance away, she entered
+the password.
+",s04241,PS2,"自分 is the narrator (I), not ""they"""
+"マヤがフロアに設置された
+爆破装置に手をかけた。▽
+自分が遠くに行ったのを確認して、
+パスワードを入力する。
+","Maya reached for the explosive
+device installed on the floor.▽
+After confirming they
+were a safe distance away,
+she entered the password.
+","Maya reached for the explosive
+device installed on the floor.▽
+After confirming I was a safe
+distance away, she entered
+the password.
+",s04242,PS2,"自分 is the narrator (I), not ""they"""
+"日向がフロアに設置された
+爆破装置に手をかけた。▽
+自分が遠くに行ったのを確認して、
+パスワードを入力する。
+","Hyuga reached for the explosive
+device installed on the floor.▽
+After confirming they
+were a safe distance away,
+he entered the password.
+","Hyuga reached for the explosive
+device installed on the floor.▽
+After confirming I was a safe
+distance away, he entered
+the password.
+",s04243,PS2,"自分 is the narrator (I), not ""they"""
+"青葉がフロアに設置された
+爆破装置に手をかけた。▽
+自分が遠くに行ったのを確認して、
+パスワードを入力する。
+","Aoba reached for the explosive
+device installed on the floor.▽
+After confirming they
+were a safe distance away,
+he entered the password.
+","Aoba reached for the explosive
+device installed on the floor.▽
+After confirming I was a safe
+distance away, he entered
+the password.
+",s04244,PS2,"自分 is the narrator (I), not ""they"""
+"このエレベーターでなら、
+ケイジまですぐだよ。
+さあ、乗って。
+","With this elevator, we'll be at
+the cage in no time. Now, get on.
+","With this elevator, you'll be at
+the cage in no time. Now, get on.
+",s04266,PS2,"Hyuga is not going along; ""we'll be"" wrong person"
+"あれは、エヴァ…。
+エヴァ量産機、エヴァシリーズです！
+","Those are Evas... It's the Mass
+Production model, the Eva Series!
+","Those are Evas... The Mass
+Production Evas, the Eva Series!
+",s04286,PS2,"量産機 is ""Mass Production Eva"" per guide"
+"走って、走って…、それでも
+走って気がつけば、ケイジへ続く
+エレベーターの前にいた。
+","I ran and ran...▽
+and when I finally stopped to
+catch my breath, I was standing
+before the elevator to the cage.
+","I ran and ran, and kept on
+running...▽
+and before I knew it, I was
+standing in front of the
+elevator to the cage.
+",s04288,PS2,"invented ""catch my breath""; 気がつけば is ""before I knew it"""
+"逆、逆。
+ホラ、あそこの高級住宅街に
+住んでてちょーお金持ちなの。▽
+ホントは、何でもしたいほーだい
+みたいよ。
+","No, no. She's rich and
+lives in that fancy area.▽
+Apparently, she just
+does whatever she wants.
+","No, no. They live in that fancy
+neighborhood and they're super rich.▽
+Apparently, she just
+does whatever she wants.
+",s04426,PS2,"the rich family in the fancy area is the subject, not 'she'"
+"何だろうね、トウジ。
+","Wonder what that's about,
+Toji.
+","Wonder what that's about
+with Toji.
+",s04500,new,"Toji has left; Shinji talks about him, not to him"
+"シンジ君、私よ！！
+あのロボット止めなさい！！▽
+これ以上、前進させないように
+してちょうだい。
+","Shinji-kun, it's me!!
+Stop that robot!!▽
+Try not to let it
+advance any further.
+","Shinji-kun, it's me!!
+Stop that robot!!▽
+Don't let it advance
+any further.
+",s05800,PS2,"plea softened: してちょうだい is 'don't let it', not 'try not to'"
+"どなた？
+","Who's that?
+","Who might you be?
+",s05813,PS2,"どなた is asked of Kaji directly, not 'who's that'"
+"まさか、かような手段で、
+自ら取り込むとはな。
+","To think he'd absorb it himself
+through such a method...
+","To think it would take one into
+itself by such means...
+",s05911,PS2,"subject is Unit-01 absorbing the S2 Engine, not 'he'"
+"一発の銃弾が身体を突き飛ばした。▽
+薄れる意識の中で最後に見たものは
+冷たい地面に広がる
+自分の血だまりだった。
+","A single bullet sent the body flying.▽
+The last thing seen through fading
+consciousness was a pool of
+blood spreading on the cold ground.
+","A single bullet sent the body flying.▽
+The last thing seen through fading
+consciousness was one's own blood
+pooling on the cold ground.
+",s06035,PS2,"自分の血だまり: it is one's own blood; ""own"" was dropped"
+"走るわ。
+","Run!
+","We'll run.
+",s06081,PS2,"走るわ is Rei saying they will run, not an order"
+"そんなことだから
+結婚も遅れるんですよ。
+","No wonder you're
+marrying so late.
+","No wonder you're still
+not married.
+",s06428,PS2,"結婚も遅れる: still single, not marrying late now"
+"可能性って…、
+僕の居場所…のハズなんだ。
+","Possibility... it's
+where I belong, isn't it?
+","Possibility... It's supposed
+to be where I belong.
+",s07097,PS2,statement (ハズなんだ) turned into a question
+"登校中に、日射病で倒れたんですよ。
+それで、すぐスタッフがかけつけて。
+","You fainted on the way to school.
+The staff arrived immediately.
+","You fainted from sunstroke on
+the way to school. Staff rushed
+right over.
+",s07127,PS2,"sunstroke dropped; staff rushed over, not merely arrived"
+"何もかも嫌になりました。
+おとうさん、最後に会いたかった。▽
+今まで、ありがとう。
+さようなら、
+ごめんなさい。
+","I'm tired of everything.
+Father, I wanted to see you.▽
+Thank you. Goodbye. Sorry.
+","I'm tired of everything.
+Father, I wanted to see you
+one last time.▽
+Thank you for everything.
+Goodbye. I'm sorry.
+",s07144,PS2,最後に (one last time) and 今まで (for everything) dropped
+"いつか、あの人が言ったことば。▽
+私にくれたことば。
+","Words someone once said.▽
+Words given to me.
+","Words that person once said.▽
+Words given to me.
+",s07147,PS2,"あの人 is a specific person (Gendo), not 'someone'"
+"私だ。
+中央病院に患者を一人。▽
+小児科医を…、ああ、子供だ。
+腸重積の疑いがある。
+","It's me. Send one patient
+to the Central Hospital.▽
+A pediatrician... Yes, a child.
+Suspected intussusception.
+","It's me. A patient is coming
+to Central Hospital.▽
+A pediatrician... Yes, a child.
+Suspected intussusception.
+",s07257,PS2,"he announces a patient, not asks the listener to send one"
+"リッちゃんさ、
+いつから金髪にしてるんだい？▽
+出会った頃から、ずっとだろ。
+気になってね…。
+","Ricchan, since when
+have you been blonde?▽
+Since the day we
+met? I'm curious...
+","Ritsuko, since when
+have you been blonde?▽
+It's been that way since we
+met, right? Just curious...
+",s07304,PS2,-chan nickname kept against guide; statement made a question
+"ギターでいつも弾いてる曲、
+テレビで聴いたんですよ。▽
+でも、新曲なのに
+何で知ってるんですか？
+","I heard your song on TV.▽
+But it's a new song,
+so how do you know it?
+","I heard the song you always play
+on guitar on TV.▽
+But it's a new song,
+so how do you know it?
+",s07457,PS2,"""your song"" claims he owns it; JP: the song you always play"
+"青葉さん、
+いつもギター弾いてはる時の曲、
+今日、新曲でテレビに出てましたよ。
+","Aoba-san, the song you
+always play was on TV today.
+","Aoba-san, the song you always play
+was on TV today as a new release.
+",s07459,PS2,dropped 新曲: it aired as a new song
+"その前に話を聞いて！
+アンタの命を狙ってる男がいるわ。
+今も側に。…気を付けなさいよ！
+","Listen to me! Someone
+is after your life.
+Even now. ...Be careful!
+","Listen to me first! A man is
+after your life. He's nearby
+even now. ...Be careful!
+",s07861,PS2,今も側に: he is close by even now; 'nearby' was dropped
+"その前に話を聞いて！
+あなたの命を狙ってる男がいるわ。
+今も、きっと側に。▽
+…気をつけて下さいよ！
+","Listen to me! Someone is
+after your life. Even now.▽
+...Please be careful!
+","Listen to me first! A man is
+after your life. He's surely
+nearby even now.▽
+...Please be careful!
+",s07874,PS2,今も、きっと側に: surely nearby even now; 'nearby' was dropped
+"僕もあなたに急ぎの用ですよ。
+無事か心配でしたからね。▽
+命を狙われているようです。
+ある男に…。
+","I'm in a hurry too.
+Worried for you.▽
+Someone is after
+your life. A man...
+","I have urgent business with you
+too. I was worried about you.▽
+Someone seems to be after
+your life. A man...
+",s07885,PS2,"急ぎの用: urgent business with the listener, not being in a hurry"
+"お気をつけて下さい。
+黒い服の男があなたを狙っています。
+","Please be careful. A man in
+black is after your life.
+","Please be careful. A man in
+black is after you.
+",s07942,PS2,命 is not in the Japanese; 'your life' was added
+"そうそう、今日から学校に行ける
+ように手続きしといたわ。▽
+学校でも友達作って、
+しっかりΑΤ上げてちょうだい。
+","Oh, right. I've set up
+your school transfer.▽
+Make friends and raise
+your AT there too!
+","Oh, right. I've arranged for you
+to start school today.▽
+Make friends and raise
+your AT there too!
+",s08346,PS2,dropped 今日から: he can go to school starting today
+"それは自分を殺すって事だ。
+自分という存在を他人の都合に
+あわせるだけだ。
+","That means killing myself.
+Just bending who I am to suit
+other people.
+","That means killing off my true self.
+Just bending who I am to suit
+other people.
+",s08598,new,"自分を殺す is suppressing oneself, not suicide"
+"これと同時にエヴァンゲリオン、起動。
+参戦したのは…、
+","Simultaneously, the Evangelions
+deployed. Those who participated were...
+","Simultaneously, the Evangelions were
+activated. Those who participated were...
+",s08853,PS2,"起動 is activation, not deployment"
+"それとは無関係にΘΑは活動を停止しました
+","but the J.A. ceased activity
+independently of that.
+","the J.A. ceased activity
+independently of that.
+",s08950,PS2,doubled 'but': s08949 already ends with 'but'
+"ひょっとしたら、
+死んじゃったりするのかな…。
+","Maybe...
+we're going to die...
+","Maybe...
+I'm going to die...
+",s09420,new,"Shinji fears for himself (Rei answers 'you won't die'), not 'we'"
+"こうして授業を受けていると、
+自分がエヴァのパイロットだと
+いう事が嘘のようだ。▽
+クラスを見回すと、あの使徒と
+呼ばれる存在の襲来でほとんどの
+生徒は疎開し、人数はまばらだった。▽
+そして、改めて…、今までの事が
+現実だったんだという思いが
+頭をもたげてくるのだ。▽
+自分がエヴァのパイロットなんだと
+再び認識する…。
+","Sitting through class like this,
+it feels unreal that he's
+an Eva pilot.▽
+Looking around, he sees the room is
+half empty; most students were
+evacuated when the Angels came.▽
+And then, once more, it hits him
+that everything so far
+has been real.▽
+He is an Eva pilot.
+He realizes it all over again...
+","Sitting through class like this,
+it feels unreal that he's
+an Eva pilot.▽
+Looking around, he sees the room is
+nearly empty; most students were
+evacuated when the Angels came.▽
+And then, once more, it hits him
+that everything so far
+has been real.▽
+He is an Eva pilot.
+He realizes it all over again...
+",s09444,new,"まばら is sparse; most evacuated, not half empty"
+"国連軍のヘリを用意してあるわ。
+さ、行きましょ。
+彼女と仲良く出来るといいわね。
+","I've got a UN helicopter ready.
+Come on, let's go.
+I hope you two get along.
+","I've got a UN helicopter ready.
+Come on, let's go.
+I hope you get along with her.
+",s09543,new,彼女 dropped; Shinji reacts to the unexplained 'her'
+"シンジか…。
+","Shinji, huh….","Shinji, huh...
+",s09771,PS2,non-ASCII ellipsis character; text must be plain ASCII
+"もういい…。
+",That's enough….,"That's enough...
+",s09817,PS2,non-ASCII ellipsis character; text must be plain ASCII
+"もう実験が始まってる
+時間だろうな。
+","It's probably time for
+the experiment to start.
+","The experiment's probably
+already started by now.
+",s09992,PS2,"始まってる: already underway, not about to start"
+"随行者に内報及び、
+先導者がいます。
+その人物に裏をかかれました。
+","There was an informant among
+his escort, and a guide.
+That person outwitted us.
+","One of his escorts tipped them off
+and led the way.
+That person outwitted us.
+",s10165,new,"one escort was both informant and guide, not two people"
+"どうですかね？$n
+男の歓びって奴は、女もいいが、
+自分を託すに足るものに出くわした
+時が一番だと思いませんか？
+","What do you think?$n
+As for a man's true satisfaction,
+women are fine, but$n
+coming across something worthy
+of devoting your life to-$n
+don't you think that's
+the feeling worth living for?","What do you think?$n
+As for a man's joy,
+women are fine, but$n
+the moment he comes across
+something worth entrusting
+himself to-$n
+don't you think that's
+the best of all?
+",s10540,PS2,一番 is 'the greatest'; 'feeling worth living for' was added
+"今の気分は、いかがでしょうか？
+",How are you feeling today?,"How are you feeling right now?
+",s10730,PS2,"今 is right now, not today"
+"ねぇ、私に何かあるんでしょ？
+…そうなんでしょ？
+","Hey, you have something for me,
+don't you? ...Right?","Hey, you want something from me,
+don't you? ...Right?
+",s10789,PS2,"何かある means wanting something of her, not having an item for her"
+"はぁ…、$n
+…で、…あの
+何か用…ですか？
+","Sigh...$n
+...So... um,
+do you need something?","Uh...$n
+...So... um,
+do you need something?
+",s10822,PS2,"はぁ is a noncommittal uh, not an exasperated sigh"
+"そうですね。$m
+$aは、そっけない返事をした。
+","I see.$m
+$a gave a curt reply.","That's right.$m
+$a gave a curt reply.
+",s10834,PS2,"そうですね is agreement, not the そうですか I see"
+"悲しくて…、悲しくて
+やりきれない気分なのよ。
+","So sad… so sad I can't
+bear it.","So sad... so sad I can't
+bear it.
+",s11022,PS2,non-ASCII ellipsis character; text must be plain ASCII
+"ストレスが多くて…、
+すべてが苦痛なの。
+","So much stress…
+everything is painful.","So much stress...
+everything is painful.
+",s11050,PS2,non-ASCII ellipsis character; text must be plain ASCII
+"緊張しているわ…。
+自分でもビクビクしているのが
+わかるもの…。
+","I'm tense… I can feel
+myself trembling…","I'm tense... I can feel
+myself trembling...
+",s11079,PS2,non-ASCII ellipsis character; text must be plain ASCII
+"なんだかやるせない感じなの。
+色めくような、そんな気持ち…。
+","A kind of wistful feeling.
+A flush of something…","A kind of wistful feeling.
+A flush of something...
+",s11108,PS2,non-ASCII ellipsis character; text must be plain ASCII
+"きっと…、
+心が弱いんだと思います。
+","I'm sure... it's because
+I have a weak heart.","I'm sure... they're just
+emotionally weak.
+",s11357,PS2,"about the person asked about, not Shinji himself; 'it's because' added; 心が弱い is emotional weakness, not a weak heart"
+"きっと…、
+心が弱いんだと思うよ。
+","I'm sure... it's because
+I have a weak heart.","I'm sure... they're just
+emotionally weak.
+",s11358,PS2,"about the person asked about, not Shinji himself; 'it's because' added; 心が弱い is emotional weakness, not a weak heart"
+"心が弱い感じですね。
+傷つきやすいし。
+","Isn't it because your heart is
+weak? You're quite easily hurt.","They seem emotionally weak.
+They get hurt easily, too.
+",s11359,PS2,"about the person asked about, not the listener; a statement, not a question"
+"心が弱いんじゃないの？
+傷つきやすいしさぁ。
+","Isn't it because your
+heart is weak? You're quite
+easily hurt, after all.","Aren't they just emotionally
+weak? They get hurt so easily.
+",s11360,PS2,"about the person asked about, not the listener ('your heart')"
+"心が、弱いんだと思います。
+",I think my heart is weak.,"I think they're emotionally weak.
+",s11361,PS2,"about the person asked about, not Rei herself"
+"心が、弱いんだと思うの。
+",I think my heart is weak.,"I think they're emotionally weak.
+",s11362,PS2,"about the person asked about, not Rei herself"
+"そうですね、
+結構、心に弱いところが
+あるようですけど。
+","Well, it seems I have quite a
+few weak spots in my heart.","Well, they seem to have quite
+a few emotional weak spots.
+",s11363,PS2,"about the person asked about, not Misato herself"
+"そうね、
+結構、心に弱いところが
+あるみたいだけど。
+","Well, it seems I have quite a
+few weak spots in my heart.","Well, they seem to have quite
+a few emotional weak spots.
+",s11364,PS2,"about the person asked about, not Misato herself"
+"あいつは、心が弱い。
+",That guy has a weak heart.,"That one is emotionally weak.
+",s11365,PS2,"they, not 'he': the person asked about may be anyone; 心が弱い is emotional weakness, not a weak heart"
+"ああ、あいつは、
+弱い心の持ち主だよ。
+","Yes, that man
+has a weak heart.
+","Yes, that one is
+emotionally weak.
+",s11366,PS2,"they, not 'he': the person asked about may be anyone; 心が弱い is emotional weakness, not a weak heart"
+"…あれは、
+心が弱いように思いますが…。
+","...I think his heart
+is a bit weak, but...","...I think that one is
+emotionally weak, but...
+",s11367,PS2,"they, not 'he': the person asked about may be anyone; 'a bit' added; 心が弱い is emotional weakness, not a weak heart"
+"…あれは、
+心が弱いように思うけれど…。
+","...I think his heart is
+a bit weak, though...","...I think that one is
+emotionally weak, though...
+",s11368,PS2,"they, not 'he': the person asked about may be anyone; 'a bit' added; 心が弱い is emotional weakness, not a weak heart"
+"心が、弱いんじゃないですか？
+そう思いますけど。
+","Isn't his heart weak?
+That's what I believe.","Aren't they emotionally weak?
+That's what I believe.
+",s11369,PS2,"they, not 'he': the person asked about may be anyone; 心が弱い is emotional weakness, not a weak heart"
+"心が、弱いんじゃない？
+私は、そう思うんだけれど。
+","Isn't his heart weak? At
+least, that's what I think.","Aren't they emotionally weak? At
+least, that's what I think.
+",s11370,PS2,"they, not 'he': the person asked about may be anyone; 心が弱い is emotional weakness, not a weak heart"
+"心が弱いんでしょうね…。
+そういうところを、よく見ますが…。
+","He probably has a weak heart...
+I see signs of it often, anyway...","They're probably emotionally weak...
+I see signs of it often, anyway...
+",s11371,PS2,"they, not 'he': the person asked about may be anyone; 心が弱い is emotional weakness, not a weak heart"
+"心が弱いんだろうな…。
+そういうところを、よく見るよ…。
+","He probably has a weak heart...
+I see signs of it often...","They're probably emotionally weak...
+I see signs of it often...
+",s11372,PS2,"they, not 'he': the person asked about may be anyone; 心が弱い is emotional weakness, not a weak heart"
+"心が弱いんじゃないかな？
+そう思いますけど…。
+","Maybe his heart is weak? That's
+what I think, at least...","Maybe they're emotionally weak?
+That's what I think, at least...
+",s11373,PS2,"they, not 'he': the person asked about may be anyone; 心が弱い is emotional weakness, not a weak heart"
+"心が弱いんじゃないかな？
+俺は、そう思うけどね…。
+","Maybe his heart is weak? That's
+what I think, at least...","Maybe they're emotionally weak?
+That's what I think, at least...
+",s11374,PS2,"they, not 'he': the person asked about may be anyone; 心が弱い is emotional weakness, not a weak heart"
+"人より、心が弱いんですよ。
+とてももろい…。
+","His heart is weaker than
+most. It's very fragile...","They're emotionally weaker
+than most. Very fragile...
+",s11375,PS2,"they, not 'he': the person asked about may be anyone; 心が弱い is emotional weakness, not a weak heart"
+"人より心が弱いんだよ。
+とてももろい…。
+","His heart is weaker than
+most. It's very fragile...","They're emotionally weaker
+than most. Very fragile...
+",s11376,PS2,"they, not 'he': the person asked about may be anyone; 心が弱い is emotional weakness, not a weak heart"
+"ちょっと、心が弱いなって。
+そう思うんですけど…。
+","I just feel like his heart is a
+bit weak. That's my impression...","I just feel like they're a bit
+emotionally weak. That's my impression...
+",s11377,PS2,"they, not 'he': the person asked about may be anyone; 心が弱い is emotional weakness, not a weak heart"
+"ちょっと、心が弱いなって。
+そう思うんだけど…。
+","I just feel like his heart is a
+bit weak. That's my impression...","I just feel like they're a bit
+emotionally weak. That's my impression...
+",s11378,PS2,"they, not 'he': the person asked about may be anyone; 心が弱い is emotional weakness, not a weak heart"
+"何かー…何か、ワシから見て、
+心が弱いんやと思うんですけど。
+","Well... as I see it, I reckon
+his heart is a bit weak.","Well... as I see it, I reckon
+they're just emotionally weak.
+",s11379,PS2,"they, not 'he': the person asked about may be anyone; 'a bit' added; 心が弱い is emotional weakness, not a weak heart"
+"何かなー、ワシから見て、
+心が弱いんやと思うんやけどな。
+","Well, as I see it, I reckon
+his heart is a bit weak.","Well, as I see it, I reckon
+they're just emotionally weak.
+",s11380,PS2,"they, not 'he': the person asked about may be anyone; 'a bit' added; 心が弱い is emotional weakness, not a weak heart"
+"繊細…というか、
+まあ、心が弱いんだと思います。
+","Fragile... or rather, well,
+I think his heart is weak.","Fragile... or rather, well,
+I think they're emotionally weak.
+",s11381,PS2,"they, not 'he': the person asked about may be anyone; 心が弱い is emotional weakness, not a weak heart"
+"繊細…というか、
+ま、心が弱いんだと思うよ。
+","Fragile... or rather, well,
+I think his heart is weak.","Fragile... or rather, well,
+I think they're emotionally weak.
+",s11382,PS2,"they, not 'he': the person asked about may be anyone; 心が弱い is emotional weakness, not a weak heart"
+"見た感じ、
+心が弱いんだと思いますけど。
+","From the looks of it, I
+think his heart is weak.","From the looks of it, I
+think they're emotionally weak.
+",s11383,PS2,"they, not 'he': the person asked about may be anyone; 心が弱い is emotional weakness, not a weak heart"
+"見た感じ、
+心が弱いんだと思うけど。
+","From the looks of it, I
+think his heart is weak.","From the looks of it, I
+think they're emotionally weak.
+",s11384,PS2,"they, not 'he': the person asked about may be anyone; 心が弱い is emotional weakness, not a weak heart"
+"もう、駄目なヤツなんですよ。
+そんなに気になるんですか？
+","He's just a hopeless guy. Are
+you really that interested?","They're just a hopeless case. Are
+you really that interested?
+",s11388,PS2,"they, not 'he': the person asked about may be anyone"
+"もう、駄目なヤツよ～。
+そんなに気になるの？
+","He's just a hopeless guy. Are
+you really that interested?","They're just a hopeless case. Are
+you really that interested?
+",s11389,PS2,"they, not 'he': the person asked about may be anyone"
+"あまり気にもしません。
+駄目な印象ばかり受けます。
+","I don't really care. I only
+have a bad impression of him...","I don't really care. I only
+have a bad impression of them...
+",s11390,PS2,"they, not 'he': the person asked about may be anyone"
+"あまり気にもしないわ。
+駄目な印象しかないもの…。
+","I don't really care. I only
+have a bad impression of him...","I don't really care. I only
+have a bad impression of them...
+",s11391,PS2,"they, not 'he': the person asked about may be anyone"
+"見た感じ、
+とにかく駄目というしか
+ない感じですね。
+","From the looks of it, I can
+only say he's just no good.","From the looks of it, I can
+only say they're just no good.
+",s11392,PS2,"they, not 'he': the person asked about may be anyone"
+"見た感じ、
+とにかく駄目というしか
+ない感じね。
+","From the looks of it, I can
+only say he's just no good.","From the looks of it, I can
+only say they're just no good.
+",s11393,PS2,"they, not 'he': the person asked about may be anyone"
+"駄目な奴だ。
+",He's a hopeless guy.,"A hopeless case.
+",s11394,PS2,"they, not 'he': the person asked about may be anyone"
+"ああ、あいつは、
+とにかく駄目な奴だ。
+","Yeah, he's just a hopeless guy,
+no matter how you look at it.","Yeah, that one's just hopeless,
+no matter how you look at it.
+",s11395,PS2,"they, not 'he': the person asked about may be anyone"
+"いい加減な…
+駄目な人という感じがします。
+","Irresponsible... he strikes me
+as a hopeless person.
+","Irresponsible... they strike me
+as a hopeless person.
+",s11396,PS2,"they, not 'he': the person asked about may be anyone"
+"いい加減な…
+駄目な人という感じがするわ。
+","Irresponsible... he strikes me
+as a hopeless person.
+","Irresponsible... they strike me
+as a hopeless person.
+",s11397,PS2,"they, not 'he': the person asked about may be anyone"
+"とにかく、駄目な人ですよ。
+","Anyway, he's a hopeless person.","Anyway, they're a hopeless person.
+",s11398,PS2,"they, not 'he': the person asked about may be anyone"
+"とにかく、駄目な人よ。
+","Anyway, he's a hopeless person.","Anyway, they're a hopeless person.
+",s11399,PS2,"they, not 'he': the person asked about may be anyone"
+"何にしても、駄目な奴ですよ。
+","In any case, he's a hopeless guy.","In any case, they're hopeless.
+",s11400,PS2,"they, not 'he': the person asked about may be anyone"
+"何にしても、駄目な奴だよ。
+","In any case, he's a hopeless guy.","In any case, they're hopeless.
+",s11401,PS2,"they, not 'he': the person asked about may be anyone"
+"ああ、
+本当に駄目な奴だと思いますよ。
+","Yeah, I really think
+he's a hopeless guy.","Yeah, I really think
+they're hopeless.
+",s11402,PS2,"they, not 'he': the person asked about may be anyone"
+"ああ、
+本当に駄目な奴だと思うよ。
+","Yeah, I really think
+he's a hopeless guy.","Yeah, I really think
+they're hopeless.
+",s11403,PS2,"they, not 'he': the person asked about may be anyone"
+"ああ、あれね…、
+あんな奴もそういませんよ。
+","Ah, that guy... you don't
+find many guys like that.","Ah, that one... you don't
+find many like that.
+",s11404,PS2,"they, not 'he': the person asked about may be anyone"
+"ああ、あれね…、
+あんな奴もそういないよ。
+","Ah, that guy... you don't
+find many guys like that.","Ah, that one... you don't
+find many like that.
+",s11405,PS2,"they, not 'he': the person asked about may be anyone"
+"まるで、
+駄目な人って感じですけど…。
+","I feel like he's just a
+completely hopeless person...","I feel like they're just a
+completely hopeless person...
+",s11406,PS2,"they, not 'he': the person asked about may be anyone"
+"まるで、
+駄目な人って感じがするけど…。
+","I feel like he's just a
+completely hopeless person...","I feel like they're just a
+completely hopeless person...
+",s11407,PS2,"they, not 'he': the person asked about may be anyone"
+"ああ、ホンマにアカン、
+駄目な奴っすわー。
+","Ah, he's really no
+good, a hopeless guy.","Ah, they're really no
+good, a hopeless case.
+",s11408,PS2,"they, not 'he': the person asked about may be anyone"
+"ああ、ホンマにアカン、
+駄目な奴やわ。
+","Ah, he's really no
+good, a hopeless guy.","Ah, they're really no
+good, a hopeless case.
+",s11409,PS2,"they, not 'he': the person asked about may be anyone"
+"ああ、駄目駄目ですよ。
+本当に何をしても駄目なんですから。
+","Ah, he's no good, no good.
+Nothing he does ever works out.
+","Ah, they're no good, no good.
+Nothing they do ever works out.
+",s11410,PS2,"they, not 'he': the person asked about may be anyone"
+"ああ、駄目駄目だよ。
+本当に何をしても駄目なんだから。
+","Ah, he's no good, no good.
+Nothing he does ever works out.
+","Ah, they're no good, no good.
+Nothing they do ever works out.
+",s11411,PS2,"they, not 'he': the person asked about may be anyone"
+"いや、普通の人だよ。
+","No, he's an ordinary person.","No, they're an ordinary person.
+",s11423,PS2,"they, not 'he': the person asked about may be anyone"
+"奴は、なかなかの実力者だ。
+",He's quite a capable man.,"That one is quite capable.
+",s11449,PS2,"they, not 'he': the person asked about may be anyone"
+"ふむ、あいつは、
+実力を持っている奴だよ。
+","Hmm, he's someone who
+possesses real ability.","Hmm, that one possesses
+real ability.
+",s11450,PS2,"they, not 'he': the person asked about may be anyone"
+"そうね…。
+なかなかの力量を持った
+実力者よ。
+","Well… a person of
+considerable ability.","Well... a person of
+considerable ability.
+",s11452,PS2,non-ASCII ellipsis character; text must be plain ASCII
+"恐ろしい人…。
+人を寄せ付けない感じでさ。
+","A terrifying person...
+Like he just pushes everyone away.","A terrifying person...
+Like they just push everyone away.
+",s11470,PS2,"they, not 'he': the person asked about may be anyone"
+"話しかけづらいよねー。
+何か恐い感じでさあ…。
+","He's hard to talk to,
+isn't he? There's something
+scary about him...
+","They're hard to talk to,
+aren't they? There's something
+scary about them...
+",s11472,PS2,"they, not 'he': the person asked about may be anyone"
+"あいつは恐ろしい奴だ…。
+",He's a terrifying guy...,"That one is terrifying...
+",s11477,PS2,"they, not 'he': the person asked about may be anyone"
+"ああ、奴は恐ろしい奴だよ。
+","Yeah, he's a terrifying guy.","Yeah, that one is terrifying.
+",s11478,PS2,"they, not 'he': the person asked about may be anyone"
+"興味がある？
+とても恐ろしい人よ。
+","Are you interested?
+He's a very terrifying person.","Are you interested?
+They're a very frightening person.
+",s11480,PS2,"they, not 'he': the person asked about may be anyone"
+"いや、何となく
+恐ろしい人なんじゃないかって
+思うんだけど。
+","No, I just can't help but think
+he might be a terrifying person.","No, I just can't help but think
+they might be a terrifying person.
+",s11486,PS2,"they, not 'he': the person asked about may be anyone"
+"ああ、おっそろしい奴さ。
+側に寄ると、それがよくわかるよ。
+","Yeah, he's a terrifying guy.
+You can really tell when you get
+close to him.","Yeah, they're terrifying.
+You can really tell when you get
+close to them.
+",s11488,PS2,"they, not 'he': the person asked about may be anyone"
+"何だか、恐ろしい人…って
+気がします。
+","I have a feeling that... he's
+a terrifying person.","I have a feeling that... they're
+a terrifying person.
+",s11489,PS2,"they, not 'he': the person asked about may be anyone"
+"何だか、恐ろしい人…って
+気がするんだけど。
+","I have a feeling that... he's
+a terrifying person.","I have a feeling that... they're
+a terrifying person.
+",s11490,PS2,"they, not 'he': the person asked about may be anyone"
+"何だか近寄りがたい雰囲気。
+恐ろしさを感じます。
+","He has an unapproachable air.
+I feel a sense of terror.","They have an unapproachable air.
+I feel a sense of terror.
+",s11493,PS2,"they, not 'he': the person asked about may be anyone"
+"何だか近寄りがたい雰囲気。
+恐ろしさを感じるよ。
+","He has an unapproachable air.
+I feel a sense of terror.","They have an unapproachable air.
+I feel a sense of terror.
+",s11494,PS2,"they, not 'he': the person asked about may be anyone"
+"ああ、あいつは可哀相な奴だ。
+","Ah, he's a pitiful guy.","Ah, that one is pitiful.
+",s11505,PS2,"they, not 'he': the person asked about may be anyone"
+"ああ、奴には同情がたえないよ。
+可哀相でね…。
+","Ah, I can't help but feel sympathy
+for him. It's so pitiful...","Ah, I can't help but feel sympathy
+for them. It's so pitiful...
+",s11506,PS2,"they, not 'he': the person asked about may be anyone"
+"不器用なだけで、いい人なんだよ。
+","He's just awkward, but a good guy.","They're just awkward, but
+they're a good person.
+",s11527,PS2,"they, not 'he': the person asked about may be anyone"
+"そうだな、少しばかり不器用だ。
+","True, he's a bit clumsy.","True, that one is a bit clumsy.
+",s11534,PS2,"they, not 'he': the person asked about may be anyone"
+"奴か…？
+多少、不器用なところがあるな。
+","Him...?
+He has some clumsy tendencies.","That one...?
+They have some clumsy tendencies.
+",s11535,PS2,"they, not 'he': the person asked about may be anyone"
+"まあ、可愛い奴だ。
+","Well, he's a cute guy.","Well, that one is cute.
+",s11562,PS2,"they, not 'he': the person asked about may be anyone"
+"なかなか可愛いところが
+あると思うが。
+","I think he has some rather
+charming points.","I think they have some rather
+charming points.
+",s11563,PS2,"they, not 'he': the person asked about may be anyone"
+"なかなか可愛げがある人とは
+思うけど…。
+","I do think they're quite
+endearing…","I do think they're quite
+endearing...
+",s11573,PS2,non-ASCII ellipsis character; text must be plain ASCII
+"私に対しては、
+よくしてくれているようだ…。
+","He seems to treat me
+well, at least...
+","They seem to treat me
+well, at least...
+",s11590,PS2,"they, not 'he': the person asked about may be anyone"
+"私には、
+親切にしてもらっているよ…。
+","He's been kind
+to me, at least...
+","They've been kind
+to me, at least...
+",s11591,PS2,"they, not 'he': the person asked about may be anyone"
+"そうね…。
+孤独なんじゃないかしら？
+","Well… aren't they
+lonely?","Well... aren't they
+lonely?
+",s11617,PS2,non-ASCII ellipsis character; text must be plain ASCII
+"奴は、いつも孤独だ…。
+",He is always alone...,"That one is always alone...
+",s11618,PS2,"they, not 'he': the person asked about may be anyone"
+"まあ、孤独な奴だ…。
+そう思わないか？
+","Well, he's a lonely soul...
+Don't you agree?","Well, a lonely soul...
+Don't you agree?
+",s11619,PS2,"they, not 'he': the person asked about may be anyone"
+"孤独な人なんだよ。
+本人はそんなに気にしていない
+ようだけど…。
+","A lonely person. Though
+they don't seem to mind
+much…","A lonely person. Though
+they don't seem to mind
+much...
+",s11629,PS2,non-ASCII ellipsis character; text must be plain ASCII
+"孤独な人ですよ…。
+本当は側にいたいけど、
+あの心の強さに、ひれ伏しそうで…。
+","They're a lonely person…
+I'd really like to be by their$n
+side, but that strength of heart
+makes me want to bow down…","They're a lonely person...
+I'd really like to be by their$n
+side, but that strength of heart
+makes me want to bow down...
+",s11636,PS2,non-ASCII ellipsis character; text must be plain ASCII
+"孤独な人さ…。
+本当は側にいたいけど、
+あの心の強さに、ひれ伏しそうで…。
+","They're a lonely person…
+I'd really like to be by their$n
+side, but that strength of heart
+makes me want to bow down…","They're a lonely person...
+I'd really like to be by their$n
+side, but that strength of heart
+makes me want to bow down...
+",s11637,PS2,non-ASCII ellipsis character; text must be plain ASCII
+"あの気力のない顔…、
+何があったのやら…。
+","That listless face…
+what happened…","That listless face...
+what happened...
+",s11645,PS2,non-ASCII ellipsis character; text must be plain ASCII
+"少しは頭を冷やすといい。
+","He'd do well to cool
+his head a bit.
+","They'd do well to cool
+their head a bit.
+",s11646,PS2,"they, not 'he': the person asked about may be anyone"
+"随分、ふぬけになっておったな。
+","He's become quite spineless.
+","They've become quite spineless.
+",s11647,PS2,"they, not 'he': the person asked about may be anyone"
+"あんな奴、いい気味なんですよ。
+あのふぬけた顔を見ましたか？
+","Serves that guy right.
+Did you see that spineless face?","Serves that one right.
+Did you see that spineless face?
+",s11652,PS2,"they, not 'he': the person asked about may be anyone"
+"ああ、
+すっかり弱気になってしまって…。
+いい気味だよ。
+","Ah, gone all timid…
+serves them right.","Ah, gone all timid...
+serves them right.
+",s11657,PS2,non-ASCII ellipsis character; text must be plain ASCII
+"私は奴が嫌いなんだ。
+",I dislike him.,"I dislike that one.
+",s11675,PS2,"they, not 'he': the person asked about may be anyone"
+"私は奴が嫌いなんでね。
+よく知らないんだ。
+","I dislike him, so I don't
+know him well.","I dislike them, so I don't
+know them well.
+",s11676,PS2,"they, not 'he': the person asked about may be anyone"
+"ああ、嫌いなんだよ。
+あまり興味ないしね…。
+","Ah, I dislike them. Not
+much interested either…","Ah, I dislike them. Not
+much interested either...
+",s11686,PS2,non-ASCII ellipsis character; text must be plain ASCII
+"あいつか…。
+まったく嫌な奴だ。
+","Him...?
+A truly unpleasant fellow.","That one...?
+A truly unpleasant sort.
+",s11703,PS2,"they, not 'he': the person asked about may be anyone"
+"そうだな、…嫌な奴だよ。
+",Right... an unpleasant fellow.,"Right... an unpleasant sort.
+",s11704,PS2,"they, not 'he': the person asked about may be anyone"
+"最悪ですよ！
+本当に嫌な奴でね。
+","The worst!
+A really unpleasant guy.","The worst!
+A really unpleasant one.
+",s11711,PS2,"they, not 'he': the person asked about may be anyone"
+"ああ、奴は本当に嫌な奴なんです…。
+","Ah, that guy's really
+unpleasant...
+","Ah, that one's really
+unpleasant...
+",s11713,PS2,"they, not 'he': the person asked about may be anyone"
+"ああ、奴は本当に嫌な奴なんだ…。
+
+","Ah, they're truly a nasty
+one…","Ah, they're truly a nasty
+one...
+
+",s11714,PS2,non-ASCII ellipsis character; text must be plain ASCII
+"ああ、その名前で気が滅入る。
+嫌な人なんですよ…。
+出来れば考えたくない。
+","Ah, that name depresses
+me. They're an unpleasant$n
+person… If possible, I don't
+want to think about them.","Ah, that name depresses
+me. They're an unpleasant$n
+person... If possible, I don't
+want to think about them.
+",s11721,PS2,non-ASCII ellipsis character; text must be plain ASCII
+"ああ、その名前で気が滅入る。
+嫌な人なんだよ…。
+出来れば、考えたくない。
+","Ah, that name depresses
+me. They're an unpleasant$n
+person… If possible, I don't
+want to think about them.","Ah, that name depresses
+me. They're an unpleasant$n
+person... If possible, I don't
+want to think about them.
+",s11722,PS2,non-ASCII ellipsis character; text must be plain ASCII
+"生意気よー…。
+そういうところ見た事ない？
+","So cheeky… haven't you
+seen that side?","So cheeky... haven't you
+seen that side?
+",s11730,PS2,non-ASCII ellipsis character; text must be plain ASCII
+"ああ、生意気な奴だろう…？
+","Ah, he's a cheeky
+one, isn't he...?","Ah, a cheeky one,
+aren't they...?
+",s11731,PS2,"they, not 'he': the person asked about may be anyone"
+"ああ、奴だ。
+こいつがまた、生意気なんだ…。
+","Ah, him. He's quite
+cheeky, let me tell you...","Ah, that one. Quite
+cheeky, let me tell you...
+",s11732,PS2,"they, not 'he': the person asked about may be anyone"
+"少し調子に乗ってるみたいだな…。
+生意気な奴だよ。
+","Seems a bit full of
+themselves… a cheeky one.","Seems a bit full of
+themselves... a cheeky one.
+",s11742,PS2,non-ASCII ellipsis character; text must be plain ASCII
+"さっきからちょっと、
+お腹が空いちゃって…。
+","I've been a bit hungry
+for a while…","I've been a bit hungry
+for a while...
+",s11764,PS2,non-ASCII ellipsis character; text must be plain ASCII
+"うーん、お腹が空いたみたい…。
+","Mm, seems I'm hungry…","Mm, seems I'm hungry...
+",s11768,PS2,non-ASCII ellipsis character; text must be plain ASCII
+"ああ、腹が減っちまって…。
+","Ah, I've gotten hungry…","Ah, I've gotten hungry...
+",s11776,PS2,non-ASCII ellipsis character; text must be plain ASCII
+"今いる大事な人と…、
+一緒に時間を共有していたい、
+そんな気分なんだ。
+","I feel like sharing time
+with the precious person
+here with me now.","I feel like sharing time
+with the precious person
+I have now.
+",s12368,PS2,"今いる大事な人 is the person he has now, not one here with him"
+"そ、そう言われても…。
+僕、慌てると何言ってるのか、
+わかんなくなっちゃうんです…。$m
+$aは、話をはぐらかした。
+","U-um… when I panic I
+stop making sense…$m
+$a dodged the question.","Y-You can ask, but... when I panic,
+I don't even know what I'm saying...$m
+$a dodged the question.
+",s12400,PS2,"そう言われても (""even if you ask me that"") dropped"
+"ちょっと待って下さい、
+電話かしら？$n
+あら、違う…。
+何だったのかしら？$m
+$aは、話をはぐらかした。
+","Please wait a second,
+is that the phone?$n
+Oh, no...
+What was I saying?$m
+$a dodged the subject.","Please wait a second,
+is that the phone?$n
+Oh, no...
+Then what was that?$m
+$a dodged the subject.
+",s12498,PS2,"何だったのかしら asks what the sound was, not what she was saying"
+"ちょっと待って、電話かしら？
+あら、違う…。
+何だったのかしら？$m
+$aは、話をはぐらかした。
+","Wait a second, is that the phone?
+Oh, no...
+What was I saying?$m
+$a dodged the subject.","Wait a second, is that the phone?
+Oh, no...
+Then what was that?$m
+$a dodged the subject.
+",s12499,PS2,"何だったのかしら asks what the sound was, not what she was saying"
+"どうしたのかな？
+僕の手をなめるように見て。
+まともじゃないよ。
+","What's wrong? Staring at
+my hand like you'd lick
+it. That's not normal.","What's wrong? You're looking
+my hand over inch by inch.
+That's not normal.
+",s12599,PS2,"なめるように見る is an idiom for scrutinizing, not licking"
+"ああ、そうそう！　俺、モデルガン
+集めてるんですけど、結構詳しく
+ないですか？　今、特に欲しいのが、
+","Oh right! I collect model guns
+and know a fair bit. What I
+really want right now is,","Oh right! I collect model guns.
+Pretty knowledgeable, don't you
+think? What I really want now is,
+",s12654,PS2,question turned into a statement
+"もういいです…。$m
+ミサトは、肩を落として
+溜息をついた。
+","Forget it...$m
+Misato slumped and sighed.
+","Never mind...$m
+Misato slumped and sighed.
+",s12678,PS2,polite speech to superior made brusque
+"もう！$m
+シンジは、小憎らしい顔をした。
+","Geez!$m
+Shinji made a spiteful face.","Geez!$m
+Shinji made a cheeky face.
+",s12740,PS2,"小憎らしい is cheeky/impudent, not spiteful"
+"もぅッ！　イーだ！！$m
+アスカは、小憎らしい顔をした。
+","Geez! Nyeh!!$m
+Asuka made a spiteful face.
+","Geez! Nyeh!!$m
+Asuka made a cheeky face.
+",s12741,PS2,"小憎らしい is cheeky/impudent, not spiteful"
+"…。$m
+レイは、小憎らしい顔をした。
+","...$m
+Rei made a spiteful face.","...$m
+Rei made a cheeky face.
+",s12742,PS2,"小憎らしい is cheeky/impudent, not spiteful"
+"むー！$m
+ミサトは、小憎らしい顔をした。
+","Hmph!$m
+Misato made a spiteful face.","Hmph!$m
+Misato made a cheeky face.
+",s12743,PS2,"小憎らしい is cheeky/impudent, not spiteful"
+"…。$m
+ゲンドウは、小憎らしい顔をした。
+","...$m
+Gendo made a spiteful face.","...$m
+Gendo made a cheeky face.
+",s12744,PS2,"小憎らしい is cheeky/impudent, not spiteful"
+"…。$m
+冬月は、小憎らしい顔をした。
+","...$m
+Fuyutsuki made a spiteful face.","...$m
+Fuyutsuki made a cheeky face.
+",s12745,PS2,"小憎らしい is cheeky/impudent, not spiteful"
+"ンもう！$m
+リツコは、小憎らしい顔をした。
+","Geez!$m
+Ritsuko made a spiteful face.","Geez!$m
+Ritsuko made a cheeky face.
+",s12746,PS2,"小憎らしい is cheeky/impudent, not spiteful"
+"もぉ！！$m
+マヤは、小憎らしい顔をした。
+","Geez!!$m
+Maya made a spiteful face.","Geez!!$m
+Maya made a cheeky face.
+",s12747,PS2,"小憎らしい is cheeky/impudent, not spiteful"
+"………。$m
+日向は、小憎らしい顔をした。
+",".........$m
+Hyuga made a spiteful face.",".........$m
+Hyuga made a cheeky face.
+",s12748,PS2,"小憎らしい is cheeky/impudent, not spiteful"
+"何だよ…。$m
+青葉は、小憎らしい顔をした。
+","What is it now...$m
+Aoba made a spiteful face.","What is it now...$m
+Aoba made a cheeky face.
+",s12749,PS2,"小憎らしい is cheeky/impudent, not spiteful"
+"…。$m
+加持は、小憎らしい顔をした。
+","...$m
+Kaji made a spiteful face.","...$m
+Kaji made a cheeky face.
+",s12750,PS2,"小憎らしい is cheeky/impudent, not spiteful"
+"んもー…！$m
+ヒカリは、小憎らしい顔をした。
+","Geez...!$m
+Hikari made a spiteful face.","Geez...!$m
+Hikari made a cheeky face.
+",s12751,PS2,"小憎らしい is cheeky/impudent, not spiteful"
+"なんやねん。$m
+トウジは、小憎らしい顔をした。
+","What's yer problem?$m
+Toji made a spiteful face.
+","What's yer problem?$m
+Toji made a cheeky face.
+",s12752,PS2,"小憎らしい is cheeky/impudent, not spiteful"
+"ちぇっ…。$m
+ケンスケは、小憎らしい顔をした。
+","Cheh...$m
+Kensuke made a spiteful face.","Cheh...$m
+Kensuke made a cheeky face.
+",s12753,PS2,"小憎らしい is cheeky/impudent, not spiteful"
+"…ふん。$m
+カヲルは、小憎らしい顔をした。
+","...Hmph.$m
+Kaworu made a spiteful face.","...Hmph.$m
+Kaworu made a cheeky face.
+",s12754,PS2,"小憎らしい is cheeky/impudent, not spiteful"
+"グェ！！　グァ！！$m
+ペンペンは、小憎らしい顔をした。
+","Gue!! Gua!!$m
+Pen Pen made a spiteful face.
+","Gue!! Gua!!$m
+Pen Pen made a cheeky face.
+",s12755,PS2,"小憎らしい is cheeky/impudent, not spiteful"
+"（君が憎くてしょうがないよ。
+　そのうち痛い目にあわせてやる…。
+　みてるがいいさ…。）
+","(I loathe you more than I can
+say. I'll make you regret it
+eventually... Just you watch...)","(I loathe you more than I can
+say. Someday I'll make you
+suffer... Just you watch...)
+",s12819,PS2,"痛い目にあわせてやる is a threat to make them suffer, not 'regret it'"
+"（こいつには、思いっきり
+　不満があるのよね～。）
+","(I've got a lot of complaints
+about this person-.)","(I've got a lot of complaints
+about this person~.)
+",s12838,PS2,stray '-' where the Japanese has ~
+"（いい人ね…。）
+",(A good person…),"(A good person...)
+",s12967,PS2,non-ASCII ellipsis; plain ASCII ... required
+"（ペンペン、
+　君はホントにイイコなのね…。）
+","(Pen Pen, you really
+are such a good boy….)","(Pen Pen, you really
+are such a good boy...)
+",s12978,PS2,non-ASCII ellipsis; plain ASCII ... required
+"（ワシ、お前の事、
+　めっちゃ好きやで～！）$n
+（はぁ、声に出して言われへんって
+　むなしい…。）
+","(I like ya a whole lot!$n
+Man, it sucks not bein' able
+to say it out loud...)
+","(I like ya a whole lot!)$n
+(Sigh, it sucks not bein' able
+to say it out loud...)
+",s13029,PS2,thought parentheses lost at the page mark; はぁ sigh dropped
+"私、本当は嫌な人間なのかな。$n
+人の幸せを、素直に喜べない。
+他人によく思われたくて、
+優しくしている。$n
+自分が嫌い…、
+みんなも嫌い。$n
+私一人だったら、
+こんな嫌な人間にはならなかった…。
+","I wonder if I'm actually
+a terrible person.$n
+I can't be honestly happy
+for others' success. I only$n
+act kind because I want
+people to think well of me.$n
+I hate myself...
+I hate everyone.$n
+If I were all alone, I
+wouldn't have turned into
+such a terrible person...","I wonder if I'm actually
+a terrible person.$n
+I can't be truly glad when
+others are happy. I only$n
+act kind because I want
+people to think well of me.$n
+I hate myself...
+I hate everyone.$n
+If I were all alone, I
+wouldn't have turned into
+such a terrible person...
+",s13254,PS2,"人の幸せ is others' happiness, not their success"
+"あら、よく知らないんですね。
+そんなんじゃないですよ。
+","Oh, you don't know much, huh.
+It's not like that.","Oh, you don't really know, do you?
+It's not like that.
+",s13434,PS2,"よく知らない is not knowing it well, not ""don't know much"" (rude to superior)"
+"…おいおい、
+いいよ、礼なんて。
+","…Hey now, no need for
+thanks.","...Hey now, no need for
+thanks.
+",s13550,PS2,non-ASCII ellipsis; plain ASCII ... required
+"ふうん…、
+あなたって意外と幼いのね。
+","Hmm… you're surprisingly
+childish.","Hmm... you're surprisingly
+childish.
+",s13658,PS2,non-ASCII ellipsis; plain ASCII ... required
+"こんな事に嘘を付いたって
+しょうがないでしょ？
+いいこと…、
+","No point lying about
+something like this,
+right? Listen…","No point lying about
+something like this,
+right? Listen...
+",s13699,PS2,non-ASCII ellipsis; plain ASCII ... required
+"私は本当の事を言っただけ…。
+もう一度、言ってあげましょうか？
+","I only told the truth…
+Shall I say it again?","I only told the truth...
+Shall I say it again?
+",s13703,PS2,non-ASCII ellipsis; plain ASCII ... required
+"…やだ、ゴメン！
+…ゴメンってば！！
+","…Oh, sorry!
+…I said sorry!!","...Oh, sorry!
+...I said sorry!!
+",s13757,PS2,non-ASCII ellipsis; plain ASCII ... required
+"ゴメーン…、怒らないで？
+",Soorry… don't be mad?,"Soorry... don't be mad?
+",s13758,PS2,non-ASCII ellipsis; plain ASCII ... required
+"食事の代わりになるようなものを、
+持ってきてもらえないか。
+","Bring me something
+that can stand in for a meal.
+","Could you bring me something
+that can stand in for a meal?
+",s13905,PS2,request (もらえないか) turned into a bare order
+"クワァ～ゥ、クァックァ。$m
+ペンペンは、悩みがあるようだ。
+","Kwaa~u, kwack kwaa.$m
+Pen Pen seems to have
+something on its mind.","Kwaa~u, kwack kwaa.$m
+Pen Pen seems to have
+something on his mind.
+",s14129,PS2,"Pen Pen is he in this game, not it"
+"クゥ～ゥ、クュ。$m
+ペンペンは、
+自信をなくしているようだ。
+","Kwuu~u, kyu.$m
+Pen Pen seems to have
+lost its confidence.","Kwuu~u, kyu.$m
+Pen Pen seems to have
+lost his confidence.
+",s14157,PS2,"Pen Pen is he in this game, not it"
+"僕は何も知らないんだ。…なのに、
+父さんに聞かれるなんて
+思ってなかった。
+","I don't know anything. …And yet,
+I never thought Father
+would ask me about it.","I don't know anything. ...And yet,
+I never thought you'd be the
+one asking me, Father.
+",s14244,PS2,"said to Gendo: 父さん is the listener, not a third person"
+"いいですよ。
+次からちゃんとして下さいよ。
+","It's fine.
+Do it properly next time.","It's fine.
+Please do it properly next time.
+",s14307,PS2,polite request (下さいよ) turned into a blunt order
+"それは…、難しいんじゃ…。
+今、気持ちを伝えたりするのは
+かえって危険だと思うよ。
+","That's…going to be
+hard... Telling them how$n
+you feel right now would
+only be dangerous, I think.","That's...going to be
+hard... Telling them how$n
+you feel right now would
+only be dangerous, I think.
+",s14786,PS2,non-ASCII ellipsis replaced with ...
+"先の事はわからないよ…。
+…ただ、覚悟はしている
+つもりなんだ。
+","I don't know what lies ahead...
+...But I do mean to
+brace myself for it.","I don't know what lies ahead...
+...But I'd like to think
+I'm braced for it.
+",s14955,PS2,"しているつもり: believes he is ready, not merely intends to be"
+"個室トイレの下、
+濡れてる事多いよ。
+よっぽど慌てるんだな。
+","The floor under the toilet stalls
+is often wet.
+People must be in quite a rush.","The floor under the toilet stalls
+is often wet.
+You must be in a real rush.
+",s15070,PS2,"remark is aimed at the listener: 慌てる is 'you', not people in general"
+"…だから、どうしたんですか？
+そんなに不機嫌になるような
+事ですか…？
+","...So, what's the matter?
+Is that something worth getting
+that cranky over...?","...So what about it?
+Is that something worth getting
+that cranky over...?
+",s15422,PS2,"dakara dou shita = dismissive 'so what', not 'what's the matter'"
+"…だから、どうしたのさ？
+そんなに不機嫌になるような
+事でもないのに。
+","...So, what's the matter?
+It's not even worth getting
+that cranky over.","...So what about it?
+It's not even worth getting
+that cranky over.
+",s15423,PS2,"dakara dou shita = dismissive 'so what', not 'what's the matter'"
+"…だから、何ですか？
+一言多いんじゃないんですか？
+","...So, what is it?
+Wasn't that one word too many?
+","...And what of it?
+Wasn't that one word too many?
+",s15432,PS2,"dakara nan desu ka = 'so what?', not 'what is it?'"
+"…だから、何ですか？
+","...So, what is it?","...And what of it?
+",s15434,PS2,"dakara nan desu ka = 'so what?', not 'what is it?'"
+"…ですから、何です？
+…馬鹿馬鹿しいですね。
+","...So, what is it?
+...How absurd.","...And what of it?
+...How absurd.
+",s15440,PS2,"desukara nan desu = 'so what?', not 'what is it?'"
+"…ですから、何でしょうか？
+私に文句があるんですか？
+","...So, what is it?
+Do you have a complaint about me?","...And what of it?
+Do you have a complaint about me?
+",s15442,PS2,"desukara nan deshou ka = 'so what?', not 'what is it?'"
+"どうしてまた…。
+とにかく、冷静になってですね…。
+","Why is this happening again...
+Anyway, let's just stay calm...
+","Why on earth...
+Anyway, let's just stay calm...
+",s15707,PS2,"doushite mata = 'why on earth', not 'again'"
+"もっと見て…。全部、中も。
+私ってどうなのか、
+加持さんの口から聞かせて欲しい…。
+","Look closer… all of it, inside
+too. I want to hear from your
+lips, Kaji, what you think…","Look closer... all of it, inside
+too. I want to hear from your
+lips, Kaji-san, what I'm like...
+",s15883,PS2,"Asuka asks what she is like, not what he thinks; -san dropped"
+"離して下さい！！
+",Let go!!,"Please let go!!
+",s16220,PS2,polite 下さい dropped; polite version made blunt
+"ヤダ、触らないで下さい！！
+","No, don't touch me!!","No, please don't touch me!!
+",s16222,PS2,polite 下さい dropped; identical to the casual version
+"はい？
+ワシ、どないかしましたか？
+","Yes?
+Did I do something?","Yes?
+Is something wrong with me?
+",s16287,PS2,"どないかしましたか is 'something wrong with me', not 'did I do'"
+"…これか？
+",…This?,"...This?
+",s16301,PS2,non-ASCII ellipsis character; text must be plain ASCII
+"…ああ、これが気になるか。
+","…Ah, so this caught your eye.","...Ah, so this caught your eye.
+",s16302,PS2,non-ASCII ellipsis character; text must be plain ASCII
+"急に、こんな物が欲しくなる時が
+あってな…。
+","Sometimes you just
+suddenly want something
+like this…","Sometimes you just
+suddenly want something
+like this...
+",s16464,PS2,non-ASCII ellipsis character; text must be plain ASCII
+"たまに、この様なモノが
+欲しくなるんだよ…。
+","Now and then you get
+the urge for something
+like this…","Now and then you get
+the urge for something
+like this...
+",s16465,PS2,non-ASCII ellipsis character; text must be plain ASCII
+"こいつには、世界の秘密が
+詰まっている…。
+","This one is packed with
+the secrets of the world…","This one is packed with
+the secrets of the world...
+",s16520,PS2,non-ASCII ellipsis character; text must be plain ASCII
+"これには、隠された秘密の断片が
+詰まっているのだよ。
+","This holds fragments of
+hidden secrets within…","This holds fragments of
+hidden secrets within.
+",s16521,PS2,non-ASCII ellipsis; Japanese ends in a plain statement
+"…何でもないです。
+",…It's nothing.,"...It's nothing.
+",s16711,PS2,non-ASCII ellipsis character; text must be plain ASCII
+"ハハハ、何でもない。
+気にするな…。
+","Hahaha, it's nothing.
+Don't worry about it…","Hahaha, it's nothing.
+Don't worry about it...
+",s16716,PS2,non-ASCII ellipsis character; text must be plain ASCII
+"いえ、何も…。
+","No, nothing…","No, nothing...
+",s16733,PS2,non-ASCII ellipsis character; text must be plain ASCII
+"…これが、そうか。
+",…So this is it.,"...So this is it.
+",s16744,PS2,non-ASCII ellipsis character; text must be plain ASCII
+"…ほほう、こいつがか。
+","…Oho, so this is it.","...Oho, so this is it.
+",s16745,PS2,non-ASCII ellipsis character; text must be plain ASCII
+"（こいつは…、
+　何を考えてるんだ…？）
+","(This guy… what is
+ he thinking…?)","(This one... what are
+ they thinking...?)
+",s16795,PS2,"こいつ is the listener of either sex; ""this guy ... he"" assumed a man"
+"…。$m
+ケンスケは、表情を隠した。
+","…$m
+Kensuke hid his face.","...$m
+Kensuke hid his expression.
+",s16926,PS2,"表情を隠した is hiding his expression, not his face"
+"そ、そう言われても…。
+とにかく、やめてください。
+","Th-that's...well,
+anyway, please stop.","Ev-even if you put it that way...
+anyway, please stop.
+",s16985,PS2,そう言われても (even if you say so) was dropped
+"あの、…それ冗談ですよね？
+やったらやめて下さい…。
+…ホンマでも困るんですけど。
+","Um... that's a joke, right?
+If so, please stop...
+...If it's real, I'm in trouble.
+","Um... that's a joke, right?
+If so, please stop...
+...If you mean it, that's a problem too.
+",s17007,PS2,"ホンマでも困る: being serious is a problem too, not ""I'm in trouble"""
+"ど、どうなんだろう？
+",H-how should I know?,"W-who can say?
+",s17045,PS2,"どうなんだろう is unsure musing, not the snappish ""How should I know?"""
+"こうするの、好きなんだ。
+",I like doing this.,"So you like doing this, huh.
+",s17314,PS2,"remark is about the listener liking it, not Shinji"
+"んー？
+参っちゃったカナ？
+","Hmm?
+All worn out, are you?","Hmm?
+Too much for you?
+",s17327,PS2,"参っちゃった here is overwhelmed/won over, not worn out"
+"ねぇねぇ、学校で仕事をしている
+人のレポートを書くんですけど、
+いろいろ話を聞かせて下さいよ。
+","Hey, hey, I'm writing a report
+on people who work at the school,
+so can I ask you some questions?
+","Hey, hey, I'm writing a school
+report on people who work, so
+can I ask you some questions?
+",s17486,PS2,"学校で = report for school; subjects are working people, not school staff"
+"だから、どうしたんですか？
+","So, what's wrong?","So, what of it?
+",s17962,PS2,"だから、どうしたんですか is defiant ""so what?"", not concern"
+"だから？
+…どうしたのよ？
+","So?
+...What's wrong?","So?
+...What about it?
+",s17963,PS2,"だから？どうしたのよ is defiant ""so what?"", not concern"
+"別に…。
+気になりますか？
+","Nothing...
+Are you curious?","Nothing...
+Does it bother you?
+",s17976,PS2,"気になりますか here is ""does it bother you"", listener is annoyed"
+"別に…。
+そんなに気になるかい？
+","Nothing...
+Are you that curious?","Nothing...
+Does it bother you that much?
+",s17977,PS2,"そんなに気になるかい: ""bother you that much"", not curiosity"
+"本当にそう思うのか？
+誠意を見せて欲しいものだな。
+","Do you really think so?
+Show me some sincerity.","Do you really mean that?
+Show me some sincerity.
+",s18431,PS2,"そう思う here is feeling sorry, not holding an opinion"
+"好きな子の事でも
+考えていたんでしょ？
+","You were thinking about a girl
+you like, weren't you?","You were thinking about someone
+you like, weren't you?
+",s18964,PS2,好きな子 is anyone you like; 'a girl' adds a gender the listener may not fit
+"わからない人ですねぇ。
+頼みますから、
+席を外してもらえませんか？
+","You just don't get it, do you?
+I'm asking you, please.
+Could you give us a moment?
+","You just don't get it, do you?
+I'm asking you, please.
+Could you step out for a while?
+",s19190,PS2,"席を外して asks the listener to leave; no ""us"", Kaji is alone"
+"ちょっと、
+自分でも健康管理が
+出来てないかなって思います…。
+","Honestly, I feel like even I'm
+not managing my health
+very well...","I have to admit, I don't
+think I'm managing my
+health very well...
+",s19561,PS2,"自分でも is 'I myself think', not 'even I'"
+"え～、でもぉ～…。
+何か、ワシにしようと
+思ってません？
+","Eh~, but~...
+You're not planning to make
+me do it, are you?","Eh~, but~...
+You're not plannin' to do
+somethin' to me, are you?
+",s19696,PS2,"ワシにしよう is doing something to Toji, not making him do it"
+"そう心配しなくても大丈夫ですよ。
+こういう状況も、たまには
+アリって事で。
+","There's no need to worry so much.
+Let's just say a situation like
+this happens once in a while.
+","There's no need to worry so much.
+Let's just say a situation like
+this is okay once in a while.
+",s19954,PS2,"アリ means acceptable, not that it happens"
+"そう心配しなくても大丈夫だよ。
+こういう状況も、たまには
+アリって事で。
+","You don't have to worry so much.
+Let's just say stuff like this
+happens once in a while.
+","You don't have to worry so much.
+Let's just say stuff like this
+is okay once in a while.
+",s19955,PS2,"アリ means acceptable, not that it happens"
+"シンジ君、今日は戦闘訓練を
+行うから、そのつもりでいてね。
+","Shinji, we're doing combat
+training today, so be
+ready for it.","Shinji-kun, we're doing combat
+training today, so be
+ready for it.
+",s20451,PS2,honorific -kun dropped from シンジ君
+"ΑΤが低いから、何もやる気が
+起きなくて…。
+","My AT's low, so I've got
+no motivation for anything…","My AT's low, so I've got
+no motivation for anything...
+",s20532,PS2,non-ASCII ellipsis; text must be plain ASCII
+"ΑΤが低くなっているだけだ…。
+",My AT's just gotten low…,"My AT's just gotten low...
+",s20537,PS2,non-ASCII ellipsis; text must be plain ASCII
+"職場の制服ってやつはどうしても
+慣れないな。支給されているが、
+とても着る気になれない…。$n
+仕方なくたまに着るけどな…。
+","I just can't get used to
+the workplace uniform.$n
+They issue it, but I can't
+bring myself to wear it…$n
+I grudgingly put it
+on now and then...","I just can't get used to
+the workplace uniform.$n
+They issue it, but I can't
+bring myself to wear it...$n
+I grudgingly put it
+on now and then...
+",s20747,PS2,non-ASCII ellipsis; text must be plain ASCII
+"今年、私の家って町内会の
+班長になったのよ。$n
+町会費を集めたりするんだけど、
+これが頭が痛いのよ。
+とにかく留守が多くて…。
+","This year my household became the
+neighborhood block leader.$n
+I have to collect the
+association fees and such,$n
+and it's a headache.
+People are out so much…","This year my household became the
+neighborhood block leader.$n
+I have to collect the
+association fees and such,$n
+and it's a headache.
+People are out so much...
+",s20749,PS2,non-ASCII ellipsis; text must be plain ASCII
+"………………。$m
+シンジは、$bの
+愚痴を黙って聞いている。
+","……$m
+Shinji listens silently
+to $b's gripes.","......$m
+Shinji listens silently
+to $b's gripes.
+",s20757,PS2,non-ASCII ellipsis; text must be plain ASCII
+"………………。$m
+アスカは、$bの
+愚痴を黙って聞いている。
+","……$m
+Asuka listens silently
+to $b's gripes.","......$m
+Asuka listens silently
+to $b's gripes.
+",s20758,PS2,non-ASCII ellipsis; text must be plain ASCII
+"………………。$m
+レイは、$bの
+愚痴を黙って聞いている。
+","……$m
+Rei listens silently
+to $b's gripes.","......$m
+Rei listens silently
+to $b's gripes.
+",s20759,PS2,non-ASCII ellipsis; text must be plain ASCII
+"………………。$m
+ミサトは、$bの
+愚痴を黙って聞いている。
+","……$m
+Misato listens silently
+to $b's gripes.","......$m
+Misato listens silently
+to $b's gripes.
+",s20760,PS2,non-ASCII ellipsis; text must be plain ASCII
+"………………。$m
+ゲンドウは、$bの
+愚痴を黙って聞いている。
+","……$m
+Gendo listens silently
+to $b's gripes.","......$m
+Gendo listens silently
+to $b's gripes.
+",s20761,PS2,non-ASCII ellipsis; text must be plain ASCII
+"………………。$m
+冬月は、$bの
+愚痴を黙って聞いている。
+","……$m
+Fuyutsuki listens silently
+to $b's gripes.","......$m
+Fuyutsuki listens silently
+to $b's gripes.
+",s20762,PS2,non-ASCII ellipsis; text must be plain ASCII
+"………………。$m
+リツコは、$bの
+愚痴を黙って聞いている。
+","……$m
+Ritsuko listens silently
+to $b's gripes.","......$m
+Ritsuko listens silently
+to $b's gripes.
+",s20763,PS2,non-ASCII ellipsis; text must be plain ASCII
+"………………。$m
+マヤは、$bの
+愚痴を黙って聞いている。
+","……$m
+Maya listens silently
+to $b's gripes.","......$m
+Maya listens silently
+to $b's gripes.
+",s20764,PS2,non-ASCII ellipsis; text must be plain ASCII
+"………………。$m
+日向は、$bの
+愚痴を黙って聞いている。
+","……$m
+Hyuga listens silently
+to $b's gripes.","......$m
+Hyuga listens silently
+to $b's gripes.
+",s20765,PS2,non-ASCII ellipsis; text must be plain ASCII
+"………………。$m
+青葉は、$bの
+愚痴を黙って聞いている。
+","……$m
+Aoba listens silently
+to $b's gripes.","......$m
+Aoba listens silently
+to $b's gripes.
+",s20766,PS2,non-ASCII ellipsis; text must be plain ASCII
+"………………。$m
+加持は、$bの
+愚痴を黙って聞いている。
+","……$m
+Kaji listens silently
+to $b's gripes.","......$m
+Kaji listens silently
+to $b's gripes.
+",s20767,PS2,non-ASCII ellipsis; text must be plain ASCII
+"………………。$m
+ヒカリは、$bの
+愚痴を黙って聞いている。
+","……$m
+Hikari listens silently
+to $b's gripes.","......$m
+Hikari listens silently
+to $b's gripes.
+",s20768,PS2,non-ASCII ellipsis; text must be plain ASCII
+"………………。$m
+トウジは、$bの
+愚痴を黙って聞いている。
+","……$m
+Toji listens silently
+to $b's gripes.","......$m
+Toji listens silently
+to $b's gripes.
+",s20769,PS2,non-ASCII ellipsis; text must be plain ASCII
+"………………。$m
+ケンスケは、$bの
+愚痴を黙って聞いている。
+","……$m
+Kensuke listens silently
+to $b's gripes.","......$m
+Kensuke listens silently
+to $b's gripes.
+",s20770,PS2,non-ASCII ellipsis; text must be plain ASCII
+"………………。$m
+カヲルは、$bの
+愚痴を黙って聞いている。
+","……$m
+Kaworu listens silently
+to $b's gripes.","......$m
+Kaworu listens silently
+to $b's gripes.
+",s20771,PS2,non-ASCII ellipsis; text must be plain ASCII
+"………………。$m
+ペンペンは、$bの
+愚痴を黙って聞いている。
+","……$m
+Pen Pen listens silently
+to $b's gripes.","......$m
+Pen Pen listens silently
+to $b's gripes.
+",s20772,PS2,non-ASCII ellipsis; text must be plain ASCII
+"ウソちゃうわ！
+気ィ遣うんやでえ。$n
+出来る限りの事はしてるんやけど、
+どないしたら寂しくなくなるんやろ。
+","It's no lie!
+It makes me anxious.$n
+I'm doing everything I can, but
+how do I make her less lonely...","It's no lie!
+I gotta be real careful with her.$n
+I'm doin' everything I can, but
+how do I make her less lonely...
+",s20878,PS2,"気ィ遣う is taking care/being considerate, not feeling anxious"
+"大人のそういう姿って、
+ごっつ嫌いですわ。$n
+きっちり態度でも見せてもらわな
+困りますわ。
+","I really hate seein' adults
+act like that.$n
+You'd better show me a proper
+attitude, or there'll be trouble.
+","I really hate seein' adults
+act like that.$n
+Ya gotta show it proper in
+your attitude, or it won't do.
+",s21156,PS2,"困りますわ is 'that won't do', not a threat of trouble"
+"シンジ君、
+ちょっといいかね？$n
+実は、ここに君が来たのも
+いい機会だと思ってな。$n
+碇、…君の父親と
+仲良くするつもりはないかね？
+","Shinji-kun,
+do you have a moment?$n
+Actually, I think your coming here
+is a good opportunity.$n
+Ikari... do you have any intention
+of getting along with your father?
+","Shinji-kun,
+do you have a moment?$n
+Actually, I think your coming here
+is a good opportunity.$n
+Would you consider getting along
+with Ikari... with your father?
+",s21345,PS2,"碇 is Gendo, corrected to 'your father'; not Shinji addressed"
+"さし渡したる…、何これ？
+ヒタエ…の、…ヒサゴの？
+何て読むんだろう…。
+","'Sashiwatashitaru'… what's this?
+'Hitae'… no… of a 'hisago'?
+How do you read it…","'Sashiwatashitaru'... what's this?
+Of the 'hitae'... of the 'hisago'?
+How do you read it...
+",s21606,PS2,"the particle no read as English 'no', adding a self-correction"
+"この前妹とテレビ観てたら、
+あなたソックリのアイドルが
+いてね…。$n
+妹ったら、
+その子に熱を上げているらしいの。
+","The other day, I was watching TV
+with my sister, and there was an
+idol who looks just like you...$n
+And my sister seems to have
+a huge crush on her.
+","The other day, I was watching TV
+with my sister, and there was an
+idol who looks just like you...$n
+And my sister seems to have
+a huge crush on him.
+",s22028,new,"listener is a boy, so the look-alike idol is him, not her"
+"…フフッ、
+どうせ、寝言言ってるように
+思ってるんでしょ？
+","...Heh,
+you probably think I'm just
+talking in my sleep, right?","...Heh,
+you probably think I'm just
+talking nonsense, right?
+",s22357,PS2,"寝言 here is the idiom for nonsense, not literal sleep-talk"
+"…ごちそう…さま。$n
+（もっといいモン出せない
+　モンかなぁ…。）
+","…Thanks… for the meal.$n
+(Couldn't she serve
+ something better…)","...Thanks... for the meal.$n
+(Couldn't they serve
+ something better...)
+",s22576,PS2,"no subject in JP; host may be Shinji, so not ""she"""
+"これ、どうするの…？
+","What about this...?
+","What are you going to do
+with this...?
+",s22917,PS2,"どうするの is what will you do with it, not ""what about this"""
+"あの、
+それをどうするんですか？
+","Um,
+what about it?","Um,
+what are you going to do with it?
+",s22924,PS2,"どうするんですか asks what she'll do with it, not ""what about it"""
+"あの、
+それをどうするの？
+","Um,
+what about it?","Um,
+what are you gonna do with it?
+",s22925,PS2,"どうするの asks what she'll do with it, not ""what about it"""
+"あっ、私の事が好きとか…？
+そんな事思ってない？
+","Ah, could it be you like me...?
+That's not it, is it?
+","Ah, could it be you like me...?
+Isn't that what you're thinking?
+",s23139,PS2,"思ってない？ is ""aren't you thinking that?"", not ""that's not it"""
+"少なからず影響は出たが、
+まあ、そんなに気にしないで欲しい。
+","There was some impact, but well,
+don't worry about it too much.","It had no small effect, but well,
+don't worry about it too much.
+",s23762,PS2,"少なからず is 'considerable', not 'some'"
+"また、何かが始まろうとして
+いるんだな。
+やはり、ここで…。
+","Something is about to
+begin again. Here, of
+all places…","Something is about to
+begin again. Here, just
+as I thought...
+",s23963,PS2,"やはり is 'as expected', not 'of all places'"
+"じゃあ、口だけにならないように
+しないとな。
+いつも何か用事が入るからさ。
+","Then I'd better not let it be
+all talk.
+Something always comes up.","Then we'd better not let it be
+all talk.
+Something always comes up.
+",s24501,PS2,"subject is both/listener (cf. Gendo version), not Kaji alone"
+"暇があっていいよな…。
+僕は、とても無理だな。
+","Must be nice to have free time...
+It's totally beyond me.","Must be nice to have free time...
+There's no way I could manage it.
+",s24545,PS2,"とても無理 is 'I couldn't possibly', not 'beyond my understanding'"
+"そうだな、
+この調子を維持出来ればいいな…。
+","Yeah, I hope I can keep
+this pace…","Yeah, I hope I can keep
+this pace...
+",s26033,PS2,non-ASCII ellipsis replaced with ...
+"…こうしている間にも、
+使徒が現れるかもしれんからな。
+","…An Angel could appear
+even as we speak.","...An Angel could appear
+even as we speak.
+",s26105,PS2,non-ASCII ellipsis replaced with ...
+"ああ、そうだ。$n
+家のお風呂の水道、水が濁るんだ。
+サビじゃないけど、白く濁って…、
+空気をたくさん含んでるからかな。
+","Oh, right.$n
+The bath tap at home
+runs cloudy. Not rust,$n
+but a white cloudiness…
+Maybe it's full of air.","Oh, right.$n
+The bath tap at home
+runs cloudy. Not rust,$n
+but a white cloudiness...
+Maybe it's full of air.
+",s26125,PS2,non-ASCII ellipsis character; text must be plain ASCII
+"…ったく、学校の授業って
+タイクツですよ。$n
+もっとアタマいい話してもらいたい
+のに。
+","…Sheesh, school classes
+are so boring.$n
+Wish they'd teach
+smarter stuff.","...Sheesh, school classes
+are so boring.$n
+Wish they'd teach
+smarter stuff.
+",s26156,PS2,non-ASCII ellipsis character; text must be plain ASCII
+"そういえば、よく大人は
+子供に戻りたい、子供は大人に
+なりたいっていいますけど…、$n
+もしそうなれても、
+何が変わるんでしょうね…。
+","Come to think of it, adults
+often say they want to be$n
+children again, and children
+say they want to be adults…$n
+But even if that happened, I
+wonder what would really change...","Come to think of it, adults
+often say they want to be$n
+children again, and children
+say they want to be adults...$n
+But even if that happened, I
+wonder what would really change...
+",s26183,PS2,non-ASCII ellipsis character; text must be plain ASCII
+"まとまった休みがあればいいですね。
+でも、現状の事を考えると、
+そうも行きませんけど…。
+","It'd be nice to have a
+solid break. But given the$n
+current situation, that's
+not really possible…","It'd be nice to have a
+solid break. But given the$n
+current situation, that's
+not really possible...
+",s26215,PS2,non-ASCII ellipsis character; text must be plain ASCII
+"祖母から素敵な日傘を貰ったん
+ですが、陽射しを歩く事はないし、
+使う事はなさそうで…残念です。
+","Grandmother gave me a lovely
+parasol, but I never walk in
+the sun, so it'll go unused.","Grandmother gave me a lovely
+parasol, but I never walk in the
+sun, so it'll go unused. A pity...
+",s26264,PS2,残念です (a pity) dropped
+"私、この二人で話を
+していたかったんですけど。
+","I wanted to talk with just
+these two, though.","I wanted to keep this
+between the two of us, though.
+",s26663,PS2,"この二人 is the speaker and partner, not two others"
+"…何か用ですか？
+",…Do you need something?,"...Do you need something?
+",s27040,PS2,non-ASCII ellipsis character; text must be plain ASCII
+"…なんだ。
+",…What.,"...What.
+",s27044,PS2,non-ASCII ellipsis character; text must be plain ASCII
+"君には関係ない…。
+",None of your concern…,"None of your concern...
+",s27045,PS2,non-ASCII ellipsis character; text must be plain ASCII
+"作業は順調か…？
+",Is the work going well…?,"Is the work going well...?
+",s27128,PS2,non-ASCII ellipsis character; text must be plain ASCII
+"何か、困った事でも…？
+",Something troubling you…?,"Something troubling you...?
+",s27142,PS2,non-ASCII ellipsis character; text must be plain ASCII
+"各方面で順調だったはずの作業にも、
+乱れが目立ってきたな…。
+","The work that was going
+well everywhere is showing
+disruptions now…","The work that was going
+well everywhere is showing
+disruptions now...
+",s27184,PS2,non-ASCII ellipsis character; text must be plain ASCII
+"いよいよここも
+終りかもしれんな…。$n
+だが最後まで、ここを離れる
+わけにはいかん…。
+","This place may be nearing
+its end…$n
+But I can't leave here
+until the very last…","This place may be nearing
+its end...$n
+But I can't leave here
+until the very last...
+",s27198,PS2,non-ASCII ellipsis character; text must be plain ASCII
+"限界が見えてきました…。
+もう、研究どころじゃありませんね。
+","We're starting to see the
+limits… This is no time
+for research anymore.","We're starting to see the
+limits... This is no time
+for research anymore.
+",s27199,PS2,non-ASCII ellipsis character; text must be plain ASCII
+"…やけに真剣に見ているな。
+","…You're watching quite
+intently.","...You're watching quite
+intently.
+",s27221,PS2,non-ASCII ellipsis character; text must be plain ASCII
+"あのぉー…、
+誰を見てるんですか？
+","Umm…
+who are you looking at?","Umm...
+who are you looking at?
+",s27248,PS2,non-ASCII ellipsis character; text must be plain ASCII
+"あ、ああ…、君。
+何を見ているんだ？
+","A-ah… you. What are you
+looking at?","A-ah... you. What are you
+looking at?
+",s27251,PS2,non-ASCII ellipsis character; text must be plain ASCII
+"あの…、
+誰をそんなに見ておられるん
+ですか？
+","Um…
+who is it you're looking at
+so intently?","Um...
+who is it you're looking at
+so intently?
+",s27252,PS2,non-ASCII ellipsis character; text must be plain ASCII
+"あの…、
+何を見ていらっしゃるんですか？
+","Um…
+what is it you're looking at?","Um...
+what is it you're looking at?
+",s27260,PS2,non-ASCII ellipsis character; text must be plain ASCII
+"…ぼさっと、何を見ている！
+",…What are you gawking at!,"...What are you gawking at!
+",s27279,PS2,non-ASCII ellipsis character; text must be plain ASCII
+"…邪魔するんじゃない。
+",…Don't get in the way.,"...Don't get in the way.
+",s27307,PS2,non-ASCII ellipsis character; text must be plain ASCII
+"…こら、邪魔するな。
+","…Hey, don't interfere.","...Hey, don't interfere.
+",s27308,PS2,non-ASCII ellipsis character; text must be plain ASCII
+"えぇぇぇえっと…、
+こ、これは…その。
+","Uhhh…
+th-this is… um.","Uhhh...
+th-this is... um.
+",s27328,PS2,non-ASCII ellipsis character; text must be plain ASCII
+"…あの…今のは…、その…。
+",…Um… that was… well…,"...Um... that was... well...
+",s27329,PS2,non-ASCII ellipsis character; text must be plain ASCII
+"あぁぁ、あの、
+何となく見ていたわけで…。
+","Ahh, um, I was just
+sort of looking…","Ahh, um, I was just
+sort of looking...
+",s27330,PS2,non-ASCII ellipsis character; text must be plain ASCII
+"…いや、私は…だな。
+","…No, I was… well.","...No, I was... well.
+",s27331,PS2,non-ASCII ellipsis character; text must be plain ASCII
+"あ、…いや。
+…視界にたまたま
+入っていたから………だな。
+","Ah… no. You just
+happened to be in my
+view… that's all.","Ah... no. You just
+happened to be in my
+view... that's all.
+",s27332,PS2,non-ASCII ellipsis character; text must be plain ASCII
+"あ、あの…私は…。
+",U-um… I…,"U-um... I...
+",s27333,PS2,non-ASCII ellipsis character; text must be plain ASCII
+"び、びっくりした…。
+あの、私はそんな…。
+","Y-you startled me…
+Um, I wasn't…","Y-you startled me...
+Um, I wasn't...
+",s27334,PS2,non-ASCII ellipsis character; text must be plain ASCII
+"そ、そんな、
+…見てなんか…。
+","N-no way,
+…I wasn't looking…","N-no way,
+...I wasn't looking...
+",s27336,PS2,non-ASCII ellipsis character; text must be plain ASCII
+"いえ、その…、
+見ていたのは、何となく…。
+","No, um…
+I was looking, just
+sort of…","No, um...
+I was looking, just
+sort of...
+",s27337,PS2,non-ASCII ellipsis character; text must be plain ASCII
+"…見ていたなんて
+…そ、それは誤解だわ…。
+","…Looking? Th-that's a
+misunderstanding…","...Looking? Th-that's a
+misunderstanding...
+",s27338,PS2,non-ASCII ellipsis character; text must be plain ASCII
+"いや、その、
+そんな事なくって…。
+あの～、まいったな…。
+","No, um, it's not that…
+Ugh, this is awkward…","No, um, it's not that...
+Ugh, this is awkward...
+",s27339,PS2,non-ASCII ellipsis character; text must be plain ASCII
+"いえっ、いえ、
+見てなんか…、あの…。
+","No, no,
+I wasn't looking… um…","No, no,
+I wasn't looking... um...
+",s27340,PS2,non-ASCII ellipsis character; text must be plain ASCII
+"何かご用ですか…？
+",Did you need something…?,"Did you need something...?
+",s27346,PS2,non-ASCII ellipsis character; text must be plain ASCII
+"…何かご用でしょうか？
+",…Did you need something?,"...Did you need something?
+",s27349,PS2,non-ASCII ellipsis character; text must be plain ASCII
+"私に何か用ですか…？
+",Do you need something from me…?,"Do you need something from me...?
+",s27355,PS2,non-ASCII ellipsis character; text must be plain ASCII
+"見てたなんて…。
+…でも、どうして僕なんかを？
+","Watching me…
+but why me?","To think they were watching me...
+...But why someone like me?
+",s27467,PS2,dropped 僕なんか: Shinji's self-deprecating 'someone like me'
+"あれ？
+どうして俺なんか、
+見ていたんだろう…？
+","Huh? Why were they
+looking at me…?","Huh?
+Why were they looking
+at a guy like me...?
+",s27476,PS2,dropped 俺なんか: 'a guy like me'
+"ほんま、やりおったなぁ～！
+よっ！　大統領！
+次も頼んだでぇ～。
+","Man, ya really pulled it off!
+Atta boy, champ!
+Countin' on ya next time!
+","Man, ya really pulled it off!
+Way to go, champ!
+Countin' on ya next time!
+",s27610,new,'Atta boy' assumes a male listener; any pilot may hear this
+"おお～、やったなぁ。
+ホンマ頼りがいのあるやっちゃでぇ。
+","Whoa, ya did it.
+You're one reliable guy, I tell ya.
+","Whoa, ya did it.
+Ya sure are reliable, I tell ya.
+",s27626,new,'reliable guy' assumes a male listener; やっちゃ is neutral
+"少々復興の手が届いてない区域が
+発生してきています。
+戦闘準備は万全とは言えませんね。
+","Some districts are starting to
+be left out of the rebuilding.
+I can't say we're ready for combat.
+","Some districts are starting to
+be left out of the rebuilding.
+I can't say we're fully combat-ready.
+",s28026,new,"万全とは言えない is 'not fully ready', not 'not ready'"
+"最後の手段を
+考慮に入れなければなるまい…。$m
+冬月は深い溜息をついた。
+","We may have to consider
+the last resort...$m
+Fuyutsuki let out a deep sigh.
+","We will have to take
+the last resort into account...$m
+Fuyutsuki let out a deep sigh.
+",s28059,new,"なるまい is 'must', not 'may have to'"
+"ねぇ、数学の課題
+今日、提出だからね。
+忘れてたら、補習決定よ？
+","Hey, the math assignment
+is due today, you know.
+Forget it and it's detention.
+","Hey, the math assignment
+is due today, you know.
+Forget it and it's remedial class.
+",s28513,new,"補習 is remedial/make-up class, not detention"
+"余計な情報を与える
+つもりは無いわ。
+あなたは知る必要の無い事よ。$n
+人類の憎むべき敵、
+そう認識しておきなさい。
+","I don't intend to give you
+any unnecessary information.
+It's nothing you need to know.$n
+Think of them as the enemy
+of mankind. That's enough.
+","I don't intend to give you
+any unnecessary information.
+It's nothing you need to know.$n
+Think of them as mankind's
+hated enemy. That's all.
+",s28710,new,"憎むべき (hateful, to be hated) dropped"
+"おー。
+お前、ええやっちゃなぁ。
+","Awright.
+You're a good guy, ya know that?
+","Awright.
+You're a real pal, ya know that?
+",s28779,new,"listener may be a girl; ""good guy"" assumes a boy"
+"…最近、何かあったのか？
+","...Has something happened?
+","...Has something happened lately?
+",s31550,new,最近 (lately) dropped
+"なぁ…、最近、何かあったのか
+聞かせてくれないか？
+","Hey... would you tell me
+if something's happened?
+","Hey... would you tell me
+if something's happened lately?
+",s31566,new,最近 (lately) dropped
+"…なるほど。
+そんな人だったんですか…。
+好感度を上げておかないと…。
+","...I see.
+So that's the kind of person...
+I'd better get on their good side...
+","...I see.
+So that's the kind of person...
+I should think better of them...
+",s32533,new,"好感度を上げる: Kaworu raises his opinion of them, not wins their favor"
+"…なるほど。
+そんな人だったんだね…。
+好感度を上げておかないと…。
+","...I see.
+So that's the kind of person...
+I'd better get on their good side...
+","...I see.
+So that's the kind of person...
+I should think better of them...
+",s32534,new,"好感度を上げる: Kaworu raises his opinion of them, not wins their favor"
+"それは…。
+さすがにちょっと
+信じられない話ですねぇ。
+","That's...
+kind of hard to believe,
+even for me.
+","That's...
+I have to say, that's
+kind of hard to believe.
+",s32588,new,"さすがに is 'admittedly', not 'even for me'; added claim dropped"
+"まぁ、悪い所もあるだろう…。
+だが、それは大袈裟だ。
+","Well, everyone has faults...
+But that is an exaggeration.
+","Well, they may have their faults...
+But that is an exaggeration.
+",s32667,new,"faults are the rumored person's, not everyone's"
+"なんでそんなご機嫌なのか
+知らないけれど…。
+ちょっと相手してらんないわね。
+","I don't know why you're
+in such a good mood, but...
+I can't keep up with you.
+","I don't know why you're
+in such a good mood, but...
+I can't be bothered with you.
+",s33044,new,"相手してらんない is can't be bothered with you, not can't keep up"
+"自己管理能力の問題だわ。
+あなたもしっかりね。
+","It's a matter of self-management.
+You take care of yourself, too.
+","It's a matter of self-management.
+See that you manage yours, too.
+",s33275,new,"しっかりね is a pointed 'get it together too', not a warm well-wish"
+"ユイ…。
+私はもう………。
+","Yui...
+I am already..........
+","Yui...
+I can no longer.........
+",s33741,new,"もう here is 'no longer/anymore', not 'already'"
+"ペンペン、元気がないみたい…。
+溜息ばかりついて…。
+","Pen Pen seems down...
+He just keeps sighing...
+","Pen Pen, you seem down...
+You just keep sighing...
+",s33977,PS2,"said to Pen Pen himself, not about him"
+"そういえば、あなたが参号機の
+パイロットだったのね…。
+","Come to think of it, you were
+the pilot of Unit-03…","Come to think of it, so you're
+the Unit-03 pilot...
+",s34121,PS2,"だったのね is realization: Toji is the pilot now, not was"
+"普段から、ΑΤは６０以上あって
+ほしいものだな。$n
+君の今のΑΤは、どのくらいかね？
+","Ideally, one's AT should be
+above 60 at all times.$n
+What is your AT at present?
+","Ideally, one's AT should be
+at least 60 at all times.$n
+What is your AT at present?
+",s34166,PS2,"60以上 is 60 or more, not above 60"
+"とても、疲れてるみたいですね。
+何か大変な事でも起きたんですか？
+","They look very tired, huh.
+Did something serious happen?","You look very tired.
+Did something serious happen?
+",s34235,PS2,"said to the listener (polite), not about others"
+"もうすぐ南極から届くんだ。
+…何かって？
+フフフ…。
+","It's arriving from the Antarctic
+soon. ...What is it? Hehehe...","It's arriving from the Antarctic
+soon. ...What, you ask? Hehehe...
+",s34402,PS2,何かって？ echoes the listener's question; Kaworu knows what it is
+"これからますます残業が増えるな。
+せいぜい倒れない程度に頑張るか…。
+","Overtime's only going to increase
+from here. Guess I'll try to work
+hard enough not to collapse...","Overtime's only going to increase
+from here. Guess I'll work as hard
+as I can without collapsing...
+",s34445,PS2,"倒れない程度に: work hard short of collapsing, not to avoid collapse"
+"そういえば、ネルフって
+社内結婚とかなさそうよね。
+サミシイ職場ね…。
+","NERV doesn't seem to have any
+office romances. What a
+lonely workplace...","NERV doesn't seem to have any
+office marriages. What a
+lonely workplace...
+",s34578,PS2,"社内結婚 is marrying a coworker, not office romance"
+"そういえば、クラスメイトから
+合奏部に勧誘をされて…。
+でも、練習する時間なんてないわ。
+","A classmate invited me to
+the ensemble club… but I've
+no time to practice.","A classmate invited me to
+the ensemble club... but I've
+no time to practice.
+",s34711,PS2,non-ASCII ellipsis replaced with ...
+"私、高校に入ったら、
+何か楽器を始めようかな…。
+","Maybe I'll take up an
+instrument when I start
+high school…","Maybe I'll take up an
+instrument when I start
+high school...
+",s34722,PS2,non-ASCII ellipsis replaced with ...
+"な、何を言うんだよ！！
+そりゃさ、ちょっとは
+気になるけど…。
+","W-what are you saying!!
+I mean, I'm a little
+curious, but…","W-what are you saying!!
+I mean, sure, they're kinda
+on my mind, but...
+",s35031,PS2,"気になる here is being drawn to someone, not curiosity"
+"バカ、何言ってンのよ！
+こんな時に…。
+ま、気にはなってるけどサ。
+","Idiot, what are you on
+about! At a time like
+this… Well, I am curious.","Idiot, what are you on
+about! At a time like
+this... Well, they ARE on my mind.
+",s35032,PS2,"気になる here is being drawn to someone, not curiosity"
+"…私、あの人の事、
+少し気になってる…みたい。
+","…I think I'm a little
+curious about them…","...I think they're a little
+on my mind...
+",s35033,PS2,"気になる here is being drawn to someone, not curiosity"
+"そ、そ、そーやなぁ…。
+気になるっちゅうか…。
+もう、勘弁したって…。
+","W-well, yeah…
+Curious, I guess…
+come on, give me a break…","W-well, yeah...
+They're on my mind, I guess...
+Come on, give me a break...
+",s35034,PS2,"気になる here is being drawn to someone, not curiosity"
+"まっ、そのォー…。
+チョッチ気になるケド…。
+…って、何聞いてるのよ…。
+","Well, um...
+I'm a teeny bit curious...
+...Wait, why are you asking me?
+","Well, um...
+They're a teeny bit on my mind...
+...Wait, why are you asking me?
+",s35036,new,"気になる here is being drawn to someone, not curiosity"

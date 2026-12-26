@@ -1,0 +1,586 @@
+=== FIX 1 ===
+id: F030-0029    kind: Free mode event    scene: F030 あなたはパイロットですか？    speaker: Kensuke
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [F030-0026] Toji | JP: 妹の見舞いや。↵朝からそんな、やいやい言うなや。 | EN: I was visiting my sister. Don't↵nag me so early in the morning.
+    [F030-0027] Kensuke | JP: よ！↵君がパイロットなんだろ？ | EN: Yo! You're the pilot, right?
+    [F030-0028] Shinji | JP: 君は…？ | EN: And you are...?
+THE ROW:
+    JP: あー、俺は相田ケンスケ。↵ケンスケでいーよ。↵仲良くしようぜ。
+    EN now: Ah, I'm Kensuke Aida. Just↵Kensuke is fine. Let me↵know if you need anything.
+rows after it:
+    [F030-0030] Shinji | JP: 僕は碇…、碇シンジ。↵あの…、よろしく。 | EN: I'm Ikari... Shinji Ikari.↵Um... nice to meet you.
+    [F030-0031] Kensuke | JP: ハハ、今ケンカしてんのが↵委員長の洞木。▽↵もう一人のジャージが↵鈴原トウジっていって↵俺のつれなんだ。▽↵あーぁ、それにしてもコリャ↵自習どころじゃなくなったな。↵いつものことだけど…。 | EN: Haha, the girl fighting right↵now is Class Rep Horaki.▽↵The other guy in tracksuit↵pants is Toji Suzuhara,↵a friend of mine.▽↵Ah well, looks like studying↵is out of the question now.↵Though that's nothing new...
+    [F030-0032] Narration | JP: 教室では、授業終了のチャイムが↵鳴るまでトウジとヒカリが↵喧嘩を続けていた。 | EN: In the classroom, Toji and↵Hikari kept arguing until↵the final chime sounded.
+what is wrong (wrong_meaning): 仲良くしようぜ means 'Let's be friends / let's get along'. The English says 'Let me know if you need anything', which is a different offer.
+second judge: a real but small inaccuracy. 仲良くしようぜ is 'let's be friends'; 'let me know if you need anything' is a different, though similarly friendly, offer.
+suggested English: Ah, I'm Kensuke Aida. Just↵Kensuke is fine. Let's↵be friends.
+
+=== FIX 2 ===
+id: F035-0047    kind: Free mode event    scene: F035 学園祭    speaker: Rei
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [F035-0043] Staff (female) | JP: ちょっと、この近所に↵用事があったから寄ってみたの。↵もうクレープ３つも食べちゃった。▽↵それにしてもこの店、↵ガランとしてるわね。 | EN: Hey, I had some business around↵the neighborhood so I dropped↵by. I already ate three crepes!▽↵Either way, this booth is↵totally empty, isn't it?
+    [F035-0045] Shinji | JP: そういや、売れたのは↵女子の手作りクッキーだけだ。↵あとは、誰も何も買ってくれない。 | EN: Come to think of it, the↵only thing that sold were↵the girls' homemade cookies.▽↵No one's bought anything else.
+    [F035-0046] Asuka | JP: こーして見ると、↵まるでいらないモノの↵寄せ集めだもんね…。▽↵私もあんまり買いたいとは↵思わないわね…。 | EN: Looking at it like this,↵it's like a random collection↵of junk nobody wants...▽↵I wouldn't really want to↵buy any of this either...
+THE ROW:
+    JP: お客、来てなかったのね。↵どうりで、ヒマなはずだわ…。
+    EN now: No customers came, huh. No↵wonder you were so free...
+rows after it:
+    [F035-0048] Hikari | JP: 品物の配置が悪いのかしら。 | EN: I wonder if the↵item layout is bad.
+    [F035-0049] Hikari | JP: ほら、みんな頑張って！！↵手が空いてる人はチラシを配って↵お客さんに呼びかけて！ | EN: Come on, everybody, do your best!!↵Anyone who's free, hand out↵flyers and call out to customers!
+    [F035-0050] Toji | JP: だーれも客来ぇへん…。↵売れへんかったら、またウチに↵持って帰らんとアカンのか…。 | EN: Noooo one's comin'... If↵these don't sell, I gotta↵haul 'em back home again...?
+what is wrong (wrong_meaning): Rei is on accounting duty (F035-0006); どうりで、ヒマなはずだわ means 'no wonder I had so little to do'. The English shifts it to the listener: 'No wonder you were so free'.
+second judge: a real but small inaccuracy. どうりで、ヒマなはずだわ is Rei (on accounting) noting she had nothing to do; 'you were so free' shifts it to the listener.
+suggested English: No customers came, huh. No↵wonder I had nothing to do...
+
+=== FIX 3 ===
+id: F035-0090    kind: Free mode event    scene: F035 学園祭    speaker: Hikari
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [F035-0087] Shinji | JP: やっぱり、客引きって大事なんだな。 | EN: Customer calling↵really is important.
+    [F035-0088] Asuka | JP: やっぱり食器とか服とかって↵売れるのね。 | EN: I guess tableware and↵clothes really do sell well.
+    [F035-0089] Rei | JP: 今日の売り上げ、↵１８万５３３０円…。 | EN: Today's total sales:↵185,330 yen...
+THE ROW:
+    JP: これだけ売れれば御の字よ。↵さあ、後片付けしましょ。
+    EN now: If we sold this much, it's a win.↵Come on, let me help clean up.
+rows after it:
+    [F035-0091] Toji | JP: トホホォ…、ワイが出したん↵売れへんどころか壊されとるわ…。 | EN: Ughhh... Not only did my stuff↵not sell, it got broken...
+    [F035-0092] Kensuke | JP: やっぱり、食べ物の店って強いねえ。↵ここの売り上げの３倍らしいよ。 | EN: Food stalls really are strong. I↵hear they made three times ours.
+    [F035-0093] Kaworu | JP: 今日は楽しかったな。↵買ってくれなくっても、↵色んなお客さんと話が出来たよ。 | EN: Today was fun. Even if they↵didn't buy, I got to talk↵to all kinds of customers.
+what is wrong (wrong_meaning): さあ、後片付けしましょ is Hikari (the class rep) telling everyone 'let's clean up'. The English makes it an offer to help: 'let me help clean up'.
+second judge: a real but small inaccuracy. 後片付けしましょ is the class rep saying 'let's clean up'; 'let me help clean up' makes it a personal offer.
+suggested English: If we sold this much, it's a win.↵Come on, let's clean up.
+
+=== FIX 4 ===
+id: F036-0036    kind: Free mode event    scene: F036 チェロを弾く    speaker: Narration
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [F036-0003] Shinji | JP: …久しぶりに↵チェロでも弾いてみようかな。▽↵荷物を解かなきゃ…。 | EN: ...It's been a while. Maybe↵I'll try playing the cello.▽↵I gotta unpack my luggage...
+    [F036-0014] Shinji | JP: 誰…？ | EN: Who's there...?
+THE ROW:
+    JP: おそらく、↵ペンペンがつけたのであろう、↵テレビから拍手の音が聞こえていた。
+    EN now: Applaud sounds could be↵heard from the TV, likely↵turned on by Pen Pen.
+rows after it:
+    [F036-0044] Asuka | JP: あら、この音はチェロ？↵誰が聴いているのかしら…。 | EN: Oh, is this sound a cello? I↵wonder who's listening to it...
+    [F036-0045] Rei | JP: 地を流れながら↵染み込んでいくような、↵力強く静かな音…。 | EN: A powerful yet quiet sound,↵flowing through the earth and↵soaking into everything...
+    [F036-0046] Misato | JP: あら？↵何かしら、この音楽…。 | EN: Oh? What is this music...?
+what is wrong (typo): 'Applaud sounds' is ungrammatical; the noun is 'applause' (拍手の音).
+suggested English: The sound of applause could be↵heard from the TV, likely↵turned on by Pen Pen.
+
+=== FIX 5 ===
+id: F042-0103    kind: Free mode event    scene: F042 戦略自衛隊侵入（ネルフ職員用）    speaker: Announcement (female voice)
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [F042-0100] Hyuga | JP: 何てやつらだ、このままでは↵マギを奪われてしまう。↵そんな事になったら…。 | EN: Horrible bastards, at this↵rate they'll steal the↵MAGI. If that happens...
+    [F042-0101] Fuyutsuki | JP: マギをやつらに渡してはならん。 | EN: We must not hand over↵the MAGI to them.
+    [F042-0102] Staff (male) | JP: ＢＣ兵器だって…？↵くそ、マギが狙いか…。 | EN: BC weapons...? Damn, are↵they after the MAGI...?
+THE ROW:
+    JP: ターミナルドグマ、↵制圧され…　　　　　　　　　　　↵　　　　　　　　
+    EN now: Terminal Dogma, suppressed...
+rows after it:
+    [F042-0106] Fuyutsuki | JP: これ以上先に進ませるな！！↵奴らにサードインパクトを↵起こさせるつもりはない。▽↵本部ごと自爆させろ！！ | EN: Don't let them go any further!! We↵won't let them cause Third Impact.▽↵Blow up the entire HQ!!
+    [F042-0107] Misato | JP: まずいわ、ヘブンズドアも↵時間の問題よ。▽↵こうなったら、本部ごと自爆よ！↵みんな、覚悟はいい？ | EN: This is bad, Heaven's Door↵is only a matter of time.▽↵At this rate, we self-destruct↵with the headquarters!↵Is everyone prepared?
+    [F042-0108] Ritsuko | JP: ヘブンズドアを目指しているのね。▽↵アレが奴らの手に渡れば、↵人為的にサードインパクトを↵引き起こされるわ！！▽↵自爆装置を発動させて、↵今すぐに！！ | EN: They're aiming for Heaven's Door.▽↵If that falls into their↵hands, they'll artificially↵trigger Third Impact!!▽↵Activate the self-destruct↵device, right now!!
+what is wrong (wrong_meaning): 制圧され… is the announcement that Terminal Dogma is being taken/overrun by the enemy (cut off mid-sentence). 'Suppressed' is ambiguous and can read as NERV having suppressed something there.
+second judge: a real but small inaccuracy. 制圧され… is the announcement that Terminal Dogma is being overrun; 'suppressed' is ambiguous, though the surrounding panic makes the meaning plain.
+suggested English: Terminal Dogma has been overr...
+
+=== FIX 6 ===
+id: F042-1049    kind: Free mode event    scene: F042 戦略自衛隊侵入（ネルフ職員用）    speaker: Toji
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [F042-1045] Maya | JP: このエレベーターを使えば↵ケイジまでたどり着けるわ。↵乗って。 | EN: You can reach the cage↵using this elevator. Get on.
+    [F042-1047] Shinji | JP: …僕、一人で…？ | EN: ...By myself...?
+    [F042-1048] Asuka | JP: …。 | EN: ...
+THE ROW:
+    JP: …ワシ、一人でですか？
+    EN now: ...By myself, sir?
+rows after it:
+    [F042-1050] Kaworu | JP: …あなたは？。 | EN: ...What about you?
+    [F042-1053] Misato | JP: 私は発令所に戻るわ。↵そして、発進準備を進めるわ。 | EN: I'm going back to the↵command center. I'll get↵things ready for launch.
+    [F042-1054] Ritsuko | JP: ここから先は、あなた一人よ。↵頑張って、勝つのよ…。 | EN: From here on, you're on your↵own. Do your best and win...
+what is wrong (addition): The Japanese is just '...Me, by myself?' The English adds 'sir', but the listener in this scene can be Misato, Ritsuko or Maya, so it addresses the wrong person.
+suggested English: ...By myself?
+
+=== FIX 7 ===
+id: F042-1112    kind: Free mode event    scene: F042 戦略自衛隊侵入（ネルフ職員用）    speaker: Narration
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [F042-1106] Rei | JP: 駄目。↵私を呼んでる人がいる…。 | EN: No. There is someone calling me...
+    [F042-1107] Gendo | JP: レ、レイ…。↵待て、待つんだ、↵待ってくれ、レイ！！ | EN: R-Rei... Wait! Stop!↵Wait for me, Rei!!
+    [F042-1111] Ritsuko | JP: ………………。 | EN: ..................
+THE ROW:
+    JP: 行ってしまう。↵あの人が行ってしまう。↵多分、ここには戻らないだろう。▽↵これを最後に、私は見限られる。↵リツコは、静かにゲンドウの↵後を追った。▽↵あの人は、間違いなく↵あの場所へと向かうはずだ。
+    EN now: He's going. That man is going.↵He probably won't come back here.▽↵This is the last time; I've↵finally been abandoned. Ritsuko↵quietly followed after Gendo.▽↵That man is undoubtedly↵heading for that place.
+rows after it:
+    [F042-1119] Narration | JP: そこには、レイを連れたゲンドウが↵立っていた。 | EN: There stood Gendo,↵with Rei by his side.
+    [F042-1120] Gendo | JP: …。 | EN: ...
+    [F042-1121] Ritsuko | JP: その時がくれば、ここに来ると↵思っていましたわ。 | EN: I thought you might come↵here when the time came.
+what is wrong (wrong_meaning): これを最後に、私は見限られる is about the future: after this, I will be cast aside. The English says she has already been abandoned.
+second judge: a real but small inaccuracy. これを最後に、私は見限られる is about what will happen (after this she will be cast aside); 'I've finally been abandoned' moves it into the past.
+suggested English: He's going. That man is going.↵He probably won't come back here.▽↵After this, he'll cast me↵aside. Ritsuko quietly↵followed after Gendo.▽↵That man is undoubtedly↵heading for that place.
+
+=== FIX 8 ===
+id: F042-1177    kind: Free mode event    scene: F042 戦略自衛隊侵入（ネルフ職員用）    speaker: Fuyutsuki
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [F042-1171] Staff (female) | JP: 通信が不可能な施設が↵次々と増えています！ | EN: The number of facilities↵we've lost communication↵with is increasing!
+    [F042-1172] Staff (male) | JP: 進入者の数が多すぎます！↵全てを把握できません！ | EN: There are too many intruders!↵We can't keep track of them all!
+    [F042-1175] Staff (female) | JP: 地下、第３隔壁破壊。↵第二層に侵入されました。 | EN: Underground, 3rd bulkhead↵destroyed. They've↵breached the second level.
+THE ROW:
+    JP: 戦自、約一個師団の投入か。↵占拠は時間の問題だな。
+    EN now: The JSSDF has deployed↵roughly a division. Occupancy↵is only a matter of time.
+rows after it:
+    [F042-1178] Staff (male) | JP: 戦自、約一個師団の投入か。↵占拠は時間の問題のようだな。 | EN: The JSSDF has deployed roughly↵a division. Occupancy seems↵to be only a matter of time.
+    [F042-1179] Announcement (female voice) | JP: 第３ハブステーションの爆発を確認。↵死者多数、損害不明。 | EN: Explosion confirmed at↵the 3rd hub station. Many↵casualties, damage unknown.
+    [F042-1193] Shinji | JP: 何の音…、さっきから一体、↵何が起こってるんだ？ | EN: What was that sound...↵what on earth has been↵happening for a while now?
+what is wrong (typo): 占拠 means military occupation (seizure of the base). 'Occupancy' is the wrong word and reads oddly.
+suggested English: The JSSDF has deployed↵roughly a division. Taking the↵base is only a matter of time.
+
+=== FIX 9 ===
+id: F042-1178    kind: Free mode event    scene: F042 戦略自衛隊侵入（ネルフ職員用）    speaker: Staff (male)
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [F042-1172] Staff (male) | JP: 進入者の数が多すぎます！↵全てを把握できません！ | EN: There are too many intruders!↵We can't keep track of them all!
+    [F042-1175] Staff (female) | JP: 地下、第３隔壁破壊。↵第二層に侵入されました。 | EN: Underground, 3rd bulkhead↵destroyed. They've↵breached the second level.
+    [F042-1177] Fuyutsuki | JP: 戦自、約一個師団の投入か。↵占拠は時間の問題だな。 | EN: The JSSDF has deployed↵roughly a division. Occupancy↵is only a matter of time.
+THE ROW:
+    JP: 戦自、約一個師団の投入か。↵占拠は時間の問題のようだな。
+    EN now: The JSSDF has deployed roughly↵a division. Occupancy seems↵to be only a matter of time.
+rows after it:
+    [F042-1179] Announcement (female voice) | JP: 第３ハブステーションの爆発を確認。↵死者多数、損害不明。 | EN: Explosion confirmed at↵the 3rd hub station. Many↵casualties, damage unknown.
+    [F042-1193] Shinji | JP: 何の音…、さっきから一体、↵何が起こってるんだ？ | EN: What was that sound...↵what on earth has been↵happening for a while now?
+    [F042-1194] Asuka | JP: 敵襲？↵まさか本部に直接…。 | EN: An enemy attack? Surely not↵directly at headquarters...
+what is wrong (typo): 占拠 means military occupation (seizure of the base). 'Occupancy' is the wrong word and reads oddly.
+suggested English: The JSSDF has deployed roughly↵a division. Taking the base seems↵to be only a matter of time.
+
+=== FIX 10 ===
+id: F042-1274    kind: Free mode event    scene: F042 戦略自衛隊侵入（ネルフ職員用）    speaker: Fuyutsuki
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [F042-1269] Staff (female) | JP: 通信が不可能な施設が↵次々と増えています！ | EN: The number of facilities↵we've lost communication↵with is increasing!
+    [F042-1270] Staff (male) | JP: 進入者の数が多すぎます！↵全てを把握できません！ | EN: There are too many intruders!↵We can't keep track of them all!
+    [F042-1273] Staff (female) | JP: 地下、第３隔壁破壊。↵第二層に侵入されました。 | EN: Underground, 3rd bulkhead↵destroyed. They've↵breached the second level.
+THE ROW:
+    JP: 戦自、約一個師団の投入か。↵占拠は時間の問題だな。
+    EN now: The JSSDF has deployed↵roughly a division. Occupancy↵is only a matter of time.
+rows after it:
+    [F042-1275] Announcement (female voice) | JP: 第３ハブステーションの爆発を確認。↵死者多数、損害不明。 | EN: Explosion confirmed at↵the 3rd hub station. Many↵casualties, damage unknown.
+    [F042-1280] Staff (male) | JP: くそぅ、来やがった…！！ | EN: Damn it, they're here...!!
+    [F042-1281] Fuyutsuki | JP: いかん、↵やつらはここのマギが狙いだ。 | EN: This is bad, their↵target is the MAGI.
+what is wrong (typo): 占拠 means military occupation (seizure of the base). 'Occupancy' is the wrong word and reads oddly.
+suggested English: The JSSDF has deployed↵roughly a division. Taking the↵base is only a matter of time.
+
+=== FIX 11 ===
+id: F044-0029    kind: Free mode event    scene: F044 シンジ    speaker: Shinji
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [F044-0025] Pen Pen | JP: 君が決めるといい。 | EN: You decide.
+    [F044-0026] Shinji | JP: そればっかり。 | EN: Always that.
+    [F044-0027] Pen Pen | JP: たとえば、学校。 | EN: For example, school.
+THE ROW:
+    JP: 学校はいいよ。
+    EN now: I'm done with school.
+rows after it:
+    [F044-0030] Pen Pen | JP: そうか、↵じゃあ、よそう。↵ちゃんと決められるじゃないか。 | EN: I see, then let's not.▽↵Look, you can decide for yourself.
+    [F044-0032] Shinji | JP: 別に行くところなんて無いよ。 | EN: I have nowhere else to go.
+    [F044-0033] Pen Pen | JP: じゃあ、ここでいい。↵それも君の意志だ。 | EN: Then here is fine.↵That's also your will.
+what is wrong (wrong_meaning): 学校はいいよ is declining the suggestion ('No, not school' / 'School's fine, forget it'). 'I'm done with school' suggests he is quitting school altogether.
+second judge: a real but small inaccuracy. 学校はいいよ declines the suggestion ('not school'); 'I'm done with school' overstates it as quitting, though Pen Pen's reply still fits.
+suggested English: Not school.
+
+=== FIX 12 ===
+id: F044-0036    kind: Free mode event    scene: F044 シンジ    speaker: Shinji
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [F044-0033] Pen Pen | JP: じゃあ、ここでいい。↵それも君の意志だ。 | EN: Then here is fine.↵That's also your will.
+    [F044-0034] Shinji | JP: 僕、頭がおかしくなったのかな…。 | EN: Am I going crazy...?
+    [F044-0035] Pen Pen | JP: かもね、↵と言えば君は納得するかい？ | EN: Maybe. Would you be↵satisfied if I said that?
+THE ROW:
+    JP: …じゃあ、僕は！？
+    EN now: ...Then, what about me!?
+rows after it:
+    [F044-0037] Pen Pen | JP: それは怖いんだね、↵認めたくないんだよね。▽↵大丈夫、おかしくなんかないよ、↵と言えば安心するかな？▽↵でも、そろそろ自分で↵決めたらどうだい？ | EN: That's scary, isn't it?↵You don't want to admit it.▽↵Would you feel safe if↵I said you're not crazy?▽↵But why not decide for yourself?
+    [F044-0038] Shinji | JP: ………。▽↵わかったよ、これは夢だ。 | EN: .........▽↵I get it, this is a dream.
+    [F044-0039] Pen Pen | JP: ＯＫ。↵じゃあ、夢だ。 | EN: OK. Then it's a dream.
+what is wrong (wrong_meaning): After Pen Pen says 'maybe' to whether he's going crazy, Shinji exclaims 'Then I'm...!?' (i.e. then I really am crazy?). The English 'Then, what about me!?' loses that sense.
+second judge: a real but small inaccuracy. じゃあ、僕は！？ follows 'maybe you're going crazy' and means 'then I'm really...!?'; 'what about me' loses that link.
+suggested English: ...Then, I really am...!?
+
+=== FIX 13 ===
+id: F044-0126    kind: Free mode event    scene: F044 シンジ    speaker: Hikari
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [F044-0122] Narration | JP: ここに来る前に、↵校舎の前でシンジの姿を見た。▽↵てっきり先に↵来ているものだと思った…。 | EN: Before coming here, I↵saw Shinji by the school.▽↵I thought he'd be here already...
+    [F044-0124] Asuka | JP: あれ、バカシンジのやつ。↵先に来てると思ったのに。 | EN: Wait, that dummy Shinji. I↵thought he'd be here by now.
+    [F044-0125] Rei | JP: 碇君、↵私より先に来ているはずだと↵思ったのに…。 | EN: Ikari-kun, I thought he'd↵have arrived before me...
+THE ROW:
+    JP: 碇君…、↵先に来てたと思ったのに。
+    EN now: Ikari-kun...▽↵I thought you'd have↵come here first.
+rows after it:
+    [F044-0127] Toji | JP: シンジのやつ、↵先行ったと思っとったのに。↵トイレかいな？ | EN: Shinji, I thought he'd go first.▽↵In the restroom?
+    [F044-0128] Kensuke | JP: あれ？↵シンジの奴が先だと思ったのに。↵まだ来てないんだ。 | EN: Huh? I thought Shinji would↵be first. He's not here yet.
+    [F044-0129] Kaworu | JP: シンジ君、↵僕より先に来ていた↵はずなんだけどな…。 | EN: Shinji-kun, he should↵have arrived before me...
+what is wrong (wrong_meaning): Shinji is absent; Hikari is thinking aloud that she thought Ikari-kun had come ahead. The English addresses Shinji as 'you' as if he were present.
+second judge: a real but small inaccuracy. Shinji is absent and Hikari is musing that she thought he'd come first; addressing him as 'you' implies he is present.
+suggested English: Ikari-kun...▽↵I thought he'd have↵come here first.
+
+=== FIX 14 ===
+id: F045-0015    kind: Free mode event    scene: F045 アスカ    speaker: Asuka
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [F045-0011] Woman on TV | JP: まあ付き合ってみないと見えて↵こない事もあるから、２人とも↵友達として様子を見るとか…。 | EN: Well, just see how it goes↵as friends first. You won't↵know until you date them...
+    [F045-0012] Asuka | JP: それか男にとって、↵都合のいい女になる事ね。↵もっとも惨めな生き方よ。▽↵それにしても、どーしてこんな↵いい加減なアドバイスするのよ。 | EN: Or you could be a "convenient↵woman." It's a miserable life.▽↵Why give such lazy advice?
+    [F045-0013] Pen Pen | JP: グーワ？ | EN: Gu-wa?
+THE ROW:
+    JP: パパだって、今のママのために↵変わってしまった。↵みんな、みんな変わってく。▽↵私は誰かのために生きるなんて↵絶対イヤ。▽↵好かれるために、自分自身を↵押し殺すなんて馬鹿げてる。↵一人で生きる方がマシよ。
+    EN now: Even Papa changed for↵her. Everyone changes.▽↵I'd hate living for someone else.▽↵Suppressing myself to be liked is↵stupid. It's better to live alone.
+rows after it:
+    [F045-0016] Pen Pen | JP: グワッ…。 | EN: Guwa!...
+    [F045-0017] Asuka | JP: アンタはさ、生きているだけで↵好かれてるんだから。↵心配しなくってもいいわよ。 | EN: You're liked just for being↵alive. You don't have to worry.
+    [F045-0019] Woman on TV | JP: そういえば知ってる？↵独り言多い人は、↵寂しがりやなんだって。 | EN: By the way, did you know? People↵who talk to themselves are lonely.
+what is wrong (omission): The Japanese says Papa changed for 'my current Mama' (her stepmother). 'Changed for her' leaves out who is meant.
+suggested English: Even Papa changed for his↵new wife. Everyone changes.▽↵I'd hate living for someone else.▽↵Suppressing myself to be liked is↵stupid. It's better to live alone.
+
+=== FIX 15 ===
+id: F046-0111    kind: Free mode event    scene: F046 レイ    speaker: Gendo
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [F046-0106] Gendo | JP: これでいいだろう。↵切手を貼って、出すといい。 | EN: This should do. Put a↵stamp on it and send it.
+    [F046-0107] Rei | JP: はい。 | EN: Yes.
+    [F046-0110] Narration | JP: レイは、靴を履いて外へ走った。 | EN: Rei put on her shoes↵and ran outside.
+THE ROW:
+    JP: …思い止まっていればいいが。▽↵幸せになるチャンスは↵どこにでもある…か。
+    EN now: I hope she rethinks it.▽↵"A chance for joy↵is everywhere," huh?
+what is wrong (wrong_meaning): Gendo hopes the unknown letter writer has thought better of suicide (思い止まっていればいいが). 'I hope she rethinks it' reads as if Rei is the one who should reconsider.
+second judge: a real but small inaccuracy. 思い止まっていればいいが hopes someone thought better of something; 'she' right after Rei leaves points at Rei, though the batch lacks the letter's context to be sure who is meant.
+suggested English: I hope they thought better of it.▽↵"A chance for joy↵is everywhere," huh?
+
+=== FIX 16 ===
+id: F051-0072    kind: Free mode event    scene: F051 マヤ    speaker: Narration
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [F051-0060] Kaworu | JP: そうですね、↵じゃあ今度みんなで↵お邪魔しますよ。 | EN: Sure. We'll all come↵by sometime soon, then.
+    [F051-0061] Maya | JP: フフフ。↵私も生活にハリが出て嬉しいわ。 | EN: Hehehe. I'm glad my life↵has some excitement now.
+    [F051-0062] Narration | JP: 昨日は何があったのだろう。▽↵マヤの気持ちを変える何かが↵あったのだろうと思うが、↵本当のところはよくわからない。 | EN: I wonder what happened yesterday.▽↵Something must have changed↵Maya's outlook, but I↵don't know the details.
+THE ROW:
+    JP: マヤが深刻な顔をして、↵何かを読んでいる。▽↵いつもの詩集ではなく、↵インテリア雑誌のようだ。
+    EN now: Maya is reading something↵with a serious look.▽↵It's not her usual↵poetry; it's a magazine.
+rows after it:
+    [F051-0074] Misato | JP: 何を読んでるのっ？ | EN: What are you reading?
+    [F051-0075] Gendo | JP: 何を見ている。 | EN: What are you looking at?
+    [F051-0076] Fuyutsuki | JP: 部屋の模様替えかね？ | EN: Redecorating your room?
+what is wrong (omission): The Japanese says it seems to be an interior-design magazine (インテリア雑誌), which the following lines about redecorating depend on. The English only says 'a magazine'.
+suggested English: Maya is reading something↵with a serious look.▽↵It's not her usual poetry;↵it's an interior magazine.
+
+=== FIX 17 ===
+id: F056-0026    kind: Free mode event    scene: F056 トウジ    speaker: Shinji
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [F056-0021] Toji's sister | JP: その鶴、願い事を積んでんねや。↵せやから、叶えてくれるように↵逃がしたって。▽↵な、兄ちゃん…。↵願い事叶ったら、団地の小猫達も↵お母さん、見つかるんよ。▽↵商店街の姉ちゃんも、↵元気な赤ちゃん産めるんや。↵みんなみんな、幸せになるん。▽↵逃がしたってな、兄ちゃん…。 | EN: They're carrying wishes. Let↵them go so they come true.▽↵Please, Brother... If they do,↵the kittens will find their mom.▽↵The lady at the shops↵will have a healthy baby.↵Everyone will be happy.▽↵Set them free, Brother...
+    [F056-0024] Hikari | JP: 鈴原、千羽鶴なんか持って↵どうしたの？ | EN: Suzuhara, why do you have↵all those paper cranes?
+    [F056-0025] Kensuke | JP: 何、その千羽鶴？ | EN: What's with the paper cranes?
+THE ROW:
+    JP: それ、千羽鶴？↵妹に作ったの？
+    EN now: Are those paper cranes?↵Did you make them for her?
+rows after it:
+    [F056-0027] Kaworu | JP: たくさんの鳥。↵これは、千羽鶴だね。 | EN: So many birds. These are↵paper cranes, aren't they?
+    [F056-0028] Asuka | JP: なーに、これ？↵折り鶴じゃない。↵千羽鶴ってやつかしら。 | EN: What's this? Paper cranes? I think↵they're called a thousand cranes.
+    [F056-0029] Rei | JP: これ、千羽鶴ね…。 | EN: These are paper cranes...
+what is wrong (omission): Shinji asks whether Toji made them for his sister (妹に). In the classroom scene no one has mentioned her yet, so 'for her' has no clear referent.
+suggested English: Are those paper cranes?↵Did you make them for your sister?
+
+=== FIX 18 ===
+id: F057-0014    kind: Free mode event    scene: F057 ケンスケ    speaker: Kensuke's father
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [F057-0011] Kensuke (flashback) | JP: うん、トモダチなんだ。↵俺も、パイロットになりたいって↵頼んでるけど…、駄目みたい。 | EN: Yeah, they're my friends. I asked↵to be one, too, but it's no good.
+    [F057-0012] Kensuke's father | JP: パパはな…、ケンスケにはあんな↵モノには乗らずに大人になって↵欲しいと思っている…。 | EN: I want you to grow up↵without ever having to↵ride anything like that...
+    [F057-0013] Kensuke (flashback) | JP: …え？ | EN: ...Eh?
+THE ROW:
+    JP: それじゃ、パパは行くよ。↵あさっての朝は、↵フレンチトーストを食べに行こう。
+    EN now: Well, I'm off. Let's go↵for French toast on Sunday.
+rows after it:
+    [F057-0015] Kensuke (flashback) | JP: えっ、ホント？↵バナナブレッドもつけてね！↵約束だよ、パパ。 | EN: Really? With banana bread↵too! It's a promise, Dad!
+    [F057-0017] Kensuke | JP: っても…、エヴァに乗ったって、↵乗らなくったって、↵大人になれるよ…。▽↵パパ、↵何を言いたかったんだろう…。 | EN: I'll grow up whether↵I ride an Eva or not.▽↵What was Dad trying to say...?
+    [F057-0023] Narration | JP: ふと、ケンスケの姿が頭によぎった。 | EN: Suddenly, Kensuke's↵image crossed my mind.
+what is wrong (wrong_meaning): あさっての朝 is 'the morning of the day after tomorrow'. The English says 'on Sunday', a specific day the Japanese does not give.
+second judge: a real but small inaccuracy. あさっての朝 is 'the morning of the day after tomorrow'; 'on Sunday' invents a specific weekday, a small inaccuracy that does not change the scene.
+suggested English: Well, I'm off. Let's have↵French toast the morning↵after tomorrow.
+
+=== FIX 19 ===
+id: F057-0046    kind: Free mode event    scene: F057 ケンスケ    speaker: Rei
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [F057-0042] Kensuke | JP: パパと久しぶりに外食するんだ。↵二人で食事なんてめったにないから↵とびきりおいしいのを食べようって。 | EN: I'm eating out with Dad soon.↵We rarely get to, so I want↵to find something great.
+    [F057-0044] Shinji | JP: へえ、いいなぁ。 | EN: Heh, sounds nice.
+    [F057-0045] Asuka | JP: へー、この中華の店とか↵どお？ | EN: Hey, how about this Chinese place?
+THE ROW:
+    JP: そう、そうなの。
+    EN now: Yes, that's the one.
+rows after it:
+    [F057-0047] Hikari | JP: いいわね、家族との食事が↵一番楽しいもの。 | EN: How nice. Family↵dinners are the best.
+    [F057-0048] Toji | JP: へー、↵ワイ、こんなこじゃれた店↵行った事ないわ…。▽↵商店街のお好み焼きか、↵焼き肉くらいかのー。 | EN: I've never been to↵a fancy place...▽↵Just local shops or BBQ.
+    [F057-0049] Kaworu | JP: へぇ、それはいい事だね。 | EN: Heh, that's a good thing.
+what is wrong (wrong_meaning): Rei is reacting to Kensuke saying he will eat out with his father: そう、そうなの means 'I see, is that so.' The English 'Yes, that's the one.' makes no sense here and suggests she is pointing out a restaurant.
+second judge: confirmed as a real error. そう、そうなの is Rei's flat 'I see, is that so' to Kensuke's news; 'Yes, that's the one' makes her pick out a restaurant, which makes no sense as her reaction.
+suggested English: I see. Is that so.
+
+=== FIX 20 ===
+id: F061-0012    kind: Free mode event    scene: F061 心理描写シリーズ、レイ    speaker: Narration
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [F061-0004] Rei | JP: 私、↵どうしてここへ↵帰るのかしら。▽↵ここが私の家だから。↵あの人に与えられた場所だから。 | EN: Why do I return here?▽↵Because this is my home.↵The place he gave me.
+    [F061-0006] Rei | JP: 与えられた場所、↵エヴァ零号機。↵そこも帰る場所。▽↵用意されていた場所。↵用意されていた私。▽↵本当の私は何？▽↵知らない私。▽↵私の中にもう一人の私がいる。▽↵私が本当に帰る場所がある。▽↵それは、どこに…？ | EN: A given place. Unit-00.↵A place to return to.▽↵A place prepared for me.↵The me that was prepared.▽↵What is the real me?▽↵The me I don't know.▽↵Another me inside me.▽↵A place I truly belong.▽↵Where... is that?
+THE ROW:
+    JP: 振り向けば、↵そこにレイが立っているような、↵そんな気がした…。
+    EN now: Looking back, I felt as if↵Rei were standing there...
+what is wrong (wrong_meaning): 振り向けば means 'if I turned around'. 'Looking back' reads in English as 'in retrospect', not a physical turn to see Rei standing there.
+second judge: a real but small inaccuracy. 振り向けば is 'if I turned around'; 'Looking back' can be read as 'in retrospect', blurring the image of Rei standing behind the narrator.
+suggested English: I felt that if I turned↵around, Rei would be↵standing there...
+
+=== FIX 21 ===
+id: F063-0103    kind: Free mode event    scene: F063 ペナルティー暗殺１    speaker: Narration
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [F063-0100] Toji | JP: …！？ | EN: ...!?
+    [F063-0101] Kensuke | JP: …！？ | EN: ...!?
+    [F063-0102] Kaworu | JP: …！？ | EN: ...!?
+THE ROW:
+    JP: $aに危険を知らせました。
+    EN now: Danger was notified to $a.
+rows after it:
+    [F063-0110] Narration | JP: 突然、$aは、黒服の男達に↵囲まれた！！ | EN: Suddenly, $a was↵surrounded by men in black!!
+    [F063-0112] Shinji | JP: …！？ | EN: ...!?
+    [F063-0113] Asuka | JP: …！？ | EN: ...!?
+what is wrong (typo): The Japanese says you warned $a of the danger. 'Danger was notified to $a.' is ungrammatical English that a player will notice.
+suggested English: You warned $a of the danger.
+
+=== FIX 22 ===
+id: F064-0072    kind: Free mode event    scene: F064 ペナルティー暗殺２    speaker: Kaworu
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [F064-0069] Aoba | JP: 複数の男がお前の後をつけている。↵気をつけろ。 | EN: Several men are following↵you. Be careful.
+    [F064-0070] Kaji | JP: どうやら君は狙われているようだ。↵誰かの代わりに…ね。 | EN: It seems you are being↵targeted. In someone's place...
+    [F064-0071] Toji | JP: うさんくさいカッコした男が、↵つけ狙っとるみたいやぞ。↵せやから、教えに来たんじゃ。 | EN: A man with a shady look↵seems to be targeting you.↵That's why I came to tell you.
+THE ROW:
+    JP: 君を狙っている男がいる。↵身に覚えはないかもしれないけど、↵気をつけていてくれ。
+    EN now: There is a man targeting↵you. You might not remember↵it, but please be careful.
+rows after it:
+    [F064-0075] Shinji | JP: だって、↵あなたを狙っている奴が↵いるみたいなんですよ。 | EN: Because it looks like↵someone is targeting you.
+    [F064-0076] Asuka | JP: あなたを狙って、付け回している↵男がいるんですよ！！ | EN: There is a man targeting↵and stalking you!!
+    [F064-0077] Rei | JP: あなたをつけ回している男が↵いるみたいです…。 | EN: There seems to be a↵man stalking you...
+what is wrong (wrong_meaning): 身に覚えはないかもしれない means 'you may not know of anything you did to deserve it', not 'you might not remember it'.
+second judge: a real but small inaccuracy. 身に覚えはないかもしれない means 'you may not know of anything you did to deserve it'; 'You might not remember it' is vague and slightly off, though the warning still comes through.
+suggested English: There is a man targeting↵you. You may not know why,↵but please be careful.
+
+=== FIX 23 ===
+id: F064-0087    kind: Free mode event    scene: F064 ペナルティー暗殺２    speaker: Kaworu
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [F064-0084] Aoba | JP: 複数の男が後をつけているようです。↵気をつけて下さい。 | EN: Several men seem to be following↵you. Please be careful.
+    [F064-0085] Kaji | JP: どうやらあなたは狙われている↵ようですよ。↵誰かの代わりに…ね。 | EN: It seems you are being↵targeted. In someone's place...
+    [F064-0086] Toji | JP: うさんくさいカッコした男が、↵つけ狙っとりましたよ。↵せやから、教えに来たんです。 | EN: A man with a shady look↵seemed to be targeting you.↵That's why I came to tell you.
+THE ROW:
+    JP: あなたを狙っている男がいる。↵身に覚えはないかもしれませんが、↵気をつけていて下さい。
+    EN now: There is a man targeting↵you. You might not remember↵it, but please be careful.
+rows after it:
+    [F064-0089] Shinji | JP: …！？ | EN: ...!?
+    [F064-0090] Asuka | JP: …！？ | EN: ...!?
+    [F064-0091] Rei | JP: …！？ | EN: ...!?
+what is wrong (wrong_meaning): Same as F064-0072: 身に覚えはないかもしれませんが means 'you may have done nothing to warrant it', not 'you might not remember it'.
+second judge: a real but small inaccuracy. Same phrase as F064-0072 in polite form: 'you may have done nothing to warrant it', not 'you might not remember it'; the warning itself is intact.
+suggested English: There is a man targeting↵you. You may not know why,↵but please be careful.
+
+=== FIX 24 ===
+id: F064-0104    kind: Free mode event    scene: F064 ペナルティー暗殺２    speaker: Narration
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [F064-0101] Toji | JP: …！？ | EN: ...!?
+    [F064-0102] Kensuke | JP: …！？ | EN: ...!?
+    [F064-0103] Kaworu | JP: …！？ | EN: ...!?
+THE ROW:
+    JP: $aに危険を知らせました。
+    EN now: Danger was notified to $a.
+rows after it:
+    [F064-0111] Narration | JP: 突然、$aは、黒服の男達に↵囲まれた！！ | EN: Suddenly, $a was↵surrounded by men in black!!
+    [F064-0119] Shinji | JP: …！？ | EN: ...!?
+    [F064-0120] Asuka | JP: …！？ | EN: ...!?
+what is wrong (typo): Same as F063-0103: 'Danger was notified to $a.' is ungrammatical for 'you warned $a of the danger'.
+suggested English: You warned $a of the danger.
+
+=== FIX 25 ===
+id: F065-0063    kind: Free mode event    scene: F065 ペナルティー暗殺３    speaker: Misato
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [F065-0060] Shinji | JP: その…どうしても話さないと↵いけないと思って。▽↵君の命を狙っている男がいるんだよ。 | EN: I... I had to tell you.▽↵Someone is after your life.
+    [F065-0061] Asuka | JP: その前に話を聞いて！↵アンタの命を狙ってる男がいるわ。↵今も側に。…気を付けなさいよ！ | EN: Listen to me! Someone↵is after your life.↵Even now. ...Be careful!
+    [F065-0062] Rei | JP: 命を狙われてるのよ、あなた。↵きっと、今も覗ってるわ。↵気をつけて…。 | EN: Your life is being targeted.↵He's watching. Be careful...
+THE ROW:
+    JP: 急いでるところを悪かったわね。↵その前に、アンタの事、↵何者かが狙っているのよ。▽↵気を付けなさいよ。
+    EN now: Sorry to rush you.↵Someone is after you.▽↵Be careful.
+rows after it:
+    [F065-0064] Gendo | JP: それは悪かったな。↵だが、何者かが↵お前の命を狙っている。 | EN: Sorry. But someone is↵targeting your life.
+    [F065-0065] Fuyutsuki | JP: そうか、では、気づいていたのかな。↵君の命が狙われている事を…。 | EN: I see. Did you know? That↵your life is being targeted.
+    [F065-0066] Ritsuko | JP: あまり出歩かない方がいいわよ。↵あなたを狙ってる人間がいるのよ。 | EN: Don't go out much.↵Someone is after you.
+what is wrong (wrong_meaning): 急いでるところを悪かったわね apologizes for stopping the listener while they are in a hurry. 'Sorry to rush you' says the speaker is hurrying them.
+second judge: a real but small inaccuracy. 急いでるところを悪かったわね apologises for stopping someone who is in a hurry; 'Sorry to rush you' reverses who is hurrying, a small slip.
+suggested English: Sorry to stop you when↵you're in a hurry, but↵someone is after you.▽↵Be careful.
+
+=== FIX 26 ===
+id: F065-0078    kind: Free mode event    scene: F065 ペナルティー暗殺３    speaker: Misato
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [F065-0075] Shinji | JP: その…どうしても話さないと↵いけないと思って。▽↵あなたの命を狙っている男が↵いるみたいなんです。 | EN: I... I had to tell you.▽↵Someone seems to↵be after your life.
+    [F065-0076] Asuka | JP: その前に話を聞いて！↵あなたの命を狙ってる男がいるわ。↵今も、きっと側に。▽↵…気をつけて下さいよ！ | EN: Listen to me! Someone is↵after your life. Even now.▽↵...Please be careful!
+    [F065-0077] Rei | JP: 命を狙われています。↵きっと、今も覗ってるでしょう。↵気をつけて下さい…。 | EN: Your life is being targeted.↵He's likely watching.▽↵Be careful...
+THE ROW:
+    JP: 急いでるところ申し訳ありませんが、↵その前にあなたの命を↵狙っている者がいます。▽↵お気をつけて下さい。
+    EN now: Sorry for the rush, but↵someone is after your life.▽↵Please be careful.
+rows after it:
+    [F065-0079] Gendo | JP: それは悪かったな。↵だが、何者かがお前の命を↵狙っている。 | EN: Sorry. But someone is↵targeting your life.
+    [F065-0080] Fuyutsuki | JP: そうか、↵では、気づいていたのかな。↵君の命が狙われている事を…。 | EN: I see. Did you know? That↵your life is being targeted.
+    [F065-0081] Ritsuko | JP: あまり出歩かない方が↵よろしいですよ。▽↵あなたを狙ってる人間が↵いるようですから。 | EN: It's best not to go out.▽↵Someone seems to be after you.
+what is wrong (wrong_meaning): 急いでるところ申し訳ありませんが apologizes for stopping someone who is in a hurry. 'Sorry for the rush' blurs this into an apology for rushing.
+second judge: a real but small inaccuracy. The Japanese apologises for stopping a person in a hurry; 'Sorry for the rush' is vague and leans toward apologising for rushing them.
+suggested English: Sorry to stop you, but↵someone is after your life.▽↵Please be careful.
+
+=== FIX 27 ===
+id: F068-0006    kind: Free mode event    scene: F068 出張第２支部 Ｓ２機関    speaker: Narration
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [F068-0003] Narration | JP: 出張計画書の内容に従い、↵アメリカへ出張した。 | EN: I went to America on↵business as planned.
+THE ROW:
+    JP: 現地の技術者の話を↵色々と聴いてまわった。▽↵話によると、↵Σ機関の研究は実験段階にまで↵こぎつけているらしい。▽↵Σ機関の安定性が保証できれば、↵いつでも実験に入れるとの事だった。
+    EN now: I spoke to various engineers.▽↵According to them, the↵Sigma research has reached↵the experimental stage.▽↵If stability is guaranteed, they↵can start experiments anytime.
+rows after it:
+    [F068-0010] Narration | JP: 出張計画書の内容に従い、↵アメリカ支部跡を視察した。 | EN: I visited the former U.S.↵branch site as planned.
+    [F068-0013] Narration | JP: かつてネルフ、アメリカ支部で↵あったその場所には巨大な↵クレーターだけが残されていた…。 | EN: At the site where NERV's U.S.↵branch once stood, nothing↵but a giant crater remained...
+    [F068-0015] Narration | JP: ネルフ本部で入手した↵Σ機関に関する資料を風にまいた。▽↵その書類はバラバラに、↵空高く舞い上がっていった。 | EN: I scattered the Sigma docs↵from HQ into the wind.▽↵The papers broke apart,↵flying high into the sky.
+what is wrong (wrong_term): Σ機関 is the font stand-in for the S² Engine (S2機関, as in the scene title). The English renders it as 'Sigma research', so the player does not know the S² Engine is meant.
+second judge: confirmed as a real error. Σ機関 is the font stand-in for the S² Engine; writing 'Sigma research' in letters hides that the S² Engine is meant, a key plot term the game elsewhere shows as Σ Engine.
+suggested English: I spoke to various engineers.▽↵According to them, Σ Engine↵research has reached↵the experimental stage.▽↵If its stability is guaranteed,↵they can start experiments↵anytime.
+
+=== FIX 28 ===
+id: F068-0015    kind: Free mode event    scene: F068 出張第２支部 Ｓ２機関    speaker: Narration
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [F068-0006] Narration | JP: 現地の技術者の話を↵色々と聴いてまわった。▽↵話によると、↵Σ機関の研究は実験段階にまで↵こぎつけているらしい。▽↵Σ機関の安定性が保証できれば、↵いつでも実験に入れるとの事だった。 | EN: I spoke to various engineers.▽↵According to them, the↵Sigma research has reached↵the experimental stage.▽↵If stability is guaranteed, they↵can start experiments anytime.
+    [F068-0010] Narration | JP: 出張計画書の内容に従い、↵アメリカ支部跡を視察した。 | EN: I visited the former U.S.↵branch site as planned.
+    [F068-0013] Narration | JP: かつてネルフ、アメリカ支部で↵あったその場所には巨大な↵クレーターだけが残されていた…。 | EN: At the site where NERV's U.S.↵branch once stood, nothing↵but a giant crater remained...
+THE ROW:
+    JP: ネルフ本部で入手した↵Σ機関に関する資料を風にまいた。▽↵その書類はバラバラに、↵空高く舞い上がっていった。
+    EN now: I scattered the Sigma docs↵from HQ into the wind.▽↵The papers broke apart,↵flying high into the sky.
+rows after it:
+    [F068-0017] Narration | JP: Σ機関に関する情報が、↵非公開情報にあがりました。 | EN: Information on the Sigma Project↵was raised to confidential status.
+    [F068-0022] Narration | JP: しかし、有効な情報を↵得ることはできなかった。 | EN: However, I could not↵obtain any useful info.
+what is wrong (wrong_term): Σ機関 is the S² Engine. The English says 'the Sigma docs' instead of the S² Engine documents.
+second judge: confirmed as a real error. The documents are about the S² Engine (Σ機関); 'the Sigma docs' does not tell the player what they are.
+suggested English: I scattered the Σ Engine docs↵from HQ into the wind.▽↵The papers broke apart,↵flying high into the sky.
+
+=== FIX 29 ===
+id: F068-0017    kind: Free mode event    scene: F068 出張第２支部 Ｓ２機関    speaker: Narration
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [F068-0010] Narration | JP: 出張計画書の内容に従い、↵アメリカ支部跡を視察した。 | EN: I visited the former U.S.↵branch site as planned.
+    [F068-0013] Narration | JP: かつてネルフ、アメリカ支部で↵あったその場所には巨大な↵クレーターだけが残されていた…。 | EN: At the site where NERV's U.S.↵branch once stood, nothing↵but a giant crater remained...
+    [F068-0015] Narration | JP: ネルフ本部で入手した↵Σ機関に関する資料を風にまいた。▽↵その書類はバラバラに、↵空高く舞い上がっていった。 | EN: I scattered the Sigma docs↵from HQ into the wind.▽↵The papers broke apart,↵flying high into the sky.
+THE ROW:
+    JP: Σ機関に関する情報が、↵非公開情報にあがりました。
+    EN now: Information on the Sigma Project↵was raised to confidential status.
+rows after it:
+    [F068-0022] Narration | JP: しかし、有効な情報を↵得ることはできなかった。 | EN: However, I could not↵obtain any useful info.
+what is wrong (wrong_term): Σ機関 is the S² Engine, a database topic. The English names the topic 'the Sigma Project', which matches no established term.
+second judge: confirmed as a real error. The database topic is the S² Engine (Σ機関); 'the Sigma Project' names a topic that does not exist and does not match the S² Engine entries elsewhere.
+suggested English: Information on the Σ Engine↵was raised to confidential status.
+
+=== FIX 30 ===
+id: F071-0021    kind: Free mode event    scene: F071 出張ドイツ アスカについて    speaker: Narration
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [F071-0007] Narration | JP: しかし、有効な情報を↵得ることはできなかった。 | EN: However, I could not obtain↵any useful information.
+    [F071-0013] Narration | JP: 出張計画書の内容に従い、↵アスカが所属していたネルフ、↵ドイツ支部の視察を行った。 | EN: Following the plan, I inspected↵NERV Germany, Asuka's old branch.
+    [F071-0016] Narration | JP: アスカをよく知る職員から、↵彼女に関する情報を色々聞き出した。 | EN: I gathered various info from↵staff who knew Asuka well.
+THE ROW:
+    JP: 出張計画書の内容に従い、↵セカンド・チルドレンが所属する↵ネルフ、ドイツ支部の視察を行った。
+    EN now: Following the plan, I inspected↵NERV Germany, where the Second is.
+rows after it:
+    [F071-0024] Narration | JP: セカンド・チルドレンをよく知る↵職員から、彼女に関する情報を↵色々聞き出した。 | EN: I gathered various info from↵staff who knew the Second Child.
+    [F071-0027] Narration | JP: セカンド・チルドレンに↵関する情報が、↵最深度情報にあがりました。 | EN: Info on the Second Child is↵now at the deepest level.
+    [F071-0031] Narration | JP: しかし、有効な情報を↵得ることはできなかった。 | EN: However, I could not obtain↵any useful information.
+what is wrong (wrong_meaning): セカンド・チルドレンが所属する means the branch the Second Child belongs to (her home branch). 'where the Second is' says she is there now, but she is in Tokyo-3.
+second judge: a real but small inaccuracy. セカンド・チルドレンが所属する is 'the branch the Second Child belongs to'; 'where the Second is' suggests she is physically there, a small shift.
+suggested English: Following the plan, I inspected↵NERV Germany, the Second's branch.
+
+=== FIX 31 ===
+id: F077-0033    kind: Free mode event    scene: F077 イロウル戦その一    speaker: Maya
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [F077-0024] Kaji | JP: ………。 | EN: ......
+    [F077-0031] Hyuga | JP: 自滅プログラム、↵バルタザールに展開！！▽↵やった！！↵人工知能により↵自律爆破が解除されました。 | EN: Self-destruct program↵deployed to Balthasar!!▽↵We did it!! Auto-detonation↵has been canceled by AI.
+    [F077-0032] Aoba | JP: 自滅プログラム、↵バルタザールに展開！！▽↵おっし、やった！！↵人工知能により↵自律爆破が解除されました。 | EN: Self-destruct program↵deployed to Balthasar!!▽↵Yes! We did it!!↵Auto-detonation canceled by AI.
+THE ROW:
+    JP: 自滅プログラム、↵バルタザールに展開！！▽↵やったわ！！↵人工知能により↵自律爆破が解除されました。
+    EN now: Self-destruct program↵deployed to Balthasar!!▽↵I did it!! Auto-detonation↵has been canceled by AI.
+rows after it:
+    [F077-0034] Misato | JP: 自滅プログラム、↵バルタザールに展開！！▽↵お見事！！！！↵人工知能により↵自律爆破が解除されたわ。 | EN: Self-destruct program↵deployed to Balthasar!!▽↵Brilliant!! Auto-detonation↵has been canceled by AI.
+    [F077-0035] Staff (female) | JP: 自滅プログラム、↵バルタザールに展開！！▽↵やりました。↵人工知能により↵自律爆破が解除されました。 | EN: Self-destruct program↵deployed to Balthasar!!▽↵Success. Auto-detonation↵has been canceled by AI.
+    [F077-0038] Gendo | JP: こちらの勝利か…。 | EN: Our victory, then...
+what is wrong (wrong_meaning): Maya's やったわ！！ is a cry of 'It worked!/We did it!' over Ritsuko's program. 'I did it!!' claims the success for Maya herself.
+second judge: a real but small inaccuracy. やったわ！！ is a cheer ('We did it!/It worked!'); 'I did it!!' has Maya claim personal credit, a small misattribution the other speakers' versions do not make.
+suggested English: Self-destruct program↵deployed to Balthasar!!▽↵We did it!! Auto-detonation↵has been canceled by AI.
+
+=== FIX 32 ===
+id: F078-0033    kind: Free mode event    scene: F078 イロウル戦その二    speaker: Maya
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [F078-0024] Kaji | JP: ………。 | EN: ......
+    [F078-0031] Hyuga | JP: 自滅プログラム、↵バルタザールに展開！！▽↵やった！！↵人工知能により↵自律爆破が解除されました。 | EN: Self-destruct program↵deployed to Balthasar!!▽↵We did it!! Auto-detonation↵has been canceled by AI.
+    [F078-0032] Aoba | JP: 自滅プログラム、↵バルタザールに展開！！▽↵おっし、やった！！↵人工知能により↵自律爆破が解除されました。 | EN: Self-destruct program↵deployed to Balthasar!!▽↵Yes! We did it!!↵Auto-detonation canceled by AI.
+THE ROW:
+    JP: 自滅プログラム、↵バルタザールに展開！！▽↵やったわ！！↵人工知能により↵自律爆破が解除されました。
+    EN now: Self-destruct program↵deployed to Balthasar!!▽↵I did it!! Auto-detonation↵has been canceled by AI.
+rows after it:
+    [F078-0034] Misato | JP: 自滅プログラム、↵バルタザールに展開！！▽↵お見事！！！！↵人工知能により↵自律爆破が解除されたわ。 | EN: Self-destruct program↵deployed to Balthasar!!▽↵Brilliant!! Auto-detonation↵has been canceled by AI.
+    [F078-0035] Staff (female) | JP: 自滅プログラム、↵バルタザールに展開！！▽↵やりました。↵人工知能により↵自律爆破が解除されました。 | EN: Self-destruct program↵deployed to Balthasar!!▽↵Success. Auto-detonation↵has been canceled by AI.
+    [F078-0038] Gendo | JP: こちらの勝利か…。 | EN: Our victory, then...
+what is wrong (wrong_meaning): Maya's やったわ！！ is a cry of 'It worked!/We did it!' over Ritsuko's program. 'I did it!!' claims the success for Maya herself.
+second judge: a real but small inaccuracy. Same line as F077-0033: やったわ is a cheer, not Maya claiming she did it alone.
+suggested English: Self-destruct program↵deployed to Balthasar!!▽↵We did it!! Auto-detonation↵has been canceled by AI.
+
+=== FIX 33 ===
+id: F079-0033    kind: Free mode event    scene: F079 イロウル戦その三    speaker: Maya
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [F079-0024] Kaji | JP: ………。 | EN: ......
+    [F079-0031] Hyuga | JP: 自滅プログラム、↵バルタザールに展開！！▽↵やった！！↵人工知能により↵自律爆破が解除されました。 | EN: Self-destruct program↵deployed to Balthasar!!▽↵We did it!! Auto-detonation↵has been canceled by AI.
+    [F079-0032] Aoba | JP: 自滅プログラム、↵バルタザールに展開！！▽↵おっし、やった！！↵人工知能により↵自律爆破が解除されました。 | EN: Self-destruct program↵deployed to Balthasar!!▽↵Yes! We did it!!↵Auto-detonation canceled by AI.
+THE ROW:
+    JP: 自滅プログラム、↵バルタザールに展開！！▽↵やったわ！！↵人工知能により↵自律爆破が解除されました。
+    EN now: Self-destruct program↵deployed to Balthasar!!▽↵I did it!! Auto-detonation↵has been canceled by AI.
+rows after it:
+    [F079-0034] Misato | JP: 自滅プログラム、↵バルタザールに展開！！▽↵お見事！！！！↵人工知能により↵自律爆破が解除されたわ。 | EN: Self-destruct program↵deployed to Balthasar!!▽↵Brilliant!! Auto-detonation↵has been canceled by AI.
+    [F079-0035] Staff (female) | JP: 自滅プログラム、↵バルタザールに展開！！▽↵やりました。↵人工知能により↵自律爆破が解除されました。 | EN: Self-destruct program↵deployed to Balthasar!!▽↵Success. Auto-detonation↵has been canceled by AI.
+    [F079-0038] Gendo | JP: こちらの勝利か…。 | EN: Our victory, then...
+what is wrong (wrong_meaning): Maya's やったわ！！ is a cheer ('It worked!' / 'We did it!'), and Ritsuko wrote the program. 'I did it!!' wrongly has Maya claim the credit.
+second judge: a real but small inaccuracy. Same line as F077-0033: やったわ is a cheer, not Maya claiming she did it alone.
+suggested English: Self-destruct program↵deployed to Balthasar!!▽↵We did it!! Auto-detonation↵has been canceled by AI.
+
+=== FIX 34 ===
+id: F080-0033    kind: Free mode event    scene: F080 イロウル戦その四    speaker: Maya
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [F080-0024] Kaji | JP: ………。 | EN: ......
+    [F080-0031] Hyuga | JP: 自滅プログラム、↵バルタザールに展開！！▽↵やった！！↵人工知能により↵自律爆破が解除されました。 | EN: Self-destruct program↵deployed to Balthasar!!▽↵We did it!! Auto-detonation↵has been canceled by AI.
+    [F080-0032] Aoba | JP: 自滅プログラム、↵バルタザールに展開！！▽↵おっし、やった！！↵人工知能により↵自律爆破が解除されました。 | EN: Self-destruct program↵deployed to Balthasar!!▽↵Yes! We did it!!↵Auto-detonation canceled by AI.
+THE ROW:
+    JP: 自滅プログラム、↵バルタザールに展開！！▽↵やったわ！！↵人工知能により↵自律爆破が解除されました。
+    EN now: Self-destruct program↵deployed to Balthasar!!▽↵I did it!! Auto-detonation↵has been canceled by AI.
+rows after it:
+    [F080-0034] Misato | JP: 自滅プログラム、↵バルタザールに展開！！▽↵お見事！！！！↵人工知能により↵自律爆破が解除されたわ。 | EN: Self-destruct program↵deployed to Balthasar!!▽↵Brilliant!! Auto-detonation↵has been canceled by AI.
+    [F080-0035] Staff (female) | JP: 自滅プログラム、↵バルタザールに展開！！▽↵やりました。↵人工知能により↵自律爆破が解除されました。 | EN: Self-destruct program↵deployed to Balthasar!!▽↵Success. Auto-detonation↵has been canceled by AI.
+    [F080-0038] Gendo | JP: こちらの勝利か…。 | EN: Our victory, then...
+what is wrong (wrong_meaning): Same as F079-0033: やったわ is a cheer, not Maya claiming she did it herself. 'I did it!!' gives her the credit.
+second judge: a real but small inaccuracy. Same line as F077-0033: やったわ is a cheer, not Maya claiming she did it alone.
+suggested English: Self-destruct program↵deployed to Balthasar!!▽↵We did it!! Auto-detonation↵has been canceled by AI.

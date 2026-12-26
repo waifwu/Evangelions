@@ -1,0 +1,1880 @@
+{
+  "schema": "fateextra.native-inventory.v1",
+  "artifact": {
+    "size": 3340960,
+    "sha256": "63a0f58715a4fe4b720513d3f8b0f23f781eaa12766e4f78c6520861a98280af",
+    "path": "/Users/h009/Desktop/Evangelion 2/eva2_psp/native/EBOOT.dec.bin"
+  },
+  "header": {
+    "type": 65440,
+    "machine": 8,
+    "entry": 296,
+    "flags": 279064577,
+    "section_count": 35,
+    "program_header_count": 2
+  },
+  "segments": [
+    {
+      "index": 0,
+      "type": 1,
+      "file_offset": 128,
+      "virtual_address": 0,
+      "physical_address": 1765100,
+      "file_size": 1944032,
+      "memory_size": 1944032,
+      "flags": 7,
+      "alignment": 64
+    },
+    {
+      "index": 1,
+      "type": 1,
+      "file_offset": 1944192,
+      "virtual_address": 1944064,
+      "physical_address": 0,
+      "file_size": 496636,
+      "memory_size": 2149304,
+      "flags": 6,
+      "alignment": 64
+    }
+  ],
+  "sections": [
+    {
+      "index": 0,
+      "type": 0,
+      "flags": 0,
+      "virtual_address": 0,
+      "file_offset": 0,
+      "size": 0,
+      "link": 0,
+      "info": 0,
+      "alignment": 0,
+      "entry_size": 0,
+      "name": null
+    },
+    {
+      "index": 1,
+      "type": 1,
+      "flags": 6,
+      "virtual_address": 0,
+      "file_offset": 128,
+      "size": 36,
+      "link": 0,
+      "info": 0,
+      "alignment": 1,
+      "entry_size": 0,
+      "name": ".init"
+    },
+    {
+      "index": 2,
+      "type": 1879048352,
+      "flags": 0,
+      "virtual_address": 0,
+      "file_offset": 2442628,
+      "size": 16,
+      "link": 0,
+      "info": 1,
+      "alignment": 4,
+      "entry_size": 8,
+      "name": ".rel.init"
+    },
+    {
+      "index": 3,
+      "type": 1,
+      "flags": 6,
+      "virtual_address": 64,
+      "file_offset": 192,
+      "size": 1763148,
+      "link": 0,
+      "info": 0,
+      "alignment": 64,
+      "entry_size": 0,
+      "name": ".text"
+    },
+    {
+      "index": 4,
+      "type": 1879048352,
+      "flags": 0,
+      "virtual_address": 0,
+      "file_offset": 2442644,
+      "size": 674728,
+      "link": 0,
+      "info": 3,
+      "alignment": 4,
+      "entry_size": 8,
+      "name": ".rel.text"
+    },
+    {
+      "index": 5,
+      "type": 1,
+      "flags": 6,
+      "virtual_address": 1763212,
+      "file_offset": 1763340,
+      "size": 28,
+      "link": 0,
+      "info": 0,
+      "alignment": 1,
+      "entry_size": 0,
+      "name": ".fini"
+    },
+    {
+      "index": 6,
+      "type": 1879048352,
+      "flags": 0,
+      "virtual_address": 0,
+      "file_offset": 3117372,
+      "size": 8,
+      "link": 0,
+      "info": 5,
+      "alignment": 4,
+      "entry_size": 8,
+      "name": ".rel.fini"
+    },
+    {
+      "index": 7,
+      "type": 1,
+      "flags": 6,
+      "virtual_address": 1763240,
+      "file_offset": 1763368,
+      "size": 1320,
+      "link": 0,
+      "info": 0,
+      "alignment": 4,
+      "entry_size": 0,
+      "name": ".sceStub.text"
+    },
+    {
+      "index": 8,
+      "type": 1,
+      "flags": 2,
+      "virtual_address": 1764560,
+      "file_offset": 1764688,
+      "size": 4,
+      "link": 0,
+      "info": 0,
+      "alignment": 4,
+      "entry_size": 0,
+      "name": ".lib.ent.top"
+    },
+    {
+      "index": 9,
+      "type": 1,
+      "flags": 2,
+      "virtual_address": 1764564,
+      "file_offset": 1764692,
+      "size": 16,
+      "link": 0,
+      "info": 0,
+      "alignment": 4,
+      "entry_size": 0,
+      "name": ".lib.ent"
+    },
+    {
+      "index": 10,
+      "type": 1879048352,
+      "flags": 0,
+      "virtual_address": 0,
+      "file_offset": 3117380,
+      "size": 8,
+      "link": 0,
+      "info": 9,
+      "alignment": 4,
+      "entry_size": 8,
+      "name": ".rel.lib.ent"
+    },
+    {
+      "index": 11,
+      "type": 1,
+      "flags": 2,
+      "virtual_address": 1764580,
+      "file_offset": 1764708,
+      "size": 4,
+      "link": 0,
+      "info": 0,
+      "alignment": 4,
+      "entry_size": 0,
+      "name": ".lib.ent.btm"
+    },
+    {
+      "index": 12,
+      "type": 1,
+      "flags": 2,
+      "virtual_address": 1764584,
+      "file_offset": 1764712,
+      "size": 4,
+      "link": 0,
+      "info": 0,
+      "alignment": 4,
+      "entry_size": 0,
+      "name": ".lib.stub.top"
+    },
+    {
+      "index": 13,
+      "type": 1,
+      "flags": 2,
+      "virtual_address": 1764588,
+      "file_offset": 1764716,
+      "size": 380,
+      "link": 0,
+      "info": 0,
+      "alignment": 4,
+      "entry_size": 0,
+      "name": ".lib.stub"
+    },
+    {
+      "index": 14,
+      "type": 1879048352,
+      "flags": 0,
+      "virtual_address": 0,
+      "file_offset": 3117388,
+      "size": 456,
+      "link": 0,
+      "info": 13,
+      "alignment": 4,
+      "entry_size": 8,
+      "name": ".rel.lib.stub"
+    },
+    {
+      "index": 15,
+      "type": 1,
+      "flags": 2,
+      "virtual_address": 1764968,
+      "file_offset": 1765096,
+      "size": 4,
+      "link": 0,
+      "info": 0,
+      "alignment": 4,
+      "entry_size": 0,
+      "name": ".lib.stub.btm"
+    },
+    {
+      "index": 16,
+      "type": 1,
+      "flags": 2,
+      "virtual_address": 1764972,
+      "file_offset": 1765100,
+      "size": 52,
+      "link": 0,
+      "info": 0,
+      "alignment": 4,
+      "entry_size": 0,
+      "name": ".rodata.sceModuleInfo"
+    },
+    {
+      "index": 17,
+      "type": 1879048352,
+      "flags": 0,
+      "virtual_address": 0,
+      "file_offset": 3117844,
+      "size": 40,
+      "link": 0,
+      "info": 16,
+      "alignment": 4,
+      "entry_size": 8,
+      "name": ".rel.rodata.sceModuleInfo"
+    },
+    {
+      "index": 18,
+      "type": 1,
+      "flags": 2,
+      "virtual_address": 1765024,
+      "file_offset": 1765152,
+      "size": 400,
+      "link": 0,
+      "info": 0,
+      "alignment": 4,
+      "entry_size": 0,
+      "name": ".rodata.sceResident"
+    },
+    {
+      "index": 19,
+      "type": 1879048352,
+      "flags": 0,
+      "virtual_address": 0,
+      "file_offset": 3117884,
+      "size": 40,
+      "link": 0,
+      "info": 18,
+      "alignment": 4,
+      "entry_size": 8,
+      "name": ".rel.rodata.sceResident"
+    },
+    {
+      "index": 20,
+      "type": 1,
+      "flags": 2,
+      "virtual_address": 1765424,
+      "file_offset": 1765552,
+      "size": 660,
+      "link": 0,
+      "info": 0,
+      "alignment": 4,
+      "entry_size": 0,
+      "name": ".rodata.sceNid"
+    },
+    {
+      "index": 21,
+      "type": 1,
+      "flags": 3,
+      "virtual_address": 1766084,
+      "file_offset": 1766212,
+      "size": 8,
+      "link": 0,
+      "info": 0,
+      "alignment": 4,
+      "entry_size": 0,
+      "name": ".ctors"
+    },
+    {
+      "index": 22,
+      "type": 1,
+      "flags": 3,
+      "virtual_address": 1766092,
+      "file_offset": 1766220,
+      "size": 8,
+      "link": 0,
+      "info": 0,
+      "alignment": 4,
+      "entry_size": 0,
+      "name": ".dtors"
+    },
+    {
+      "index": 23,
+      "type": 1,
+      "flags": 3,
+      "virtual_address": 1766100,
+      "file_offset": 1766228,
+      "size": 4,
+      "link": 0,
+      "info": 0,
+      "alignment": 4,
+      "entry_size": 0,
+      "name": ".jcr"
+    },
+    {
+      "index": 24,
+      "type": 1,
+      "flags": 2,
+      "virtual_address": 1766104,
+      "file_offset": 1766232,
+      "size": 4876,
+      "link": 0,
+      "info": 0,
+      "alignment": 4,
+      "entry_size": 0,
+      "name": ".eh_frame"
+    },
+    {
+      "index": 25,
+      "type": 1879048352,
+      "flags": 0,
+      "virtual_address": 0,
+      "file_offset": 3117924,
+      "size": 1104,
+      "link": 0,
+      "info": 24,
+      "alignment": 4,
+      "entry_size": 8,
+      "name": ".rel.eh_frame"
+    },
+    {
+      "index": 26,
+      "type": 1,
+      "flags": 2,
+      "virtual_address": 1770980,
+      "file_offset": 1771108,
+      "size": 84,
+      "link": 0,
+      "info": 0,
+      "alignment": 4,
+      "entry_size": 0,
+      "name": ".gcc_except_table"
+    },
+    {
+      "index": 27,
+      "type": 1,
+      "flags": 2,
+      "virtual_address": 1771072,
+      "file_offset": 1771200,
+      "size": 172960,
+      "link": 0,
+      "info": 0,
+      "alignment": 64,
+      "entry_size": 0,
+      "name": ".rodata"
+    },
+    {
+      "index": 28,
+      "type": 1879048352,
+      "flags": 0,
+      "virtual_address": 0,
+      "file_offset": 3119028,
+      "size": 51456,
+      "link": 0,
+      "info": 27,
+      "alignment": 4,
+      "entry_size": 8,
+      "name": ".rel.rodata"
+    },
+    {
+      "index": 29,
+      "type": 1,
+      "flags": 3,
+      "virtual_address": 1944064,
+      "file_offset": 1944192,
+      "size": 496636,
+      "link": 0,
+      "info": 0,
+      "alignment": 16,
+      "entry_size": 0,
+      "name": ".data"
+    },
+    {
+      "index": 30,
+      "type": 1879048352,
+      "flags": 0,
+      "virtual_address": 0,
+      "file_offset": 3170484,
+      "size": 130440,
+      "link": 0,
+      "info": 29,
+      "alignment": 4,
+      "entry_size": 8,
+      "name": ".rel.data"
+    },
+    {
+      "index": 31,
+      "type": 8,
+      "flags": 3,
+      "virtual_address": 2440704,
+      "file_offset": 2440828,
+      "size": 0,
+      "link": 0,
+      "info": 0,
+      "alignment": 4,
+      "entry_size": 0,
+      "name": ".sbss"
+    },
+    {
+      "index": 32,
+      "type": 8,
+      "flags": 3,
+      "virtual_address": 2440704,
+      "file_offset": 2440828,
+      "size": 1652664,
+      "link": 0,
+      "info": 0,
+      "alignment": 64,
+      "entry_size": 0,
+      "name": ".bss"
+    },
+    {
+      "index": 33,
+      "type": 3,
+      "flags": 0,
+      "virtual_address": 0,
+      "file_offset": 2440828,
+      "size": 397,
+      "link": 0,
+      "info": 0,
+      "alignment": 1,
+      "entry_size": 0,
+      "name": ".shstrtab"
+    },
+    {
+      "index": 34,
+      "type": 1,
+      "flags": 0,
+      "virtual_address": 0,
+      "file_offset": 3300924,
+      "size": 39686,
+      "link": 0,
+      "info": 0,
+      "alignment": 1,
+      "entry_size": 0,
+      "name": ".comment"
+    }
+  ],
+  "module": {
+    "file_offset": 1765100,
+    "attributes": 0,
+    "version": 257,
+    "name": "USER_MAIN",
+    "gp": 529392,
+    "export_table_start": 1764564,
+    "export_table_end": 1764580,
+    "import_table_start": 1764588,
+    "import_table_end": 1764968,
+    "pointer_coordinates": "unrelocated ELF virtual addresses"
+  },
+  "imports": [
+    {
+      "library": "sceAudio",
+      "virtual_address": 1764588,
+      "file_offset": 1764716,
+      "version": 17,
+      "attributes": 16385,
+      "entry_words": 5,
+      "function_count": 9,
+      "variable_count": 0,
+      "functions": [
+        {
+          "nid": "0x136caf51",
+          "stub_virtual_address": 1763920,
+          "stub_file_offset": 1764048
+        },
+        {
+          "nid": "0x13f592bc",
+          "stub_virtual_address": 1763928,
+          "stub_file_offset": 1764056
+        },
+        {
+          "nid": "0x5ec81c55",
+          "stub_virtual_address": 1763936,
+          "stub_file_offset": 1764064
+        },
+        {
+          "nid": "0x6fc46853",
+          "stub_virtual_address": 1763944,
+          "stub_file_offset": 1764072
+        },
+        {
+          "nid": "0x95fd0c2d",
+          "stub_virtual_address": 1763952,
+          "stub_file_offset": 1764080
+        },
+        {
+          "nid": "0xb011922f",
+          "stub_virtual_address": 1763960,
+          "stub_file_offset": 1764088
+        },
+        {
+          "nid": "0xb7e1d8e7",
+          "stub_virtual_address": 1763968,
+          "stub_file_offset": 1764096
+        },
+        {
+          "nid": "0xcb2e439e",
+          "stub_virtual_address": 1763976,
+          "stub_file_offset": 1764104
+        },
+        {
+          "nid": "0xe2d56b2d",
+          "stub_virtual_address": 1763984,
+          "stub_file_offset": 1764112
+        }
+      ]
+    },
+    {
+      "library": "sceSasCore",
+      "virtual_address": 1764608,
+      "file_offset": 1764736,
+      "version": 17,
+      "attributes": 16393,
+      "entry_words": 5,
+      "function_count": 21,
+      "variable_count": 0,
+      "functions": [
+        {
+          "nid": "0x019b25eb",
+          "stub_virtual_address": 1764200,
+          "stub_file_offset": 1764328
+        },
+        {
+          "nid": "0x267a6dd2",
+          "stub_virtual_address": 1764208,
+          "stub_file_offset": 1764336
+        },
+        {
+          "nid": "0x2c8e6ab3",
+          "stub_virtual_address": 1764216,
+          "stub_file_offset": 1764344
+        },
+        {
+          "nid": "0x33d4ab37",
+          "stub_virtual_address": 1764224,
+          "stub_file_offset": 1764352
+        },
+        {
+          "nid": "0x42778a9f",
+          "stub_virtual_address": 1764232,
+          "stub_file_offset": 1764360
+        },
+        {
+          "nid": "0x440ca7d8",
+          "stub_virtual_address": 1764240,
+          "stub_file_offset": 1764368
+        },
+        {
+          "nid": "0x50a14dfc",
+          "stub_virtual_address": 1764248,
+          "stub_file_offset": 1764376
+        },
+        {
+          "nid": "0x5f9529f6",
+          "stub_virtual_address": 1764256,
+          "stub_file_offset": 1764384
+        },
+        {
+          "nid": "0x68a46b95",
+          "stub_virtual_address": 1764264,
+          "stub_file_offset": 1764392
+        },
+        {
+          "nid": "0x74ae582a",
+          "stub_virtual_address": 1764272,
+          "stub_file_offset": 1764400
+        },
+        {
+          "nid": "0x76f01aca",
+          "stub_virtual_address": 1764280,
+          "stub_file_offset": 1764408
+        },
+        {
+          "nid": "0x787d04d5",
+          "stub_virtual_address": 1764288,
+          "stub_file_offset": 1764416
+        },
+        {
+          "nid": "0x99944089",
+          "stub_virtual_address": 1764296,
+          "stub_file_offset": 1764424
+        },
+        {
+          "nid": "0x9ec3676a",
+          "stub_virtual_address": 1764304,
+          "stub_file_offset": 1764432
+        },
+        {
+          "nid": "0xa0cf2fa4",
+          "stub_virtual_address": 1764312,
+          "stub_file_offset": 1764440
+        },
+        {
+          "nid": "0xa3589d81",
+          "stub_virtual_address": 1764320,
+          "stub_file_offset": 1764448
+        },
+        {
+          "nid": "0xad84d37f",
+          "stub_virtual_address": 1764328,
+          "stub_file_offset": 1764456
+        },
+        {
+          "nid": "0xb7660a23",
+          "stub_virtual_address": 1764336,
+          "stub_file_offset": 1764464
+        },
+        {
+          "nid": "0xcbcd4f79",
+          "stub_virtual_address": 1764344,
+          "stub_file_offset": 1764472
+        },
+        {
+          "nid": "0xd5a229c9",
+          "stub_virtual_address": 1764352,
+          "stub_file_offset": 1764480
+        },
+        {
+          "nid": "0xf983b186",
+          "stub_virtual_address": 1764360,
+          "stub_file_offset": 1764488
+        }
+      ]
+    },
+    {
+      "library": "sceAtrac3plus",
+      "virtual_address": 1764628,
+      "file_offset": 1764756,
+      "version": 17,
+      "attributes": 9,
+      "entry_words": 5,
+      "function_count": 9,
+      "variable_count": 0,
+      "functions": [
+        {
+          "nid": "0x5d268707",
+          "stub_virtual_address": 1763848,
+          "stub_file_offset": 1763976
+        },
+        {
+          "nid": "0x61eb33f5",
+          "stub_virtual_address": 1763856,
+          "stub_file_offset": 1763984
+        },
+        {
+          "nid": "0x644e5607",
+          "stub_virtual_address": 1763864,
+          "stub_file_offset": 1763992
+        },
+        {
+          "nid": "0x6a8c3cd5",
+          "stub_virtual_address": 1763872,
+          "stub_file_offset": 1764000
+        },
+        {
+          "nid": "0x7a20e7af",
+          "stub_virtual_address": 1763880,
+          "stub_file_offset": 1764008
+        },
+        {
+          "nid": "0x7db31251",
+          "stub_virtual_address": 1763888,
+          "stub_file_offset": 1764016
+        },
+        {
+          "nid": "0x868120b5",
+          "stub_virtual_address": 1763896,
+          "stub_file_offset": 1764024
+        },
+        {
+          "nid": "0x9ae849a7",
+          "stub_virtual_address": 1763904,
+          "stub_file_offset": 1764032
+        },
+        {
+          "nid": "0xd6a5f2f7",
+          "stub_virtual_address": 1763912,
+          "stub_file_offset": 1764040
+        }
+      ]
+    },
+    {
+      "library": "scePower",
+      "virtual_address": 1764648,
+      "file_offset": 1764776,
+      "version": 17,
+      "attributes": 16385,
+      "entry_words": 5,
+      "function_count": 1,
+      "variable_count": 0,
+      "functions": [
+        {
+          "nid": "0x04b7766e",
+          "stub_virtual_address": 1764192,
+          "stub_file_offset": 1764320
+        }
+      ]
+    },
+    {
+      "library": "sceCtrl",
+      "virtual_address": 1764668,
+      "file_offset": 1764796,
+      "version": 17,
+      "attributes": 16385,
+      "entry_words": 5,
+      "function_count": 3,
+      "variable_count": 0,
+      "functions": [
+        {
+          "nid": "0x1f4011e6",
+          "stub_virtual_address": 1763992,
+          "stub_file_offset": 1764120
+        },
+        {
+          "nid": "0x1f803938",
+          "stub_virtual_address": 1764000,
+          "stub_file_offset": 1764128
+        },
+        {
+          "nid": "0x3a622550",
+          "stub_virtual_address": 1764008,
+          "stub_file_offset": 1764136
+        }
+      ]
+    },
+    {
+      "library": "sceDisplay",
+      "virtual_address": 1764688,
+      "file_offset": 1764816,
+      "version": 17,
+      "attributes": 16385,
+      "entry_words": 5,
+      "function_count": 4,
+      "variable_count": 0,
+      "functions": [
+        {
+          "nid": "0x0e20f177",
+          "stub_virtual_address": 1764016,
+          "stub_file_offset": 1764144
+        },
+        {
+          "nid": "0x289d82fe",
+          "stub_virtual_address": 1764024,
+          "stub_file_offset": 1764152
+        },
+        {
+          "nid": "0x46f186c3",
+          "stub_virtual_address": 1764032,
+          "stub_file_offset": 1764160
+        },
+        {
+          "nid": "0x9c6eaad7",
+          "stub_virtual_address": 1764040,
+          "stub_file_offset": 1764168
+        }
+      ]
+    },
+    {
+      "library": "sceGe_user",
+      "virtual_address": 1764708,
+      "file_offset": 1764836,
+      "version": 17,
+      "attributes": 16385,
+      "entry_words": 5,
+      "function_count": 10,
+      "variable_count": 0,
+      "functions": [
+        {
+          "nid": "0x03444eb4",
+          "stub_virtual_address": 1764048,
+          "stub_file_offset": 1764176
+        },
+        {
+          "nid": "0x05db22ce",
+          "stub_virtual_address": 1764056,
+          "stub_file_offset": 1764184
+        },
+        {
+          "nid": "0x1c0d95a6",
+          "stub_virtual_address": 1764064,
+          "stub_file_offset": 1764192
+        },
+        {
+          "nid": "0x4c06e472",
+          "stub_virtual_address": 1764072,
+          "stub_file_offset": 1764200
+        },
+        {
+          "nid": "0xa4fc06a4",
+          "stub_virtual_address": 1764080,
+          "stub_file_offset": 1764208
+        },
+        {
+          "nid": "0xab49e76a",
+          "stub_virtual_address": 1764088,
+          "stub_file_offset": 1764216
+        },
+        {
+          "nid": "0xb287bd61",
+          "stub_virtual_address": 1764096,
+          "stub_file_offset": 1764224
+        },
+        {
+          "nid": "0xb448ec0d",
+          "stub_virtual_address": 1764104,
+          "stub_file_offset": 1764232
+        },
+        {
+          "nid": "0xe0d68148",
+          "stub_virtual_address": 1764112,
+          "stub_file_offset": 1764240
+        },
+        {
+          "nid": "0xe47e40e4",
+          "stub_virtual_address": 1764120,
+          "stub_file_offset": 1764248
+        }
+      ]
+    },
+    {
+      "library": "sceUmdUser",
+      "virtual_address": 1764728,
+      "file_offset": 1764856,
+      "version": 17,
+      "attributes": 16385,
+      "entry_words": 5,
+      "function_count": 8,
+      "variable_count": 0,
+      "functions": [
+        {
+          "nid": "0x20628e6f",
+          "stub_virtual_address": 1764408,
+          "stub_file_offset": 1764536
+        },
+        {
+          "nid": "0x46ebb729",
+          "stub_virtual_address": 1764416,
+          "stub_file_offset": 1764544
+        },
+        {
+          "nid": "0x4a9e5e29",
+          "stub_virtual_address": 1764424,
+          "stub_file_offset": 1764552
+        },
+        {
+          "nid": "0x6af9b50a",
+          "stub_virtual_address": 1764432,
+          "stub_file_offset": 1764560
+        },
+        {
+          "nid": "0x8ef08fce",
+          "stub_virtual_address": 1764440,
+          "stub_file_offset": 1764568
+        },
+        {
+          "nid": "0xaee7404d",
+          "stub_virtual_address": 1764448,
+          "stub_file_offset": 1764576
+        },
+        {
+          "nid": "0xc6183d47",
+          "stub_virtual_address": 1764456,
+          "stub_file_offset": 1764584
+        },
+        {
+          "nid": "0xe83742ba",
+          "stub_virtual_address": 1764464,
+          "stub_file_offset": 1764592
+        }
+      ]
+    },
+    {
+      "library": "sceLibFont",
+      "virtual_address": 1764748,
+      "file_offset": 1764876,
+      "version": 17,
+      "attributes": 9,
+      "entry_words": 5,
+      "function_count": 8,
+      "variable_count": 0,
+      "functions": [
+        {
+          "nid": "0x099ef33c",
+          "stub_virtual_address": 1764128,
+          "stub_file_offset": 1764256
+        },
+        {
+          "nid": "0x0da7535e",
+          "stub_virtual_address": 1764136,
+          "stub_file_offset": 1764264
+        },
+        {
+          "nid": "0x3aea8cb6",
+          "stub_virtual_address": 1764144,
+          "stub_file_offset": 1764272
+        },
+        {
+          "nid": "0x574b6fbc",
+          "stub_virtual_address": 1764152,
+          "stub_file_offset": 1764280
+        },
+        {
+          "nid": "0x67f17ed7",
+          "stub_virtual_address": 1764160,
+          "stub_file_offset": 1764288
+        },
+        {
+          "nid": "0x980f4895",
+          "stub_virtual_address": 1764168,
+          "stub_file_offset": 1764296
+        },
+        {
+          "nid": "0xa834319d",
+          "stub_virtual_address": 1764176,
+          "stub_file_offset": 1764304
+        },
+        {
+          "nid": "0xdcc80c2f",
+          "stub_virtual_address": 1764184,
+          "stub_file_offset": 1764312
+        }
+      ]
+    },
+    {
+      "library": "sceUtility",
+      "virtual_address": 1764768,
+      "file_offset": 1764896,
+      "version": 17,
+      "attributes": 16385,
+      "entry_words": 5,
+      "function_count": 11,
+      "variable_count": 0,
+      "functions": [
+        {
+          "nid": "0x2ad8e239",
+          "stub_virtual_address": 1764472,
+          "stub_file_offset": 1764600
+        },
+        {
+          "nid": "0x50c4cd57",
+          "stub_virtual_address": 1764480,
+          "stub_file_offset": 1764608
+        },
+        {
+          "nid": "0x6332aa39",
+          "stub_virtual_address": 1764488,
+          "stub_file_offset": 1764616
+        },
+        {
+          "nid": "0x67af3428",
+          "stub_virtual_address": 1764496,
+          "stub_file_offset": 1764624
+        },
+        {
+          "nid": "0x8874dbe0",
+          "stub_virtual_address": 1764504,
+          "stub_file_offset": 1764632
+        },
+        {
+          "nid": "0x91e70e35",
+          "stub_virtual_address": 1764512,
+          "stub_file_offset": 1764640
+        },
+        {
+          "nid": "0x95fc253b",
+          "stub_virtual_address": 1764520,
+          "stub_file_offset": 1764648
+        },
+        {
+          "nid": "0x9790b33c",
+          "stub_virtual_address": 1764528,
+          "stub_file_offset": 1764656
+        },
+        {
+          "nid": "0x9a1c91d7",
+          "stub_virtual_address": 1764536,
+          "stub_file_offset": 1764664
+        },
+        {
+          "nid": "0xd4b95ffb",
+          "stub_virtual_address": 1764544,
+          "stub_file_offset": 1764672
+        },
+        {
+          "nid": "0xf88155f6",
+          "stub_virtual_address": 1764552,
+          "stub_file_offset": 1764680
+        }
+      ]
+    },
+    {
+      "library": "IoFileMgrForUser",
+      "virtual_address": 1764788,
+      "file_offset": 1764916,
+      "version": 17,
+      "attributes": 16385,
+      "entry_words": 5,
+      "function_count": 18,
+      "variable_count": 0,
+      "functions": [
+        {
+          "nid": "0x42ec03ac",
+          "stub_virtual_address": 1763240,
+          "stub_file_offset": 1763368
+        },
+        {
+          "nid": "0x54f5fb11",
+          "stub_virtual_address": 1763248,
+          "stub_file_offset": 1763376
+        },
+        {
+          "nid": "0x6a638d83",
+          "stub_virtual_address": 1763256,
+          "stub_file_offset": 1763384
+        },
+        {
+          "nid": "0x71b19e77",
+          "stub_virtual_address": 1763264,
+          "stub_file_offset": 1763392
+        },
+        {
+          "nid": "0x779103a0",
+          "stub_virtual_address": 1763272,
+          "stub_file_offset": 1763400
+        },
+        {
+          "nid": "0x810c4bc3",
+          "stub_virtual_address": 1763280,
+          "stub_file_offset": 1763408
+        },
+        {
+          "nid": "0x89aa9906",
+          "stub_virtual_address": 1763288,
+          "stub_file_offset": 1763416
+        },
+        {
+          "nid": "0xa0b5a7c2",
+          "stub_virtual_address": 1763296,
+          "stub_file_offset": 1763424
+        },
+        {
+          "nid": "0xb29ddf9c",
+          "stub_virtual_address": 1763304,
+          "stub_file_offset": 1763432
+        },
+        {
+          "nid": "0xe23eec33",
+          "stub_virtual_address": 1763312,
+          "stub_file_offset": 1763440
+        },
+        {
+          "nid": "0xe3eb004c",
+          "stub_virtual_address": 1763320,
+          "stub_file_offset": 1763448
+        },
+        {
+          "nid": "0x0facab19",
+          "stub_virtual_address": 1763328,
+          "stub_file_offset": 1763456
+        },
+        {
+          "nid": "0xeb092469",
+          "stub_virtual_address": 1763336,
+          "stub_file_offset": 1763464
+        },
+        {
+          "nid": "0xff5940b6",
+          "stub_virtual_address": 1763344,
+          "stub_file_offset": 1763472
+        },
+        {
+          "nid": "0x109f50bc",
+          "stub_virtual_address": 1763352,
+          "stub_file_offset": 1763480
+        },
+        {
+          "nid": "0x27eb27b8",
+          "stub_virtual_address": 1763360,
+          "stub_file_offset": 1763488
+        },
+        {
+          "nid": "0x3251ea56",
+          "stub_virtual_address": 1763368,
+          "stub_file_offset": 1763496
+        },
+        {
+          "nid": "0x35dbd746",
+          "stub_virtual_address": 1763376,
+          "stub_file_offset": 1763504
+        }
+      ]
+    },
+    {
+      "library": "Kernel_Library",
+      "virtual_address": 1764808,
+      "file_offset": 1764936,
+      "version": 17,
+      "attributes": 1,
+      "entry_words": 5,
+      "function_count": 2,
+      "variable_count": 0,
+      "functions": [
+        {
+          "nid": "0x092968f4",
+          "stub_virtual_address": 1763384,
+          "stub_file_offset": 1763512
+        },
+        {
+          "nid": "0x5f10d406",
+          "stub_virtual_address": 1763392,
+          "stub_file_offset": 1763520
+        }
+      ]
+    },
+    {
+      "library": "LoadExecForUser",
+      "virtual_address": 1764828,
+      "file_offset": 1764956,
+      "version": 17,
+      "attributes": 16385,
+      "entry_words": 5,
+      "function_count": 2,
+      "variable_count": 0,
+      "functions": [
+        {
+          "nid": "0x05572a5f",
+          "stub_virtual_address": 1763400,
+          "stub_file_offset": 1763528
+        },
+        {
+          "nid": "0x4ac57943",
+          "stub_virtual_address": 1763408,
+          "stub_file_offset": 1763536
+        }
+      ]
+    },
+    {
+      "library": "ModuleMgrForUser",
+      "virtual_address": 1764848,
+      "file_offset": 1764976,
+      "version": 17,
+      "attributes": 16385,
+      "entry_words": 5,
+      "function_count": 7,
+      "variable_count": 0,
+      "functions": [
+        {
+          "nid": "0x2e0911aa",
+          "stub_virtual_address": 1763416,
+          "stub_file_offset": 1763544
+        },
+        {
+          "nid": "0xd675ebb8",
+          "stub_virtual_address": 1763424,
+          "stub_file_offset": 1763552
+        },
+        {
+          "nid": "0xd8b73127",
+          "stub_virtual_address": 1763432,
+          "stub_file_offset": 1763560
+        },
+        {
+          "nid": "0xf0a26395",
+          "stub_virtual_address": 1763440,
+          "stub_file_offset": 1763568
+        },
+        {
+          "nid": "0x50f0c1ec",
+          "stub_virtual_address": 1763448,
+          "stub_file_offset": 1763576
+        },
+        {
+          "nid": "0x977de386",
+          "stub_virtual_address": 1763456,
+          "stub_file_offset": 1763584
+        },
+        {
+          "nid": "0xd1ff982a",
+          "stub_virtual_address": 1763464,
+          "stub_file_offset": 1763592
+        }
+      ]
+    },
+    {
+      "library": "StdioForUser",
+      "virtual_address": 1764868,
+      "file_offset": 1764996,
+      "version": 17,
+      "attributes": 16385,
+      "entry_words": 5,
+      "function_count": 3,
+      "variable_count": 0,
+      "functions": [
+        {
+          "nid": "0x172d316e",
+          "stub_virtual_address": 1763472,
+          "stub_file_offset": 1763600
+        },
+        {
+          "nid": "0xa6bab2e9",
+          "stub_virtual_address": 1763480,
+          "stub_file_offset": 1763608
+        },
+        {
+          "nid": "0xf78ba90a",
+          "stub_virtual_address": 1763488,
+          "stub_file_offset": 1763616
+        }
+      ]
+    },
+    {
+      "library": "SysMemUserForUser",
+      "virtual_address": 1764888,
+      "file_offset": 1765016,
+      "version": 17,
+      "attributes": 16384,
+      "entry_words": 5,
+      "function_count": 7,
+      "variable_count": 0,
+      "functions": [
+        {
+          "nid": "0x13a5abef",
+          "stub_virtual_address": 1763496,
+          "stub_file_offset": 1763624
+        },
+        {
+          "nid": "0x237dbd4f",
+          "stub_virtual_address": 1763504,
+          "stub_file_offset": 1763632
+        },
+        {
+          "nid": "0x7591c7db",
+          "stub_virtual_address": 1763512,
+          "stub_file_offset": 1763640
+        },
+        {
+          "nid": "0x9d9a5ba1",
+          "stub_virtual_address": 1763520,
+          "stub_file_offset": 1763648
+        },
+        {
+          "nid": "0xa291f107",
+          "stub_virtual_address": 1763528,
+          "stub_file_offset": 1763656
+        },
+        {
+          "nid": "0xb6d61d02",
+          "stub_virtual_address": 1763536,
+          "stub_file_offset": 1763664
+        },
+        {
+          "nid": "0xf77d77cb",
+          "stub_virtual_address": 1763544,
+          "stub_file_offset": 1763672
+        }
+      ]
+    },
+    {
+      "library": "ThreadManForUser",
+      "virtual_address": 1764908,
+      "file_offset": 1765036,
+      "version": 17,
+      "attributes": 16385,
+      "entry_words": 5,
+      "function_count": 30,
+      "variable_count": 0,
+      "functions": [
+        {
+          "nid": "0xd6da4ba1",
+          "stub_virtual_address": 1763552,
+          "stub_file_offset": 1763680
+        },
+        {
+          "nid": "0x278c0df5",
+          "stub_virtual_address": 1763560,
+          "stub_file_offset": 1763688
+        },
+        {
+          "nid": "0xe7282cb6",
+          "stub_virtual_address": 1763568,
+          "stub_file_offset": 1763696
+        },
+        {
+          "nid": "0xe81caf8f",
+          "stub_virtual_address": 1763576,
+          "stub_file_offset": 1763704
+        },
+        {
+          "nid": "0xe9b3061e",
+          "stub_virtual_address": 1763584,
+          "stub_file_offset": 1763712
+        },
+        {
+          "nid": "0xea748e31",
+          "stub_virtual_address": 1763592,
+          "stub_file_offset": 1763720
+        },
+        {
+          "nid": "0xed1410e0",
+          "stub_virtual_address": 1763600,
+          "stub_file_offset": 1763728
+        },
+        {
+          "nid": "0xef9e4c70",
+          "stub_virtual_address": 1763608,
+          "stub_file_offset": 1763736
+        },
+        {
+          "nid": "0xf475845d",
+          "stub_virtual_address": 1763616,
+          "stub_file_offset": 1763744
+        },
+        {
+          "nid": "0x28b6489c",
+          "stub_virtual_address": 1763624,
+          "stub_file_offset": 1763752
+        },
+        {
+          "nid": "0x369ed59d",
+          "stub_virtual_address": 1763632,
+          "stub_file_offset": 1763760
+        },
+        {
+          "nid": "0x3f53e640",
+          "stub_virtual_address": 1763640,
+          "stub_file_offset": 1763768
+        },
+        {
+          "nid": "0x0d81716a",
+          "stub_virtual_address": 1763648,
+          "stub_file_offset": 1763776
+        },
+        {
+          "nid": "0x402fcf22",
+          "stub_virtual_address": 1763656,
+          "stub_file_offset": 1763784
+        },
+        {
+          "nid": "0x446d8de6",
+          "stub_virtual_address": 1763664,
+          "stub_file_offset": 1763792
+        },
+        {
+          "nid": "0x4e3a1105",
+          "stub_virtual_address": 1763672,
+          "stub_file_offset": 1763800
+        },
+        {
+          "nid": "0x55c20a00",
+          "stub_virtual_address": 1763680,
+          "stub_file_offset": 1763808
+        },
+        {
+          "nid": "0x58b1f937",
+          "stub_virtual_address": 1763688,
+          "stub_file_offset": 1763816
+        },
+        {
+          "nid": "0x68da9e36",
+          "stub_virtual_address": 1763696,
+          "stub_file_offset": 1763824
+        },
+        {
+          "nid": "0x6d212bac",
+          "stub_virtual_address": 1763704,
+          "stub_file_offset": 1763832
+        },
+        {
+          "nid": "0x809ce29b",
+          "stub_virtual_address": 1763712,
+          "stub_file_offset": 1763840
+        },
+        {
+          "nid": "0x812346e4",
+          "stub_virtual_address": 1763720,
+          "stub_file_offset": 1763848
+        },
+        {
+          "nid": "0x17c1684e",
+          "stub_virtual_address": 1763728,
+          "stub_file_offset": 1763856
+        },
+        {
+          "nid": "0x8125221d",
+          "stub_virtual_address": 1763736,
+          "stub_file_offset": 1763864
+        },
+        {
+          "nid": "0x840e8133",
+          "stub_virtual_address": 1763744,
+          "stub_file_offset": 1763872
+        },
+        {
+          "nid": "0x9fa03cd3",
+          "stub_virtual_address": 1763752,
+          "stub_file_offset": 1763880
+        },
+        {
+          "nid": "0xaa73c935",
+          "stub_virtual_address": 1763760,
+          "stub_file_offset": 1763888
+        },
+        {
+          "nid": "0x1fb15a32",
+          "stub_virtual_address": 1763768,
+          "stub_file_offset": 1763896
+        },
+        {
+          "nid": "0xc07bb470",
+          "stub_virtual_address": 1763776,
+          "stub_file_offset": 1763904
+        },
+        {
+          "nid": "0xceadeb47",
+          "stub_virtual_address": 1763784,
+          "stub_file_offset": 1763912
+        }
+      ]
+    },
+    {
+      "library": "UtilsForUser",
+      "virtual_address": 1764928,
+      "file_offset": 1765056,
+      "version": 17,
+      "attributes": 16385,
+      "entry_words": 5,
+      "function_count": 7,
+      "variable_count": 0,
+      "functions": [
+        {
+          "nid": "0x71ec4271",
+          "stub_virtual_address": 1763792,
+          "stub_file_offset": 1763920
+        },
+        {
+          "nid": "0x79d1c3fa",
+          "stub_virtual_address": 1763800,
+          "stub_file_offset": 1763928
+        },
+        {
+          "nid": "0x91e4f6a7",
+          "stub_virtual_address": 1763808,
+          "stub_file_offset": 1763936
+        },
+        {
+          "nid": "0x920f104a",
+          "stub_virtual_address": 1763816,
+          "stub_file_offset": 1763944
+        },
+        {
+          "nid": "0xb435dec5",
+          "stub_virtual_address": 1763824,
+          "stub_file_offset": 1763952
+        },
+        {
+          "nid": "0x27cc57f0",
+          "stub_virtual_address": 1763832,
+          "stub_file_offset": 1763960
+        },
+        {
+          "nid": "0x3ee30821",
+          "stub_virtual_address": 1763840,
+          "stub_file_offset": 1763968
+        }
+      ]
+    },
+    {
+      "library": "sceSuspendForUser",
+      "virtual_address": 1764948,
+      "file_offset": 1765076,
+      "version": 17,
+      "attributes": 16384,
+      "entry_words": 5,
+      "function_count": 5,
+      "variable_count": 0,
+      "functions": [
+        {
+          "nid": "0x090ccb3f",
+          "stub_virtual_address": 1764368,
+          "stub_file_offset": 1764496
+        },
+        {
+          "nid": "0x3aee7261",
+          "stub_virtual_address": 1764376,
+          "stub_file_offset": 1764504
+        },
+        {
+          "nid": "0x3e0271d3",
+          "stub_virtual_address": 1764384,
+          "stub_file_offset": 1764512
+        },
+        {
+          "nid": "0xa569e425",
+          "stub_virtual_address": 1764392,
+          "stub_file_offset": 1764520
+        },
+        {
+          "nid": "0xeadb1bd7",
+          "stub_virtual_address": 1764400,
+          "stub_file_offset": 1764528
+        }
+      ]
+    }
+  ],
+  "strings": [
+    {
+      "file_offset": 1771908,
+      "virtual_address": 1771780,
+      "section_index": 27,
+      "byte_length": 17,
+      "nul_terminated": true,
+      "category": "asset-path-candidate",
+      "value": "sound/bgm%02d.bin"
+    },
+    {
+      "file_offset": 1772080,
+      "virtual_address": 1771952,
+      "section_index": 27,
+      "byte_length": 15,
+      "nul_terminated": true,
+      "category": "asset-path-candidate",
+      "value": "voice/na%1d.bin"
+    },
+    {
+      "file_offset": 1774128,
+      "virtual_address": 1774000,
+      "section_index": 27,
+      "byte_length": 10,
+      "nul_terminated": true,
+      "category": "asset-path-candidate",
+      "value": "SECURE.BIN"
+    },
+    {
+      "file_offset": 1775164,
+      "virtual_address": 1775036,
+      "section_index": 27,
+      "byte_length": 13,
+      "nul_terminated": false,
+      "category": "engine-diagnostic-candidate",
+      "value": "assertion: %s"
+    },
+    {
+      "file_offset": 1775244,
+      "virtual_address": 1775116,
+      "section_index": 27,
+      "byte_length": 18,
+      "nul_terminated": true,
+      "category": "asset-path-candidate",
+      "value": "sound/sys_se01.bin"
+    },
+    {
+      "file_offset": 1775588,
+      "virtual_address": 1775460,
+      "section_index": 27,
+      "byte_length": 18,
+      "nul_terminated": true,
+      "category": "asset-path-candidate",
+      "value": "movie/MASAYUKI.pmf"
+    },
+    {
+      "file_offset": 1777900,
+      "virtual_address": 1777772,
+      "section_index": 27,
+      "byte_length": 11,
+      "nul_terminated": true,
+      "category": "asset-path-candidate",
+      "value": "game/%s.dat"
+    },
+    {
+      "file_offset": 1783724,
+      "virtual_address": 1783596,
+      "section_index": 27,
+      "byte_length": 15,
+      "nul_terminated": true,
+      "category": "asset-path-candidate",
+      "value": "game/mw%03d.dat"
+    },
+    {
+      "file_offset": 1795344,
+      "virtual_address": 1795216,
+      "section_index": 27,
+      "byte_length": 15,
+      "nul_terminated": true,
+      "category": "asset-path-candidate",
+      "value": "game/imcode.bin"
+    },
+    {
+      "file_offset": 1795360,
+      "virtual_address": 1795232,
+      "section_index": 27,
+      "byte_length": 15,
+      "nul_terminated": true,
+      "category": "asset-path-candidate",
+      "value": "game/imtext.bin"
+    },
+    {
+      "file_offset": 1802972,
+      "virtual_address": 1802844,
+      "section_index": 27,
+      "byte_length": 14,
+      "nul_terminated": true,
+      "category": "asset-path-candidate",
+      "value": "bte_se%02d.bin"
+    },
+    {
+      "file_offset": 1802988,
+      "virtual_address": 1802860,
+      "section_index": 27,
+      "byte_length": 12,
+      "nul_terminated": true,
+      "category": "asset-path-candidate",
+      "value": "bte_se57.bin"
+    },
+    {
+      "file_offset": 1803004,
+      "virtual_address": 1802876,
+      "section_index": 27,
+      "byte_length": 14,
+      "nul_terminated": true,
+      "category": "asset-path-candidate",
+      "value": "bno_se%02d.bin"
+    },
+    {
+      "file_offset": 1803020,
+      "virtual_address": 1802892,
+      "section_index": 27,
+      "byte_length": 12,
+      "nul_terminated": true,
+      "category": "asset-path-candidate",
+      "value": "sse_se01.bin"
+    },
+    {
+      "file_offset": 1803036,
+      "virtual_address": 1802908,
+      "section_index": 27,
+      "byte_length": 14,
+      "nul_terminated": true,
+      "category": "asset-path-candidate",
+      "value": "end_se%02d.bin"
+    },
+    {
+      "file_offset": 1803052,
+      "virtual_address": 1802924,
+      "section_index": 27,
+      "byte_length": 12,
+      "nul_terminated": true,
+      "category": "asset-path-candidate",
+      "value": "tev_%04d.bin"
+    },
+    {
+      "file_offset": 1803068,
+      "virtual_address": 1802940,
+      "section_index": 27,
+      "byte_length": 12,
+      "nul_terminated": true,
+      "category": "asset-path-candidate",
+      "value": "cev_%04d.bin"
+    },
+    {
+      "file_offset": 1803084,
+      "virtual_address": 1802956,
+      "section_index": 27,
+      "byte_length": 12,
+      "nul_terminated": true,
+      "category": "asset-path-candidate",
+      "value": "b2ev_011.bin"
+    },
+    {
+      "file_offset": 1803100,
+      "virtual_address": 1802972,
+      "section_index": 27,
+      "byte_length": 12,
+      "nul_terminated": true,
+      "category": "asset-path-candidate",
+      "value": "b2ev_012.bin"
+    },
+    {
+      "file_offset": 1803116,
+      "virtual_address": 1802988,
+      "section_index": 27,
+      "byte_length": 13,
+      "nul_terminated": true,
+      "category": "asset-path-candidate",
+      "value": "b2ev_%03d.bin"
+    },
+    {
+      "file_offset": 1821052,
+      "virtual_address": 1820924,
+      "section_index": 27,
+      "byte_length": 14,
+      "nul_terminated": true,
+      "category": "engine-diagnostic-candidate",
+      "value": "invalid desire"
+    },
+    {
+      "file_offset": 1822172,
+      "virtual_address": 1822044,
+      "section_index": 27,
+      "byte_length": 28,
+      "nul_terminated": true,
+      "category": "engine-diagnostic-candidate",
+      "value": "fcIMFlowExecWithScriptBackup"
+    },
+    {
+      "file_offset": 1837979,
+      "virtual_address": 1837851,
+      "section_index": 27,
+      "byte_length": 19,
+      "nul_terminated": true,
+      "category": "asset-path-candidate",
+      "value": "=sound/map_se01.bin"
+    },
+    {
+      "file_offset": 1838000,
+      "virtual_address": 1837872,
+      "section_index": 27,
+      "byte_length": 18,
+      "nul_terminated": true,
+      "category": "asset-path-candidate",
+      "value": "sound/map_se02.bin"
+    },
+    {
+      "file_offset": 1865268,
+      "virtual_address": 1865140,
+      "section_index": 27,
+      "byte_length": 15,
+      "nul_terminated": true,
+      "category": "asset-path-candidate",
+      "value": "free/f2info.bin"
+    },
+    {
+      "file_offset": 1865388,
+      "virtual_address": 1865260,
+      "section_index": 27,
+      "byte_length": 15,
+      "nul_terminated": true,
+      "category": "asset-path-candidate",
+      "value": "free/f2tuto.bin"
+    },
+    {
+      "file_offset": 1911212,
+      "virtual_address": 1911084,
+      "section_index": 27,
+      "byte_length": 16,
+      "nul_terminated": true,
+      "category": "asset-path-candidate",
+      "value": "btl/btimtext.bin"
+    },
+    {
+      "file_offset": 1928492,
+      "virtual_address": 1928364,
+      "section_index": 27,
+      "byte_length": 7,
+      "nul_terminated": true,
+      "category": "engine-diagnostic-candidate",
+      "value": "Invalid"
+    },
+    {
+      "file_offset": 1929114,
+      "virtual_address": 1928986,
+      "section_index": 27,
+      "byte_length": 17,
+      "nul_terminated": true,
+      "category": "asset-path-candidate",
+      "value": "I@game/imtext.bin"
+    },
+    {
+      "file_offset": 1929156,
+      "virtual_address": 1929028,
+      "section_index": 27,
+      "byte_length": 20,
+      "nul_terminated": true,
+      "category": "asset-path-candidate",
+      "value": "sound/sit_se%02d.bin"
+    },
+    {
+      "file_offset": 1940536,
+      "virtual_address": 1940408,
+      "section_index": 27,
+      "byte_length": 41,
+      "nul_terminated": false,
+      "category": "engine-diagnostic-candidate",
+      "value": "assertion \"%s\" failed: file \"%s\", line %d"
+    },
+    {
+      "file_offset": 2432476,
+      "virtual_address": 2432348,
+      "section_index": 29,
+      "byte_length": 18,
+      "nul_terminated": true,
+      "category": "asset-path-candidate",
+      "value": "sound/eva_se01.bin"
+    },
+    {
+      "file_offset": 2432496,
+      "virtual_address": 2432368,
+      "section_index": 29,
+      "byte_length": 18,
+      "nul_terminated": true,
+      "category": "asset-path-candidate",
+      "value": "sound/esg_se01.bin"
+    },
+    {
+      "file_offset": 2435228,
+      "virtual_address": 2435100,
+      "section_index": 29,
+      "byte_length": 18,
+      "nul_terminated": true,
+      "category": "asset-path-candidate",
+      "value": "sound/eva_se01.bin"
+    }
+  ],
+  "address_materialization_candidates": [],
+  "warnings": [],
+  "limitations": [
+    "Static file decoding only; no code execution, relocation application, disassembly or decompilation.",
+    "PSP NIDs are reported numerically without assigning external symbol names.",
+    "Printable strings and path categories are candidates; no runtime behavior is established.",
+    "All virtual addresses are unrelocated ELF coordinates, not PSP runtime addresses."
+  ]
+}

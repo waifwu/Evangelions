@@ -1,0 +1,1063 @@
+### IM0805  伝言の内容を伝える   [Conversation]
+[IM0805-0001] Shinji -> anyone
+JP: あなたが心配だ、↵励ましてあげたいって。↵僕にそう言って欲しかったらしくて。
+EN: They're worried and want↵to cheer you up. They↵wanted me to tell you.
+[IM0805-0002] Asuka -> anyone
+JP: 私に、代わりに励まして欲しいって。↵そっちの事、心配なのよ。
+EN: They asked me to cheer↵you up for them. They're↵worried about you.
+[IM0805-0003] Rei -> anyone
+JP: 元気になってって、↵そう言ってたわ。
+EN: They said to get well.
+[IM0805-0004] Misato -> Gendo / Fuyutsuki
+JP: とにかく、↵元気になって欲しいそうです。↵実は、励ますように頼まれていて。
+EN: Anyway, they want you to↵get better. Actually, I↵was asked to encourage you.
+[IM0805-0005] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: とにかく元気になって欲しいそうよ。↵実は、励ますように頼まれてね。
+EN: Anyway, they want you to↵cheer up. Actually, they↵asked me to encourage you.
+[IM0805-0006] Gendo -> anyone
+JP: お前の事を励ますように頼まれた。↵何かと気にかけているようだぞ。
+EN: I was asked to cheer you↵up. They seem to care↵about you.
+[IM0805-0007] Fuyutsuki -> anyone
+JP: 君を励まして欲しいと頼まれてね。↵まあ、気持ちだけでも受け取って↵やってくれ。
+EN: I was asked to cheer you↵up. Well, take the thought↵at least.
+[IM0805-0008] Ritsuko -> Gendo / Fuyutsuki
+JP: あなたを励ましたいと、↵私に頼んだんですよ。↵心配されてるみたいですね。
+EN: They asked me to encourage you.↵They seem to be worried, huh.
+[IM0805-0009] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あなたを励まして欲しいって、↵私にそう言ったのよ。↵心配されてるじゃない？
+EN: They told me to encourage you.↵You're being worried about,↵aren't you?
+[IM0805-0010] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 落ち込んでるみたいだから、↵元気を出してと。↵いえ、それだけなんですけど。
+EN: You seem down, so cheer up.↵No, that's all it is.
+[IM0805-0011] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 落ち込んでるみたいだから、↵元気を出してと。↵いえ、それだけなんだけどね。
+EN: You seem down, so cheer up.↵No, that's all it is.
+[IM0805-0012] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: 実は、代わりに励ますように↵頼まれまして。あなたを↵気にかけているみたいですよ。
+EN: Actually, I was asked to encourage↵you in their place. They seem↵to be concerned about you.
+[IM0805-0013] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 実は代わりに励ますように↵頼まれてね。↵君を気にかけてるみたいだよ。
+EN: Actually, I was asked to↵encourage you in their place.↵They seem to care about you.
+[IM0805-0014] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: 代わりに励まして欲しいと↵頼まれてるもので…。$n↵だから、まあ気持ちは↵受け取っておいてあげて下さいよ。
+EN: I've been asked to encourage you↵in their place...$n↵So, well, please accept↵their feelings.
+[IM0805-0015] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 代わりに励まして欲しいと↵頼まれてるもんでさ…。$n↵だから、まあ気持ちは↵受け取っておいてあげてくれよ。
+EN: I was asked to encourage you↵in their place...$n↵So, well, take their↵feelings to heart, okay.
+[IM0805-0016] Kaji -> Gendo / Fuyutsuki
+JP: あなたを心配してるようですよ。↵私が代わりに励ますように↵頼まれたんです。
+EN: They seem worried about you.↵I was asked to encourage you↵in their place.
+[IM0805-0017] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 君を心配してるようだよ。↵俺が代わりに励ますように↵頼まれたんだ。
+EN: They seem worried about you.↵They asked me to cheer you up↵in their place.
+[IM0805-0018] Hikari -> anyone
+JP: あなたを励ましてって、↵そう頼まれたの…。$n↵だから、言葉じゃなくって、↵その気持ちを伝えようと思って。
+EN: I was asked to cheer you↵up…$n↵So instead of words, I↵thought I'd convey the↵feeling.
+[IM0805-0019] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: その、代わりに励ますようにって↵言われたんです…。$n↵ま、元気出して下さい。↵何あったんか、知りませんけど。
+EN: Um, I was asked to encourage↵you in their place...$n↵Well, cheer up.↵Don't know what happened, though.
+[IM0805-0020] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そのー…代わりに励ますようにって↵言われてん…。$n↵まあ、元気出し！↵何あったんか知らへんけど。
+EN: Um...I was asked to encourage↵you in their place...$n↵Well, cheer up!↵Don't know what happened, though.
+[IM0805-0021] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あの、元気出すようにって。↵なんか励ましたかったみたいですよ。
+EN: Um, to cheer up. Seems they↵wanted to encourage you.
+[IM0805-0022] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あの、元気出すようにって。↵なんか、励ましたかったみたいだよ。
+EN: Um, to cheer up. Seems they↵wanted to encourage you.
+[IM0805-0023] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あなたを励ましたいと。↵そう言ってましたよ。
+EN: They said they want to encourage↵you. That's what they said.
+[IM0805-0024] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 君を励ましたいって。↵そう言ってたよ。
+EN: They said they want to encourage↵you. That's what they said.
+[IM0805-0026] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: ああ、あなたが好きとか。↵そう言ってましたよ。
+EN: Ah, that they like you.↵That's what they said.
+[IM0805-0027] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 好きって伝えて欲しいって。↵そう言ってたよ。
+EN: That they want you to be told they↵like you. That's what they said.
+[IM0805-0028] Asuka -> anyone
+JP: ああ、そう。↵それが、好きとか言ってたわ。
+EN: Ah, right.↵They said they like you.
+[IM0805-0029] Rei -> anyone
+JP: 好きと言ってたわ、↵あなたの事…。
+EN: They said they like↵you…
+[IM0805-0030] Misato -> Gendo / Fuyutsuki
+JP: はぁ、一言、好きだと。↵…それだけ言ってました。
+EN: Haah, in a word, that they like↵you. ...That's all they said.
+[IM0805-0031] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: えーと、一言、好きだって、↵それだけ言ってたかな。
+EN: Um, one word: that they like↵you. That's all they said, I↵think.
+[IM0805-0032] Gendo -> anyone
+JP: お前の事を↵好きだと言っていた。
+EN: They said they like↵you.
+[IM0805-0033] Fuyutsuki -> anyone
+JP: 君の事を、↵好きだと言っていたよ。
+EN: They said they like↵you.
+[IM0805-0034] Ritsuko -> Gendo / Fuyutsuki
+JP: あなたの事を、↵好きだと言ってましたよ。
+EN: They said they like↵you.
+[IM0805-0035] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あなたの事を、↵好きだと言ってたわよ。
+EN: They said they↵like you.
+[IM0805-0036] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あの、好きだって、↵そう伝えるように言われました。
+EN: Um, I was asked to tell you↵they like you.
+[IM0805-0037] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あの、好きだって、↵そう伝えるように言われたの。
+EN: Um, I was asked to tell you↵they like you.
+[IM0805-0038] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: ええ、何でも↵好きだと伝えて欲しいと↵言ってましたが。
+EN: Yes, they said they wanted me to↵tell you they like you.
+[IM0805-0039] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ええ、何でも↵好きだと伝えて欲しいって↵言ってたんだけど…。
+EN: Well, they said to tell you↵they like you or something...
+[IM0805-0040] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: その伝言ってのが、↵好きと伝えて欲しいと。↵ええ、確かにそう聞きました。
+EN: That message is: they want me to↵tell you they like you.↵Yes, I definitely heard that.
+[IM0805-0041] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: その伝言ってのが、↵好きと伝えて欲しいと。↵ああ、確かにそう聞いたよ。
+EN: The message is that they want me↵to tell you they like you. Yeah,↵that's definitely what I heard.
+[IM0805-0042] Kaji -> Gendo / Fuyutsuki
+JP: あなたが好きだと。↵そう言ってました。
+EN: That they like you.↵That's what they said.
+[IM0805-0043] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 君のことが好きだと。↵そう言ってたよ。
+EN: That they like you.↵That's what they said.
+[IM0805-0044] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あなたの事が好きですって。↵じゃ、ちゃんと伝えましたよ。
+EN: They like you.↵Well, I passed it along properly.
+[IM0805-0045] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あなたの事が、好きだって。↵じゃ、ちゃんと伝えたわよ。
+EN: They like you.↵Well, I passed it along properly.
+[IM0805-0046] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あー、そう。↵好きやって言ってましたよ。
+EN: Ah, right.↵They said they like you.
+[IM0805-0047] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あー、そう。↵好きや言うとったで。
+EN: Ah, right.↵They said they like you.
+[IM0805-0048] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: えーと、あなたの事を好きだと。↵その気持ちを伝えて欲しいって↵言われました。
+EN: Umm, they like you.↵They asked me to pass that↵feeling along.
+[IM0805-0049] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: えーと、君の事を好きだと。↵その気持ちを伝えて欲しいって↵言われたよ。
+EN: Umm, they like you.↵They asked me to pass that↵feeling along.
+[IM0805-0050] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あなたの事が好きだそうですよ。↵それを伝えて欲しいって↵言われたんですよ。
+EN: They apparently like you.↵They asked me to tell you↵that.
+[IM0805-0051] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 君の事が好きだそうだよ。↵それを伝えて欲しいって↵言われたんだ。
+EN: They apparently like you.↵They asked me to tell you↵that.
+[IM0805-0053] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: ああ、あなたが気になるって。↵そう言ってましたよ。
+EN: Ah, that they're interested↵in you. That's what they said.
+[IM0805-0054] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 君の事が気になるって、↵そう言ってたよ。
+EN: That they're interested in you,↵that's what they said.
+[IM0805-0055] Asuka -> anyone
+JP: ああ、そう。↵あなたは、気になる存在よって↵言ってたわ。
+EN: Ah, right. They said↵you're on their mind.
+[IM0805-0056] Rei -> anyone
+JP: 気になると言ってたわ、↵あなたの事を…。
+EN: They said you're on↵their mind…
+[IM0805-0057] Misato -> Gendo / Fuyutsuki
+JP: はぁ、気になる人だと。↵それだけ言ってました。
+EN: Haah, that you're someone↵they're interested in.↵That's all they said.
+[IM0805-0058] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: えーと、気になる存在だって、↵それだけ言ってたかな。
+EN: Um, that you're someone they↵think about. That's all they↵said, I think.
+[IM0805-0059] Gendo -> anyone
+JP: お前の事が気になると言っていた。
+EN: They said you're on↵their mind.
+[IM0805-0060] Fuyutsuki -> anyone
+JP: 君の事が気になると言っていたよ。
+EN: They said you're on↵their mind.
+[IM0805-0061] Ritsuko -> Gendo / Fuyutsuki
+JP: あなたが気になると言ってましたよ。
+EN: They said they're↵interested in you.
+[IM0805-0062] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あなたの事が、↵気になるって言ってたわよ。
+EN: They said they're↵interested in you.
+[IM0805-0063] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あの、気になってますと。↵そう伝えるように言われました。
+EN: Um, they're interested in you.↵They asked me to pass that along.
+[IM0805-0064] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あなたの事、気になるって。↵そう伝えるように言われたの。
+EN: They said they're interested↵in you. They asked me↵to pass that along.
+[IM0805-0065] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: ええ、何でも↵気になってるんだと伝えて↵欲しいと言ってましたが。
+EN: Yes, they said they wanted me to↵tell you they're interested↵in you.
+[IM0805-0066] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ええ、何でも↵気になってるんだと伝えて↵欲しいって言ってたんだけど…。
+EN: Well, they said to tell you↵they're interested in you↵or something...
+[IM0805-0067] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: その伝言ってのが、↵気になってるよって伝えて欲しいと。↵ええ、確かにそう聞きました。
+EN: That message is: they want me to↵tell you they're interested in↵you. Yes, I definitely heard that.
+[IM0805-0068] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: その伝言ってのが、気になってる↵よって伝えて欲しいと。↵ああ、確かにそう聞いたよ。
+EN: The message is to tell you↵they're interested in you. Yeah,↵that's definitely what I heard.
+[IM0805-0069] Kaji -> Gendo / Fuyutsuki
+JP: あなたの事、気になってます。↵そう言ってました。
+EN: They're interested in you.↵That's what they said.
+[IM0805-0070] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 君の事、気になってるって。↵そう言ってたよ。
+EN: That they're interested in you.↵That's what they said.
+[IM0805-0071] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あなたの事が、気になるんですって。↵じゃあ、ちゃんと伝えましたよ。
+EN: They said they're↵interested in you. Well,↵I passed it along properly.
+[IM0805-0072] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あなたの事が、気になるんだって。↵じゃあ、ちゃんと伝えたわよ。
+EN: They said they're↵interested in you. Well,↵I passed it along properly.
+[IM0805-0073] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あー、そう。↵今、とても気になってるって↵言ってましたよ。
+EN: Ah, right.↵They said they're very↵interested in you right now.
+[IM0805-0074] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あー、そう。↵今、すごい気になっとるって↵言うとったで。
+EN: Ah, right.↵They said they're really↵interested in you right now.
+[IM0805-0075] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: えーと、↵あなたの事が気になるって。$n↵その気持ちを伝えて欲しいって↵言われました。
+EN: Umm,↵they're interested in you.$n↵They asked me to pass that↵feeling along.
+[IM0805-0076] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: えーと、↵君の事が気になってるって。$n↵その気持ちを伝えて欲しいって↵言われたよ。
+EN: Umm,↵they're interested in you.$n↵They asked me to pass that↵feeling along.
+[IM0805-0077] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あなたの事が気になっている。↵それを伝えて欲しいって↵言われたんですよ。
+EN: They're interested in you.↵They asked me to pass↵that along.
+[IM0805-0078] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 君の事が気になるって。↵それを伝えて欲しいって↵言われたんだ。
+EN: They're interested in you.↵They asked me to pass↵that along.
+[IM0805-0080] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あなたなんか興味ない。↵そう言ってましたよ。
+EN: They've got no interest in you.↵That's what they said.
+[IM0805-0081] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 君の事なんか興味ないって↵言ってたよ。
+EN: They said they've got no↵interest in you.
+[IM0805-0082] Asuka -> anyone
+JP: アンタなんか興味ないわ。↵…って言ってたわ。
+EN: "I've no interest in you."↵…is what they said.
+[IM0805-0083] Rei -> anyone
+JP: 興味がないと言ってたわ、↵あなたの事を…。
+EN: They said they've no↵interest in you…
+[IM0805-0084] Misato -> Gendo / Fuyutsuki
+JP: ああ、あなたの事は興味がないと、↵そう言ってましたっけ。
+EN: Ah, that they have no↵interest in you, that's↵what they said, I think.
+[IM0805-0085] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ああ、あなたの事は興味がないと、↵そう言ってたっけ。
+EN: Ah, they said they've got↵no interest in you, I think.
+[IM0805-0086] Gendo -> anyone
+JP: お前には何の興味もないと、↵そう言っていた。
+EN: They said they've no↵interest in you.
+[IM0805-0087] Fuyutsuki -> anyone
+JP: 君の事は、興味がないと。↵そう伝えるように言われたんだよ。
+EN: They've no interest in↵you. I was told to pass↵that on.
+[IM0805-0088] Ritsuko -> Gendo / Fuyutsuki
+JP: あなたの事は、↵興味がないと言ってましたよ。
+EN: They said they have no↵interest in you.
+[IM0805-0089] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あなたの事は、↵興味がないって言ってたわよ。
+EN: They said they've got↵no interest in you.
+[IM0805-9231] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あなたの事は、↵興味がないって言ってたわよ。
+EN: Your basket is full.↵Cannot Put Items In Cart.
+[IM0805-0090] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あなたには何の興味もありませんと、↵そう聞きました。
+EN: I heard they've no interest↵in you at all.
+[IM0805-9230] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あなたには何の興味もありませんと、↵そう聞きました。
+EN: There was an error in the↵Eva's adjustment values,↵so I was investigating▽↵the cause, but I never found↵it. Now there are no errors,↵and no abnormal parts are seen.▽↵I wonder what it was, it↵returned to normal after↵checking it after washing.
+[IM0805-0091] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あなたには…何の興味もないと、↵そう聞いたわ。
+EN: I heard they've...no interest↵in you at all.
+[IM0805-0092] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: それが、↵あなたには何の興味もないって、↵言ってましたよ…。
+EN: That's the thing, they said they↵have no interest in you↵at all...
+[IM0805-0093] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: それが、↵あなたには何の興味もないって、↵言ってたよ…。
+EN: Well, they said they've↵got no interest in you↵at all...
+[IM0805-0094] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: あの、↵あなたには何の興味もない、↵そう伝えるように言われましたけど。
+EN: Um, I was told to tell you they↵have no interest in you↵at all.
+[IM0805-0095] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あの、↵あなたには何の興味もない、↵そう伝えるように言われたんだけど。
+EN: Um, they told me to tell you↵they've got no interest↵in you at all.
+[IM0805-0096] Kaji -> Gendo / Fuyutsuki
+JP: あなたの事は興味がない。↵そう言ってましたね。
+EN: They have no interest in you.↵That's what they said, huh.
+[IM0805-0097] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 君の事は興味がない。↵そう言ってたね。
+EN: They've no interest in you.↵That's what they said.
+[IM0805-0098] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あなたに対して、何の興味もない。↵そう伝えるように、言われました。
+EN: They've no interest in you at all.↵They asked me to tell you that.
+[IM0805-0099] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あなたに対して、何の興味もない。↵そう伝えるように、言われたわ。
+EN: They've no interest in you at all.↵They asked me to tell you that.
+[IM0805-0100] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: なーんも思っとらんし、↵興味ないって言うてましたよ。
+EN: They think nothing of you and↵said they've no interest.
+[IM0805-0101] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: なーんも思っとらんし、↵興味ないって言うてたよ。
+EN: They think nothing of you and↵said they've no interest.
+[IM0805-0102] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あなたには興味がないって。↵そう伝えるように言われました。
+EN: They've no interest in you.↵They asked me to tell you that.
+[IM0805-0103] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あなたには興味がないって。↵そう伝えるように言われたよ。
+EN: They've no interest in you.↵They asked me to tell you that.
+[IM0805-0104] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あなたの事、興味がないからと、↵そう言ってましたよ。
+EN: They said they've no interest↵in you. That's what they said.
+[IM0805-0105] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 君の事、興味がないからと、↵そう言ってたよ。
+EN: They said they've no interest↵in you. That's what they said.
+[IM0805-0107] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: ああ、↵何か気に障るって…。↵そう言ってましたけど。
+EN: Ah,↵something about you getting↵on their nerves...$nThat's what they said, though.
+[IM0805-0108] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ああ、↵何か気に障るって…。↵そう言ってたけど。
+EN: Ah, something about you↵getting on their nerves...↵That's what they said.
+[IM0805-0109] Asuka -> anyone
+JP: え～と、↵苦々しく目障りだって、↵そんな事言ってたわね。
+EN: Um, they said you're a↵bitter eyesore, something↵like that.
+[IM0805-0110] Rei -> anyone
+JP: 気に障ると言ってたわ、↵あなたの事を…。
+EN: They said you get on↵their nerves…
+[IM0805-0111] Misato -> Gendo / Fuyutsuki
+JP: ま、ありのまま伝えると、↵目障りだとか言ってましたね。
+EN: Well, to convey it as-is,↵they said something like↵you're an eyesore, huh.
+[IM0805-0112] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ま、ありのまま伝えると、↵目障りだとか言ってたわね。
+EN: Well, to put it plainly,↵they said you're an eyesore.
+[IM0805-0113] Gendo -> anyone
+JP: お前の事が目障りだと、↵そう言っていた。
+EN: They said you're an↵eyesore.
+[IM0805-0114] Fuyutsuki -> anyone
+JP: 君の事が、気に障ると言っていたな。↵まあ、私も伝えてよいものか↵迷ったんだが。
+EN: They said you get on↵their nerves. I hesitated↵to pass it on, though.
+[IM0805-0115] Ritsuko -> Gendo / Fuyutsuki
+JP: あなたの事が気に障るんだと、↵そう言ってました。
+EN: They said you get on their nerves.↵That's what they said.
+[IM0805-0116] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あなたの事が気に障るんだと、↵そう言ってたわよ。
+EN: They said you get on↵their nerves.
+[IM0805-0117] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あなたが気に障るって、↵そう聞きました。
+EN: I heard you get on↵their nerves.
+[IM0805-0118] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あなたが気に障るって、↵そう聞いたわ。
+EN: I heard you get on↵their nerves.
+[IM0805-0119] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: それが…、あなたが気に障るとか↵言ってましたよ…。
+EN: That's the thing...they said↵you get on their nerves...
+[IM0805-0120] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: それが…、君が気に障るとか↵言ってたよ…。
+EN: Well... they said you↵get on their nerves...
+[IM0805-0121] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: 目障りだ。↵きっぱりそう言ってましたね。
+EN: You're an eyesore.↵They said it flatly.
+[IM0805-0122] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 目障りだ。↵きっぱりそう言ってたね。
+EN: You're an eyesore.↵They said it flat out.
+[IM0805-0123] Kaji -> Gendo / Fuyutsuki
+JP: あなたが気に障るんだそうです。↵ま、私の口を借りて↵伝えたかったようですね。
+EN: Apparently you get on their↵nerves. Well, they seem$n↵to have wanted to tell↵you through my mouth, huh.
+[IM0805-0124] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 君が気に障るんだそうだ。↵ま、俺の口を借りて↵伝えたかったみたいだね。
+EN: Apparently you get on their↵nerves. Well, seems they↵wanted to tell you through me.
+[IM0805-0125] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 言いにくいんですけど、↵あなたの事が、↵目障りだと言ってました。
+EN: It's hard to say, but↵they said you're↵an eyesore.
+[IM0805-0126] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 言いにくいんだけど、↵あなたの事が、↵目障りだと言ってたわ。
+EN: It's hard to say, but↵they said you're↵an eyesore.
+[IM0805-0127] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そのまま伝えますよ…。↵お前、気に障るんじゃー、↵とか言うてましたよ。
+EN: I'll pass it along as-is...↵'You get on my nerves,'↵is what they said.
+[IM0805-0128] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そのまま伝えるけどよ…。↵気に障るんじゃー！！↵って言うてたわ。
+EN: I'll pass it along as-is...↵'You get on my nerves!!'↵is what they said.
+[IM0805-0129] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 目障りなんだって、↵それを伝えるようにって↵言われたんです。
+EN: They said you're an eyesore,↵and asked me to pass that on.
+[IM0805-0130] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 目障りだって、↵それを伝えるようにって↵言われたんだ。
+EN: They said you're an eyesore,↵and asked me to pass it on.
+[IM0805-0131] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あなたの事が気に障るそうですよ。↵ええ、そう言ってました。
+EN: You apparently get↵on their nerves. Yes,↵that's what they said.
+[IM0805-0132] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 君の事が気に障るそうだよ。↵確かにそう言ったんだ。
+EN: You apparently get on their↵nerves. They definitely said so.
+[IM0805-0134] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 嫌いって。↵さらっとそう言ってましたよ。
+EN: That they hate you.↵They said it just casually.
+[IM0805-0135] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 嫌いって。↵さらっとそう言ってたよ。
+EN: That they hate you.↵They said it just like that.
+[IM0805-0136] Asuka -> anyone
+JP: 確か～、↵アンタなんか大嫌い。↵…って言ってたわね。
+EN: Let's see~,↵"I hate you."↵…is what they said.
+[IM0805-0137] Rei -> anyone
+JP: 嫌いと言ってたわ、↵あなたの事を…。
+EN: They said they dislike↵you…
+[IM0805-0138] Misato -> Gendo / Fuyutsuki
+JP: ああ、あなたの事は…嫌いだと↵そう言ってましたっけ。
+EN: Ah, that they...dislike you,↵that's what they said, I think.
+[IM0805-0139] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ああ、あなたの事は大嫌い。↵そう言ってたっけ。
+EN: Ah, they said they can't↵stand you. That's what they said.
+[IM0805-0140] Gendo -> anyone
+JP: お前の事が嫌いだと、↵そう言っていた。
+EN: They said they dislike↵you.
+[IM0805-0141] Fuyutsuki -> anyone
+JP: 君の事を嫌いといっていた。↵いやね、私はそう伝えるように↵言われたんだよ。
+EN: They said they dislike↵you. I was just told to↵pass it on.
+[IM0805-0142] Ritsuko -> Gendo / Fuyutsuki
+JP: あなたの事が、↵嫌いだと言ってましたよ。
+EN: They said they dislike↵you.
+[IM0805-0143] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あなたの事は、↵嫌いって言ってたわよ。
+EN: They said they↵dislike you.
+[IM0805-0144] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あなたが嫌いだと、↵そう聞きました。
+EN: I heard↵they hate you.
+[IM0805-0145] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あなたが嫌いだと、↵そう聞いたわ。
+EN: I heard↵they hate you.
+[IM0805-0146] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: それが…、あなたが嫌いとか↵言ってましたよ…。
+EN: That's the thing...they said they↵hate you...
+[IM0805-0147] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: それが…、君が嫌いとか↵言ってたよ…。
+EN: Well... they said they↵dislike you...
+[IM0805-0148] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: あのー、嫌いだとか何とか…。↵そう伝えるように言われましたけど。
+EN: Um, that they hate you↵or something... I was↵told to pass that along.
+[IM0805-0149] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あのー、嫌いだとか何とか…。↵そう伝えるように言われたんだけど。
+EN: Umm, that they dislike you↵or something... That's what↵I was told to tell you.
+[IM0805-0150] Kaji -> Gendo / Fuyutsuki
+JP: あなたの事が嫌い。↵そう言ってましたね。
+EN: They dislike you.↵That's what they said, huh.
+[IM0805-0151] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 君の事が嫌い。↵確か、そう言ってたね。
+EN: That they dislike you.↵Yeah, that's what they said.
+[IM0805-0152] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 言いにくいんですけど、↵あなたの事が嫌いだと言ってました。
+EN: It's hard to say, but↵they said they hate you.
+[IM0805-0153] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 言いにくいんだけど、↵あなたの事が嫌いだと言ってたわ。
+EN: It's hard to say, but↵they said they hate you.
+[IM0805-0154] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そのまま伝えますけど…。↵何か嫌いやー、↵とか言うてましたよ。
+EN: I'll pass it along as-is...↵'I just hate them,'↵is what they said.
+[IM0805-0155] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そのまま伝えるけど…。↵何か嫌いやー！↵とか言うてたわ。
+EN: I'll pass it along as-is...↵'I just hate them!'↵is what they said.
+[IM0805-0156] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あなたが嫌い。↵それを伝えるようにって↵言われたんです。
+EN: They hate you.↵They asked me to↵pass that along.
+[IM0805-0157] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あなたが嫌い。↵それを伝えるようにって↵言われたんだ。
+EN: They hate you.↵They asked me to↵pass that along.
+[IM0805-0158] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あなたの事が嫌いだそうですよ。↵ええ、そう言ってました。
+EN: They apparently hate you.↵Yes, that's what they said.
+[IM0805-0159] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 君の事が嫌いだそうだよ。↵確かにそう言ったんだ。
+EN: They apparently hate you.↵They definitely said so.
+[IM0805-0161] Shinji -> anyone
+JP: 何でも、気をつけるようにって。↵詳しくはわからないけど…。
+EN: They said to be careful.↵I don't know the details…
+[IM0805-0162] Asuka -> anyone
+JP: 気をつけるようにって。↵相当ヤバイ事でも↵あったんじゃないかしら？
+EN: They said to be careful.↵Maybe something quite↵bad happened?
+[IM0805-0163] Rei -> anyone
+JP: しばらく、行動に気をつけるように↵言ってたわ…。
+EN: They said to watch your↵actions for a while…
+[IM0805-0164] Misato -> Gendo / Fuyutsuki
+JP: 何か、大層心配して、↵気をつけるようにと言って↵ましたけど…。
+EN: They were very worried and said↵to be careful, though...
+[IM0805-0165] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 何か、大層心配して、↵気をつけるようにと言っていたわ…。
+EN: They seemed quite worried,↵and told you to be careful...
+[IM0805-0166] Gendo -> anyone
+JP: お前の身を案じていた。↵気をつけるようにと。
+EN: They worried for you.↵Said to be careful.
+[IM0805-0167] Fuyutsuki -> anyone
+JP: 君の事を気にかけていたよ。↵何があったのかは知らんが、↵気をつけるようにと言っていた。
+EN: They cared about you.↵Don't know what happened,↵but said to be careful.
+[IM0805-0168] Ritsuko -> Gendo / Fuyutsuki
+JP: 気をつけられるようにと↵言っていました。↵何かまずい事でも…？
+EN: They said to be careful.↵Something bad going on...?
+[IM0805-0169] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 気をつけるようにって↵言ってたわよ。↵あなた、何かしたの？
+EN: They told me to tell you↵to be careful.↵Did you do something?
+[IM0805-0170] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 今後しばらく、↵目立つ行動はしないようにと↵言ってました。
+EN: They said not to do anything↵that stands out for a while↵going forward.
+[IM0805-0171] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 今後しばらく、↵目立つ行動はしないようにと↵言ってたわ。
+EN: They said not to do anything↵that stands out for a while↵going forward.
+[IM0805-0172] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: とても心配しながら、この先↵気をつけるように伝えてくれって↵言われたんですよ…。
+EN: They were very worried and↵asked me to tell you to be↵careful going forward...
+[IM0805-0173] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: とても心配しながら、この先↵気をつけるように伝えてくれって↵言われたんだよ…。
+EN: While being very worried,↵they told me to tell you to↵be careful going forward...
+[IM0805-0174] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: 深くは聞いてないんですけど、↵何でも気をつけるようにって↵言ってました。
+EN: I didn't ask deeply, but they said↵to be careful about everything.
+[IM0805-0175] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 深くは聞いてないんだけど、↵何でも気をつけるようにって↵言ってたよ。
+EN: I didn't ask in depth, but↵they said to be careful↵about everything.
+[IM0805-0176] Kaji -> Gendo / Fuyutsuki
+JP: お気をつけ下さいと。↵身に覚えがあるんじゃないですか？
+EN: They said to please be careful.↵Don't you have some idea why?
+[IM0805-0177] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 気をつけるようにってね。↵何か身に覚えがあるんじゃないか？
+EN: Told you to be careful. Don't you↵have some idea what it's about?
+[IM0805-0178] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 気をつけるように伝えてくれって。↵…何の事かは、知りませんけど。
+EN: They said to tell you to↵be careful. ...I don't know↵what it's about, though.
+[IM0805-0179] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 気をつけるように伝えてくれって。↵…何の事かは知らないけれど。
+EN: They said to tell you to↵be careful. ...I don't know↵what it's about, though.
+[IM0805-0180] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そういえば、↵何か焦ってた感じでしたわ…。↵まあ、気をつけてくれって事ですわ。
+EN: Come to think of it, they seemed↵kind of panicked...↵Well, it means be careful.
+[IM0805-0181] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そういえば、↵何か焦ってた感じやった…。↵まあ、気をつけろって事やな。
+EN: Come to think of it, they seemed↵kind of panicked...↵Well, it means be careful.
+[IM0805-0182] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 何かやらかしたんでしょ？↵気をつけてーとか、↵言ってましたよ。
+EN: You did something, right?↵They said 'be careful' or↵such.
+[IM0805-0183] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ひょっとして、↵何かやらかしたんでしょ？↵気をつけてーとか、言ってたよ。
+EN: Could it be you did↵something?↵They said 'be careful' or such.
+[IM0805-0184] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 今後の行動に↵気をつけるように言ってました。↵僕もそうした方がいいと思います。
+EN: They said to be careful with your↵actions going forward.↵I think you'd do well to, too.
+[IM0805-0185] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 今後の行動に↵気をつけるよう言ってたよ。↵僕もそうした方がいいと思う。
+EN: They said to be careful with your↵actions going forward.↵I think you'd do well to, too.
+
+### IM0806  ありがと   [Conversation]
+[IM0806-0001] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そうですか。↵わざわざありがとうございます。
+EN: I see. Thank you for↵going out of your way.
+[IM0806-0002] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: わかったよ、ありがとう。
+EN: Got it, thank you.
+[IM0806-0004] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そう、伝えてくれてありがとう。
+EN: I see, thanks for telling me.
+[IM0806-0006] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そう、↵ありがとう…。
+EN: I see,↵thank you...
+[IM0806-0007] Misato -> Gendo / Fuyutsuki
+JP: 承知しました。↵わざわざ、ありがとうございます。
+EN: Understood. Thank you for↵going out of your way.
+[IM0806-0008] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ＯＫ、↵ありがとう。
+EN: OK,↵thanks.
+[IM0806-0009] Gendo -> anyone
+JP: わかった、↵そう言っていたんだな。
+EN: Got it, so that's what↵they said.
+[IM0806-0010] Fuyutsuki -> anyone
+JP: そうか、↵わざわざ済まないね。
+EN: I see, sorry to trouble↵you.
+[IM0806-0011] Ritsuko -> Gendo / Fuyutsuki
+JP: そうですか。↵ありがとうございました。
+EN: I see.↵Thank you very much.
+[IM0806-0012] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: わかったわ、ありがとう。
+EN: I understand, thank you.
+[IM0806-0013] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: ああ、そうですか。↵ありがとうございます。
+EN: Ah, is that so.↵Thank you.
+[IM0806-0014] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ふうん、わかったわ。↵ありがとう。
+EN: Hmm, understood.↵Thank you.
+[IM0806-0015] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: じゃあ、わかりました。↵ありがとうございます。
+EN: Then, understood.↵Thank you.
+[IM0806-0016] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: じゃあ、わかったよ。↵ありがとう。
+EN: Well then, got it.↵Thank you.
+[IM0806-0018] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ああ、わざわざありがとう…。
+EN: Ah, thanks for going↵out of your way...
+[IM0806-0020] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そうか、↵ありがとう。
+EN: I see,↵thanks.
+[IM0806-0021] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: わかりました。↵どうも、ありがとうございました。
+EN: Understood.↵Thank you very much.
+[IM0806-0023] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: ああ、わかりました。↵どうも、ありがとうございます。
+EN: Ah, understood.↵Thank you.
+[IM0806-0024] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: おお、そうか。↵わかったわ、ありがとさん。
+EN: Oh, I see.↵Got it, thanks.
+[IM0806-0025] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そうなんですか。↵あの、じゃあ、↵ありがとうございました。
+EN: Is that so.↵Um, then,↵thank you very much.
+[IM0806-0026] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そうなんだ。↵じゃ、サンキュウ。
+EN: I see.↵Well, thanks.
+[IM0806-9229] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そうなんだ。↵じゃ、サンキュウ。
+EN: Come on, I'll go↵with you to the cage.
+[IM0806-0027] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そうですか…、わかりました。↵ありがとうございます。
+EN: I see... understood.↵Thank you.
+[IM0806-0028] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そう、わかったよ。↵ありがとう…。
+EN: I see, got it.↵Thank you...
+
+### IM0807  あっそ   [Conversation]
+[IM0807-0001] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: ああ、そうですか…。
+EN: Ah, is that so...
+[IM0807-0002] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あっそう。
+EN: Oh, okay.
+[IM0807-0004] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: …あっそ。
+EN: ...Oh, I see.
+[IM0807-0008] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あっそーなの。
+EN: Oh, is that so.
+[IM0807-0014] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あら、そう。
+EN: Oh, is that so.
+[IM0807-0018] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あっそーかい。
+EN: Oh, is that so.
+[IM0807-0020] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あー、そうかい。
+EN: Ah, is that right.
+[IM0807-0022] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あっそう、そうなんだ。
+EN: Oh really, I see.
+[IM0807-0023] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: …あっ、そーですか。
+EN: ...Ah, is that so.
+[IM0807-0024] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ああ、そうかよ。
+EN: Ah, is that so.
+[IM0807-0025] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: へえ、そうですか…。
+EN: Huh, is that so...
+[IM0807-0026] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あっそ、それだけかな？
+EN: Oh really, is that all?
+[IM0807-0028] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ああ、そう…。
+EN: Ah, I see...
+
+### IM0809  こんな資料が…   [Conversation]
+[IM0809-0001] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あの…、以前頼まれたもので、↵こんなものを見つけたんですけど。
+EN: Um... about what you↵asked before, I found↵something like this.
+[IM0809-0002] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あの…、以前頼まれたもので、↵こんなものを見つけたんだ…。
+EN: Um... about what you↵asked before, I found↵something like this...
+[IM0809-0003] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: シッ…！！↵ちょっと、すごい資料↵手に入れましたよ！
+EN: Shh...!!↵Hey, I got hold of some↵amazing material!
+[IM0809-0004] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ねぇねぇ、↵ほら、前に頼んだアレなんだけど。↵すごーい資料が出てきたのよ。
+EN: Hey hey,↵about that thing you asked before.↵Amazing material turned up.
+[IM0809-0005] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 頼まれていたものの資料を↵入手しました。↵これを、お渡しします。
+EN: I obtained the materials for what↵you asked for.↵I'll hand this to you.
+[IM0809-0006] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 前に頼まれた情報を入手したの。↵今から渡すわ。
+EN: I got the info you asked for↵before. I'll hand it over now.
+[IM0809-0007] Misato -> Gendo / Fuyutsuki
+JP: これが、以前頼まれていたものの↵資料です。↵見て下さい。
+EN: This is the material for what you↵asked before.↵Look at it, please.
+[IM0809-0008] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: …見て。↵これが、あなたが以前頼んだものよ。↵とんでもない資料だわ。
+EN: ...Look.↵This is what you asked for before.↵It's incredible material.
+[IM0809-0009] Gendo -> anyone
+JP: こんな資料が出てきた。
+EN: Such documents turned up.
+[IM0809-0010] Fuyutsuki -> anyone
+JP: ああ、君に渡そう。↵…こんな資料が出てきたんだ。↵見てみるといい。
+EN: Ah, let me give you this.↵…These documents turned↵up. Take a look.
+[IM0809-0011] Ritsuko -> Gendo
+JP: 司令…、↵こんな資料が出てまいりましたが…。
+EN: Commander…↵these documents have come up…
+[IM0809-0012] Ritsuko -> Fuyutsuki
+JP: 副司令…、↵こんな資料が出てまいりましたが…。
+EN: Sub-Commander…↵these documents have come up…
+[IM0809-0013] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ほら、↵こんな資料が出てきたわ。↵目を通してみて。
+EN: Here,↵this is what turned up.↵Take a look.
+[IM0809-0014] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: これ、以前頼まれていたものです。↵こんな資料が手に入りました。
+EN: This is what you asked for before.↵I got hold of these materials.
+[IM0809-0015] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: これ、あなたが以前頼んだヤツよ。↵こんな資料が手に入ったの。
+EN: This is the thing you↵asked for before. I got↵hold of these materials.
+[IM0809-0016] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: あの情報が手に入りました。↵…これです。↵この資料を見ていただければ…。
+EN: I got hold of that info.↵...This is it.↵If you'd look at this material...
+[IM0809-0017] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あの情報が手に入ったんだ。↵…ほら、これだよ。↵この資料を見ればわかる。
+EN: I got that information. ...Here,↵this is it. You'll understand↵if you look at this material.
+[IM0809-0018] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: この資料を…。↵頼まれていた情報を↵入手したんですよ…。
+EN: This material...↵I obtained the info you↵asked for...
+[IM0809-0019] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ほら、この資料を…。↵頼まれていた情報が手に入ったよ。
+EN: Here, this material... I got↵hold of the info you asked for.
+[IM0809-0020] Kaji -> Gendo / Fuyutsuki
+JP: お約束のブツですよ。↵頼まれていたものは、↵この情報ですね？
+EN: It's the promised item.↵What you asked for is↵this info, right?
+[IM0809-0021] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そら、お約束のモノだ。↵確か、この情報でよかったよな？
+EN: Here, the thing I promised. This↵was the info you wanted, right?
+[IM0809-0022] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: この資料、やっとの事で↵手に入れたんです。↵…どうぞ。
+EN: I finally managed to get↵these materials.↵...Here.
+[IM0809-0023] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: この資料、やっとの事で↵手に入れたんだから…。↵…ハイ。
+EN: I finally managed to get↵these materials...↵...Here.
+[IM0809-0024] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: ワシに頼んでたでしょ？↵調べてほしい事があるって。↵ヘヘ、手に入れましたよ。
+EN: You asked me, right? That↵there was something to↵look into. Heh, I got it.
+[IM0809-0025] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ワシに頼んでたやろ？↵調べてほしい事があるって。↵ヘヘ、とうとう手に入れたで～。
+EN: You asked me, right? That↵there was something to look↵into. Heh, I finally got it~.
+[IM0809-0026] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: へへ、情報を入手してきましたよ。↵俺にだって、このくらい↵出来るんですから！
+EN: Heh, I got the info.↵Even I can do this much!
+[IM0809-0027] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: へへ、情報を入手してきたよ。↵俺にだって、このくらい↵出来るんだから！
+EN: Heh, I got the info.↵Even I can do this much!
+[IM0809-0028] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: いいものが手に入りましたよ。↵これを見て下さい…。
+EN: I got hold of something good.↵Please look at this...
+[IM0809-0029] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: いいものが手に入ったんだ。↵これを見てよ。
+EN: I got hold of something good.↵Look at this.
+
+### IM0810  資料、ありがとう   [Conversation]
+[IM0810-0001] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 本当だ…。↵すごい、ありがとうございます！
+EN: It's true...↵Amazing, thank you!
+[IM0810-0002] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: すごいや…。↵これが欲しかったんだ、↵ありがとう。
+EN: Amazing...↵This is what I wanted,↵thank you.
+[IM0810-0003] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: さっすが！！↵…ありがとうございます！！
+EN: As expected!!↵...Thank you!!
+[IM0810-0004] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: やるじゃん！！↵サンキュー！　ありがとね！！
+EN: Nice!!↵Thanks! Thank you!!
+[IM0810-0005] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 本当に、ありがとうございます。
+EN: Really, thank you very much.
+[IM0810-0008] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ありがとう、↵あなたには感謝するわ。
+EN: Thank you,↵I'm grateful to you.
+[IM0810-0009] Gendo -> anyone
+JP: …ありがとう、すまない。
+EN: …Thank you, sorry.
+[IM0810-0010] Fuyutsuki -> anyone
+JP: 礼を言うよ。↵ありがとう…。
+EN: My thanks.↵Thank you…
+[IM0810-0011] Ritsuko -> Gendo / Fuyutsuki
+JP: ありがとうございます。↵どれだけお礼を言っても↵言い足りないくらいです。
+EN: Thank you.↵No amount of thanks would↵be enough.
+[IM0810-0012] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ありがとう、↵どれだけお礼を言っても↵言い足りないくらいよ…。
+EN: Thank you,↵no amount of thanks↵would be enough...
+[IM0810-0014] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 大丈夫だった…？↵これ、本当にありがとう。
+EN: Were you all right...? Thank↵you, truly, for this.
+[IM0810-0016] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 危険な事をさせたね…。↵でも、ありがとう。↵本当にありがとう…。
+EN: I made you do something↵dangerous... But, thank↵you. Thank you so much...
+[IM0810-0017] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: 手に入ったんですね…。↵すごい…、↵ありがとうございます！
+EN: You got hold of it...↵Amazing...↵thank you!
+[IM0810-0018] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 手に入れたんだ…。↵君、すごいね。↵…ありがとう！
+EN: I got it...↵You're amazing.↵...Thank you!
+[IM0810-0019] Kaji -> Gendo / Fuyutsuki
+JP: ああ、感謝します…。
+EN: Ah, I'm grateful...
+[IM0810-0020] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: すまない…、助かったよ。
+EN: Thanks...you were a big help.
+[IM0810-0021] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あの、↵これ、ありがとうございます！
+EN: Um, thank you very much for↵this!
+[IM0810-0022] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: すごいわ…どうやって…。↵これ、ありがとう…。
+EN: Amazing...how did you...↵This, thank you...
+[IM0810-0023] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: めっちゃ、感謝します！↵ありがとうございます！！
+EN: I'm super grateful!↵Thank you!!
+[IM0810-0024] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ホンマ！？↵やるな、お前～。↵ホンマ、感謝するわ。
+EN: Really!?↵Nice going, you~.↵Honestly, I'm grateful.
+[IM0810-0025] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あ、あの…、これ。↵ありがとうございます…。
+EN: Ah, um... this.↵Thank you very much...
+[IM0810-0026] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あ、あの…。↵ありがとう…。↵本当に大丈夫だった？
+EN: Ah, um...↵Thank you...↵Were you really okay?
+[IM0810-0027] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あの…、↵僕のためにありがとうございました。
+EN: Um...↵for my sake, thank you very much.
+[IM0810-0028] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あの…、↵僕のために、ありがとう…。
+EN: Um...↵for my sake, thank you...
+
+### IM0811  こんな情報が…   [Conversation]
+[IM0811-0001] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 情報を手に入れました…。↵耳を貸して下さい。
+EN: I got hold of info...↵Lend me your ear.
+[IM0811-0002] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 耳を貸して…。↵僕、情報を手に入れたんだ。
+EN: Lend me your ear...↵I got hold of some information.
+[IM0811-0003] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: …以前、頼まれていた情報を↵手に入れました。
+EN: ...I got the info you↵asked for before.
+[IM0811-0004] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: …アンタに調べといてって↵頼まれた情報、手に入れたわよ。
+EN: ...I got the info you asked me↵to look into.
+[IM0811-0005] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 以前、頼まれた情報です。↵今から話します…。
+EN: It's the info you asked for↵before. I'll tell you now...
+[IM0811-0006] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 情報を手に入れたの。↵今から、あなたに教えるわ…。
+EN: I got the info.↵I'll tell you now...
+[IM0811-0007] Misato -> Gendo / Fuyutsuki
+JP: …依頼された情報について↵調べてまいりました。
+EN: ...I looked into the info I was↵asked about.
+[IM0811-0008] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: アンタに頼まれたヤツ、↵調べてきたわよ。
+EN: I looked into that thing↵you asked me about.
+[IM0811-0009] Gendo -> anyone
+JP: お前が知りたかった事について↵話してやろう…。
+EN: Let me tell you about↵what you wanted to know…
+[IM0811-0010] Fuyutsuki -> anyone
+JP: 君が知りたいと思った真実を↵話してやろう…。
+EN: Let me tell you the truth↵you wished to know…
+[IM0811-0011] Ritsuko -> Gendo / Fuyutsuki
+JP: 私が知っている情報について↵お教えします…。↵そのままで、聞いて下さい。
+EN: I'll tell you the info I know...↵Listen just as you are, please.
+[IM0811-0012] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 今から私が知っている事を話すわ…。↵そのままで聞いてちょうだい。
+EN: I'll tell you what I know now...↵Just listen where you are.
+[IM0811-0013] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: …あの、↵こんな情報を手に入れたんです↵けど…。
+EN: ...Um,↵I got hold of info↵like this...
+[IM0811-0014] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あのね…、↵こんな情報が手に入ったのよ。
+EN: You see...↵I got hold of info like this.
+[IM0811-0015] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: 例の情報を手に入れましたよ…。
+EN: I got hold of that info...
+[IM0811-0016] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 例の情報を手に入れたよ。
+EN: I got hold of that information.
+[IM0811-0017] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: ああ、↵今から入手した情報について↵話します…。
+EN: Ah,↵I'll now tell you about the↵info I obtained...
+[IM0811-0018] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ああ、あのさ、↵今から入手した情報について↵君に話すよ。
+EN: Ah, hey,↵I'll tell you now about the↵info I obtained.
+[IM0811-0019] Kaji -> Gendo / Fuyutsuki
+JP: …ああ、↵知りたかった情報というのは、↵こういう話でしたかね…？
+EN: ...Ah, was the info you wanted↵to know a story like↵this, I wonder...?
+[IM0811-0020] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: …君が知りたかった情報というのは、↵こいつの事かな…？
+EN: ...Is this the info↵you wanted to know...?
+[IM0811-0021] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あの、私なりに調べてみました…、↵それで、情報を手に入れる事が↵出来たんです。
+EN: Um, I looked into it↵my own way... and I↵managed to get some info.
+[IM0811-0022] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ねぇ、情報を手に入れたのよ。↵聞いてくれる？
+EN: Hey, I got hold of info.↵Will you hear it?
+[IM0811-0023] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あの、わかりましたよ！↵以前、調べて欲しいって言ってた、↵アレですわ。
+EN: Um, I figured it out! That↵thing you asked me to look into.
+[IM0811-0024] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: おい、わかったで！↵この前調べて欲しいって言うてた、↵アレの事や。
+EN: Hey, I figured it out! That↵thing you asked me to look into.
+[IM0811-0025] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 情報が手に入りましたよ。↵今から話しますね。
+EN: I got hold of info.↵I'll tell you now.
+[IM0811-0026] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 情報が手に入ったんだ。↵驚くなよ、今から話すからな！
+EN: I got hold of info. Don't be↵surprised, I'll tell you now!
+[IM0811-0027] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: …あなたに、僕の知っている事を↵話します。↵…いいですか？
+EN: ...I'll tell you what I know.↵...Ready?
+[IM0811-0028] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: …君に、僕が知っている事を話すよ。↵心して聞いてくれ。
+EN: ...I'll tell you what I know.↵Listen carefully.
+[IM0811-0030] Narration
+JP: $oに関する↵$pを教えた。
+EN: Taught the $p↵regarding $o.
+[IM0811-0031] Narration
+JP: $oに関する↵$pを知った。
+EN: Learned the $p↵regarding $o.
+
+### IM0812  情報、ありがとう   [Conversation]
+[IM0812-0001] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 貴重な情報、ありがとうございます。
+EN: Thank you for the valuable info.
+[IM0812-0002] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 貴重な情報ありがとう…。
+EN: Thanks for the valuable info...
+[IM0812-0003] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あの、大丈夫でしたか？↵すみません、ありがとうございます。
+EN: Um, were you okay?↵Sorry, and thank you.
+[IM0812-0004] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 大丈夫だったの？↵ごめん、情報ありがとう…。
+EN: Were you okay?↵Sorry, thanks for the info...
+[IM0812-0005] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: …そうなんですか。↵情報、ありがとうございました。
+EN: ...I see.↵Thank you for the info.
+[IM0812-0006] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: …そうなの。↵情報、ありがとう。
+EN: ...I see.↵Thanks for the info.
+[IM0812-0007] Misato -> Gendo / Fuyutsuki
+JP: お話していただいて↵ありがとうございます…。
+EN: Thank you for telling me...
+[IM0812-0008] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: お手柄よ。↵あなたすごいわ。↵本当にありがとう…。
+EN: Nice work.↵You're amazing.↵Thank you so much...
+[IM0812-0009] Gendo -> anyone
+JP: そうか、よくやってくれた。
+EN: I see, well done.
+[IM0812-0010] Fuyutsuki -> anyone
+JP: そうか、ありがとう。↵君には感謝するよ。
+EN: I see, thank you.↵I'm grateful to you.
+[IM0812-0011] Ritsuko -> Gendo / Fuyutsuki
+JP: そうだったんですか…。↵話していただいて、↵どうもありがとうございます…。
+EN: So that's how it was...↵Thank you very much for↵telling me...
+[IM0812-0012] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: …そうだったの。↵あなたに頼んで正解だったわ。↵ありがとう…。
+EN: ...So that's how it was.↵I was right to ask you.↵Thank you...
+[IM0812-0013] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: …貴重な情報、↵教えていただいて、感謝します。
+EN: ...Thank you for telling me↵such valuable info.
+[IM0812-0014] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ありがとう。↵あなたならきっと出来ると↵思っていたわ。
+EN: Thank you.↵I knew you could do it.
+[IM0812-0015] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: …わかりました。↵今の情報は、決して↵他言いたしません。
+EN: ...Understood.↵I'll never tell anyone this info.
+[IM0812-0016] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: おどろいた…、↵どこでそんな情報を…。↵感謝するよ、本当にありがとう。
+EN: I'm surprised...↵Where did you get such info...↵I'm grateful, thank you so much.
+[IM0812-0017] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: あの…、↵本当に良かったんですか？↵どうもありがとうございます！！
+EN: Um...↵was it really okay?↵Thank you so much!!
+[IM0812-0018] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ありがとう、↵礼は今度にでもするよ。
+EN: Thanks,↵I'll repay you sometime.
+[IM0812-0019] Kaji -> Gendo / Fuyutsuki
+JP: そうですか…。↵真実を話していただいて、↵ありがとうございます…。
+EN: I see...↵Thank you for telling me↵the truth...
+[IM0812-0020] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: すまない…。↵君には感謝するよ。
+EN: Sorry...↵I'm grateful to you.
+[IM0812-0021] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: …ありがとうございます。↵絶対、他には喋りません。
+EN: ...Thank you. I absolutely↵won't tell anyone else.
+[IM0812-0022] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そうだったの…。↵大丈夫、他には絶対喋らないわ。
+EN: So that's how it was... Don't↵worry, I won't tell anyone else.
+[IM0812-0023] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: …そうですか。↵ワシみたいな子供にも、↵真剣に話してくれて、感謝します。
+EN: ...I see.↵Thank you for talking seriously↵to a kid like me.
+[IM0812-0024] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そうか…、↵ホンマ、すまんかったな。↵…教えてくれて、ありがとう。
+EN: I see...↵really, sorry about that.↵...Thanks for telling me.
+[IM0812-0025] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あの、ありがとうございます。↵こんな俺なんかに↵話してくれるなんて…。
+EN: Um, thank you very much.↵To think you'd talk to↵someone like me...
+[IM0812-0026] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 本当は無理だと思っていたんだ。↵ありがとう。
+EN: I honestly thought it'd↵be impossible. Thank you.
+[IM0812-0027] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そうですか…。↵話していただいて↵ありがとうございます。
+EN: I see...↵Thank you for telling me.
+[IM0812-0028] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: …ありがとう。↵君なら、僕に真実を話してくれると↵思っていたんだ…。
+EN: ...Thank you.↵I knew you'd tell me↵the truth...
+[IM0812-0029] Pen Pen -> anyone
+JP: グェ！！　グァ！！
+EN: Gweh!! Gwah!!
+
+### IM0813  何か話をして   [Conversation]
+[IM0813-0001] Shinji -> Ritsuko
+JP: ねぇ、リツコさん…。↵何か話を聞かせてくれませんか？$n↵何か、何でもいいですから…。
+EN: Hey, Ritsuko…↵Could you tell me a story?$n↵Anything, anything at all…
+[IM0813-0002] Asuka -> Ritsuko
+JP: あーぁ、ここからも出られないし、↵エヴァにも乗れないし、↵タイクツだわ。$n↵ねえ、何か話でもして下さいよ。
+EN: Ahh, I can't leave this place,↵I can't ride the Eva,↵I'm bored.$n↵Hey, tell me a story or something.
+[IM0813-0003] Rei -> Ritsuko
+JP: 赤木博士、気分を変えて、↵何か話をしてみたら↵いいと思います。
+EN: Dr. Akagi, why not↵change your mood and try↵talking about something.
+[IM0813-0004] Misato -> Ritsuko
+JP: もちっと気を楽にしてさ…。↵そうだ、アンタ何か話でもしてよ。
+EN: Relax a little more, you↵know… That's right, tell↵me a story or something.
+[IM0813-0005] Gendo -> Ritsuko
+JP: 赤木くん、言いたい事はないのか？
+EN: Akagi, isn't there↵anything you want to say?
+[IM0813-0006] Fuyutsuki -> Ritsuko
+JP: そうだね、君の話でも↵何か聞いておこうか…。
+EN: Right, shall I hear a story↵from you or something…
+[IM0813-0007] Maya -> Ritsuko
+JP: 先輩…。↵先輩には、以前↵何があったんですか？
+EN: Senpai…↵What happened to you↵before, Senpai?
+[IM0813-0008] Hyuga -> Ritsuko
+JP: そういえば、赤木博士って↵過去にどんな事があったんですか？
+EN: Come to think of it, what↵kind of things happened↵in your past, Dr. Akagi?
+[IM0813-0009] Aoba -> Ritsuko
+JP: そうだ、何か話をして下さい。↵出来たら、明るい話が↵いいんですけど…。
+EN: That's right, tell me a story.↵If you can, I'd like↵a cheerful one, though…
+[IM0813-0010] Kaji -> Ritsuko
+JP: リッちゃん、↵何か話してくれないか…？↵急にね、そんな気分になったんだ。
+EN: Ritsu, won't you tell↵me a story…? I suddenly↵got in that kind of mood.
+[IM0813-0011] Toji -> Ritsuko
+JP: ワシ、恐いんですわ。↵何か、気の紛れる話でもして↵下さいよ。
+EN: I'm scared.↵Tell me a story to take↵my mind off it.
+[IM0813-0012] Kaworu -> Ritsuko
+JP: 僕、あなたの事をもっと知りたいな。↵何か話してくれますか？
+EN: I want to know more about you.↵Will you tell me a story?
+
+### IM0814  おしゃべりして気分転換する   [Conversation]
+[IM0814-0001] Ritsuko -> Gendo / Fuyutsuki
+JP: そうですね、↵…少し、気分転換でもしましょうか。
+EN: Right,↵...shall we change the mood a bit?
+[IM0814-0002] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu
+JP: そうね、↵ちょっと気分転換でもしようかしら。
+EN: You're right, maybe I'll do↵something for a change of pace.
+[IM0814-0003] Narration
+JP: $aと$bは、↵ひとときのあいだ会話した。
+EN: $a and $b↵conversed for a while.
+
+### IM0815  話さない   [Conversation]
+[IM0815-0001] Ritsuko -> Gendo / Fuyutsuki
+JP: 何も…、↵私からお話する事はありません。
+EN: There's nothing...↵for me to tell you.
+[IM0815-0002] Ritsuko -> Misato / Kaji
+JP: こんな時に話す事なんて、↵何も無いわよ…。
+EN: There's nothing to talk about↵at a time like this...
+[IM0815-0003] Ritsuko -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu
+JP: …そんな事聞いてどうするの？↵今、そんな事を考える余裕は↵ないわ…。
+EN: ...What are you going to do↵knowing that? I don't have$n↵the luxury to think about↵such things right now...

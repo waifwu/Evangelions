@@ -1,0 +1,23 @@
+#pragma once
+
+#include <cstddef>
+#include <cstdint>
+#include <span>
+#include <string>
+
+// The game's files. On the phone they lie in the app's own APK, under assets/game and not compressed, and are read right
+// there: nothing is unpacked, and nothing is on the phone twice. The tests on the Mac may give a folder instead.
+namespace eva2 {
+// An APK or a folder. Set before anything is loaded; false if there is no such thing or a file in it is compressed.
+bool set_data(const std::string &path);
+
+struct Place {
+    int file = -1; // to read from; it stays open
+    std::uint64_t start = 0, size = 0;
+};
+// Where a file of the game is, e.g. "disc/PSP_GAME/PARAM.SFO"; its `file` is -1 if there is none.
+Place find_file(const std::string &name);
+bool read_file(const Place &place, std::uint64_t from, std::size_t size, std::uint8_t *to);
+// All of a file, mapped for as long as the app runs; empty if there is none.
+std::span<const std::uint8_t> map_file(const std::string &name);
+} // namespace eva2

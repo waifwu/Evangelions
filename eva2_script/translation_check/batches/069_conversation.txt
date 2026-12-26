@@ -1,0 +1,1072 @@
+### IM0636  いらない   [Conversation]
+[IM0636-0001] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: …いりません。
+EN: ...I don't need it.
+[IM0636-0002] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: …僕は、いらないよ。
+EN: ...I don't need it.
+[IM0636-0004] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: …いらないわ。
+EN: ...I don't need it.
+[IM0636-0006] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: …いらない。
+EN: …Don't want it.
+[IM0636-0007] Misato -> Gendo / Fuyutsuki
+JP: いりません。
+EN: I don't need it.
+[IM0636-0008] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: いらないわよ。
+EN: I don't want it.
+[IM0636-0009] Gendo -> anyone
+JP: …いらん。
+EN: ...Don't need it.
+[IM0636-0010] Fuyutsuki -> anyone
+JP: …いらんよ。
+EN: …Don't want it.
+[IM0636-0012] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: …いらないわよ。
+EN: ...I don't want it.
+[IM0636-0013] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: いりません！
+EN: I don't want it!
+[IM0636-0014] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: いらないわ！
+EN: I don't want it!
+[IM0636-0015] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: いりませんよ。
+EN: I don't need it.
+[IM0636-0016] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 僕は、いらないよ。
+EN: I don't need it.
+[IM0636-0017] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: いえ、いりません。
+EN: No, I don't need it.
+[IM0636-0018] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: いらないよ。
+EN: I don't need it.
+[IM0636-0019] Kaji -> Gendo / Fuyutsuki
+JP: 結構です。
+EN: No thanks.
+[IM0636-0022] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: いらないわ。
+EN: I don't want it.
+[IM0636-0023] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あ、いりません。
+EN: Ah, I don't want it.
+[IM0636-0024] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: いらんわ。
+EN: I don't want it.
+[IM0636-0025] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 俺、いりません。
+EN: I don't want it.
+[IM0636-0026] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 俺、いらない。
+EN: I don't want it.
+[IM0636-0028] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: いらないよ…。
+EN: I don't want it...
+
+### IM0637  プレゼント   [Conversation]
+[IM0637-0001] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: これは、僕からのプレゼントですよ。
+EN: This is a present from me.
+[IM0637-0002] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: これはね、僕からのプレゼント。
+EN: This is a present from me.
+[IM0637-0003] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: ハイ、これは私からの↵プレゼントです。
+EN: Yes, this is a present↵from me.
+[IM0637-0004] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ハイ、私からのプレゼントよ。
+EN: Here, a present from me.
+[IM0637-0005] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: プレゼントです。↵受け取って下さい。
+EN: It's a present.↵Please take it.
+[IM0637-0006] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 私からのプレゼント。↵受け取ってくれる？
+EN: A present from me.↵Will you take it?
+[IM0637-0007] Misato -> Gendo / Fuyutsuki
+JP: これをですねー、↵プレゼントしちゃいます！
+EN: This here, I'm going to give↵it to you as a present!
+[IM0637-0008] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: これをね、↵あなたにプレゼントするわ。
+EN: This here,↵I'll give it to you as a present.
+[IM0637-0009] Gendo -> anyone
+JP: 私からのプレゼントだ。↵取っておくがいい。
+EN: A present from me.↵Keep it.
+[IM0637-0010] Fuyutsuki -> anyone
+JP: 私からのプレゼントだよ。↵受け取ってもらえるかな…？
+EN: A present from me.↵Will you accept it…?
+[IM0637-0011] Ritsuko -> Gendo / Fuyutsuki
+JP: プレゼントです。↵どうぞ、お受け取り下さい。
+EN: It's a present.↵Go ahead, take it, please.
+[IM0637-0012] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: プレゼントよ。↵受け取ってくれるかしら？
+EN: It's a present.↵Will you take it?
+[IM0637-0013] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: はい、どうぞ。↵私からのプレゼントです。
+EN: Here you go.↵It's a present from me.
+[IM0637-0014] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: はい、どうぞ。↵私からのプレゼントよ。
+EN: Here you go.↵It's a present from me.
+[IM0637-0016] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: これは、僕からのプレゼントだよ。
+EN: This is a present from me.
+[IM0637-0017] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: あの、プレゼントです。↵このまま受け取って下さい。
+EN: Um, it's a present.↵Take it as-is, please.
+[IM0637-0018] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: プレゼントだよ。↵君にもらって欲しいんだ。
+EN: It's a present.↵I want you to have it.
+[IM0637-0019] Kaji -> Gendo / Fuyutsuki
+JP: 私からのプレゼントです。↵お受け取り下さい。
+EN: It's a present from me.↵Take it, please.
+[IM0637-0020] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 俺からのプレゼントだ。↵気に入ってもらえたらいいが…。
+EN: It's a present from me.↵Hope you'll like it...
+[IM0637-0021] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: プレゼントです。↵もらって下さい！
+EN: It's a present.↵Please take it!
+[IM0637-0022] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: プレゼントよ。↵もらってくれるかしら？
+EN: It's a present.↵Will you take it?
+[IM0637-0023] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: ワシからのプレゼントですわ。↵もろたって下さい。
+EN: It's a present from me.↵Please take it.
+[IM0637-0024] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ワシからのプレゼント。↵もろてくれるか？
+EN: A present from me.↵Will you take it?
+[IM0637-0025] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: これ、欲しくないですか？↵ヘヘッ、プレゼントしますよ。
+EN: Don't you want this?↵Heheh, I'll give it to you.
+[IM0637-0026] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: これ、欲しくない？↵ほら、プレゼントするよ。
+EN: Don't you want this?↵Here, I'll give it to you.
+[IM0637-0027] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: これは僕からのプレゼントです。↵僕の気持ち、↵受け取ってもらえますか？
+EN: This is a present from me.↵Will you accept↵my feelings?
+[IM0637-0028] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: これは僕からのプレゼント。↵僕の気持ち、↵受け取ってもらえるかな？
+EN: This is a present from me.↵Will you accept↵my feelings?
+[IM0637-0029] Pen Pen -> anyone
+JP: グワァ～ァ、↵グァッグァッグァッ。$m↵ペンペンは、↵プレゼントをしたいようだ。
+EN: Gwaa~,↵gwack gwack gwack.$m↵Pen Pen wants to give↵a present.
+
+### IM0638  見せただけ   [Conversation]
+[IM0638-0001] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: ただ、↵見せたかっただけなんですけどね。
+EN: I just wanted to show it to↵you, that's all.
+[IM0638-0002] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ただ、↵見せたかっただけなんだけどね。
+EN: I just wanted to↵show it to you, though.
+[IM0638-0003] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: ですから、私のいいモノ↵見せたんですよ。
+EN: So, I showed you my good thing.
+[IM0638-0004] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: だから、見せたでしょ？↵私のいいモノ。
+EN: See, I showed you, right?↵My good thing.
+[IM0638-0005] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: …。$n↵見せたかっただけです。
+EN: ...$n↵I just wanted to show it to you.
+[IM0638-0006] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: …。$n↵ただ、見せたかっただけ。
+EN: ...$n↵I just wanted to show it to you.
+[IM0638-0007] Misato -> Gendo / Fuyutsuki
+JP: えーと、↵ちょっとお見せしたかっただけです。
+EN: Um, I just wanted to↵show it to you a bit.
+[IM0638-0008] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 何でもないの。↵見せたかっただけ～。
+EN: It's nothing.↵I just wanted to show you~.
+[IM0638-0009] Gendo -> anyone
+JP: 何だ？↵私は、いいものを見せると↵言っただろう…。
+EN: What?↵I said I'd show you↵something good…
+[IM0638-0010] Fuyutsuki -> anyone
+JP: いや、見せたからもういいよ。
+EN: No, I showed you, so↵that's enough.
+[IM0638-0011] Ritsuko -> Gendo / Fuyutsuki
+JP: ああ、見てもらいたかっただけ↵ですから。
+EN: Ah, I just wanted you to↵see it.
+[IM0638-0012] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ああ、これを見せたかっただけよ。
+EN: Ah, I just wanted↵to show you this.
+[IM0638-0013] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 見せるだけです。↵はい、おしまい！
+EN: Just showing it.↵There, done!
+[IM0638-0014] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 見せるだけよ。↵はい、おしまい！
+EN: Just showing it.↵There, done!
+[IM0638-0015] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: ですから、いいもの見せたじゃ↵ないですか。↵それだけですよ。
+EN: So, I showed you something good,↵didn't I.↵That's all.
+[IM0638-0016] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: だから、いいもの見せただろう？↵それだけなんだけど…。
+EN: See, I showed you something good,↵right? That's all it is, though...
+[IM0638-0017] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: あ、見せただけです。↵ですから、もういいですよ。
+EN: Ah, I just showed you.↵So, that's enough now.
+[IM0638-0018] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あ、コレは見せただけ。↵だから、もういいよ。
+EN: Ah, I just showed it to you.↵So, that's enough.
+[IM0638-0019] Kaji -> Gendo / Fuyutsuki
+JP: 一応、見せておこうと思いまして。↵ええ、お見せするだけです。
+EN: I thought I'd show it just in↵case. Yes, I'm just showing it.
+[IM0638-0020] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ちょっと、見せとこうと思って。↵ああ、見せるだけだよ。
+EN: Just thought I'd show it to you.↵Yeah, only showing.
+[IM0638-0021] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: エヘヘ、↵ちょっと、見せたかっただけです。
+EN: Ehehe,↵I just wanted to show it to you.
+[IM0638-0022] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: エヘヘ、↵ちょっと、見せたかっただけなの。
+EN: Ehehe,↵I just wanted to show it to you.
+[IM0638-0023] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: おっと、ここまで。↵ええモン見たでしょう？↵見せるだけですよ。
+EN: Whoa, that's it.↵You saw something good, right?↵Just showing it.
+[IM0638-0024] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: おっと、ここまでや。↵ええモン見たやろ、な？↵見せるだけや。
+EN: Whoa, that's as far as it goes.↵You saw something good, right?↵Just showing it.
+[IM0638-0025] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: ほら、誰かに見せたかったんですよ。↵見せるだけですけどね。
+EN: See, I wanted to show someone.↵Just showing it, though.
+[IM0638-0026] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ほら、誰かに見せたかったんだよ。↵見せるだけなんだけどね。
+EN: See, I wanted to show someone.↵Just showing it, though.
+[IM0638-0027] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: ただ、こいつを↵見せたかったんですよ。
+EN: I just wanted to show↵you this.
+[IM0638-0028] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ただ、こいつを↵見せたかっただけだよ。
+EN: I just wanted to show↵you this.
+[IM0638-0029] Pen Pen -> anyone
+JP: クァゥ、クァックァ。$m↵ペンペンは、↵得意げに見せびらかしている。
+EN: Kwau, kwack kwa.$m↵Pen Pen shows off proudly.
+
+### IM0639  はやっ！   [Conversation]
+[IM0639-0001] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: は、早いですね…。
+EN: Th-that's fast...
+[IM0639-0002] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: は、早いね…。
+EN: Th-that's fast...
+[IM0639-0003] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そ、そうですか。↵早いですねえ。↵よっぽど好きじゃないとか？
+EN: O-oh, is that so.↵That's fast, huh.↵Unless you really like it, maybe?
+[IM0639-0004] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そ、そう？↵早いわね。↵よっぽど好きじゃないとか。
+EN: R-really?↵That's fast.↵Unless you really like it, maybe.
+[IM0639-0005] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 即答ですね。
+EN: An instant answer.
+[IM0639-0006] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: …即答ね。
+EN: ...An instant answer.
+[IM0639-0007] Misato -> Gendo / Fuyutsuki
+JP: ええ？　早ッ…！↵いらないんですか？
+EN: Eh? So fast...!↵You don't want it?
+[IM0639-0008] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ええ？　早ッ…！↵いらない…っての？
+EN: Huh? That fast...!↵You don't...want it?
+[IM0639-0009] Gendo -> anyone
+JP: 早いな…。
+EN: That's quick…
+[IM0639-0010] Fuyutsuki -> anyone
+JP: そうか、…早いな。
+EN: I see… that's quick.
+[IM0639-0011] Ritsuko -> Gendo / Fuyutsuki
+JP: 早いですね…。
+EN: That's fast, huh...
+[IM0639-0012] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 早い…。
+EN: That was fast...
+[IM0639-0013] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: はやーい…。↵いらないんですか…。
+EN: That's fast...↵You don't want it...
+[IM0639-0014] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: はやーい…。↵そっか、いらないんだ。
+EN: That's fast...↵I see, you don't want it.
+[IM0639-0015] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: は、早い。↵そんなに言わなくっても…。
+EN: Th-that's fast. You don't↵have to say it like that...
+[IM0639-0016] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: は、早い。↵何も、そこまできっぱりと↵言わなくても。
+EN: Th-that's fast.↵You don't have to be↵so flat-out about it.
+[IM0639-0017] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: 早いっすねぇ…。
+EN: That's fast, huh...
+[IM0639-0018] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: …早いよ。↵そんなにいらないのかい？
+EN: ...That's fast.↵You don't want it that much?
+[IM0639-0019] Kaji -> Gendo / Fuyutsuki
+JP: 早い。↵はっきりしてますね。
+EN: Fast.↵You're decisive, huh.
+[IM0639-0020] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 早いな。↵いや、ハッキリしていて↵いいんじゃないか。
+EN: Fast.↵Well, being decisive↵is a good thing.
+[IM0639-0021] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: すごい…、早いですね。
+EN: Amazing... that's fast.
+[IM0639-0022] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: すごい…、早いわね。
+EN: Amazing... that's fast.
+[IM0639-0023] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: うわ！↵メッチャ早いですよ！
+EN: Whoa!↵Super fast!
+[IM0639-0024] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: うわ！↵メッチャ早いやんか！
+EN: Whoa!↵Super fast!
+[IM0639-0025] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: は、早い…！！↵びっくりしました。
+EN: F-fast...!!↵You startled me.
+[IM0639-0026] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: は、早い…！！↵びっくりした…。
+EN: F-fast...!!↵You startled me...
+[IM0639-0027] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 即答しましたね…。
+EN: An instant answer, huh...
+[IM0639-0028] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: すごい。即答だね。
+EN: Amazing. An instant answer.
+
+### IM0640  誰もやるなんていってないでしょ   [Conversation]
+[IM0640-0001] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 僕、あげるなんて↵言ってませんけど…。
+EN: I didn't say I'd give it↵to you, though...
+[IM0640-0002] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 僕、あげるなんて言ってないよ…。
+EN: I didn't say I'd give it to you...
+[IM0640-0003] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あら。↵いつ、あげるなんて↵言いましたっけ？
+EN: Oh.↵When did I say I'd↵give it to you?
+[IM0640-0004] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: はぁ？↵私アンタにやるなんて↵言ってないわよ！！
+EN: Huh?↵I never said I'd give it↵to you!!
+[IM0640-0005] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 別に、渡すつもりはありませんから。
+EN: It's not like I intend↵to give it to you.
+[IM0640-0006] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 別に、渡そうなんて↵思っていなかったから。
+EN: It's not like I was planning↵to give it to you.
+[IM0640-0007] Misato -> Gendo / Fuyutsuki
+JP: 私、コレを差し上げるなんて↵言ってませんよ。
+EN: I didn't say I'd give you↵this, you know.
+[IM0640-0008] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 私、コレをあげるなんて↵言ってないでしょ。
+EN: I never said I'd↵give you this.
+[IM0640-0009] Gendo -> anyone
+JP: 私は、こいつを渡すとは↵言っていない。
+EN: I never said I'd hand↵this over.
+[IM0640-0010] Fuyutsuki -> anyone
+JP: 私が、いつ君にこれを渡すと↵言ったかね？
+EN: When did I say I'd give↵you this?
+[IM0640-0011] Ritsuko -> Gendo / Fuyutsuki
+JP: 私も、渡すとは言ってませんけど…。
+EN: I didn't say I'd hand it↵over either, though...
+[IM0640-0012] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あらそう。↵私も、あなたに渡すなんて↵一言も言ってないわよ。
+EN: Oh, is that so.↵I never said one word about↵handing it to you either.
+[IM0640-0013] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 誰も渡すなんて言ってませんよ！
+EN: Nobody said I'd hand it over!
+[IM0640-0014] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 誰もあげるなんて↵言ってないでしょ！
+EN: Nobody said I'd give it↵to you!
+[IM0640-0015] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: あの…、コレをあげるとは↵言ってませんけど。
+EN: Um... I didn't say I'd↵give you this, though.
+[IM0640-0016] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あの…、コレをあげるとは↵言ってないんだけど…。
+EN: Um... I didn't say↵I'd give this to you, though...
+[IM0640-0017] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: あげるとは言ってませんけど。
+EN: I didn't say I'd give↵it to you, though.
+[IM0640-0018] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あげるなんて言ってないよ。
+EN: I never said I'd give it to you.
+[IM0640-0019] Kaji -> Gendo / Fuyutsuki
+JP: …は？↵私は、こいつを渡すとは↵言ってませんがね。
+EN: ...Huh?↵I didn't say I'd hand this↵over, you know.
+[IM0640-0020] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: …おいおい。↵俺は、コイツをやるなんて↵言ってないぞ。
+EN: ...Hey now.↵I never said I'd↵give you this.
+[IM0640-0021] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: まだ、あげるなんて↵言ってないんですけど…。
+EN: I haven't said I'd give it↵to you yet...
+[IM0640-0022] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: まだ、あげるなんて↵言ってないんだけど…。
+EN: I haven't said I'd give it↵to you yet...
+[IM0640-0023] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: ワシ、あげるなんて↵言うてませんよ。
+EN: I never said I'd↵give it to you.
+[IM0640-9209] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: ワシ、あげるなんて↵言うてませんよ。
+EN: Rei, I'm counting on you.
+[IM0640-0024] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: いつ、ワシがやる言うた？↵やらへんわ。
+EN: When did I say I'd give it to you?↵I won't.
+[IM0640-0025] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そんな事言ったって…。↵俺、あげるなんて言ってませんよ。
+EN: Even if you say that...↵I didn't say I'd give it to you.
+[IM0640-0026] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そんな事言ったって…。↵俺、あげるなんて言ってないよ。
+EN: Even if you say that...↵I didn't say I'd give it to you.
+[IM0640-0027] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: せっかちですね。↵僕、これを渡すなんて事は↵言っていませんけど…。
+EN: So hasty.↵I didn't say I'd hand↵this over, though...
+[IM0640-0028] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: せっかちだなぁ…。↵僕、これを渡すなんて事は↵言ったつもりはないんだけど。
+EN: So hasty...↵I don't recall saying I'd↵hand this over, though.
+[IM0640-0029] Pen Pen -> anyone
+JP: グーァア。$m↵ペンペンは、呆れている。
+EN: Guaa.$m↵Pen Pen is exasperated.
+
+### IM0641  ありがとう、うれしいよ   [Conversation]
+[IM0641-0002] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: わぁ…、ありがとう。
+EN: Wow... thank you.
+[IM0641-0003] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 嬉しい！↵ありがとうございます。
+EN: I'm happy!↵Thank you.
+[IM0641-0004] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: いいの？↵ありがとう！
+EN: Is it okay?↵Thank you!
+[IM0641-0005] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あ…、↵ありがとうございます。
+EN: Ah...↵thank you.
+[IM0641-0006] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 私に…？↵…ありがとう。
+EN: For me...?↵...Thank you.
+[IM0641-0007] Misato -> Gendo / Fuyutsuki
+JP: いいんですか、本当に！？↵ありがとうございます！！
+EN: Is it okay, really!?↵Thank you!!
+[IM0641-0008] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: わっ！！↵いいの！？↵わーい、サンキュー！！
+EN: Wah!!↵Really!?↵Yay, thank you!!
+[IM0641-0010] Fuyutsuki -> anyone
+JP: そうか。↵ありがたくいただくよ。
+EN: I see.↵I'll gratefully accept.
+[IM0641-0011] Ritsuko -> Gendo / Fuyutsuki
+JP: フフフ…、↵ありがとうございます。
+EN: Fufufu...↵thank you.
+[IM0641-0012] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: フフッ。↵プレゼントなんて嬉しいわ。↵ありがとう。
+EN: Hehe.↵A present makes me happy.↵Thank you.
+[IM0641-0013] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: わあ、ありがとうございます。
+EN: Waa, thank you.
+[IM0641-0014] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: わあ、ありがとう！↵とっても嬉しいわ。
+EN: Waa, thank you!↵I'm so happy.
+[IM0641-0015] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: いいんですか…？↵あの、ありがとうございます。
+EN: Is it okay...?↵Um, thank you.
+[IM0641-0016] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: いいのかい…？↵じゃあ、いただくよ。↵ありがとう…。
+EN: Is it okay...?↵Then, I'll take it.↵Thank you...
+[IM0641-0017] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: ああ、どうもありがとうございます。
+EN: Ah, thank you very much.
+[IM0641-0018] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ああ、ありがとう。
+EN: Ah, thank you.
+[IM0641-0019] Kaji -> Gendo / Fuyutsuki
+JP: ああ、これは…。↵ありがたく、ちょうだいします。
+EN: Ah, this is...↵I'll gratefully accept it.
+[IM0641-0020] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: サンキュー。↵ありがたく受け取っておくよ。
+EN: Thanks.↵I'll gratefully accept it.
+[IM0641-0021] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あ、ありがとうございます！
+EN: Ah, thank you!
+[IM0641-0022] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 嬉しい！↵ありがとう。
+EN: I'm happy!↵Thank you.
+[IM0641-0023] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: やったぁ、ホンマですか？↵ありがとうございます！
+EN: Yay, really?↵Thank you!
+[IM0641-0024] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ホンマに！？↵うわー、サンキュー！
+EN: Really!? Wow, thanks!
+[IM0641-0025] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あっ、じゃあ、いただきます。↵どうも、ありがとうございます。
+EN: Ah, then, I'll take it.↵Thank you very much.
+[IM0641-0026] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ちょうだい、ちょうだい！↵ヘヘヘ、ありがとー！
+EN: Gimme, gimme!↵Heheh, thanks!
+[IM0641-0027] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: うれしいです…、↵プレゼントをもらう事が↵出来るなんて…。
+EN: I'm happy...↵to think I could↵get a present...
+[IM0641-0028] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: うれしいな…、↵プレゼントをもらう事が↵出来るなんて…。
+EN: I'm happy...↵to think I could↵get a present...
+[IM0641-0029] Pen Pen -> anyone
+JP: クワァ～、クワァ～↵クァクァクァ！$m↵ペンペンは、喜んでいる。
+EN: Kwaaa, kwaaa↵kwa kwa kwa!$m↵Pen Pen is delighted.
+[IM0641-0030] Narration
+JP: $bは、$aに↵$oを渡しました。
+EN: $b handed $o↵to $a.
+
+### IM0642  いらない   [Conversation]
+[IM0642-0001] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そんなもの、↵別に欲しくないです…。
+EN: I don't really want↵something like that...
+[IM0642-0002] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そんなもの、↵別に欲しくないよ…。
+EN: I don't really want↵something like that...
+[IM0642-0003] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: コレ？↵いりませ～ん。
+EN: This?↵Don't need it~.
+[IM0642-0004] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: コレ？↵私、いらな～い。
+EN: This?↵I don't want it~.
+[IM0642-0005] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 私、いりません。
+EN: I don't want it.
+[IM0642-0007] Misato -> Gendo / Fuyutsuki
+JP: 結構です。↵いりません。
+EN: No thanks.↵I don't need it.
+[IM0642-0008] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 私、いらないわ。
+EN: I don't want it.
+[IM0642-0010] Fuyutsuki -> anyone
+JP: いらん。
+EN: Don't want it.
+[IM0642-0013] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: はぁ…、↵私、いりません。
+EN: Haah...↵I don't want it.
+[IM0642-0015] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: 僕は結構です。↵いりません。
+EN: I'm fine.↵I don't need it.
+[IM0642-0016] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 僕はいいよ。↵いらない。
+EN: I'm fine.↵Don't need it.
+[IM0642-0017] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: いや、いりません。
+EN: No, I don't need it.
+[IM0642-0018] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: いやぁ、いらないよ。
+EN: Nah, I don't need it.
+[IM0642-0019] Kaji -> Gendo / Fuyutsuki
+JP: いいです、結構です。↵いりません。
+EN: It's fine, no thanks.↵I don't need it.
+[IM0642-0020] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: いいよ、俺はいらないよ。
+EN: It's fine, I don't need it.
+[IM0642-0023] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 別に、欲しないですわ。
+EN: I don't really want it.
+[IM0642-0024] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 別にいらんわ。
+EN: I don't really want it.
+[IM0642-0025] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 欲しくないし、いいです。↵いりません。
+EN: I don't want it, it's fine.↵I don't need it.
+[IM0642-0026] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 欲しくないし、いいよ。↵いらない。
+EN: I don't want it, it's fine.↵I don't need it.
+[IM0642-0027] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: いえ、欲しくありません。
+EN: No, I don't want it.
+[IM0642-0028] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: いらないよ。↵そんなもの欲しくないし。
+EN: I don't want it.↵I don't want something like that.
+
+### IM0643  かまをかける   [Conversation]
+[IM0643-0001] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あれ、何でプレゼント…？↵僕に、特別な感情でも↵あるんですか？
+EN: Huh, why a present...?↵Do you have special feelings↵for me or something?
+[IM0643-0002] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 僕に、プレゼント…？↵僕の事が好きなの…？
+EN: A present, for me...?↵Do you like me...?
+[IM0643-0003] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: ひょっとして、↵私に近づきたいから…ですか？
+EN: Could it be...because you↵want to get close to me?
+[IM0643-0004] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ひょっとして、↵私に近づきたい…↵なんて思ってるんじゃないの？
+EN: Could it be you're thinking↵you want to get↵close to me...?
+[IM0643-0005] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: どうしてですか？↵私の事を、好き…だとか？
+EN: Why?↵Could it be you...like me?
+[IM0643-0006] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: なぜ？↵私の事が、好き…だとか？
+EN: Why?↵Could it be you...like me?
+[IM0643-0007] Misato -> Gendo / Fuyutsuki
+JP: まっさか、私に惚れちゃった…、↵なーんて事はないですか？
+EN: Could it be you've fallen for↵me... something like that, no?
+[IM0643-0008] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ふっふっふ…、さては…、↵私の事が好き…なんでしょお？
+EN: Heh heh heh... I bet...↵you like me... don't you?
+[IM0643-0009] Gendo -> anyone
+JP: 何か私に対して、↵特別な感情を持っているのかな？
+EN: Do you have some special↵feeling toward me?
+[IM0643-0010] Fuyutsuki -> anyone
+JP: プレゼントか。↵私に、好意を寄せているのでは↵ないかね？
+EN: A present. Are you fond↵of me, perhaps?
+[IM0643-0011] Ritsuko -> Gendo / Fuyutsuki
+JP: あら、プレゼントだなんて。↵私の事を想っておられるのですか？
+EN: Oh, a present.↵Are you thinking of me?
+[IM0643-0012] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あら、プレゼントだなんて。↵私の事好きなのかしら？
+EN: Oh my, a present?↵Could it be you like me?
+[IM0643-0013] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: ああっ、わかった！↵このプレゼント、さては…。↵私の事、好きなんでしょう？
+EN: Ah, I know!↵This present, don't tell me...↵You like me, right?
+[IM0643-0014] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ああっ、わーかった！↵このプレゼント、さては…。↵私の事、好きなんでしょっ？
+EN: Ah, I know!↵This present, don't tell me...↵You like me, right?
+[IM0643-0015] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: あれぇ？　ひょっとしてこれ、↵僕の事が好きだから、↵渡したんですか？
+EN: Huh? Could it be you gave me this↵because you like me?
+[IM0643-0016] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あれぇ、ひょっとしてこれ、↵僕の事が好きだから、↵渡したんじゃないの？
+EN: Huh, could it be you handed↵me this because you like me?
+[IM0643-0017] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: まさか、俺に↵恋愛感情があるとかぁ…。↵なんちゃって…？
+EN: Don't tell me you have romantic↵feelings for me...↵Just kidding...?
+[IM0643-0018] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 俺の事が、好きなんじゃないのぉ？↵なーんて…？
+EN: Could it be you like me?↵Just kidding...?
+[IM0643-0019] Kaji -> Gendo / Fuyutsuki
+JP: ほう、↵何か下心でも…？
+EN: Ho, some ulterior motive...?
+[IM0643-0020] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: いやぁ、↵俺ってモテるよなぁ。↵俺の事が好きでくれたんだろ？
+EN: Well, I sure am popular. You gave↵me this 'cause you like me, right?
+[IM0643-0021] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あっ、私の事が好きなんでしょう？
+EN: Ah, you like me, don't you?
+[IM0643-0022] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あっ、私の事が好きとか…？↵そんな事思ってない？
+EN: Ah, do you like me...?↵You're not thinking that?
+[IM0643-0023] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: ひょっとして、ワシの事、↵好きなんとちゃいますか？
+EN: Could it be you↵like me?
+[IM0643-0024] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ひょっとして、ワシの事、↵好きなんちゃうか？
+EN: Could it be you↵like me?
+[IM0643-0025] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: ふうん、↵俺って結構好かれているんですね。
+EN: Hmm,↵I'm pretty well-liked, huh.
+[IM0643-0026] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ふうん、↵俺って結構好かれているんだね。
+EN: Hmm,↵I'm pretty well-liked, huh.
+[IM0643-0027] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あ、僕の事が好きなんでしょう？↵そうなんでしょう？
+EN: Ah, you like me, don't you?↵That's it, right?
+[IM0643-0028] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ああ、僕の事が好きなんだね？↵そうなんだろう？
+EN: Ah, you like me, don't you?↵That's it, right?
+[IM0643-0029] Pen Pen -> anyone
+JP: クァ、グァ、↵クァックァックァ～。$m↵ペンペンは、$bに↵かまをかけている。
+EN: Kwa, gwa,↵kwack kwack kwaa~.$m↵Pen Pen is fishing with↵$b.
+
+### IM0644  うれしがる   [Conversation]
+[IM0644-0001] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: へへっ。↵喜んでもらえて嬉しいです…。
+EN: Heheh.↵I'm glad you're pleased...
+[IM0644-0002] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あはは…。↵喜んでもらえて嬉しいな。
+EN: Ahaha...↵I'm glad you're pleased.
+[IM0644-0003] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そんなに喜んでもらえるなんて↵思いませんでした！↵何だか嬉しいな。
+EN: I didn't think you'd be↵that pleased!↵Somehow I'm happy.
+[IM0644-0004] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そぉ？↵よかった、喜んでくれて。↵…フフフッ。
+EN: Really?↵Good, glad you're pleased.↵...Hehe.
+[IM0644-0005] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 喜んでもらえて、嬉しいです。
+EN: I'm glad you're pleased.
+[IM0644-0006] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 喜んでもらえて、嬉しいわ。
+EN: I'm glad you're pleased.
+[IM0644-0007] Misato -> Gendo / Fuyutsuki
+JP: いえいえ、↵そんなに喜んでもらえるなら↵こっちも気分がいいです。
+EN: No, no, if you're that pleased,↵I feel good too.
+[IM0644-0008] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そんなに喜んでくれるんなら、↵プレゼントのしがいがあるわ。↵こっちも気分がいいもの。
+EN: If you're that happy,↵it makes the gift worthwhile.↵It puts me in a good mood too.
+[IM0644-0009] Gendo -> anyone
+JP: そうか。↵よかった…。
+EN: I see.↵Good…
+[IM0644-0010] Fuyutsuki -> anyone
+JP: ああ、喜んでもらえて↵こちらも嬉しいよ。
+EN: Ah, I'm glad you're↵pleased.
+[IM0644-0011] Ritsuko -> Gendo / Fuyutsuki
+JP: あら、嬉しい。↵そんなに喜んでいただけるなんて↵思いませんでしたわ。
+EN: Oh, I'm happy.↵I didn't think you'd be↵that pleased.
+[IM0644-0012] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あら、嬉しい。↵そんなに喜んでもらえるなんて↵思わなかったわ。
+EN: Oh, how nice.↵I didn't think you'd be↵that pleased.
+[IM0644-0013] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 喜んでいただいて、嬉しいです。↵フフフ。
+EN: I'm happy you're pleased.↵Hehe.
+[IM0644-0014] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そんなに喜んでくれるなら、↵嬉しいわ。↵フフッ。
+EN: If you're that pleased,↵I'm happy.↵Heh.
+[IM0644-0015] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: こっちも、喜んでいただいて↵嬉しいです。
+EN: I'm happy you're pleased too.
+[IM0644-0016] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: こっちも嬉しいよ。↵喜んでくれてさ。
+EN: I'm happy too.↵That you're pleased.
+[IM0644-0017] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: こちらこそ、喜んでいただいて↵嬉しく思っています。
+EN: Likewise, I'm happy↵you're pleased.
+[IM0644-0018] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: こちらこそ。↵そんなに喜んでもらって嬉しいよ。
+EN: Likewise.↵I'm glad you're so pleased.
+[IM0644-0019] Kaji -> Gendo / Fuyutsuki
+JP: いや、嬉しくなりますね。↵そんなに、喜んでいただけるなんて。
+EN: No, it makes me happy.↵To think you'd be that pleased.
+[IM0644-0020] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 嬉しくなるねえ。↵そんなに喜んでもらえるなんてさ。
+EN: That makes me happy.↵To think you'd be so pleased.
+[IM0644-0021] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 嬉しいなぁ。↵喜んでもらえて…。
+EN: I'm happy.↵That you're pleased...
+[IM0644-0022] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: へへっ、何か嬉しいな。↵喜んでもらえたから…。
+EN: Heh, somehow I'm happy.↵Since you're pleased...
+[IM0644-0023] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: ヘヘヘ…、↵そんなに喜んでもらえたら、↵こっちも気分ええですわあ。
+EN: Hehehe...↵you being that pleased↵puts me in a good mood too.
+[IM0644-0024] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: へへへ…、↵そない喜んでもうたら、↵こっちも気分ええわあ。
+EN: Hehehe...↵you being that pleased↵puts me in a good mood too.
+[IM0644-0025] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: ヘヘヘッ。↵何か、照れますね。↵喜んでもらえて嬉しいです。
+EN: Hehehe.↵Somehow I'm bashful.↵I'm happy you're pleased.
+[IM0644-0026] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ヘヘヘッ。↵何か、照れるね。↵喜んでもらえて嬉しいよ。
+EN: Hehehe.↵Somehow I'm bashful.↵I'm happy you're pleased.
+[IM0644-0027] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そうやって喜んでくれるのが、↵僕、一番嬉しいです。
+EN: You being pleased like that↵makes me happiest.
+[IM0644-0028] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そうやって喜んでくれるのが、↵僕、一番嬉しいよ。
+EN: You being pleased like that↵makes me happiest.
+[IM0644-0029] Pen Pen -> anyone
+JP: クワァ～、クワァ～↵クァクァクァ！$m↵ペンペンは、嬉しがっている。
+EN: Kwaa~, kwaa~↵kwa kwa kwa!$m↵Pen Pen is delighted.
+
+### IM0645  そんなこと言わずに   [Conversation]
+[IM0645-0001] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: ええっ、↵そ、そんな事言わないで↵受け取って下さい…。
+EN: Ehh,↵d-don't say that,↵take it, please...
+[IM0645-0002] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ええっ、↵そ、そんな事言わないでさ、↵受け取ってよ…。
+EN: Ehh,↵d-don't say that,↵just take it...
+[IM0645-0003] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: せっかくのプレゼントなのに～！↵受け取って下さいよ～！！
+EN: It's a whole present, come on~!↵Take it, please~!!
+[IM0645-0004] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そんな事言わないで、↵ありがたく受け取りなさいよ！
+EN: Don't say that,↵just gratefully take it!
+[IM0645-0005] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: でも、受け取ってもらいたいんです。
+EN: But, I want you to take it.
+[IM0645-0006] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: でも、受け取ってほしいの。
+EN: But, I want you to take it.
+[IM0645-0007] Misato -> Gendo / Fuyutsuki
+JP: まま、そう言わずに…。↵持っておいて下さいって。
+EN: Now now, don't say that...↵Keep it, I insist.
+[IM0645-0008] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そ～んな事言わないで！↵もらっときなさいってば。
+EN: Don't say that!↵Just take it, come on.
+[IM0645-0009] Gendo -> anyone
+JP: そう言うな、持っておけ。
+EN: Don't say that, keep it.
+[IM0645-0010] Fuyutsuki -> anyone
+JP: まあ、いいではないか。↵とっとけ。
+EN: Come now, it's fine.↵Keep it.
+[IM0645-0011] Ritsuko -> Gendo / Fuyutsuki
+JP: そうですか…。↵でも、せっかくですから↵もらって下さい。
+EN: I see...↵But since I went to the trouble,↵take it, please.
+[IM0645-0012] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そう？↵でも、せっかくだから↵もらってちょうだい。
+EN: Really?↵Well, since I've offered,↵please take it.
+[IM0645-0013] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そんな、受け取って下さい！
+EN: Come on, please take it!
+[IM0645-0014] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そんなぁ、受け取ってくれないの？
+EN: Come on, won't you take it?
+[IM0645-0015] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: 遠慮なさらずに、受け取って下さい。
+EN: Don't hold back, take it, please.
+[IM0645-0016] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 遠慮しないでよ。↵さあ、受け取って！
+EN: Don't hold back.↵Come on, take it!
+[IM0645-0017] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: あのー、そう言わずに…、↵どうぞ受け取って下さい。
+EN: Um, don't say that...↵take it, please.
+[IM0645-0018] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そう言うなよぉ、なっ？　ほら。↵受け取ってくれよ！
+EN: Don't say that, huh? Here.↵Take it!
+[IM0645-0019] Kaji -> Gendo / Fuyutsuki
+JP: そうおっしゃらずに。↵何かの役に立つと思って、↵受け取って下さい。
+EN: Don't say that. Thinking↵it'll be useful for↵something, take it, please.
+[IM0645-0020] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そう言うな。↵何かの役には立つはずだ。↵受け取ってくれよ。
+EN: Don't say that.↵It should be useful for something.↵Just take it.
+[IM0645-0021] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: えぇ？↵駄目ですか…？↵受け取ってもらえないんですか？
+EN: Eh?↵No good...?↵Won't you take it?
+[IM0645-0022] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: えぇ…？↵駄目なの？↵受け取ってくれないの？
+EN: Eh...?↵No good?↵Won't you take it?
+[IM0645-0023] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そんなあ、もろて下さいよー。
+EN: Come on, take it, please~.
+[IM0645-0024] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 何や、とっとき。↵もろてくれよー。
+EN: Come on, keep it.↵Take it, please~.
+[IM0645-0025] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 俺が持っててもしょうがないし、↵受け取って下さいよ。
+EN: There's no point in me having it,↵so take it, please.
+[IM0645-0026] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 俺が持っててもしょうがないし、↵受け取ってくれよ。
+EN: There's no point in me having it,↵so take it.
+[IM0645-0027] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そう言わずに持っていて下さい。
+EN: Don't say that,↵please hold onto it.
+[IM0645-0028] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そんなに言わないでさ、↵持っていてくれないかな？
+EN: Don't say that,↵won't you hold onto it?
+[IM0645-0029] Pen Pen -> anyone
+JP: クワァ～ゥ、クァックァ。$m↵ペンペンは、プレゼントを↵受け取ってほしいようだ。
+EN: Kwaa~u, kwack kwa.$m↵Pen Pen wants you to↵accept the present.
+
+### IM0646  とぼける   [Conversation]
+[IM0646-0001] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: …何を言ってるんですか？
+EN: ...What are you saying?
+[IM0646-0002] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: …何言ってるんだよ。↵どう、喜んでもらえたかな？
+EN: ...What are you saying.↵Well, are you pleased?
+[IM0646-0003] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: さ～、↵それはどうでしょうかねえ？
+EN: Well~,↵who's to say?
+[IM0646-0004] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: さ～、↵それはどうかしらね？
+EN: Now,↵who's to say?
+[IM0646-0005] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 何の事ですか…？
+EN: What's this about...?
+[IM0646-0006] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 何の話かしら…。
+EN: What are we talking about...
+[IM0646-0007] Misato -> Gendo / Fuyutsuki
+JP: さあ、何の事でしょう？
+EN: Now, what could it be about?
+[IM0646-0008] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: さ～、何の事かしら？
+EN: Now~, whatever do you mean?
+[IM0646-0009] Gendo -> anyone
+JP: 何の事だ…？
+EN: What are you talking↵about…?
+[IM0646-0010] Fuyutsuki -> anyone
+JP: 何の事だね、それは？
+EN: What is that about?
+[IM0646-0011] Ritsuko -> Gendo / Fuyutsuki
+JP: あら、面白い話ですわね。
+EN: Oh, an interesting story, huh.
+[IM0646-0012] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あら、面白い話ね。
+EN: Oh, interesting story.
+[IM0646-0013] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: さあ、↵どういう意味かわかりません。
+EN: Well,↵I don't know what it means.
+[IM0646-0014] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: さあ、↵どういう意味かしら…？
+EN: Well,↵what could it mean...?
+[IM0646-0015] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: さて、どうでしょうね？
+EN: Now then, who's to say?
+[IM0646-0016] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: さて、どうなんだろうな？
+EN: Now, who's to say?
+[IM0646-0017] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: そんな事より、↵プレゼントはどうですか？
+EN: More importantly,↵how about the present?
+[IM0646-0018] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そんな事より、↵プレゼントはどうだい？
+EN: Never mind that. How about a↵present?
+[IM0646-0019] Kaji -> Gendo / Fuyutsuki
+JP: また、ご冗談を…。
+EN: Joking again...
+[IM0646-0020] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 冗談、よせって。
+EN: A joke, come on.
+[IM0646-0021] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: エヘッ、↵何の事ですか？
+EN: Eheh,↵what's it about?
+[IM0646-0022] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: エヘッ、↵何の事かしら…？
+EN: Eheh,↵what could it be about...?
+[IM0646-0023] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: さあ、何の事でっしゃろ？
+EN: Well, what could it be about?
+[IM0646-0024] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: さあ、何の話なん？
+EN: Well, what's this about?
+[IM0646-0025] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: へっ？↵何の事ですか？
+EN: Huh?↵What's it about?
+[IM0646-0026] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: へっ？↵それって何の事？
+EN: Huh?↵What's that about?
+[IM0646-0027] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: …さあ、どうでしょうね？
+EN: ...Well, who's to say?
+[IM0646-0028] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: …ふふ、↵さあ、どうかな？
+EN: ...Hehe,↵well, who's to say?
+[IM0646-0029] Pen Pen -> anyone
+JP: グワッ。$m↵ペンペンは、とぼけているようだ。
+EN: Gwah.$m↵Pen Pen plays innocent.
+
+### IM0647  礼を言う   [Conversation]
+[IM0647-0001] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あ、じゃあ…、↵プレゼントいただきます。↵ありがとうございました。
+EN: Ah, then...↵I'll accept the present.↵Thank you very much.
+[IM0647-0002] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あ、じゃあ、これ…。↵プレゼント、ありがとう。
+EN: Ah, then, this...↵Thanks for the present.
+[IM0647-0003] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: まあ、いっか。↵プレゼント、ありがとうございます。
+EN: Well, whatever.↵Thank you for the present.
+[IM0647-0004] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: まあ、いっか。↵プレゼント、ありがとう。
+EN: Well, whatever.↵Thanks for the present.
+[IM0647-0005] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: ちょっとふざけてみただけです。↵プレゼント、ありがとう↵ございました。
+EN: I was just messing around a bit.↵Thank you for the present.
+[IM0647-0006] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ちょっと、からかっただけよ。↵プレゼント、ありがとう。
+EN: I was just teasing you a bit.↵Thanks for the present.
+[IM0647-0007] Misato -> Gendo / Fuyutsuki
+JP: フフッ、↵じゃあ、これいただきます。↵ありがとうございます。
+EN: Fufu,↵then, I'll take this.↵Thank you.
+[IM0647-0008] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: フフフ、かっわいいの～。↵じゃ、コレ、ありがとうね。
+EN: Hehehe, how cute~.↵Well, thanks for this.
+[IM0647-0009] Gendo -> anyone
+JP: まあいい。↵これはありがたくいただいておこう。
+EN: Never mind.↵I'll gratefully accept this.
+[IM0647-0010] Fuyutsuki -> anyone
+JP: …まあいいか。↵プレゼント、感謝するよ。
+EN: …Well, fine.↵Thanks for the present.
+[IM0647-0011] Ritsuko -> Gendo / Fuyutsuki
+JP: 変な事言いましたね、↵何でもないですよ。↵コレ、ありがとうございます。
+EN: You said a strange thing, huh.↵It's nothing.↵This, thank you.
+[IM0647-9210] Ritsuko -> Gendo / Fuyutsuki
+JP: 変な事言いましたね、↵何でもないですよ。↵コレ、ありがとうございます。
+EN: A suspicious man in black... He↵seems to be searching for someone.
+[IM0647-0012] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 変な事聞いちゃったわね、↵何でもないわ。↵コレ、ありがとう。
+EN: That was a weird thing to ask,↵never mind.↵Thanks for this.
+[IM0647-0013] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: ううん、いいんです。↵プレゼント、ありがとうございます。
+EN: No, it's fine.↵Thank you for the present.
+[IM0647-0014] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ううん、いいのよ。↵プレゼント、ありがとう。↵嬉しかったわ。
+EN: No, it's fine.↵Thanks for the present.↵I was happy.
+[IM0647-0015] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: 今のは冗談ですよ。↵プレゼント、どうもありがとう↵ございました。
+EN: That just now was a joke.↵Thank you very much↵for the present.
+[IM0647-0016] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 今のは冗談だよ。↵プレゼント、ありがとう。
+EN: That was a joke just now.↵Thanks for the present.
+[IM0647-0017] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: さっきの事は冗談ですよ。↵プレゼント、ありがとう↵ございました。
+EN: What just happened was a joke.↵Thank you for the present.
+[IM0647-0018] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: さっきの事は冗談さ。↵プレゼント、ありがとうな。
+EN: What I said earlier was a joke.↵Thanks for the present.
+[IM0647-0019] Kaji -> Gendo / Fuyutsuki
+JP: ま、いいんですがね。↵じゃ、ありがとうございます。
+EN: Well, it's fine, though.↵Then, thank you.
+[IM0647-0020] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ま、いいんだけどさ。↵じゃ、コレ、サンキューな。
+EN: Well, it's fine, I guess.↵Anyway, thanks for this.
+[IM0647-0021] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: それじゃ、コレ、↵ありがとうございます。
+EN: Well then, thank you very much↵for this.
+[IM0647-0022] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: それじゃ、このプレゼント↵もらっていいのね。↵ありがとう。
+EN: Then, I can keep this present,↵right.↵Thank you.
+[IM0647-0023] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あのー、プレゼントなんですけど…。↵ありがとうございました。
+EN: Um, about the present...↵Thank you very much.
+[IM0647-0024] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あの、プレゼントなんやけど。↵…おおきに。
+EN: Um, about the present.↵...Thanks.
+[IM0647-0025] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: ま、いいや。↵じゃ、ありがとうございます。
+EN: Well, whatever.↵Then, thank you very much.
+[IM0647-0026] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ま、いいや。↵これ、サンキュウ。↵本当にもらっていいんだね？
+EN: Well, whatever.↵Thanks for this.↵Can I really keep it?
+[IM0647-0027] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あ、お礼を…。↵プレゼント、ありがとうございます。
+EN: Ah, my thanks...↵Thank you for the present.
+[IM0647-0028] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ああ、お礼を言わないとね。↵プレゼント、どうもありがとう。
+EN: Ah, I've got to thank you.↵Thanks a lot for the present.
+[IM0647-0029] Pen Pen -> anyone
+JP: クワ～ゥ～…クァッア。$m↵ペンペンは、↵お礼を言っているようだ。
+EN: Kwaa~u… kwaa.$m↵Pen Pen is saying thanks.
+
+### IM0648  まんざらでもない   [Conversation]
+[IM0648-0001] Shinji -> anyone
+JP: （プレゼントか。こういうの、↵　まんざらでもないな…。）
+EN: (A present. This sort of↵ thing isn't so bad…)
+[IM0648-0002] Asuka -> anyone
+JP: （こういうのも↵　まんざらでもないわね。↵　いい気分だわ。）
+EN: (This isn't so bad either.↵ Feels nice.)
+[IM0648-0003] Rei -> anyone
+JP: （こういうのも、悪くないわ。）
+EN: (This isn't bad either.)
+[IM0648-0004] Misato -> anyone
+JP: （喜んでもらえたし、↵　まんざらでもないわね。）
+EN: (They were pleased, so↵ it's not so bad.)
+[IM0648-0005] Gendo -> anyone
+JP: （…こういうのも、↵　まんざらでもないな。）
+EN: (…This isn't so bad↵ either.)
+[IM0648-0006] Fuyutsuki -> anyone
+JP: （まんざらでもないな。↵　たまにはいいだろう。）
+EN: (I don't dislike it.↵Something like this once↵in a while is fine.)
+[IM0648-0007] Ritsuko -> anyone
+JP: （まあ、プレゼントなんて↵　まんざらでもないわね。）
+EN: (Well, I don't exactly dislike↵receiving a present.)
+[IM0648-0008] Maya -> anyone
+JP: （ふうん、たまにはいいわね。↵　まんざらでもない感じ。）
+EN: (Hmm, once in a while is nice.↵I'm not exactly unhappy about it.)
+[IM0648-0009] Hyuga -> anyone
+JP: （まんざらでもないな。↵　こんな雰囲気も、いいかも…。）
+EN: (Not so bad. This mood↵ might be nice too…)
+[IM0648-0010] Aoba -> anyone
+JP: （まんざらでもない感じ。↵　たまにゃ、いいか…。）
+EN: (I don't dislike this feeling. I↵guess once in a while is fine...)
+[IM0648-9208] Aoba -> anyone
+JP: （まんざらでもない感じ。↵　たまにゃ、いいか…。）
+EN: A human heart can only↵be opened by a human.▽↵My role is over...↵Lilith... is this alright?
+[IM0648-0011] Kaji -> anyone
+JP: （プレゼントか。↵　向こうも喜んでくれているし、↵　まんざらでもない…。）
+EN: (A present. They're happy↵ too, so it's not so bad…)
+[IM0648-0012] Hikari -> anyone
+JP: （ウフフ…、こんなのも↵　まんざらでもないわね。↵　楽しいわ。）
+EN: (Hehe… this isn't so bad↵ either. Fun.)
+[IM0648-0013] Toji -> anyone
+JP: （せやけどこういうのも↵　まんざらでもないなぁ。↵　受け取っといてよかったぁ。）
+EN: (But this isn't so bad.↵ Glad I accepted it.)
+[IM0648-0014] Kensuke -> anyone
+JP: （そういや、あんまりない事だよな、↵　こんな事。↵　まんざらでもないや…。）
+EN: (Come to think, this is↵ rare. Not so bad…)
+[IM0648-0015] Kaworu -> anyone
+JP: （プレゼント…か。↵　いいね、何だか家族が出来た↵　みたいだな。）
+EN: (A present… huh. Nice,↵ feels like I've got↵ family.)
+[IM0648-0016] Pen Pen -> anyone
+JP: クワァ～、クワァ～↵クァクァクァ！$m↵ペンペンは、↵まんざらでもないようだ。
+EN: Kwaa~, kwaa~↵kwa kwa kwa!$m↵Pen Pen isn't displeased.

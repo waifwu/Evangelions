@@ -1,0 +1,805 @@
+=== CHECK 1 ===
+id: IM0003-0188b    kind: Conversation    scene: IM0003 尋ねる    speaker: Maya -> Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0003-0187] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 今、何をされたい気分なので↵しょうか？ | EN: What would you like↵to do right now?
+    [IM0003-0188a] Maya -> Shinji / Asuka | JP: 今、何をしたい気分なの？ | EN: What do you feel like↵doing right now?
+THE ROW:
+    JP: 今、何をしたい気分なの？
+    EN before: I feel wonderful.↵But I'm nervous, too...↵It's all so exciting.
+    EN new: What do you feel like↵doing right now?
+rows after it:
+    [IM0003-0189] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji | JP: 今、何をされたい気分なので↵しょうか？ | EN: What kind of thing do you↵feel like having done to↵you right now?
+    [IM0003-0190] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何をしたい気分なのかな？ | EN: What do you feel like↵doing right now?
+the finding it should fix: (misaligned) JP: Maya asks what the listener feels like doing now. EN is a reply about feeling wonderful and nervous.
+
+=== CHECK 2 ===
+id: IM0003-0190    kind: Conversation    scene: IM0003 尋ねる    speaker: Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0003-0188b] Maya -> Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何をしたい気分なの？ | EN: What do you feel like↵doing right now?
+    [IM0003-0189] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji | JP: 今、何をされたい気分なので↵しょうか？ | EN: What kind of thing do you↵feel like having done to↵you right now?
+THE ROW:
+    JP: 今、何をしたい気分なのかな？
+    EN before: I feel like I'm about to let↵my true feelings slip out.
+    EN new: What do you feel like↵doing right now?
+rows after it:
+    [IM0003-0191] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji | JP: 今、何をされたい気分ですか？ | EN: What would you like↵to do right now?
+    [IM0003-0192] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何をしたい気分なのかな？ | EN: What do you feel like↵doing right now?
+the finding it should fix: (misaligned) JP: Hyuga asks what the listener feels like doing now. EN is a reply about letting true feelings slip.
+
+=== CHECK 3 ===
+id: IM0003-0191    kind: Conversation    scene: IM0003 尋ねる    speaker: Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0003-0189] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji | JP: 今、何をされたい気分なので↵しょうか？ | EN: What kind of thing do you↵feel like having done to↵you right now?
+    [IM0003-0190] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何をしたい気分なのかな？ | EN: What do you feel like↵doing right now?
+THE ROW:
+    JP: 今、何をされたい気分ですか？
+    EN before: What kind of thing do you↵feel like having done to you?
+    EN new: What would you like↵to do right now?
+rows after it:
+    [IM0003-0192] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何をしたい気分なのかな？ | EN: What do you feel like↵doing right now?
+    [IM0003-0193] Kaji -> Gendo / Fuyutsuki | JP: 今、何をされたい気分ですかな？ | EN: And what would you like↵to do right now?
+the finding it should fix: (wrong_meaning) JP 何をされたい気分 is honorific される toward superiors: 'What would you like to do now?'. EN reads it as passive: 'what do you feel like having done to you'.
+
+=== CHECK 4 ===
+id: IM0003-0192    kind: Conversation    scene: IM0003 尋ねる    speaker: Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0003-0190] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何をしたい気分なのかな？ | EN: What do you feel like↵doing right now?
+    [IM0003-0191] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji | JP: 今、何をされたい気分ですか？ | EN: What would you like↵to do right now?
+THE ROW:
+    JP: 今、何をしたい気分なのかな？
+    EN before: I have this strange feeling.↵It's probably not a good thing...↵Feeling this way...
+    EN new: What do you feel like↵doing right now?
+rows after it:
+    [IM0003-0193] Kaji -> Gendo / Fuyutsuki | JP: 今、何をされたい気分ですかな？ | EN: And what would you like↵to do right now?
+    [IM0003-0194] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何をしたい気分かな？ | EN: What do you feel like↵doing right now?
+the finding it should fix: (misaligned) JP: Aoba asks what the listener feels like doing now. EN is a reply about having a strange feeling.
+
+=== CHECK 5 ===
+id: IM0003-0193    kind: Conversation    scene: IM0003 尋ねる    speaker: Kaji -> Gendo / Fuyutsuki
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0003-0191] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji | JP: 今、何をされたい気分ですか？ | EN: What would you like↵to do right now?
+    [IM0003-0192] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何をしたい気分なのかな？ | EN: What do you feel like↵doing right now?
+THE ROW:
+    JP: 今、何をされたい気分ですかな？
+    EN before: What kind of things do you↵feel like having done to you?
+    EN new: And what would you like↵to do right now?
+rows after it:
+    [IM0003-0194] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何をしたい気分かな？ | EN: What do you feel like↵doing right now?
+    [IM0003-0195] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 今、何をしたい気分なんですか？ | EN: What do you feel like↵doing right now?
+the finding it should fix: (wrong_meaning) JP 何をされたい気分ですかな is honorific される toward Gendo/Fuyutsuki: 'What would you like to do now?'. EN reads it as passive: 'what do you feel like having done to you'.
+
+=== CHECK 6 ===
+id: IM0003-0195    kind: Conversation    scene: IM0003 尋ねる    speaker: Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0003-0193] Kaji -> Gendo / Fuyutsuki | JP: 今、何をされたい気分ですかな？ | EN: And what would you like↵to do right now?
+    [IM0003-0194] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何をしたい気分かな？ | EN: What do you feel like↵doing right now?
+THE ROW:
+    JP: 今、何をしたい気分なんですか？
+    EN before: I feel like I want to be held...↵My heart is racing.↵It's a bit embarrassing.
+    EN new: What do you feel like↵doing right now?
+rows after it:
+    [IM0003-0196] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何をしたい気分なの？ | EN: What do you feel like↵doing right now?
+    [IM0003-0197] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 今、何したい気分ですか？ | EN: What do you feel like↵doing right now?
+the finding it should fix: (misaligned) JP: Hikari asks what the listener feels like doing now. EN is a reply about wanting to be held.
+
+=== CHECK 7 ===
+id: IM0003-0196    kind: Conversation    scene: IM0003 尋ねる    speaker: Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0003-0194] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何をしたい気分かな？ | EN: What do you feel like↵doing right now?
+    [IM0003-0195] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 今、何をしたい気分なんですか？ | EN: What do you feel like↵doing right now?
+THE ROW:
+    JP: 今、何をしたい気分なの？
+    EN before: I want to be held tight...↵My heart is pounding.↵It's... kind of embarrassing.
+    EN new: What do you feel like↵doing right now?
+rows after it:
+    [IM0003-0197] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 今、何したい気分ですか？ | EN: What do you feel like↵doing right now?
+    [IM0003-0198] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何したい気分なん？ | EN: What're you in the mood↵to do right now?
+the finding it should fix: (misaligned) JP: Hikari asks what the listener feels like doing now. EN is a reply about wanting to be held tight.
+
+=== CHECK 8 ===
+id: IM0003-0199    kind: Conversation    scene: IM0003 尋ねる    speaker: Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0003-0197] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 今、何したい気分ですか？ | EN: What do you feel like↵doing right now?
+    [IM0003-0198] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何したい気分なん？ | EN: What're you in the mood↵to do right now?
+THE ROW:
+    JP: 今、何をしたい気分ですか？
+    EN before: I-I have this...↵strange feeling.↵I wish I knew what to do.
+    EN new: What do you feel like↵doing right now?
+rows after it:
+    [IM0003-0200] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何をしたい気分なの？ | EN: What do you feel like↵doing right now?
+    [IM0003-0201] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 今、何をしたい気分ですか？ | EN: What do you feel like↵doing right now?
+the finding it should fix: (misaligned) JP: Kensuke asks what the listener feels like doing now. EN is a reply about having a strange feeling.
+
+=== CHECK 9 ===
+id: IM0003-0200    kind: Conversation    scene: IM0003 尋ねる    speaker: Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0003-0198] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何したい気分なん？ | EN: What're you in the mood↵to do right now?
+    [IM0003-0199] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 今、何をしたい気分ですか？ | EN: What do you feel like↵doing right now?
+THE ROW:
+    JP: 今、何をしたい気分なの？
+    EN before: I-I have this... strange↵feeling. I wish I could↵do something about it.
+    EN new: What do you feel like↵doing right now?
+rows after it:
+    [IM0003-0201] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 今、何をしたい気分ですか？ | EN: What do you feel like↵doing right now?
+    [IM0003-0202] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何をしたい気分なの？ | EN: What do you feel like↵doing right now?
+the finding it should fix: (misaligned) JP: Kensuke asks what the listener feels like doing now. EN is a reply about having a strange feeling.
+
+=== CHECK 10 ===
+id: IM0003-0201    kind: Conversation    scene: IM0003 尋ねる    speaker: Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0003-0199] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 今、何をしたい気分ですか？ | EN: What do you feel like↵doing right now?
+    [IM0003-0200] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何をしたい気分なの？ | EN: What do you feel like↵doing right now?
+THE ROW:
+    JP: 今、何をしたい気分ですか？
+    EN before: It's a strange... feeling↵like nothing I've ever↵experienced before.
+    EN new: What do you feel like↵doing right now?
+rows after it:
+    [IM0003-0202] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何をしたい気分なの？ | EN: What do you feel like↵doing right now?
+    [IM0003-0203] Pen Pen -> anyone | JP: クゥァ～。$m↵ペンペンは、$bの↵欲望を伺っている。 | EN: Kwaaa!$m↵Pen Pen seems to be asking↵what $b wants to do.
+the finding it should fix: (misaligned) JP: Kaworu asks what the listener feels like doing now. EN is a reply about a strange, unfamiliar feeling.
+
+=== CHECK 11 ===
+id: IM0003-0202    kind: Conversation    scene: IM0003 尋ねる    speaker: Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0003-0200] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何をしたい気分なの？ | EN: What do you feel like↵doing right now?
+    [IM0003-0201] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 今、何をしたい気分ですか？ | EN: What do you feel like↵doing right now?
+THE ROW:
+    JP: 今、何をしたい気分なの？
+    EN before: It's a strange... feeling↵like nothing I've ever$n↵experienced before. I wonder↵if you'd understand...
+    EN new: What do you feel like↵doing right now?
+rows after it:
+    [IM0003-0203] Pen Pen -> anyone | JP: クゥァ～。$m↵ペンペンは、$bの↵欲望を伺っている。 | EN: Kwaaa!$m↵Pen Pen seems to be asking↵what $b wants to do.
+the finding it should fix: (misaligned) JP: Kaworu asks what the listener feels like doing now. EN is a reply about a strange, unfamiliar feeling.
+
+=== CHECK 12 ===
+id: IM0003-0203    kind: Conversation    scene: IM0003 尋ねる    speaker: Pen Pen -> anyone
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0003-0201] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 今、何をしたい気分ですか？ | EN: What do you feel like↵doing right now?
+    [IM0003-0202] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何をしたい気分なの？ | EN: What do you feel like↵doing right now?
+THE ROW:
+    JP: クゥァ～。$m↵ペンペンは、$bの↵欲望を伺っている。
+    EN before: Kwaaa!$m↵Pen Pen seems to be looking↵at $b's desires.
+    EN new: Kwaaa!$m↵Pen Pen seems to be asking↵what $b wants to do.
+the finding it should fix: (wrong_meaning) JP 欲望を伺っている: Pen Pen is inquiring about $b's desires (what $b wants to do), matching the other characters' question. EN 'looking at $b's desires' is vague and does not convey asking.
+
+=== CHECK 13 ===
+id: IM0006-0020    kind: Conversation    scene: IM0006 本題は何？    speaker: Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0006-0018] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: …で、何なのかしら？$n↵さっきの口振り…、↵私に何か用があるんでしょ？ | EN: …So, what is it?$n↵That tone earlier… you↵need something from me,↵right?
+    [IM0006-0019] Misato -> Gendo / Fuyutsuki | JP: 用があるのであれば、お聞きします。↵本題は、今の話ではなかったの↵でしょ？ | EN: If you have business, I will↵listen. That last talk wasn't↵the main topic, was it?
+THE ROW:
+    JP: 用があるのなら言いなさい。↵本当はそんな話、どうでもいいん↵でしょ？
+    EN before: Say it if you need↵something.$n↵You don't really care,↵right?
+    EN new: Say it if you need↵something.$n↵You don't really care about↵that stuff, right?
+rows after it:
+    [IM0006-0021] Gendo -> anyone | JP: ………。$n↵本題は何だ…。 | EN: .........$n↵What is the main issue...?
+    [IM0006-0022] Fuyutsuki -> anyone | JP: …。$n↵私に何か、用事があるんじゃ↵ないのかね？ | EN: ...$n↵Do you have some business with me?
+the finding it should fix: (omission) JP: 'If you need something, say it. You don't really care about that topic, do you?' EN drops 'about that topic', so 'You don't really care, right?' reads as an accusation of not caring at all.
+
+=== CHECK 14 ===
+id: IM0007-0012    kind: Conversation    scene: IM0007 そっけない返事    speaker: Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0007-0010] Asuka -> Gendo | JP: そうなんですか。$m↵$aは、そっけない返事をした。 | EN: Is that so.$m↵$a gave a blunt reply.
+    [IM0007-0011] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: そーですか。$m↵$aは、そっけない返事をした。 | EN: Is that so.$m↵$a gave a curt reply.
+THE ROW:
+    JP: あっそ。$m↵$aは、そっけない返事をした。
+    EN before: Oh well.$m↵$a gave a curt reply.
+    EN new: Whatever.$m↵$a gave a curt reply.
+rows after it:
+    [IM0007-0013] Rei -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: …そうですか。$m↵$aは、そっけない返事をした。 | EN: ...Is that so.$m↵$a gave a curt reply.
+    [IM0007-0014] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: …そう。$m↵$aは、そっけない返事をした。 | EN: ...I see.$m↵$a gave a curt reply.
+the finding it should fix: (wrong_meaning) JP あっそ is a dismissive 'Oh, really' / 'Whatever'. EN 'Oh well.' expresses resignation instead.
+
+=== CHECK 15 ===
+id: IM0010-0239    kind: Conversation    scene: IM0010 答える    speaker: Misato -> Gendo / Fuyutsuki
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0010-0237] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: いつもより心地いい、↵すがすがしい感じがします。 | EN: It's more pleasant than usual.↵I feel refreshed.
+    [IM0010-0238] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: いつもより心地いい、↵すがすがしい感じがするわ。 | EN: It's more pleasant than usual.↵I feel refreshed.
+THE ROW:
+    JP: 普段よりは、いい感じ。↵爽快な気分ですね。
+    EN before: It feels better than usual.↵Refreshed, isn't it?
+    EN new: It feels better than usual.↵I'm feeling refreshed.
+rows after it:
+    [IM0010-0240] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 普段よりはいい感じ。↵爽快な気分カナ？ | EN: It feels better than usual.↵Refreshed, maybe?
+    [IM0010-0241] Gendo -> anyone | JP: いつもよりは爽快だ。 | EN: I'm more refreshed than usual.
+the finding it should fix: (wrong_meaning) 爽快な気分ですね is Misato stating her own mood (I'm feeling refreshed); 'Refreshed, isn't it?' reads as a question to the listener or a remark about something else.
+
+=== CHECK 16 ===
+id: IM0010-0390    kind: Conversation    scene: IM0010 答える    speaker: Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0010-0388] Ritsuko -> Gendo / Fuyutsuki | JP: 何だか自然と、↵照れくさい感じに↵なってしまうんです…。 | EN: I just naturally end up↵feeling self-conscious...
+    [IM0010-0389] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 何だか自然と、↵照れくさい感じに↵なってしまうの…。 | EN: I just naturally end up↵feeling self-conscious...
+THE ROW:
+    JP: ワクワクするような感じで、↵はにかんじゃうような気持ちです。
+    EN before: I'm feeling excited, like I want↵to be shy...
+    EN new: I'm feeling excited,↵and kind of bashful...
+rows after it:
+    [IM0010-0391] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: ワクワクするような感じで、↵はにかんじゃうような気持ちなの。↵…ウフフ。 | EN: I'm feeling excited,↵and kind of bashful... Hehe.
+    [IM0010-0392] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji | JP: 何だか、恥かしくって…、↵決まりが悪い感じですね。 | EN: I feel so embarrassed...↵It's quite awkward.
+the finding it should fix: (wrong_meaning) ワクワクするような感じで、はにかんじゃうような気持ち means she feels excited and bashful; the English 'like I want to be shy' misstates the feeling.
+
+=== CHECK 17 ===
+id: IM0010-0391    kind: Conversation    scene: IM0010 答える    speaker: Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0010-0389] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 何だか自然と、↵照れくさい感じに↵なってしまうの…。 | EN: I just naturally end up↵feeling self-conscious...
+    [IM0010-0390] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: ワクワクするような感じで、↵はにかんじゃうような気持ちです。 | EN: I'm feeling excited,↵and kind of bashful...
+THE ROW:
+    JP: ワクワクするような感じで、↵はにかんじゃうような気持ちなの。↵…ウフフ。
+    EN before: I'm feeling excited, like I want↵to be shy... Hehe.
+    EN new: I'm feeling excited,↵and kind of bashful... Hehe.
+rows after it:
+    [IM0010-0392] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji | JP: 何だか、恥かしくって…、↵決まりが悪い感じですね。 | EN: I feel so embarrassed...↵It's quite awkward.
+    [IM0010-0393] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 何だか恥かしくって…、↵決まりが悪い感じだよ。 | EN: I feel so embarrassed...↵It's quite awkward.
+the finding it should fix: (wrong_meaning) Same as 0390: 'excited and bashful' rendered as 'excited, like I want to be shy'.
+
+=== CHECK 18 ===
+id: IM0010-0436    kind: Conversation    scene: IM0010 答える    speaker: Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0010-0434b] Kaworu -> Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 複雑な気分…。↵自分でもよくわからないような、↵複雑な気分なんだよ。 | EN: A complex mood...↵I'm in a complex mood that I don't↵even understand myself.
+    [IM0010-0435] Pen Pen -> anyone | JP: クェ…。$m↵ペンペンは、複雑な気持ちのようだ。 | EN: Kue...$m↵Pen-Pen seems to have↵complex feelings.
+THE ROW:
+    JP: きっと…、↵心が弱いんだと思います。
+    EN before: I'm sure... it's because↵I have a weak heart.
+    EN new: I'm sure... it's because↵their heart is weak.
+rows after it:
+    [IM0010-0437] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: きっと…、↵心が弱いんだと思うよ。 | EN: I'm sure... it's because↵their heart is weak.
+    [IM0010-0438] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 心が弱い感じですね。↵傷つきやすいし。 | EN: They seem to have a weak heart.↵They're easily hurt, too.
+the finding it should fix: (wrong_meaning) This block answers a question about another person (the other speakers say 'that guy has a weak heart'). きっと心が弱いんだと思います means 'I'm sure their heart is weak'; the English makes Shinji say he himself has a weak heart.
+
+=== CHECK 19 ===
+id: IM0010-0437    kind: Conversation    scene: IM0010 答える    speaker: Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0010-0435] Pen Pen -> anyone | JP: クェ…。$m↵ペンペンは、複雑な気持ちのようだ。 | EN: Kue...$m↵Pen-Pen seems to have↵complex feelings.
+    [IM0010-0436] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: きっと…、↵心が弱いんだと思います。 | EN: I'm sure... it's because↵their heart is weak.
+THE ROW:
+    JP: きっと…、↵心が弱いんだと思うよ。
+    EN before: I'm sure... it's because↵I have a weak heart.
+    EN new: I'm sure... it's because↵their heart is weak.
+rows after it:
+    [IM0010-0438] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 心が弱い感じですね。↵傷つきやすいし。 | EN: They seem to have a weak heart.↵They're easily hurt, too.
+    [IM0010-0439] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 心が弱いんじゃないの？↵傷つきやすいしさぁ。 | EN: Isn't it because their↵heart is weak? They're quite↵easily hurt, after all.
+the finding it should fix: (wrong_meaning) Same line as 0436: the Japanese judges the person being asked about, but the English says 'I have a weak heart'.
+
+=== CHECK 20 ===
+id: IM0010-0438    kind: Conversation    scene: IM0010 答える    speaker: Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0010-0436] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: きっと…、↵心が弱いんだと思います。 | EN: I'm sure... it's because↵their heart is weak.
+    [IM0010-0437] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: きっと…、↵心が弱いんだと思うよ。 | EN: I'm sure... it's because↵their heart is weak.
+THE ROW:
+    JP: 心が弱い感じですね。↵傷つきやすいし。
+    EN before: Isn't it because your heart is↵weak? You're quite easily hurt.
+    EN new: They seem to have a weak heart.↵They're easily hurt, too.
+rows after it:
+    [IM0010-0439] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 心が弱いんじゃないの？↵傷つきやすいしさぁ。 | EN: Isn't it because their↵heart is weak? They're quite↵easily hurt, after all.
+    [IM0010-0440] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 心が、弱いんだと思います。 | EN: I think their heart is weak.
+the finding it should fix: (wrong_meaning) 心が弱い感じですね。傷つきやすいし。 describes the person being asked about ('Seems they have a weak heart. They're easily hurt, too.'). The English addresses the listener: 'your heart is weak... You're quite easily hurt.'
+
+=== CHECK 21 ===
+id: IM0010-0439    kind: Conversation    scene: IM0010 答える    speaker: Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0010-0437] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: きっと…、↵心が弱いんだと思うよ。 | EN: I'm sure... it's because↵their heart is weak.
+    [IM0010-0438] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 心が弱い感じですね。↵傷つきやすいし。 | EN: They seem to have a weak heart.↵They're easily hurt, too.
+THE ROW:
+    JP: 心が弱いんじゃないの？↵傷つきやすいしさぁ。
+    EN before: Isn't it because your↵heart is weak? You're quite↵easily hurt, after all.
+    EN new: Isn't it because their↵heart is weak? They're quite↵easily hurt, after all.
+rows after it:
+    [IM0010-0440] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 心が、弱いんだと思います。 | EN: I think their heart is weak.
+    [IM0010-0441] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 心が、弱いんだと思うの。 | EN: I think their heart is weak.
+the finding it should fix: (wrong_meaning) 心が弱いんじゃないの？傷つきやすいしさぁ。 is about the person being asked about ('Isn't their heart weak? They get hurt easily.'). The English says 'your heart' and 'You're easily hurt', aiming it at the listener.
+
+=== CHECK 22 ===
+id: IM0010-0440    kind: Conversation    scene: IM0010 答える    speaker: Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0010-0438] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 心が弱い感じですね。↵傷つきやすいし。 | EN: They seem to have a weak heart.↵They're easily hurt, too.
+    [IM0010-0439] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 心が弱いんじゃないの？↵傷つきやすいしさぁ。 | EN: Isn't it because their↵heart is weak? They're quite↵easily hurt, after all.
+THE ROW:
+    JP: 心が、弱いんだと思います。
+    EN before: I think my heart is weak.
+    EN new: I think their heart is weak.
+rows after it:
+    [IM0010-0441] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 心が、弱いんだと思うの。 | EN: I think their heart is weak.
+    [IM0010-0442] Misato -> Gendo / Fuyutsuki | JP: そうですね、↵結構、心に弱いところが↵あるようですけど。 | EN: Well, they seem to have quite↵a few weak spots in their heart.
+the finding it should fix: (wrong_meaning) 心が、弱いんだと思います means 'I think their heart is weak' (about the person asked about); the English says 'I think my heart is weak'.
+
+=== CHECK 23 ===
+id: IM0010-0441    kind: Conversation    scene: IM0010 答える    speaker: Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0010-0439] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 心が弱いんじゃないの？↵傷つきやすいしさぁ。 | EN: Isn't it because their↵heart is weak? They're quite↵easily hurt, after all.
+    [IM0010-0440] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 心が、弱いんだと思います。 | EN: I think their heart is weak.
+THE ROW:
+    JP: 心が、弱いんだと思うの。
+    EN before: I think my heart is weak.
+    EN new: I think their heart is weak.
+rows after it:
+    [IM0010-0442] Misato -> Gendo / Fuyutsuki | JP: そうですね、↵結構、心に弱いところが↵あるようですけど。 | EN: Well, they seem to have quite↵a few weak spots in their heart.
+    [IM0010-0443] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: そうね、↵結構、心に弱いところが↵あるみたいだけど。 | EN: Well, they seem to have quite↵a few weak spots in their heart.
+the finding it should fix: (wrong_meaning) Same as 0440: 'I think their heart is weak' rendered as 'I think my heart is weak'.
+
+=== CHECK 24 ===
+id: IM0010-0442    kind: Conversation    scene: IM0010 答える    speaker: Misato -> Gendo / Fuyutsuki
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0010-0440] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 心が、弱いんだと思います。 | EN: I think their heart is weak.
+    [IM0010-0441] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 心が、弱いんだと思うの。 | EN: I think their heart is weak.
+THE ROW:
+    JP: そうですね、↵結構、心に弱いところが↵あるようですけど。
+    EN before: Well, it seems I have quite a↵few weak spots in my heart.
+    EN new: Well, they seem to have quite↵a few weak spots in their heart.
+rows after it:
+    [IM0010-0443] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: そうね、↵結構、心に弱いところが↵あるみたいだけど。 | EN: Well, they seem to have quite↵a few weak spots in their heart.
+    [IM0010-0444] Gendo -> anyone | JP: あいつは、心が弱い。 | EN: That guy has a weak heart.
+the finding it should fix: (wrong_meaning) 結構、心に弱いところがあるようですけど says the person asked about seems to have quite a few weak spots; the English makes Misato say she herself has them.
+
+=== CHECK 25 ===
+id: IM0010-0443    kind: Conversation    scene: IM0010 答える    speaker: Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0010-0441] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 心が、弱いんだと思うの。 | EN: I think their heart is weak.
+    [IM0010-0442] Misato -> Gendo / Fuyutsuki | JP: そうですね、↵結構、心に弱いところが↵あるようですけど。 | EN: Well, they seem to have quite↵a few weak spots in their heart.
+THE ROW:
+    JP: そうね、↵結構、心に弱いところが↵あるみたいだけど。
+    EN before: Well, it seems I have quite a↵few weak spots in my heart.
+    EN new: Well, they seem to have quite↵a few weak spots in their heart.
+rows after it:
+    [IM0010-0444] Gendo -> anyone | JP: あいつは、心が弱い。 | EN: That guy has a weak heart.
+    [IM0010-0445a] Fuyutsuki -> Shinji | JP: ああ、あいつは、↵弱い心の持ち主だよ。 | EN: Yeah, that guy possesses↵a weak heart.
+the finding it should fix: (wrong_meaning) Same as 0442: the weak spots belong to the person asked about, not to Misato as the English says.
+
+=== CHECK 26 ===
+id: IM0010-0489    kind: Conversation    scene: IM0010 答える    speaker: Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0010-0487] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: ああ、ホンマにアカン、↵駄目な奴っすわー。 | EN: Ah, he's really no↵good, a hopeless guy.
+    [IM0010-0488] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: ああ、ホンマにアカン、↵駄目な奴やわ。 | EN: Ah, he's really no↵good, a hopeless guy.
+THE ROW:
+    JP: ああ、駄目駄目ですよ。↵本当に何をしても駄目なんですから。
+    EN before: Ah, no good, no good.↵Really, nothing I do works out.
+    EN new: Ah, no good, no good.↵Really, nothing they do works out.
+rows after it:
+    [IM0010-0490] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: ああ、駄目駄目だよ。↵本当に何をしても駄目なんだから。 | EN: Ah, no good, no good.↵Really, nothing they do works out.
+    [IM0010-0491] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: あまり良くない印象しかないですね。↵何かいいところってありました？ | EN: I've only got a not-so-good↵impression. Did they↵have any good points?
+the finding it should fix: (wrong_meaning) 本当に何をしても駄目なんですから is about the person being judged ('really, nothing they do goes right'). The English says 'nothing I do works out', making Kensuke talk about himself.
+
+=== CHECK 27 ===
+id: IM0010-0490    kind: Conversation    scene: IM0010 答える    speaker: Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0010-0488] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: ああ、ホンマにアカン、↵駄目な奴やわ。 | EN: Ah, he's really no↵good, a hopeless guy.
+    [IM0010-0489] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: ああ、駄目駄目ですよ。↵本当に何をしても駄目なんですから。 | EN: Ah, no good, no good.↵Really, nothing they do works out.
+THE ROW:
+    JP: ああ、駄目駄目だよ。↵本当に何をしても駄目なんだから。
+    EN before: Ah, no good, no good.↵Really, nothing I do works out.
+    EN new: Ah, no good, no good.↵Really, nothing they do works out.
+rows after it:
+    [IM0010-0491] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: あまり良くない印象しかないですね。↵何かいいところってありました？ | EN: I've only got a not-so-good↵impression. Did they↵have any good points?
+    [IM0010-0492] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: あまり良くない印象しかないね。↵何かいいところってあったかな？ | EN: I've only got a not-so-good↵impression. Did they↵have any good points?
+the finding it should fix: (wrong_meaning) Same as 0489: 'nothing they do goes right' rendered as 'nothing I do works out'.
+
+=== CHECK 28 ===
+id: IM0010-0495    kind: Conversation    scene: IM0010 答える    speaker: Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0010-0493] Pen Pen -> anyone | JP: クゥァ？$m↵ペンペンは、首を傾げた。 | EN: Kwaa?$m↵Pen Pen tilts his head.
+    [IM0010-0494] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 普通の人ですよ。 | EN: They're an ordinary person.
+THE ROW:
+    JP: 普通の人だよ。
+    EN before: O-Oh, thank you.
+    EN new: They're an ordinary person.
+rows after it:
+    [IM0010-0496] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 普通の人なんじゃないですか？ | EN: They're an ordinary↵person, aren't they?
+    [IM0010-0497] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 普通の人なんじゃない？ | EN: Aren't they just an↵ordinary person?
+the finding it should fix: (misaligned) 普通の人だよ means 'They're an ordinary person'; the English 'O-Oh, thank you.' is the reply to some other line.
+
+=== CHECK 29 ===
+id: IM0010-0497    kind: Conversation    scene: IM0010 答える    speaker: Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0010-0495] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 普通の人だよ。 | EN: They're an ordinary person.
+    [IM0010-0496] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 普通の人なんじゃないですか？ | EN: They're an ordinary↵person, aren't they?
+THE ROW:
+    JP: 普通の人なんじゃない？
+    EN before: Thank you...
+    EN new: Aren't they just an↵ordinary person?
+rows after it:
+    [IM0010-0498] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 普通の人だと思いますけど。 | EN: I think they're an↵ordinary person, though.
+    [IM0010-0499] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 普通の人だと思うけど。 | EN: I think they're an↵ordinary person, though.
+the finding it should fix: (misaligned) 普通の人なんじゃない？ means 'Aren't they just an ordinary person?'; the English 'Thank you...' belongs to another line.
+
+=== CHECK 30 ===
+id: IM0010-0499    kind: Conversation    scene: IM0010 答える    speaker: Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0010-0497] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 普通の人なんじゃない？ | EN: Aren't they just an↵ordinary person?
+    [IM0010-0498] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 普通の人だと思いますけど。 | EN: I think they're an↵ordinary person, though.
+THE ROW:
+    JP: 普通の人だと思うけど。
+    EN before: ...Thank you.
+    EN new: I think they're an↵ordinary person, though.
+rows after it:
+    [IM0010-0500] Misato -> Gendo / Fuyutsuki | JP: ああ、普通の人ですよ。 | EN: Ah, they're an ordinary person.
+    [IM0010-0501] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: ああ、普通の人よ。 | EN: Ah, an ordinary person.
+the finding it should fix: (misaligned) 普通の人だと思うけど means 'I think they're an ordinary person'; the English '...Thank you.' belongs to another line.
+
+=== CHECK 31 ===
+id: IM0010-0734    kind: Conversation    scene: IM0010 答える    speaker: Gendo -> anyone
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0010-0732] Misato -> Gendo / Fuyutsuki | JP: あの気力のない顔…、↵何があったのかしら…。 | EN: That listless face...↵what happened, I wonder...
+    [IM0010-0733] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: あの気力のない顔…、↵何があったのやら…。 | EN: That listless face…↵what happened…
+THE ROW:
+    JP: 少しは頭を冷やすといい。
+    EN before: You should cool your head a bit.
+    EN new: They'd do well to cool↵their head a bit.
+rows after it:
+    [IM0010-0735] Fuyutsuki -> anyone | JP: 随分、ふぬけになっておったな。 | EN: They've become quite↵spineless, haven't they.
+    [IM0010-0736] Ritsuko -> Gendo / Fuyutsuki | JP: 今なんて、とんだ腰抜けですわ。 | EN: Right now they're an utter coward.
+the finding it should fix: (wrong_meaning) In this block the speakers comment on a third person who has gone timid; Gendo's 少しは頭を冷やすといい most likely means that person should cool their head. The English tells the listener 'You should cool your head'.
+
+=== CHECK 32 ===
+id: IM0010-0735    kind: Conversation    scene: IM0010 答える    speaker: Fuyutsuki -> anyone
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0010-0733] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: あの気力のない顔…、↵何があったのやら…。 | EN: That listless face…↵what happened…
+    [IM0010-0734] Gendo -> anyone | JP: 少しは頭を冷やすといい。 | EN: They'd do well to cool↵their head a bit.
+THE ROW:
+    JP: 随分、ふぬけになっておったな。
+    EN before: You've become quite a coward.
+    EN new: They've become quite↵spineless, haven't they.
+rows after it:
+    [IM0010-0736] Ritsuko -> Gendo / Fuyutsuki | JP: 今なんて、とんだ腰抜けですわ。 | EN: Right now they're an utter coward.
+    [IM0010-0737] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今なんて、とんだ腰抜けよ。 | EN: Right now, an utter↵coward.
+the finding it should fix: (wrong_meaning) Fuyutsuki is describing the third person being discussed: 'he has become quite spineless' (随分、ふぬけになっておったな). The English addresses the listener ('You've become...'), changing who is meant.
+
+=== CHECK 33 ===
+id: IM0010-0751    kind: Conversation    scene: IM0010 答える    speaker: Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0010-0749] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: けっ、↵あんなヤツ、いい気味やわ。 | EN: Feh, someone like that,↵serves them right.
+    [IM0010-0750] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: ここ最近、ビクビクしちゃって、↵何なんですかね！ | EN: Jumping at shadows lately.↵Whatever is the matter!
+THE ROW:
+    JP: ここ最近、ビクビクしちゃって、↵何なんだよ！
+    EN before: Jumping at shadows lately.↵What's got into you!
+    EN new: Jumping at shadows lately.↵What's with them!
+rows after it:
+    [IM0010-0752] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: すっかり小さくなってしまって…。↵かわいそうな人です。 | EN: They've shrunk down completely...↵A pitiable person.
+    [IM0010-0753] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: すっかり小さくなってしまって…。↵かわいそうな人だよ。 | EN: They've shrunk down completely...↵A pitiable person.
+the finding it should fix: (wrong_meaning) Kensuke complains about the third person being discussed: 'they've been jumpy lately, what's with them!' (何なんだよ). The English 'What's got into you!' addresses the listener instead.
+
+=== CHECK 34 ===
+id: IM0010-1308    kind: Conversation    scene: IM0010 答える    speaker: Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0010-1306] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: みんなと仲良く出来たら↵いいなって…、そう思ってます。 | EN: I hope I could get along well with↵everyone...that's what I think.
+    [IM0010-1307] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: みんなと仲良く出来たら↵いいなって…、そう思ってるよ。 | EN: It'd be nice if I could↵get along with everyone...↵that's what I think.
+THE ROW:
+    JP: そうね、↵みんなから慕われてみたいです。
+    EN before: You're right, I'd like to↵be looked up to by everyone.
+    EN new: Let's see, I'd like to↵be looked up to by everyone.
+rows after it:
+    [IM0010-1309] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: そうね、↵みんなから、慕われたいわ。 | EN: Let's see, I want to be↵looked up to by everyone.
+    [IM0010-1310] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: もっと、親しくなりたいです。↵…みんなと。 | EN: I want to get closer.↵...To everyone.
+the finding it should fix: (addition) そうね here is a thinking filler ('Let's see'). It does not agree with anything the listener said, yet the English opens with 'You're right'. The same happens in IM0010-1309.
+
+=== CHECK 35 ===
+id: IM0010-1309    kind: Conversation    scene: IM0010 答える    speaker: Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0010-1307] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: みんなと仲良く出来たら↵いいなって…、そう思ってるよ。 | EN: It'd be nice if I could↵get along with everyone...↵that's what I think.
+    [IM0010-1308] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: そうね、↵みんなから慕われてみたいです。 | EN: Let's see, I'd like to↵be looked up to by everyone.
+THE ROW:
+    JP: そうね、↵みんなから、慕われたいわ。
+    EN before: You're right, I want to be↵looked up to by everyone.
+    EN new: Let's see, I want to be↵looked up to by everyone.
+rows after it:
+    [IM0010-1310] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: もっと、親しくなりたいです。↵…みんなと。 | EN: I want to get closer.↵...To everyone.
+    [IM0010-1311] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: もっと、親しくなりたい。↵…みんなと。 | EN: I want to get closer.↵...To everyone.
+the finding it should fix: (addition) そうね is a thinking filler ('Let's see'), but the English opens with 'You're right', which agrees with something that was never said.
+
+=== CHECK 36 ===
+id: IM0012-0089    kind: Conversation    scene: IM0012 話をはぐらかす    speaker: Kaji -> Gendo / Fuyutsuki
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0012-0087] Kaji -> Gendo / Fuyutsuki | JP: …そんな事を聞かれても、↵どう話せばいいですかね…。$m↵$aは、話をはぐらかした。 | EN: ...Even if you ask me that,↵how should I put it...$m↵$a dodged the question.
+    [IM0012-0088] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: …そんな事を聞かれても、↵どう話せばいいかな…。$m↵$aは、話をはぐらかした。 | EN: ...Even if you ask me that,↵I don't know how to answer...$m↵$a dodged the subject.
+THE ROW:
+    JP: 私の事より、↵最近のゼーレの動きは↵どうですかね？$m↵$aは、話をはぐらかした。
+    EN before: Never mind me,↵how's SEELE's movements↵lately?$m↵$a dodged the question.
+    EN new: Never mind me,↵how are SEELE's movements↵lately?$m↵$a dodged the question.
+rows after it:
+    [IM0012-0090] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: まあ、そんな事よりさ、↵俺は君の話が聞きたいね。$m↵$aは、話をはぐらかした。 | EN: Well, more importantly,↵I'd rather hear your story.$m↵$a dodged the subject.
+    [IM0012-0091] Kaji -> Gendo / Fuyutsuki | JP: おや？↵それについては、前にも↵尋ねられたのではないですか？$m↵$aは、話をはぐらかした。 | EN: Oh?↵Didn't you ask me about↵that before?$m↵$a dodged the question.
+the finding it should fix: (typo) Grammar error: 'how's SEELE's movements' (singular verb with a plural subject).
+
+=== CHECK 37 ===
+id: IM0012-0092    kind: Conversation    scene: IM0012 話をはぐらかす    speaker: Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0012-0090] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: まあ、そんな事よりさ、↵俺は君の話が聞きたいね。$m↵$aは、話をはぐらかした。 | EN: Well, more importantly,↵I'd rather hear your story.$m↵$a dodged the subject.
+    [IM0012-0091] Kaji -> Gendo / Fuyutsuki | JP: おや？↵それについては、前にも↵尋ねられたのではないですか？$m↵$aは、話をはぐらかした。 | EN: Oh?↵Didn't you ask me about↵that before?$m↵$a dodged the question.
+THE ROW:
+    JP: おや？↵それについては、前にも↵尋ねたんじゃなかったかな？$m↵$aは、話をはぐらかした。
+    EN before: Oh? Didn't I ask you↵about that before?$m↵$a dodged the subject.
+    EN new: Oh? Didn't you ask me↵about that before?$m↵$a dodged the subject.
+rows after it:
+    [IM0012-0093] Kaji -> Gendo / Fuyutsuki | JP: それはですね…、ああ、↵また今度にでもお答えしますよ。↵それより、仕事の話ですが…。$m↵$aは、話をはぐらかした。 | EN: That's, you see... ah,↵I'll answer another time.↵More importantly, about work...$m↵$a dodged the question.
+    [IM0012-0094] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 聞いてばっかりじゃなくってさ、↵たまには何か話してくれよ。$m↵$aは、話をはぐらかした。 | EN: Don't just ask questions↵all the time; tell me↵something once in a while.$m↵$a dodged the subject.
+the finding it should fix: (wrong_meaning) 前にも尋ねたんじゃなかったかな, like the polite version 尋ねられたのでは (IM0012-0091), has Kaji deflecting by saying the listener already asked that before. The English makes Kaji the one who asked.
+
+=== CHECK 38 ===
+id: IM0012-0105    kind: Conversation    scene: IM0012 話をはぐらかす    speaker: Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0012-0103] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: …イタタ、↵体育で打ったところが痛むんですよ。↵えっと、何の話でしたっけ？$m↵$aは、話をはぐらかした。 | EN: ...Ow, the place I got↵hit in PE is hurting. Um,↵what were we talking about?$m↵$a dodged the subject.
+    [IM0012-0104] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: …イタタ、↵体育で打ったところが痛むのよ。↵えっと、何の話だったかしら？$m↵$aは、話をはぐらかした。 | EN: ...Ow, the place I got↵hit in PE is hurting. Um,↵what were we talking about?$m↵$a dodged the subject.
+THE ROW:
+    JP: ちょっと待って下さい、↵電話かしら？$n↵あら、違う…。↵何だったのかしら？$m↵$aは、話をはぐらかした。
+    EN before: Please wait a second,↵is that the phone?$n↵Oh, no...↵What was I saying?$m↵$a dodged the subject.
+    EN new: Please wait a second,↵is that the phone?$n↵Oh, no...↵What was that, I wonder?$m↵$a dodged the subject.
+rows after it:
+    [IM0012-0106] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: ちょっと待って、電話かしら？↵あら、違う…。↵何だったのかしら？$m↵$aは、話をはぐらかした。 | EN: Wait a second, is that the phone?↵Oh, no...↵What was that, I wonder?$m↵$a dodged the subject.
+    [IM0012-0107] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: そんな事より、今日の野球の結果、↵どうなんでしょうねえ？↵気になってしゃあないですわ～。$m↵$aは、話をはぐらかした。 | EN: Forget that, I wonder how today's↵baseball game turned out?↵I'm so curious I can't stand it-.$m↵$a dodged the subject.
+the finding it should fix: (wrong_meaning) 何だったのかしら after mistaking a sound for the phone means 'What was that, then?' (the sound). The English 'What was I saying?' changes it to forgetting her own topic.
+
+=== CHECK 39 ===
+id: IM0012-0106    kind: Conversation    scene: IM0012 話をはぐらかす    speaker: Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0012-0104] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: …イタタ、↵体育で打ったところが痛むのよ。↵えっと、何の話だったかしら？$m↵$aは、話をはぐらかした。 | EN: ...Ow, the place I got↵hit in PE is hurting. Um,↵what were we talking about?$m↵$a dodged the subject.
+    [IM0012-0105] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: ちょっと待って下さい、↵電話かしら？$n↵あら、違う…。↵何だったのかしら？$m↵$aは、話をはぐらかした。 | EN: Please wait a second,↵is that the phone?$n↵Oh, no...↵What was that, I wonder?$m↵$a dodged the subject.
+THE ROW:
+    JP: ちょっと待って、電話かしら？↵あら、違う…。↵何だったのかしら？$m↵$aは、話をはぐらかした。
+    EN before: Wait a second, is that the phone?↵Oh, no...↵What was I saying?$m↵$a dodged the subject.
+    EN new: Wait a second, is that the phone?↵Oh, no...↵What was that, I wonder?$m↵$a dodged the subject.
+rows after it:
+    [IM0012-0107] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: そんな事より、今日の野球の結果、↵どうなんでしょうねえ？↵気になってしゃあないですわ～。$m↵$aは、話をはぐらかした。 | EN: Forget that, I wonder how today's↵baseball game turned out?↵I'm so curious I can't stand it-.$m↵$a dodged the subject.
+    [IM0012-0108] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: そんな事より今日の野球の結果、↵どうなんやろ～？↵気になってしゃあないわあ。$m↵$aは、話をはぐらかした。 | EN: Forget that, I wonder how today's↵baseball game turned out-?↵I'm so curious I can't stand it.$m↵$a dodged the subject.
+the finding it should fix: (wrong_meaning) Same as IM0012-0105: 何だったのかしら refers to the sound she thought was the phone, not to what she was saying.
+
+=== CHECK 40 ===
+id: IM0016-0003    kind: Conversation    scene: IM0016 ナニコイツ？と反感持つ    speaker: Rei -> anyone
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0016-0001] Shinji -> anyone | JP: なんだ、イヤな感じ！$m↵シンジは、反感を持った。 | EN: What's with that nasty attitude!$m↵Shinji felt a sense of antipathy.
+    [IM0016-0002] Asuka -> anyone | JP: この…ムカツクー！！↵ヤな奴ぅ！！$m↵アスカは、反感を持った。 | EN: This... so annoying!!↵What a jerk!!$m↵Asuka felt a sense of antipathy.
+THE ROW:
+    JP: …私を、見下してる…。$m↵レイは、反感を持った。
+    EN before: ...He's looking down on me...$m↵Rei felt a sense of antipathy.
+    EN new: ...You're looking down on me...$m↵Rei felt a sense of antipathy.
+rows after it:
+    [IM0016-0004] Misato -> anyone | JP: …この…！！$m↵ミサトは、反感を持った。 | EN: ...This...!!$m↵Misato felt a sense of antipathy.
+    [IM0016-0005] Gendo -> anyone | JP: …。$m↵ゲンドウは、反感を持った。 | EN: ...$m↵Gendo felt a sense of antipathy.
+the finding it should fix: (addition) The Japanese 私を、見下してる has no subject gender and the line is said to anyone, but the English says 'He', which is wrong when the other character is female.
+
+=== CHECK 41 ===
+id: IM0030-0047    kind: Conversation    scene: IM0030 受動者について考える    speaker: Kaworu -> anyone
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0030-0045] Toji -> anyone | JP: （あー、面くらうわ…。↵　ごっつ気ィ悪なったわ…。↵　ホンマ、ヤなやっちゃなー。） | EN: (Man, I'm stunned... I feel really↵grossed out... Seriously, what an↵unpleasant guy-.)
+    [IM0030-0046] Kensuke -> anyone | JP: （何でみんなは、こんな奴と↵　一緒にいられるんだろう？↵　…理解出来ないよ。） | EN: (How can everyone else stand to be↵with someone like this? ...I just↵don't get it.)
+THE ROW:
+    JP: （下世話なくせに、平然と生きて↵　いられるんだね…。↵　本当、君は最悪だよ。）
+    EN before: (You're so worldly, yet you live↵your life so unbothered... You↵really are the worst.)
+    EN new: (You're so vulgar, yet you live↵your life so unbothered... You↵really are the worst.)
+rows after it:
+    [IM0030-0048] Pen Pen -> anyone | JP: …グヮァ～～～。$m↵ペンペンは、$bを↵最悪だと考えている。 | EN: ...Gwaaaa-.$m↵Pen-Pen thinks↵$b is the worst.
+    [IM0030-0049] Shinji -> anyone | JP: （ああ、もう…。こいつって、↵　本当に憎たらしい奴だなぁ…。） | EN: (Ah, geez... this person is↵truly odious...)
+the finding it should fix: (wrong_meaning) 下世話なくせに means 'even though you're so vulgar/lowbrow'; 'worldly' reads as experienced or sophisticated, which loses the insult.
+
+=== CHECK 42 ===
+id: IM0030-0113    kind: Conversation    scene: IM0030 受動者について考える    speaker: Shinji -> anyone
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0030-0111] Kaworu -> anyone | JP: （世の中、こんなヒドイ奴が↵　居るもんなんだな…。↵　勉強になるよ…。） | EN: (I didn't know there were people↵this terrible in the world... It's↵certainly an education...)
+    [IM0030-0112] Pen Pen -> anyone | JP: …グヮァ～～～。$m↵ペンペンは、$bを↵ひどい奴と思っているようだ。 | EN: ...Gwaaaa-.$m↵Pen-Pen seems to think $b is↵a terrible person.
+THE ROW:
+    JP: （こんなにつまらない奴だったかな。↵　俗物だよ、俗物…。）
+    EN before: (Was he always this boring?↵What a commoner, a commoner...)
+    EN new: (Was he always this boring?↵Philistine, a philistine...)
+rows after it:
+    [IM0030-0114] Asuka -> anyone | JP: （何か俗っぽいのよねぇ。↵　…カッコ悪い感じ。） | EN: (There's something so common about↵them. ...It's just not cool.)
+    [IM0030-0115] Rei -> anyone | JP: （…こんなのを、↵　俗物というのかしら…。） | EN: (...I wonder if this is what↵they call a philistine...)
+the finding it should fix: (wrong_meaning) 俗物 means a shallow, vulgar, worldly person (a philistine), not a 'commoner' (someone of low social rank). The same mistranslation runs through this thought set.
+
+=== CHECK 43 ===
+id: IM0030-0115    kind: Conversation    scene: IM0030 受動者について考える    speaker: Rei -> anyone
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0030-0113] Shinji -> anyone | JP: （こんなにつまらない奴だったかな。↵　俗物だよ、俗物…。） | EN: (Was he always this boring?↵Philistine, a philistine...)
+    [IM0030-0114] Asuka -> anyone | JP: （何か俗っぽいのよねぇ。↵　…カッコ悪い感じ。） | EN: (There's something so common about↵them. ...It's just not cool.)
+THE ROW:
+    JP: （…こんなのを、↵　俗物というのかしら…。）
+    EN before: (...I wonder if this is what↵they call a commoner...)
+    EN new: (...I wonder if this is what↵they call a philistine...)
+rows after it:
+    [IM0030-0116] Misato -> anyone | JP: （俗物め…。↵　見ていて呆れちゃうくらいよ。） | EN: (You vulgar person... I'm↵simply amazed by you.)
+    [IM0030-0117] Gendo -> anyone | JP: （この俗物が…。） | EN: (This philistine...)
+the finding it should fix: (wrong_meaning) 俗物 is a vulgar, shallow person, not a 'commoner' of low rank.
+
+=== CHECK 44 ===
+id: IM0030-0117    kind: Conversation    scene: IM0030 受動者について考える    speaker: Gendo -> anyone
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0030-0115] Rei -> anyone | JP: （…こんなのを、↵　俗物というのかしら…。） | EN: (...I wonder if this is what↵they call a philistine...)
+    [IM0030-0116] Misato -> anyone | JP: （俗物め…。↵　見ていて呆れちゃうくらいよ。） | EN: (You vulgar person... I'm↵simply amazed by you.)
+THE ROW:
+    JP: （この俗物が…。）
+    EN before: (This commoner...)
+    EN new: (This philistine...)
+rows after it:
+    [IM0030-0118] Fuyutsuki -> anyone | JP: （俗にまみれてるな。） | EN: (Drowning in worldliness.)
+    [IM0030-0119] Ritsuko -> anyone | JP: （俗物！！↵　最低だわ、こんな奴！！） | EN: (Philistine!! A person like this↵is the lowest!!)
+the finding it should fix: (wrong_meaning) この俗物が is 'this vulgar philistine', not 'this commoner'.
+
+=== CHECK 45 ===
+id: IM0030-0119    kind: Conversation    scene: IM0030 受動者について考える    speaker: Ritsuko -> anyone
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0030-0117] Gendo -> anyone | JP: （この俗物が…。） | EN: (This philistine...)
+    [IM0030-0118] Fuyutsuki -> anyone | JP: （俗にまみれてるな。） | EN: (Drowning in worldliness.)
+THE ROW:
+    JP: （俗物！！↵　最低だわ、こんな奴！！）
+    EN before: (Commoner!! A person like this↵is the lowest!!)
+    EN new: (Philistine!! A person like this↵is the lowest!!)
+rows after it:
+    [IM0030-0120] Maya -> anyone | JP: （やだやだ、こんな人と↵　一緒にいるなんて…。） | EN: (No, no, I can't believe I'm↵with a person like this...)
+    [IM0030-0121] Hyuga -> anyone | JP: （どういう奴かと思っていたら、↵　どうしようもない俗物だよ。） | EN: (I wondered what kind of person↵he was, and he's just a hopeless↵philistine.)
+the finding it should fix: (wrong_meaning) 俗物 is a vulgar, shallow person, not a 'commoner'.
+
+=== CHECK 46 ===
+id: IM0030-0121    kind: Conversation    scene: IM0030 受動者について考える    speaker: Hyuga -> anyone
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0030-0119] Ritsuko -> anyone | JP: （俗物！！↵　最低だわ、こんな奴！！） | EN: (Philistine!! A person like this↵is the lowest!!)
+    [IM0030-0120] Maya -> anyone | JP: （やだやだ、こんな人と↵　一緒にいるなんて…。） | EN: (No, no, I can't believe I'm↵with a person like this...)
+THE ROW:
+    JP: （どういう奴かと思っていたら、↵　どうしようもない俗物だよ。）
+    EN before: (I wondered what kind of person↵he was, and he's just a hopeless↵commoner.)
+    EN new: (I wondered what kind of person↵he was, and he's just a hopeless↵philistine.)
+rows after it:
+    [IM0030-0122] Aoba -> anyone | JP: （本当、こいつは嫌になるくらいの↵　俗物なんだよな。） | EN: (Seriously, this guy is such a↵tiringly common person.)
+    [IM0030-0123] Kaji -> anyone | JP: （奴はとんでもない俗物だな…。） | EN: (He's an outrageous philistine...)
+the finding it should fix: (wrong_meaning) どうしようもない俗物 is 'a hopeless philistine', not 'a hopeless commoner'.
+
+=== CHECK 47 ===
+id: IM0030-0123    kind: Conversation    scene: IM0030 受動者について考える    speaker: Kaji -> anyone
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0030-0121] Hyuga -> anyone | JP: （どういう奴かと思っていたら、↵　どうしようもない俗物だよ。） | EN: (I wondered what kind of person↵he was, and he's just a hopeless↵philistine.)
+    [IM0030-0122] Aoba -> anyone | JP: （本当、こいつは嫌になるくらいの↵　俗物なんだよな。） | EN: (Seriously, this guy is such a↵tiringly common person.)
+THE ROW:
+    JP: （奴はとんでもない俗物だな…。）
+    EN before: (He's an outrageous commoner...)
+    EN new: (He's an outrageous philistine...)
+rows after it:
+    [IM0030-0124] Hikari -> anyone | JP: （そうそう、俗物って言葉が↵　ぴったりだわよね。） | EN: (Yes, exactly, "philistine" is the↵perfect word.)
+    [IM0030-0125] Toji -> anyone | JP: （お前なんか、↵　どーしよーもないヤツやんか！！↵　勘弁したってくれや！） | EN: (You're just a hopeless guy!!↵Give me a break!)
+the finding it should fix: (wrong_meaning) とんでもない俗物 is 'an outrageous philistine', not 'commoner'.
+
+=== CHECK 48 ===
+id: IM0030-0124    kind: Conversation    scene: IM0030 受動者について考える    speaker: Hikari -> anyone
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0030-0122] Aoba -> anyone | JP: （本当、こいつは嫌になるくらいの↵　俗物なんだよな。） | EN: (Seriously, this guy is such a↵tiringly common person.)
+    [IM0030-0123] Kaji -> anyone | JP: （奴はとんでもない俗物だな…。） | EN: (He's an outrageous philistine...)
+THE ROW:
+    JP: （そうそう、俗物って言葉が↵　ぴったりだわよね。）
+    EN before: (Yes, exactly, "commoner" is the↵perfect word.)
+    EN new: (Yes, exactly, "philistine" is the↵perfect word.)
+rows after it:
+    [IM0030-0125] Toji -> anyone | JP: （お前なんか、↵　どーしよーもないヤツやんか！！↵　勘弁したってくれや！） | EN: (You're just a hopeless guy!!↵Give me a break!)
+    [IM0030-0126] Kensuke -> anyone | JP: （身近にこんな奴がいたなんて。↵　何だか俺が恥ずかしいよ…。） | EN: (To think someone like this was↵so close. I'm embarrassed for↵myself...)
+the finding it should fix: (wrong_meaning) The word called perfect is 俗物 (vulgar philistine), not 'commoner'.
+
+=== CHECK 49 ===
+id: IM0030-0127    kind: Conversation    scene: IM0030 受動者について考える    speaker: Kaworu -> anyone
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0030-0125] Toji -> anyone | JP: （お前なんか、↵　どーしよーもないヤツやんか！！↵　勘弁したってくれや！） | EN: (You're just a hopeless guy!!↵Give me a break!)
+    [IM0030-0126] Kensuke -> anyone | JP: （身近にこんな奴がいたなんて。↵　何だか俺が恥ずかしいよ…。） | EN: (To think someone like this was↵so close. I'm embarrassed for↵myself...)
+THE ROW:
+    JP: （…うん、俗物って言葉が↵　ぴったりだよ。）
+    EN before: (...Yeah, "commoner" is the↵perfect word.)
+    EN new: (...Yeah, "philistine" is the↵perfect word.)
+rows after it:
+    [IM0030-0128] Pen Pen -> anyone | JP: グァッ、グヴゥゥゥ、グァ！！$m↵ペンペンは、$bを↵俗物と思っているようだ。 | EN: Gwa! Gwuuuuu, gwa!!$m↵Pen-Pen seems to think $b is↵a philistine.
+    [IM0030-0129] Shinji -> anyone | JP: （何だか、気持ち悪い…。） | EN: (Somehow, it's creepy...)
+the finding it should fix: (wrong_meaning) The word called perfect is 俗物 (vulgar philistine), not 'commoner'.
+
+=== CHECK 50 ===
+id: IM0030-0128    kind: Conversation    scene: IM0030 受動者について考える    speaker: Pen Pen -> anyone
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0030-0126] Kensuke -> anyone | JP: （身近にこんな奴がいたなんて。↵　何だか俺が恥ずかしいよ…。） | EN: (To think someone like this was↵so close. I'm embarrassed for↵myself...)
+    [IM0030-0127] Kaworu -> anyone | JP: （…うん、俗物って言葉が↵　ぴったりだよ。） | EN: (...Yeah, "philistine" is the↵perfect word.)
+THE ROW:
+    JP: グァッ、グヴゥゥゥ、グァ！！$m↵ペンペンは、$bを↵俗物と思っているようだ。
+    EN before: Gwa! Gwuuuuu, gwa!!$m↵Pen-Pen seems to think $b is↵a commoner.
+    EN new: Gwa! Gwuuuuu, gwa!!$m↵Pen-Pen seems to think $b is↵a philistine.
+rows after it:
+    [IM0030-0129] Shinji -> anyone | JP: （何だか、気持ち悪い…。） | EN: (Somehow, it's creepy...)
+    [IM0030-0130] Asuka -> anyone | JP: （キモッ！↵　鳥肌出ちゃう！！↵　コイツ、気持ち悪ぅ！！） | EN: (Gross! It gives me goosebumps!!↵This guy is so creepy-!!)
+the finding it should fix: (wrong_meaning) Pen Pen thinks $b is a 俗物 (vulgar, shallow person), not a 'commoner'.
+
+=== CHECK 51 ===
+id: IM0036-0107    kind: Conversation    scene: IM0036 否定的反応を行なう    speaker: Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0036-0105] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: あまり、そういう感じには↵見えないけどね。 | EN: You don't really come across↵that way, though.
+    [IM0036-0106] Kaji -> Gendo / Fuyutsuki | JP: しかし、↵本当にそのような気分で↵いらっしゃるんですか？ | EN: But, are you really in↵that kind of mood?
+THE ROW:
+    JP: しかしねぇ、↵本当にそんな気分なのかな…？
+    EN before: But really, are they↵actually in such a mood…?
+    EN new: But really, are you↵actually in such a mood…?
+rows after it:
+    [IM0036-0108] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: それは、…本当ですか？ | EN: Is that...true?
+    [IM0036-0109] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: ふうん。↵それ、本当なの…？ | EN: Hmm.↵Is that...true?
+the finding it should fix: (wrong_meaning) Kaji is asking the listener whether they are really in that mood (本当にそんな気分なのかな). The English says "are they", which points to some third person.
+
+=== CHECK 52 ===
+id: IM0037-0012    kind: Conversation    scene: IM0037 不思議がる    speaker: Hikari -> anyone
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0037-0010] Aoba -> anyone | JP: …はぁ？↵礼を言われるような事、↵言ったかな…？$m↵青葉は、不思議そうな顔をした。 | EN: ...Huh?↵Did I say something worth↵being thanked for...?$m↵Aoba had a puzzled↵look on his face.
+    [IM0037-0011] Kaji -> anyone | JP: へっ？↵そんなに知りたかったのかな…？$m↵加持は、不思議そうな顔をした。 | EN: Heh? Did they want to↵know that badly...?$m↵Kaji had a puzzled↵look on his face.
+THE ROW:
+    JP: …？↵お礼を言う程の事かしら？$m↵ヒカリは、不思議そうな顔をした。
+    EN before: ...?↵Is it something worth an apology?$m↵Hikari had a puzzled↵look on her face.
+    EN new: ...?↵Is that worth thanking me for?$m↵Hikari had a puzzled↵look on her face.
+rows after it:
+    [IM0037-0013] Toji -> anyone | JP: …へっ？↵そんな礼なんて…。$m↵トウジは、不思議そうな顔をした。 | EN: ...Heh?↵No need for thanks...$m↵Toji had a puzzled↵look on his face.
+    [IM0037-0014] Kensuke -> anyone | JP: …変なの。↵大した事じゃないのに。$m↵ケンスケは、不思議そうな顔をした。 | EN: ...Strange.↵It's not that big of a deal.$m↵Kensuke had a puzzled look on↵his face.
+the finding it should fix: (wrong_meaning) お礼を言う程の事かしら asks whether it is worth thanking her for. The English says "worth an apology".
+
+=== CHECK 53 ===
+id: IM0040-0066    kind: Conversation    scene: IM0040 軽口を叩く    speaker: Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0040-0064] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: そんなに固くならなくても↵いいのに…。 | EN: You don't have to be↵so stiff...
+    [IM0040-0065] Misato -> Gendo / Fuyutsuki | JP: あらやだ、可愛くないですよ～！ | EN: Oh dear, that's not cute~!
+THE ROW:
+    JP: あらやだ、可愛くないわ！
+    EN before: Oh my, how unpleasant!
+    EN new: Oh my, that's not cute at all!
+rows after it:
+    [IM0040-0067] Gendo -> anyone | JP: まあいい、↵いずれ嫌でも顔を合わせる事に↵なるだろうからな…。 | EN: Oh well, we'll end up facing each↵other eventually whether we like↵it or not...
+    [IM0040-0068] Fuyutsuki -> anyone | JP: そうか、君がそういう態度なら↵仕方ない。 | EN: I see, if that's the↵attitude you're going to↵take, it can't be helped.
+the finding it should fix: (wrong_meaning) 可愛くないわ is Misato calling the listener bratty or not cute, as in the parallel row IM0040-0065. "How unpleasant!" loses the jab at the listener.
+
+=== CHECK 54 ===
+id: IM0044-0024    kind: Conversation    scene: IM0044 機密情報について    speaker: Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0044-0022] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: お願いです。↵私に本当の事を教えて欲しいんです。 | EN: Please.↵I want you to tell me the truth.
+    [IM0044-0023] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: あなたにお願いがあるの。↵本当の事を教えてもらえないかしら。 | EN: I have a favor to ask.↵Could you tell me the truth?
+THE ROW:
+    JP: あの、今から聞く事、何も↵言わんと答えてもらえますか…？
+    EN before: Um, what I'm about to ask,↵could you answer without↵saying anything...?
+    EN new: Um, what I'm about to ask,↵could you just answer it,↵no questions asked...?
+rows after it:
+    [IM0044-0025] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: あのさ、今から聞く事、何も↵言わんと教えてもらえんやろか？ | EN: Hey, what I'm about to ask,↵could you just tell me,↵no questions asked?
+    [IM0044-0026] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 俺、ちょっと気になる事が↵あるんですけど…。 | EN: There's something that's been↵on my mind...
+the finding it should fix: (wrong_meaning) 何も言わんと答えて means 'answer without making a fuss / no questions asked'; the literal English 'answer without saying anything' is self-contradictory.

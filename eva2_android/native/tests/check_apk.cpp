@@ -1,0 +1,74 @@
+// Reads the game's files from the APK as the app does and compares each with the original:
+//   check_apk <apk> <folder with disc/, flash0/ and the program> <folder with the HD packs>
+// Built in this folder, after tools/build_native.sh:
+//   clang++ -std=c++20 -O2 -include algorithm -include cstdlib -I../../build/native/host -I.. -I../shim check_apk.cpp ../platform_files.cpp ../disc_files.cpp -lz -o /tmp/check_apk
+#include "platform_files.hpp"
+#include "webfs.hpp"
+
+#include <algorithm>
+#include <cstdio>
+#include <cstring>
+#include <filesystem>
+#include <fstream>
+#include <random>
+
+namespace fs = std::filesystem;
+static int g_wrong = 0;
+static void wrong(const char *what, const std::string &name) {
+    ++g_wrong;
+    std::printf("%s: %s\n", what, name.c_str());
+}
+static std::vector<std::uint8_t> original(const fs::path &path) {
+    std::vector<std::uint8_t> bytes(fs::file_size(path));
+    std::ifstream(path, std::ios::binary).read(reinterpret_cast<char *>(bytes.data()), static_cast<std::streamsize>(bytes.size()));
+    return bytes;
+}
+
+int main(int argc, char **argv) {
+    if (argc != 4) return 2;
+    const fs::path root = argv[2], packs = argv[3];
+    if (!eva2::set_data(argv[1])) { std::puts("the APK cannot be read"); return 1; }
+    pspweb::WebFs disc;
+    if (!disc.load_manifest("disc.manifest", "disc")) { std::puts("no list of the disc's files"); return 1; }
+    std::mt19937 random(1);
+    std::uint64_t bytes = 0;
+    int files = 0, reads = 0;
+    for (const auto &entry : fs::recursive_directory_iterator(root / "disc")) {
+        const std::string name = fs::relative(entry.path(), root / "disc").string();
+        std::string upper = name;
+        std::transform(upper.begin(), upper.end(), upper.begin(), ::toupper);
+        const auto *file = disc.find("/" + upper); // the game does not care about small and capital letters
+        if (entry.path().filename() == ".DS_Store") continue;
+        if (file == nullptr || file->directory != entry.is_directory()) { wrong("not found", name); continue; }
+        if (entry.is_directory()) {
+            std::size_t there = 0;
+            for (const auto &e : fs::directory_iterator(entry.path())) there += e.path().filename() != ".DS_Store";
+            if (disc.list(name).size() != there) wrong("other contents", name);
+            continue;
+        }
+        const auto want = original(entry.path());
+        std::vector<std::uint8_t> got(want.size());
+        if (file->size != want.size() || !disc.read_cached(*file, 0, static_cast<std::uint32_t>(want.size()), got.data()) || got != want) wrong("different", name);
+        for (int i = 0; i < 4 && !want.empty(); ++i, ++reads) { // pieces, up to the very end
+            const std::size_t from = i == 0 ? want.size() - 1 : random() % want.size();
+            const std::size_t size = std::min<std::size_t>(want.size() - from, 1 + random() % 300000);
+            if (!disc.read_cached(*file, from, static_cast<std::uint32_t>(size), got.data()) || std::memcmp(got.data(), want.data() + from, size) != 0) wrong("different piece", name);
+        }
+        if (disc.read_cached(*file, want.size(), 1, got.data())) wrong("reads beyond the end", name);
+        bytes += want.size();
+        ++files;
+    }
+    const auto whole = [&](const std::string &name, const fs::path &path) {
+        const auto want = original(path);
+        const auto got = eva2::map_file(name);
+        if (!std::equal(want.begin(), want.end(), got.begin(), got.end())) wrong("different", name);
+        bytes += want.size();
+        ++files;
+    };
+    whole("EBOOT.BIN", root / "EBOOT.BIN");
+    for (const auto &font : fs::directory_iterator(root / "flash0/font")) whole("flash0/font/" + font.path().filename().string(), font.path());
+    for (const char *pack : {"index.bin", "pictures.pak", "font.bin"}) whole(std::string("hd/") + pack, packs / pack);
+    if (eva2::find_file("disc/nothing").file >= 0 || disc.find("/nothing") != nullptr) wrong("found", "a file that does not exist");
+    std::printf("%d files, %.0f MB, %d pieces: %d wrong\n", files, static_cast<double>(bytes) / 1e6, reads, g_wrong);
+    return g_wrong != 0;
+}

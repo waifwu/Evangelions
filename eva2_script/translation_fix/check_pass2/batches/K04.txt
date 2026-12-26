@@ -1,0 +1,900 @@
+=== CHECK 1 ===
+id: DRAFT-BS999-0100    kind: Draft or test    scene: BS999     speaker: Kaworu
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [DRAFT-BS999-0097] Shinji | JP: …こ、こちら初号機。↵エヴァ三号機を肉眼で確認しました。▽↵まさか、敵の使徒って…。↵あの、三号機…！？ | EN: ...Th-this is Unit-01. I have↵visual on Eva Unit-03.▽↵Don't tell me the enemy Angel↵is... That's Unit-03...!?
+    [DRAFT-BS999-0098] Asuka | JP: 来たわ…。▽↵こちら、弐号機。↵肉眼で目標を確認。▽↵チッ、プラグが排出されてない↵みたいね…。 | EN: It's here...▽↵This is Unit-02.↵Visual on target.▽↵Tch, looks like the plug↵wasn't ejected...
+    [DRAFT-BS999-0099] Rei | JP: こちら、零号機。↵目標を肉眼で確認…。 | EN: This is Unit-00.↵Visual on target...
+THE ROW:
+    JP: こちら、四号機…。↵目標である使徒を肉眼で確認…。
+    EN before: Come on, I'll be the↵one to finish you off!!
+    EN new: This is Unit-04...↵Visual on the target Angel...
+rows after it:
+    [DRAFT-BS999-0101] Fuyutsuki | JP: …勝ったな。 | EN: ...We've won.
+    [DRAFT-BS999-0102] Gendo | JP: ああ…。 | EN: Yes...
+    [DRAFT-BS999-0103] Gendo | JP: そろそろだな…。 | EN: It's almost time...
+the finding it should fix: (misaligned) Kaworu reports visual confirmation of the Angel from Unit-04; the English is a taunt about finishing someone off.
+
+=== CHECK 2 ===
+id: DRAFT-BS999-0101    kind: Draft or test    scene: BS999     speaker: Fuyutsuki
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [DRAFT-BS999-0098] Asuka | JP: 来たわ…。▽↵こちら、弐号機。↵肉眼で目標を確認。▽↵チッ、プラグが排出されてない↵みたいね…。 | EN: It's here...▽↵This is Unit-02.↵Visual on target.▽↵Tch, looks like the plug↵wasn't ejected...
+    [DRAFT-BS999-0099] Rei | JP: こちら、零号機。↵目標を肉眼で確認…。 | EN: This is Unit-00.↵Visual on target...
+    [DRAFT-BS999-0100] Kaworu | JP: こちら、四号機…。↵目標である使徒を肉眼で確認…。 | EN: This is Unit-04...↵Visual on the target Angel...
+THE ROW:
+    JP: …勝ったな。
+    EN before: Too bad for you. You're↵going to be defeated by me!!
+    EN new: ...We've won.
+rows after it:
+    [DRAFT-BS999-0102] Gendo | JP: ああ…。 | EN: Yes...
+    [DRAFT-BS999-0103] Gendo | JP: そろそろだな…。 | EN: It's almost time...
+    [DRAFT-BS999-0104] Shinji | JP: どうしたんだ、↵動かない、動かないよ…。 | EN: What's wrong? It won't↵move, it won't move...
+the finding it should fix: (misaligned) Fuyutsuki says '...We've won.'; the English is a taunt 'Too bad for you. You're going to be defeated by me!!'.
+
+=== CHECK 3 ===
+id: DRAFT-BS999-0102    kind: Draft or test    scene: BS999     speaker: Gendo
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [DRAFT-BS999-0099] Rei | JP: こちら、零号機。↵目標を肉眼で確認…。 | EN: This is Unit-00.↵Visual on target...
+    [DRAFT-BS999-0100] Kaworu | JP: こちら、四号機…。↵目標である使徒を肉眼で確認…。 | EN: This is Unit-04...↵Visual on the target Angel...
+    [DRAFT-BS999-0101] Fuyutsuki | JP: …勝ったな。 | EN: ...We've won.
+THE ROW:
+    JP: ああ…。
+    EN before: Target passed Unit-00's↵interception line!
+    EN new: Yes...
+rows after it:
+    [DRAFT-BS999-0103] Gendo | JP: そろそろだな…。 | EN: It's almost time...
+    [DRAFT-BS999-0104] Shinji | JP: どうしたんだ、↵動かない、動かないよ…。 | EN: What's wrong? It won't↵move, it won't move...
+    [DRAFT-BS999-0105] Asuka | JP: 動かない…。↵動かないの、動いてくれないの！ | EN: It won't move...↵It won't move, it won't respond!
+the finding it should fix: (misaligned) Gendo answers 'Yes...'; the English is a report that the target passed Unit-00's interception line.
+
+=== CHECK 4 ===
+id: DRAFT-BS999-0103    kind: Draft or test    scene: BS999     speaker: Gendo
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [DRAFT-BS999-0100] Kaworu | JP: こちら、四号機…。↵目標である使徒を肉眼で確認…。 | EN: This is Unit-04...↵Visual on the target Angel...
+    [DRAFT-BS999-0101] Fuyutsuki | JP: …勝ったな。 | EN: ...We've won.
+    [DRAFT-BS999-0102] Gendo | JP: ああ…。 | EN: Yes...
+THE ROW:
+    JP: そろそろだな…。
+    EN before: Target passed Unit-00's↵interception line!
+    EN new: It's almost time...
+rows after it:
+    [DRAFT-BS999-0104] Shinji | JP: どうしたんだ、↵動かない、動かないよ…。 | EN: What's wrong? It won't↵move, it won't move...
+    [DRAFT-BS999-0105] Asuka | JP: 動かない…。↵動かないの、動いてくれないの！ | EN: It won't move...↵It won't move, it won't respond!
+    [DRAFT-BS999-0106] Rei | JP: 駄目…、動かない…。↵私には…、動かせない。 | EN: No good... it won't move...↵I... can't move it.
+the finding it should fix: (misaligned) Gendo says 'It's almost time...'; the English is a report that the target passed Unit-00's interception line.
+
+=== CHECK 5 ===
+id: DRAFT-BS999-0104    kind: Draft or test    scene: BS999     speaker: Shinji
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [DRAFT-BS999-0101] Fuyutsuki | JP: …勝ったな。 | EN: ...We've won.
+    [DRAFT-BS999-0102] Gendo | JP: ああ…。 | EN: Yes...
+    [DRAFT-BS999-0103] Gendo | JP: そろそろだな…。 | EN: It's almost time...
+THE ROW:
+    JP: どうしたんだ、↵動かない、動かないよ…。
+    EN before: Understood. Unit-00,↵heading to intercept.
+    EN new: What's wrong? It won't↵move, it won't move...
+rows after it:
+    [DRAFT-BS999-0105] Asuka | JP: 動かない…。↵動かないの、動いてくれないの！ | EN: It won't move...↵It won't move, it won't respond!
+    [DRAFT-BS999-0106] Rei | JP: 駄目…、動かない…。↵私には…、動かせない。 | EN: No good... it won't move...↵I... can't move it.
+    [DRAFT-BS999-0107] Toji | JP: 動かへん…。↵ああ、何でや…。↵何で動かへんのや…。 | EN: It won't move...↵Aw, why...↵Why won't it move...
+the finding it should fix: (misaligned) Shinji says 'What's wrong? It won't move'; the English is 'Understood. Unit-00, heading to intercept.'
+
+=== CHECK 6 ===
+id: DRAFT-BS999-0105    kind: Draft or test    scene: BS999     speaker: Asuka
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [DRAFT-BS999-0102] Gendo | JP: ああ…。 | EN: Yes...
+    [DRAFT-BS999-0103] Gendo | JP: そろそろだな…。 | EN: It's almost time...
+    [DRAFT-BS999-0104] Shinji | JP: どうしたんだ、↵動かない、動かないよ…。 | EN: What's wrong? It won't↵move, it won't move...
+THE ROW:
+    JP: 動かない…。↵動かないの、動いてくれないの！
+    EN before: Target passed Unit-03's↵interception line!
+    EN new: It won't move...↵It won't move, it won't respond!
+rows after it:
+    [DRAFT-BS999-0106] Rei | JP: 駄目…、動かない…。↵私には…、動かせない。 | EN: No good... it won't move...↵I... can't move it.
+    [DRAFT-BS999-0107] Toji | JP: 動かへん…。↵ああ、何でや…。↵何で動かへんのや…。 | EN: It won't move...↵Aw, why...↵Why won't it move...
+    [DRAFT-BS999-0108] Kaworu | JP: そんな、動かない…。↵僕に動かせないなんて…。↵なぜだ…！！ | EN: No way, it won't move...↵I can't move it...?↵Why...!!
+the finding it should fix: (misaligned) Asuka says the unit won't move; the English is 'Target passed Unit-03's interception line!'.
+
+=== CHECK 7 ===
+id: DRAFT-BS999-0106    kind: Draft or test    scene: BS999     speaker: Rei
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [DRAFT-BS999-0103] Gendo | JP: そろそろだな…。 | EN: It's almost time...
+    [DRAFT-BS999-0104] Shinji | JP: どうしたんだ、↵動かない、動かないよ…。 | EN: What's wrong? It won't↵move, it won't move...
+    [DRAFT-BS999-0105] Asuka | JP: 動かない…。↵動かないの、動いてくれないの！ | EN: It won't move...↵It won't move, it won't respond!
+THE ROW:
+    JP: 駄目…、動かない…。↵私には…、動かせない。
+    EN before: Target passed Unit-03's↵interception line!
+    EN new: No good... it won't move...↵I... can't move it.
+rows after it:
+    [DRAFT-BS999-0107] Toji | JP: 動かへん…。↵ああ、何でや…。↵何で動かへんのや…。 | EN: It won't move...↵Aw, why...↵Why won't it move...
+    [DRAFT-BS999-0108] Kaworu | JP: そんな、動かない…。↵僕に動かせないなんて…。↵なぜだ…！！ | EN: No way, it won't move...↵I can't move it...?↵Why...!!
+    [DRAFT-BS999-0109] Maya | JP: パイロットのシンクロ率が↵低すぎます！↵…これではエヴァは稼動しません！ | EN: The pilot's sync rate↵is too low!↵...The Eva won't activate!
+the finding it should fix: (misaligned) Rei says it won't move and she can't move it; the English is 'Target passed Unit-03's interception line!'.
+
+=== CHECK 8 ===
+id: DRAFT-BS999-0107    kind: Draft or test    scene: BS999     speaker: Toji
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [DRAFT-BS999-0104] Shinji | JP: どうしたんだ、↵動かない、動かないよ…。 | EN: What's wrong? It won't↵move, it won't move...
+    [DRAFT-BS999-0105] Asuka | JP: 動かない…。↵動かないの、動いてくれないの！ | EN: It won't move...↵It won't move, it won't respond!
+    [DRAFT-BS999-0106] Rei | JP: 駄目…、動かない…。↵私には…、動かせない。 | EN: No good... it won't move...↵I... can't move it.
+THE ROW:
+    JP: 動かへん…。↵ああ、何でや…。↵何で動かへんのや…。
+    EN before: Alright, it's my turn!
+    EN new: It won't move...↵Aw, why...↵Why won't it move...
+rows after it:
+    [DRAFT-BS999-0108] Kaworu | JP: そんな、動かない…。↵僕に動かせないなんて…。↵なぜだ…！！ | EN: No way, it won't move...↵I can't move it...?↵Why...!!
+    [DRAFT-BS999-0109] Maya | JP: パイロットのシンクロ率が↵低すぎます！↵…これではエヴァは稼動しません！ | EN: The pilot's sync rate↵is too low!↵...The Eva won't activate!
+    [DRAFT-BS999-0110] Staff (female) | JP: パイロットのシンクロ率が↵低すぎます！↵…これではエヴァは稼動しません！ | EN: The pilot's sync rate↵is too low!↵...The Eva won't activate!
+the finding it should fix: (misaligned) Toji asks why the unit won't move; the English is 'Alright, it's my turn!'.
+
+=== CHECK 9 ===
+id: DRAFT-BS999-0108    kind: Draft or test    scene: BS999     speaker: Kaworu
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [DRAFT-BS999-0105] Asuka | JP: 動かない…。↵動かないの、動いてくれないの！ | EN: It won't move...↵It won't move, it won't respond!
+    [DRAFT-BS999-0106] Rei | JP: 駄目…、動かない…。↵私には…、動かせない。 | EN: No good... it won't move...↵I... can't move it.
+    [DRAFT-BS999-0107] Toji | JP: 動かへん…。↵ああ、何でや…。↵何で動かへんのや…。 | EN: It won't move...↵Aw, why...↵Why won't it move...
+THE ROW:
+    JP: そんな、動かない…。↵僕に動かせないなんて…。↵なぜだ…！！
+    EN before: Well then, time to show↵you what I'm made of!!
+    EN new: No way, it won't move...↵I can't move it...?↵Why...!!
+rows after it:
+    [DRAFT-BS999-0109] Maya | JP: パイロットのシンクロ率が↵低すぎます！↵…これではエヴァは稼動しません！ | EN: The pilot's sync rate↵is too low!↵...The Eva won't activate!
+    [DRAFT-BS999-0110] Staff (female) | JP: パイロットのシンクロ率が↵低すぎます！↵…これではエヴァは稼動しません！ | EN: The pilot's sync rate↵is too low!↵...The Eva won't activate!
+    [DRAFT-BS999-0111] Maya | JP: パイロットのシンクロ率が↵低すぎます！▽↵…これでは、同時荷重攻撃は↵不可能です！ | EN: The pilot's sync rate is↵too low!▽↵...A synchronized attack↵is impossible!
+the finding it should fix: (misaligned) Kaworu is shocked that he can't move the unit; the English is 'Well then, time to show you what I'm made of!!'.
+
+=== CHECK 10 ===
+id: DRAFT-BS999-0109    kind: Draft or test    scene: BS999     speaker: Maya
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [DRAFT-BS999-0106] Rei | JP: 駄目…、動かない…。↵私には…、動かせない。 | EN: No good... it won't move...↵I... can't move it.
+    [DRAFT-BS999-0107] Toji | JP: 動かへん…。↵ああ、何でや…。↵何で動かへんのや…。 | EN: It won't move...↵Aw, why...↵Why won't it move...
+    [DRAFT-BS999-0108] Kaworu | JP: そんな、動かない…。↵僕に動かせないなんて…。↵なぜだ…！！ | EN: No way, it won't move...↵I can't move it...?↵Why...!!
+THE ROW:
+    JP: パイロットのシンクロ率が↵低すぎます！↵…これではエヴァは稼動しません！
+    EN before: Heh, someone like that...↵I'll beat the living↵daylights out of them!!
+    EN new: The pilot's sync rate↵is too low!↵...The Eva won't activate!
+rows after it:
+    [DRAFT-BS999-0110] Staff (female) | JP: パイロットのシンクロ率が↵低すぎます！↵…これではエヴァは稼動しません！ | EN: The pilot's sync rate↵is too low!↵...The Eva won't activate!
+    [DRAFT-BS999-0111] Maya | JP: パイロットのシンクロ率が↵低すぎます！▽↵…これでは、同時荷重攻撃は↵不可能です！ | EN: The pilot's sync rate is↵too low!▽↵...A synchronized attack↵is impossible!
+    [DRAFT-BS999-0112] Staff (female) | JP: パイロットのシンクロ率が↵低すぎます！▽↵…これでは、同時荷重攻撃は↵不可能です！ | EN: The pilot's sync rate is↵too low!▽↵...A synchronized attack↵is impossible!
+the finding it should fix: (misaligned) Maya reports the pilot's sync rate is too low for the Eva to operate; the English is a threat to beat someone up.
+
+=== CHECK 11 ===
+id: DRAFT-BS999-0110    kind: Draft or test    scene: BS999     speaker: Staff (female)
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [DRAFT-BS999-0107] Toji | JP: 動かへん…。↵ああ、何でや…。↵何で動かへんのや…。 | EN: It won't move...↵Aw, why...↵Why won't it move...
+    [DRAFT-BS999-0108] Kaworu | JP: そんな、動かない…。↵僕に動かせないなんて…。↵なぜだ…！！ | EN: No way, it won't move...↵I can't move it...?↵Why...!!
+    [DRAFT-BS999-0109] Maya | JP: パイロットのシンクロ率が↵低すぎます！↵…これではエヴァは稼動しません！ | EN: The pilot's sync rate↵is too low!↵...The Eva won't activate!
+THE ROW:
+    JP: パイロットのシンクロ率が↵低すぎます！↵…これではエヴァは稼動しません！
+    EN before: Target passed Unit-04's↵interception line!
+    EN new: The pilot's sync rate↵is too low!↵...The Eva won't activate!
+rows after it:
+    [DRAFT-BS999-0111] Maya | JP: パイロットのシンクロ率が↵低すぎます！▽↵…これでは、同時荷重攻撃は↵不可能です！ | EN: The pilot's sync rate is↵too low!▽↵...A synchronized attack↵is impossible!
+    [DRAFT-BS999-0112] Staff (female) | JP: パイロットのシンクロ率が↵低すぎます！▽↵…これでは、同時荷重攻撃は↵不可能です！ | EN: The pilot's sync rate is↵too low!▽↵...A synchronized attack↵is impossible!
+    [DRAFT-BS999-0113] Misato | JP: ここまで来て…、何てことなの！？ | EN: After coming this far...↵how could this happen!?
+the finding it should fix: (misaligned) Staff reports the pilot's sync rate is too low for the Eva to operate; the English is 'Target passed Unit-04's interception line!'.
+
+=== CHECK 12 ===
+id: DRAFT-BS999-0111    kind: Draft or test    scene: BS999     speaker: Maya
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [DRAFT-BS999-0108] Kaworu | JP: そんな、動かない…。↵僕に動かせないなんて…。↵なぜだ…！！ | EN: No way, it won't move...↵I can't move it...?↵Why...!!
+    [DRAFT-BS999-0109] Maya | JP: パイロットのシンクロ率が↵低すぎます！↵…これではエヴァは稼動しません！ | EN: The pilot's sync rate↵is too low!↵...The Eva won't activate!
+    [DRAFT-BS999-0110] Staff (female) | JP: パイロットのシンクロ率が↵低すぎます！↵…これではエヴァは稼動しません！ | EN: The pilot's sync rate↵is too low!↵...The Eva won't activate!
+THE ROW:
+    JP: パイロットのシンクロ率が↵低すぎます！▽↵…これでは、同時荷重攻撃は↵不可能です！
+    EN before: Target passed Unit-04's↵interception line!
+    EN new: The pilot's sync rate is↵too low!▽↵...A synchronized attack↵is impossible!
+rows after it:
+    [DRAFT-BS999-0112] Staff (female) | JP: パイロットのシンクロ率が↵低すぎます！▽↵…これでは、同時荷重攻撃は↵不可能です！ | EN: The pilot's sync rate is↵too low!▽↵...A synchronized attack↵is impossible!
+    [DRAFT-BS999-0113] Misato | JP: ここまで来て…、何てことなの！？ | EN: After coming this far...↵how could this happen!?
+    [DRAFT-BS999-0114] Fuyutsuki | JP: 万事休すか…。 | EN: So, all is lost...
+the finding it should fix: (misaligned) Maya reports the sync rate is too low for a simultaneous strike; the English is 'Target passed Unit-04's interception line!'.
+
+=== CHECK 13 ===
+id: DRAFT-BS999-0112    kind: Draft or test    scene: BS999     speaker: Staff (female)
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [DRAFT-BS999-0109] Maya | JP: パイロットのシンクロ率が↵低すぎます！↵…これではエヴァは稼動しません！ | EN: The pilot's sync rate↵is too low!↵...The Eva won't activate!
+    [DRAFT-BS999-0110] Staff (female) | JP: パイロットのシンクロ率が↵低すぎます！↵…これではエヴァは稼動しません！ | EN: The pilot's sync rate↵is too low!↵...The Eva won't activate!
+    [DRAFT-BS999-0111] Maya | JP: パイロットのシンクロ率が↵低すぎます！▽↵…これでは、同時荷重攻撃は↵不可能です！ | EN: The pilot's sync rate is↵too low!▽↵...A synchronized attack↵is impossible!
+THE ROW:
+    JP: パイロットのシンクロ率が↵低すぎます！▽↵…これでは、同時荷重攻撃は↵不可能です！
+    EN before: It's my turn, then.
+    EN new: The pilot's sync rate is↵too low!▽↵...A synchronized attack↵is impossible!
+rows after it:
+    [DRAFT-BS999-0113] Misato | JP: ここまで来て…、何てことなの！？ | EN: After coming this far...↵how could this happen!?
+    [DRAFT-BS999-0114] Fuyutsuki | JP: 万事休すか…。 | EN: So, all is lost...
+    [DRAFT-BS999-0115] Staff (female) | JP: そんな、作戦は失敗なの…。 | EN: No... has the operation↵failed...?
+the finding it should fix: (misaligned) Staff reports the sync rate is too low for a simultaneous strike; the English is 'It's my turn, then.'
+
+=== CHECK 14 ===
+id: DRAFT-BS999-0113    kind: Draft or test    scene: BS999     speaker: Misato
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [DRAFT-BS999-0110] Staff (female) | JP: パイロットのシンクロ率が↵低すぎます！↵…これではエヴァは稼動しません！ | EN: The pilot's sync rate↵is too low!↵...The Eva won't activate!
+    [DRAFT-BS999-0111] Maya | JP: パイロットのシンクロ率が↵低すぎます！▽↵…これでは、同時荷重攻撃は↵不可能です！ | EN: The pilot's sync rate is↵too low!▽↵...A synchronized attack↵is impossible!
+    [DRAFT-BS999-0112] Staff (female) | JP: パイロットのシンクロ率が↵低すぎます！▽↵…これでは、同時荷重攻撃は↵不可能です！ | EN: The pilot's sync rate is↵too low!▽↵...A synchronized attack↵is impossible!
+THE ROW:
+    JP: ここまで来て…、何てことなの！？
+    EN before: I won't let you have the↵future of everyone...
+    EN new: After coming this far...↵how could this happen!?
+rows after it:
+    [DRAFT-BS999-0114] Fuyutsuki | JP: 万事休すか…。 | EN: So, all is lost...
+    [DRAFT-BS999-0115] Staff (female) | JP: そんな、作戦は失敗なの…。 | EN: No... has the operation↵failed...?
+    [DRAFT-BS999-0116] Hyuga | JP: 目標、移動を開始しました！ | EN: Target has started moving!
+the finding it should fix: (misaligned) Misato says 'After coming this far... how could this happen!?'; the English is a Kaworu-style line about not letting someone have everyone's future.
+
+=== CHECK 15 ===
+id: DRAFT-BS999-0114    kind: Draft or test    scene: BS999     speaker: Fuyutsuki
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [DRAFT-BS999-0111] Maya | JP: パイロットのシンクロ率が↵低すぎます！▽↵…これでは、同時荷重攻撃は↵不可能です！ | EN: The pilot's sync rate is↵too low!▽↵...A synchronized attack↵is impossible!
+    [DRAFT-BS999-0112] Staff (female) | JP: パイロットのシンクロ率が↵低すぎます！▽↵…これでは、同時荷重攻撃は↵不可能です！ | EN: The pilot's sync rate is↵too low!▽↵...A synchronized attack↵is impossible!
+    [DRAFT-BS999-0113] Misato | JP: ここまで来て…、何てことなの！？ | EN: After coming this far...↵how could this happen!?
+THE ROW:
+    JP: 万事休すか…。
+    EN before: I want to keep watching↵the way Lilin live. That's↵why I will defeat you.
+    EN new: So, all is lost...
+rows after it:
+    [DRAFT-BS999-0115] Staff (female) | JP: そんな、作戦は失敗なの…。 | EN: No... has the operation↵failed...?
+    [DRAFT-BS999-0116] Hyuga | JP: 目標、移動を開始しました！ | EN: Target has started moving!
+    [DRAFT-BS999-0117] Staff (male) | JP: 目標、移動を開始しました！ | EN: Target has started moving!
+the finding it should fix: (misaligned) Fuyutsuki says 'Is this the end...?'; the English is a line about watching the way the Lilin live.
+
+=== CHECK 16 ===
+id: DRAFT-BS999-0115    kind: Draft or test    scene: BS999     speaker: Staff (female)
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [DRAFT-BS999-0112] Staff (female) | JP: パイロットのシンクロ率が↵低すぎます！▽↵…これでは、同時荷重攻撃は↵不可能です！ | EN: The pilot's sync rate is↵too low!▽↵...A synchronized attack↵is impossible!
+    [DRAFT-BS999-0113] Misato | JP: ここまで来て…、何てことなの！？ | EN: After coming this far...↵how could this happen!?
+    [DRAFT-BS999-0114] Fuyutsuki | JP: 万事休すか…。 | EN: So, all is lost...
+THE ROW:
+    JP: そんな、作戦は失敗なの…。
+    EN before: Target passed the interception↵line for both Evas!
+    EN new: No... has the operation↵failed...?
+rows after it:
+    [DRAFT-BS999-0116] Hyuga | JP: 目標、移動を開始しました！ | EN: Target has started moving!
+    [DRAFT-BS999-0117] Staff (male) | JP: 目標、移動を開始しました！ | EN: Target has started moving!
+    [DRAFT-BS999-0118] Maya | JP: エヴァ初号機の予備電源終了。↵活動限界です。 | EN: Unit-01's reserve power is↵exhausted. It has reached↵its operation limit.
+the finding it should fix: (misaligned) Staff says 'No, has the operation failed...?'; the English is a report that the target passed both Evas' interception line.
+
+=== CHECK 17 ===
+id: DRAFT-BS999-0116    kind: Draft or test    scene: BS999     speaker: Hyuga
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [DRAFT-BS999-0113] Misato | JP: ここまで来て…、何てことなの！？ | EN: After coming this far...↵how could this happen!?
+    [DRAFT-BS999-0114] Fuyutsuki | JP: 万事休すか…。 | EN: So, all is lost...
+    [DRAFT-BS999-0115] Staff (female) | JP: そんな、作戦は失敗なの…。 | EN: No... has the operation↵failed...?
+THE ROW:
+    JP: 目標、移動を開始しました！
+    EN before: Target passed the interception↵line for both Evas!
+    EN new: Target has started moving!
+rows after it:
+    [DRAFT-BS999-0117] Staff (male) | JP: 目標、移動を開始しました！ | EN: Target has started moving!
+    [DRAFT-BS999-0118] Maya | JP: エヴァ初号機の予備電源終了。↵活動限界です。 | EN: Unit-01's reserve power is↵exhausted. It has reached↵its operation limit.
+    [DRAFT-BS999-0119] Staff (female) | JP: エヴァ初号機の予備電源終了。↵活動限界です。 | EN: Unit-01's reserve power is↵exhausted. It has reached↵its operation limit.
+the finding it should fix: (misaligned) Hyuga reports the target has started moving; the English is a report that the target passed both Evas' interception line.
+
+=== CHECK 18 ===
+id: DRAFT-BS999-0117    kind: Draft or test    scene: BS999     speaker: Staff (male)
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [DRAFT-BS999-0114] Fuyutsuki | JP: 万事休すか…。 | EN: So, all is lost...
+    [DRAFT-BS999-0115] Staff (female) | JP: そんな、作戦は失敗なの…。 | EN: No... has the operation↵failed...?
+    [DRAFT-BS999-0116] Hyuga | JP: 目標、移動を開始しました！ | EN: Target has started moving!
+THE ROW:
+    JP: 目標、移動を開始しました！
+    EN before: Unit-01, firing↵Positron sniper rifle!
+    EN new: Target has started moving!
+rows after it:
+    [DRAFT-BS999-0118] Maya | JP: エヴァ初号機の予備電源終了。↵活動限界です。 | EN: Unit-01's reserve power is↵exhausted. It has reached↵its operation limit.
+    [DRAFT-BS999-0119] Staff (female) | JP: エヴァ初号機の予備電源終了。↵活動限界です。 | EN: Unit-01's reserve power is↵exhausted. It has reached↵its operation limit.
+    [DRAFT-BS999-0120] Shinji | JP: そんな、もう…？ | EN: No way, already...?
+the finding it should fix: (misaligned) Staff reports the target has started moving; the English is 'Unit-01, firing Positron sniper rifle!'.
+
+=== CHECK 19 ===
+id: DRAFT-BS999-0118    kind: Draft or test    scene: BS999     speaker: Maya
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [DRAFT-BS999-0115] Staff (female) | JP: そんな、作戦は失敗なの…。 | EN: No... has the operation↵failed...?
+    [DRAFT-BS999-0116] Hyuga | JP: 目標、移動を開始しました！ | EN: Target has started moving!
+    [DRAFT-BS999-0117] Staff (male) | JP: 目標、移動を開始しました！ | EN: Target has started moving!
+THE ROW:
+    JP: エヴァ初号機の予備電源終了。↵活動限界です。
+    EN before: Unit-01, Positron sniper↵rifle shot successful!
+    EN new: Unit-01's reserve power is↵exhausted. It has reached↵its operation limit.
+rows after it:
+    [DRAFT-BS999-0119] Staff (female) | JP: エヴァ初号機の予備電源終了。↵活動限界です。 | EN: Unit-01's reserve power is↵exhausted. It has reached↵its operation limit.
+    [DRAFT-BS999-0120] Shinji | JP: そんな、もう…？ | EN: No way, already...?
+    [DRAFT-BS999-0121] Maya | JP: エヴァ弐号機の予備電源終了。↵活動限界です。 | EN: Unit-02's reserve power is↵exhausted. It has reached↵its operation limit.
+the finding it should fix: (misaligned) Maya reports Unit-01's backup power is exhausted and it has hit its activation limit; the English is a sniper-rifle success report.
+
+=== CHECK 20 ===
+id: DRAFT-BS999-0119    kind: Draft or test    scene: BS999     speaker: Staff (female)
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [DRAFT-BS999-0116] Hyuga | JP: 目標、移動を開始しました！ | EN: Target has started moving!
+    [DRAFT-BS999-0117] Staff (male) | JP: 目標、移動を開始しました！ | EN: Target has started moving!
+    [DRAFT-BS999-0118] Maya | JP: エヴァ初号機の予備電源終了。↵活動限界です。 | EN: Unit-01's reserve power is↵exhausted. It has reached↵its operation limit.
+THE ROW:
+    JP: エヴァ初号機の予備電源終了。↵活動限界です。
+    EN before: Unit-02, firing↵Positron sniper rifle!
+    EN new: Unit-01's reserve power is↵exhausted. It has reached↵its operation limit.
+rows after it:
+    [DRAFT-BS999-0120] Shinji | JP: そんな、もう…？ | EN: No way, already...?
+    [DRAFT-BS999-0121] Maya | JP: エヴァ弐号機の予備電源終了。↵活動限界です。 | EN: Unit-02's reserve power is↵exhausted. It has reached↵its operation limit.
+    [DRAFT-BS999-0122] Staff (female) | JP: エヴァ弐号機の予備電源終了。↵活動限界です。 | EN: Unit-02's reserve power is↵exhausted. It has reached↵its operation limit.
+the finding it should fix: (misaligned) Staff reports Unit-01's backup power is exhausted and it has hit its activation limit; the English is 'Unit-02, firing Positron sniper rifle!'.
+
+=== CHECK 21 ===
+id: DRAFT-BS999-0120    kind: Draft or test    scene: BS999     speaker: Shinji
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [DRAFT-BS999-0117] Staff (male) | JP: 目標、移動を開始しました！ | EN: Target has started moving!
+    [DRAFT-BS999-0118] Maya | JP: エヴァ初号機の予備電源終了。↵活動限界です。 | EN: Unit-01's reserve power is↵exhausted. It has reached↵its operation limit.
+    [DRAFT-BS999-0119] Staff (female) | JP: エヴァ初号機の予備電源終了。↵活動限界です。 | EN: Unit-01's reserve power is↵exhausted. It has reached↵its operation limit.
+THE ROW:
+    JP: そんな、もう…？
+    EN before: Unit-02, Positron sniper↵rifle shot successful!
+    EN new: No way, already...?
+rows after it:
+    [DRAFT-BS999-0121] Maya | JP: エヴァ弐号機の予備電源終了。↵活動限界です。 | EN: Unit-02's reserve power is↵exhausted. It has reached↵its operation limit.
+    [DRAFT-BS999-0122] Staff (female) | JP: エヴァ弐号機の予備電源終了。↵活動限界です。 | EN: Unit-02's reserve power is↵exhausted. It has reached↵its operation limit.
+    [DRAFT-BS999-0123] Asuka | JP: チッ、あと少しあれば…。 | EN: Tch, if I just had a↵little more time...
+the finding it should fix: (misaligned) Shinji says 'No way, already...?'; the English is a Unit-02 sniper-rifle success report.
+
+=== CHECK 22 ===
+id: DRAFT-BS999-0121    kind: Draft or test    scene: BS999     speaker: Maya
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [DRAFT-BS999-0118] Maya | JP: エヴァ初号機の予備電源終了。↵活動限界です。 | EN: Unit-01's reserve power is↵exhausted. It has reached↵its operation limit.
+    [DRAFT-BS999-0119] Staff (female) | JP: エヴァ初号機の予備電源終了。↵活動限界です。 | EN: Unit-01's reserve power is↵exhausted. It has reached↵its operation limit.
+    [DRAFT-BS999-0120] Shinji | JP: そんな、もう…？ | EN: No way, already...?
+THE ROW:
+    JP: エヴァ弐号機の予備電源終了。↵活動限界です。
+    EN before: Unit-00, firing↵Positron sniper rifle!
+    EN new: Unit-02's reserve power is↵exhausted. It has reached↵its operation limit.
+rows after it:
+    [DRAFT-BS999-0122] Staff (female) | JP: エヴァ弐号機の予備電源終了。↵活動限界です。 | EN: Unit-02's reserve power is↵exhausted. It has reached↵its operation limit.
+    [DRAFT-BS999-0123] Asuka | JP: チッ、あと少しあれば…。 | EN: Tch, if I just had a↵little more time...
+    [DRAFT-BS999-0124] Maya | JP: エヴァ零号機の予備電源終了。↵活動限界です。 | EN: Unit-00's reserve power is↵exhausted. It has reached↵its operation limit.
+the finding it should fix: (misaligned) Maya reports Unit-02's backup power is exhausted (activation limit); the English is 'Unit-00, firing Positron sniper rifle!'.
+
+=== CHECK 23 ===
+id: DRAFT-BS999-0122    kind: Draft or test    scene: BS999     speaker: Staff (female)
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [DRAFT-BS999-0119] Staff (female) | JP: エヴァ初号機の予備電源終了。↵活動限界です。 | EN: Unit-01's reserve power is↵exhausted. It has reached↵its operation limit.
+    [DRAFT-BS999-0120] Shinji | JP: そんな、もう…？ | EN: No way, already...?
+    [DRAFT-BS999-0121] Maya | JP: エヴァ弐号機の予備電源終了。↵活動限界です。 | EN: Unit-02's reserve power is↵exhausted. It has reached↵its operation limit.
+THE ROW:
+    JP: エヴァ弐号機の予備電源終了。↵活動限界です。
+    EN before: Unit-00, Positron sniper↵rifle shot successful!
+    EN new: Unit-02's reserve power is↵exhausted. It has reached↵its operation limit.
+rows after it:
+    [DRAFT-BS999-0123] Asuka | JP: チッ、あと少しあれば…。 | EN: Tch, if I just had a↵little more time...
+    [DRAFT-BS999-0124] Maya | JP: エヴァ零号機の予備電源終了。↵活動限界です。 | EN: Unit-00's reserve power is↵exhausted. It has reached↵its operation limit.
+    [DRAFT-BS999-0125] Staff (female) | JP: エヴァ零号機の予備電源終了。↵活動限界です。 | EN: Unit-00's reserve power is↵exhausted. It has reached↵its operation limit.
+the finding it should fix: (misaligned) Staff reports Unit-02's backup power is exhausted (activation limit); the English is a Unit-00 sniper-rifle success report.
+
+=== CHECK 24 ===
+id: DRAFT-BS999-0124    kind: Draft or test    scene: BS999     speaker: Maya
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [DRAFT-BS999-0121] Maya | JP: エヴァ弐号機の予備電源終了。↵活動限界です。 | EN: Unit-02's reserve power is↵exhausted. It has reached↵its operation limit.
+    [DRAFT-BS999-0122] Staff (female) | JP: エヴァ弐号機の予備電源終了。↵活動限界です。 | EN: Unit-02's reserve power is↵exhausted. It has reached↵its operation limit.
+    [DRAFT-BS999-0123] Asuka | JP: チッ、あと少しあれば…。 | EN: Tch, if I just had a↵little more time...
+THE ROW:
+    JP: エヴァ零号機の予備電源終了。↵活動限界です。
+    EN before: Unit-03, Positron sniper↵rifle shot successful!
+    EN new: Unit-00's reserve power is↵exhausted. It has reached↵its operation limit.
+rows after it:
+    [DRAFT-BS999-0125] Staff (female) | JP: エヴァ零号機の予備電源終了。↵活動限界です。 | EN: Unit-00's reserve power is↵exhausted. It has reached↵its operation limit.
+    [DRAFT-BS999-0126] Rei | JP: ここまでなの…。 | EN: Is this really where it ends...?
+    [DRAFT-BS999-0127] Maya | JP: エヴァ参号機の予備電源終了。↵活動限界です。 | EN: Unit-03's reserve power is↵exhausted. It has reached↵its operation limit.
+the finding it should fix: (misaligned) Maya reports Unit-00's backup power is exhausted (activation limit); the English is a Unit-03 sniper-rifle success report.
+
+=== CHECK 25 ===
+id: DRAFT-BS999-0125    kind: Draft or test    scene: BS999     speaker: Staff (female)
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [DRAFT-BS999-0122] Staff (female) | JP: エヴァ弐号機の予備電源終了。↵活動限界です。 | EN: Unit-02's reserve power is↵exhausted. It has reached↵its operation limit.
+    [DRAFT-BS999-0123] Asuka | JP: チッ、あと少しあれば…。 | EN: Tch, if I just had a↵little more time...
+    [DRAFT-BS999-0124] Maya | JP: エヴァ零号機の予備電源終了。↵活動限界です。 | EN: Unit-00's reserve power is↵exhausted. It has reached↵its operation limit.
+THE ROW:
+    JP: エヴァ零号機の予備電源終了。↵活動限界です。
+    EN before: Unit-04, firing↵Positron sniper rifle!
+    EN new: Unit-00's reserve power is↵exhausted. It has reached↵its operation limit.
+rows after it:
+    [DRAFT-BS999-0126] Rei | JP: ここまでなの…。 | EN: Is this really where it ends...?
+    [DRAFT-BS999-0127] Maya | JP: エヴァ参号機の予備電源終了。↵活動限界です。 | EN: Unit-03's reserve power is↵exhausted. It has reached↵its operation limit.
+    [DRAFT-BS999-0128] Staff (female) | JP: エヴァ参号機の予備電源終了。↵活動限界です。 | EN: Unit-03's reserve power is↵exhausted. It has reached↵its operation limit.
+the finding it should fix: (misaligned) Staff reports Unit-00's backup power is exhausted (activation limit); the English is 'Unit-04, firing Positron sniper rifle!'.
+
+=== CHECK 26 ===
+id: DRAFT-BS999-0127    kind: Draft or test    scene: BS999     speaker: Maya
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [DRAFT-BS999-0124] Maya | JP: エヴァ零号機の予備電源終了。↵活動限界です。 | EN: Unit-00's reserve power is↵exhausted. It has reached↵its operation limit.
+    [DRAFT-BS999-0125] Staff (female) | JP: エヴァ零号機の予備電源終了。↵活動限界です。 | EN: Unit-00's reserve power is↵exhausted. It has reached↵its operation limit.
+    [DRAFT-BS999-0126] Rei | JP: ここまでなの…。 | EN: Is this really where it ends...?
+THE ROW:
+    JP: エヴァ参号機の予備電源終了。↵活動限界です。
+    EN before: Next!! Reload, hurry up!
+    EN new: Unit-03's reserve power is↵exhausted. It has reached↵its operation limit.
+rows after it:
+    [DRAFT-BS999-0128] Staff (female) | JP: エヴァ参号機の予備電源終了。↵活動限界です。 | EN: Unit-03's reserve power is↵exhausted. It has reached↵its operation limit.
+    [DRAFT-BS999-0129] Toji | JP: …んのォ、↵ちっくしょおぉ！！ | EN: ...You bastard... DAMN IT ALLLL!!
+    [DRAFT-BS999-0130] Maya | JP: エヴァ四号機の予備電源終了。↵活動限界です。 | EN: Unit-04's reserve power is↵exhausted. It has reached↵its operation limit.
+the finding it should fix: (misaligned) Maya reports Unit-03's backup power is exhausted (activation limit); the English is 'Next!! Reload, hurry up!'.
+
+=== CHECK 27 ===
+id: DRAFT-BS999-0128    kind: Draft or test    scene: BS999     speaker: Staff (female)
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [DRAFT-BS999-0125] Staff (female) | JP: エヴァ零号機の予備電源終了。↵活動限界です。 | EN: Unit-00's reserve power is↵exhausted. It has reached↵its operation limit.
+    [DRAFT-BS999-0126] Rei | JP: ここまでなの…。 | EN: Is this really where it ends...?
+    [DRAFT-BS999-0127] Maya | JP: エヴァ参号機の予備電源終了。↵活動限界です。 | EN: Unit-03's reserve power is↵exhausted. It has reached↵its operation limit.
+THE ROW:
+    JP: エヴァ参号機の予備電源終了。↵活動限界です。
+    EN before: Next! Hurry with the reload!
+    EN new: Unit-03's reserve power is↵exhausted. It has reached↵its operation limit.
+rows after it:
+    [DRAFT-BS999-0129] Toji | JP: …んのォ、↵ちっくしょおぉ！！ | EN: ...You bastard... DAMN IT ALLLL!!
+    [DRAFT-BS999-0130] Maya | JP: エヴァ四号機の予備電源終了。↵活動限界です。 | EN: Unit-04's reserve power is↵exhausted. It has reached↵its operation limit.
+    [DRAFT-BS999-0131] Staff (female) | JP: エヴァ四号機の予備電源終了。↵活動限界です。 | EN: Unit-01 attack, $j↵damage to Angel!
+the finding it should fix: (misaligned) Staff reports Unit-03's backup power is exhausted (activation limit); the English is 'Next! Hurry with the reload!'.
+
+=== CHECK 28 ===
+id: DRAFT-BS999-0130    kind: Draft or test    scene: BS999     speaker: Maya
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [DRAFT-BS999-0127] Maya | JP: エヴァ参号機の予備電源終了。↵活動限界です。 | EN: Unit-03's reserve power is↵exhausted. It has reached↵its operation limit.
+    [DRAFT-BS999-0128] Staff (female) | JP: エヴァ参号機の予備電源終了。↵活動限界です。 | EN: Unit-03's reserve power is↵exhausted. It has reached↵its operation limit.
+    [DRAFT-BS999-0129] Toji | JP: …んのォ、↵ちっくしょおぉ！！ | EN: ...You bastard... DAMN IT ALLLL!!
+THE ROW:
+    JP: エヴァ四号機の予備電源終了。↵活動限界です。
+    EN before: Unit-01 attack, $j↵damage to Angel!
+    EN new: Unit-04's reserve power is↵exhausted. It has reached↵its operation limit.
+rows after it:
+    [DRAFT-BS999-0131] Staff (female) | JP: エヴァ四号機の予備電源終了。↵活動限界です。 | EN: Unit-01 attack, $j↵damage to Angel!
+    [DRAFT-BS999-0132] Kaworu | JP: しまった…！！ | EN: Dammit...!!
+    [DRAFT-BS999-0133] Maya | JP: エヴァ両機の予備電源終了。↵活動限界です。 | EN: Both Evas' reserve power is↵exhausted. They have reached↵their operation limit.
+the finding it should fix: (misaligned) Maya reports Unit-04's backup power is exhausted (activation limit); the English is a Unit-01 damage report.
+
+=== CHECK 29 ===
+id: DRAFT-BS999-0133    kind: Draft or test    scene: BS999     speaker: Maya
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [DRAFT-BS999-0130] Maya | JP: エヴァ四号機の予備電源終了。↵活動限界です。 | EN: Unit-04's reserve power is↵exhausted. It has reached↵its operation limit.
+    [DRAFT-BS999-0131] Staff (female) | JP: エヴァ四号機の予備電源終了。↵活動限界です。 | EN: Unit-01 attack, $j↵damage to Angel!
+    [DRAFT-BS999-0132] Kaworu | JP: しまった…！！ | EN: Dammit...!!
+THE ROW:
+    JP: エヴァ両機の予備電源終了。↵活動限界です。
+    EN before: Unit-02 attack, $j↵damage to Angel!
+    EN new: Both Evas' reserve power is↵exhausted. They have reached↵their operation limit.
+rows after it:
+    [DRAFT-BS999-0134] Staff (female) | JP: エヴァ両機の予備電源終了。↵活動限界です。 | EN: Both Evas' reserve power is↵exhausted. They have reached↵their operation limit.
+    [DRAFT-BS999-0135] Misato | JP: ここまで来て…、何てことなの！？ | EN: After coming this far...↵how could this happen!?
+    [DRAFT-BS999-0136] Fuyutsuki | JP: 万事休すか…。 | EN: So, all is lost...
+the finding it should fix: (misaligned) Maya reports both Evas' backup power is exhausted (activation limit); the English is a Unit-02 damage report.
+
+=== CHECK 30 ===
+id: DRAFT-BS999-0134    kind: Draft or test    scene: BS999     speaker: Staff (female)
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [DRAFT-BS999-0131] Staff (female) | JP: エヴァ四号機の予備電源終了。↵活動限界です。 | EN: Unit-01 attack, $j↵damage to Angel!
+    [DRAFT-BS999-0132] Kaworu | JP: しまった…！！ | EN: Dammit...!!
+    [DRAFT-BS999-0133] Maya | JP: エヴァ両機の予備電源終了。↵活動限界です。 | EN: Both Evas' reserve power is↵exhausted. They have reached↵their operation limit.
+THE ROW:
+    JP: エヴァ両機の予備電源終了。↵活動限界です。
+    EN before: Unit-00 attack, $j↵damage to Angel!
+    EN new: Both Evas' reserve power is↵exhausted. They have reached↵their operation limit.
+rows after it:
+    [DRAFT-BS999-0135] Misato | JP: ここまで来て…、何てことなの！？ | EN: After coming this far...↵how could this happen!?
+    [DRAFT-BS999-0136] Fuyutsuki | JP: 万事休すか…。 | EN: So, all is lost...
+    [DRAFT-BS999-0137] Staff (female) | JP: そんな、作戦は失敗なの…。 | EN: No... has the operation↵failed...?
+the finding it should fix: (misaligned) Staff reports both Evas' backup power is exhausted (activation limit); the English is a Unit-00 damage report.
+
+=== CHECK 31 ===
+id: DRAFT-BS999-0135    kind: Draft or test    scene: BS999     speaker: Misato
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [DRAFT-BS999-0132] Kaworu | JP: しまった…！！ | EN: Dammit...!!
+    [DRAFT-BS999-0133] Maya | JP: エヴァ両機の予備電源終了。↵活動限界です。 | EN: Both Evas' reserve power is↵exhausted. They have reached↵their operation limit.
+    [DRAFT-BS999-0134] Staff (female) | JP: エヴァ両機の予備電源終了。↵活動限界です。 | EN: Both Evas' reserve power is↵exhausted. They have reached↵their operation limit.
+THE ROW:
+    JP: ここまで来て…、何てことなの！？
+    EN before: Unit-00 attack, $j↵damage to Angel!
+    EN new: After coming this far...↵how could this happen!?
+rows after it:
+    [DRAFT-BS999-0136] Fuyutsuki | JP: 万事休すか…。 | EN: So, all is lost...
+    [DRAFT-BS999-0137] Staff (female) | JP: そんな、作戦は失敗なの…。 | EN: No... has the operation↵failed...?
+    [DRAFT-BS999-0138] Hyuga | JP: 目標、移動を開始しました！ | EN: Target has started moving!
+the finding it should fix: (misaligned) Misato says 'After coming this far... how could this happen!?'; the English is a Unit-00 damage report.
+
+=== CHECK 32 ===
+id: DRAFT-BS999-0136    kind: Draft or test    scene: BS999     speaker: Fuyutsuki
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [DRAFT-BS999-0133] Maya | JP: エヴァ両機の予備電源終了。↵活動限界です。 | EN: Both Evas' reserve power is↵exhausted. They have reached↵their operation limit.
+    [DRAFT-BS999-0134] Staff (female) | JP: エヴァ両機の予備電源終了。↵活動限界です。 | EN: Both Evas' reserve power is↵exhausted. They have reached↵their operation limit.
+    [DRAFT-BS999-0135] Misato | JP: ここまで来て…、何てことなの！？ | EN: After coming this far...↵how could this happen!?
+THE ROW:
+    JP: 万事休すか…。
+    EN before: Unit-03 attack, $j↵damage to Angel!
+    EN new: So, all is lost...
+rows after it:
+    [DRAFT-BS999-0137] Staff (female) | JP: そんな、作戦は失敗なの…。 | EN: No... has the operation↵failed...?
+    [DRAFT-BS999-0138] Hyuga | JP: 目標、移動を開始しました！ | EN: Target has started moving!
+    [DRAFT-BS999-0139] Staff (male) | JP: 目標、移動を開始しました！ | EN: Unit-04 attack, $j↵damage to Angel!
+the finding it should fix: (misaligned) Fuyutsuki says 'Is this the end...?'; the English is a Unit-03 damage report.
+
+=== CHECK 33 ===
+id: DRAFT-BS999-0137    kind: Draft or test    scene: BS999     speaker: Staff (female)
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [DRAFT-BS999-0134] Staff (female) | JP: エヴァ両機の予備電源終了。↵活動限界です。 | EN: Both Evas' reserve power is↵exhausted. They have reached↵their operation limit.
+    [DRAFT-BS999-0135] Misato | JP: ここまで来て…、何てことなの！？ | EN: After coming this far...↵how could this happen!?
+    [DRAFT-BS999-0136] Fuyutsuki | JP: 万事休すか…。 | EN: So, all is lost...
+THE ROW:
+    JP: そんな、作戦は失敗なの…。
+    EN before: Unit-03 attack, $j↵damage to Angel!
+    EN new: No... has the operation↵failed...?
+rows after it:
+    [DRAFT-BS999-0138] Hyuga | JP: 目標、移動を開始しました！ | EN: Target has started moving!
+    [DRAFT-BS999-0139] Staff (male) | JP: 目標、移動を開始しました！ | EN: Unit-04 attack, $j↵damage to Angel!
+    [DRAFT-BS999-0140] Shinji | JP: うわぁぁぁぁっ！ | EN: Waaaaaah!
+the finding it should fix: (misaligned) Staff says 'No, has the operation failed...?'; the English is a Unit-03 damage report.
+
+=== CHECK 34 ===
+id: DRAFT-BS999-0138    kind: Draft or test    scene: BS999     speaker: Hyuga
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [DRAFT-BS999-0135] Misato | JP: ここまで来て…、何てことなの！？ | EN: After coming this far...↵how could this happen!?
+    [DRAFT-BS999-0136] Fuyutsuki | JP: 万事休すか…。 | EN: So, all is lost...
+    [DRAFT-BS999-0137] Staff (female) | JP: そんな、作戦は失敗なの…。 | EN: No... has the operation↵failed...?
+THE ROW:
+    JP: 目標、移動を開始しました！
+    EN before: Unit-04 attack, $j↵damage to Angel!
+    EN new: Target has started moving!
+rows after it:
+    [DRAFT-BS999-0139] Staff (male) | JP: 目標、移動を開始しました！ | EN: Unit-04 attack, $j↵damage to Angel!
+    [DRAFT-BS999-0140] Shinji | JP: うわぁぁぁぁっ！ | EN: Waaaaaah!
+    [DRAFT-BS999-0141] Asuka | JP: やっぱりアンタってバカよ！↵私がカタキをとってやるから、↵ありがたく思いなさいよ！！ | EN: I knew it, you're such an idiot!↵I'll avenge you, so you'd↵better be grateful!!
+the finding it should fix: (misaligned) Hyuga reports the target has started moving; the English is a Unit-04 damage report.
+
+=== CHECK 35 ===
+id: DRAFT-BS999-0140    kind: Draft or test    scene: BS999     speaker: Shinji
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [DRAFT-BS999-0137] Staff (female) | JP: そんな、作戦は失敗なの…。 | EN: No... has the operation↵failed...?
+    [DRAFT-BS999-0138] Hyuga | JP: 目標、移動を開始しました！ | EN: Target has started moving!
+    [DRAFT-BS999-0139] Staff (male) | JP: 目標、移動を開始しました！ | EN: Unit-04 attack, $j↵damage to Angel!
+THE ROW:
+    JP: うわぁぁぁぁっ！
+    EN before: Both Evas attack,↵$j damage to Angel!
+    EN new: Waaaaaah!
+rows after it:
+    [DRAFT-BS999-0141] Asuka | JP: やっぱりアンタってバカよ！↵私がカタキをとってやるから、↵ありがたく思いなさいよ！！ | EN: I knew it, you're such an idiot!↵I'll avenge you, so you'd↵better be grateful!!
+    [DRAFT-BS999-0142] Rei | JP: 碇君…。↵あれは、私が倒すわ…。 | EN: Ikari-kun...↵I will defeat it...
+    [DRAFT-BS999-0143] Toji | JP: シンジ、↵あとはワシにまかしとき！↵お前は傷を治すんや！！ | EN: Shinji,↵leave the rest to me!↵You go heal your wounds!!
+the finding it should fix: (misaligned) Shinji screams 'Waaaah!'; the English is a both-Evas damage report.
+
+=== CHECK 36 ===
+id: DRAFT-BS999-0141    kind: Draft or test    scene: BS999     speaker: Asuka
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [DRAFT-BS999-0138] Hyuga | JP: 目標、移動を開始しました！ | EN: Target has started moving!
+    [DRAFT-BS999-0139] Staff (male) | JP: 目標、移動を開始しました！ | EN: Unit-04 attack, $j↵damage to Angel!
+    [DRAFT-BS999-0140] Shinji | JP: うわぁぁぁぁっ！ | EN: Waaaaaah!
+THE ROW:
+    JP: やっぱりアンタってバカよ！↵私がカタキをとってやるから、↵ありがたく思いなさいよ！！
+    EN before: Both Evas attack,↵$j damage to Angel!
+    EN new: I knew it, you're such an idiot!↵I'll avenge you, so you'd↵better be grateful!!
+rows after it:
+    [DRAFT-BS999-0142] Rei | JP: 碇君…。↵あれは、私が倒すわ…。 | EN: Ikari-kun...↵I will defeat it...
+    [DRAFT-BS999-0143] Toji | JP: シンジ、↵あとはワシにまかしとき！↵お前は傷を治すんや！！ | EN: Shinji,↵leave the rest to me!↵You go heal your wounds!!
+    [DRAFT-BS999-0144] Kaworu | JP: よくも、シンジ君を！↵僕を本気にさせたね…。 | EN: How dare you hurt Shinji-kun!↵Now you've made me serious...
+the finding it should fix: (misaligned) Asuka calls Shinji an idiot and says she'll avenge him; the English is a both-Evas damage report.
+
+=== CHECK 37 ===
+id: DRAFT-BS999-0142    kind: Draft or test    scene: BS999     speaker: Rei
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [DRAFT-BS999-0139] Staff (male) | JP: 目標、移動を開始しました！ | EN: Unit-04 attack, $j↵damage to Angel!
+    [DRAFT-BS999-0140] Shinji | JP: うわぁぁぁぁっ！ | EN: Waaaaaah!
+    [DRAFT-BS999-0141] Asuka | JP: やっぱりアンタってバカよ！↵私がカタキをとってやるから、↵ありがたく思いなさいよ！！ | EN: I knew it, you're such an idiot!↵I'll avenge you, so you'd↵better be grateful!!
+THE ROW:
+    JP: 碇君…。↵あれは、私が倒すわ…。
+    EN before: A.T. Field and sync↵rate, both increased!
+    EN new: Ikari-kun...↵I will defeat it...
+rows after it:
+    [DRAFT-BS999-0143] Toji | JP: シンジ、↵あとはワシにまかしとき！↵お前は傷を治すんや！！ | EN: Shinji,↵leave the rest to me!↵You go heal your wounds!!
+    [DRAFT-BS999-0144] Kaworu | JP: よくも、シンジ君を！↵僕を本気にさせたね…。 | EN: How dare you hurt Shinji-kun!↵Now you've made me serious...
+    [DRAFT-BS999-0145] Asuka | JP: キャァァァァァァ！！ | EN: Kyaaaaaaah!!
+the finding it should fix: (misaligned) Rei says 'Ikari-kun... I will defeat that'; the English is 'A.T. Field and sync rate, both increased!'.
+
+=== CHECK 38 ===
+id: DRAFT-BS999-0143    kind: Draft or test    scene: BS999     speaker: Toji
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [DRAFT-BS999-0140] Shinji | JP: うわぁぁぁぁっ！ | EN: Waaaaaah!
+    [DRAFT-BS999-0141] Asuka | JP: やっぱりアンタってバカよ！↵私がカタキをとってやるから、↵ありがたく思いなさいよ！！ | EN: I knew it, you're such an idiot!↵I'll avenge you, so you'd↵better be grateful!!
+    [DRAFT-BS999-0142] Rei | JP: 碇君…。↵あれは、私が倒すわ…。 | EN: Ikari-kun...↵I will defeat it...
+THE ROW:
+    JP: シンジ、↵あとはワシにまかしとき！↵お前は傷を治すんや！！
+    EN before: A.T. Field and sync↵rate, both increased!
+    EN new: Shinji,↵leave the rest to me!↵You go heal your wounds!!
+rows after it:
+    [DRAFT-BS999-0144] Kaworu | JP: よくも、シンジ君を！↵僕を本気にさせたね…。 | EN: How dare you hurt Shinji-kun!↵Now you've made me serious...
+    [DRAFT-BS999-0145] Asuka | JP: キャァァァァァァ！！ | EN: Kyaaaaaaah!!
+    [DRAFT-BS999-0146] Shinji | JP: アスカッ！！↵大丈夫なの！？↵返事してよ、アスカッ！！ | EN: Asuka!!↵Are you okay!?↵Answer me, Asuka!!
+the finding it should fix: (misaligned) Toji tells Shinji to leave the rest to him and get his wounds treated; the English is 'A.T. Field and sync rate, both increased!'.
+
+=== CHECK 39 ===
+id: DRAFT-BS999-0144    kind: Draft or test    scene: BS999     speaker: Kaworu
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [DRAFT-BS999-0141] Asuka | JP: やっぱりアンタってバカよ！↵私がカタキをとってやるから、↵ありがたく思いなさいよ！！ | EN: I knew it, you're such an idiot!↵I'll avenge you, so you'd↵better be grateful!!
+    [DRAFT-BS999-0142] Rei | JP: 碇君…。↵あれは、私が倒すわ…。 | EN: Ikari-kun...↵I will defeat it...
+    [DRAFT-BS999-0143] Toji | JP: シンジ、↵あとはワシにまかしとき！↵お前は傷を治すんや！！ | EN: Shinji,↵leave the rest to me!↵You go heal your wounds!!
+THE ROW:
+    JP: よくも、シンジ君を！↵僕を本気にさせたね…。
+    EN before: Angel attack, $j↵damage to Unit-01!
+    EN new: How dare you hurt Shinji-kun!↵Now you've made me serious...
+rows after it:
+    [DRAFT-BS999-0145] Asuka | JP: キャァァァァァァ！！ | EN: Kyaaaaaaah!!
+    [DRAFT-BS999-0146] Shinji | JP: アスカッ！！↵大丈夫なの！？↵返事してよ、アスカッ！！ | EN: Asuka!!↵Are you okay!?↵Answer me, Asuka!!
+    [DRAFT-BS999-0147] Rei | JP: …後は任せて。 | EN: ...Leave the rest to me.
+the finding it should fix: (misaligned) Kaworu says 'How dare you hurt Shinji-kun! Now you've made me serious'; the English is an Angel-damage-to-Unit-01 report.
+
+=== CHECK 40 ===
+id: DRAFT-BS999-0145    kind: Draft or test    scene: BS999     speaker: Asuka
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [DRAFT-BS999-0142] Rei | JP: 碇君…。↵あれは、私が倒すわ…。 | EN: Ikari-kun...↵I will defeat it...
+    [DRAFT-BS999-0143] Toji | JP: シンジ、↵あとはワシにまかしとき！↵お前は傷を治すんや！！ | EN: Shinji,↵leave the rest to me!↵You go heal your wounds!!
+    [DRAFT-BS999-0144] Kaworu | JP: よくも、シンジ君を！↵僕を本気にさせたね…。 | EN: How dare you hurt Shinji-kun!↵Now you've made me serious...
+THE ROW:
+    JP: キャァァァァァァ！！
+    EN before: Angel attack, $j↵damage to Unit-01!
+    EN new: Kyaaaaaaah!!
+rows after it:
+    [DRAFT-BS999-0146] Shinji | JP: アスカッ！！↵大丈夫なの！？↵返事してよ、アスカッ！！ | EN: Asuka!!↵Are you okay!?↵Answer me, Asuka!!
+    [DRAFT-BS999-0147] Rei | JP: …後は任せて。 | EN: ...Leave the rest to me.
+    [DRAFT-BS999-0148] Toji | JP: 惣流！！↵アホが、無茶しよってからに。↵待っとれ、カタキとったるわ！ | EN: Soryu!!↵Idiot, pulling a stunt like that.↵Just wait, I'll avenge you!
+the finding it should fix: (misaligned) Asuka screams; the English is an Angel-damage-to-Unit-01 report.
+
+=== CHECK 41 ===
+id: DRAFT-BS999-0146    kind: Draft or test    scene: BS999     speaker: Shinji
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [DRAFT-BS999-0143] Toji | JP: シンジ、↵あとはワシにまかしとき！↵お前は傷を治すんや！！ | EN: Shinji,↵leave the rest to me!↵You go heal your wounds!!
+    [DRAFT-BS999-0144] Kaworu | JP: よくも、シンジ君を！↵僕を本気にさせたね…。 | EN: How dare you hurt Shinji-kun!↵Now you've made me serious...
+    [DRAFT-BS999-0145] Asuka | JP: キャァァァァァァ！！ | EN: Kyaaaaaaah!!
+THE ROW:
+    JP: アスカッ！！↵大丈夫なの！？↵返事してよ、アスカッ！！
+    EN before: Angel attack, $j↵damage to Unit-02!
+    EN new: Asuka!!↵Are you okay!?↵Answer me, Asuka!!
+rows after it:
+    [DRAFT-BS999-0147] Rei | JP: …後は任せて。 | EN: ...Leave the rest to me.
+    [DRAFT-BS999-0148] Toji | JP: 惣流！！↵アホが、無茶しよってからに。↵待っとれ、カタキとったるわ！ | EN: Soryu!!↵Idiot, pulling a stunt like that.↵Just wait, I'll avenge you!
+    [DRAFT-BS999-0149] Kaworu | JP: アスカ！！↵すまない、守ってやれなくて…。 | EN: Asuka!!↵I'm sorry... I couldn't↵protect you...
+the finding it should fix: (misaligned) Shinji asks if Asuka is all right and begs her to answer; the English is an Angel-damage-to-Unit-02 report.
+
+=== CHECK 42 ===
+id: DRAFT-BS999-0147    kind: Draft or test    scene: BS999     speaker: Rei
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [DRAFT-BS999-0144] Kaworu | JP: よくも、シンジ君を！↵僕を本気にさせたね…。 | EN: How dare you hurt Shinji-kun!↵Now you've made me serious...
+    [DRAFT-BS999-0145] Asuka | JP: キャァァァァァァ！！ | EN: Kyaaaaaaah!!
+    [DRAFT-BS999-0146] Shinji | JP: アスカッ！！↵大丈夫なの！？↵返事してよ、アスカッ！！ | EN: Asuka!!↵Are you okay!?↵Answer me, Asuka!!
+THE ROW:
+    JP: …後は任せて。
+    EN before: Angel attack, $j↵damage to Unit-02!
+    EN new: ...Leave the rest to me.
+rows after it:
+    [DRAFT-BS999-0148] Toji | JP: 惣流！！↵アホが、無茶しよってからに。↵待っとれ、カタキとったるわ！ | EN: Soryu!!↵Idiot, pulling a stunt like that.↵Just wait, I'll avenge you!
+    [DRAFT-BS999-0149] Kaworu | JP: アスカ！！↵すまない、守ってやれなくて…。 | EN: Asuka!!↵I'm sorry... I couldn't↵protect you...
+    [DRAFT-BS999-0150] Rei | JP: っくぅぅぅぅぅ！ | EN: Nnnnngh!
+the finding it should fix: (misaligned) Rei says '...Leave the rest to me.'; the English is an Angel-damage-to-Unit-02 report.
+
+=== CHECK 43 ===
+id: DRAFT-BS999-0148    kind: Draft or test    scene: BS999     speaker: Toji
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [DRAFT-BS999-0145] Asuka | JP: キャァァァァァァ！！ | EN: Kyaaaaaaah!!
+    [DRAFT-BS999-0146] Shinji | JP: アスカッ！！↵大丈夫なの！？↵返事してよ、アスカッ！！ | EN: Asuka!!↵Are you okay!?↵Answer me, Asuka!!
+    [DRAFT-BS999-0147] Rei | JP: …後は任せて。 | EN: ...Leave the rest to me.
+THE ROW:
+    JP: 惣流！！↵アホが、無茶しよってからに。↵待っとれ、カタキとったるわ！
+    EN before: Angel attack, $j↵damage to Unit-00!
+    EN new: Soryu!!↵Idiot, pulling a stunt like that.↵Just wait, I'll avenge you!
+rows after it:
+    [DRAFT-BS999-0149] Kaworu | JP: アスカ！！↵すまない、守ってやれなくて…。 | EN: Asuka!!↵I'm sorry... I couldn't↵protect you...
+    [DRAFT-BS999-0150] Rei | JP: っくぅぅぅぅぅ！ | EN: Nnnnngh!
+    [DRAFT-BS999-0151] Shinji | JP: ………綾波！？↵そこは危険だ、早く！！↵誰か、綾波を助けてよ！！ | EN: .........Ayanami!?↵It's dangerous there, hurry!!↵Someone, help Ayanami!!
+the finding it should fix: (misaligned) Toji calls out to Asuka (Soryu), scolds her recklessness and vows revenge; the English is an Angel-damage-to-Unit-00 report.
+
+=== CHECK 44 ===
+id: DRAFT-BS999-0149    kind: Draft or test    scene: BS999     speaker: Kaworu
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [DRAFT-BS999-0146] Shinji | JP: アスカッ！！↵大丈夫なの！？↵返事してよ、アスカッ！！ | EN: Asuka!!↵Are you okay!?↵Answer me, Asuka!!
+    [DRAFT-BS999-0147] Rei | JP: …後は任せて。 | EN: ...Leave the rest to me.
+    [DRAFT-BS999-0148] Toji | JP: 惣流！！↵アホが、無茶しよってからに。↵待っとれ、カタキとったるわ！ | EN: Soryu!!↵Idiot, pulling a stunt like that.↵Just wait, I'll avenge you!
+THE ROW:
+    JP: アスカ！！↵すまない、守ってやれなくて…。
+    EN before: Angel attack, $j↵damage to Unit-00!
+    EN new: Asuka!!↵I'm sorry... I couldn't↵protect you...
+rows after it:
+    [DRAFT-BS999-0150] Rei | JP: っくぅぅぅぅぅ！ | EN: Nnnnngh!
+    [DRAFT-BS999-0151] Shinji | JP: ………綾波！？↵そこは危険だ、早く！！↵誰か、綾波を助けてよ！！ | EN: .........Ayanami!?↵It's dangerous there, hurry!!↵Someone, help Ayanami!!
+    [DRAFT-BS999-0152] Asuka | JP: バカッ、↵アンタがやられる事ないのにッ！！ | EN: Idiot!↵You didn't have to be the one↵to take that hit!!
+the finding it should fix: (misaligned) Kaworu apologises to Asuka for not protecting her; the English is an Angel-damage-to-Unit-00 report.
+
+=== CHECK 45 ===
+id: DRAFT-BS999-0150    kind: Draft or test    scene: BS999     speaker: Rei
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [DRAFT-BS999-0147] Rei | JP: …後は任せて。 | EN: ...Leave the rest to me.
+    [DRAFT-BS999-0148] Toji | JP: 惣流！！↵アホが、無茶しよってからに。↵待っとれ、カタキとったるわ！ | EN: Soryu!!↵Idiot, pulling a stunt like that.↵Just wait, I'll avenge you!
+    [DRAFT-BS999-0149] Kaworu | JP: アスカ！！↵すまない、守ってやれなくて…。 | EN: Asuka!!↵I'm sorry... I couldn't↵protect you...
+THE ROW:
+    JP: っくぅぅぅぅぅ！
+    EN before: Angel attack, $j↵damage to Unit-03!
+    EN new: Nnnnngh!
+rows after it:
+    [DRAFT-BS999-0151] Shinji | JP: ………綾波！？↵そこは危険だ、早く！！↵誰か、綾波を助けてよ！！ | EN: .........Ayanami!?↵It's dangerous there, hurry!!↵Someone, help Ayanami!!
+    [DRAFT-BS999-0152] Asuka | JP: バカッ、↵アンタがやられる事ないのにッ！！ | EN: Idiot!↵You didn't have to be the one↵to take that hit!!
+    [DRAFT-BS999-0153] Toji | JP: 綾波、…くっそぉっ！！↵見とれよ、アイツにはワシが↵千倍にして返したらぁ！！ | EN: Ayanami... dammit!!↵Just watch, I'll pay that thing↵back a thousand times over!!
+the finding it should fix: (misaligned) Rei cries out in pain; the English is an Angel-damage-to-Unit-03 report.
+
+=== CHECK 46 ===
+id: DRAFT-BS999-0151    kind: Draft or test    scene: BS999     speaker: Shinji
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [DRAFT-BS999-0148] Toji | JP: 惣流！！↵アホが、無茶しよってからに。↵待っとれ、カタキとったるわ！ | EN: Soryu!!↵Idiot, pulling a stunt like that.↵Just wait, I'll avenge you!
+    [DRAFT-BS999-0149] Kaworu | JP: アスカ！！↵すまない、守ってやれなくて…。 | EN: Asuka!!↵I'm sorry... I couldn't↵protect you...
+    [DRAFT-BS999-0150] Rei | JP: っくぅぅぅぅぅ！ | EN: Nnnnngh!
+THE ROW:
+    JP: ………綾波！？↵そこは危険だ、早く！！↵誰か、綾波を助けてよ！！
+    EN before: Angel attack, $j↵damage to Unit-03!
+    EN new: .........Ayanami!?↵It's dangerous there, hurry!!↵Someone, help Ayanami!!
+rows after it:
+    [DRAFT-BS999-0152] Asuka | JP: バカッ、↵アンタがやられる事ないのにッ！！ | EN: Idiot!↵You didn't have to be the one↵to take that hit!!
+    [DRAFT-BS999-0153] Toji | JP: 綾波、…くっそぉっ！！↵見とれよ、アイツにはワシが↵千倍にして返したらぁ！！ | EN: Ayanami... dammit!!↵Just watch, I'll pay that thing↵back a thousand times over!!
+    [DRAFT-BS999-0154] Kaworu | JP: ファースト！！↵無事でいてくれ、無事で…！！ | EN: First Child!!↵Please be safe... please...!!
+the finding it should fix: (misaligned) Shinji shouts that Ayanami is in danger and begs someone to help her; the English is an Angel-damage-to-Unit-03 report.
+
+=== CHECK 47 ===
+id: DRAFT-BS999-0152    kind: Draft or test    scene: BS999     speaker: Asuka
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [DRAFT-BS999-0149] Kaworu | JP: アスカ！！↵すまない、守ってやれなくて…。 | EN: Asuka!!↵I'm sorry... I couldn't↵protect you...
+    [DRAFT-BS999-0150] Rei | JP: っくぅぅぅぅぅ！ | EN: Nnnnngh!
+    [DRAFT-BS999-0151] Shinji | JP: ………綾波！？↵そこは危険だ、早く！！↵誰か、綾波を助けてよ！！ | EN: .........Ayanami!?↵It's dangerous there, hurry!!↵Someone, help Ayanami!!
+THE ROW:
+    JP: バカッ、↵アンタがやられる事ないのにッ！！
+    EN before: Angel attack, $j↵damage to Unit-04!
+    EN new: Idiot!↵You didn't have to be the one↵to take that hit!!
+rows after it:
+    [DRAFT-BS999-0153] Toji | JP: 綾波、…くっそぉっ！！↵見とれよ、アイツにはワシが↵千倍にして返したらぁ！！ | EN: Ayanami... dammit!!↵Just watch, I'll pay that thing↵back a thousand times over!!
+    [DRAFT-BS999-0154] Kaworu | JP: ファースト！！↵無事でいてくれ、無事で…！！ | EN: First Child!!↵Please be safe... please...!!
+    [DRAFT-BS999-0155] Toji | JP: うわぁぁぁぁっ！ | EN: Waaaaaah!
+the finding it should fix: (misaligned) Asuka says 'Idiot, you didn't have to get hit!'; the English is an Angel-damage-to-Unit-04 report.
+
+=== CHECK 48 ===
+id: DRAFT-BS999-0153    kind: Draft or test    scene: BS999     speaker: Toji
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [DRAFT-BS999-0150] Rei | JP: っくぅぅぅぅぅ！ | EN: Nnnnngh!
+    [DRAFT-BS999-0151] Shinji | JP: ………綾波！？↵そこは危険だ、早く！！↵誰か、綾波を助けてよ！！ | EN: .........Ayanami!?↵It's dangerous there, hurry!!↵Someone, help Ayanami!!
+    [DRAFT-BS999-0152] Asuka | JP: バカッ、↵アンタがやられる事ないのにッ！！ | EN: Idiot!↵You didn't have to be the one↵to take that hit!!
+THE ROW:
+    JP: 綾波、…くっそぉっ！！↵見とれよ、アイツにはワシが↵千倍にして返したらぁ！！
+    EN before: Angel attack, $j↵damage to Unit-04!
+    EN new: Ayanami... dammit!!↵Just watch, I'll pay that thing↵back a thousand times over!!
+rows after it:
+    [DRAFT-BS999-0154] Kaworu | JP: ファースト！！↵無事でいてくれ、無事で…！！ | EN: First Child!!↵Please be safe... please...!!
+    [DRAFT-BS999-0155] Toji | JP: うわぁぁぁぁっ！ | EN: Waaaaaah!
+    [DRAFT-BS999-0156] Shinji | JP: トウジ！？↵大丈夫なの、トウジ！？↵ねぇ、トウジッ！！ | EN: Toji!?↵Are you okay, Toji!?↵Hey, Toji!!
+the finding it should fix: (misaligned) Toji vows to pay the enemy back a thousandfold for Ayanami; the English is an Angel-damage-to-Unit-04 report.
+
+=== CHECK 49 ===
+id: DRAFT-BS999-0154    kind: Draft or test    scene: BS999     speaker: Kaworu
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [DRAFT-BS999-0151] Shinji | JP: ………綾波！？↵そこは危険だ、早く！！↵誰か、綾波を助けてよ！！ | EN: .........Ayanami!?↵It's dangerous there, hurry!!↵Someone, help Ayanami!!
+    [DRAFT-BS999-0152] Asuka | JP: バカッ、↵アンタがやられる事ないのにッ！！ | EN: Idiot!↵You didn't have to be the one↵to take that hit!!
+    [DRAFT-BS999-0153] Toji | JP: 綾波、…くっそぉっ！！↵見とれよ、アイツにはワシが↵千倍にして返したらぁ！！ | EN: Ayanami... dammit!!↵Just watch, I'll pay that thing↵back a thousand times over!!
+THE ROW:
+    JP: ファースト！！↵無事でいてくれ、無事で…！！
+    EN before: Angel attack, $j↵damage to both Evas!
+    EN new: First Child!!↵Please be safe... please...!!
+rows after it:
+    [DRAFT-BS999-0155] Toji | JP: うわぁぁぁぁっ！ | EN: Waaaaaah!
+    [DRAFT-BS999-0156] Shinji | JP: トウジ！？↵大丈夫なの、トウジ！？↵ねぇ、トウジッ！！ | EN: Toji!?↵Are you okay, Toji!?↵Hey, Toji!!
+    [DRAFT-BS999-0157] Asuka | JP: バカ鈴原！↵私が戻るまで、死ぬんじゃないわよ、↵いいわねっ！！ | EN: Stupid Suzuhara!↵Don't you dare die before I get↵back, you hear me!!
+the finding it should fix: (misaligned) Kaworu calls out to Rei ('First!!') and prays she is safe; the English is an Angel-damage-to-both-Evas report.
+
+=== CHECK 50 ===
+id: DRAFT-BS999-0155    kind: Draft or test    scene: BS999     speaker: Toji
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [DRAFT-BS999-0152] Asuka | JP: バカッ、↵アンタがやられる事ないのにッ！！ | EN: Idiot!↵You didn't have to be the one↵to take that hit!!
+    [DRAFT-BS999-0153] Toji | JP: 綾波、…くっそぉっ！！↵見とれよ、アイツにはワシが↵千倍にして返したらぁ！！ | EN: Ayanami... dammit!!↵Just watch, I'll pay that thing↵back a thousand times over!!
+    [DRAFT-BS999-0154] Kaworu | JP: ファースト！！↵無事でいてくれ、無事で…！！ | EN: First Child!!↵Please be safe... please...!!
+THE ROW:
+    JP: うわぁぁぁぁっ！
+    EN before: Angel attack, $j↵damage to both Evas!
+    EN new: Waaaaaah!
+rows after it:
+    [DRAFT-BS999-0156] Shinji | JP: トウジ！？↵大丈夫なの、トウジ！？↵ねぇ、トウジッ！！ | EN: Toji!?↵Are you okay, Toji!?↵Hey, Toji!!
+    [DRAFT-BS999-0157] Asuka | JP: バカ鈴原！↵私が戻るまで、死ぬんじゃないわよ、↵いいわねっ！！ | EN: Stupid Suzuhara!↵Don't you dare die before I get↵back, you hear me!!
+    [DRAFT-BS999-0158] Rei | JP: 鈴原君、死んでは駄目！↵無事でいて…！！↵死なないで、死なないで…。 | EN: Suzuhara-kun, you must↵not die! Stay safe...!!↵Don't die, don't die...
+the finding it should fix: (misaligned) Toji screams; the English is an Angel-damage-to-both-Evas report.
+
+=== CHECK 51 ===
+id: DRAFT-BS999-0156    kind: Draft or test    scene: BS999     speaker: Shinji
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [DRAFT-BS999-0153] Toji | JP: 綾波、…くっそぉっ！！↵見とれよ、アイツにはワシが↵千倍にして返したらぁ！！ | EN: Ayanami... dammit!!↵Just watch, I'll pay that thing↵back a thousand times over!!
+    [DRAFT-BS999-0154] Kaworu | JP: ファースト！！↵無事でいてくれ、無事で…！！ | EN: First Child!!↵Please be safe... please...!!
+    [DRAFT-BS999-0155] Toji | JP: うわぁぁぁぁっ！ | EN: Waaaaaah!
+THE ROW:
+    JP: トウジ！？↵大丈夫なの、トウジ！？↵ねぇ、トウジッ！！
+    EN before: A.T. Field and sync↵rate, both decreased!
+    EN new: Toji!?↵Are you okay, Toji!?↵Hey, Toji!!
+rows after it:
+    [DRAFT-BS999-0157] Asuka | JP: バカ鈴原！↵私が戻るまで、死ぬんじゃないわよ、↵いいわねっ！！ | EN: Stupid Suzuhara!↵Don't you dare die before I get↵back, you hear me!!
+    [DRAFT-BS999-0158] Rei | JP: 鈴原君、死んでは駄目！↵無事でいて…！！↵死なないで、死なないで…。 | EN: Suzuhara-kun, you must↵not die! Stay safe...!!↵Don't die, don't die...
+    [DRAFT-BS999-0159] Kaworu | JP: トウジ君、↵僕が守るべきだった…。↵すまない…。 | EN: Toji-kun, I should have↵protected you... I'm sorry...
+the finding it should fix: (misaligned) Shinji asks whether Toji is all right; the English is 'A.T. Field and sync rate, both decreased!'.
+
+=== CHECK 52 ===
+id: DRAFT-BS999-0157    kind: Draft or test    scene: BS999     speaker: Asuka
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [DRAFT-BS999-0154] Kaworu | JP: ファースト！！↵無事でいてくれ、無事で…！！ | EN: First Child!!↵Please be safe... please...!!
+    [DRAFT-BS999-0155] Toji | JP: うわぁぁぁぁっ！ | EN: Waaaaaah!
+    [DRAFT-BS999-0156] Shinji | JP: トウジ！？↵大丈夫なの、トウジ！？↵ねぇ、トウジッ！！ | EN: Toji!?↵Are you okay, Toji!?↵Hey, Toji!!
+THE ROW:
+    JP: バカ鈴原！↵私が戻るまで、死ぬんじゃないわよ、↵いいわねっ！！
+    EN before: A.T. Field and sync↵rate, both decreased!
+    EN new: Stupid Suzuhara!↵Don't you dare die before I get↵back, you hear me!!
+rows after it:
+    [DRAFT-BS999-0158] Rei | JP: 鈴原君、死んでは駄目！↵無事でいて…！！↵死なないで、死なないで…。 | EN: Suzuhara-kun, you must↵not die! Stay safe...!!↵Don't die, don't die...
+    [DRAFT-BS999-0159] Kaworu | JP: トウジ君、↵僕が守るべきだった…。↵すまない…。 | EN: Toji-kun, I should have↵protected you... I'm sorry...
+    [DRAFT-BS999-0160] Kaworu | JP: …うっ、…ぐ…ごほっ。 | EN: ...Ugh... Guh, *cough*.
+the finding it should fix: (misaligned) Asuka tells Suzuhara not to die before she gets back; the English is 'A.T. Field and sync rate, both decreased!'.
+
+=== CHECK 53 ===
+id: DRAFT-BS999-0239    kind: Draft or test    scene: BS999     speaker: Misato
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with ▽
+rows before it:
+    [DRAFT-BS999-0236] Misato | JP: シンジ君！ | EN: Shinji-kun!
+    [DRAFT-BS999-0237] Fuyutsuki | JP: 初号機パイロットが…！ | EN: The Unit-01 pilot is...!
+    [DRAFT-BS999-0238] Shinji | JP: 父さん！↵父さんはトウジを殺そうとしたんだ！▽↵この僕の手で！ | EN: Father! Father tried to kill Toji!▽↵With these hands of mine!
+THE ROW:
+    JP: でも、シンジ君。↵ああしなければ、↵あなたがやられていたわ！
+    EN before: But, Shinji-kun. If you↵hadn't done that, you would↵have been the one defeated!
+    EN new: But, Shinji-kun. If that↵hadn't been done, you would↵have been the one defeated!
+rows after it:
+    [DRAFT-BS999-0240] Fuyutsuki | JP: 聞け！↵ああしなければ、↵キミがやられていたんだぞ！ | EN: Listen! If that hadn't↵been done, you would have↵been the one defeated!
+    [DRAFT-BS999-0241] Staff (female) | JP: しかし、ああしなければ、↵シンジ君がやられていたんですよ！ | EN: However, if he hadn't done↵that, Shinji-kun would↵have been the one defeated!
+    [DRAFT-BS999-0242] Shinji | JP: そんなの関係ないよっ！！ | EN: That doesn't matter!!
+the finding it should fix: (wrong_meaning) ああしなければ has no subject and refers to NERV switching to the Dummy System ('if that hadn't been done'). The English 'If you hadn't done that' says Shinji did it, when he is protesting that it was done against his will.

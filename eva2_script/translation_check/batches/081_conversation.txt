@@ -1,0 +1,807 @@
+### IM0913  受動者達の険悪な会話に割り込む   [Conversation]
+[IM0913-0001] Narration
+JP: $cが、↵会話に割り込んできた。
+EN: $c↵butted into the conversation.
+[IM0913-0002] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あ、あの…。↵どうしたんですか？
+EN: Ah, um...↵What's wrong?
+[IM0913-0003] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あ、あのさ…。↵どうしたの？
+EN: U-um...↵What's wrong?
+[IM0913-0004] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: ねぇ、あのー…。↵どうしたんですか？
+EN: Hey, um...↵What's wrong?
+[IM0913-0005] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ね、ねぇ、↵あのさぁ…、どうしたの？
+EN: H-hey,↵um... what's wrong?
+[IM0913-0007] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: …どうしたの？
+EN: ...What's wrong?
+[IM0913-0008] Misato -> Gendo / Fuyutsuki
+JP: あの、↵一体、どうしたんですか？
+EN: Um,↵what on earth is wrong?
+[IM0913-0009] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あの…、↵一体どうしたって言うのよ？
+EN: Um...↵what on earth is going on?
+[IM0913-0010] Gendo -> anyone
+JP: …二人ともどうしたんだ。
+EN: …What's with you two.
+[IM0913-9246] Gendo -> anyone
+JP: …二人ともどうしたんだ。
+EN: Who cares, Class Rep?↵It's self-study anyway.
+[IM0913-0011] Fuyutsuki -> anyone
+JP: …一体どうしたというのだ。
+EN: …What on earth is going↵on.
+[IM0913-0012] Ritsuko -> Gendo / Fuyutsuki
+JP: あの…、↵どうされましたか？
+EN: Um...↵what's the matter?
+[IM0913-0013] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あの…、↵どうしたっていうの？
+EN: Um...↵what's the matter?
+[IM0913-0014] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あの…、↵どうしたんですか？
+EN: Um...↵is something the matter?
+[IM0913-0015] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ねぇ…、↵どうしたのよ…？
+EN: Hey...↵what's wrong...?
+[IM0913-0016] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: ちょっと、あの…、↵どうされたんでしょうか？
+EN: Um, excuse me...↵is something the matter?
+[IM0913-0017] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あのさ、↵何かあったのかい…？
+EN: Hey,↵did something happen...?
+[IM0913-0018] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: ちょっ、ちょっと…。↵どうしたんですか？
+EN: H-hey...↵What's wrong?
+[IM0913-0019] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ちょっ、ちょっとさ…。↵どうしたんだよ。
+EN: H-hey now...↵What's wrong.
+[IM0913-0020] Kaji -> Gendo / Fuyutsuki
+JP: あの…、↵何か問題でも…？
+EN: Um...↵some problem...?
+[IM0913-0021] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: おい…、↵どうしたんだよ…。
+EN: Hey...↵what's wrong...
+[IM0913-0022] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あの…、↵二人とも、厳しい顔をして↵どうしたんですか？
+EN: Um...↵what's wrong, you two↵with such stern faces?
+[IM0913-0023] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ね、ねえ…。↵二人とも厳しい顔で、↵何を言ってるの？
+EN: H-hey...↵What are you two saying↵with such stern faces?
+[IM0913-0024] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あの…、↵ピリピリしてどないしたんですか？
+EN: Um...↵what's wrong, being on edge?
+[IM0913-0025] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あのさ…、↵何でピリピリしとるんか？
+EN: Hey...↵why are you on edge?
+[IM0913-0026] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: その、ちょっと心配で。↵何かあったんですか？
+EN: Um, I'm a little worried.↵Did something happen?
+[IM0913-0027] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そのー、ちょっと心配でさ。↵何かあったの？
+EN: Um, I'm a little worried.↵Did something happen?
+[IM0913-0028] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 二人とも…、↵どうかしましたか？
+EN: You two...↵is something the matter?
+[IM0913-0029] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 二人とも、↵一体、どうしたのさ…。
+EN: You two,↵what on earth's wrong...
+[IM0913-0030] Pen Pen -> anyone
+JP: クェエ～、クックァァ、クァ。$m↵ペンペンは、心配している。
+EN: Queee-, quqquaa, qua.$m↵Pen-Pen is worried.
+[IM0913-0034] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: なぁに、どうしたの？
+EN: What is it, what's wrong?
+[IM0913-0037] Misato -> Gendo / Fuyutsuki
+JP: あのー、どうしたんですか？
+EN: Um, what's wrong?
+[IM0913-0038] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ねぇ、どうかした？
+EN: Hey, something wrong?
+[IM0913-0039] Gendo -> anyone
+JP: 二人ともどうした？
+EN: What's the matter↵with both of you?
+[IM0913-0040] Fuyutsuki -> anyone
+JP: 何かあったのか？
+EN: Did something happen?
+[IM0913-0042] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: なぁに、↵どうしたの？
+EN: What is it?↵Did something happen?
+[IM0913-0043] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: どうしたんですか？↵来ちゃ、まずかったんですか？
+EN: What's wrong? Was it bad↵that I came?
+[IM0913-0044] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: どうしたの？↵来ちゃ、まずかった？
+EN: What's wrong? Was it bad↵that I came?
+[IM0913-0045] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: こんなところでどうしたんですか？
+EN: What are you doing here?
+[IM0913-0046] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: こんなところでどうしたの？
+EN: What is it, in a place like this?
+[IM0913-0048] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: お二人さん、どうしたの？
+EN: You two, what's wrong?
+[IM0913-0050] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ああん、どうした？
+EN: Hmm, what's wrong?
+[IM0913-0052] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 二人とも、どうしたの？
+EN: What's with you two?
+[IM0913-0054] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ああ、どないしてん？
+EN: Ah, what's wrong?
+[IM0913-0056] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 何？↵どーしたの？
+EN: What? What's wrong?
+[IM0913-0059] Pen Pen -> anyone
+JP: クゥァ？$m↵ペンペンは、不思議そうだ。
+EN: Kwaa?$m↵Pen Pen looks puzzled.
+[IM0913-0060] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 何話してるんですか？
+EN: What are you talking about?
+[IM0913-0061] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 何話してるの？
+EN: What are you talking about?
+[IM0913-0062] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 何を話してるんですか？
+EN: What are you talking about?
+[IM0913-9245] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 何を話してるんですか？
+EN: I can't do that. This is our will.
+[IM0913-0063] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 何の話よ？
+EN: What are you talking about?
+[IM0913-0065] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 何してるの？
+EN: What are you doing?
+[IM0913-0067] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 何してんのよ…。
+EN: What are you doing...
+[IM0913-0068] Gendo -> anyone
+JP: …二人とも何だ。
+EN: ...What is it with you two?
+[IM0913-0069] Fuyutsuki -> anyone
+JP: 何を話している？
+EN: What are you talking about?
+[IM0913-0070] Ritsuko -> Gendo / Fuyutsuki
+JP: 何を話しておられるんですか？
+EN: What are you talking about?
+[IM0913-0071] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 何を話してるのかしら？
+EN: I wonder what they're↵talking about?
+[IM0913-0072] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あら、↵何を話してるんですか？
+EN: Oh, what are you↵talking about?
+[IM0913-0073] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あら、↵何の話？
+EN: Oh, what's this about?
+[IM0913-0074] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: そこで、何を話してるんですか？
+EN: What are you talking↵about over there?
+[IM0913-0075] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そこで、何の話をしてるんだい？
+EN: What are you talking↵about over there?
+[IM0913-0076] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: あー？↵何、話してるんですか？
+EN: Huh?↵What are you talking about?
+[IM0913-0077] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あー？↵何話してるの？
+EN: Huh?↵What are you talking about?
+[IM0913-0078] Kaji -> Gendo / Fuyutsuki
+JP: 二人とも、↵何を話してるんですか？
+EN: You two,↵what are you talking about?
+[IM0913-0079] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 二人とも、↵何の話してるんだ…？
+EN: What are the two of you↵talking about...?
+[IM0913-0080] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 何、話してるんですか？
+EN: What are you talking↵about?
+[IM0913-0081] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 何を話してるの？
+EN: What are you talking↵about?
+[IM0913-0082] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: おっと、↵何を話してるんですか？
+EN: Whoa, what are you↵talking about?
+[IM0913-0083] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: おっと、↵何喋っとんのや？
+EN: Whoa, what are you↵chatting about?
+[IM0913-0084] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あれ、にらみ合い…。↵二人とも何を話してるんですか？
+EN: Huh, a stare-down…↵What are you two↵talking about?
+[IM0913-0085] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あれ、にらみ合い…。↵二人とも何を話してるの？
+EN: Huh, a stare-down…↵What are you two↵talking about?
+[IM0913-0087] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 何話してるんだい？
+EN: What are you talking↵about?
+[IM0913-0088] Pen Pen -> anyone
+JP: クェ…。$m↵ペンペンは、そっけなく話しかけた。
+EN: Que...$m↵Pen-Pen spoke to you bluntly.
+[IM0913-0089] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 別に…、↵何でもないですよ。
+EN: Nothing...↵it's nothing.
+[IM0913-0090] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 別に、↵何でもないよ…。
+EN: It's nothing↵really...
+[IM0913-0091] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 何でもないですよ…。
+EN: It's nothing...
+[IM0913-0093] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 気にしないで下さい。
+EN: Please don't worry about it.
+[IM0913-0094] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 気にしないでいいわ。
+EN: You don't need to worry about it.
+[IM0913-0095] Misato -> Gendo / Fuyutsuki
+JP: 何も、↵気になさらないで下さい。
+EN: Don't worry about↵anything, please.
+[IM0913-0096] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 何も、↵気にしなくていいのよ…。
+EN: There's nothing↵you need to worry about...
+[IM0913-0097] Gendo -> anyone
+JP: …お前が気にする事はない。
+EN: …No concern of yours.
+[IM0913-0098] Fuyutsuki -> anyone
+JP: 君が、気にする必要はないよ…。
+EN: You needn't worry↵about it…
+[IM0913-0099] Ritsuko -> Gendo / Fuyutsuki
+JP: ちょっと話がこじれただけです。↵気になさらないで下さい。
+EN: The talk just got a bit tangled.↵Don't worry about it, please.
+[IM0913-0100] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ちょっと話がこじれただけ。↵気にしないでちょうだい。
+EN: The talk just got a little↵tangled. Don't worry about it.
+[IM0913-0101] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: ああ、↵こっちの事は、心配しないで下さい。
+EN: Ah,↵please don't worry about us.
+[IM0913-0102] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ああ、↵こっちの事は、心配いらないわ。
+EN: Ah,↵no need to worry about us.
+[IM0913-0103] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: ああ、心配しなくてもいいですよ。
+EN: Ah, you don't have to worry.
+[IM0913-0104] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ああ、心配しなくてもいいよ。
+EN: Ah, you don't have to worry.
+[IM0913-0105] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: 大した事じゃないですよ。↵心配でしたか？
+EN: It's nothing much.↵Were you worried?
+[IM0913-0106] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ああ、心配したかい？↵大した事じゃないから。
+EN: Ah, were you worried?↵It's no big deal.
+[IM0913-0107] Kaji -> Gendo / Fuyutsuki
+JP: あぁ、↵気にしないで下さい。
+EN: Ah,↵don't worry about it, please.
+[IM0913-0108] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ああ、↵君は、気にしないでいい。
+EN: Ah,↵you needn't worry.
+[IM0913-0109] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 気を遣わせたみたいですね。↵すみません。
+EN: Seems I made you concerned.↵Sorry.
+[IM0913-0110] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 何か、気を遣わせたみたいね。↵ごめんなさい。
+EN: Seems I made you concerned.↵I'm sorry.
+[IM0913-0111] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: …心配せんでもええですよ。
+EN: ...You don't have to worry.
+[IM0913-0112] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: …そない、心配せんでもええわ。
+EN: ...You don't have↵to worry that much.
+[IM0913-0113] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: ああ、気になったんでしょう？↵でも、何でもありませんから。
+EN: Ah, you were curious, right?↵But it's nothing.
+[IM0913-0114] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ああ、気になったんだろう？↵でも、何でもないから。
+EN: Ah, you were curious, right?↵But it's nothing.
+[IM0913-0115] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あの…、↵気にしないで下さい。
+EN: Um...↵please don't worry.
+[IM0913-0116] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あのさ…、↵君は、気にしないでいいよ。↵…いいから。
+EN: Hey...↵you don't have to worry.↵...It's fine.
+[IM0913-0118] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: ………。$n↵…何ですか？
+EN: .........$n↵...What is it?
+[IM0913-0119] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ………。$n↵何だよ…。
+EN: ..........$n↵What is it...
+[IM0913-0120] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: ………。$n↵何ですか？
+EN: .........$n↵What is it?
+[IM0913-0121] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ………。$n↵何よ…。
+EN: ..........$n↵What is it...
+[IM0913-0123] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ………。$n↵…何？
+EN: .........$n↵...What?
+[IM0913-0125] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ………。$n↵…何よ、アンタ。
+EN: ..........$n↵...What is it, you.
+[IM0913-0126] Gendo -> anyone
+JP: ………。$n↵…何だ、お前は。
+EN: ……$n↵…What is it, you.
+[IM0913-0127] Fuyutsuki -> anyone
+JP: ………。$n↵何だね、君は？
+EN: ……$n↵What is it, you?
+[IM0913-0128] Ritsuko -> Gendo / Fuyutsuki
+JP: ………。$n↵…何でしょうか？
+EN: .........$n↵...What is it?
+[IM0913-0129] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ………。$n↵何なの、あなたは？
+EN: ..........$n↵What are you?
+[IM0913-0131] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ………。$n↵何か用なの…？
+EN: .........$n↵Something you need...?
+[IM0913-0132] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: ………。$n↵何ですか…？
+EN: .........$n↵What is it...?
+[IM0913-0133] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ………。$n↵何だよ。
+EN: ..........$n↵What is it.
+[IM0913-0134] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: ………チッ。$n↵…何ですか？
+EN: .........Tch.$n↵...What is it?
+[IM0913-0135] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ………チッ。$n↵何なんだよ…。
+EN: .........Tch.$n↵What is it...
+[IM0913-0137] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ………。$n↵何だ…？
+EN: ..........$n↵What...?
+[IM0913-0139] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ………。$n↵あなた、何？
+EN: .........$n↵What are you?
+[IM0913-0140] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: ………。$n↵…何ですの。
+EN: .........$n↵...What is it.
+[IM0913-0141] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ………。$n↵何やねん…。
+EN: .........$n↵What is it...
+[IM0913-0143] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ………。$n↵何だよ？
+EN: .........$n↵What is it?
+[IM0913-0145] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ………。$n↵…君、何なんだい？
+EN: .........$n↵...What are you?
+[IM0913-0147] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 邪魔しないで下さい！！
+EN: Don't disturb me, please!!
+[IM0913-0148] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 邪魔するなよ！！
+EN: Don't interfere!!
+[IM0913-0149] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 邪魔しないでもらえますか！
+EN: Could you not disturb me!
+[IM0913-0150] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: アンタ、↵邪魔しないの！！
+EN: Don't you↵interfere!!
+[IM0913-0151] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: …邪魔しないで下さい！
+EN: ...Please don't disturb me!
+[IM0913-0152] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 邪魔しないで！
+EN: Don't disturb me!
+[IM0913-0153] Misato -> Gendo / Fuyutsuki
+JP: ちょっと、↵邪魔しないでもらえますか！？
+EN: Hey, could you↵not disturb us!?
+[IM0913-0154] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ちょっと、↵邪魔しないでもらえる！？
+EN: Hey,↵would you not butt in!?
+[IM0913-0155] Gendo -> anyone
+JP: …邪魔だ！！
+EN: …You're in the way!!
+[IM0913-0156] Fuyutsuki -> anyone
+JP: …君は引っ込んでいたまえ！
+EN: …You, stay out of it!
+[IM0913-0157] Ritsuko -> Gendo / Fuyutsuki
+JP: 口出ししないで下さい！！
+EN: Don't butt in, please!!
+[IM0913-0158] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あなた、口出ししないで！！
+EN: Don't you interfere!!
+[IM0913-0159] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 黙っていて下さい！！
+EN: Please be quiet!!
+[IM0913-0160] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: お黙り！！↵邪魔なのよ！！
+EN: Be quiet!!↵You're in the way!!
+[IM0913-0161] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: 邪魔です！↵二人の問題なんですから！！
+EN: You're in the way! Because↵it's between the two of us!!
+[IM0913-0162] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 邪魔だよ！↵二人の問題なんだから！
+EN: You're in the way!↵This is between the two of us!
+[IM0913-0163] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: 横やり入れてこないで下さい！↵邪魔ですよ、邪魔！！
+EN: Don't butt in, please!↵You're in the way, in the way!!
+[IM0913-0164] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 邪魔すんじゃねェ！！
+EN: Don't interfere!!
+[IM0913-0165] Kaji -> Gendo / Fuyutsuki
+JP: …何ですか！？↵引っ込んでてください！！
+EN: ...What is it!?↵Stay out of it, please!!
+[IM0913-9244] Kaji -> Gendo / Fuyutsuki
+JP: …何ですか！？↵引っ込んでてください！！
+EN: Good grief, what a child.
+[IM0913-0166] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 何だ！↵引っ込んでろ！！
+EN: What!↵Stay out of it!!
+[IM0913-0167] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: …黙っていて下さい！！
+EN: ...Please be quiet!!
+[IM0913-0168] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 黙ってて！！
+EN: Be quiet!!
+[IM0913-0169] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: うっさいっすわ！！↵邪魔せんといて下さい！
+EN: You're so loud!!↵Don't interfere, please!
+[IM0913-0170] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: うっさい！！↵邪魔するんか、ワレ！！
+EN: Shut up!!↵You wanna interfere, huh!!
+[IM0913-0171] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: もう！！↵入ってこないで下さい！！
+EN: Come on!!↵Don't come in, please!!
+[IM0913-0172] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: もう！！↵入ってくるな、邪魔するなよ！！
+EN: Come on!!↵Don't come in, don't interfere!!
+[IM0913-0173] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 入ってこないで下さい！！
+EN: Please don't come in!!
+[IM0913-0174] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 入ってくるなよ！！
+EN: Don't come in!!
+[IM0913-0175] Pen Pen -> anyone
+JP: グァッ、グヴゥゥゥ、グァ！！
+EN: Gwa! Gwuuuuu, gwa!!
+[IM0913-0178] Narration
+JP: ３人の会話は、↵一発触発な雰囲気だった。
+EN: The three-way conversation↵had a tense atmosphere.
+
+### IM0914  受動者達の深刻な会話を邪魔する   [Conversation]
+[IM0914-0002] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あの…、何か…。↵どうしたんですか？
+EN: Um, is something...↵wrong?
+[IM0914-0003] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あ、あのさ…。↵一体、どうしたの？
+EN: U-um...↵What on earth's the matter?
+[IM0914-0004] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あのー…。↵どうかしたん…ですか？
+EN: Um...↵Is something...wrong?
+[IM0914-0005] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あの…さ、どうしたのよ？
+EN: Um... what's wrong?
+[IM0914-0006] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: …あの、どうしたんですか？
+EN: ...Um, what's wrong?
+[IM0914-0007] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: …二人とも、どうしたの？
+EN: ...You two, what's wrong?
+[IM0914-0008] Misato -> Gendo / Fuyutsuki
+JP: …あ、あの、↵どうしたんですか？
+EN: ...A-um,↵what's wrong?
+[IM0914-0009] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あの…、↵二人ともどうしたって言うのよ？
+EN: Um...↵what's the matter with you two?
+[IM0914-0010] Gendo -> anyone
+JP: …二人ともどうした。
+EN: …What's with you two.
+[IM0914-0011] Fuyutsuki -> anyone
+JP: 君らは、一体どうしたというのだ。
+EN: What on earth is with↵you two.
+[IM0914-0012] Ritsuko -> Gendo / Fuyutsuki
+JP: あの…、↵どうかされました？
+EN: Um...↵what's the matter?
+[IM0914-0013] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あの…、↵二人ともどうしたっていうのよ？
+EN: Um...↵what's up with you two?
+[IM0914-0015] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ねぇ…、↵あなた達は一体、どうしたのよ…？
+EN: Hey...↵you two, what on earth's wrong...?
+[IM0914-0016] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: あの…、↵どう…されたんですか？
+EN: Um...↵what's...the matter?
+[IM0914-0017] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あのさ…、二人とも…、↵何か…あったのかい…？
+EN: Hey... you two...↵did something...happen...?
+[IM0914-0018] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: ちょっと…、ここで一体何を…。↵どうしたんですか？
+EN: Hey... what on earth here...↵What's wrong?
+[IM0914-0019] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ちょっ、ちょっとさ…。↵そこ二人、一体どうしたんだよ。
+EN: H-hey now... You two there,↵what on earth's going on.
+[IM0914-0020] Kaji -> Gendo / Fuyutsuki
+JP: あの…、お二人は、↵何か問題でも…。
+EN: Um... you two,↵some problem...?
+[IM0914-0021] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: おい…、↵一体どうしたんだ…？
+EN: Hey...↵what on earth's the matter...?
+[IM0914-0022] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あの…、↵二人ともそんな顔をして↵どうしたんですか？
+EN: Um...↵with faces like that, you two,↵what's wrong?
+[IM0914-0023] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ね、ねえ…。↵二人ともそんな顔で、↵何があったの？
+EN: H-hey...↵With faces like that, you two,↵what happened?
+[IM0914-0024] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あの…、↵ただ事やないみたいですけど。↵どうしたんですか？
+EN: Um...↵this doesn't look like nothing.↵What's wrong?
+[IM0914-0025] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ただ事やないみたいやけど…。↵どないしたんや？
+EN: This doesn't look like nothing...↵What's wrong?
+[IM0914-0026] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あの、あの…、↵どうしたんですか？
+EN: Um, um...↵what's wrong?
+[IM0914-0027] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 待ってよ…、↵一体どうしたんだよ…。
+EN: Wait...↵what on earth's wrong...
+[IM0914-0028] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あの…そこ、↵どうかしましたか？
+EN: Um...over there,↵is something the matter?
+[IM0914-0029] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ああ、あのさ、↵どうしたんだい？
+EN: Ah, hey,↵what's wrong?
+[IM0914-0038] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ねぇ、↵どうかした？
+EN: Hey,↵something wrong?
+[IM0914-0066] Misato -> Gendo / Fuyutsuki
+JP: 何を話しているんですか？
+EN: What are you talking about?
+[IM0914-0078] Kaji -> Gendo / Fuyutsuki
+JP: 二人とも↵何を話してるんですか？
+EN: What are you two↵talking about?
+[IM0914-0089] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 別に…、↵何でもないですよ。↵心配かけてすみません。
+EN: Nothing...↵it's nothing.↵Sorry for worrying you.
+[IM0914-0090] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 別に、何でもないよ…。↵心配させて、ごめんね。
+EN: It's nothing really...↵Sorry for worrying you.
+[IM0914-0091] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 何でもないですよ…。↵気にしないで下さい。
+EN: It's nothing...↵Don't worry about it, please.
+[IM0914-0092] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 何でもないわよ。↵気にしないで。
+EN: It's nothing.↵Don't worry about it.
+[IM0914-0093] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 気にしないで下さい。↵何でもありませんから。
+EN: Please don't worry.↵Because it's nothing.
+[IM0914-0094] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 気にしないでいいわ。↵何でもないのよ。
+EN: You don't need to worry.↵It's nothing.
+[IM0914-0095] Misato -> Gendo / Fuyutsuki
+JP: 何も、気になさらないで下さい。↵二人の話ですので…。
+EN: Don't worry about anything,↵please. Because it's↵between the two of us...
+[IM0914-0096] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 何も、気にしなくていいのよ…。↵ちょっと話をしているだけだから。
+EN: There's nothing to worry about...↵We're just talking is all.
+[IM0914-0097] Gendo -> anyone
+JP: 心配はいい。↵気にする程の事ではない。
+EN: No need to worry.↵Nothing worth minding.
+[IM0914-0098] Fuyutsuki -> anyone
+JP: 声が大きかったかね？↵君が気にする必要はないよ…。
+EN: Were we too loud?↵You needn't mind it…
+[IM0914-0099] Ritsuko -> Gendo / Fuyutsuki
+JP: ちょっと話をしていただけです。↵気になさらないで下さい。
+EN: We were just talking a bit.↵Don't worry about it, please.
+[IM0914-0100] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ちょっと話をしていただけ。↵気にしないでちょうだい。
+EN: We were just talking.↵Don't worry about it.
+[IM0914-0101] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: ああ、こっちの事は↵心配しないで下さい。↵大事な話をしてるんです。
+EN: Ah, please don't↵worry about us.↵We're having an important talk.
+[IM0914-0102] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ああ、こっちの事は心配いらないわ。↵大事な話をしているだけよ。
+EN: Ah, no need to worry↵about us. We're just↵having an important talk.
+[IM0914-0103] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: ああ、心配しなくてもいいですよ。↵二人で解決する話ですから。
+EN: Ah, you don't have to worry.↵Because it's a matter we'll↵settle between ourselves.
+[IM0914-0104] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ああ、君は心配しなくてもいいよ。
+EN: Ah, you don't have to worry.
+[IM0914-0105] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: 大した事じゃないですよ。↵心配でしたか？↵…すぐ済みますから。
+EN: It's nothing much.↵Were you worried?↵...It'll be over soon.
+[IM0914-0106] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ああ、心配したかい？↵大した事じゃないから。↵…それに、すぐ済む話だしね。
+EN: Ah, were you worried?↵It's no big deal.↵...Besides, this'll be over soon.
+[IM0914-0108] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ああ、↵君は気にしないでいい。↵実際何でもないんだしね。
+EN: Ah,↵you needn't worry.↵It really is nothing.
+[IM0914-0109] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 気を遣わせたみたいですね。↵すみません。↵でも、何でもありませんから。
+EN: Seems I made you concerned.↵Sorry.↵But it's nothing.
+[IM0914-0110] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 何か、気を遣わせたみたいね。↵ごめんね。
+EN: Seems I made you concerned.↵Sorry.
+[IM0914-0111] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: ちょっと、モメとりますけど、↵心配せんでもええですよ。
+EN: We're squabbling a bit, but↵you don't have to worry.
+[IM0914-0112] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ちょっとモメとるけど、↵そない心配せんでもええよ。
+EN: We're squabbling a bit, but↵you don't have to worry that much.
+[IM0914-0113] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 大事な話をしていたんです。↵すみません、↵二人だけにしておいて下さい。
+EN: We were having an important talk.↵Sorry, please leave↵us two alone.
+[IM0914-0114] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 二人だけにしてくれる？↵心配かけてすまないけど、↵大事な話をしていたんだ。
+EN: Could you leave us two alone?↵Sorry to worry you, but↵we were having an important talk.
+[IM0914-0115] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: ちょっと、声が大きかったですね…。↵心配しないで下さい…。
+EN: We were a bit loud, huh...↵Please don't worry...
+[IM0914-0116] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ちょっと、声が大きかったね。↵心配させたのなら、謝るよ。
+EN: We were a bit loud, huh.↵If we worried you, I apologize.
+[IM0914-0118] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: …もう少し、空気読んで↵もらえませんか？
+EN: ...Could you read the room↵a bit more?
+[IM0914-0119] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: …もう少し、空気読んでよ。
+EN: ...Read the room a little more.
+[IM0914-0120] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 普通、こんなところに↵割り込んできますか？
+EN: Normally, do you butt in↵like this?
+[IM0914-0121] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 普通ね、↵こんなところに割り込んで↵くるもんじゃないでしょ！
+EN: Normally, you don't butt into↵a place like this, you know!
+[IM0914-0122] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: …何か用ですか？
+EN: …Do you need something?
+[IM0914-0123] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: …何か用？
+EN: ...You need something?
+[IM0914-0124] Misato -> Gendo / Fuyutsuki
+JP: 取り込み中なんです。↵今入ってこないでもらえますか？
+EN: I'm in the middle of something.↵Could you not come in now?
+[IM0914-0125] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 取り込み中よ、↵こっちこないで！
+EN: I'm busy here,↵don't come over!
+[IM0914-0126] Gendo -> anyone
+JP: …なんだ。
+EN: …What.
+[IM0914-0127] Fuyutsuki -> anyone
+JP: 君には関係ない…。
+EN: None of your concern…
+[IM0914-0128] Ritsuko -> Gendo / Fuyutsuki
+JP: もう少し空気を読んで↵もらえませんこと？
+EN: Could you read the room↵a bit more?
+[IM0914-0129] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: もう少し空気を読んでくれる？
+EN: Could you read the↵room a little better?
+[IM0914-0130] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: …困るんですよね、↵大事な話をしている時に。
+EN: ...It's a problem, you know, when↵we're having an important talk.
+[IM0914-0131] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: …困るのよね、↵大事な話をしてるんだから。
+EN: ...It's a problem, you know, when↵we're having an important talk.
+[IM0914-0132] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: よりによってこんな時に↵話しかけてこなくても…。
+EN: You don't have to talk to me at↵a time like this of all times...
+[IM0914-0133] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: なにも、こんな時に話しかけて↵こなくてもいいのに…。
+EN: You didn't have to talk to me↵at a time like this...
+[IM0914-0134] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: こんな時に話しかけて来るなんて、↵もう少し気遣って下さいよ。
+EN: Speaking to me at a time like↵this. Do show a little more↵consideration.
+[IM0914-0135] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 少しは気遣えよ。↵こんな時に話しかけてくるな。
+EN: Show a little consideration. Don't↵talk to me at a time like this.
+[IM0914-0136] Kaji -> Gendo / Fuyutsuki
+JP: 事情は今度にでも話しますから、↵今は口出ししないでもらえますか。
+EN: I'll explain the circumstances↵another time, so could↵you not butt in now.
+[IM0914-0137] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 事情は今度話すから、↵今は口出ししないでもらえるかな。
+EN: I'll explain the situation later,↵so for now, could you not butt in.
+[IM0914-0138] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あっきれた、この状況で↵話しかけてくるなんて。
+EN: Unbelievable, talking to us↵in this situation.
+[IM0914-0139] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あなたって本当に、↵雰囲気が読めないのね。
+EN: You really can't↵read the mood, huh.
+[IM0914-0140] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: もうちっと、気ィ遣ってくださいよ。
+EN: Show a bit more↵consideration, please.
+[IM0914-0141] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: お前よぉ、もちっと気ィ遣えや。
+EN: Hey you, show a bit↵more consideration.
+[IM0914-0142] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 口出ししないでもらえますか？
+EN: Could you not butt in?
+[IM0914-0143] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 口出ししないでもらえる？
+EN: Could you not butt in?
+[IM0914-0144] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 関係ないのですから↵声をかけないで下さい。
+EN: It's got nothing to do with you,↵so please don't talk to us.
+[IM0914-0145] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 君には関係ないだろう？
+EN: It's got nothing to↵do with you, right?
+[IM0914-0147] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 何しに来たんですか、↵邪魔しないで下さい！
+EN: What did you come for,↵don't disturb me, please!
+[IM0914-0148] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 何しに来たんだよ、↵邪魔しないでよ。
+EN: What did you come for,↵don't get in the way.
+[IM0914-0149] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そこ！↵横からうるさいですよ！
+EN: You there!↵You're noisy from the side!
+[IM0914-0150] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: アンタ、うるさい！
+EN: You're noisy!
+[IM0914-0151] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: …後にしてもらえますか。
+EN: ...Could you do this later.
+[IM0914-0152] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: …後にしてもらえる。
+EN: ...Could you do this later.
+[IM0914-0153] Misato -> Gendo / Fuyutsuki
+JP: 今、来ないで下さい。
+EN: Don't come now, please.
+[IM0914-0154] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 今、来ないで。
+EN: Don't come over right now.
+[IM0914-0155] Gendo -> anyone
+JP: 取り込み中だ、後にしろ。
+EN: I'm busy, later.
+[IM0914-0156] Fuyutsuki -> anyone
+JP: なんだね君は、突然！
+EN: What is it, so sudden!
+[IM0914-0157] Ritsuko -> Gendo / Fuyutsuki
+JP: そちらが心配することは↵何もないんですけどもね。
+EN: There's nothing for you to worry↵about, though.
+[IM0914-0158] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あなたが心配することじゃ↵ないでしょ。
+EN: It's not something for you↵to worry about.
+[IM0914-0159] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: はあ、何言ってるんですか。
+EN: Haah, what are you saying.
+[IM0914-0160] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 何を言ってるのよ、あなた。↵こら、あっちに行ってなさいよ。
+EN: What are you saying, you.↵Hey, go over there.
+[IM0914-0161] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: さも関係あるような顔で↵入ってこないで下さい。
+EN: Don't come in with a face like it↵concerns you, please.
+[IM0914-0162] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: お前には何も関係ないだろ？↵入ってくるなよ。
+EN: It's got nothing to do with you,↵right? Don't come butting in.
+[IM0914-0163] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: 関係ないのに入ってこないで下さい。
+EN: Don't come in when it doesn't↵concern you, please.
+[IM0914-0164] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 関係ないのに入ってくるな。
+EN: Don't come in when it's↵none of your business.
+[IM0914-0165] Kaji -> Gendo / Fuyutsuki
+JP: あなたには関係のないことです。↵お引取り願えませんか。
+EN: It's none of your concern.↵Could you leave, please.
+[IM0914-0166] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: お前には関係ないんだ。↵下がってろ。
+EN: It's got nothing to do with you.↵Stand back.
+[IM0914-0167] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 口出ししないで下さい。
+EN: Please don't butt in.
+[IM0914-0168] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 口出ししないでもらえるかしら。
+EN: Could you not butt in.
+[IM0914-0169] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: すんませんけど、↵無視してもらえませんか。
+EN: Sorry, but↵could you ignore us?
+[IM0914-0170] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ちっとは気ィ遣えよ。↵シカトしとってくれたほうが↵ありがたいわ。
+EN: Show a little consideration.↵I'd honestly rather you↵just ignored us.
+[IM0914-0171] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あ、ああ、↵いちいち、首突っ込んでこないで↵下さいよ。
+EN: Ah, ahh, please don't go sticking↵your nose in every little thing.
+[IM0914-0172] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あ、ああ、↵いちいち首突っ込んでくるなよ。↵うるさいなぁ！
+EN: Ah, ahh,↵don't go sticking your nose in↵every little thing.$nHow annoying!
+[IM0914-0173] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: …偽善者ですね。
+EN: ...You're a hypocrite.
+[IM0914-0174] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 君みたいなのを偽善者というんだよ。
+EN: Someone like you is what they↵call a hypocrite.
+[IM0914-0176] Narration
+JP: $cが割り込んだことで、↵話の腰が折れた。
+EN: $c cutting in killed↵the flow of the conversation.
+[IM0914-0177] Narration
+JP: $cが割り込んだことで、↵場がしらけた。
+EN: $c cutting in↵soured the mood.
+[IM0914-0178] Narration
+JP: $cが割り込んだことで、↵複雑な状況になった。
+EN: $c cutting in↵made for a complicated situation.

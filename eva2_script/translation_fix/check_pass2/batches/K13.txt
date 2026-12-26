@@ -1,0 +1,476 @@
+=== CHECK 1 ===
+id: MW-03-00145    kind: Diary phrase    scene: MW section 3     speaker: Asuka / Rei / Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Kensuke / Kaworu
+limits: one line, no line break; at most 22 bytes
+THE ROW:
+    JP: 今朝、
+    EN before: Today,
+    EN new: This morning,
+the finding it should fix: (wrong_meaning) JP 今朝 means 'this morning'; EN 'Today,' loses the time of day and duplicates the separate 今日 phrase.
+
+=== CHECK 2 ===
+id: MW-04-00246    kind: Diary phrase    scene: MW section 4     speaker: Gendo / Fuyutsuki
+limits: one line, no line break; at most 30 bytes
+THE ROW:
+    JP: 葛城一尉の自宅
+    EN before: Lt. K's House
+    EN new: Capt. K's House
+the finding it should fix: (wrong_term) JP 葛城一尉 is Captain Katsuragi (一尉 = Captain); EN gives 'Lt.'.
+
+=== CHECK 3 ===
+id: MW-04-00264    kind: Diary phrase    scene: MW section 4     speaker: Gendo / Fuyutsuki
+limits: one line, no line break; at most 30 bytes
+THE ROW:
+    JP: 葛城一尉の部屋
+    EN before: Lt. K's Room
+    EN new: Capt. K's Room
+the finding it should fix: (wrong_term) JP 葛城一尉 is Captain Katsuragi (一尉 = Captain); EN gives 'Lt.'.
+
+=== CHECK 4 ===
+id: MW-04-00269    kind: Diary phrase    scene: MW section 4     speaker: Shinji / Asuka / Rei / Gendo / Fuyutsuki / Hikari / Toji / Kensuke / Kaworu
+limits: one line, no line break; at most 22 bytes
+THE ROW:
+    JP: 司令室
+    EN before: Bridge
+    EN new: Commander's Room
+the finding it should fix: (wrong_meaning) JP 司令室 is the Commander's office; EN 'Bridge' suggests the command bridge (発令所, given as 'Ops' elsewhere).
+
+=== CHECK 5 ===
+id: MW-04-00373    kind: Diary phrase    scene: MW section 4     speaker: all
+limits: one line, no line break; at most 30 bytes
+THE ROW:
+    JP: ドイツ第３支部
+    EN before: Germany HQ3
+    EN new: Germany Branch 3
+the finding it should fix: (wrong_term) JP ドイツ第３支部 is NERV's German 3rd Branch; EN 'Germany HQ3' calls it a headquarters.
+
+=== CHECK 6 ===
+id: MW-04-00391    kind: Diary phrase    scene: MW section 4     speaker: all
+limits: one line, no line break; at most 24 bytes
+THE ROW:
+    JP: 天井ビル
+    EN before: Roof
+    EN new: Ceiling Buildings
+the finding it should fix: (wrong_meaning) JP 天井ビル refers to the inverted 'ceiling buildings' hanging in the Geofront; EN 'Roof' suggests a rooftop.
+
+=== CHECK 7 ===
+id: MW-06-00591    kind: Diary phrase    scene: MW section 6     speaker: Shinji / Asuka / Rei / Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji / Kaworu
+limits: one line, no line break; at most 22 bytes
+THE ROW:
+    JP: 零号機
+    EN before: Unit00
+    EN new: Unit-00
+the finding it should fix: (wrong_term) 零号機 is Unit-00 in established usage, and the other units in this batch are written Unit-01 to Unit-04. 'Unit00' is missing the hyphen.
+
+=== CHECK 8 ===
+id: MW-06-00670a    kind: Diary phrase    scene: MW section 6     speaker: all except Pen Pen
+limits: one line, no line break; at most 20 bytes
+THE ROW:
+    JP: 軍人
+    EN before: Army
+    EN new: Soldier
+the finding it should fix: (wrong_meaning) Japanese 軍人 means a soldier or military man (a person). 'Army' makes it the institution; the Pen Pen row 00670b has 'a soldier'.
+
+=== CHECK 9 ===
+id: MW-06-00675a    kind: Diary phrase    scene: MW section 6     speaker: all except Pen Pen
+limits: one line, no line break; at most 20 bytes
+THE ROW:
+    JP: 先生
+    EN before: Sir 
+    EN new: the teacher 
+the finding it should fix: (wrong_meaning) Japanese 先生 here is the teacher, as a diary noun ('talked with the teacher'). 'Sir' loses that it is the teacher; the Pen Pen row 00675b has 'the teacher'.
+
+=== CHECK 10 ===
+id: MW-06-00685    kind: Diary phrase    scene: MW section 6     speaker: all
+limits: one line, no line break; at most 32 bytes
+THE ROW:
+    JP: 妹
+    EN before: my little sister
+    EN new: the little sister
+the finding it should fix: (addition) Japanese 妹 is just 'little sister' and the row is used for all speakers. 'my little sister' makes every diary writer claim the sister as their own (it is presumably Toji's sister).
+
+=== CHECK 11 ===
+id: MW-07-00711    kind: Diary phrase    scene: MW section 7     speaker: Rei / Misato / Gendo / Fuyutsuki / Ritsuko / Hyuga / Aoba / Kaji / Toji / Kensuke / Kaworu
+limits: one line, no line break; at most 22 bytes
+THE ROW:
+    JP: を見た
+    EN before: seen 
+    EN new: was seen 
+the finding it should fix: (typo) Japanese を見た means 'saw it'. 'seen' gives an ungrammatical sentence ('I seen') where the other verb fragments use the past tense.
+
+=== CHECK 12 ===
+id: MW-08-00744b    kind: Diary phrase    scene: MW section 8     speaker: Asuka / Rei / Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu
+limits: one line, no line break; at most 30 bytes
+THE ROW:
+    JP: に本題を尋ねた
+    EN before: asked point
+    EN new: asked what the point was
+the finding it should fix: (typo) Japanese: asked X to get to the point. 'asked point' is garbled English.
+
+=== CHECK 13 ===
+id: MW-08-00761b    kind: Diary phrase    scene: MW section 8     speaker: Rei / Gendo / Kaji
+limits: one line, no line break; at most 30 bytes
+THE ROW:
+    JP: に反感を持った
+    EN before: felt resent
+    EN new: felt resentment
+the finding it should fix: (typo) Japanese: felt resentment toward X. 'felt resent' is ungrammatical.
+
+=== CHECK 14 ===
+id: MW-08-00800    kind: Diary phrase    scene: MW section 8     speaker: Shinji / Asuka / Rei / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu
+limits: one line, no line break; at most 28 bytes
+THE ROW:
+    JP: に返礼をした
+    EN before: gave thanks 
+    EN new: returned the courtesy 
+the finding it should fix: (wrong_meaning) Japanese 返礼をした means returned the courtesy or greeting, not thanking. The Misato/Gendo row 00801 has 'returned the courtesy'.
+
+=== CHECK 15 ===
+id: MW-08-00827    kind: Diary phrase    scene: MW section 8     speaker: all except Pen Pen
+limits: one line, no line break; at most 32 bytes
+THE ROW:
+    JP: の感想に反論した
+    EN before: argued the view 
+    EN new: argued against the view 
+the finding it should fix: (wrong_meaning) Japanese の感想に反論した means argued against X's view. 'argued the view' can read as arguing for it.
+
+=== CHECK 16 ===
+id: MW-08-00940    kind: Diary phrase    scene: MW section 8     speaker: Shinji / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu
+limits: one line, no line break; at most 36 bytes
+THE ROW:
+    JP: を嫌いであると伝えた
+    EN before: said I disliked it 
+    EN new: said I disliked them 
+the finding it should fix: (wrong_meaning) Japanese: told X that I dislike them (a person). English 'said I disliked it' makes the object a thing; the other speakers' rows have 'told them I dislike them'.
+
+=== CHECK 17 ===
+id: MW-08-00955    kind: Diary phrase    scene: MW section 8     speaker: Shinji / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu
+limits: one line, no line break; at most 42 bytes
+THE ROW:
+    JP: に抱き着かれ、喜んでみせた
+    EN before: clung to, acted pleased 
+    EN new: was clung to, acted pleased 
+the finding it should fix: (wrong_meaning) Japanese に抱き着かれ is passive: X clung to me, and I acted pleased. 'clung to, acted pleased' without 'was' reads as though the writer clung to X (the parallel row 00956 has 'was clung to').
+
+=== CHECK 18 ===
+id: MW-08-01127    kind: Diary phrase    scene: MW section 8     speaker: all except Pen Pen
+limits: one line, no line break; at most 34 bytes
+THE ROW:
+    JP: の勉強を中断させた
+    EN before: broke off studying
+    EN new: interrupted their studying
+the finding it should fix: (wrong_meaning) The Japanese の勉強を中断させた means the writer made X stop studying (interrupted X's study). 'broke off studying' reads as the writer stopping their own study.
+
+=== CHECK 19 ===
+id: MW-08-01175    kind: Diary phrase    scene: MW section 8     speaker: all except Pen Pen
+limits: one line, no line break; at most 36 bytes
+THE ROW:
+    JP: に情報収集を依頼した
+    EN before: asked to gather info
+    EN new: asked them to gather info
+the finding it should fix: (wrong_meaning) The Japanese に情報収集を依頼した means the writer asked X to gather information. 'asked to gather info' reads as passive (the writer was asked), and this translation uses that same wording for the passive in MW-08-01181 and MW-08-01183.
+
+=== CHECK 20 ===
+id: MW-08-01770    kind: Diary phrase    scene: MW section 8     speaker: all except Pen Pen
+limits: one line, no line break; at most 34 bytes
+THE ROW:
+    JP: 黒服に連れ戻された
+    EN before: hauled back home 
+    EN new: hauled back by men in black 
+the finding it should fix: (omission) 黒服に連れ戻された says the diarist was brought back by the men in black (Section agents). The English drops who did it and adds 'home'.
+
+=== CHECK 21 ===
+id: MW-08-01812    kind: Diary phrase    scene: MW section 8     speaker: all
+limits: one line, no line break; at most 26 bytes
+THE ROW:
+    JP: に殺された
+    EN before: was killed
+    EN new: killed me
+the finding it should fix: (wrong_meaning) に殺された means the diarist was killed BY the named person. Joined to the name, the English 'was killed' says the named person was the one killed.
+
+=== CHECK 22 ===
+id: MW-08-01827    kind: Diary phrase    scene: MW section 8     speaker: all
+limits: one line, no line break; at most 44 bytes
+THE ROW:
+    JP: から“先生”の所に預けられた
+    EN before: was left with Sensei 
+    EN new: left me with Sensei 
+the finding it should fix: (wrong_meaning) から“先生”の所に預けられた means the diarist was left with Sensei BY the named person. 'was left with Sensei' after the name says the named person was the one left there.
+
+=== CHECK 23 ===
+id: MW-08-01844    kind: Diary phrase    scene: MW section 8     speaker: all
+limits: one line, no line break; at most 28 bytes
+THE ROW:
+    JP: の写真を見た
+    EN before: 's photo 
+    EN new: 's photo was seen 
+the finding it should fix: (omission) の写真を見た means 'saw X's photo'. The English "'s photo" has no verb, so the action is lost.
+
+=== CHECK 24 ===
+id: MW-08-01850    kind: Diary phrase    scene: MW section 8     speaker: all
+limits: one line, no line break; at most 38 bytes
+THE ROW:
+    JP: に南極に連れてこられた
+    EN before: taken to the pole 
+    EN new: took me to Antarctica 
+the finding it should fix: (wrong_meaning) に南極に連れてこられた means the diarist was brought to Antarctica BY the named person. 'taken to the pole' after the name reads as the named person being taken.
+
+=== CHECK 25 ===
+id: MW-08-01867    kind: Diary phrase    scene: MW section 8     speaker: all
+limits: one line, no line break; at most 30 bytes
+THE ROW:
+    JP: 三尉に昇進した
+    EN before: made 3rd Lt. 
+    EN new: made 2nd Lt. 
+the finding it should fix: (wrong_term) 三尉 is the lowest commissioned rank, Second Lieutenant. 'Third Lieutenant' is not a rank in English.
+
+=== CHECK 26 ===
+id: MW-08-01868    kind: Diary phrase    scene: MW section 8     speaker: all
+limits: one line, no line break; at most 30 bytes
+THE ROW:
+    JP: 二尉に昇進した
+    EN before: made 2nd Lt. 
+    EN new: made 1st Lt. 
+the finding it should fix: (wrong_term) 二尉 is the rank below 一尉 (Captain), i.e. First Lieutenant. The English says '2nd Lt.', one rank too low, consistent with the shifted ladder.
+
+=== CHECK 27 ===
+id: MW-08-01869    kind: Diary phrase    scene: MW section 8     speaker: all
+limits: one line, no line break; at most 30 bytes
+THE ROW:
+    JP: 一尉に昇進した
+    EN before: made 1st Lt. 
+    EN new: made Captain 
+the finding it should fix: (wrong_term) 一尉 is Captain (the established term). The English says '1st Lt.'.
+
+=== CHECK 28 ===
+id: MW-08-01878    kind: Diary phrase    scene: MW section 8     speaker: all
+limits: one line, no line break; at most 36 bytes
+THE ROW:
+    JP: にアダムを見せられた
+    EN before: was shown Adam 
+    EN new: showed me Adam 
+the finding it should fix: (wrong_meaning) にアダムを見せられた means the named person showed Adam to the diarist. 'was shown Adam' after the name says the named person was shown it.
+
+=== CHECK 29 ===
+id: MW-08-01880    kind: Diary phrase    scene: MW section 8     speaker: all
+limits: one line, no line break; at most 42 bytes
+THE ROW:
+    JP: にゲヒルンに連れてこられた
+    EN before: was brought to Gehirn 
+    EN new: brought me to Gehirn 
+the finding it should fix: (wrong_meaning) にゲヒルンに連れてこられた means the named person brought the diarist to Gehirn. 'was brought to Gehirn' after the name says the named person was brought.
+
+=== CHECK 30 ===
+id: MW-08-01890    kind: Diary phrase    scene: MW section 8     speaker: all
+limits: one line, no line break; at most 28 bytes
+THE ROW:
+    JP: の論文を見た
+    EN before: 's paper 
+    EN new: 's paper: I read it 
+the finding it should fix: (omission) の論文を見た means 'read/saw X's paper'. The English "'s paper" has no verb, so the action is lost.
+
+=== CHECK 31 ===
+id: MW-08-01896    kind: Diary phrase    scene: MW section 8     speaker: all
+limits: one line, no line break; at most 46 bytes
+THE ROW:
+    JP: から南極調査員として推薦された
+    EN before: recommended for pole 
+    EN new: recommended me for the Antarctic survey 
+the finding it should fix: (wrong_meaning) から南極調査員として推薦された means the named person recommended the diarist as an Antarctic surveyor. 'recommended for pole' is close to the opposite-direction row MW-08-01800 and reads as the named person being recommended.
+
+=== CHECK 32 ===
+id: MW-08-01901    kind: Diary phrase    scene: MW section 8     speaker: all
+limits: one line, no line break; at most 36 bytes
+THE ROW:
+    JP: にゲヒルンに誘われた
+    EN before: invited to Gehirn 
+    EN new: invited me to Gehirn 
+the finding it should fix: (wrong_meaning) にゲヒルンに誘われた means the diarist was invited to Gehirn BY the named person. The English 'invited to Gehirn' is identical to MW-08-01804 (をゲヒルンに誘った, the diarist invited the named person), so the direction is lost or reversed.
+
+=== CHECK 33 ===
+id: MW-11-02014    kind: Diary phrase    scene: MW section 11     speaker: Shinji
+limits: one line, no line break; at most 52 bytes
+THE ROW:
+    JP: その時は、…ムラムラしちゃいました。
+    EN before: It left me... rather flustered. 
+    EN new: It left me... all worked up. 
+the finding it should fix: (wrong_meaning) ムラムラしちゃいました means Shinji felt aroused. 'rather flustered' loses the sexual sense that the other speakers' rows keep ('worked up').
+
+=== CHECK 34 ===
+id: MW-11-02219    kind: Diary phrase    scene: MW section 11     speaker: Rei
+limits: one line, no line break; at most 46 bytes
+THE ROW:
+    JP: とてもいい気味だと思いました。
+    EN before: I thought it served them. 
+    EN new: I thought it served them right. 
+the finding it should fix: (typo) Japanese says 'I thought it served them right' (とてもいい気味だと思いました). The English drops 'right', leaving 'I thought it served them.', which does not carry the idiom.
+
+=== CHECK 35 ===
+id: MW-11-02459    kind: Diary phrase    scene: MW section 11     speaker: Hikari
+limits: one line, no line break; at most 48 bytes
+THE ROW:
+    JP: 私は、さすがに信じられません…。
+    EN before: Even I can't quite believe it...
+    EN new: I really can't believe it...
+the finding it should fix: (addition) さすがに信じられません means 'I really can't believe it' (it is too much to believe). The English 'Even I can't quite believe it' adds an 'even I' comparison the Japanese does not make.
+
+=== CHECK 36 ===
+id: MW-12-02553    kind: Diary phrase    scene: MW section 12     speaker: Shinji / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Kensuke / Kaworu
+limits: one line, no line break; at most 44 bytes
+THE ROW:
+    JP: その時は、すっきりしました。
+    EN before: It felt clean then. 
+    EN new: It felt refreshing then. 
+the finding it should fix: (wrong_meaning) すっきりしました here means the speaker felt refreshed or relieved. 'It felt clean then' reads as a physical sense of cleanliness.
+
+=== CHECK 37 ===
+id: MW-12-02675    kind: Diary phrase    scene: MW section 12     speaker: Kaji
+limits: one line, no line break; at most 38 bytes
+THE ROW:
+    JP: いや、私、驚きました。
+    EN before: No, I was surprised.
+    EN new: Well, I was surprised.
+the finding it should fix: (wrong_meaning) いや here is an interjection ('Well, man'), not a denial. 'No, I was surprised.' reads as if contradicting something.
+
+=== CHECK 38 ===
+id: MW-12-02690    kind: Diary phrase    scene: MW section 12     speaker: Asuka
+limits: one line, no line break; at most 50 bytes
+THE ROW:
+    JP: それで、いい気味だと思ったんです。
+    EN before: And I thought it served them. 
+    EN new: And I thought it served them right. 
+the finding it should fix: (omission) いい気味だと思った means 'I thought it served them right'. The English 'And I thought it served them.' drops 'right', so the idiom is broken and the meaning is lost.
+
+=== CHECK 39 ===
+id: MW-12-02859    kind: Diary phrase    scene: MW section 12     speaker: Maya
+limits: one line, no line break; at most 46 bytes
+THE ROW:
+    JP: 私は、憎しみを感じていました。
+    EN before: I felt nothing but hatred. 
+    EN new: I was feeling hatred. 
+the finding it should fix: (addition) 憎しみを感じていました only says 'I felt hatred'. 'nothing but' adds an exclusivity the Japanese does not state.
+
+=== CHECK 40 ===
+id: MW-13-02993    kind: Diary phrase    scene: MW section 13     speaker: Gendo
+limits: one line, no line break; at most 45 bytes
+THE ROW:
+    JP: いや、とてもすっきりした。
+    EN before: No, it was really satisfying.
+    EN new: Indeed, it was very refreshing.
+the finding it should fix: (wrong_meaning) いや, とてもすっきりした: いや is an emphatic interjection ('Indeed, it was very refreshing'), not 'No'. The English 'No, it was really satisfying.' reads as a denial.
+
+=== CHECK 41 ===
+id: MW-13-03106    kind: Diary phrase    scene: MW section 13     speaker: Gendo
+limits: one line, no line break; at most 46 bytes
+THE ROW:
+    JP: 非常に気持ちが良いものだった。
+    EN before: It was an exceeding fine one. 
+    EN new: It felt exceedingly good. 
+the finding it should fix: (typo) 非常に気持ちが良いものだった means 'it felt exceedingly good'. 'It was an exceeding fine one.' is ungrammatical ('exceeding' for 'exceedingly') and the 'one' is unclear.
+
+=== CHECK 42 ===
+id: MW-13-03583    kind: Diary phrase    scene: MW section 13     speaker: Maya
+limits: one line, no line break; at most 52 bytes
+THE ROW:
+    JP: その時は、すごく、死にたくなったわ。
+    EN before: I badly wanted to disappear then. 
+    EN new: I badly wanted to die then. 
+the finding it should fix: (wrong_meaning) The Japanese 死にたくなった says Maya wanted to die; the English softens it to 'wanted to disappear', unlike every other row in this set.
+
+=== CHECK 43 ===
+id: MW-13-03587    kind: Diary phrase    scene: MW section 13     speaker: Hikari
+limits: one line, no line break; at most 60 bytes
+THE ROW:
+    JP: その時は、すごく死んじゃいたいって思ったわ。
+    EN before: I really wanted to disappear back then. 
+    EN new: I really wanted to die back then. 
+the finding it should fix: (wrong_meaning) The Japanese 死んじゃいたいって思った says Hikari wanted to die; the English softens it to 'wanted to disappear'.
+
+=== CHECK 44 ===
+id: MW-13-03626    kind: Diary phrase    scene: MW section 13     speaker: Kaji
+limits: one line, no line break; at most 48 bytes
+THE ROW:
+    JP: とてもに組んだよ…。
+    EN before: I really threw myself into it...
+    EN new: I hated them so much...
+the finding it should fix: (wrong_meaning) The Japanese 'とてもに組んだよ' is a typo for 'とても憎んだよ' (I hated them very much), as every surrounding row in this hatred set shows. The English 'I really threw myself into it' reads it as 取り組んだ and says something unrelated.
+
+=== CHECK 45 ===
+id: MW-14-03863    kind: Diary phrase    scene: MW section 14     speaker: Kaji
+limits: one line, no line break; at most 40 bytes
+THE ROW:
+    JP: いや、気持ち良かったね。
+    EN before: No, that felt good.
+    EN new: Man, that felt good.
+the finding it should fix: (wrong_meaning) いや here is an interjection of emphasis ('Man,' / 'Boy,'), not a denial. 'No, that felt good' reads as if Kaji is contradicting something.
+
+=== CHECK 46 ===
+id: MW-14-03880    kind: Diary phrase    scene: MW section 14     speaker: Kaji
+limits: one line, no line break; at most 36 bytes
+THE ROW:
+    JP: いや、感心したよ。
+    EN before: No, I was impressed.
+    EN new: Man, I was impressed.
+the finding it should fix: (wrong_meaning) いや is an emphatic interjection, not a denial. 'No, I was impressed' reads as a contradiction.
+
+=== CHECK 47 ===
+id: MW-14-04315    kind: Diary phrase    scene: MW section 14     speaker: Fuyutsuki
+limits: one line, no line break; at most 32 bytes
+THE ROW:
+    JP: いや、痛かった。
+    EN before: No, that hurt.
+    EN new: My, that hurt.
+the finding it should fix: (wrong_meaning) いや is an emphatic interjection ('My, that hurt'), not a denial. 'No, that hurt' reads as if Fuyutsuki is contradicting something.
+
+=== CHECK 48 ===
+id: SYS-0255    kind: System text    scene: SLPS_252.99     speaker: -
+limits: at most 15 bytes; at most 1 line of at most 15 columns; no pages
+THE ROW:
+    JP: マトリエル登場
+    EN before: Matarael Appear
+    EN new: Matarael Enters
+the finding it should fix: (typo) Subject-verb agreement error: 'Matarael Appear' (all sibling rows use 'Appears').
+
+=== CHECK 49 ===
+id: SYS-0365    kind: System text    scene: SLPS_252.99     speaker: -
+limits: at most 15 bytes; at most 1 line of at most 15 columns; no pages
+THE ROW:
+    JP: 動かない…
+    EN before: It wont move...
+    EN new: It won't move…
+the finding it should fix: (typo) 'wont' is missing its apostrophe.
+
+=== CHECK 50 ===
+id: SYS-0369    kind: System text    scene: SLPS_252.99     speaker: -
+limits: at most 15 bytes; at most 1 line of at most 14 columns; no pages
+THE ROW:
+    JP: 本部から撤退を
+    EN before: Withdraw to HQ
+    EN new: Pull out of HQ
+the finding it should fix: (wrong_meaning) 本部から撤退を means 'withdraw from HQ'; the English says 'Withdraw to HQ', the opposite direction (SYS-0535 has it right).
+
+=== CHECK 51 ===
+id: SYS-0373    kind: System text    scene: SLPS_252.99     speaker: -
+limits: at most 7 bytes; at most 1 line of at most 7 columns; no pages
+THE ROW:
+    JP: 退院
+    EN before: Release
+    EN new: Disch.
+the finding it should fix: (wrong_meaning) 退院 means discharge from hospital; 'Release' is vague and could be read as something else.
+
+=== CHECK 52 ===
+id: SYS-0484    kind: System text    scene: SLPS_252.99     speaker: -
+limits: at most 23 bytes; at most 1 line of at most 22 columns; no pages
+THE ROW:
+    JP: 093 : 合体攻撃（自爆）
+    EN before: 093 : Combo atk (blow)
+    EN new: 093 : Combo (selfdest)
+the finding it should fix: (wrong_meaning) （自爆） means self-destruct; 'blow' does not convey this (SYS-0313 has 'selfdest').
+
+=== CHECK 53 ===
+id: SYS-0605    kind: System text    scene: SLPS_252.99     speaker: -
+limits: at most 31 bytes; at most 1 line of at most 30 columns; no pages
+THE ROW:
+    JP: 040 : ４０：君を傷つけたくない
+    EN before: 040 : 40: I will not hurt you
+    EN new: 040 : 40: Rather not hurt you
+the finding it should fix: (wrong_meaning) 君を傷つけたくない is 'I don't want to hurt you' (a wish); the English 'I will not hurt you' turns it into a promise.

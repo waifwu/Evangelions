@@ -1,0 +1,1071 @@
+### (continued) BS999     [Draft or test]
+[DRAFT-BS999-0861] Staff (female)
+JP: 作戦部長、ちゃんとあの子の管理、↵やっておられますか？▽↵指揮官とパイロットはしっかりした↵信頼関係がないと、こんな時に↵困る事になるんですよ。
+EN: Operations Director, are↵you properly managing↵that child? Without▽↵a strong bond of trust between↵the commander and pilot, we'll↵be in trouble at times like this.
+[DRAFT-BS999-0862] Misato
+JP: やっぱ、相手は子供だしね…。
+EN: Well, after all, the other↵party is just a child...
+[DRAFT-BS999-0863] Ritsuko
+JP: 他に理由として考えられるのは…、↵やる気ね。▽↵この街や、ネルフを守ろうという↵正義感、頑張って人に認められよう、↵誉められようとする名誉欲、▽↵そういうものが欠けると、↵パイロットは戦う目的を見失い、↵やる気を無くしてしまうわ。▽↵あなた、何か心当たりが↵あるんじゃない？
+EN: Another possible reason↵is... motivation. Without↵a sense of justice▽↵to protect this city and NERV,↵or the desire for honor by working↵hard to be recognized and praised,▽↵the pilot loses the purpose of↵fighting and becomes unmotivated.↵Don't you have any idea why?
+[DRAFT-BS999-0864] Staff (female)
+JP: 他に理由として考えられるのは、↵…やる気ですね。▽↵この街やネルフを守ろうという↵正義感、頑張って人に認められよう、↵誉められようとする名誉欲、▽↵そういうものが欠けると、↵パイロットは戦う目的を見失い、↵やる気を無くしてしまいます。▽↵何か、心当たりありませんか？
+EN: Another possible reason↵is... motivation. Without↵a sense of justice▽↵to protect this city and NERV,↵or the desire for honor by working↵hard to be recognized and praised,▽↵the pilot loses the purpose of↵fighting and becomes unmotivated.↵Don't you have any idea why?
+[DRAFT-BS999-0865] Misato
+JP: 何にせよ、責任は私にアリね…。↵思春期の心はわかりづらいわ。
+EN: In any case, the responsibility↵is mine... The adolescent↵heart is hard to understand.
+[DRAFT-BS999-0866] Aoba
+JP: エヴァ初号機、↵ΑΤフィールド中和開始！
+EN: Unit-01, A.T. Field↵neutralization start!
+[DRAFT-BS999-0870] Aoba
+JP: エヴァ弐号機、↵ΑΤフィールド中和開始！
+EN: Unit-02, A.T. Field↵neutralization start!
+[DRAFT-BS999-0874] Aoba
+JP: エヴァ零号機、↵ΑΤフィールド中和開始！
+EN: Unit-00, A.T. Field↵neutralization start!
+[DRAFT-BS999-0878] Aoba
+JP: エヴァ参号機、↵ΑΤフィールド中和開始！
+EN: Unit-03, A.T. Field↵neutralization start!
+[DRAFT-BS999-0882] Aoba
+JP: エヴァ四号機、↵ΑΤフィールド中和開始！
+EN: Unit-04, A.T. Field↵neutralization start!
+[DRAFT-BS999-1204] Hyuga
+JP: エヴァシリーズの攻撃、↵ΘΑ改に↵$jのダメージ！
+EN: Eva series attack, $j↵damage to ΘΑ Kai!
+[DRAFT-BS999-1220] Aoba
+JP: 国連軍、↵$jのダメージ！
+EN: UN Forces, $j damage!
+[DRAFT-BS999-1222] Aoba
+JP: 電源ビル、破壊されました！
+EN: Power Building, was destroyed!
+[DRAFT-BS999-1224] Aoba
+JP: 武器庫ビル、破壊されました！
+EN: Armory Building, was destroyed!
+[DRAFT-BS999-1226] Aoba
+JP: 兵装ビル、破壊されました！
+EN: Armament Building, was destroyed!
+[DRAFT-BS999-1228] Aoba
+JP: 防御施設、破壊されました！
+EN: Defense Facility, was destroyed!
+[DRAFT-BS999-1230] Aoba
+JP: 国連軍、↵掃滅しました！
+EN: UN Forces, annihilated!
+[DRAFT-BS999-1232] Shinji
+JP: こちら初号機です。↵移動指定ポイントに到着しました。
+EN: This is Unit-01. Arrived↵at destination point.
+[DRAFT-BS999-1241] Shinji
+JP: 僕は自分が思う通りにします。
+EN: I'll do as I see fit.
+[DRAFT-BS999-1242] Shinji
+JP: その指示は聞けません。
+EN: I cannot follow that order.
+[DRAFT-BS999-1244] Fuyutsuki
+JP: 指示に従いたまえ！
+EN: Obey the order!
+[DRAFT-BS999-1246] Asuka
+JP: うるさい！↵アンタの命令なんか聞けないわ。
+EN: Shut up! I won't↵listen to your orders.
+[DRAFT-BS999-1247] Asuka
+JP: イヤ、↵絶対にイヤ！
+EN: No, Absolutely no!
+[DRAFT-BS999-1248] Asuka
+JP: バカにしないでよ。↵私の事は、私が決めるわ。
+EN: Don't make a fool of me.↵I'll decide for myself.
+[DRAFT-BS999-1249] Asuka
+JP: お断りよ。↵黙って見てりゃいいのよ！
+EN: I refuse. You should↵just watch in silence!
+[DRAFT-BS999-1251] Fuyutsuki
+JP: 命令を無視するつもりか！！
+EN: Are you intending↵to ignore orders!!
+[DRAFT-BS999-1252] Staff (female)
+JP: 弐号機パイロット、↵命令に従って下さい！
+EN: Unit-02 pilot,↵please follow orders!
+[DRAFT-BS999-1253] Rei
+JP: …命令は聞けません。
+EN: ...I cannot follow orders.
+[DRAFT-BS999-1256] Rei
+JP: いいえ。↵私は、独断で行動します。
+EN: No. I will act on my own judgment.
+[DRAFT-BS999-1258] Fuyutsuki
+JP: 命令違反だぞ！！
+EN: That is a violation of orders!!
+[DRAFT-BS999-1259] Staff (female)
+JP: 危険です、↵指示に従って下さい。
+EN: It is dangerous, please↵follow instructions.
+[DRAFT-BS999-1260] Toji
+JP: そんな命令、聞けまへんわ。
+EN: I won't listen to↵orders like that.
+[DRAFT-BS999-1261] Toji
+JP: 冗談でしょ？↵お断りしますわ。
+EN: Are you joking? I refuse.
+[DRAFT-BS999-1262] Toji
+JP: そんなん聞けんわ！↵絶対嫌やわ。
+EN: I won't listen to that!↵I absolutely hate it.
+[DRAFT-BS999-1266] Staff (female)
+JP: 参号機パイロット、↵命令違反はいけません。
+EN: Unit-03 pilot, violating↵orders is not allowed.
+[DRAFT-BS999-1267] Kaworu
+JP: その指示には納得出来ませんね。
+EN: I cannot agree with that order.
+[DRAFT-BS999-1268] Kaworu
+JP: 嫌です、↵それは僕が判断します。
+EN: No, I will decide that.
+[DRAFT-BS999-1269] Kaworu
+JP: 知りませんよ、そんな事。
+EN: I don't know anything about that.
+[DRAFT-BS999-9327] Kaworu
+JP: 知りませんよ、そんな事。
+EN: So I was awfully grateful. 
+[DRAFT-BS999-1270] Kaworu
+JP: その必要はないと思いますけど。
+EN: I don't think that is necessary.
+[DRAFT-BS999-1272] Fuyutsuki
+JP: 何を言うか！！↵指示通りに行動するんだ！
+EN: What are you saying!! Act↵according to the instructions!
+[DRAFT-BS999-1274] Maya
+JP: エヴァ初号機、神経再接続完了！
+EN: Eva Unit-01, neural↵connection reestablished!
+[DRAFT-BS999-1276] Maya
+JP: エヴァ弐号機、神経再接続完了！
+EN: Eva Unit-02, neural↵connection reestablished!
+[DRAFT-BS999-1278] Maya
+JP: エヴァ零号機、神経再接続完了！
+EN: Eva Unit-00, neural↵connection reestablished!
+[DRAFT-BS999-1280] Maya
+JP: エヴァ参号機、神経再接続完了！
+EN: Eva Unit-03, neural↵connection reestablished!
+[DRAFT-BS999-1282] Maya
+JP: エヴァ四号機、神経再接続完了！
+EN: Eva Unit-04, neural↵connection reestablished!
+[DRAFT-BS999-1284] Maya
+JP: エヴァ両機、神経再接続完了！
+EN: Both Evas, neural↵connection reestablished!
+[DRAFT-BS999-1288] Aoba
+JP: エヴァシリーズ、↵残留ΑΤフィールド$g。↵初号機、残留ΑΤフィールド$h。
+EN: Eva series, remaining↵A.T. Field $g. Unit-01,↵remaining A.T. Field $h.
+[DRAFT-BS999-1292] Aoba
+JP: エヴァシリーズ、↵残留ΑΤフィールド$g。↵弐号機、残留ΑΤフィールド$h。
+EN: Eva series, remaining↵A.T. Field $g. Unit-02,↵remaining A.T. Field $h.
+[DRAFT-BS999-1296] Aoba
+JP: エヴァシリーズ、↵残留ΑΤフィールド$g。↵零号機、残留ΑΤフィールド$h。
+EN: Eva series, remaining↵A.T. Field $g. Unit-00,↵remaining A.T. Field $h.
+[DRAFT-BS999-1300] Aoba
+JP: エヴァシリーズ、↵残留ΑΤフィールド$g。↵参号機、残留ΑΤフィールド$h。
+EN: Eva series, remaining↵A.T. Field $g. Unit-03,↵remaining A.T. Field $h.
+[DRAFT-BS999-1304] Aoba
+JP: エヴァシリーズ、↵残留ΑΤフィールド$g。↵四号機、残留ΑΤフィールド$h。
+EN: Eva series, remaining↵A.T. Field $g. Unit-04,↵remaining A.T. Field $h.
+[DRAFT-BS999-1324] Fuyutsuki
+JP: 葛城君、↵作戦の運びは↵どのようになるのかね？
+EN: Katsuragi-kun, how will↵the operation proceed?
+[DRAFT-BS999-1325] Misato
+JP: あ、はい。↵今から設定するところです。
+EN: Ah, yes. I am just↵about to set it up.
+[DRAFT-BS999-1326] Fuyutsuki
+JP: そうか。↵では、私がいくつか作戦設定に↵ついて、アドバイスをしよう。
+EN: I see. Then, let me give you some↵advice on operation settings.
+[DRAFT-BS999-1327] Misato
+JP: はい。↵よろしくお願いします。
+EN: Yes. Thank you very much.
+[DRAFT-BS999-1328] Staff (male)
+JP: 作戦の目処はつきましたか？
+EN: Are the operation plans set?
+[DRAFT-BS999-1329] Misato
+JP: まあ、↵今から作戦設定するところなの。
+EN: Well, I'm just about to↵set up the operation now.
+[DRAFT-BS999-1330] Staff (male)
+JP: 私でよろしければ、作戦設定に↵ついて、アドバイスを行いましょう。
+EN: If you don't mind, I will give↵you advice on operation settings.
+[DRAFT-BS999-1331] Misato
+JP: ええ、お願いするわ。
+EN: Yes, please do.
+[DRAFT-BS999-1332] Fuyutsuki
+JP: では、パイロットの選択についてだ。▽↵まず、機体及び、↵搭乗するパイロットの状態を↵よくチェックする事だ。▽↵ΑΤが低いパイロットや稼動状況が↵低いエヴァを出撃させても↵あまり戦力にならないからな。▽↵そうして、出撃させるパイロットを↵決めるといい。
+EN: Now, about selecting pilots.▽↵First, check the status↵of the units and the↵pilots boarding them well.▽↵Launching a pilot with↵low A.T. or an Eva in poor↵condition won't help much.▽↵Then, decide which↵pilots to send out.
+[DRAFT-BS999-1333] Staff (male)
+JP: では、パイロットの選択について↵説明します。▽↵まず、機体及び↵搭乗するパイロットの状態を↵よくチェックしましょう。▽↵ΑΤが低いパイロットや稼動状況が↵低いエヴァを出撃させても、↵あまり戦力になりません。▽↵チェックが済んだら、↵作戦に参加させるパイロットを↵選出しましょう。
+EN: Now, let me explain↵pilot selection.▽↵First, let's carefully check↵the status of the units and↵the pilots boarding them.▽↵Launching a pilot with↵low A.T. or an Eva in poor↵condition won't help much.▽↵Once the check is done,↵let's select the pilots to↵participate in the operation.
+[DRAFT-BS999-1334] Fuyutsuki
+JP: パイロットの選出の次は、↵エヴァの迎撃ポイントと↵装備の設定だ。▽↵左スティックでカーソルを動かし、↵%1iボタンでエヴァを選ぶ。
+EN: After pilot selection, set↵interception points and↵equipment for the Evas.▽↵Move the cursor with the left↵stick, and select an Eva with %1i.
+[DRAFT-BS999-1335] Staff (male)
+JP: パイロットの選出の次は、↵エヴァの迎撃ポイントと↵装備の設定です。▽↵左スティックでカーソルを動かし、↵%1iボタンでエヴァを選びます。
+EN: After pilot selection, set↵interception points and↵equipment for the Evas.▽↵Move the cursor with the left↵stick, and select an Eva with %1i.
+[DRAFT-BS999-1336] Fuyutsuki
+JP: エヴァに対しては、↵以下の３つの設定が行える。▽↵迎撃ポイントを設定する、移動。↵装備を設定する、装備。↵エヴァの状態を確認する、情報だ。▽↵一通り全部試し終わったら、↵%2iボタンを押して、作戦決定だ。
+EN: For the Evas, you can make↵the following three settings.▽↵Set interception points, Move.↵Set equipment, Equipment.↵Check Eva status, Info.▽↵Once you have tried↵everything, press %2i to↵confirm the operation.
+[DRAFT-BS999-1337] Staff (male)
+JP: エヴァに対しては、↵以下の３つの設定が行えます。▽↵迎撃ポイントを設定する、移動。↵装備を設定する、装備。↵エヴァの状態を確認する、情報。▽↵一通り全部試し終わったならば、↵%2iボタンを押して、作戦を決定して↵下さい。
+EN: For the Evas, you can make↵the following three settings.▽↵Set interception points, Move.↵Set equipment, Equipment.↵Check Eva status, Info.▽↵Once you have tried↵everything, please press %2i↵to confirm the operation.
+[DRAFT-BS999-1338] Fuyutsuki
+JP: 迎撃ポイントの設定は、作戦設定に↵おいて、一番重要な要素だ。▽↵使徒の出現位置や兵装ビルの位置を↵見ながら、どこで、どう使徒を迎撃↵するか想定し、配置する必要がある。▽↵エヴァ以外にも国連軍の配置も行う↵事が出来るから、それらを踏まえ、↵最もよい配置を行ってくれ。
+EN: Setting interception points↵is the most important element↵in operation settings.▽↵While watching the Angel's↵appearance location and↵the armory buildings,▽↵you need to predict where↵and how to intercept the↵Angel and deploy. Besides▽↵Evas, you can also deploy UN↵Forces, so take that into account↵and perform the best deployment.
+[DRAFT-BS999-1340] Staff (male)
+JP: 迎撃ポイントの設定は、作戦設定に↵おいて、一番重要な要素です。▽↵使徒の出現位置や兵装ビルの位置を↵見ながら、どこで、どう使徒を迎撃↵するか想定し、配置を行います。▽↵エヴァ以外にも国連軍の配置も行う↵事が出来ますので、それらを踏まえ、↵最もよい配置を行って下さい。
+EN: Setting interception points↵is the most important element↵in operation settings.▽↵While watching the Angel's↵appearance location and↵the armory buildings,▽↵you need to predict where↵and how to intercept the↵Angel and deploy. Besides▽↵Evas, you can also deploy UN↵Forces, so take that into account↵and perform the best deployment.
+[DRAFT-BS999-1341] Misato
+JP: ありがとう、わかったわ。
+EN: Thank you, I understand.
+[DRAFT-BS999-1342] Fuyutsuki
+JP: エヴァの装備は、その重量によって↵装備した時の移動速度が変化する。▽↵要するに、重い武器を持つと、↵その分移動速度が低下してしまう。▽↵装備は、戦闘中に武器庫ビルでも↵交換出来る事を忘れないようにな。▽↵武器の性能をよく見て↵選んでくれたまえ。
+EN: Eva equipment changes movement↵speed depending on the↵weight of what is equipped.▽↵In short, carrying heavy↵weapons lowers movement speed.▽↵Don't forget that equipment↵can also be swapped during↵combat at armory buildings.▽↵Choose by carefully watching↵the weapon performance.
+[DRAFT-BS999-1344] Staff (male)
+JP: エヴァの装備は、その重量によって↵装備した時の移動速度が変化します。▽↵重い武器を持つと、その分移動速度↵が低下するんです。▽↵あと、武器の性能をよく見て↵選択して下さい。▽↵装備は、戦闘中に武器庫ビルでも↵交換出来る事をお忘れなく。
+EN: Eva equipment changes movement↵speed depending on the↵weight of what is equipped.▽↵Carrying heavy weapons↵lowers movement speed.▽↵Also, please choose by carefully↵watching the weapon performance.▽↵Don't forget that equipment↵can also be swapped during↵combat at armory buildings.
+[DRAFT-BS999-1345] Misato
+JP: ＯＫ。
+EN: OK.
+[DRAFT-BS999-1346] Fuyutsuki
+JP: この画面で、パイロットのΑΤ、↵シンクロ率やエヴァの各種情報が↵確認出来る。▽↵作戦を立てる時の参考にするといい。
+EN: On this screen, you can↵check pilot A.T., sync rate,↵and various Eva information.▽↵Use it as a reference↵when planning operations.
+[DRAFT-BS999-1347] Staff (male)
+JP: この画面で、パイロットのΑΤ、↵シンクロ率やエヴァの各種情報が↵確認出来ます。▽↵作戦を立てる時の参考にすると↵いいでしょう。
+EN: On this screen, you can↵check pilot A.T., sync rate,↵and various Eva information.▽↵It's good to use as a reference↵when planning operations.
+[DRAFT-BS999-1348] Fuyutsuki
+JP: …碇。
+EN: ...Ikari.
+[DRAFT-BS999-1349] Gendo
+JP: ……………………………。▽↵わかっている、初号機を出せ。↵凍結は解除だ！
+EN: .........................▽↵I understand, launch↵Unit-01. Lift the freeze!
+[DRAFT-BS999-1350] Fuyutsuki
+JP: 一刻を争う。↵すぐに初号機を出せ。
+EN: Time is of the essence.↵Launch Unit-01 immediately.
+[DRAFT-BS999-1351] Staff (male)
+JP: はっ…！！
+EN: Yes...!!
+[DRAFT-BS999-1352] Gendo
+JP: 初号機を出せ。
+EN: Launch Unit-01.
+[DRAFT-BS999-1353] Staff (male)
+JP: しかし、初号機は委員会から↵凍結命令が…。
+EN: However, Unit-01 is under a↵freeze order from the Committee...
+[DRAFT-BS999-1354] Gendo
+JP: 出せ…。
+EN: Launch it...
+[DRAFT-BS999-1355] Staff (male)
+JP: は、はい。↵初号機、スタンバイさせます！！
+EN: Y-yes. Launching↵Unit-01, stand by!!
+[DRAFT-BS999-1356] Fuyutsuki
+JP: 初号機を出すんだ。
+EN: Launch Unit-01.
+[DRAFT-BS999-1358] Fuyutsuki
+JP: 何のためのエヴァだ…。↵負けてからでは意味が無い。↵委員会には私が言っておく。
+EN: What is the Eva for... It has↵no meaning after you've lost.↵I will report to the Committee.
+[DRAFT-BS999-1359] Staff (female)
+JP: たった今、委員会の方から↵初号機の凍結解除命令が↵下りました。▽↵整備班が今、セットアップに↵取りかかっています。
+EN: Just now, an order to lift↵the freeze on Unit-01 came↵down from the Committee.▽↵The maintenance team is↵starting the setup now.
+[DRAFT-BS999-1360] Staff (male)
+JP: 了解…。↵委員会も出し惜しみは無しって↵ことか。
+EN: Understood... So the Committee↵isn't holding back either.
+[DRAFT-BS999-1361] Fuyutsuki
+JP: 葛城君、まだ試していない↵コマンドが残っている。▽↵エヴァを選んで、試していない↵コマンドを使ってみてくれたまえ。
+EN: Katsuragi-kun, there are↵commands you haven't tried yet.▽↵Select an Eva and try using↵commands you haven't tried yet.
+[DRAFT-BS999-1362] Fuyutsuki
+JP: 作戦が出来たようだな…。↵これで、私が教える事は全部伝えた。▽↵あとは、パイロットに↵作戦を伝達して戦闘開始。↵頑張ってくれたまえ、葛城君。
+EN: It seems the operation is↵ready... I have conveyed↵everything I can teach you.▽↵Now, convey the operation to↵the pilots and begin combat.↵Good luck, Katsuragi-kun.
+[DRAFT-BS999-1363] Misato
+JP: 準備は出来た？↵これから、今回の作戦を伝達します。↵しっかり、頭に叩き込んでね。
+EN: Are you ready?▽↵I'll now convey the↵operation details.▽↵Make sure to burn↵this into your memory.
+[DRAFT-BS999-1364] Staff (female)
+JP: 準備はよろしいですか？▽↵これより、今回の作戦を伝達します。
+EN: Are you ready?▽↵I will now convey the↵operation details.
+[DRAFT-BS999-1365] Misato
+JP: 以上が、今回の作戦要綱となります。
+EN: These are the↵operation requirements.
+[DRAFT-BS999-1367] Shinji
+JP: 裏切ったな…。↵僕の気持ちを裏切ったな！！
+EN: You betrayed me... You↵betrayed my feelings!!
+[DRAFT-BS999-1368] Kaworu
+JP: …シンジ君。▽↵君と同じ仕組まれた子供なんだ。↵そのために僕も君もいる。▽↵君は来てくれた。↵筋書き通りに。
+EN: ...Shinji-kun.▽↵I'm a child planned↵the same way as you.▽↵That is why you and I exist.▽↵You came.▽↵Just like the script.
+[DRAFT-BS999-1369] Shinji
+JP: そんな事どうでもいいよ！↵信じてたんだ、もっと君とは↵知り合う事が出来るって。
+EN: I don't care about that! I↵believed that we could get↵to know each other better.
+[DRAFT-BS999-1370] Kaworu
+JP: だから裏切ったと…？↵僕に何を期待していたんだい。
+EN: So that's why you feel↵betrayed...? What did↵you expect from me?
+[DRAFT-BS999-1371] Shinji
+JP: 僕の気持ちを踏みにじった…！↵君を信じてたのに…。▽↵でも、カヲル君は最初から↵こうするつもりで僕に近づいたの？
+EN: You trampled on my feelings...!↵Even though I trusted you...▽↵But, Kaworu-kun, did you↵intend to get close to me↵like this from the beginning?
+[DRAFT-BS999-1372] Kaworu
+JP: 僕はただ、さだめ、という流れに↵いるだけさ。▽↵君や、この世界すべての↵リリンのように。
+EN: I am simply following↵the flow of fate.▽↵Just like you and all↵the Lilin in this world.
+[DRAFT-BS999-1373] Shinji
+JP: 僕は今でも…、信じたいんだ。↵カヲル君を…。
+EN: Even now... I want to↵believe. In Kaworu-kun...
+[DRAFT-BS999-1374] Kaworu
+JP: でも、君は迷っている。↵僕が君達リリンの敵だから。
+EN: But you are hesitating. Because↵I am an enemy to you Lilin.
+[DRAFT-BS999-1375] Shinji
+JP: でも、僕は傷ついた。↵君に傷つけられた…。
+EN: But I was hurt. I↵was hurt by you...
+[DRAFT-BS999-1376] Kaworu
+JP: 君はすがりたかっただけだ、↵何かに。▽↵ヒトは、何かにすがらなければ、↵生きてはいけないからね。
+EN: You just wanted to↵cling to something.▽↵Because humans cannot live↵without clinging to something.
+[DRAFT-BS999-1377] Shinji
+JP: 僕の…、希望でもあったんだ。↵君と一緒にいたいって思ってたんだ。
+EN: You were... my hope, too.↵I wanted to be with you.
+[DRAFT-BS999-1378] Kaworu
+JP: 希望に潜む影に↵気づかなかったんだね。↵自分自身にある、その影に。
+EN: You didn't notice the shadow↵hiding in hope, did you?▽↵The shadow that exists↵within yourself.
+[DRAFT-BS999-1379] Shinji
+JP: 君を傷つけたくないんだよ！
+EN: I don't want to hurt you!
+[DRAFT-BS999-1380] Kaworu
+JP: 僕も君を傷つけるつもりはないよ。
+EN: I don't intend to↵hurt you, either.
+[DRAFT-BS999-1381] Shinji
+JP: じゃあ、↵じゃあ、こんな事やめてよ！
+EN: Then, then stop doing this!
+[DRAFT-BS999-1382] Kaworu
+JP: 君に会えて、嬉しかったよ。↵本当だよ。▽↵けれど、その時から、↵僕はやすらぎを失ったんだ。▽↵君を知り過ぎたのかもしれない。
+EN: I was happy to meet↵you. It's true.▽↵However, from that moment,↵I lost my peace of mind.▽↵Maybe I got to know you too well.
+[DRAFT-BS999-1383] Shinji
+JP: 君も…、↵僕を助けてくれないの？
+EN: Even you... you won't save me?
+[DRAFT-BS999-1384] Kaworu
+JP: 僕は君を、君は僕を救えない。↵いや、みんなそうさ。▽↵救われるかどうかは、↵自分で決めるしかない。
+EN: I cannot save you, and you cannot↵save me. No, everyone is the same.▽↵Whether one is saved or not,↵one must decide for oneself.
+[DRAFT-BS999-1385] Shinji
+JP: 人の気持ちなんて↵どうでもいいんだ。
+EN: I don't care about↵people's feelings.
+[DRAFT-BS999-1386] Kaworu
+JP: 僕の気持ちはどうでもいいのかい？↵君達リリンは。
+EN: Do you not care about↵my feelings? You Lilin.
+[DRAFT-BS999-1387] Shinji
+JP: だから、戦わないで…。↵一緒にいる事だって出来る。
+EN: So, don't fight...↵We could be together.
+[DRAFT-BS999-1388] Kaworu
+JP: それは出来ない。↵これが僕らの意志だから。
+EN: That is impossible.↵Because this is our will.
+[DRAFT-BS999-1389] Shinji
+JP: カヲル君、↵どうしてそんな事が言えるの。
+EN: Kaworu-kun, how can↵you say such a thing.
+[DRAFT-BS999-1390] Kaworu
+JP: 僕の答えは、↵すでに君の中にあるモノだから。
+EN: Because my answer is something↵that already exists inside you.
+[DRAFT-BS999-1391] Shinji
+JP: 僕は違う！↵ただ、君とは戦いたくないだけだ！
+EN: I'm different! I just↵don't want to fight you!
+[DRAFT-BS999-1392] Kaworu
+JP: けれども時間がない。↵君にも僕にも。
+EN: But there is no time.↵For both you and me.
+[DRAFT-BS999-1393] Shinji
+JP: ごまかさないでよ、↵そうやって僕の気持ちを↵ごまかさないでよ！！
+EN: Don't play dumb, don't play dumb↵with my feelings like that!!
+[DRAFT-BS999-1394] Kaworu
+JP: リリンは、絶望と向き合う事が↵出来ないからね。
+EN: Lilin cannot face↵despair, you see.
+[DRAFT-BS999-1395] Shinji
+JP: そうやって、心を閉ざさないでよ！
+EN: Don't close your heart like that!
+[DRAFT-BS999-1396] Kaworu
+JP: ………………。
+EN: ...............
+[DRAFT-BS999-1397] Shinji
+JP: カヲル君も、父さんと同じだ。↵僕を捨てて、利用して！
+EN: Kaworu-kun is the same as Father.↵Abandoning me and using me!
+[DRAFT-BS999-1398] Kaworu
+JP: いくつもの現実の断片に↵自分を見る事が出来なければ↵変わらない真実だよ。
+EN: If you cannot see yourself↵in fragments of reality,↵that is an unchanging truth.
+[DRAFT-BS999-1399] Shinji
+JP: 捨てた、捨てたんだ！↵みんな僕を！！↵君も！！
+EN: Abandoned, everyone↵abandoned me!! You too!!
+[DRAFT-BS999-1400] Kaworu
+JP: ………。▽↵君は、しょうがなく↵エヴァに乗っていたんだね。▽↵捨てられるのが怖くて。▽↵そんな事はないのに。
+EN: .......▽↵You were piloting the Eva↵because you had no choice.▽↵Because you were afraid↵of being abandoned.▽↵Even though that's not true.
+[DRAFT-BS999-1401] Shinji
+JP: 僕は、君が好きだったんだ。
+EN: I liked you.
+[DRAFT-BS999-1402] Kaworu
+JP: でも、僕を受け入れられない。
+EN: But you can't accept me.
+[DRAFT-BS999-1403] Shinji
+JP: 受け入れるさ！！↵受け入れられるよ！！
+EN: I will accept you!!↵I can accept you!!
+[DRAFT-BS999-1404] Kaworu
+JP: 君は自由を受け入れられない。↵自由を与えられると、↵自分がいなくなると恐れている。
+EN: You cannot accept freedom.↵You fear that if you are given↵freedom, you will cease to exist.
+[DRAFT-BS999-1405] Shinji
+JP: 違う、違う、違う！！
+EN: No, no, no!!
+[DRAFT-BS999-1406] Kaworu
+JP: 自由は解放と拘束。↵シンジ君は、どっちも選べない↵だろう？
+EN: Freedom is liberation and↵restraint. Shinji-kun, you↵cannot choose either, right?
+[DRAFT-BS999-1407] Shinji
+JP: 君を好きになるのは僕の自由だ！↵違うの？
+EN: It's my freedom to↵like you! Isn't it?
+[DRAFT-BS999-1408] Kaworu
+JP: …僕が滅びるのも、↵また自由だ。
+EN: ...It's also my freedom to perish.
+[DRAFT-BS999-1409] Shinji
+JP: …そうなんだ。↵僕が嫌いなんだね。
+EN: ...I see. You hate me, don't you.
+[DRAFT-BS999-1410] Kaworu
+JP: いいや、↵恐怖と絶望は、リリン達にも↵不要だという事さ。
+EN: No, it just means fear and despair↵are unnecessary for Lilin too.
+[DRAFT-BS999-1411] Shinji
+JP: 何で、君まで僕を…、↵僕を傷つけるの…？
+EN: Why do you... hurt me... too?
+[DRAFT-BS999-1412] Kaworu
+JP: 君が僕という存在を知っただけ。↵傷つけたつもりはないよ。
+EN: You only learned of my existence.↵I didn't intend to hurt you.
+[DRAFT-BS999-1413] Shinji
+JP: でも、そうじゃないか。
+EN: But isn't that the case?
+[DRAFT-BS999-1414] Kaworu
+JP: 拒絶。↵そうやって自分の心を守るしか↵ないのかい。
+EN: Rejection. Is that the only↵way to protect your own heart?
+[DRAFT-BS999-1415] Shinji
+JP: どうすればいいの？↵出会った時のように２人が↵なれるには、どうしたらいいの？
+EN: What should I do? How can we↵be like we were when we met?
+[DRAFT-BS999-1416] Kaworu
+JP: ………。▽↵すべてはリリンの流れのままに。▽↵………………。
+EN: .......▽↵Everything follows↵the flow of the Lilin.▽↵..............
+[DRAFT-BS999-1417] Shinji
+JP: 嘘だよね。↵カヲル君が使徒だったなんて、↵嘘だよね…。
+EN: You're lying. It's a lie that↵Kaworu-kun was an Angel...
+[DRAFT-BS999-1418] Kaworu
+JP: 僕は使徒としての価値を↵与えられた。▽↵それが今、僕の存在している↵理由なんだ。
+EN: I was given value as an Angel.▽↵That is the reason I exist now.
+[DRAFT-BS999-1419] Shinji
+JP: 僕は、君の事を友達だと思ってた。▽↵こんな事にならずに↵ずっと友達でいられると思ってた。
+EN: I thought of you as a friend.▽↵I thought we could stay↵friends without things↵turning out like this.
+[DRAFT-BS999-1420] Kaworu
+JP: それは、君の抱いた恐れ。↵そして、希望。▽↵僕は、君達リリンとは↵歩いてはいけないんだ。
+EN: That is the fear you↵held. And, the hope.▽↵I cannot walk with you Lilin.
+[DRAFT-BS999-1421] Shinji
+JP: …関係ないよ。↵ねえ、カヲル君は僕の事↵どう思ってるの…。
+EN: ...It doesn't matter. Hey,↵what do you think of me...
+[DRAFT-BS999-1422] Kaworu
+JP: …好きだよ、シンジ君。↵君の事が。
+EN: ...I like you, Shinji-kun. You.
+[DRAFT-BS999-1423] Shinji
+JP: 君に嫌われたくないよ。
+EN: I don't want to be hated by you.
+[DRAFT-BS999-1424] Kaworu
+JP: 嫌いじゃないよ。↵でも、嫌われると僕に恐怖心を↵抱いている。▽↵ヒトを信じられないからだね。
+EN: I don't hate you. But, you have↵a fear of being hated by me.▽↵Because you cannot↵trust humans, right?
+[DRAFT-BS999-1425] Shinji
+JP: 僕は、君に出会えた事が↵嬉しかったんだ。▽↵僕が探していたのは↵君だったんだって、嬉しかったんだ。
+EN: I was happy to be↵able to meet you.▽↵I was happy that you were the↵one I had been searching for.
+[DRAFT-BS999-1426] Kaworu
+JP: 僕も君に出会えて嬉しかったよ。↵同時に、悲しみもあった。
+EN: I was also happy to meet you.↵At the same time, I felt sadness.
+[DRAFT-BS999-1428] Kaworu
+JP: でも、どんなに悲しくても↵君の事を忘れる事なんて出来ない。
+EN: But, no matter how sad it is,↵I cannot forget about you.
+[DRAFT-BS999-1429] Shinji
+JP: なぜ僕に声をかけたの？↵なぜ僕に近づいたの？
+EN: Why did you call out to me?↵Why did you get close to me?
+[DRAFT-BS999-1430] Kaworu
+JP: 興味があったんだよ。↵純粋な想いで君を知って、↵…好きになりたかった。
+EN: I was interested. I wanted↵to know you with pure↵feelings, and... like you.
+[DRAFT-BS999-1431] Shinji
+JP: 僕たちが争う必要はないよ。
+EN: We don't need to fight.
+[DRAFT-BS999-1432] Kaworu
+JP: そうだね。↵ただ、僕は行かなきゃ↵いけないんだ。▽↵死に、そして生き続けるために。
+EN: That's true. But I have to go.▽↵To die, and to continue living.
+[DRAFT-BS999-1433] Shinji
+JP: カヲル君は、↵生きる事が楽しいの？
+EN: Kaworu-kun, is living fun?
+[DRAFT-BS999-1435] Shinji
+JP: カヲル君、↵もしかして死ぬつもりなの？
+EN: Kaworu-kun, are you↵planning to die?
+[DRAFT-BS999-1437] Shinji
+JP: わからないよ。↵君の意志じゃないのに↵使徒になったなんて。
+EN: I don't understand. Even↵though it wasn't your↵will to become an Angel.
+[DRAFT-BS999-1438] Kaworu
+JP: でも、僕が使徒なのは事実さ。↵君の友達という事も。▽↵どうする事も出来ないんだ、↵流れには逆らえない。
+EN: But it's a fact that I'm↵an Angel. Just as it's a↵fact that I'm your friend.▽↵There's nothing we can↵do about it. We cannot↵resist the flow of fate.
+[DRAFT-BS999-1439] Shinji
+JP: 僕とやり直せるよ。↵違う生き方があるよ、↵僕も、君も。▽↵一緒にやり直そうよ、↵カヲル君…。
+EN: We can start over together.↵There's another way for us↵to live, for both of us.▽↵Please, let's start over↵together, Kaworu-kun...!
+[DRAFT-BS999-1441] Shinji
+JP: 君が使徒でも構わない。↵だから一緒にいてよ！
+EN: I don't care if you're an↵Angel. So please stay with me!
+[DRAFT-BS999-1442] Kaworu
+JP: 相容れない存在なんだ。↵悲しいけれど、僕らは共に↵生きる事は出来ないんだよ。
+EN: We are incompatible beings. It's↵sad, but we cannot live together.
+[DRAFT-BS999-1443] Shinji
+JP: カヲル君は僕にとって↵必要な人間なんだ。▽↵人類が居なくなるより、↵君が居なくなる方が嫌だよ！！
+EN: Kaworu-kun is a person I need.▽↵I hate you disappearing more than↵I hate humanity disappearing!!
+[DRAFT-BS999-1444] Kaworu
+JP: ………。▽↵でも、それじゃ、↵僕が寂しいままなんだ。▽↵一人で…。↵ずっと一人で…。
+EN: .......▽↵But, then I will still be lonely.▽↵Alone...▽↵Always alone...
+[DRAFT-BS999-1445] Shinji
+JP: だから！！↵僕がいるよ、ずっと側にいる！！
+EN: That's why!! I'm here, I'll↵stay by your side forever!!
+[DRAFT-BS999-1446] Shinji
+JP: 僕もそうやって逃げてきた。↵でも、いい事なんてなかった。▽↵流れに任せて生きるなんて、↵死んでるのと同じじゃないか。
+EN: I used to run away like that too.↵But nothing good ever came of it.▽↵Just letting yourself drift↵along through life... isn't that↵no different from being dead?!
+[DRAFT-BS999-1448] Shinji
+JP: ねえ、僕ともう一度↵友達になってよ。▽↵そして全部…、何もかも↵二人でやりなおそうよ。
+EN: Hey, be my friend one more time.▽↵And then everything...↵let's start over from the↵beginning, the two of us.
+[DRAFT-BS999-1449] Kaworu
+JP: 友達に…？↵もう一度…？
+EN: A friend...? One more time...?
+[DRAFT-BS999-1450] Shinji
+JP: 卑怯だよ。↵散々、僕に知った風な事を言って…。
+EN: That's cowardly. Saying things↵as if you knew me so well...
+[DRAFT-BS999-1451] Kaworu
+JP: そうだね、そうかもしれない。↵その事は君に謝らなくちゃ↵いけなかったね…。
+EN: That's right, maybe so. I should↵have apologized to you for that...
+[DRAFT-BS999-1452] Shinji
+JP: どうして？↵カヲル君が使徒なの？
+EN: Why? Why are you an Angel?
+[DRAFT-BS999-1453] Kaworu
+JP: 言っただろ、↵僕が仕組まれた子供と言う事を。
+EN: I told you, didn't I? That I↵was a child engineered for this.
+[DRAFT-BS999-1454] Shinji
+JP: 何で僕の前に現われたの…？↵ねえ、どうして…。
+EN: Why did you appear↵before me...? Hey, why...
+[DRAFT-BS999-1455] Kaworu
+JP: 僕の意思に関係なく、↵君に会うために↵生まれてきたからさ。▽↵でも、自分の意志で、↵君に会うためだったと思いたいよ。↵今は…。
+EN: Because I was born to meet↵you, regardless of my will.▽↵But now... I want to believe it↵was to meet you by my own will.
+[DRAFT-BS999-1456] Shinji
+JP: そんなの信用出来ないよ！！
+EN: I can't trust that!!
+[DRAFT-BS999-1457] Kaworu
+JP: 僕が使徒だから…？↵僕は君を友達と思っているよ。
+EN: Because I'm an Angel...?↵I think of you as a friend.
+[DRAFT-BS999-1458] Shinji
+JP: 行くなら、いっそ僕を殺してよ…。
+EN: If you're going to go,↵kill me instead...
+[DRAFT-BS999-1459] Kaworu
+JP: ………。▽↵それが、君の答えだね。
+EN: .......▽↵That is your answer, then.
+[DRAFT-BS999-1460] Shinji
+JP: 君と戦うなら、死んだ方がいい。↵死んだ方がいいよ！！
+EN: If I have to fight you,↵it's better to die.↵It's better to die!!
+[DRAFT-BS999-1461] Kaworu
+JP: 戦いを放棄するのかい？↵この先に、君達の未来が↵かかっているとしても…？
+EN: Are you abandoning the fight?↵Even if the future of all↵of you depends on it...?
+[DRAFT-BS999-1462] Shinji
+JP: 嘘だ！↵全部、それも僕を騙すためだ！
+EN: Liar! That's all just↵to deceive me too!
+[DRAFT-BS999-1463] Kaworu
+JP: …。▽↵僕が嫌いかい？↵それが君の意志なら、↵しょうがない。
+EN: ...▽↵Do you hate me? If that is↵your will, it cannot be helped.
+[DRAFT-BS999-1464] Shinji
+JP: 行くなら本気で戦えよ。↵僕を本気で倒してから行けよ！！
+EN: If you are going to go,↵fight me seriously. Defeat↵me seriously before you go!!
+[DRAFT-BS999-1465] Kaworu
+JP: わかったよ、シンジ君。
+EN: Understood, Shinji-kun.
+[DRAFT-BS999-1466] Shinji
+JP: 行かないで…、↵カヲル君、行かないでよ！！▽↵そしたら、僕も君も↵一人じゃなくなるんだ！！
+EN: Don't go...↵Kaworu-kun, don't go!!▽↵Then, neither you nor I↵will be alone anymore!!
+[DRAFT-BS999-1467] Kaworu
+JP: …一人じゃ、なくなる…。
+EN: ...No longer... alone...
+[DRAFT-BS999-1468] Shinji
+JP: カヲル君、↵君とは戦いたくないよ。
+EN: Kaworu-kun, I don't↵want to fight you.
+[DRAFT-BS999-1469] Kaworu
+JP: なぜ？↵じゃあなぜ僕を止めようとするの？
+EN: Why? Then why are you↵trying to stop me?
+[DRAFT-BS999-1470] Shinji
+JP: 君を、傷つけたくないからだよ。
+EN: Because I don't want to hurt you.
+[DRAFT-BS999-1471] Kaworu
+JP: 君が傷ついても？
+EN: Even if you get hurt?
+[DRAFT-BS999-1472] Shinji
+JP: ああ、そうだよ。↵僕は死んだっていい！
+EN: Yeah, that's right.↵I'm fine with dying!
+[DRAFT-BS999-1473] Kaworu
+JP: 嘘だね。↵君は、死ぬのが怖いはずだ。
+EN: That's a lie. You must↵be afraid of dying.
+[DRAFT-BS999-1474] Shinji
+JP: 死ぬのは怖いよ。↵でも、それより君を傷つける方が↵怖いよ。
+EN: I'm afraid of dying. But it's↵scarier to hurt you than that.
+[DRAFT-BS999-1475] Kaworu
+JP: …なぜ、そこまで↵僕と戦いたくないんだい？
+EN: ...Why, do you not want↵to fight me that much?
+[DRAFT-BS999-1476] Shinji
+JP: 行かないって言ってよ！！↵お願いだよ！↵このままじゃ、君と戦うことになる。
+EN: Tell me you won't go!! Please!↵If things stay like this,↵I'll have to fight you.
+[DRAFT-BS999-1477] Kaworu
+JP: だったら、しょうがないんじゃ↵ないかな。▽↵僕も、君と戦うのは↵いい気分じゃないけれど…。
+EN: Then it can't be helped, can it?▽↵It's not a good feeling for↵me to fight you either, but...
+[DRAFT-BS999-1478] Shinji
+JP: 命令なんだ。↵この先に行かせるなって。▽↵この先へ行くなら、僕は君を↵倒さなくちゃいけないんだ。▽↵そんな事、嫌だよ。↵嫌なんだよ！！
+EN: It's an order. Not to↵let you go any further.▽↵If you go any further,↵I have to defeat you.▽↵I hate that. I hate it!!
+[DRAFT-BS999-1479] Kaworu
+JP: 僕と戦うのが、怖い…？
+EN: Are you... afraid of fighting me?
+[DRAFT-BS999-1480] Shinji
+JP: 怖いよ。↵君を失うのが…、怖いよ。
+EN: I'm afraid. I'm afraid↵of losing you...
+[DRAFT-BS999-1481] Kaworu
+JP: 君は何も、↵悪くはないのにね…。
+EN: You didn't do anything↵wrong, though...
+[DRAFT-BS999-1482] Shinji
+JP: 行かないで…！！
+EN: Don't go...!!
+[DRAFT-BS999-1483] Kaworu
+JP: …それは君の意思かい？↵それとも…。
+EN: ...Is that your will? Or...
+[DRAFT-BS999-1484] Shinji
+JP: 僕は、僕はね…、↵君と生きたいんだ…。▽↵君が使徒だとかそんな事は↵関係ない。▽↵他の何でも関係なく、↵君と生きたいんだ。
+EN: I... I want to live with you...!▽↵It doesn't matter↵if you're an Angel!▽↵Nothing else matters- I↵just want to live with you!
+[DRAFT-BS999-1485] Kaworu
+JP: 僕と…？
+EN: With me...?
+[DRAFT-BS999-1486] Kaworu
+JP: …シンジ君にはわからないよ。
+EN: ...Shinji-kun won't understand.
+[DRAFT-BS999-1487] Kaworu
+JP: ………シンジ君。
+EN: .........Shinji-kun.
+[DRAFT-BS999-1488] Kaworu
+JP: 僕にあったのは、↵…希望という絶望。▽↵人類がたどるべきだった道は↵絶望という希望…。▽↵シンジ君、僕も君が好きだったよ、↵君と希望を見つめたかった…。↵そうする事が出来れば…。
+EN: What I had was...▽↵hope called despair. The path↵humanity should have followed↵is hope called despair...▽↵Shinji-kun, I liked you too, I↵wanted to look at hope with you...↵If we could have done that...
+[DRAFT-BS999-1489] Kaworu
+JP: ………。▽↵僕も未来が見たい。↵君達、人と…、シンジ君の未来を↵見てみたいと思う。▽↵………。▽↵シンジ君…、僕も君と生きよう。↵僕も一緒に戦うよ…。
+EN: .........▽↵I want to see the future,↵too. I want to see what↵lies ahead for humanity...▽↵and for you, Shinji-kun.▽↵.........▽↵Shinji-kun... I will↵live with you. I will↵fight alongside you...!
+[DRAFT-BS999-1490] Kaworu
+JP: これが………アダム………。↵…いや、…これは、リリス！？
+EN: This is......... Adam.........↵...No... is this, Lilith!?
+[DRAFT-BS999-1492] Kaworu
+JP: 僕の還る場所は一つしかない。↵ここでは、生きていけない事は無い。↵…でも、…でも僕は。
+EN: There is only one place for me to↵return to. It's not that I can't↵live here. ...But... but I...
+[DRAFT-BS999-1493] Kaworu
+JP: ヒトが…、互いを必要と思うのは↵ヒトの中にある何かのためなんだ。↵ただそれだけのためなんだ。▽↵…でも、その何かに対して、↵ヒトはみな、息を呑むほどに純粋だ。↵とても、哀しいほどに…。
+EN: The reason people need↵each other is for something↵inside them. Just for that.▽↵...But, for that something,↵people are all breathtakingly↵pure. So sadly...
+[DRAFT-BS999-1494] Shinji
+JP: カヲル君、↵みんなカヲル君が好きなんだ。↵僕も…。▽↵もっと話し合おうよ。↵僕ら、きっとわかりあえるよ。
+EN: Kaworu-kun, everyone loves↵Kaworu-kun. Me too...▽↵Let's talk more. I'm sure we↵can understand each other.
+[DRAFT-BS999-1495] Shinji
+JP: わかりあえないの？↵どうしても…？
+EN: Can't we understand each↵other? No matter what...?
+[DRAFT-BS999-1496] Shinji
+JP: やっぱり、戦うしかないの…？
+EN: In the end, do we↵have to fight...?
+[DRAFT-BS999-1499] Hyuga
+JP: 目標、反応消えました。↵使徒………殲滅しました。
+EN: Target, reaction disappeared.↵Angel......... annihilated.
+
+### D001  パレットライフル攻撃デモ   [Draft or test]
+[DRAFT-D001-0020] Toji
+JP: いわしたろか、ボケ！！
+EN: You want a piece of me, asshole?!!
+[DRAFT-D001-9326] Toji
+JP: いわしたろか、ボケ！！
+EN: Er, that part is... No, hahahaha.
+
+### D010  サキエル光の槍ダメージデモ   [Draft or test]
+[DRAFT-D010-0005] Shinji
+JP: うぁぁぁぁっ！！
+EN: Uaaaaah!!
+[DRAFT-D010-0018] Toji
+JP: 痛いやんけ！！
+EN: What the hell, that hurts?!
+[DRAFT-D010-0025] Kaworu
+JP: うわぁぁっ！！
+EN: Uwaaaaah!!
+
+### D013     [Draft or test]
+[DRAFT-D013-0003] Shinji
+JP: 動かない、動かないよ…。
+EN: It won't move...↵It's not moving...!
+[DRAFT-D013-0008] Asuka
+JP: 動かないの、動いてくれないの！
+EN: It won't move...↵Why won't you move?!
+[DRAFT-D013-0013] Rei
+JP: 駄目…、動かない…。
+EN: It's no use... It won't move...
+[DRAFT-D013-0018] Toji
+JP: 何で動かへんのや…。
+EN: Why the hell won't↵this thing move...?!
+[DRAFT-D013-0023] Kaworu
+JP: そんな、動かない…。
+EN: No way... it won't move...
+
+### F000     [Draft or test]
+[DRAFT-F000-0002] Shinji
+JP: ９機…、↵どう考えたって不利だ…。
+EN: Nine units... no matter↵how I think of it, we're↵at a disadvantage...
+[DRAFT-F000-0006] Ritsuko
+JP: リツコ普通
+EN: Ritsuko normal
+[DRAFT-F000-0007] Naoko
+JP: ゲスト（赤木ナオコ）
+EN: Guest (Naoko Akagi)
+[DRAFT-F000-0008] Ritsuko (flashback)
+JP: リツコ：回想普通
+EN: Ritsuko: Flashback normal
+[DRAFT-F000-0009] Naoko (flashback)
+JP: ゲスト（回想赤木ナオコ）
+EN: Guest (Flashback Naoko Akagi)
+[DRAFT-F000-9325] Naoko (flashback)
+JP: ゲスト（回想赤木ナオコ）
+EN: Hey,↵what are you doing up this early?
+[DRAFT-F000-0124] Rei
+JP: ０（ゼロ）とＯ（オー）
+EN: 0 (zero) and O (oh)
+[DRAFT-F000-0125] Misato
+JP: ミサト：回想普通
+EN: Misato: Flashback normal
+[DRAFT-F000-0126] Misato
+JP: ミサト：回想悲しみ
+EN: Misato: Flashback sadness
+[DRAFT-F000-0128] Maya
+JP: マヤ：回想普通
+EN: Maya: Flashback normal
+[DRAFT-F000-0129] Maya
+JP: マヤ：回想笑い
+EN: Maya: Flashback laughter
+[DRAFT-F000-0130] Maya
+JP: マヤ：回想発情
+EN: Maya: Flashback arousal
+[DRAFT-F000-0131] Hyuga
+JP: 日向：回想笑い
+EN: Hyuga: Flashback laughter
+[DRAFT-F000-0132] Hyuga
+JP: 日向：回想発情
+EN: Hyuga: Flashback arousal
+[DRAFT-F000-0141] Pen Pen
+JP: ペンペン：ネガポジ驚き
+EN: Pen Pen: Nega-Posi surprise
+[DRAFT-F000-0142] Shinji
+JP: Ｐ普通
+EN: P normal
+[DRAFT-F000-0143] Shinji
+JP: Ｐ真剣
+EN: P serious
+[DRAFT-F000-0144] Shinji
+JP: Ｐダメージ
+EN: P damage
+[DRAFT-F000-0145] Shinji
+JP: Ｐ俯き
+EN: P looking down
+[DRAFT-F000-0146] Shinji
+JP: Ｐ雄叫び
+EN: P shouting
+[DRAFT-F000-0147] Shinji
+JP: Ｐダメージ制服
+EN: P damage school uniform
+[DRAFT-F000-0148] Shinji
+JP: Ｐ俯き制服
+EN: P looking down school uniform
+[DRAFT-F000-0154] Shinji
+JP: プラグスーツ普通
+EN: Plug suit normal
+[DRAFT-F000-0155] Shinji
+JP: プラグスーツ真剣
+EN: Plug suit serious
+[DRAFT-F000-0156] Shinji
+JP: 制服コネクター通常
+EN: Uniform connector normal
+[DRAFT-F000-0157] Shinji
+JP: 赤プラグスーツ通常
+EN: Red plug suit normal
+[DRAFT-F000-0160] Asuka
+JP: サマードレス普通
+EN: Summer dress normal
+[DRAFT-F000-0161] Asuka
+JP: サマードレス笑い
+EN: Summer dress laughter
+[DRAFT-F000-0162] Asuka
+JP: サマードレス怒り
+EN: Summer dress anger
+[DRAFT-F000-0165] Rei
+JP: ハダカ普通
+EN: Naked normal
+[DRAFT-F000-0169] Kaworu
+JP: プラグスーツ真剣
+EN: Plug suit serious
+[DRAFT-F000-0174] Narration
+JP: ΘΑ戦失敗
+EN: ΘΑ battle failure
+[DRAFT-F000-0178] Aoba
+JP: なんかセリフ
+EN: Some line
+[DRAFT-F000-0189] Narration
+JP: イベント９５に分岐
+EN: Branch to event 95
+[DRAFT-F000-0191] Narration
+JP: クロスフェード普通
+EN: Crossfade normal
+[DRAFT-F000-0205] Narration
+JP: クロスフェード早く
+EN: Crossfade fast
+[DRAFT-F000-0228] Shinji
+JP: 違う…。↵会いたいと、思うんだ。↵そう、思ったんだ…。
+EN: No.... I think I want to see↵you. Yes, I thought so....
+[DRAFT-F000-0243] Shinji
+JP: 通常の表情変更
+EN: Normal facial expression change
+[DRAFT-F000-0244] Shinji
+JP: 次、クロスフェードしない
+EN: Next, no crossfade
+[DRAFT-F000-0245] Shinji
+JP: どお？
+EN: How is it?
+[DRAFT-F000-0247] Shinji (flashback)
+JP: 回想シンジ
+EN: Flashback Shinji
+[DRAFT-F000-0248] Misato (flashback)
+JP: 回想ミサト
+EN: Flashback Misato
+[DRAFT-F000-0249] Gendo (flashback)
+JP: 回想ゲンドウ
+EN: Flashback Gendo
+[DRAFT-F000-0250] Fuyutsuki (flashback)
+JP: 回想冬月
+EN: Flashback Fuyutsuki
+[DRAFT-F000-0251] Ritsuko (flashback)
+JP: 回想リツコ
+EN: Flashback Ritsuko
+[DRAFT-F000-0252] Maya (flashback)
+JP: 回想マヤ
+EN: Flashback Maya
+[DRAFT-F000-0253] Hyuga (flashback)
+JP: 回想日向
+EN: Flashback Hyuga
+[DRAFT-F000-0254] Aoba (flashback)
+JP: 回想青葉
+EN: Flashback Aoba
+[DRAFT-F000-0255] Yui (flashback)
+JP: 回想ユイ
+EN: Flashback Yui
+[DRAFT-F000-0256] SEELE 01
+JP: ゲスト（０１）
+EN: Guest (01)
+[DRAFT-F000-0257] Kensuke (flashback)
+JP: 回想ケンスケ
+EN: Flashback Kensuke
+[DRAFT-F000-0258] Shinji
+JP: シンジ
+EN: Shinji
+[DRAFT-F000-0259] Asuka
+JP: アスカ
+EN: Asuka
+[DRAFT-F000-0260] Rei
+JP: レイ
+EN: Rei
+[DRAFT-F000-0261] Misato
+JP: ミサト
+EN: Misato
+[DRAFT-F000-0262] Gendo
+JP: ゲンドウ
+EN: Gendo
+[DRAFT-F000-0263] Fuyutsuki
+JP: 冬月
+EN: Fuyutsuki
+[DRAFT-F000-0264] Ritsuko
+JP: リツコ
+EN: Ritsuko
+[DRAFT-F000-0265] Maya
+JP: マヤ
+EN: Maya
+[DRAFT-F000-0266] Hyuga
+JP: 日向
+EN: Hyuga
+[DRAFT-F000-0267] Aoba
+JP: 青葉
+EN: Aoba
+[DRAFT-F000-0268] Kaji
+JP: 加持
+EN: Kaji
+[DRAFT-F000-0269] Hikari
+JP: ヒカリ
+EN: Hikari
+[DRAFT-F000-0270] Toji
+JP: トウジ
+EN: Toji
+[DRAFT-F000-0271] Kensuke
+JP: ケンスケ
+EN: Kensuke
+[DRAFT-F000-0272] Kaworu
+JP: カヲル
+EN: Kaworu
+[DRAFT-F000-0273] Pen Pen
+JP: ペンペン
+EN: Pen Pen
+[DRAFT-F000-0274] Staff (male)
+JP: ダミーくん
+EN: Dummy-kun
+[DRAFT-F000-0275] Staff (female)
+JP: ダミーさん
+EN: Dummy-san
+[DRAFT-F000-0276] Shop clerk
+JP: 店員
+EN: Clerk
+[DRAFT-F000-0277] Keel
+JP: キール
+EN: Keel
+[DRAFT-F000-0278] Tokita
+JP: 時田
+EN: Tokita
+[DRAFT-F000-0279] Yui
+JP: ユイ
+EN: Yui
+[DRAFT-F000-0280] Keel
+JP: ゲスト（キール）
+EN: Guest (Keel)
+[DRAFT-F000-0281] Tokita
+JP: ゲスト（時田）
+EN: Guest (Tokita)
+[DRAFT-F000-0282] Yui
+JP: ゲスト（ユイ）
+EN: Guest (Yui)
+[DRAFT-F000-0283] Narration
+JP: アナ
+EN: Announcer
+[DRAFT-F000-0284] Narration
+JP: ナレ
+EN: Narrator
+[DRAFT-F000-0285] Narration
+JP: （ナレ）
+EN: (Narrator)
+[DRAFT-F000-0286] Kensuke's father
+JP: ゲスト（ケンスケパパ）
+EN: Guest (Kensuke's dad)
+[DRAFT-F000-0287] Toji's sister
+JP: ゲスト（トウジの妹）
+EN: Guest (Toji's sister)
+[DRAFT-F000-0288] Woman on TV
+JP: ゲスト（テレビの女性の声）
+EN: Guest (TV woman voice)
+[DRAFT-F000-0289] Man
+JP: ゲスト（男）
+EN: Guest (Man)
+[DRAFT-F000-0290] Psychiatrist (male)
+JP: ゲスト（精神科男）
+EN: Guest (Psychiatrist man)
+[DRAFT-F000-0291] Mother
+JP: ゲスト（母親）
+EN: Guest (Mother)
+[DRAFT-F000-0293] Classmate girl 1
+JP: ゲスト（クラス女子１）
+EN: Guest (Class girl 1)
+[DRAFT-F000-0294] Classmate girl 2
+JP: ゲスト（クラス女子２）
+EN: Guest (Class girl 2)
+[DRAFT-F000-0295] Classmate girl 3
+JP: ゲスト（クラス女子３）
+EN: Guest (Class girl 3)
+[DRAFT-F000-0296] Announcement (female voice)
+JP: ゲスト（アナウンス女性ボイス）
+EN: Guest (Announcement woman voice)
+[DRAFT-F000-0297] Teruo
+JP: ゲスト（テルオ）
+EN: Guest (Teruo)
+[DRAFT-F000-0298] TV announcer (female)
+JP: ゲスト（女子アナ）
+EN: Guest (Female announcer)
+[DRAFT-F000-0299] Committee member A
+JP: ゲスト（委員会Ａ）
+EN: Guest (Committee A)
+[DRAFT-F000-0300] Committee member B
+JP: ゲスト（委員会Ｂ）
+EN: Guest (Committee B)
+[DRAFT-F000-0301] Committee member C
+JP: ゲスト（委員会Ｃ）
+EN: Guest (Committee C)
+[DRAFT-F000-0302] Committee member D
+JP: ゲスト（委員会Ｄ）
+EN: Guest (Committee D)
+[DRAFT-F000-0303] SEELE 02
+JP: ゲスト（０２）
+EN: Guest (02)
+[DRAFT-F000-0304] SEELE 03
+JP: ゲスト（０３）
+EN: Guest (03)
+[DRAFT-F000-0305] SEELE 04
+JP: ゲスト（０４）
+EN: Guest (04)
+[DRAFT-F000-0306] SEELE 05
+JP: ゲスト（０５）
+EN: Guest (05)
+[DRAFT-F000-0307] SEELE 06
+JP: ゲスト（０６）
+EN: Guest (06)
+[DRAFT-F000-0308] SEELE 09
+JP: ゲスト（０９）
+EN: Guest (09)
+[DRAFT-F000-0309] JSSDF soldier
+JP: ゲスト（戦自隊員）
+EN: Guest (JSSDF soldier)
+[DRAFT-F000-0310] JSSDF soldier (radio)
+JP: ゲスト（戦自隊員・無線）
+EN: Guest (JSSDF soldier radio)
+[DRAFT-F000-0311] Base announcement
+JP: ゲスト（館内アナウンス）
+EN: Guest (Facility announcement)
+[DRAFT-F000-0312] Female friend
+JP: ゲスト（女友達）
+EN: Guest (Female friend)
+[DRAFT-F000-0313] Matsushiro staff
+JP: ゲスト（松代職員）
+EN: Guest (Matsushiro staff)
+[DRAFT-F000-0334] Fuyutsuki
+JP: 空調もストップか…。
+EN: Air conditioning stopped too...
+[DRAFT-F000-0336] Gendo
+JP: なあに、問題は無い。
+EN: Don't worry, there's no problem.
+[DRAFT-F000-0355] Toji
+JP: この後「ＢＧＭ：０６」
+EN: After this "BGM: 06"
+[DRAFT-F000-0357] Toji (pilot slot)
+JP: この後「ＢＧＭ：ストップ」
+EN: After this "BGM: STOP"
+[DRAFT-F000-0359] Asuka
+JP: この後「ＢＧＭ：０４」
+EN: After this "BGM: 04"
+[DRAFT-F000-0361] Asuka
+JP: この後「ＢＧＭ：フェードアウト」
+EN: After this "BGM: FADE OUT"
+[DRAFT-F000-0365] Shinji
+JP: この後↵「ＢＧＭ：フェードアウト 120」
+EN: After this "BGM: FADE OUT 120"
+[DRAFT-F000-0373] Toji (pilot slot)
+JP: ランダムなパイロットのセリフ
+EN: Random pilot line
+[DRAFT-F000-0374] Asuka
+JP: ランダムなパイロットのセリフ
+EN: Random pilot line
+[DRAFT-F000-0379] Toji (pilot slot)
+JP: 重要なパイロットのセリフ
+EN: Important pilot line
+[DRAFT-F000-0380] Asuka
+JP: 重要なパイロットのセリフ
+EN: Important pilot line
+[DRAFT-F000-0385] Toji (pilot slot)
+JP: パイロットのセリフ（上位優先）
+EN: Pilot line (higher priority)
+[DRAFT-F000-0386] Asuka
+JP: パイロットのセリフ（上位優先）
+EN: Pilot line (higher priority)
+[DRAFT-F000-0391] Toji (pilot slot)
+JP: 以下のキャラのセリフ（ランダム）
+EN: Line from following↵characters (random)
+[DRAFT-F000-0392] Asuka
+JP: 以下のキャラのセリフ（ランダム）
+EN: Line from following↵characters (random)
+[DRAFT-F000-0396] Aoba
+JP: 次のセリフは青葉の声付き
+EN: Next line has Aoba's voice
+[DRAFT-F000-0397] Aoba
+JP: 中央ブロック、収容。↵第６ブロック、閉鎖。↵全館収容完了。▽↵政府及び関係各省へ通達終了。
+EN: Central block, lockdown.↵Block 6, closed. All↵building lockdown complete.▽↵Notification to government and↵relevant ministries complete.
+[DRAFT-F000-0402] Hyuga
+JP: %1iボタン、%2iボタン、↵%3iボタン、%4iボタン。
+EN: %1i button, %2i button,↵%3i button, %4i button.
+[DRAFT-F000-0403] Rei
+JP: エロテスト（大）
+EN: Ero test (large)
+[DRAFT-F000-0404] Shinji
+JP: エロ？
+EN: Ero?
+[DRAFT-F000-0405] Ritsuko
+JP: 普通？
+EN: Normal?
+[DRAFT-F000-0406] Ritsuko
+JP: 外普通？
+EN: Outside normal?

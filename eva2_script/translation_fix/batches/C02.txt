@@ -1,0 +1,607 @@
+=== FIX 1 ===
+id: IM0002-0066    kind: Conversation    scene: IM0002 話題をふる    speaker: Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0002-0064] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: あのね、今読んでる本が↵すっごい泣けるのよ。$n↵でも、すぐ涙が出るのは↵何とかしたいわ。 | EN: Wait, there's something↵I want to ask.
+    [IM0002-0065] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: アイスクリームはお好きですか？↵アイスクリームにはまっちゃうと↵もう駄目です。$n↵…だって、やめられないから。 | EN: Do you like ice cream? Once you↵get hooked on ice cream, it's↵all over.$n↵...Because you just can't stop.
+THE ROW:
+    JP: ねえ、アイスクリームは好き？↵アイスクリームにはまっちゃうと↵もう駄目よね。$n↵…だって、やめられないから。
+    EN now: Wait, there's something↵I want to ask.
+rows after it:
+    [IM0002-0067] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 私、週に一度は、母から料理の↵レシピを書いたＦＡＸが来るんです。$n↵嬉しいけど、↵作る暇がなかなか無くって…。 | EN: Once a week, my mother faxes me↵a cooking recipe.$n↵I'm happy to get them, but I↵hardly have time to cook...
+    [IM0002-0068] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 私ね、週に一度は、母から料理の↵レシピを書いたＦＡＸが来るの。$n↵嬉しいけど、↵作る暇がなかなか無くって…。 | EN: Wait, there's something↵I want to ask.
+what is wrong (misaligned): JP: do you like ice cream? Once you're hooked you can't stop. EN is a generic 'there's something I want to ask'.
+second judge: confirmed as a real error. JP: do you like ice cream, once hooked you can't stop; EN is an unrelated placeholder line.
+suggested English: Hey, do you like ice cream?↵Once you're hooked on it,↵it's all over.$n↵...Because you just can't stop.
+
+=== FIX 2 ===
+id: IM0002-0068    kind: Conversation    scene: IM0002 話題をふる    speaker: Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0002-0066] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: ねえ、アイスクリームは好き？↵アイスクリームにはまっちゃうと↵もう駄目よね。$n↵…だって、やめられないから。 | EN: Wait, there's something↵I want to ask.
+    [IM0002-0067] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 私、週に一度は、母から料理の↵レシピを書いたＦＡＸが来るんです。$n↵嬉しいけど、↵作る暇がなかなか無くって…。 | EN: Once a week, my mother faxes me↵a cooking recipe.$n↵I'm happy to get them, but I↵hardly have time to cook...
+THE ROW:
+    JP: 私ね、週に一度は、母から料理の↵レシピを書いたＦＡＸが来るの。$n↵嬉しいけど、↵作る暇がなかなか無くって…。
+    EN now: Wait, there's something↵I want to ask.
+rows after it:
+    [IM0002-0069] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: そうそう、私、サプリメントを↵色んな種類揃えたんです。$n↵でも、飲むの忘れちゃあ↵意味ないですよね…。 | EN: Oh right, I've gathered all sorts↵of different supplements.$n↵But there's no point if I forget↵to take them...
+    [IM0002-0070] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: そうそう、私、サプリメントを↵色んな種類揃えたのよ。$n↵でも、飲むの忘れちゃ、↵意味ないわよね…。 | EN: I have collected all sorts↵of supplements.$nBut forgetting to take them↵rather defeats the point...
+what is wrong (misaligned): JP: my mother faxes me a recipe once a week; I'm happy but rarely have time to cook. EN is a generic 'there's something I want to ask'.
+second judge: confirmed as a real error. JP: her mother faxes a recipe weekly but she rarely has time to cook; EN is an unrelated placeholder line.
+suggested English: Once a week, my mom faxes me↵a recipe.$n↵I'm happy to get them, but I↵hardly have time to cook...
+
+=== FIX 3 ===
+id: IM0002-0072    kind: Conversation    scene: IM0002 話題をふる    speaker: Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0002-0070] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: そうそう、私、サプリメントを↵色んな種類揃えたのよ。$n↵でも、飲むの忘れちゃ、↵意味ないわよね…。 | EN: I have collected all sorts↵of supplements.$nBut forgetting to take them↵rather defeats the point...
+    [IM0002-0071] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji | JP: ああ、そうだ…、↵大学の友人が本を出版したんです。$n↵写真集ですけど、↵見ているととても落ち着きますよ。 | EN: Ah, that's right... a friend from↵university published a book.$n↵It's a photo book, but looking↵at it makes me feel very calm.
+THE ROW:
+    JP: ああ、そうだ…、↵大学の友人が本を出版したんだ。$n↵写真集だけど、↵見ているととても落ち着くんだよ。
+    EN now: Our job doesn't really have↵holidays to speak of.$n↵But I don't find the work painful.$n↵I'm in a workplace where I can↵use what I learned in university.
+rows after it:
+    [IM0002-0073] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji | JP: 僕ね、最近田舎に連絡してなくって。↵家族には悪いなと↵思っているんですけど…。$n↵やっぱり、連絡した方が↵いいですかね…？ | EN: I haven't contacted my family↵back home lately. I feel bad↵about it, but...$n↵Do you think I should give them↵a call after all...?
+    [IM0002-0074] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 僕ね、最近田舎に連絡してなくて。↵家族には悪いなと↵思っているんだけど…。$n↵やっぱり、連絡した方が↵いいかな…？ | EN: Our job doesn't really have↵holidays to speak of.$n↵But I don't find the work painful.$n↵I'm in a workplace where I can↵use what I learned in university.
+what is wrong (misaligned): JP: a university friend published a photo book that is calming to look at. EN is the 'no holidays in our job' line.
+second judge: confirmed as a real error. JP: a university friend published a calming photo book; EN is the no-holidays-in-our-job line from row 0078.
+suggested English: Oh, right... a college friend↵published a book.$n↵It's a photo book, but looking↵at it really calms me down.
+
+=== FIX 4 ===
+id: IM0002-0074    kind: Conversation    scene: IM0002 話題をふる    speaker: Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0002-0072] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: ああ、そうだ…、↵大学の友人が本を出版したんだ。$n↵写真集だけど、↵見ているととても落ち着くんだよ。 | EN: Our job doesn't really have↵holidays to speak of.$n↵But I don't find the work painful.$n↵I'm in a workplace where I can↵use what I learned in university.
+    [IM0002-0073] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji | JP: 僕ね、最近田舎に連絡してなくって。↵家族には悪いなと↵思っているんですけど…。$n↵やっぱり、連絡した方が↵いいですかね…？ | EN: I haven't contacted my family↵back home lately. I feel bad↵about it, but...$n↵Do you think I should give them↵a call after all...?
+THE ROW:
+    JP: 僕ね、最近田舎に連絡してなくて。↵家族には悪いなと↵思っているんだけど…。$n↵やっぱり、連絡した方が↵いいかな…？
+    EN now: Our job doesn't really have↵holidays to speak of.$n↵But I don't find the work painful.$n↵I'm in a workplace where I can↵use what I learned in university.
+rows after it:
+    [IM0002-0075] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji | JP: そう、整体に行ったんですけど、↵先生に相当ヒドイって↵言われましたよ。$n↵まあ、でも、職業病ですよね。 | EN: Yes, I went to the↵chiropractor, and the doctor↵told me it was pretty bad.$n↵Well, but I guess it's↵an occupational hazard.
+    [IM0002-0076] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: そう、整体に行ったんだけど、↵先生に相当ヒドイって言われたよ。$n↵ま、でも職業病だよね。 | EN: Our job doesn't really have↵holidays to speak of.$n↵But I don't find the work painful.$n↵I'm in a workplace where I can↵use what I learned in university.
+what is wrong (misaligned): JP: I haven't contacted my family back home lately; should I? EN is the 'no holidays in our job' line.
+second judge: confirmed as a real error. JP: he hasn't contacted his family back home lately and wonders if he should; EN is the no-holidays line.
+suggested English: I haven't called my family↵back home lately. I feel↵bad about it, but...$n↵Maybe I should give them↵a call after all...?
+
+=== FIX 5 ===
+id: IM0002-0076    kind: Conversation    scene: IM0002 話題をふる    speaker: Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0002-0074] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 僕ね、最近田舎に連絡してなくて。↵家族には悪いなと↵思っているんだけど…。$n↵やっぱり、連絡した方が↵いいかな…？ | EN: Our job doesn't really have↵holidays to speak of.$n↵But I don't find the work painful.$n↵I'm in a workplace where I can↵use what I learned in university.
+    [IM0002-0075] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji | JP: そう、整体に行ったんですけど、↵先生に相当ヒドイって↵言われましたよ。$n↵まあ、でも、職業病ですよね。 | EN: Yes, I went to the↵chiropractor, and the doctor↵told me it was pretty bad.$n↵Well, but I guess it's↵an occupational hazard.
+THE ROW:
+    JP: そう、整体に行ったんだけど、↵先生に相当ヒドイって言われたよ。$n↵ま、でも職業病だよね。
+    EN now: Our job doesn't really have↵holidays to speak of.$n↵But I don't find the work painful.$n↵I'm in a workplace where I can↵use what I learned in university.
+rows after it:
+    [IM0002-0077] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji | JP: 僕らの仕事は、休みなんて↵あって無いようなものですね。$n↵でも僕は、↵仕事を苦痛とは思いません。$n↵大学での成果がいかせる職場に↵就けたんですから。 | EN: Our job doesn't really have↵holidays to speak of.$n↵But I don't find the work painful.$n↵I'm in a workplace where I can↵use what I learned in university.
+    [IM0002-0078] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 僕らの仕事は休みなんて、↵あって無いようなものだよ。$n↵でも僕は、↵仕事を苦痛とは思わない。$n↵大学での成果がいかせる職場に↵就けたんだからね。 | EN: Our job doesn't really have↵holidays to speak of.$n↵But I don't find the work painful.$n↵I'm in a workplace where I can↵use what I learned in university.
+what is wrong (misaligned): JP: I went to a chiropractor who said it was pretty bad; an occupational hazard. EN is the 'no holidays in our job' line.
+second judge: confirmed as a real error. JP: the chiropractor said his condition was pretty bad, an occupational hazard; EN is the no-holidays line.
+suggested English: Yeah, I went to the chiropractor↵and he said it was pretty bad.$n↵Well, it's an occupational↵hazard, I guess.
+
+=== FIX 6 ===
+id: IM0002-0080    kind: Conversation    scene: IM0002 話題をふる    speaker: Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0002-0078] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 僕らの仕事は休みなんて、↵あって無いようなものだよ。$n↵でも僕は、↵仕事を苦痛とは思わない。$n↵大学での成果がいかせる職場に↵就けたんだからね。 | EN: Our job doesn't really have↵holidays to speak of.$n↵But I don't find the work painful.$n↵I'm in a workplace where I can↵use what I learned in university.
+    [IM0002-0079] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji | JP: ああ、聞いて下さいよ。↵僕の家の中、何にも無いんですよ。$n↵本当、必要なものだけしかなくて、↵誰も家に招待出来ないんです。 | EN: Ah, listen to this. There is↵absolutely nothing in my house.$n↵Seriously, I only have the bare↵necessities, so I can't invite↵anyone over.
+THE ROW:
+    JP: ああ、聞いてくれよ。↵僕の家の中、何にも無いんだよ。$n↵本当、必要なものだけしかなくて、↵誰も家に招待出来ないくらいさ。
+    EN now: Our job doesn't really have↵holidays to speak of.$n↵But I don't find the work painful.$n↵I'm in a workplace where I can↵use what I learned in university.
+rows after it:
+    [IM0002-0081] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji | JP: ああ、そうだ。↵小学校の頃集めてた↵切手の山が出てきたんです。$n↵つい、何時間も見ちゃって…。↵そんな時って、子供に戻りますよね。 | EN: Oh, right.↵I dug up the pile of stamps↵I collected in grade school.$nI lost hours looking at them...↵Moments like that take you back.
+    [IM0002-0082] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: ああ、そうだ。↵小学校の頃集めてた↵切手の山が出てきたんだ。$n↵つい、何時間も見ちゃって…。↵そんな時って、子供に戻るよね。 | EN: Oh, right.↵I dug up the pile of stamps↵I collected in grade school.$nI lost hours looking at them...↵Moments like that take you back.
+what is wrong (misaligned): JP: there's nothing in my house, only the bare necessities, so I can't invite anyone. EN is the 'no holidays in our job' line.
+second judge: confirmed as a real error. JP: his home has only bare necessities so he can't invite anyone; EN is the no-holidays line.
+suggested English: Ah, listen to this. There's↵nothing at all in my place.$n↵Just the bare necessities.↵I can't invite anyone over.
+
+=== FIX 7 ===
+id: IM0002-0085a    kind: Conversation    scene: IM0002 話題をふる    speaker: Aoba -> Misato
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0002-0083] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji | JP: 最近、自分の部屋で寝てますか？$n↵職場に１週間、↵カンヅメさせられた時は↵さすがに家が恋しくなりましたよ。$n↵人間にも、↵帰巣本能が働くんですかね？ | EN: Have you been sleeping↵in your own room lately?$n↵When I was cooped up at work for↵a whole week, I definitely↵started missing home.$n↵I wonder if humans have a homing↵instinct too?
+    [IM0002-0084] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: ああ、そうそう。↵ちゃんと自分の部屋で寝てる？$n↵俺は、職場に１週間↵カンヅメさせられた時は↵さすがに家が恋しくなったよ。$n↵人間にも、↵帰巣本能が働くんだろうな…。 | EN: Oh, right. Are you sleeping↵properly in your own room?$n↵When I was cooped up at work for↵a whole week, I definitely↵started missing home.$n↵I guess humans have a homing↵instinct too...
+THE ROW:
+    JP: ああ、そうそう！↵マンションの下の住人が引っ越して↵家でギター弾き放題なんですよ。$n↵もう、生音出せるもんで、↵嬉しくて嬉しくて…。
+    EN now: Have you been sleeping↵in your own room lately?$n↵When I was cooped up at work for↵a whole week, I definitely↵started missing home.$n↵I wonder if humans have a homing↵instinct too?
+rows after it:
+    [IM0002-0085b] Aoba -> Gendo / Fuyutsuki / Ritsuko / Kaji | JP: ああ、そうそう！↵マンションの下の住人が引っ越して↵家でギター弾き放題なんですよ。$n↵もう、生音出せるもんで、↵嬉しくて嬉しくて…。 | EN: Ah, it's a bit awkward to talk↵about this, but...$n↵I used to be in a band and thought↵about making a living with music.$n↵But you can't grow up through↵music... I realized that...
+    [IM0002-0086] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: ああ、そうそう！↵マンションの下の住人が引っ越して↵家でギター弾き放題なんだよ。$n↵もう、生音出せるから、↵嬉しくて嬉しくてさ…。 | EN: Ah, it's a bit awkward to talk↵about this, but...$n↵I used to be in a band and thought↵about making a living with music.$n↵But you can't grow up through↵music... I realized that...
+what is wrong (misaligned): JP: the downstairs neighbour moved out so I can play guitar at home as much as I like, unmuted. EN is the homing-instinct line.
+second judge: confirmed as a real error. JP: the downstairs neighbour moved out so he can play guitar at full volume at home; EN is the homing-instinct line from row 0083.
+suggested English: Oh, right! The guy downstairs↵moved out, so I can play guitar↵at home all I want.$n↵I can finally play it for real,↵I'm so, so happy...
+
+=== FIX 8 ===
+id: IM0002-0085b    kind: Conversation    scene: IM0002 話題をふる    speaker: Aoba -> Gendo / Fuyutsuki / Ritsuko / Kaji
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0002-0084] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: ああ、そうそう。↵ちゃんと自分の部屋で寝てる？$n↵俺は、職場に１週間↵カンヅメさせられた時は↵さすがに家が恋しくなったよ。$n↵人間にも、↵帰巣本能が働くんだろうな…。 | EN: Oh, right. Are you sleeping↵properly in your own room?$n↵When I was cooped up at work for↵a whole week, I definitely↵started missing home.$n↵I guess humans have a homing↵instinct too...
+    [IM0002-0085a] Aoba -> Misato | JP: ああ、そうそう！↵マンションの下の住人が引っ越して↵家でギター弾き放題なんですよ。$n↵もう、生音出せるもんで、↵嬉しくて嬉しくて…。 | EN: Have you been sleeping↵in your own room lately?$n↵When I was cooped up at work for↵a whole week, I definitely↵started missing home.$n↵I wonder if humans have a homing↵instinct too?
+THE ROW:
+    JP: ああ、そうそう！↵マンションの下の住人が引っ越して↵家でギター弾き放題なんですよ。$n↵もう、生音出せるもんで、↵嬉しくて嬉しくて…。
+    EN now: Ah, it's a bit awkward to talk↵about this, but...$n↵I used to be in a band and thought↵about making a living with music.$n↵But you can't grow up through↵music... I realized that...
+rows after it:
+    [IM0002-0086] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: ああ、そうそう！↵マンションの下の住人が引っ越して↵家でギター弾き放題なんだよ。$n↵もう、生音出せるから、↵嬉しくて嬉しくてさ…。 | EN: Ah, it's a bit awkward to talk↵about this, but...$n↵I used to be in a band and thought↵about making a living with music.$n↵But you can't grow up through↵music... I realized that...
+    [IM0002-0087] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji | JP: テレビとか見てますか？↵俺は今月から、↵ビデオの録画が忙しくって。$n↵プロレスでしょう、↵ドラマもあるし…。 | EN: Do you watch TV much? As↵for me, I'm busy recording↵videos this month.$n↵There's pro wrestling,↵and dramas too...
+what is wrong (misaligned): JP: the downstairs neighbour moved out so I can play guitar at home freely. EN is the 'used to be in a band' line.
+second judge: confirmed as a real error. JP is the guitar/downstairs-neighbour line; EN is the used-to-be-in-a-band line from row 0086's slot.
+suggested English: Oh, right! The guy downstairs↵moved out, so I can play guitar↵at home all I want.$n↵I can finally play it for real,↵I'm so, so happy...
+
+=== FIX 9 ===
+id: IM0002-0086    kind: Conversation    scene: IM0002 話題をふる    speaker: Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0002-0085a] Aoba -> Misato | JP: ああ、そうそう！↵マンションの下の住人が引っ越して↵家でギター弾き放題なんですよ。$n↵もう、生音出せるもんで、↵嬉しくて嬉しくて…。 | EN: Have you been sleeping↵in your own room lately?$n↵When I was cooped up at work for↵a whole week, I definitely↵started missing home.$n↵I wonder if humans have a homing↵instinct too?
+    [IM0002-0085b] Aoba -> Gendo / Fuyutsuki / Ritsuko / Kaji | JP: ああ、そうそう！↵マンションの下の住人が引っ越して↵家でギター弾き放題なんですよ。$n↵もう、生音出せるもんで、↵嬉しくて嬉しくて…。 | EN: Ah, it's a bit awkward to talk↵about this, but...$n↵I used to be in a band and thought↵about making a living with music.$n↵But you can't grow up through↵music... I realized that...
+THE ROW:
+    JP: ああ、そうそう！↵マンションの下の住人が引っ越して↵家でギター弾き放題なんだよ。$n↵もう、生音出せるから、↵嬉しくて嬉しくてさ…。
+    EN now: Ah, it's a bit awkward to talk↵about this, but...$n↵I used to be in a band and thought↵about making a living with music.$n↵But you can't grow up through↵music... I realized that...
+rows after it:
+    [IM0002-0087] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji | JP: テレビとか見てますか？↵俺は今月から、↵ビデオの録画が忙しくって。$n↵プロレスでしょう、↵ドラマもあるし…。 | EN: Do you watch TV much? As↵for me, I'm busy recording↵videos this month.$n↵There's pro wrestling,↵and dramas too...
+    [IM0002-0088a] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Kensuke / Kaworu / Pen Pen | JP: テレビとか見てる？↵俺は今月から、↵ビデオの録画が忙しくってねー。$n↵プロレスだろ、↵ドラマもあるし…。 | EN: Oh, right. Are you sleeping↵properly in your own room?$n↵When I was cooped up at work for↵a whole week, I definitely↵started missing home.$n↵I guess humans have a homing↵instinct too...
+what is wrong (misaligned): JP: (casual) downstairs neighbour moved out, I can play guitar freely at home. EN is the 'used to be in a band' line.
+second judge: confirmed as a real error. JP says the downstairs neighbour moved out so Aoba can play guitar freely at home; the EN is the unrelated 'used to be in a band' line.
+suggested English: Oh, right! The guy downstairs↵moved out, so I can play guitar↵at home as much as I want.$n↵I can finally play it loud,↵I'm so happy, so happy...
+
+=== FIX 10 ===
+id: IM0002-0088a    kind: Conversation    scene: IM0002 話題をふる    speaker: Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Kensuke / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0002-0086] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: ああ、そうそう！↵マンションの下の住人が引っ越して↵家でギター弾き放題なんだよ。$n↵もう、生音出せるから、↵嬉しくて嬉しくてさ…。 | EN: Ah, it's a bit awkward to talk↵about this, but...$n↵I used to be in a band and thought↵about making a living with music.$n↵But you can't grow up through↵music... I realized that...
+    [IM0002-0087] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji | JP: テレビとか見てますか？↵俺は今月から、↵ビデオの録画が忙しくって。$n↵プロレスでしょう、↵ドラマもあるし…。 | EN: Do you watch TV much? As↵for me, I'm busy recording↵videos this month.$n↵There's pro wrestling,↵and dramas too...
+THE ROW:
+    JP: テレビとか見てる？↵俺は今月から、↵ビデオの録画が忙しくってねー。$n↵プロレスだろ、↵ドラマもあるし…。
+    EN now: Oh, right. Are you sleeping↵properly in your own room?$n↵When I was cooped up at work for↵a whole week, I definitely↵started missing home.$n↵I guess humans have a homing↵instinct too...
+rows after it:
+    [IM0002-0088b] Aoba -> Toji | JP: テレビとか見てる？↵俺は今月から、↵ビデオの録画が忙しくってねー。$n↵プロレスだろ、↵ドラマもあるし…。 | EN: Ah, it's a bit awkward to talk↵about this, but...$n↵I used to be in a band and thought↵about making a living with music.$n↵But you can't grow up through↵music... I realized that...
+    [IM0002-0089] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji | JP: ああ、こんな話するのも↵ナンですけど…。$n↵昔はバンドやってて、↵音楽で食っていこうなんて↵考えてましたよ。$n↵でも、音楽じゃ大人になれない…、↵そう気づきましてね…。 | EN: Ah, it's a bit awkward to talk↵about this, but...$n↵I used to be in a band and thought↵about making a living with music.$n↵But you can't grow up through↵music... I realized that...
+what is wrong (misaligned): JP: do you watch TV? I'm busy recording videos this month: pro wrestling, dramas. EN is the sleeping-in-your-room line.
+second judge: confirmed as a real error. JP asks if the listener watches TV and says he is busy recording wrestling and dramas; the EN is the unrelated sleeping-in-your-own-room line.
+suggested English: Do you watch TV much? Me, I've↵been busy recording videos↵this month.$n↵There's pro wrestling,↵and dramas too...
+
+=== FIX 11 ===
+id: IM0002-0088b    kind: Conversation    scene: IM0002 話題をふる    speaker: Aoba -> Toji
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0002-0087] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji | JP: テレビとか見てますか？↵俺は今月から、↵ビデオの録画が忙しくって。$n↵プロレスでしょう、↵ドラマもあるし…。 | EN: Do you watch TV much? As↵for me, I'm busy recording↵videos this month.$n↵There's pro wrestling,↵and dramas too...
+    [IM0002-0088a] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Kensuke / Kaworu / Pen Pen | JP: テレビとか見てる？↵俺は今月から、↵ビデオの録画が忙しくってねー。$n↵プロレスだろ、↵ドラマもあるし…。 | EN: Oh, right. Are you sleeping↵properly in your own room?$n↵When I was cooped up at work for↵a whole week, I definitely↵started missing home.$n↵I guess humans have a homing↵instinct too...
+THE ROW:
+    JP: テレビとか見てる？↵俺は今月から、↵ビデオの録画が忙しくってねー。$n↵プロレスだろ、↵ドラマもあるし…。
+    EN now: Ah, it's a bit awkward to talk↵about this, but...$n↵I used to be in a band and thought↵about making a living with music.$n↵But you can't grow up through↵music... I realized that...
+rows after it:
+    [IM0002-0089] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji | JP: ああ、こんな話するのも↵ナンですけど…。$n↵昔はバンドやってて、↵音楽で食っていこうなんて↵考えてましたよ。$n↵でも、音楽じゃ大人になれない…、↵そう気づきましてね…。 | EN: Ah, it's a bit awkward to talk↵about this, but...$n↵I used to be in a band and thought↵about making a living with music.$n↵But you can't grow up through↵music... I realized that...
+    [IM0002-0090] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: ああ、こんな話するのも↵ナンだけど…。$n↵昔はバンドやってて、↵音楽で食っていこうなんて↵考えてたよ。$n↵でも、音楽じゃ大人になれない…、↵そう気づいたんだ…。 | EN: Ah, it's a bit awkward to talk↵about this, but...$n↵I used to be in a band and thought↵about making a living with music.$n↵But you can't grow up through↵music... I realized that...
+what is wrong (misaligned): JP: do you watch TV? I'm busy recording videos this month. EN is the 'used to be in a band' line.
+second judge: confirmed as a real error. JP is the TV/video-recording line; the EN is the unrelated 'used to be in a band' line.
+suggested English: Do you watch TV much? Me, I've↵been busy recording videos↵this month.$n↵There's pro wrestling,↵and dramas too...
+
+=== FIX 12 ===
+id: IM0002-0092    kind: Conversation    scene: IM0002 話題をふる    speaker: Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0002-0090] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: ああ、こんな話するのも↵ナンだけど…。$n↵昔はバンドやってて、↵音楽で食っていこうなんて↵考えてたよ。$n↵でも、音楽じゃ大人になれない…、↵そう気づいたんだ…。 | EN: Ah, it's a bit awkward to talk↵about this, but...$n↵I used to be in a band and thought↵about making a living with music.$n↵But you can't grow up through↵music... I realized that...
+    [IM0002-0091] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji | JP: そうそう、昔の友達が↵牧場を経営してるんですよ。$n↵ピースなライフですよね。↵何かこう、うらやましいですね。 | EN: Oh right, an old friend of mine↵runs a ranch.$n↵It's such a peaceful life.↵I'm kind of envious, you know?
+THE ROW:
+    JP: そうそう、昔の友達が↵牧場を経営してるんだ。$n↵ピースなライフだぜ。↵何かこう、うらやましいな…。
+    EN now: Ah, it's a bit awkward to talk↵about this, but...$n↵I used to be in a band and thought↵about making a living with music.$n↵But you can't grow up through↵music... I realized that...
+rows after it:
+    [IM0002-0093] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji | JP: そうそう、ギターで↵オルタナティブピッキングっていう↵テクニックがあるんですけど、$n↵慣れるまでは、指をつったりして↵大変なんですよね…。 | EN: Oh right, there's a↵guitar technique called↵alternative picking,$n↵but until you get used to↵it, your fingers cramp up↵and it's really tough...
+    [IM0002-0094] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: そうそう、ギターで↵オルタナティブピッキングっていう↵テクニックがあるんだけど、$n↵慣れるまでは指をつったりして↵大変なんだよね…。 | EN: Oh right, there's a↵guitar technique called↵alternative picking,$n↵but until you get used to it,↵your fingers cramp up and↵it's really tough...
+what is wrong (misaligned): JP: an old friend runs a ranch; a peaceful life, I'm envious. EN is the 'used to be in a band' line.
+second judge: confirmed as a real error. JP says an old friend runs a ranch and Aoba envies the peaceful life; the EN is the unrelated band line.
+suggested English: Oh right, an old friend of mine↵runs a ranch.$n↵Such a peaceful life.↵I'm kind of envious...
+
+=== FIX 13 ===
+id: IM0002-0111    kind: Conversation    scene: IM0002 話題をふる    speaker: Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0002-0109] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: ああ俺はね、↵答の出ないものに頭を悩ますのは↵好きじゃない方なんだ。$n↵だからとにかく行動に出る。↵…今の仕事に合う性格とは↵思わんがね。 | EN: Ah, as for me, I'm not the↵type who likes to fret over↵things with no answers.$n↵So I just take action anyway. ...I↵don't think it's a personality↵that suits my current job, though.
+    [IM0002-0110] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: ああ、そうだ、↵私、語学か栄養学の方に進路を↵決めたいと思ってるんです。$n↵やっぱり語学はこれから、↵必須ですよね。 | EN: Oh, that's right. I'm trying↵to decide between linguistics↵or nutrition for my career.$n↵I think languages will be↵essential from now on.
+THE ROW:
+    JP: 私ね、語学か栄養学の方に↵進路を決めたいな。↵進路は公立から短大のコースでね。
+    EN now: Come to think of it, the radio↵reception has been bad lately.$n↵Whenever it happens, I hear↵these unfamiliar foreign voices↵shouting, and it's a bit scary.
+rows after it:
+    [IM0002-0112] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: あの冷蔵庫の霜取りって↵面倒ですよね。$n↵家の冷蔵庫、↵霜でスペースが狭くなってきて↵モノが入らないんです。 | EN: Defrosting the refrigerator is↵such a pain, isn't it?$n↵The fridge at home is getting so↵cramped with frost that I can't↵fit anything inside.
+    [IM0002-0113] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: あの冷蔵庫の↵霜取りって面倒よね。$n↵家の冷蔵庫、↵霜でスペースが狭くなってきて↵モノが入らないのよ。 | EN: Defrosting the fridge↵is such a chore.$nMine is losing space to the frost↵and things will not fit.
+what is wrong (misaligned): JP: I want to go into languages or nutrition, via public school then a junior college course. EN is the radio-reception line.
+second judge: confirmed as a real error. JP says Hikari wants to pursue languages or nutrition via a public school to junior college track; the EN is the unrelated radio-reception line.
+suggested English: I want to go into languages↵or nutrition. Public school,↵then a junior college course.
+
+=== FIX 14 ===
+id: IM0002-0115    kind: Conversation    scene: IM0002 話題をふる    speaker: Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0002-0113] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: あの冷蔵庫の↵霜取りって面倒よね。$n↵家の冷蔵庫、↵霜でスペースが狭くなってきて↵モノが入らないのよ。 | EN: Defrosting the fridge↵is such a chore.$nMine is losing space to the frost↵and things will not fit.
+    [IM0002-0114] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: フフ、聞いて下さい。$n↵私のお父さんは、仕事で帰りが↵遅い時、おみやげを買ってきて↵くれるんです。$n↵それが、葡萄とか梨とか…。↵ちょっとかわいいでしょ？ | EN: Hehe, listen to this.$n↵When my dad comes home late↵from work, he buys me treats.$n↵Things like grapes and pears...↵It's kind of cute, isn't it?
+THE ROW:
+    JP: フフ、聞いて聞いて。$n↵私のお父さんは、仕事で帰りが↵遅い時、おみやげを買ってきて↵くれるのよ。$n↵それが、葡萄とか梨とか…。↵ちょっとかわいいでしょ？
+    EN now: Come to think of it, the radio↵reception has been bad lately.$n↵Whenever it happens, I hear↵these unfamiliar foreign voices↵shouting, and it's a bit scary.
+rows after it:
+    [IM0002-0116] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: あの…、私のお姉ちゃん、↵髪染めてるんです。$n↵赤い色でね、綺麗なんですよ。↵私には似合わないけど、憧れるな…。 | EN: Um... my older↵sister dyes her hair.$n↵It's red, and it looks really↵pretty. It wouldn't suit me,↵but I still admire it...
+    [IM0002-0117] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: あの…、私のお姉ちゃん、↵髪染めてるの。$n↵赤い色でね、綺麗なのよ。↵私には似合わないけど、憧れるな…。 | EN: Come to think of it, the radio↵reception has been bad lately.$n↵Whenever it happens, I hear↵these unfamiliar foreign voices↵shouting, and it's a bit scary.
+what is wrong (misaligned): JP: when my dad comes home late he brings back gifts like grapes or pears; cute, right? EN is the radio-reception line.
+second judge: confirmed as a real error. JP says her dad brings home grapes or pears when he is late from work; the EN is the unrelated radio-reception line.
+suggested English: Hehe, listen, listen.$n↵When my dad comes home late↵from work, he brings me treats.$n↵Like grapes or pears...↵It's kind of cute, isn't it?
+
+=== FIX 15 ===
+id: IM0002-0117    kind: Conversation    scene: IM0002 話題をふる    speaker: Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0002-0115] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: フフ、聞いて聞いて。$n↵私のお父さんは、仕事で帰りが↵遅い時、おみやげを買ってきて↵くれるのよ。$n↵それが、葡萄とか梨とか…。↵ちょっとかわいいでしょ？ | EN: Come to think of it, the radio↵reception has been bad lately.$n↵Whenever it happens, I hear↵these unfamiliar foreign voices↵shouting, and it's a bit scary.
+    [IM0002-0116] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: あの…、私のお姉ちゃん、↵髪染めてるんです。$n↵赤い色でね、綺麗なんですよ。↵私には似合わないけど、憧れるな…。 | EN: Um... my older↵sister dyes her hair.$n↵It's red, and it looks really↵pretty. It wouldn't suit me,↵but I still admire it...
+THE ROW:
+    JP: あの…、私のお姉ちゃん、↵髪染めてるの。$n↵赤い色でね、綺麗なのよ。↵私には似合わないけど、憧れるな…。
+    EN now: Come to think of it, the radio↵reception has been bad lately.$n↵Whenever it happens, I hear↵these unfamiliar foreign voices↵shouting, and it's a bit scary.
+rows after it:
+    [IM0002-0118] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 私、顔の肌荒れが気になるんです。↵保健室の先生は、大人になったら↵消えるからって。…本当かなあ。 | EN: I'm worried about the breakouts↵on my face. The school nurse said↵they'll go away when I grow up.$n...I wonder if that's true.
+    [IM0002-0119] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 私、顔の肌荒れが気になるの。↵保健室の先生は、大人になったら↵消えるからって。…本当かなあ。 | EN: Come to think of it, the radio↵reception has been bad lately.$n↵Whenever it happens, I hear↵these unfamiliar foreign voices↵shouting, and it's a bit scary.
+what is wrong (misaligned): JP: my older sister dyes her hair red; it's pretty and I admire it though it wouldn't suit me. EN is the radio-reception line.
+second judge: confirmed as a real error. JP says her older sister dyes her hair a pretty red that Hikari admires; the EN is the unrelated radio-reception line.
+suggested English: Um... my older sister↵dyes her hair.$n↵It's red, and it's really pretty.↵It wouldn't suit me,↵but I still admire it...
+
+=== FIX 16 ===
+id: IM0002-0119    kind: Conversation    scene: IM0002 話題をふる    speaker: Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0002-0117] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: あの…、私のお姉ちゃん、↵髪染めてるの。$n↵赤い色でね、綺麗なのよ。↵私には似合わないけど、憧れるな…。 | EN: Come to think of it, the radio↵reception has been bad lately.$n↵Whenever it happens, I hear↵these unfamiliar foreign voices↵shouting, and it's a bit scary.
+    [IM0002-0118] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 私、顔の肌荒れが気になるんです。↵保健室の先生は、大人になったら↵消えるからって。…本当かなあ。 | EN: I'm worried about the breakouts↵on my face. The school nurse said↵they'll go away when I grow up.$n...I wonder if that's true.
+THE ROW:
+    JP: 私、顔の肌荒れが気になるの。↵保健室の先生は、大人になったら↵消えるからって。…本当かなあ。
+    EN now: Come to think of it, the radio↵reception has been bad lately.$n↵Whenever it happens, I hear↵these unfamiliar foreign voices↵shouting, and it's a bit scary.
+rows after it:
+    [IM0002-0120] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 聞いて下さいよ…、↵学校で、未だにスカートめくりを↵する男子がいるんです。$n↵男はいくつになっても、↵そんな事するんですか？ | EN: Listen to this...↵There are still boys at school↵who flip up girls' skirts.$n↵Do men ever stop doing things like↵that, no matter how old they get?
+    [IM0002-0121] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: ちょっと聞いてよ…、↵学校で、未だにスカートめくりを↵する男子がいるのよ。$n↵男はいくつになっても、そんな↵バカみたいな事するのかしら？ | EN: Come to think of it, the radio↵reception has been bad lately.$n↵Whenever it happens, I hear↵these unfamiliar foreign voices↵shouting, and it's a bit scary.
+what is wrong (misaligned): JP: I'm worried about my skin breakouts; the school nurse says they'll go away when I grow up. EN is the radio-reception line.
+second judge: confirmed as a real error. JP is about her skin breakouts and the school nurse's reassurance; the EN is the unrelated radio-reception line.
+suggested English: I'm worried about the breakouts↵on my face. The school nurse says↵they'll go away when I grow up.$n↵...I wonder if that's true.
+
+=== FIX 17 ===
+id: IM0002-0121    kind: Conversation    scene: IM0002 話題をふる    speaker: Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0002-0119] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 私、顔の肌荒れが気になるの。↵保健室の先生は、大人になったら↵消えるからって。…本当かなあ。 | EN: Come to think of it, the radio↵reception has been bad lately.$n↵Whenever it happens, I hear↵these unfamiliar foreign voices↵shouting, and it's a bit scary.
+    [IM0002-0120] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 聞いて下さいよ…、↵学校で、未だにスカートめくりを↵する男子がいるんです。$n↵男はいくつになっても、↵そんな事するんですか？ | EN: Listen to this...↵There are still boys at school↵who flip up girls' skirts.$n↵Do men ever stop doing things like↵that, no matter how old they get?
+THE ROW:
+    JP: ちょっと聞いてよ…、↵学校で、未だにスカートめくりを↵する男子がいるのよ。$n↵男はいくつになっても、そんな↵バカみたいな事するのかしら？
+    EN now: Come to think of it, the radio↵reception has been bad lately.$n↵Whenever it happens, I hear↵these unfamiliar foreign voices↵shouting, and it's a bit scary.
+rows after it:
+    [IM0002-0122] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: そういえば、最近ラジオの入りが↵悪いんです。$n↵そういう時決まって、耳慣れない↵外国語でけたたましい声が聞こえて、↵何だか怖いんですよ。 | EN: Come to think of it, the radio↵reception has been poor lately.$n↵Whenever that happens, I↵always hear shrill voices$n↵in some unfamiliar foreign↵language, and it's scary.
+    [IM0002-0123] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: そういえば最近ラジオの入りが↵悪いの。$n↵そういう時決まって耳慣れない↵外国語でけたたましい声が聞こえて、↵何だか怖いのよ。 | EN: Come to think of it, the radio↵reception has been poor lately.$n↵Whenever that happens, I↵always hear shrill voices$n↵in some unfamiliar foreign↵language, and it's scary.
+what is wrong (misaligned): JP: there are still boys at school who flip skirts; do men keep doing such stupid things at any age? EN is the radio-reception line.
+second judge: confirmed as a real error. JP complains that boys at school still flip skirts; the EN is the unrelated radio-reception line.
+suggested English: Listen to this... There are↵still boys at school who↵flip up girls' skirts.$n↵Do guys keep doing dumb stuff↵like that no matter how old↵they get?
+
+=== FIX 18 ===
+id: IM0002-0164b    kind: Conversation    scene: IM0002 話題をふる    speaker: Shinji -> Maya
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0002-0163] Pen Pen -> anyone | JP: グワッ。$m↵ペンペンは、何かを伝えたいようだ。 | EN: Quack.$m↵Pen-Pen seems to want to tell↵you something.
+    [IM0002-0164a] Shinji -> Misato / Fuyutsuki / Ritsuko / Hyuga / Aoba / Kaji | JP: そういえば…、↵この間、冷凍庫に納豆が↵入ってるの見たんですけど…。$n↵ミサトさんのペンギンが凍らせて↵食べてるみたいなんです。↵なんかすごいですよね…？ | EN: Um...↵there's something I'd like to ask.
+THE ROW:
+    JP: そういえば…、↵この間、冷凍庫に納豆が↵入ってるの見たんですけど…。$n↵ミサトさんのペンギンが凍らせて↵食べてるみたいなんです。↵なんかすごいですよね…？
+    EN now: Yesterday,↵what were you doing?
+rows after it:
+    [IM0002-0165a] Shinji -> Misato / Fuyutsuki / Maya / Hyuga | JP: 全然関係ないんですけど、↵風邪の治療は内科よりも↵耳鼻科の方がいいらしいですね。 | EN: Um...↵there's something I'd like to ask.
+    [IM0002-0165b] Shinji -> Ritsuko / Aoba / Kaji | JP: 全然関係ないんですけど、↵風邪の治療は内科よりも↵耳鼻科の方がいいらしいですね。 | EN: Yesterday,↵what were you doing?
+what is wrong (misaligned): JP: natto in the freezer, Misato's penguin freezes and eats it. EN asks what the listener did yesterday.
+second judge: confirmed as a real error. JP says Shinji saw natto in the freezer that Misato's penguin freezes and eats; the EN asks what the listener did yesterday.
+suggested English: Come to think of it... I saw↵natto in the freezer the↵other day...$n↵Misato's penguin seems to↵freeze it and eat it.↵Pretty amazing, huh...?
+
+=== FIX 19 ===
+id: IM0002-0165b    kind: Conversation    scene: IM0002 話題をふる    speaker: Shinji -> Ritsuko / Aoba / Kaji
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0002-0164b] Shinji -> Maya | JP: そういえば…、↵この間、冷凍庫に納豆が↵入ってるの見たんですけど…。$n↵ミサトさんのペンギンが凍らせて↵食べてるみたいなんです。↵なんかすごいですよね…？ | EN: Yesterday,↵what were you doing?
+    [IM0002-0165a] Shinji -> Misato / Fuyutsuki / Maya / Hyuga | JP: 全然関係ないんですけど、↵風邪の治療は内科よりも↵耳鼻科の方がいいらしいですね。 | EN: Um...↵there's something I'd like to ask.
+THE ROW:
+    JP: 全然関係ないんですけど、↵風邪の治療は内科よりも↵耳鼻科の方がいいらしいですね。
+    EN now: Yesterday,↵what were you doing?
+rows after it:
+    [IM0002-0166a] Shinji -> Shinji / Asuka / Hikari | JP: 全然関係ないけど、↵風邪の治療は内科よりも↵耳鼻科の方がいいらしいね…。 | EN: Yesterday... I was wondering↵what you were doing...
+    [IM0002-0166b] Shinji -> Rei / Gendo / Toji / Kensuke / Kaworu / Pen Pen | JP: 全然関係ないけど、↵風邪の治療は内科よりも↵耳鼻科の方がいいらしいね…。 | EN: Hey,↵there's something I want to ask.
+what is wrong (misaligned): JP: an ENT doctor is apparently better than internal medicine for colds. EN asks what the listener did yesterday.
+second judge: confirmed as a real error. JP says an ENT is apparently better than internal medicine for treating colds; the EN asks what the listener did yesterday.
+suggested English: This is totally unrelated, but↵apparently an ENT is better than↵internal medicine for colds.
+
+=== FIX 20 ===
+id: IM0002-0166a    kind: Conversation    scene: IM0002 話題をふる    speaker: Shinji -> Shinji / Asuka / Hikari
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0002-0165a] Shinji -> Misato / Fuyutsuki / Maya / Hyuga | JP: 全然関係ないんですけど、↵風邪の治療は内科よりも↵耳鼻科の方がいいらしいですね。 | EN: Um...↵there's something I'd like to ask.
+    [IM0002-0165b] Shinji -> Ritsuko / Aoba / Kaji | JP: 全然関係ないんですけど、↵風邪の治療は内科よりも↵耳鼻科の方がいいらしいですね。 | EN: Yesterday,↵what were you doing?
+THE ROW:
+    JP: 全然関係ないけど、↵風邪の治療は内科よりも↵耳鼻科の方がいいらしいね…。
+    EN now: Yesterday... I was wondering↵what you were doing...
+rows after it:
+    [IM0002-0166b] Shinji -> Rei / Gendo / Toji / Kensuke / Kaworu / Pen Pen | JP: 全然関係ないけど、↵風邪の治療は内科よりも↵耳鼻科の方がいいらしいね…。 | EN: Hey,↵there's something I want to ask.
+    [IM0002-0167a] Shinji -> Misato / Fuyutsuki / Hyuga | JP: そういえば、↵カレーを作りすぎたときって、↵どうします？$n↵カレーパン、カレーうどん、↵カレーチャーハンって↵しばらくカレー味が続きますよね。 | EN: Yesterday,↵what were you doing?
+what is wrong (misaligned): JP: (casual) an ENT is apparently better for colds. EN asks what the listener did yesterday.
+second judge: confirmed as a real error. JP is the casual ENT-for-colds remark; the EN asks what the listener was doing yesterday.
+suggested English: Totally unrelated, but↵apparently an ENT is better than↵internal medicine for colds...
+
+=== FIX 21 ===
+id: IM0002-0167a    kind: Conversation    scene: IM0002 話題をふる    speaker: Shinji -> Misato / Fuyutsuki / Hyuga
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0002-0166a] Shinji -> Shinji / Asuka / Hikari | JP: 全然関係ないけど、↵風邪の治療は内科よりも↵耳鼻科の方がいいらしいね…。 | EN: Yesterday... I was wondering↵what you were doing...
+    [IM0002-0166b] Shinji -> Rei / Gendo / Toji / Kensuke / Kaworu / Pen Pen | JP: 全然関係ないけど、↵風邪の治療は内科よりも↵耳鼻科の方がいいらしいね…。 | EN: Hey,↵there's something I want to ask.
+THE ROW:
+    JP: そういえば、↵カレーを作りすぎたときって、↵どうします？$n↵カレーパン、カレーうどん、↵カレーチャーハンって↵しばらくカレー味が続きますよね。
+    EN now: Yesterday,↵what were you doing?
+rows after it:
+    [IM0002-0167b] Shinji -> Ritsuko / Maya / Aoba / Kaji | JP: そういえば、↵カレーを作りすぎたときって、↵どうします？$n↵カレーパン、カレーうどん、↵カレーチャーハンって↵しばらくカレー味が続きますよね。 | EN: Um...↵there's something I'd like to ask.
+    [IM0002-0168a] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Pen Pen | JP: ねえ、カレーを↵作りすぎたときってどうする？$n↵とりあえず、うどんにしたりパンに↵つけたりして何とか食べるんだけど↵もっといいアレンジ法ないかな？ | EN: Hey,↵there's something I want to ask.
+what is wrong (misaligned): JP: what do you do when you make too much curry. EN asks what the listener did yesterday.
+second judge: confirmed as a real error. JP asks what to do with too much curry (curry bread, udon, fried rice); the EN asks what the listener did yesterday.
+suggested English: By the way, what do you do↵when you make too much curry?$n↵Curry bread, curry udon,↵curry fried rice... it's curry↵flavor for a while, isn't it?
+
+=== FIX 22 ===
+id: IM0002-0168b    kind: Conversation    scene: IM0002 話題をふる    speaker: Shinji -> Kensuke / Kaworu
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0002-0167b] Shinji -> Ritsuko / Maya / Aoba / Kaji | JP: そういえば、↵カレーを作りすぎたときって、↵どうします？$n↵カレーパン、カレーうどん、↵カレーチャーハンって↵しばらくカレー味が続きますよね。 | EN: Um...↵there's something I'd like to ask.
+    [IM0002-0168a] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Pen Pen | JP: ねえ、カレーを↵作りすぎたときってどうする？$n↵とりあえず、うどんにしたりパンに↵つけたりして何とか食べるんだけど↵もっといいアレンジ法ないかな？ | EN: Hey,↵there's something I want to ask.
+THE ROW:
+    JP: ねえ、カレーを↵作りすぎたときってどうする？$n↵とりあえず、うどんにしたりパンに↵つけたりして何とか食べるんだけど↵もっといいアレンジ法ないかな？
+    EN now: Yesterday... I was wondering↵what you were doing...
+rows after it:
+    [IM0002-0169] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 近所でネルフのビルの新築が↵始まって、昼も夜も工事の音が↵うるさくてしかたないですよ。 | EN: They've started building↵a new NERV facility in my$n↵neighborhood, and the construction↵noise is unbearable...
+    [IM0002-0170a] Shinji -> Shinji / Asuka / Gendo / Hikari / Kensuke / Kaworu | JP: 近所でネルフのビルの新築が↵始まって、昼も夜も工事の音が↵うるさくてさ…。 | EN: Hey,↵there's something I want to ask.
+what is wrong (misaligned): JP: what do you do with too much curry; is there a better way? EN asks what the listener did yesterday.
+second judge: confirmed as a real error. JP asks for better ways to use leftover curry than udon or bread; the EN is about what the listener did yesterday.
+suggested English: Hey, what do you do when you↵make too much curry?$n↵I get through it with udon or↵dipping bread in it, but is↵there a better way to use it?
+
+=== FIX 23 ===
+id: IM0002-0170b    kind: Conversation    scene: IM0002 話題をふる    speaker: Shinji -> Rei / Toji / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0002-0169] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 近所でネルフのビルの新築が↵始まって、昼も夜も工事の音が↵うるさくてしかたないですよ。 | EN: They've started building↵a new NERV facility in my$n↵neighborhood, and the construction↵noise is unbearable...
+    [IM0002-0170a] Shinji -> Shinji / Asuka / Gendo / Hikari / Kensuke / Kaworu | JP: 近所でネルフのビルの新築が↵始まって、昼も夜も工事の音が↵うるさくてさ…。 | EN: Hey,↵there's something I want to ask.
+THE ROW:
+    JP: 近所でネルフのビルの新築が↵始まって、昼も夜も工事の音が↵うるさくてさ…。
+    EN now: Yesterday... I was wondering↵what you were doing...
+rows after it:
+    [IM0002-0171a] Shinji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: そういえば…、↵この間冷凍庫に納豆が↵入ってるの見たんだ。$n↵どうやら、↵ペンペンが凍らせてから↵食べてるみたいでさ。 | EN: Hey,↵there's something I want to ask.
+    [IM0002-0171b] Shinji -> Gendo | JP: そういえば…、↵この間冷凍庫に納豆が↵入ってるの見たんだ。$n↵どうやら、↵ペンペンが凍らせてから↵食べてるみたいでさ。 | EN: Yesterday... I was wondering↵what you were doing...
+what is wrong (misaligned): JP: new NERV building nearby, construction noisy day and night. EN asks what the listener did yesterday.
+second judge: confirmed as a real error. JP complains of noisy construction of a new NERV building nearby day and night; the EN is about what the listener did yesterday.
+suggested English: They started building a new NERV↵building near me, and the noise↵goes on day and night...
+
+=== FIX 24 ===
+id: IM0002-0171b    kind: Conversation    scene: IM0002 話題をふる    speaker: Shinji -> Gendo
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0002-0170b] Shinji -> Rei / Toji / Pen Pen | JP: 近所でネルフのビルの新築が↵始まって、昼も夜も工事の音が↵うるさくてさ…。 | EN: Yesterday... I was wondering↵what you were doing...
+    [IM0002-0171a] Shinji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: そういえば…、↵この間冷凍庫に納豆が↵入ってるの見たんだ。$n↵どうやら、↵ペンペンが凍らせてから↵食べてるみたいでさ。 | EN: Hey,↵there's something I want to ask.
+THE ROW:
+    JP: そういえば…、↵この間冷凍庫に納豆が↵入ってるの見たんだ。$n↵どうやら、↵ペンペンが凍らせてから↵食べてるみたいでさ。
+    EN now: Yesterday... I was wondering↵what you were doing...
+rows after it:
+    [IM0002-0172a] Asuka -> Gendo / Fuyutsuki / Hyuga / Aoba | JP: ゴミの分類なんて、↵面倒でやんなっちゃう！$n↵…こっち来るまで、↵そんな事した事なかったし…。 | EN: Excuse me, but there is↵something I'd like to ask...
+    [IM0002-0172b] Asuka -> Ritsuko / Maya / Kaji | JP: ゴミの分類なんて、↵面倒でやんなっちゃう！$n↵…こっち来るまで、↵そんな事した事なかったし…。 | EN: What were you doing yesterday?
+what is wrong (misaligned): JP: natto in the freezer, Pen Pen seems to freeze it before eating. EN asks what the listener did yesterday.
+second judge: confirmed as a real error. JP says Shinji saw natto in the freezer that Pen Pen freezes before eating; the EN is about what the listener did yesterday.
+suggested English: Come to think of it... I saw↵natto in the freezer the↵other day.$n↵Looks like Pen Pen↵freezes it before↵eating it.
+
+=== FIX 25 ===
+id: IM0002-0172b    kind: Conversation    scene: IM0002 話題をふる    speaker: Asuka -> Ritsuko / Maya / Kaji
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0002-0171b] Shinji -> Gendo | JP: そういえば…、↵この間冷凍庫に納豆が↵入ってるの見たんだ。$n↵どうやら、↵ペンペンが凍らせてから↵食べてるみたいでさ。 | EN: Yesterday... I was wondering↵what you were doing...
+    [IM0002-0172a] Asuka -> Gendo / Fuyutsuki / Hyuga / Aoba | JP: ゴミの分類なんて、↵面倒でやんなっちゃう！$n↵…こっち来るまで、↵そんな事した事なかったし…。 | EN: Excuse me, but there is↵something I'd like to ask...
+THE ROW:
+    JP: ゴミの分類なんて、↵面倒でやんなっちゃう！$n↵…こっち来るまで、↵そんな事した事なかったし…。
+    EN now: What were you doing yesterday?
+rows after it:
+    [IM0002-0173] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: ゴミの分別って、面倒！！↵今までそんなのやった事↵ないし～。 | EN: Sorting garbage is such a pain!!↵I've never had to do↵anything like that before~
+    [IM0002-0174a] Asuka -> Gendo / Aoba | JP: こないだ服に、↵ココアこぼしちゃって…。$n↵そのまま洗濯機に入れて↵放っておいたら、↵カビが生えていたんですよ。 | EN: What were you doing yesterday?
+what is wrong (misaligned): JP: sorting garbage is a pain; never did it before coming here. EN asks what the listener did yesterday.
+second judge: confirmed as a real error. JP complains that sorting garbage is a pain and Asuka never did it before coming here; the EN asks what the listener did yesterday.
+suggested English: Sorting garbage is such a pain!$n↵...I never had to do that↵before I came here...
+
+=== FIX 26 ===
+id: IM0002-0174a    kind: Conversation    scene: IM0002 話題をふる    speaker: Asuka -> Gendo / Aoba
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0002-0172b] Asuka -> Ritsuko / Maya / Kaji | JP: ゴミの分類なんて、↵面倒でやんなっちゃう！$n↵…こっち来るまで、↵そんな事した事なかったし…。 | EN: What were you doing yesterday?
+    [IM0002-0173] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: ゴミの分別って、面倒！！↵今までそんなのやった事↵ないし～。 | EN: Sorting garbage is such a pain!!↵I've never had to do↵anything like that before~
+THE ROW:
+    JP: こないだ服に、↵ココアこぼしちゃって…。$n↵そのまま洗濯機に入れて↵放っておいたら、↵カビが生えていたんですよ。
+    EN now: What were you doing yesterday?
+rows after it:
+    [IM0002-0174b] Asuka -> Fuyutsuki / Ritsuko / Maya / Hyuga / Kaji | JP: こないだ服に、↵ココアこぼしちゃって…。$n↵そのまま洗濯機に入れて↵放っておいたら、↵カビが生えていたんですよ。 | EN: Excuse me, but there is↵something I'd like to ask...
+    [IM0002-0175a] Asuka -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu | JP: こないだ服にココアこぼしちゃって、↵そのまんま洗濯機に入れて放って↵おいたら、カビが生えてたのよ。$n↵信じらんないっ！ | EN: Say, there's something↵I want to ask.
+what is wrong (misaligned): JP: cocoa spilled on clothes left in the washer went moldy. EN asks what the listener did yesterday.
+second judge: confirmed as a real error. JP says cocoa-stained clothes left in the washer grew mold; the EN asks what the listener did yesterday.
+suggested English: The other day I spilled↵cocoa on my clothes...$n↵I left them in the washing↵machine, and they grew mold.
+
+=== FIX 27 ===
+id: IM0002-0175b    kind: Conversation    scene: IM0002 話題をふる    speaker: Asuka -> Misato / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0002-0174b] Asuka -> Fuyutsuki / Ritsuko / Maya / Hyuga / Kaji | JP: こないだ服に、↵ココアこぼしちゃって…。$n↵そのまま洗濯機に入れて↵放っておいたら、↵カビが生えていたんですよ。 | EN: Excuse me, but there is↵something I'd like to ask...
+    [IM0002-0175a] Asuka -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu | JP: こないだ服にココアこぼしちゃって、↵そのまんま洗濯機に入れて放って↵おいたら、カビが生えてたのよ。$n↵信じらんないっ！ | EN: Say, there's something↵I want to ask.
+THE ROW:
+    JP: こないだ服にココアこぼしちゃって、↵そのまんま洗濯機に入れて放って↵おいたら、カビが生えてたのよ。$n↵信じらんないっ！
+    EN now: What were you doing yesterday?
+rows after it:
+    [IM0002-0176a] Asuka -> Gendo / Ritsuko / Maya / Aoba / Kaji | JP: ゆうべは蚊が多くて、↵もう最悪だったんですよ。$n↵おかげで一晩中格闘して…。↵ほら、ここも、こんなところにまで↵跡が残ってるでしょう？ | EN: Excuse me, but there is↵something I'd like to ask...
+    [IM0002-0176b] Asuka -> Fuyutsuki / Hyuga | JP: ゆうべは蚊が多くて、↵もう最悪だったんですよ。$n↵おかげで一晩中格闘して…。↵ほら、ここも、こんなところにまで↵跡が残ってるでしょう？ | EN: What were you doing yesterday?
+what is wrong (misaligned): JP: cocoa spilled on clothes left in the washer went moldy; unbelievable. EN asks what the listener did yesterday.
+second judge: confirmed as a real error. JP is the casual moldy-cocoa-clothes complaint; the EN asks what the listener did yesterday.
+suggested English: The other day I spilled cocoa↵on my clothes and left them in↵the washer, and they got moldy.$n↵Unbelievable!
+
+=== FIX 28 ===
+id: IM0002-0176b    kind: Conversation    scene: IM0002 話題をふる    speaker: Asuka -> Fuyutsuki / Hyuga
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0002-0175b] Asuka -> Misato / Pen Pen | JP: こないだ服にココアこぼしちゃって、↵そのまんま洗濯機に入れて放って↵おいたら、カビが生えてたのよ。$n↵信じらんないっ！ | EN: What were you doing yesterday?
+    [IM0002-0176a] Asuka -> Gendo / Ritsuko / Maya / Aoba / Kaji | JP: ゆうべは蚊が多くて、↵もう最悪だったんですよ。$n↵おかげで一晩中格闘して…。↵ほら、ここも、こんなところにまで↵跡が残ってるでしょう？ | EN: Excuse me, but there is↵something I'd like to ask...
+THE ROW:
+    JP: ゆうべは蚊が多くて、↵もう最悪だったんですよ。$n↵おかげで一晩中格闘して…。↵ほら、ここも、こんなところにまで↵跡が残ってるでしょう？
+    EN now: What were you doing yesterday?
+rows after it:
+    [IM0002-0177] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: ゆうべは蚊が多くてもう最悪。↵刺された跡、ひどいでしょー。 | EN: Last night was awful, so many↵mosquitoes! Look at these↵bites. Aren't they awful?!
+    [IM0002-0178] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: ネルフの空調寒すぎません？↵風邪引きそうだし、↵何より乾燥してお肌に悪いですよ。 | EN: Isn't NERVs air conditioning↵way too cold? It feels like↵I'm going to catch a cold.$n↵On top of that, the dryness is↵really terrible for your skin...
+what is wrong (misaligned): JP: lots of mosquitoes last night, fought them all night, look at the bites. EN asks what the listener did yesterday.
+second judge: confirmed as a real error. JP says there were many mosquitoes last night and shows the bites; the EN asks what the listener did yesterday.
+suggested English: There were so many mosquitoes↵last night, it was awful.$n↵I fought them all night...↵Look, there are bites even↵in places like this, see?
+
+=== FIX 29 ===
+id: IM0002-0181    kind: Conversation    scene: IM0002 話題をふる    speaker: Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0002-0179] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: ネルフの空調寒すぎ。↵風邪引いちゃうわ。↵乾燥してて、肌にも最悪…。 | EN: The AC at NERV is freezing! I'm↵going to end up sick. And it's so↵dry, it's going to ruin my skin!
+    [IM0002-0180] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 先週の夕立の後に出来た虹、↵とても綺麗だった…。 | EN: I had my palm read at school.$n↵Apparently, I'm destined to↵have a life of ups and downs.
+THE ROW:
+    JP: 先週の夕立の後に出来た虹、↵とても綺麗だったわ…。
+    EN now: Yesterday,↵what were you doing?
+rows after it:
+    [IM0002-0182] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 家の壁に、ヤモリがいつも↵いるんです。$n↵照明に寄ってくる虫を、↵捕食しているんです。 | EN: There is always a gecko on↵the wall of my house.$n↵It's preying on the insects↵that are drawn to the lights.
+    [IM0002-0183] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 家の壁に、ヤモリがいつもいるわ。$n↵照明に寄ってくる虫を、↵捕食しているのね。 | EN: There is always a gecko↵on my wall.$nEating the bugs that↵gather at the light.
+what is wrong (misaligned): JP: the rainbow after last week's evening shower was very beautiful. EN asks what the listener did yesterday.
+second judge: confirmed as a real error. JP says the rainbow after last week's evening shower was beautiful; the EN asks what the listener did yesterday.
+suggested English: The rainbow after last week's↵evening shower was so↵beautiful...
+
+=== FIX 30 ===
+id: IM0002-0185a    kind: Conversation    scene: IM0002 話題をふる    speaker: Misato -> Shinji / Hikari / Kensuke
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0002-0183] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 家の壁に、ヤモリがいつもいるわ。$n↵照明に寄ってくる虫を、↵捕食しているのね。 | EN: There is always a gecko↵on my wall.$nEating the bugs that↵gather at the light.
+    [IM0002-0184] Misato -> Gendo / Fuyutsuki | JP: ああそういえば、↵また風邪が流行しそうですよ、↵お気を付け下さい。 | EN: Oh, by the way,↵it looks like colds are going↵ around again,$n↵so please be careful.
+THE ROW:
+    JP: ねえ知ってるかしら？↵また風邪が流行しそうよ、↵あなたも気を付けなさい。
+    EN now: I always pass this couple on my↵way to work, and it's kind of↵annoying. Showing off like that!
+rows after it:
+    [IM0002-0185b] Misato -> Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Toji / Kaworu / Pen Pen | JP: ねえ知ってるかしら？↵また風邪が流行しそうよ、↵あなたも気を付けなさい。 | EN: There's a couple I always↵pass on my way to work,$n↵and it's so annoying.↵They're always flaunting it!
+    [IM0002-0186] Misato -> Gendo / Fuyutsuki | JP: そういえば、↵割とお金の事にはきっちりして↵いらっしゃるんですよね…。$n↵毎月のローンの返済、↵誰かかわってくれないかしら…。 | EN: Come to think of it,↵you're pretty meticulous↵about money, aren't ya...?$n↵Man, I wish someone would pay↵off my monthly loans for me...
+what is wrong (misaligned): JP: colds are going around again, you be careful too. EN is the annoying-couple line.
+second judge: confirmed as a real error. JP warns that colds are going around again and to be careful; the EN is the unrelated annoying-couple line.
+suggested English: Hey, did you know? Looks like↵colds are going around again.↵You be careful too.
+
+=== FIX 31 ===
+id: IM0002-0187b    kind: Conversation    scene: IM0002 話題をふる    speaker: Misato -> Rei / Maya / Hyuga / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0002-0186] Misato -> Gendo / Fuyutsuki | JP: そういえば、↵割とお金の事にはきっちりして↵いらっしゃるんですよね…。$n↵毎月のローンの返済、↵誰かかわってくれないかしら…。 | EN: Come to think of it,↵you're pretty meticulous↵about money, aren't ya...?$n↵Man, I wish someone would pay↵off my monthly loans for me...
+    [IM0002-0187a] Misato -> Shinji / Asuka / Ritsuko / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu | JP: あーぁ…。↵毎月のローンの返済、↵誰かかわってくれないかしら…。 | EN: There's a couple I always↵pass on my way to work,$n↵and it's so annoying.↵They're always flaunting it!
+THE ROW:
+    JP: あーぁ…。↵毎月のローンの返済、↵誰かかわってくれないかしら…。
+    EN now: I always pass this couple on my↵way to work, and it's kind of↵annoying. Showing off like that!
+rows after it:
+    [IM0002-0188a] Misato -> Gendo | JP: 通勤途中で、いつもすれ違う↵カップルがいるんですよ。$n↵見ていて、ああ平和だなーって↵思うんですけど…。↵こんな話はお好きじゃないですか？ | EN: I always pass this couple on↵my way to work.$n↵Looking at them, I think, 'Ah,↵how peaceful,' but...↵do you not like this kind of talk?
+    [IM0002-0188b] Misato -> Fuyutsuki | JP: 通勤途中で、いつもすれ違う↵カップルがいるんですよ。$n↵見ていて、ああ平和だなーって↵思うんですけど…。↵こんな話はお好きじゃないですか？ | EN: There's a couple I always pass↵on my way to work.$n↵Watching them makes me feel so↵at peace...↵Are you not fond of such stories?
+what is wrong (misaligned): JP: I wish someone would take over my monthly loan payments. EN is the annoying-couple line.
+second judge: confirmed as a real error. JP sighs that she wishes someone would take over her monthly loan payments; the EN is the unrelated annoying-couple line.
+suggested English: Ugh... I wish someone would↵take over my monthly↵loan payments...
+
+=== FIX 32 ===
+id: IM0002-0191b    kind: Conversation    scene: IM0002 話題をふる    speaker: Misato -> Aoba / Kaji / Toji
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0002-0190b] Misato -> Fuyutsuki | JP: 部屋のあちこちから、↵カサコソ音が聞こえるんですけど。↵やっぱり、ゴキブリですかねぇ？ | EN: I can hear rustling noises coming↵from all over the room.↵I wonder if it's cockroaches$nafter all?
+    [IM0002-0191a] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Hikari / Kensuke / Kaworu / Pen Pen | JP: 部屋のあちこちから↵カサコソ音が聞こえるのよね…。↵多分ゴキブリだと思うけど…。 | EN: There's a couple I always↵pass on my way to work,$n↵and it's so annoying.↵They're always flaunting it!
+THE ROW:
+    JP: 部屋のあちこちから↵カサコソ音が聞こえるのよね…。↵多分ゴキブリだと思うけど…。
+    EN now: I always pass this couple on my↵way to work, and it's kind of↵annoying. Showing off like that!
+rows after it:
+    [IM0002-0192] Misato -> Gendo / Fuyutsuki | JP: またダイエット失敗しちゃって…。↵やっぱりビール党は↵サウナに入るべきですかね…？ | EN: I failed my diet again...↵I guess a beer lover like me↵needs to hit the sauna...?
+    [IM0002-0193] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: またダイエット失敗だわ…。↵やっぱ、サウナに↵入るべきだったかしら…？ | EN: Another failed diet...↵Maybe I should have gone↵to the sauna after all...?
+what is wrong (misaligned): JP: rustling all over my room, probably cockroaches. EN is the annoying-couple line.
+second judge: confirmed as a real error. JP says rustling noises all over her room are probably cockroaches; the EN is the unrelated annoying-couple line.
+suggested English: I keep hearing rustling noises↵all over my room...↵Probably cockroaches...
+
+=== FIX 33 ===
+id: IM0002-0194a    kind: Conversation    scene: IM0002 話題をふる    speaker: Gendo -> Shinji / Kaji / Kensuke
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0002-0192] Misato -> Gendo / Fuyutsuki | JP: またダイエット失敗しちゃって…。↵やっぱりビール党は↵サウナに入るべきですかね…？ | EN: I failed my diet again...↵I guess a beer lover like me↵needs to hit the sauna...?
+    [IM0002-0193] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: またダイエット失敗だわ…。↵やっぱ、サウナに↵入るべきだったかしら…？ | EN: Another failed diet...↵Maybe I should have gone↵to the sauna after all...?
+THE ROW:
+    JP: 自宅に戻るペースが、↵どんどん落ちてきている。↵…別にかまわんが。
+    EN now: What were you doing yesterday?
+rows after it:
+    [IM0002-0194b] Gendo -> Asuka / Rei / Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kaworu / Pen Pen | JP: 自宅に戻るペースが、↵どんどん落ちてきている。↵…別にかまわんが。 | EN: ...There is something↵I wish to confirm.
+    [IM0002-0195a] Gendo -> Shinji / Rei / Misato / Gendo / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 水没地区の財産に関する↵法整備が急がれているようだ…。$n↵最近横行している、↵違法サルベージのせいだな…。 | EN: ...There is something↵I wish to confirm.
+what is wrong (misaligned): JP: I go home less and less often; not that it matters. EN asks what the listener did yesterday.
+second judge: confirmed as a real error. JP has Gendo say he goes home less and less, not that he minds; the EN asks what the listener did yesterday.
+suggested English: I return home less and less↵often. ...Not that it matters.
+
+=== FIX 34 ===
+id: IM0002-0195b    kind: Conversation    scene: IM0002 話題をふる    speaker: Gendo -> Asuka / Fuyutsuki
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0002-0194b] Gendo -> Asuka / Rei / Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kaworu / Pen Pen | JP: 自宅に戻るペースが、↵どんどん落ちてきている。↵…別にかまわんが。 | EN: ...There is something↵I wish to confirm.
+    [IM0002-0195a] Gendo -> Shinji / Rei / Misato / Gendo / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 水没地区の財産に関する↵法整備が急がれているようだ…。$n↵最近横行している、↵違法サルベージのせいだな…。 | EN: ...There is something↵I wish to confirm.
+THE ROW:
+    JP: 水没地区の財産に関する↵法整備が急がれているようだ…。$n↵最近横行している、↵違法サルベージのせいだな…。
+    EN now: What were you doing yesterday?
+rows after it:
+    [IM0002-0196a] Gendo -> Shinji / Asuka / Gendo / Fuyutsuki / Ritsuko / Hyuga / Aoba / Kaji / Kensuke / Kaworu / Pen Pen | JP: 湿気たホコリの匂いだ。↵…今夜は蒸すな。 | EN: ...There is something↵I wish to confirm.
+    [IM0002-0196b] Gendo -> Rei / Misato / Maya / Hikari / Toji | JP: 湿気たホコリの匂いだ。↵…今夜は蒸すな。 | EN: What were you doing yesterday?
+what is wrong (misaligned): JP: property laws for submerged districts rushed because of illegal salvage. EN asks what the listener did yesterday.
+second judge: confirmed as a real error. JP says property laws for submerged districts are being rushed due to rampant illegal salvage; the EN asks what the listener did yesterday.
+suggested English: Property laws for the submerged↵districts are being rushed...$n↵Because of the illegal salvage↵running rampant lately...
+
+=== FIX 35 ===
+id: IM0002-0196b    kind: Conversation    scene: IM0002 話題をふる    speaker: Gendo -> Rei / Misato / Maya / Hikari / Toji
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0002-0195b] Gendo -> Asuka / Fuyutsuki | JP: 水没地区の財産に関する↵法整備が急がれているようだ…。$n↵最近横行している、↵違法サルベージのせいだな…。 | EN: What were you doing yesterday?
+    [IM0002-0196a] Gendo -> Shinji / Asuka / Gendo / Fuyutsuki / Ritsuko / Hyuga / Aoba / Kaji / Kensuke / Kaworu / Pen Pen | JP: 湿気たホコリの匂いだ。↵…今夜は蒸すな。 | EN: ...There is something↵I wish to confirm.
+THE ROW:
+    JP: 湿気たホコリの匂いだ。↵…今夜は蒸すな。
+    EN now: What were you doing yesterday?
+rows after it:
+    [IM0002-0197a] Gendo -> Shinji / Asuka / Rei / Misato / Gendo / Fuyutsuki / Maya / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu | JP: 似たような内容の意見書ばかり↵手元に来る…。↵思う事は、皆同じだな。 | EN: ...There is something↵I wish to confirm.
+    [IM0002-0197b] Gendo -> Ritsuko / Hyuga / Pen Pen | JP: 似たような内容の意見書ばかり↵手元に来る…。↵思う事は、皆同じだな。 | EN: What were you doing yesterday?
+what is wrong (misaligned): JP: the smell of damp dust; it will be humid tonight. EN asks what the listener did yesterday.
+second judge: confirmed as a real error. JP notes the smell of damp dust and that tonight will be humid; the EN asks what the listener did yesterday.
+suggested English: The smell of damp dust.↵...It will be humid tonight.
+
+=== FIX 36 ===
+id: IM0002-0197b    kind: Conversation    scene: IM0002 話題をふる    speaker: Gendo -> Ritsuko / Hyuga / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0002-0196b] Gendo -> Rei / Misato / Maya / Hikari / Toji | JP: 湿気たホコリの匂いだ。↵…今夜は蒸すな。 | EN: What were you doing yesterday?
+    [IM0002-0197a] Gendo -> Shinji / Asuka / Rei / Misato / Gendo / Fuyutsuki / Maya / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu | JP: 似たような内容の意見書ばかり↵手元に来る…。↵思う事は、皆同じだな。 | EN: ...There is something↵I wish to confirm.
+THE ROW:
+    JP: 似たような内容の意見書ばかり↵手元に来る…。↵思う事は、皆同じだな。
+    EN now: What were you doing yesterday?
+rows after it:
+    [IM0002-0198a] Gendo -> Shinji / Asuka / Rei / Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Kaji / Hikari / Toji / Kensuke / Pen Pen | JP: 最初の設計見通しが悪かったせいで、↵ネルフ施設内は、まるで迷路だ。↵無計画に増築が重ねられた結果だな。 | EN: ...There is something↵I wish to confirm.
+    [IM0002-0198b] Gendo -> Gendo / Aoba / Kaworu | JP: 最初の設計見通しが悪かったせいで、↵ネルフ施設内は、まるで迷路だ。↵無計画に増築が重ねられた結果だな。 | EN: What were you doing yesterday?
+what is wrong (misaligned): JP: I keep receiving similar written opinions; everyone thinks alike. EN asks what the listener did yesterday.
+second judge: confirmed as a real error. JP says the opinion papers reaching him all say the same thing; the EN asks what the listener did yesterday.
+suggested English: The opinion papers I receive↵all say much the same thing...↵Everyone thinks alike.
+
+=== FIX 37 ===
+id: IM0002-0198b    kind: Conversation    scene: IM0002 話題をふる    speaker: Gendo -> Gendo / Aoba / Kaworu
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0002-0197b] Gendo -> Ritsuko / Hyuga / Pen Pen | JP: 似たような内容の意見書ばかり↵手元に来る…。↵思う事は、皆同じだな。 | EN: What were you doing yesterday?
+    [IM0002-0198a] Gendo -> Shinji / Asuka / Rei / Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Kaji / Hikari / Toji / Kensuke / Pen Pen | JP: 最初の設計見通しが悪かったせいで、↵ネルフ施設内は、まるで迷路だ。↵無計画に増築が重ねられた結果だな。 | EN: ...There is something↵I wish to confirm.
+THE ROW:
+    JP: 最初の設計見通しが悪かったせいで、↵ネルフ施設内は、まるで迷路だ。↵無計画に増築が重ねられた結果だな。
+    EN now: What were you doing yesterday?
+rows after it:
+    [IM0002-0199] Gendo -> anyone | JP: 国連の調停能力は、もう機能して↵いないと考えるべきだな。↵まさに、形骸化した組織だ。 | EN: We should assume the U.N. can no↵longer mediate anything.↵A hollow organization indeed.
+    [IM0002-0200a] Fuyutsuki -> Shinji / Asuka / Rei / Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kaworu / Pen Pen | JP: …そういえば、友人の命日が↵近いんだ。$n↵…暇を取って会いに行きたいんだが。↵…今年は無理そうだな。 | EN: By the way, do you think it is↵absurd to try and find life in↵things other than organisms?$n↵Giving new life to objects↵is something that has$n↵been done continuously↵since ancient times...
+what is wrong (misaligned): JP: poor initial planning made NERV a maze of unplanned extensions. EN asks what the listener did yesterday.
+second judge: confirmed as a real error. JP says poor initial planning and unplanned extensions made NERV's facility a maze; the EN asks what the listener did yesterday.
+suggested English: Poor planning from the start has↵made NERV's facilities a maze.↵The result of haphazard expansion.
+
+=== FIX 38 ===
+id: IM0002-0200b    kind: Conversation    scene: IM0002 話題をふる    speaker: Fuyutsuki -> Kaji
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0002-0199] Gendo -> anyone | JP: 国連の調停能力は、もう機能して↵いないと考えるべきだな。↵まさに、形骸化した組織だ。 | EN: We should assume the U.N. can no↵longer mediate anything.↵A hollow organization indeed.
+    [IM0002-0200a] Fuyutsuki -> Shinji / Asuka / Rei / Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kaworu / Pen Pen | JP: …そういえば、友人の命日が↵近いんだ。$n↵…暇を取って会いに行きたいんだが。↵…今年は無理そうだな。 | EN: By the way, do you think it is↵absurd to try and find life in↵things other than organisms?$n↵Giving new life to objects↵is something that has$n↵been done continuously↵since ancient times...
+THE ROW:
+    JP: …そういえば、友人の命日が↵近いんだ。$n↵…暇を取って会いに行きたいんだが。↵…今年は無理そうだな。
+    EN now: I'd like you to listen to me for↵a moment. You see, I often↵think to myself...$n↵I don't believe that organisms↵destined for extinction live↵empty lives for nothing.$n↵I think their failures become↵widely known and serve as a↵legacy for the natural order.
+rows after it:
+    [IM0002-0200c] Fuyutsuki -> Kensuke | JP: …そういえば、友人の命日が↵近いんだ。$n↵…暇を取って会いに行きたいんだが。↵…今年は無理そうだな。 | EN: This might be a bit boring, but↵I wonder if you're interested↵in this kind of talk...$n↵In order to seek out the correct↵possibilities, organisms can learn$nabout possibilities and move↵forward toward them,$n↵and that is something↵that cannot be avoided...
+    [IM0002-0201] Fuyutsuki -> anyone | JP: ところで君は、生物以外のものに↵生命を見ようとするのは、↵荒唐無稽な事と思うかね。$n↵新しい生命をモノに与える事は、↵だいたい昔から連綿と↵続いている事でね…。 | EN: By the way, do you think it is↵absurd to try and find life in↵things other than organisms?$n↵Giving new life to objects↵is something that has$n↵been done continuously↵since ancient times...
+what is wrong (misaligned): JP: a friend's death anniversary is near; I'd like to visit but can't this year. EN is the creatures-destined-for-extinction line.
+second judge: confirmed as a real error. JP has Fuyutsuki say a friend's death anniversary is near and he likely cannot visit this year; the EN is an unrelated monologue about organisms destined for extinction.
+suggested English: ...Come to think of it, a friend's↵death anniversary is near.$n↵...I'd like to take time off to↵visit. ...Not this year, it seems.

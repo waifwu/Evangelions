@@ -1,0 +1,954 @@
+### F011  イロウル登場   [Free mode event]
+[F011-0017] Aoba
+JP: おや、↵第８７タンパク壁に変質部分が…。
+EN: Oh, there's some deterioration↵in the 87th protein wall...
+[F011-0018] Hyuga
+JP: これは？↵第８７タンパク壁に変質部分が…。
+EN: What's this? There's↵some deterioration in↵the 87th protein wall...
+[F011-0019] Maya
+JP: 何かしら？↵第８７タンパク壁に変質部分が…。
+EN: What's this? There's↵some deterioration in↵the 87th protein wall...
+[F011-0020] Staff (female)
+JP: これ、何かしら…？↵第８７タンパク壁に変質部分が…。
+EN: What could this be...?↵There's some deterioration↵in the 87th protein wall...
+[F011-0022] Aoba
+JP: …えっ、これは。
+EN: ...Eh, what is this.
+[F011-0023] Hyuga
+JP: …何てことだ。
+EN: ...How can this be.
+[F011-0024] Maya
+JP: 何これ！？↵そんなまさか！！
+EN: What is this!? No way!!
+[F011-0025] Staff (female)
+JP: これは…、大変だわ！
+EN: This is... this is terrible!
+[F011-0027] Ritsuko
+JP: 何？↵一体どうしたの？
+EN: What? What on earth happened?
+[F011-0031] Maya
+JP: 第８７タンパク壁が↵劣化発熱しています！！
+EN: The 87th protein wall is↵deteriorating and heating up!!
+[F011-0032] Hyuga
+JP: 第８７タンパク壁が↵劣化発熱しています！！
+EN: The 87th protein wall is↵deteriorating and heating up!!
+[F011-0033] Aoba
+JP: 第８７タンパク壁が↵劣化発熱しています！！
+EN: The 87th protein wall is↵deteriorating and heating up!!
+[F011-0034] Staff (female)
+JP: 第８７タンパク壁が↵劣化発熱しています！！
+EN: The 87th protein wall is↵deteriorating and heating up!!
+[F011-0037] Ritsuko
+JP: 何ですって…。↵すぐに、原因を探って！
+EN: What did you say... Find↵the cause immediately!
+[F011-9028] Ritsuko
+JP: 何ですって…。↵すぐに、原因を探って！
+EN: It was such awful pain...
+[F011-0047] Aoba
+JP: 侵食部が爆発的なスピードで、↵増殖していきます！▽↵これは…、▽↵何てこった、分析パターン青。↵使徒です！！
+EN: The eroded area is proliferating↵at an explosive speed!▽↵This is...▽↵What the heck, Pattern↵Blue. It's an Angel!!
+[F011-0048] Hyuga
+JP: 侵食部が爆発的なスピードで、↵増殖していきます！▽↵これは…、▽↵そんな…、分析パターン青。↵間違いありません、使徒です！！
+EN: The eroded area is proliferating↵at an explosive speed!▽↵This is...▽↵No way... Pattern Blue. There's↵no mistake, it's an Angel!!
+[F011-0049] Maya
+JP: 侵食部が爆発的なスピードで、↵増殖していきます！▽↵解析、出ました…。▽↵何てことなの、分析パターン青。↵使徒です！！
+EN: The eroded area is proliferating↵at an explosive speed!▽↵The analysis is in...▽↵What is this, Pattern↵Blue. It's an Angel!!
+[F011-0050] Staff (female)
+JP: 侵食部が爆発的なスピードで、↵増殖していきます！▽↵これは…、▽↵分析パターン青。↵使徒です！！
+EN: The eroded area is proliferating↵at an explosive speed!▽↵This is...▽↵Pattern Blue. It's an Angel!!
+[F011-0060] Fuyutsuki
+JP: 使徒…、使徒の侵入を許したのか！？
+EN: An Angel... did we allow↵an Angel to invade!?
+[F011-0061] Misato
+JP: 申し訳ありません。
+EN: I am very sorry.
+[F011-0062] Fuyutsuki
+JP: 言い訳はいい。▽↵セントラル・ドグマを物理閉鎖！↵シグマユニットを隔離しろ。
+EN: Excuses are unnecessary.▽↵Physically seal Central Dogma!↵Isolate the Sigma units.
+[F011-0070] Aoba
+JP: 汚染域、さらに拡大。▽↵待って下さい、↵サブ・コンピュータが↵ハックされています！▽↵くそ、こんな時に誰が…。
+EN: Contamination area↵is expanding further.▽↵Please wait, the↵sub-computer is being hacked!▽↵Damn, at a time like↵this, who could be...
+[F011-0071] Aoba
+JP: ………まさか！？▽↵使徒です、このままマギに↵侵入しようとしています！！
+EN: .........No way!?▽↵It's an Angel, it's trying↵to invade the MAGI as it is!!
+[F011-0072] Hyuga
+JP: 汚染域、さらに拡大。▽↵待って下さい、↵サブ・コンピュータが↵ハックされています！
+EN: Contamination area↵is expanding further.▽↵Please wait, the↵sub-computer is being hacked!
+[F011-0073] Hyuga
+JP: くそ、こんな時に誰が…。▽↵………まさか！？
+EN: Damn, at a time like↵this, who could be...▽↵.........No way!?
+[F011-0074] Hyuga
+JP: 使徒です、このままマギに↵侵入しようとしています！！
+EN: It's an Angel, it's trying↵to invade the MAGI as it is!!
+[F011-0075] Maya
+JP: 汚染域、さらに拡大。▽↵待って下さい、↵サブ・コンピュータが↵ハックされています！▽↵こんな時に誰が…。▽↵えっ、………まさか！？▽↵使徒です、このままマギに↵侵入しようとしています！！
+EN: Contamination area↵is expanding further.▽↵Please wait, the↵sub-computer is being hacked!▽↵Who could be doing this↵at a time like this...▽↵Eh... ......No way!?▽↵It's an Angel, it's trying↵to invade the MAGI as it is!!
+[F011-0076] Staff (female)
+JP: 汚染域、さらに拡大。▽↵待って下さい、↵サブ・コンピュータが↵ハックされています！▽↵こんな時にこんな事、誰が…。▽↵………まさか！？▽↵使徒です、このままマギに↵侵入しようとしています！！
+EN: Contamination area↵is expanding further.▽↵Please wait, the↵sub-computer is being hacked!▽↵Who could be doing this↵at a time like this...▽↵.........No way!?▽↵It's an Angel, it's trying↵to invade the MAGI as it is!!
+[F011-0080] Ritsuko
+JP: 彼らはマイクロマシーン、↵細菌サイズの使徒と考えられるわ。▽↵その個体が集まって群れを作り、↵この短時間で知能回路の形成に↵至るまで、▽↵爆発的な進化を遂げているのよ。
+EN: They are micro-machines,↵considered to be↵bacteria-sized Angels.▽↵Those individuals gather↵to form a swarm, and in↵this short time, they▽↵have achieved explosive↵evolution to the point of↵forming intelligent circuits.
+[F011-0083] Aoba
+JP: ウワッ！？↵人工知能メルキオールにより↵自律自爆が提訴されました！！▽↵バルタザールにより、否決。↵カスパーにより、否決。
+EN: Uwah!? Autonomous self-destruct↵was proposed by the Melchior AI!!▽↵Rejected by Balthasar.↵Rejected by Casper.
+[F011-0084] Aoba
+JP: しかし、このままでは３時間後には↵マギの機能が乗っ取られます！
+EN: However, at this rate, the↵MAGI's functions will be↵hijacked in three hours!
+[F011-0085] Hyuga
+JP: 大変です！！↵人工知能メルキオールにより↵自律自爆が提訴されました！！▽↵バルタザールにより、否決。↵カスパーにより、否決。
+EN: This is terrible!! Autonomous↵self-destruct was proposed↵by the Melchior AI!!▽↵Rejected by Balthasar.↵Rejected by Casper.
+[F011-0086] Hyuga
+JP: しかし、このままでは３時間後には↵マギの機能が乗っ取られます！
+EN: However, at this rate, the↵MAGI's functions will be↵hijacked in three hours!
+[F011-0087] Maya
+JP: こ、こんなことって…！？↵人工知能…、メルキオールにより↵自律自爆が提訴されました！！▽↵バルタザールにより、否決。↵カスパーにより、否決。
+EN: H-how could this be...!?↵Autonomous self-destruct was↵proposed by the Melchior AI!!▽↵Rejected by Balthasar.↵Rejected by Casper.
+[F011-0088] Maya
+JP: しかし、このままでは３時間後には↵マギの機能が乗っ取られます！
+EN: However, at this rate, the↵MAGI's functions will be↵hijacked in three hours!
+[F011-0089] Staff (female)
+JP: 人工知能メルキオールにより↵自律自爆が提訴されました！！▽↵バルタザールにより、否決。↵カスパーにより、否決。▽↵しかし、このままでは３時間後には↵マギの機能が乗っ取られます！
+EN: Autonomous self-destruct was↵proposed by the Melchior AI!!▽↵Rejected by Balthasar.↵Rejected by Casper.▽↵However, at this rate, the↵MAGI's functions will be↵hijacked in three hours!
+[F011-0092] Gendo
+JP: マギが敵にまわるとはな。
+EN: To think the MAGI↵would become our enemy.
+[F011-0094] Ritsuko
+JP: 勝算はあるわ。▽↵目標がコンピュータそのものなら、↵逆ハックをしかけて自滅促進↵プログラムを送り込む事が出来ます。
+EN: There is a chance to win.↵If the target is the↵computer itself, I can▽↵launch a counter-hack↵and send in a program to↵promote its self-destruction.
+[F011-0096] Gendo
+JP: 君が早いか、使徒が早いか、↵勝負だな…。
+EN: It's a showdown of whether you↵are faster, or the Angel is...
+[F011-0097] Fuyutsuki
+JP: 君が早いか、使徒が早いか、↵勝負だな…。
+EN: It's a showdown of whether you↵are faster, or the Angel is...
+[F011-0098] Misato
+JP: あなたが早いか、使徒が早いか、↵勝負ってコトね…。
+EN: It's a showdown of whether you↵are faster, or the Angel is...
+[F011-0099] Hyuga
+JP: 赤木博士が早いか、使徒が早いか、↵勝負ですね…。
+EN: It's a showdown of whether↵Dr. Akagi is faster,↵or the Angel is...
+[F011-0100] Aoba
+JP: 赤木博士が早いか、使徒が早いか、↵勝負ですね…。
+EN: It's a showdown of whether↵Dr. Akagi is faster,↵or the Angel is...
+[F011-0101] Maya
+JP: センパイが早いか、使徒が早いか、↵勝負ですね…。
+EN: It's a showdown of whether Senpai↵is faster, or the Angel is...
+[F011-0102] Staff (female)
+JP: 赤木博士が早いか、使徒が早いか、↵勝負ですね…。
+EN: It's a showdown of whether↵Dr. Akagi is faster,↵or the Angel is...
+[F011-0107] Shinji
+JP: どうしよう…。↵何かとんでもない事になってる…。
+EN: What should I do... Something↵outrageous is happening...
+[F011-0108] Asuka
+JP: えぇ～、それじゃ今回エヴァでの↵戦闘はナシって事ォ…。↵ここでどうしてろって言うのよ！！
+EN: Eeh~, does that mean no combat↵with Evas this time...? What↵are you telling me to do here!!
+[F011-0109] Rei
+JP: この勝負、赤木博士のΑΤが↵勝敗を決めるのね。
+EN: This battle will be↵decided by Dr. Akagi's A.T.
+[F011-0110] Kaji
+JP: こいつはマズッたな…。↵本部から出られないように↵なってやがる…。
+EN: This is bad... It's become so↵we can't leave headquarters...
+[F011-0111] Narration
+JP: リツコのΑΤを高くして、↵使徒を撃退して下さい。
+EN: Please increase Ritsuko's↵A.T. and repel the Angel.
+[F011-0124] Fuyutsuki
+JP: 今日はマギの定期検診↵だったかな？
+EN: Was today MAGI's periodic checkup?
+[F011-0125] Toji
+JP: 今日はマギの定期検診↵やったんちゃうかな？
+EN: Wasn't today MAGI's↵periodic checkup?
+[F011-0126] Kaworu
+JP: 今日はマギの定期検診↵だったのかな？
+EN: Was today MAGI's periodic checkup?
+[F011-0133] Hyuga
+JP: プリブノーボックス周辺の回線、↵調子が悪いと思ったら、↵やはり手抜きがあったとはね…。▽↵もう、修理は済んだのかな。
+EN: When I thought the lines↵around the Pribnow Box↵were acting up, to think▽↵there really was↵negligence... I wonder if↵the repairs are done now.
+[F011-0134] Aoba
+JP: そういえば…、↵Ｂ棟の修理工事は終了したのかな？▽↵今日…、ああ、昨日までに↵終ったんだっけ…。
+EN: Come to think of it... are the↵repairs for Building B done?▽↵Today... ah, was it↵finished by yesterday...
+[F011-0135] Maya
+JP: マギの自己診断も終了。▽↵不正なデータが発見されるも、↵自己修復によりこれを解決。↵以後、問題はなし。▽↵さすがマギね。
+EN: MAGI's self-diagnosis↵is also complete.▽↵Although illegal data↵was discovered, it was↵resolved via self-repair.▽↵No issues from here on.▽↵As expected of the MAGI.
+
+### F012  使徒のサンプルを見る   [Free mode event]
+[F012-0006] Misato
+JP: さて、そういえばこれから使徒の↵残骸を視察するんだったわ。
+EN: Well then... come to↵think of it, we have to go↵inspect the Angel's remains.
+[F012-0007] Ritsuko
+JP: さて、そういえばこれから使徒の↵残骸を視察するんだったわ。
+EN: Well then... come to↵think of it, we have to go↵inspect the Angel's remains.
+[F012-0011] Misato
+JP: どう、これから使徒の残骸の↵回収作業を視察に行くけど、↵あなたもついてくる？▽↵どんな奴と戦ってるか、↵気になるでしょう？
+EN: How about it, I'm going↵to go inspect the recovery↵work of the Angel's remains.▽↵You want to come too?▽↵You're curious about what kind of↵creature you're fighting, right?
+[F012-0012] Ritsuko
+JP: どう、これから使徒の残骸の↵回収作業を視察に行くけど、↵あなたもついてくる？▽↵自分がどんな敵と戦ってるか、↵気になるでしょう？
+EN: How about it, I'm going↵to go inspect the recovery↵work of the Angel's remains.▽↵You want to come too?▽↵You're curious about what kind↵of enemy you're fighting, right?
+[F012-0014] Shinji
+JP: だ、大丈夫ですか？↵近づいても…。
+EN: I-is it safe? Even↵if we get close...?
+[F012-0015] Asuka
+JP: 面白そうね、見てみたいわ。
+EN: Sounds interesting,↵I'd like to see it.
+[F012-0016] Rei
+JP: 私、行きます…。
+EN: I'll go...
+[F012-0017] Toji (pilot slot)
+JP: どーしよっかな…、↵ほな、行っとくか。
+EN: What should I do...↵well, guess I'll go.
+[F012-0018] Kaworu
+JP: 使徒の死体か…。↵僕も見ておこう。
+EN: The Angel's corpse, huh...↵I should go see it too.
+[F012-0028] Misato
+JP: どう、これから使徒残骸の↵回収作業を視察に行くけど、↵ついてくる？▽↵どんな奴と戦ってるか、↵気になるでしょう？
+EN: How about it, I'm going↵to go inspect the recovery↵work of the Angel's remains.▽↵You want to come too?▽↵You're curious about what kind of↵creature you're fighting, right?
+[F012-0029] Ritsuko
+JP: どう、これから使徒残骸の↵回収作業を視察に行くけど、↵ついてくる？▽↵どんな敵と戦ってるか、↵気になるでしょう？
+EN: How about it, I'm going↵to go inspect the recovery↵work of the Angel's remains.▽↵You want to come too?▽↵You're curious about what kind↵of enemy you're fighting, right?
+[F012-0030] Staff (female)
+JP: これから使徒残骸の回収作業の↵視察が行われます。↵視察に随伴してもいいですよ。
+EN: We will now inspect the↵recovery work of the Angel's↵remains. You may accompany us.
+[F012-0032] Shinji
+JP: だ、大丈夫ですか？↵近づいても…。
+EN: I-is it safe? Even↵if we get close...?
+[F012-0033] Asuka
+JP: 面白そうね、見てみたいわ。
+EN: Sounds interesting,↵I'd like to see it.
+[F012-0034] Rei
+JP: 私、行きます。
+EN: I'll go.
+[F012-0035] Toji
+JP: ほな、行っとこうかな…。
+EN: Well then, I guess I'll go...
+[F012-0036] Kaworu
+JP: 使徒の死体…か。↵僕も見ておこう。
+EN: The Angel's corpse... huh.↵I should go see it too.
+[F012-0046] Misato
+JP: これから使徒の残骸を↵視察に出かけてくるわ。▽↵本部の方、お留守番よろしくねン。
+EN: I'm heading out to inspect↵the Angel's remains now.▽↵You lot at HQ, take care↵of things while I'm gone.
+[F012-0047] Ritsuko
+JP: これから使徒の残骸を↵視察に出かけてくるわ。↵留守番をたのむわ。
+EN: I'm heading out to inspect↵the Angel's remains now.↵Please watch over the place.
+[F012-0048] Staff (female)
+JP: これから使徒残骸の↵視察に行ってきます。
+EN: I'm heading out to inspect↵the Angel's remains.
+[F012-0050] Maya
+JP: 了解しました。
+EN: Understood.
+[F012-0051] Hyuga
+JP: 早く帰ってきてくださいね。
+EN: Please come back quickly.
+[F012-9029] Hyuga
+JP: 早く帰ってきてくださいね。
+EN: My hand?↵What, what's wrong?
+[F012-0052] Aoba
+JP: お土産お願いしますよ。
+EN: Bring back a souvenir.
+[F012-0053] Kaji
+JP: おう、使徒によろしくな。
+EN: Yo, say hello to the Angel.
+[F012-0062] Misato
+JP: 碇司令、使徒残骸の視察、↵出発の準備が出来ましたが。
+EN: Commander Ikari, preparations↵are complete for the inspection↵of the Angel's remains.
+[F012-0063] Ritsuko
+JP: 碇司令、使徒残骸の視察、↵出発の準備が出来ましたが。
+EN: Commander Ikari, preparations↵are complete for the inspection↵of the Angel's remains.
+[F012-0064] Staff (female)
+JP: 碇司令、使徒残骸の視察、↵出発の準備が出来ましたが。
+EN: Commander Ikari, preparations↵are complete for the inspection↵of the Angel's remains.
+[F012-0065] Gendo
+JP: ああ、わかった。↵今行く。
+EN: Ah, I understand. I'm going now.
+[F012-0073] Gendo
+JP: では、行ってくる。
+EN: Then, I'm heading out.
+[F012-0074] Misato
+JP: ではこれより、使徒残骸の↵視察に行ってまいります。
+EN: I will now head out to↵inspect the Angel's remains.
+[F012-0075] Ritsuko
+JP: では、使徒残骸の視察に↵行ってまいります。
+EN: Then, I'm heading out to↵inspect the Angel's remains.
+[F012-0076] Staff (female)
+JP: では、これより使徒残骸の↵視察に行ってまいります。
+EN: Then, I will now head out to↵inspect the Angel's remains.
+[F012-0077] Fuyutsuki
+JP: ああ、留守は任せてくれ。
+EN: Alright, leave the place to me.
+[F012-0083] Shinji
+JP: これが、僕たちの敵なのか…。
+EN: So this is our enemy...
+[F012-0084] Rei
+JP: よく、こんなにも↵残っていたものね。
+EN: It's amazing that this↵much remained, isn't it?
+[F012-0085] Gendo
+JP: いいサンプルだ。↵作業を急げ。
+EN: A good sample.↵Hurry with the work.
+[F012-0086] Misato
+JP: じき、分析の結果が出るはずだわ。
+EN: The analysis results↵should be out soon.
+[F012-0087] Asuka
+JP: ちょっと触ってみよっと！
+EN: I think I'll touch it a bit!
+[F012-0088] Ritsuko
+JP: すごいわ。↵これは理想的なサンプルよ。
+EN: It's amazing. This↵is an ideal sample.
+[F012-0089] Toji (pilot slot)
+JP: ひょえ～、でっかいのー。↵こんなんと戦っとったんかい。
+EN: Hyoee~, it's huge. Was I↵fighting something like this?
+[F012-0090] Kaworu
+JP: 死んでいるんじゃない、↵停止しているだけだ。↵ヒトのように、朽ちる事はなく…。
+EN: It's not dead, just stopped.↵Unlike humans, it doesn't decay...
+[F012-0092] Gendo
+JP: 何か、わかった事は。
+EN: Any discoveries?
+[F012-0093] Staff (female)
+JP: これまでに、何かわかった事は↵ありますか？
+EN: Have you discovered anything yet?
+[F012-0097] Ritsuko
+JP: こちらのモニターに出ます。▽↵使徒は粒子と波、両方の性質を↵備える光のような未知の物質で↵構成されているようです。▽↵そしてこれが、使徒独自の↵固有波形パターン。▽↵構成物質の違いはあるものの、↵信号の配置と座標は人間のそれと↵９９．８９％酷似しています。
+EN: It will appear on this monitor.↵The Angel seems to be composed↵of unknown matter like▽↵light possessing both particle↵and wave properties. And this is↵the Angel's unique wave pattern.▽↵Although the composition↵is different, the↵arrangement and coordinates▽↵of the signals are 99.89%↵identical to humans.
+[F012-0098] Staff (male)
+JP: こちらのモニターに出ます。▽↵使徒は粒子と波、両方の性質を↵備える光のような未知の物質で↵構成されているようです。▽↵これが、使徒独自の↵固有波形パターンです。▽↵構成物質の違いはあるものの、↵信号の配置と座標は人間のそれと↵９９．８９％酷似しています。
+EN: It will appear on this monitor.↵The Angel seems to be composed↵of unknown matter like▽↵light possessing both particle↵and wave properties. This is↵the Angel's unique wave pattern.▽↵Although the composition↵is different, the↵arrangement and coordinates▽↵of the signals are 99.89%↵identical to humans.
+[F012-0101] Shinji
+JP: よくわかりませんが、それって…。↵人間に…近いということですか？
+EN: I don't really understand,↵but does that mean...↵it's close to a human?
+[F012-0102] Ritsuko
+JP: そうとも言えるわね。↵分析作業が進めば、↵詳しい事はわかるはずよ。
+EN: You could say that. Once the↵analysis work progresses,↵we should know the details.
+[F012-0104] Toji (pilot slot)
+JP: お前、こんな時でも↵何とも思わへんのか？
+EN: You, are you not thinking↵anything even at a time like this?
+[F012-0105] Rei
+JP: ………。▽↵わからない、でも。▽↵綺麗だと思うわ。
+EN: .........▽↵I don't know, but.▽↵I think it's beautiful.
+[F012-0106] Toji (pilot slot)
+JP: 変な奴やのー。
+EN: What a strange guy.
+[F012-0107] Rei
+JP: …。
+EN: ...
+[F012-0109] Asuka
+JP: コレが同じ生物？
+EN: Is this the same kind of organism?
+[F012-0110] Kaworu
+JP: 使徒から見たら、人間の存在だって↵不思議なモノだと思うよ。
+EN: If you look at it from an Angel's↵perspective, I think human↵existence is also mysterious.
+[F012-0112] Ritsuko
+JP: さ、本部に戻りましょう。▽↵データはマギに↵送られているはずだわ。↵私もゆっくり見せてもらいましょう。
+EN: Well then, let's↵return to headquarters.▽↵The data should have been↵sent to the MAGI. I'll↵have a good look at it too.
+[F012-0113] Staff (female)
+JP: そろそろ本部に戻りましょう。▽↵データはマギに↵送られているはずですから、↵本部で解析作業の続きを行います。
+EN: Let's return to headquarters soon.▽↵Since the data should have↵been sent to the MAGI, I will↵continue the analysis at HQ.
+
+### F013  ＪＡに横やり   [Free mode event]
+[F013-0004] Misato
+JP: さて、今日はアノ、↵ΘΑ完成披露記念会だわ。▽↵ロボットふぜいが、↵少しは楽しませてくれるかしら。
+EN: Today, it's the unveiling↵ceremony for the completed ΘΑ.▽↵I wonder if a mere robot can↵entertain us at least a little.
+[F013-0010] Misato
+JP: アララ…、↵今行こうと思ってたのに↵迎えに来てくれたの？
+EN: Oh my... I was planning on going↵now, but you came to pick me up?
+[F013-0011] Asuka
+JP: あれ？今日は再開発地域に↵出張じゃなかったんですか？
+EN: Huh? Weren't you on a↵business trip to the↵redevelopment area today?
+[F013-0012] Kaji
+JP: リッちゃん、今日はΘΑの↵お披露目に御招待されてるんじゃ↵なかったっけ？
+EN: Ritsuko-san, weren't you invited↵to the ΘΑ unveiling today?
+[F013-0013] Shinji
+JP: あれ、リツコさん今日は↵出張じゃなかったんですか？
+EN: Huh, Ritsuko-san, weren't↵you on a business trip today?
+[F013-0015] Ritsuko
+JP: 今日の出張に必要な資料を、↵ミサトに貸していたのよ。▽↵多分、そこら辺に↵投げやられていると↵思うんだけど…。▽↵ああ、これよ。↵さて、時間だわ。↵急がなくちゃ…。
+EN: I lent Misato the materials↵needed for today's trip.▽↵I think they are probably↵left lying around somewhere...▽↵Ah, here they are. Well,↵it's time. I must hurry...
+[F013-0022] Misato
+JP: 仕事で旧東京市まで行ってくるわ。↵留守番はペンペンにまかせたわよ。
+EN: I'm going to the old Tokyo↵city for work. Pen Pen, I'm↵leaving the house to you.
+[F013-0023] Ritsuko
+JP: さて、今から出張だわ。↵あんまり気が進まないわね…。
+EN: Well then, I'm off on a↵business trip. I'm not really↵looking forward to it...
+[F013-0024] Shinji
+JP: そういえば、今日は旧東京の↵再開発地域で式典があるとか。↵スタッフの人達が言ってたな…。
+EN: Come to think of it, I heard↵there's a ceremony in the old↵Tokyo redevelopment area today.
+[F013-0025] Asuka
+JP: 今日、旧東京の再開発地域で↵式典があるとか言ってたけど、↵何をやってんのかしら…。
+EN: They said there's a ceremony in↵the old Tokyo redevelopment area↵today, but what are they doing...?
+[F013-0026] Kaji
+JP: そういえば、今日は旧東京の↵再開発地域で巨大ロボットの↵発表会があるらしいよ。
+EN: Come to think of it,↵I heard there's a giant↵robot presentation in▽↵the old Tokyo↵redevelopment area today.
+[F013-0027] Kensuke
+JP: 情報によると、エヴァの他にも↵巨大ロボットが作られていて、▽↵今日、そのロボットが↵発表されるらしいよ。
+EN: According to info, a giant↵robot other than an Eva↵was made, and it seems▽↵they are presenting it today.
+[F013-0028] Rei
+JP: エヴァ以外のロボットが↵作られたらしいわ。▽↵今日は、そのロボットの↵発表会が行われるの。
+EN: It seems a robot other↵than an Eva was made.▽↵Today, the presentation for↵that robot is being held.
+[F013-0029] Toji
+JP: エヴァ以外のロボットが↵作られたんやろ。▽↵今日、そのロボットの発表会が↵行われるて聞いたで。
+EN: A robot other than an↵Eva was made, right?▽↵I heard the presentation↵for that robot is today.
+[F013-0030] Hikari
+JP: エヴァ以外のロボットが↵作られたらしいわね。▽↵今日、そのロボットの発表会が↵行われるんでしょ。
+EN: It seems a robot other than↵an Eva was made, right?▽↵The presentation for that↵robot is today, isn't it.
+[F013-0036] Tokita
+JP: 本日はお忙しいところ、↵我が時田重工業が誇る新製品の↵実演会にお越しいただき、▽↵誠にありがとうございました。▽↵後程実機をご覧いただきますが、↵ご質問のある方は、この場にて↵どうぞ。
+EN: Thank you all very↵much for coming to▽↵the demonstration of our↵proud new product from Tokita↵Heavy Industries today.▽↵You will see the actual machine↵later, but if you have any↵questions, please ask here.
+[F013-0039] Ritsuko
+JP: はい。
+EN: Yes.
+[F013-0040] Tokita
+JP: これは、赤木リツコ博士。↵お越しいただけて光栄の至りです。
+EN: Ah, Dr. Ritsuko Akagi. It is↵an honor that you could come.
+[F013-0041] Ritsuko
+JP: 配布されたこの資料によると、↵内燃機関を内蔵とありますが。▽↵格闘戦を前提とした陸戦兵器に↵リアクターを内蔵する事。▽↵これは、安全面においてリスクが↵大きすぎると思われます。
+EN: According to the distributed↵documents, it has an↵internal combustion engine.▽↵Installing a reactor in↵a land weapon premise on↵close-quarters combat.▽↵This seems too high↵risk in terms of safety.
+[F013-0043] Tokita
+JP: ま、これが本機の大きな特徴でして、↵連続１５０日間の作戦行動が↵保証されております。▽↵５分も動けない決戦兵器よりは↵役に立つと思いますが…。
+EN: Well, this is a major feature,↵and 150 days of continuous↵operation are guaranteed.▽↵I think it's more useful↵than a weapon that can't↵move for 5 minutes...
+[F013-0046] Misato
+JP: コントロール、人的制御の問題は？
+EN: What about control and↵human control issues?
+[F013-0048] Tokita
+JP: 制御不能に陥り、暴走を許す↵危険極まりない決戦兵器よりは、↵より安全だと思いますよ。▽↵制御出来ない兵器など、ヒステリー↵を起こした女性と同じですよ。↵手に負えません。
+EN: I think it's safer than a↵dangerous weapon that could fall↵out of control and go berserk.▽↵An uncontrollable weapon↵is like a woman having↵hysteria. You can't manage it.
+[F013-0051] Misato
+JP: 何よ！↵ムカツクぅぅぅ！！
+EN: What did you say!↵It's so infuriating!!!
+[F013-0052] Ritsuko
+JP: 自分を自慢し↵ほめてもらいたがっている。↵たいした男じゃないわ。
+EN: He wants to show off and be↵praised. He's not much of a man.
+[F013-0054] Tokita
+JP: お待たせしました。↵皆さん御覧下さい、これがΘΑ↵ジェットアローンです。
+EN: Thank you for waiting.↵Everyone, please look,↵this is ΘΑ, Jet Alone.
+[F013-0059] Narration
+JP: 格納庫のハッチが開き、↵人型の巨大ロボットが姿を現した。▽↵やがてその巨人は、↵会場が固唾を飲む中、↵前進を開始した。
+EN: The hangar hatch opened, and a↵giant humanoid robot appeared.▽↵Before long, the giant↵started to advance while↵the venue held its breath.
+[F013-0063] Narration
+JP: 会場にどよめきと拍手が沸き上がる。
+EN: The venue erupts in↵cheers and applause.
+[F013-0065] Misato
+JP: あら、なかなかのハンサムさんね。↵時田にはお似合いだわ。
+EN: Oh, he's quite a handsome↵man. It suits Tokita well.
+[F013-0066] Ritsuko
+JP: …。
+EN: ...
+[F013-0123] Tokita
+JP: 何だ…？
+EN: What...?
+[F013-0124] Misato
+JP: あらら…、↵早くもトラブル発生？
+EN: Oh my... trouble already?
+[F013-0127] Tokita
+JP: た、大変だ…。↵ΘΑの制御が利かない…。
+EN: I-it's terrible... The control↵of ΘΑ isn't working...
+[F013-0128] Misato
+JP: ふーん、そりゃヒステリーを↵起こした女性より大変ね。▽↵っと、こうしちゃいられないわ。↵本部へ連絡しなきゃ！！
+EN: Hmm, that's worse than↵a woman having hysteria.▽↵Anyway, I can't stay like↵this. I have to contact HQ!!
+[F013-0136] Maya
+JP: 披露試験中の実験機が↵暴走との入電あり。↵エヴァの出動が要請されています！
+EN: Received a report that an↵experimental unit has gone↵berserk during the test.▽↵Eva deployment is requested!
+[F013-0137] Staff (female)
+JP: 披露試験中の実験機が↵暴走との入電あり。↵エヴァの出動が要請されています！
+EN: Received a report that an↵experimental unit has gone↵berserk during the test.▽↵Eva deployment is requested!
+[F013-0140] Gendo
+JP: 初号機を使え。
+EN: Use Unit-01.
+[F013-0141] Fuyutsuki
+JP: わかった、初号機を出撃させろ。
+EN: Understood, sortie Unit-01.
+[F013-0142] Staff (male)
+JP: 初号機を出します。
+EN: Launching Unit-01.
+[F013-0145] Gendo
+JP: 初号機を使え。↵凍結は現時刻をもって解除する。
+EN: Use Unit-01. The freeze is↵lifted as of this moment.
+[F013-0146] Fuyutsuki
+JP: わかった、初号機を出撃させろ。↵凍結は現時刻をもって解除。↵話は私がつけておく。
+EN: Understood, sortie Unit-01.↵The freeze is lifted as of this↵moment. I'll handle the talk.
+[F013-0147] Staff (male)
+JP: 委員会より凍結解除の了解が↵下りました。↵初号機を出します。
+EN: I received approval to↵lift the freeze from the↵Committee. Launching Unit-01.
+[F013-0157] Misato
+JP: 初号機が到着したわ。
+EN: Unit-01 has arrived.
+[F013-0159] Shinji
+JP: 何だ、アレ？↵アレがロボットなのか…。
+EN: What is that? Is that a robot...
+[F013-0160] Shinji
+JP: あれを、どうすればいいんだろ。
+EN: I wonder what I↵should do with that.
+[F013-0161] Misato
+JP: シンジ君、私よ！！↵あのロボット止めなさい！！▽↵これ以上、前進させないように↵してちょうだい。
+EN: Shinji-kun, it's me!!↵Stop that robot!!▽↵Try not to let it↵advance any further.
+[F013-0162] Shinji
+JP: あの、ロボットを？↵止める…って、大丈夫かな…。
+EN: That robot? Stop... it, I↵wonder if I'll be alright...
+[F013-0171] Tokita
+JP: 何だ…？↵あっ、まずい、このままでは！
+EN: What...? Ah, this is bad,↵if it stays like this!
+[F013-0173] Misato
+JP: あ、あ、あ、あ～～～～っ！？
+EN: Ah, ah, ah, ah~~~!?
+[F013-0174] Ritsuko
+JP: ブザマね…。
+EN: Pathetic...
+[F013-0180] Narration
+JP: あまりに突然の出来事だった。↵美しい弧を描いてΘΑは転倒し、↵巨大な砂埃が舞い上がった。▽↵会場は大慌て、↵式典はめちゃくちゃになった。
+EN: It happened so suddenly. ΘΑ↵fell, drawing a beautiful↵arc, and huge dust flew up.▽↵The venue was in a panic,↵and the ceremony was ruined.
+
+### F014  アダムの輸送   [Free mode event]
+[F014-0009] Kaji
+JP: ちょっと、案内を頼んでもいいかい？↵いつ来てもここは迷路みたいだな。
+EN: Hey, mind showing me the way?↵This place is always a maze.
+[F014-0011] Shinji
+JP: あ、あなたは誰ですか？
+EN: Ah, who are you?
+[F014-0012] Rei
+JP: …誰？
+EN: ...Who?
+[F014-0013] Maya
+JP: あ、あの…どちら様でしょうか？
+EN: U-um... who might you be?
+[F014-0014] Hyuga
+JP: あ、あの…、どなたですか？
+EN: U-um... who are you?
+[F014-0015] Aoba
+JP: あ、あの…おたく、誰…ですか？
+EN: U-um... who... are you?
+[F014-0016] Toji
+JP: 何や、知らんオッサンやな。
+EN: What, some random old guy?
+[F014-0017] Kaworu
+JP: どなた？
+EN: Who's that?
+[F014-0018] Kaji
+JP: おっと、これは失礼。↵俺は加持リョウジ。▽↵特務機関ネルフ、特殊監査部に↵所属している。▽↵ドイツ支部からここへ↵出向してきたんだ。↵ま、今後ともよろしく。
+EN: Oops, my apologies.↵I'm Ryoji Kaji.▽↵Attached to NERV's Special↵Inspector General Dept.▽↵Transferred here from Germany.↵Well, nice to meet you all.
+[F014-0025] Kaji
+JP: よ、久しぶり。↵元気してたかい。
+EN: Yo, long time no see.↵How've you been?
+[F014-0027] Asuka
+JP: きゃっ！！↵加持さん！↵やっぱり来てくれたのね！
+EN: Eek!! Kaji-san! I knew you'd come!
+[F014-0028] Misato
+JP: アンタの顔見たら、元気が失せたわ。↵その顔だけでお腹いっぱいよ。
+EN: Seeing your face drained↵my energy. Just looking↵at you is enough.
+[F014-0029] Ritsuko
+JP: あら、加持君。↵久しぶり、↵やっぱりここに来たのね。
+EN: Oh, Kaji-kun. Long time no↵see, so you really came here.
+[F014-0030] Kaji
+JP: ドイツ支部から本部に↵出向してきたんだよ。▽↵ま、これからは色々世話になるよ。↵改めてよろしくな。
+EN: Transferred to HQ from Germany.▽↵Well, I'll be in your care.↵Nice working with you again.
+[F014-0041] Gendo
+JP: よく来たな。
+EN: Welcome.
+[F014-0042] Fuyutsuki
+JP: 長旅の後なのに、すまないな。
+EN: Sorry, after such a long trip.
+[F014-0043] Kaji
+JP: お久しぶりです。↵例の品をお届けに上がりました。
+EN: Long time no see.↵I brought the item.
+[F014-0045] Fuyutsuki
+JP: これがあのアダム…。
+EN: So this is Adam...
+[F014-0046] Kaji
+JP: ええ、最初の人間アダムですよ。↵すでにここまで復元されています。▽↵硬化ベークライトで↵固めてありますが、生きています。↵間違いなく。
+EN: Yes, the first human, Adam.↵Restored to this state.▽↵Encased in bakelite,↵but definitely alive.
+[F014-0047] Gendo
+JP: 人類補完計画の要、か…。
+EN: The key to Human↵Instrumentality...
+[F014-0057] Kaji
+JP: ようやく腰がおろせるな。↵ああ、ちょっと君。
+EN: Finally can sit down. Ah, hey kid.
+[F014-0058] Staff (female)
+JP: はい。
+EN: Yes.
+[F014-0059] Kaji
+JP: 俺の荷物を頼む。↵丁重に扱ってくれ。
+EN: Take care of my luggage.↵Handle it with care.
+[F014-0060] Staff (female)
+JP: 了解しました。
+EN: Understood.
+[F014-0068] Fuyutsuki
+JP: 君か…。↵長旅の後なのに、すまないな。
+EN: Ah, it's you... Sorry,↵after a long trip.
+[F014-0069] Kaji
+JP: お久しぶりです。↵例の品をお届けに上がりました。
+EN: Long time no see.↵I brought the item.
+[F014-0071] Fuyutsuki
+JP: これがあのアダム…。
+EN: So this is Adam...
+[F014-0072] Kaji
+JP: ええ、最初の人間アダムですよ。↵すでにここまで復元されています。▽↵硬化ベークライトで↵固めてありますが、生きています。↵間違いなく。
+EN: Yes, the first human, Adam.↵Restored to this state.▽↵Encased in bakelite,↵but definitely alive.
+[F014-0073] Fuyutsuki
+JP: 人類補完計画の要、か…。
+EN: The key to Human↵Instrumentality...
+[F014-0082] Gendo
+JP: よく来たな。
+EN: Welcome.
+[F014-0083] Kaji
+JP: お久しぶりです。↵例の品をお届けに上がりました。
+EN: Long time no see.↵I brought the item.
+[F014-0085] Gendo
+JP: これが、アダム…。
+EN: So this is Adam...
+[F014-0086] Kaji
+JP: ええ、最初の人間アダムですよ。↵すでにここまで復元されています。▽↵硬化ベークライトで↵固めてありますが、生きています。↵間違いなく。
+EN: Yes, the first human, Adam.↵Restored to this state.▽↵Encased in bakelite,↵but definitely alive.
+[F014-0087] Gendo
+JP: 人類補完計画の要、か…。
+EN: The key to Human↵Instrumentality...
+
+### F015  停電   [Free mode event]
+[F015-0007] Asuka
+JP: あら、停電？
+EN: Oh, a power outage?
+[F015-0008] Shinji
+JP: ほんとだ、停電みたいだね。
+EN: You're right, looks↵like a blackout.
+[F015-0009] Asuka
+JP: あんたバカァ？↵何のんきなこと言ってるのよ！
+EN: Are you stupid? How↵can you be so carefree!
+[F015-0012] Ritsuko
+JP: …私、じゃないわよ。
+EN: ...It wasn't me.
+[F015-0013] Maya
+JP: でも、先輩が起動スイッチを入れた↵タイミングでしたよ…。
+EN: But it happened right when you↵flipped the power switch...
+[F015-0017] Kaji
+JP: さて、今のうちに仕事を↵やらせてもらおうか。
+EN: Now then, let's get to work↵while we have the chance.
+[F015-0021] Misato
+JP: ちょっと、停電って…。↵何でこーゆー時にエレベータが↵止まるのよ！
+EN: Hey, a blackout...? Why↵does the elevator have to↵stop at a time like this!
+[F015-0024] Aoba
+JP: だめだ、外とも回線が繋がらない。
+EN: No good, lines to the↵outside are down too.
+[F015-0025] Hyuga
+JP: まいったな、こんな時に↵使徒が現れたら大変だぞ。
+EN: This is bad. It'll be terrible↵if an Angel attacks right now.
+[F015-0028] Rei
+JP: …なに？
+EN: ...What?
+[F015-0029] Kaworu
+JP: …君は僕と同じだね。
+EN: ...You're just like me.
+[F015-0030] Rei
+JP: 私は私よ。↵あなたとは違うわ。
+EN: I am myself. I'm not like you.
+[F015-0031] Kaworu
+JP: そうだね、今となっては…。
+EN: That's true, as things stand...
+[F015-0034] Fuyutsuki
+JP: 空調もストップか…。
+EN: The air conditioning↵stopped too...
+[F015-0036] Gendo
+JP: なあに、問題は無い。
+EN: Nonsense, there's no problem.
+[F015-0041] Misato
+JP: ちょっとぉぉぉ…、↵何でこんな時にトイレに↵行きたくなるのよ！
+EN: Heyyy... Why do I have to go to↵the bathroom at a time like this!
+[F015-0045] Toji (pilot slot)
+JP: おーい、暑いやないか…。↵クーラーないとかなわんわ…。
+EN: Man, it's hot... Can't↵stand it without AC...
+[F015-0048] Maya
+JP: だめです、電源遮断の原因が↵特定出来ません。
+EN: No good, we can't identify↵the cause of the power cutoff.
+[F015-0049] Ritsuko
+JP: 機械的な故障でないのならば、↵…人為的…。
+EN: If it's not a mechanical↵failure... then it's↵human interference...
+[F015-0052] Aoba
+JP: 使徒の存在、確認できず、か…。
+EN: No sign of any Angels, huh...
+[F015-0053] Hyuga
+JP: 出来れば今日くらい、使徒には↵休んでいてもらいたいもんだよ。
+EN: I'd prefer if the Angels took↵the day off today, honestly.
+[F015-0056] Fuyutsuki
+JP: 碇…。↵この騒ぎは仕組まれたものだぞ。
+EN: Ikari... This↵commotion was staged.
+[F015-0057] Gendo
+JP: かまわん、泳がせておけ。
+EN: Doesn't matter, let them run.
+[F015-0060] Asuka
+JP: ぐずぐずしないで、今度はこっちよ！
+EN: Don't dawdle, this way next!
+[F015-0061] Shinji
+JP: そこはさっき通ったよ…。
+EN: We went through there earlier...
+[F015-0062] Asuka
+JP: つべこべ言わないで↵さっさと行くのよ！↵あぁ～、あっつい、汗だくよ。
+EN: Stop complaining and just↵keep moving! Ah, it's↵hot, I'm dripping sweat.
+[F015-0067] Asuka
+JP: あら、電気が戻った？
+EN: Oh, the power's back?
+[F015-0068] Shinji
+JP: だから言ったじゃない、↵そのうち回復するって！
+EN: See, I told you it'd↵recover eventually!
+[F015-0069] Asuka
+JP: うるさいわね！↵アンタのそのノーテンキなところ、↵ほんっとムカツクわッ！
+EN: Shut up! That easygoing attitude↵of yours really pisses me off!
+[F015-0073] Aoba
+JP: …ついた。↵よし、使徒の確認を急ごう。
+EN: ...It's back on. Alright, let's↵hurry and check for Angels.
+[F015-0074] Hyuga
+JP: 使徒の存在は確認できず…。↵はあ、よかった。↵何も起きてなかった…。
+EN: No Angels confirmed... Phew, thank↵goodness. Nothing happened...
+[F015-0080] Misato
+JP: やっとエレベーターが開いたわ…。↵トイレ、トイレ…、↵あらっ！？
+EN: Finally, the elevator opened...↵Bathroom, bathroom... Huh!?
+[F015-0083] Misato
+JP: ちょっと、なんでこんな時に↵トイレのドアが開かないのよ！
+EN: Hey, why won't the bathroom↵door open at a time like this!
+[F015-0086] Misato
+JP: 誰よ、入ってるの！！↵さっさと、出なさいよ～！！
+EN: Who's in there!?↵Get out already~!!
+
+### F016  ロンギヌスの槍輸送   [Free mode event]
+[F016-0006] Staff (female)
+JP: ロンギヌスの槍、松代より到着。↵ジオフロント内へ移送します。
+EN: Spear of Longinus, arrived↵Matsushiro. Transferring↵inside the Geofront.
+[F016-0007] Fuyutsuki
+JP: 来たか。↵碇、人類補完計画どおりに↵計画を進めるんだろう。
+EN: It's here. Ikari, we'll↵proceed according to Human↵Instrumentality, right?
+[F016-0008] Gendo
+JP: もちろんだ。↵計画は問題無く進められる。
+EN: Of course. The plan↵proceeds without issue.
+[F016-0010] Staff (male)
+JP: ロンギヌスの槍、↵ケイジへの移送終了しました。
+EN: Spear of Longinus, transfer↵to cage is completed.
+[F016-0011] Gendo
+JP: わかった。↵後の作業はレイに引き継ぐ。
+EN: Understood. Handing over↵the remaining work to Rei.
+[F016-0012] Gendo
+JP: レイ、後は任せた。
+EN: Rei, I leave the rest to you.
+[F016-0013] Rei
+JP: はい、碇司令。
+EN: Yes, Commander Ikari.
+[F016-0020] Fuyutsuki
+JP: 常に血で濡らされた↵ロンギヌスの槍…。
+EN: The Spear of Longinus...↵always stained with blood.
+[F016-0022] Gendo
+JP: 神を殺し、↵また神を生む力を持った槍…。↵事は我々のシナリオ通りだよ。
+EN: A spear with power to↵kill God and create God...↵Things follow our scenario.
+[F016-0034] Staff (female)
+JP: ロンギヌスの槍、松代より到着。↵ジオフロント内へ移送します。
+EN: Spear of Longinus, arrived↵Matsushiro. Transferring↵inside the Geofront.
+[F016-0035] Gendo
+JP: 来たか。
+EN: It's here.
+[F016-0037] Staff (male)
+JP: ロンギヌスの槍、↵ケイジへの移送終了しました。
+EN: Spear of Longinus, transfer↵to cage is completed.
+[F016-0038] Gendo
+JP: ご苦労。↵後の作業はレイに引き継ぐ。
+EN: Good work. Handing over↵the remaining work to Rei.
+[F016-0039] Gendo
+JP: レイ、後は頼むぞ。
+EN: Rei, I'm counting on you.
+[F016-0040] Rei
+JP: はい、碇司令。
+EN: Yes, Commander Ikari.
+[F016-0049] Gendo
+JP: 神を殺し、↵また神を生む力を持った↵ロンギヌスの槍…か。
+EN: A spear with power to kill↵God and create God... The↵Spear of Longinus, huh.
+[F016-0061] Staff (female)
+JP: ロンギヌスの槍、松代より到着。↵ジオフロント内へ移送します。
+EN: Spear of Longinus, arrived↵Matsushiro. Transferring↵inside the Geofront.
+[F016-0062] Fuyutsuki
+JP: とうとうきたな。↵ロンギヌスの槍…。
+EN: It's finally here. The↵Spear of Longinus...
+[F016-0064] Staff (male)
+JP: ロンギヌスの槍、↵ケイジへの移送終了しました。
+EN: Spear of Longinus, transfer↵to cage is completed.
+[F016-0065] Fuyutsuki
+JP: ご苦労、後の作業はレイに引き継ぐ。↵後は任せたぞ、レイ。
+EN: Good work, handing rest to Rei.↵Leaving the rest to you, Rei.
+[F016-0066] Rei
+JP: はい、冬月副司令。
+EN: Yes, Sub-commander Fuyutsuki.
+[F016-0075] Fuyutsuki
+JP: ここまでは、↵ゼーレのシナリオ通りだな。↵…さて。
+EN: Up to here, it's according to↵SEELE's scenario. ...Now then.
+[F016-0088] Staff (female)
+JP: ロンギヌスの槍、松代より到着。↵ジオフロント内へ移送します。
+EN: Spear of Longinus, arrived↵Matsushiro. Transferring↵inside the Geofront.
+[F016-0091] Staff (male)
+JP: ロンギヌスの槍、↵ケイジへの移送終了しました。
+EN: Spear of Longinus, transfer↵to cage is completed.
+[F016-0092] Staff (female)
+JP: 零号機パイロットは、↵ロンギヌスの槍の最終移送を↵お願いします。
+EN: Unit-00 pilot, please carry out↵final transfer of the Spear.
+[F016-0093] Rei
+JP: 了解。
+EN: Acknowledged.
+[F016-0102] Staff (male)
+JP: ロンギヌスの槍の移送作業、↵完了しました。
+EN: Transfer of Spear of↵Longinus is complete.
+[F016-0103] Staff (female)
+JP: 了解、人類補完委員会への↵作業完了報告を行います。
+EN: Acknowledged, reporting↵completion to Human↵Instrumentality Committee.
+
+### F017  ＥＶＡ量産開始   [Free mode event]
+[F017-0006] Fuyutsuki
+JP: 碇、エヴァ１３号機までの↵第２次整備計画が↵開始されたそうだな…。
+EN: Ikari, looks like 2nd maintenance↵plan up to Unit-13 has started...
+[F017-0007] Gendo
+JP: 委員会も無理をしている。↵しかし本気のようだな。
+EN: Committee is pushing it↵too. But they seem serious.
+[F017-9030] Gendo
+JP: 委員会も無理をしている。↵しかし本気のようだな。
+EN: ...What is it with you two?
+[F017-0008] Fuyutsuki
+JP: 我々も、うかうかしては↵いられないな。
+EN: We can't afford to↵be careless either.
+[F017-0009] Gendo
+JP: 問題無い…。↵イニシアチブは今後も↵我々が握り続ける。
+EN: No problem... We will↵maintain the initiative.
+[F017-0018] Staff (female)
+JP: エヴァ１３号機までの↵第２次整備計画が↵開始されたそうです。
+EN: 2nd maintenance plan up to↵Unit-13 has reportedly started.
+[F017-0019] Fuyutsuki
+JP: ああ、その情報は↵こちらで確認したよ。↵ゼーレは本気のようだ。
+EN: Yeah, confirmed that info↵here. SEELE seems serious.
+[F017-0020] Staff (female)
+JP: …。
+EN: ...
+[F017-0021] Fuyutsuki
+JP: ゼーレめ…、↵いよいよ行動に出てきたか。
+EN: Curse SEELE... Finally↵making their move.
+[F017-0030] Staff (female)
+JP: エヴァ１３号機までの第２次↵整備計画が開始されたそうです。
+EN: 2nd maintenance plan up to↵Unit-13 has reportedly started.
+[F017-0031] Gendo
+JP: その情報は確認済みだ。↵ゼーレは本気のようだな。
+EN: That info has been confirmed.↵SEELE seems serious.
+[F017-0032] Staff (female)
+JP: …。
+EN: ...
+[F017-0033] Gendo
+JP: とうとう老人達も動きはじめたか。▽↵まあいい、↵イニシアチブは今後も↵我々が握り続ける。
+EN: The old men are moving at last.▽↵Oh well, we will↵maintain the initiative.
+[F017-0043] Misato
+JP: エヴァシリーズの量産が↵始まったって、本当？
+EN: Is it true mass production↵of Eva series has started?
+[F017-0044] Kaji
+JP: エヴァシリーズの量産が↵始まったそうだな。
+EN: Mass production of Eva series↵has reportedly started.
+[F017-0045] Staff (female)
+JP: エヴァシリーズの量産が始まった↵との情報が入りましたが、↵これは…。
+EN: Info came in that Eva series↵mass production started, but...
+[F017-0047] Hyuga
+JP: ドイツ経由の情報です。↵このソースに信頼はおけます。
+EN: Info came via Germany.↵This source is reliable.
+[F017-0048] Maya
+JP: 公式ではありませんが、↵そのような情報が↵リリースされているようです。
+EN: It's not official, but such info↵seems to have been released.
+[F017-0049] Staff (female)
+JP: 公式の情報ではありませんが、↵複数のルートから、その件に関する↵情報が流れています。
+EN: Not official info, but info on it↵is leaking from multiple routes.
+[F017-0051] Misato
+JP: 委員会の焦りらしきものを↵感じるわね。▽↵しかも、非公式に…。↵一体何をするつもりなの…。
+EN: Feels like Committee impatience.▽↵And unofficially, too... What↵on earth are they planning...
+[F017-0052] Kaji
+JP: この時期になって、↵量産に着手するとはね。↵何を考えているんだか…。▽↵そこまでの金を動かす理由が↵あるのか…。
+EN: Starting mass production now.↵What are they thinking...?▽↵Is there a reason to↵move that much money...
+[F017-0053] Staff (male)
+JP: 予備戦力の増強であれば、↵非公式に行う理由は↵ないはずですが…。▽↵すべては、情報が公開されるまで↵わかりませんね。
+EN: If it's reinforcing reserves, no↵reason to keep it unofficial...▽↵We won't know until↵info gets released.
+
+### F018  ゼーレのやりとり１   [Free mode event]
+[F018-0006] Keel
+JP: かねてより危惧されていた↵使徒出現が、↵ついに現実の事となった。
+EN: The long-feared Angel appearance↵has finally become a reality.
+[F018-0007] Committee member A
+JP: まぁ、予想通り、↵世界は大混乱というやつだな。
+EN: Well, as expected, the↵world is in utter chaos.
+[F018-0008] Committee member B
+JP: フン。↵１５年前と同じか。
+EN: Hmph. Same as 15 years ago.
+[F018-0009] Committee member C
+JP: 予測しえない出来事に対しては、↵昔からパニック以外の手段を↵持たないのが我々人間ですからね。
+EN: Faced with the unpredictable,↵humans have always had↵no recourse but panic.
+[F018-0010] Committee member D
+JP: ゲシュタルト崩壊かね。↵当然の事だよ。
+EN: Gestalt collapse,↵is it? Only natural.
+[F018-0011] Keel
+JP: かといって、↵何もしないわけにはいかん。
+EN: That said, we can't↵just do nothing.
+[F018-0012] Committee member A
+JP: そうですな。↵今やエヴァの存在までも↵周知の事実となってしまった。▽↵今日まで隠蔽していた↵ネルフの組織活動もある程度は、↵公開せざるを得ない。
+EN: Indeed. Now even Eva's existence↵has become common knowledge.▽↵We must disclose to an extent↵the NERV activities we've↵kept hidden until today.
+[F018-0015] Gendo
+JP: 使徒の正体、襲来の理由。↵発表しなければならない事は↵山ほどあります。
+EN: The Angel's identity and↵cause. There are mountains↵of things we must announce.
+[F018-0016] Fuyutsuki
+JP: 使徒の正体、襲来の理由。↵発表しなければならない事は↵山ほどあります。
+EN: The Angel's identity and↵cause. There are mountains↵of things we must announce.
+[F018-0017] Ritsuko
+JP: 使徒の正体、襲来の理由。↵発表しなければならない事は↵山ほどあります。
+EN: The Angel's identity and↵cause. There are mountains↵of things we must announce.
+[F018-0018] Misato
+JP: 使徒の正体、襲来の理由。↵発表しなければならない事は↵山ほどあります。
+EN: The Angel's identity and↵cause. There are mountains↵of things we must announce.
+[F018-0019] Staff (female)
+JP: 使徒の正体、襲来の理由。↵発表しなければならない事は↵山ほどあります。
+EN: The Angel's identity and↵cause. There are mountains↵of things we must announce.
+[F018-0020] Committee member B
+JP: ハハハ、↵相手の正体もわからずにかね？
+EN: Hahaha, without↵knowing their identity?
+[F018-0022] Gendo
+JP: もちろん真相は控えます。▽↵が、ネルフでは、考え得る限りの↵ダミーのシナリオ、及びシミュレー↵ションが既に用意してあります。
+EN: Of course we withhold the truth.▽↵But NERV has already↵prepared all possible dummy↵scenarios and simulations.
+[F018-0023] Fuyutsuki
+JP: もちろん真相は控えます。▽↵ネルフでは、考え得る限りの↵ダミーのシナリオ、及びシミュレー↵ションが既に用意してあります。
+EN: Of course we withhold the truth.▽↵NERV has already prepared↵all possible dummy↵scenarios and simulations.
+[F018-0024] Ritsuko
+JP: もちろん真相は控えます。▽↵ネルフでは、考え得る限りの↵ダミーのシナリオ、及びシミュレー↵ションが既に用意してあります。
+EN: Of course we withhold the truth.▽↵NERV has already prepared↵all possible dummy↵scenarios and simulations.
+[F018-0025] Misato
+JP: もちろん真相は控えます。▽↵ネルフでは、考え得る限りの↵ダミーのシナリオ、及びシミュレー↵ションが既に用意してあります。
+EN: Of course we withhold the truth.▽↵NERV has already prepared↵all possible dummy↵scenarios and simulations.
+[F018-0026] Staff (female)
+JP: もちろん真相は控えます。▽↵ネルフでは、考え得る限りの↵ダミーのシナリオ、及びシミュレー↵ションが既に用意してあります。
+EN: Of course we withhold the truth.▽↵NERV has already prepared↵all possible dummy↵scenarios and simulations.
+[F018-0027] Committee member C
+JP: まさか、再び現れるとはな。
+EN: To think they'd appear again...
+[F018-0028] Committee member A
+JP: だが、皮肉な事に我々は、この時の↵ために巨額の先行投資をしている。
+EN: Irony is, we made huge advance↵investments for this moment.
+[F018-0029] Committee member D
+JP: 左様。↵現れませんでした、↵ではすまされませんぞ。
+EN: Indeed. "They didn't appear"↵won't be an acceptable excuse.
+[F018-0030] Committee member B
+JP: ネルフとエヴァ、↵無駄にはなりませんでしたな。
+EN: NERV and Eva didn't end↵up being a waste, then.
+[F018-0032] Keel
+JP: そいつはわからんよ。↵役に立たなければ、同じ事だ。▽↵いずれにせよ、↵セカンドインパクト。▽↵あの悲劇を繰り返すわけにはいかん。
+EN: Can't say for sure. If↵useless, it's all the same.▽↵Either way, Second Impact...▽↵We can't repeat that tragedy.
+[F018-0033] Committee member A
+JP: 賛成だな。↵だがそのための↵時間と人と金をどうするか。
+EN: Agreed. But how about↵the time, people, and↵money required for that?
+[F018-0034] Committee member D
+JP: 頭の痛い問題だな。
+EN: A real headache of a problem.
+[F018-0035] Keel
+JP: では、ご苦労だったな。↵あとは委員会の仕事だ。▽↵君たちネルフには↵絶大な権限が委譲されている。▽↵今後の進展に期待してるぞ。
+EN: Well then, good work. The↵rest is the Committee's job.▽↵Immense authority has been↵delegated to you at NERV.▽↵We expect progress ahead.
+[F018-0038] Gendo
+JP: わかっています。
+EN: I understand.
+[F018-0039] Fuyutsuki
+JP: 承知しております。
+EN: Acknowledged.
+[F018-0040] Ritsuko
+JP: 承知しております。
+EN: Acknowledged.
+[F018-0041] Misato
+JP: 承知しております。
+EN: Acknowledged.
+[F018-0042] Staff (female)
+JP: …はい。
+EN: ...Yes.
+[F018-0043] Narration
+JP: 
+EN: 

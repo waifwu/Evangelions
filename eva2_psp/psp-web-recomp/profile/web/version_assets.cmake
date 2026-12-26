@@ -1,0 +1,11 @@
+# The linker has just written a new HTML shell and both of its dependencies.
+file(READ index.html page)
+foreach(asset IN ITEMS index.wasm index.js)
+    file(SHA256 "${asset}" version)
+    string(FIND "${page}" "${asset}" pos)
+    if(pos EQUAL -1)
+        message(FATAL_ERROR "Missing ${asset} reference in generated shell")
+    endif()
+    string(REPLACE "${asset}" "${asset}?v=${version}" page "${page}")
+endforeach()
+file(WRITE index.html "${page}")

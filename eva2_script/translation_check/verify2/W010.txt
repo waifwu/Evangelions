@@ -1,0 +1,347 @@
+=== FINDING 1 ===
+id: SYS-2114    kind: System text    scene: PROG/FREE.BIN     speaker: -
+rows before it:
+    [SYS-2112]  | JP: 椅子に座る中→立ち（心の迷宮） | EN: Sit Mid->Stand (Mind Labyrinth)
+    [SYS-2113]  | JP: 椅子に座る開始→中→立ち | EN: Sit Start->Mid->Stand
+THE ROW:
+    JP: 伸び
+    EN: Growth
+rows after it:
+    [SYS-2115]  | JP: 寝開始→寝中→寝終了 | EN: Sleep Start->Mid->End
+    [SYS-2116]  | JP: キスされる（下） | EN: Get Kissed (Low)
+first reviewer says (wrong_meaning, confidence high): In this animation list 伸び means a stretch (stretching the body). The English 'Growth' is the wrong sense.
+first reviewer's suggested English: Stretch
+
+=== FINDING 2 ===
+id: SYS-2629    kind: System text    scene: PROG/FREE.BIN     speaker: -
+rows before it:
+    [SYS-2627]  | JP: 光漏れシス設定 | EN: Lighting Conf
+    [SYS-2628]  | JP: 電気Ｏｎ／Ｏｆｆ | EN: Electricity On/Off
+THE ROW:
+    JP: コンビニ店員の固定光影響設定
+    EN: Mini-Mart Fixed Light Settings
+rows after it:
+    [SYS-2630]  | JP: コンビニ店員の追従光影響設定 | EN: Clerk rim light influence
+    [SYS-2631]  | JP: コンビニ店員の環境光設定 | EN: Clerk ambient light
+first reviewer says (wrong_meaning, confidence medium): The Japanese is the setting for how the fixed light affects the convenience-store clerk; the English reads as a light setting for the store itself.
+first reviewer's suggested English: Clerk fixed light influence
+
+=== FINDING 3 ===
+id: SYS-2736    kind: System text    scene: PROG/FREE.BIN     speaker: -
+rows before it:
+    [SYS-2734]  | JP: 現在時刻　%02d：%02d↵□押し続け：時間が進む。 | EN: Time now　%02d：%02d↵Hold □: time advances.
+    [SYS-2735]  | JP: 通常歩き速度 | EN: Walk speed
+THE ROW:
+    JP: へこみ歩き速度
+    EN: Dent Walk Speed
+rows after it:
+    [SYS-2737]  | JP: 走り速度 | EN: Run Speed
+    [SYS-2738]  | JP: 後ろ速度 | EN: Backward Speed
+first reviewer says (wrong_meaning, confidence high): へこみ here means the depressed (dejected) walking state, as the other rows translate it; 'Dent' is a literal misreading.
+first reviewer's suggested English: Depressed Walk Speed
+
+=== FINDING 4 ===
+id: SYS-2772    kind: System text    scene: PROG/FREE.BIN     speaker: -
+rows before it:
+    [SYS-2770]  | JP: 爽快 | EN: Great
+    [SYS-2771]  | JP: 特殊処理 | EN: Special Process
+THE ROW:
+    JP: 充足度
+    EN: Hunger
+rows after it:
+    [SYS-2773]  | JP: 技能 | EN: Skill
+    [SYS-2774]  | JP: 人物評価 | EN: Character Eval.
+first reviewer says (wrong_meaning, confidence medium): 充足度 is the general needs/satiation level (cleanliness, sleep, water, stamina etc., as elsewhere in this batch), not hunger specifically.
+first reviewer's suggested English: Satiation
+
+=== FINDING 5 ===
+id: SYS-2883    kind: System text    scene: PROG/FREE.BIN     speaker: -
+rows before it:
+    [SYS-2881]  | JP: Ｏｎ | EN: Ｏｎ
+    [SYS-2882]  | JP: Ｏｆｆ | EN: Off
+THE ROW:
+    JP: どこの電気をいぢりますか
+    EN: Whose Lights To Modify?
+rows after it:
+    [SYS-2884]  | JP: 基準ラインの設定 | EN: Baseline Settings
+    [SYS-2885]  | JP: %sのポイント設定 | EN: %s Point Settings
+first reviewer says (wrong_meaning, confidence medium): どこの電気 asks which place's lights to modify; the English asks 'whose' lights.
+first reviewer's suggested English: Which Lights To Modify?
+
+=== FINDING 6 ===
+id: SYS-3472    kind: System text    scene: PROG/FREE.BIN     speaker: -
+rows before it:
+    [SYS-3470]  | JP: 言って拒絶する | EN: Say And Reject
+    [SYS-3471]  | JP: 取り込み中と | EN: Say Busy
+THE ROW:
+    JP: 居留守を決め込む
+    EN: Play Dumb
+rows after it:
+    [SYS-3473]  | JP: 招き入れる | EN: Invite In
+    [SYS-3474]  | JP: トイレ | EN: Toilet
+first reviewer says (wrong_meaning, confidence medium): 居留守を決め込む means pretending not to be home when someone is at the door; 'Play Dumb' means feigning ignorance (and is also used for とぼける in SYS-3446).
+first reviewer's suggested English: Pretend Not Home
+
+=== FINDING 7 ===
+id: SYS-3476    kind: System text    scene: PROG/FREE.BIN     speaker: -
+rows before it:
+    [SYS-3474]  | JP: トイレ | EN: Toilet
+    [SYS-3475]  | JP: 決め込む | EN: Decide
+THE ROW:
+    JP: さらに居留守を
+    EN: Play Dumb More
+rows after it:
+    [SYS-3477]  | JP: 心にとめる | EN: Take To Heart
+    [SYS-3478]  | JP: 他人の様子を | EN: Others
+first reviewer says (wrong_meaning, confidence medium): さらに居留守を(決め込む) is to keep pretending not to be home; 'Play Dumb More' means keep feigning ignorance.
+first reviewer's suggested English: Keep Pretending
+
+=== FINDING 8 ===
+id: SYS-3520    kind: System text    scene: PROG/FREE.BIN     speaker: -
+rows before it:
+    [SYS-3518]  | JP: 今は駄目だ | EN: Not Now
+    [SYS-3519]  | JP: いいだろう | EN: Fine
+THE ROW:
+    JP: 調査に協力して
+    EN: Help study
+rows after it:
+    [SYS-3521]  | JP: 一緒にしない？ | EN: Wanna Join?
+    [SYS-3522]  | JP: 戦闘訓練を | EN: Combat Training
+first reviewer says (wrong_meaning, confidence low): 調査に協力して is 'help with the investigation/survey'; 'Help study' reads as helping someone study, which is a separate action in this menu (SYS-3481, SYS-3525).
+first reviewer's suggested English: Help research
+
+=== FINDING 9 ===
+id: SYS-3628    kind: System text    scene: PROG/FREE.BIN     speaker: -
+rows before it:
+    [SYS-3626]  | JP: ような助言 | EN: Such Advice
+    [SYS-3627]  | JP: 仕事に打ち込む | EN: Focus On Work
+THE ROW:
+    JP: 良好にする助言
+    EN: Good advice
+rows after it:
+    [SYS-3629]  | JP: 人間関係を | EN: Relationships
+    [SYS-3630]  | JP: 刺激する助言 | EN: Provoke
+first reviewer says (wrong_meaning, confidence medium): With SYS-3629 人間関係を, this means 'advice to improve relationships'. 'Good advice' calls the advice good instead.
+first reviewer's suggested English: Improve advice
+
+=== FINDING 10 ===
+id: SYS-3630    kind: System text    scene: PROG/FREE.BIN     speaker: -
+rows before it:
+    [SYS-3628]  | JP: 良好にする助言 | EN: Good advice
+    [SYS-3629]  | JP: 人間関係を | EN: Relationships
+THE ROW:
+    JP: 刺激する助言
+    EN: Provoke
+rows after it:
+    [SYS-3631]  | JP: 知識の探求欲を | EN: Curiosity
+    [SYS-3632]  | JP: ΑΤが低くて… | EN: AT Is Low...
+first reviewer says (wrong_meaning, confidence low): With SYS-3631 知識の探求欲を, this means 'advice that stimulates curiosity'. 'Provoke' suggests antagonising someone.
+first reviewer's suggested English: Stimulate
+
+=== FINDING 11 ===
+id: SYS-3651    kind: System text    scene: PROG/FREE.BIN     speaker: -
+rows before it:
+    [SYS-3649]  | JP: 序盤誘導ＩＭ０１ | EN: Early Guide IM 01
+    [SYS-3650]  | JP: 食事再開 | EN: Resume Meal
+THE ROW:
+    JP: 駄目
+    EN: Bad
+rows after it:
+    [SYS-3652]  | JP: おじゃまします | EN: Excuse Me
+    [SYS-3653]  | JP: ああ、どうぞ | EN: Ah
+first reviewer says (wrong_meaning, confidence medium): 駄目 here is a refusal ('No' / 'Not allowed'), the counterpart to agreeing. 'Bad' reads as a judgement, not a refusal.
+first reviewer's suggested English: No
+
+=== FINDING 12 ===
+id: SYS-3827    kind: System text    scene: PROG/FREE.BIN     speaker: -
+rows before it:
+    [SYS-3825]  | JP: 何よその態度 | EN: Rude!
+    [SYS-3826]  | JP: 事務的に話す | EN: Speak Formally
+THE ROW:
+    JP: じゃない
+    EN: Isn't It
+rows after it:
+    [SYS-3828]  | JP: そんな気分 | EN: That Mood
+    [SYS-3829]  | JP: 冷たいんだね | EN: You're Cold
+first reviewer says (wrong_meaning, confidence medium): With SYS-3828 そんな気分 this makes そんな気分じゃない, 'not in the mood'. じゃない is a plain negative here, but 'Isn't It' turns it into a tag question.
+first reviewer's suggested English: Not In
+
+=== FINDING 13 ===
+id: SYS-3954    kind: System text    scene: PROG/FREE.BIN     speaker: -
+rows before it:
+    [SYS-3952]  | JP: 辛そうに見る | EN: Look Pained
+    [SYS-3953]  | JP: 照れる | EN: Blush
+THE ROW:
+    JP: 見返す
+    EN: Return
+rows after it:
+    [SYS-3955]  | JP: 見られて無視 | EN: Saw and Ignored
+    [SYS-3956]  | JP: 気が付かない | EN: Don't Notice
+first reviewer says (wrong_meaning, confidence medium): 見返す means to look back at someone (return their gaze). 'Return' on its own reads like going back somewhere.
+first reviewer's suggested English: Look Back
+
+=== FINDING 14 ===
+id: SYS-3955    kind: System text    scene: PROG/FREE.BIN     speaker: -
+rows before it:
+    [SYS-3953]  | JP: 照れる | EN: Blush
+    [SYS-3954]  | JP: 見返す | EN: Return
+THE ROW:
+    JP: 見られて無視
+    EN: Saw and Ignored
+rows after it:
+    [SYS-3956]  | JP: 気が付かない | EN: Don't Notice
+    [SYS-3957]  | JP: 視線に | EN: At Gaze
+first reviewer says (wrong_meaning, confidence medium): 見られて無視 is 'being looked at, ignore it': the actor is the one being watched. 'Saw and Ignored' makes the actor the one who looked.
+first reviewer's suggested English: Ignore Being Seen
+
+=== FINDING 15 ===
+id: SYS-4102    kind: System text    scene: PROG/FREE.BIN     speaker: -
+rows before it:
+    [SYS-4100]  | JP: 入室を拒絶している | EN: Refusing Entry
+    [SYS-4101]  | JP: 客を招き入れた | EN: Let guest in
+THE ROW:
+    JP: 居留守を決め込んでいる
+    EN: Playing Dumb
+rows after it:
+    [SYS-4103]  | JP: 他人の様子を気にしている | EN: Worried About Others
+    [SYS-4104]  | JP: 思いつめた顔で歩いている | EN: Walking With Worried Face
+first reviewer says (wrong_meaning, confidence medium): 居留守を決め込んでいる means pretending not to be home. 'Playing Dumb' means feigning ignorance.
+first reviewer's suggested English: Pretending Not Home
+
+=== FINDING 16 ===
+id: SYS-4149    kind: System text    scene: PROG/FREE.BIN     speaker: -
+rows before it:
+    [SYS-4147]  | JP: 放って離れた | EN: Left Alone
+    [SYS-4148]  | JP: 黙り込んだ | EN: Fell Silent
+THE ROW:
+    JP: 呆れ果てている
+    EN: Utterly Amazed
+rows after it:
+    [SYS-4150]  | JP: 逆ギレしている | EN: Snapping
+    [SYS-4151]  | JP: 相手の非を責めている | EN: Blaming Other's Fault
+first reviewer says (wrong_meaning, confidence medium): 呆れ果てている means being utterly exasperated or appalled. 'Utterly Amazed' can read as positive wonder.
+first reviewer's suggested English: Utterly Exasperated
+
+=== FINDING 17 ===
+id: SYS-4276    kind: System text    scene: PROG/FREE.BIN     speaker: -
+rows before it:
+    [SYS-4274]  | JP: 受動者を突き放した | EN: Pushed Target Away
+    [SYS-4275]  | JP: 注意している | EN: Warning
+THE ROW:
+    JP: いぶかしげな様子だ
+    EN: Looks Suspicious
+rows after it:
+    [SYS-4277]  | JP: なにやら断った | EN: Refused Somehow
+    [SYS-4278]  | JP: 皮肉を言っている | EN: Saying Sarcasm
+first reviewer says (wrong_meaning, confidence medium): いぶかしげな様子だ means the character looks doubtful or puzzled. "Looks Suspicious" reads as the character seeming to be a suspect.
+first reviewer's suggested English: Looks Doubtful
+
+=== FINDING 18 ===
+id: SYS-4286    kind: System text    scene: PROG/FREE.BIN     speaker: -
+rows before it:
+    [SYS-4284]  | JP: なぐさめている | EN: Comforting
+    [SYS-4285]  | JP: 知らんふりをした | EN: Pretended Not To Know
+THE ROW:
+    JP: 呆れている
+    EN: Amazed
+rows after it:
+    [SYS-4287]  | JP: 気になるようだ | EN: Seems Curious
+    [SYS-4288]  | JP: 笑い続けている | EN: Laughing
+first reviewer says (wrong_meaning, confidence medium): 呆れている means exasperated or fed up. "Amazed" suggests wonder or admiration.
+first reviewer's suggested English: Exasperated
+
+=== FINDING 19 ===
+id: SYS-4768    kind: System text    scene: PROG/BATTLE.BIN     speaker: -
+rows before it:
+    [SYS-4766]  | JP: 戦闘の技術も大切だけど、↵使徒に勝つにはあなたの心の状態、↵ΑΤがより大きな鍵になるの。$nだから、エヴァのパイロットは↵日頃からΑΤを高めるよう↵努めないといけないのよ。 | EN: Battle skill matters, but to beat↵Angels your state of mind-↵your AT-is the bigger key.$nSo an Eva pilot must always↵work to raise their AT.↵You must work at it.
+    [SYS-4767]  | JP: で…、もう一つがエヴァと↵パイロット間のフィードバックね。 | EN: And... the other is Eva-and-↵Pilot-to-pilot feedback.
+THE ROW:
+    JP: エヴァはあなたが動きを頭の中に思い↵描くだけで操縦出来るでしょ？$nそれはエヴァとパイロットの神経を↵接続してあなたのイメージをエヴァ↵にフィードバックしているからなの。
+    EN: You pilot the Eva just by↵picturing the motion, right?$nThat links the Eva and pilot's↵nerves, sending your image to it,↵because it feeds back to you.
+rows after it:
+    [SYS-4769]  | JP: で、ここからが本題なんだけど、↵エヴァがダメージを受けたとき、↵幻痛が起こるでしょ？ | EN: Now, here's the real point:↵when the Eva takes damage,↵Phantom pain, right?
+    [SYS-4770]  | JP: ああ、あの感覚は↵そのために起こるんですね。 | EN: Ah, that sensation-↵So that's why it happens.
+first reviewer says (wrong_meaning, confidence high): The Japanese says the Eva and pilot's nerves are connected so your mental image is fed back to the Eva. The English ends with "because it feeds back to you", which reverses the direction of the feedback.
+first reviewer's suggested English: You pilot the Eva just by↵picturing the motion, right?$nThe Eva and your nerves are linked,↵so your image is fed↵back to the Eva.
+
+=== FINDING 20 ===
+id: SYS-4776    kind: System text    scene: PROG/BATTLE.BIN     speaker: -
+rows before it:
+    [SYS-4774]  | JP: ご名答！ | EN: Exactly!
+    [SYS-4775]  | JP: エヴァの耐久力が残っていても、↵ΑΤが落ちればエヴァの戦闘力も↵それに比例して低下し、 | EN: Even with durability left,↵if AT drops the Eva's power↵drops in proportion, and
+THE ROW:
+    JP: シンクロ率が１５以下になると、↵もう、エヴァを動かせなくなるわ。
+    EN: If sync ratio falls below 15,↵you can't move the Eva.
+rows after it:
+    [SYS-4777]  | JP: …動かせなくなる？ | EN: …Can't move it?
+    [SYS-4778]  | JP: 逆にあなたが使徒に↵ダメージを与えると、↵気分が高揚してΑΤが上昇する。 | EN: Conversely, when you damage↵an Angel,↵Spirits rise, AT rises.
+first reviewer says (wrong_meaning, confidence medium): シンクロ率が１５以下 means a sync ratio of 15 or lower. The English says "below 15", which leaves out 15 itself.
+first reviewer's suggested English: If sync ratio drops to 15 or less,↵you can't move the Eva.
+
+=== FINDING 21 ===
+id: SYS-4976    kind: System text    scene: PROG/BATTLE.BIN     speaker: -
+rows before it:
+    [SYS-4974]  | JP: eva:初号機真・暴走　移動 | EN: eva:U-01 bsrk move
+    [SYS-4975]  | JP: eva:初号機真・暴走 | EN: eva:U-01 berserk
+THE ROW:
+    JP: eva:初号機暴走　目が光り咆哮する
+    EN: eva: U-01 Berserk, Eyes Roar
+rows after it:
+    [SYS-4977]  | JP: eva:ポジトロンスナイパーライフル | EN: eva: Positron Sniper Rifle
+    [SYS-4978]  | JP: eva:エヴァ暴走回し蹴り | EN: eva: Berserk Roundhouse
+first reviewer says (wrong_meaning, confidence high): 目が光り咆哮する means its eyes glow and it roars; 'Eyes Roar' makes no sense and leaves out the glowing.
+first reviewer's suggested English: eva: U-01 Berserk, Eyes Glow, Roar
+
+=== FINDING 22 ===
+id: SYS-5109    kind: System text    scene: PROG/BATTLE.BIN     speaker: -
+rows before it:
+    [SYS-5107]  | JP: そんなのいやだ | EN: I don't want to
+    [SYS-5108]  | JP: 行かないって、↵言って！！ | EN: Say that you↵won't go!!
+THE ROW:
+    JP: でも、↵傷つけたくない
+    EN: But I won't↵hurt you.
+rows after it:
+    [SYS-5110]  | JP: 君とは↵戦いたくない | EN: I don't want↵to fight.
+    [SYS-5111]  | JP: 行かないで、↵行かないで！！ | EN: Don't go,↵please don't go!!
+first reviewer says (wrong_meaning, confidence high): 傷つけたくない means 'I don't want to hurt you'; 'I won't hurt you' turns a wish into a promise.
+first reviewer's suggested English: But I don't want↵to hurt you.
+
+=== FINDING 23 ===
+id: SYS-5123    kind: System text    scene: PROG/BATTLE.BIN     speaker: -
+rows before it:
+    [SYS-5121]  | JP: そんなの逃げ↵でしかないよ | EN: That's nothing↵but escape.
+    [SYS-5122]  | JP: 君は僕にとって↵必要な人間なんだ | EN: I need you↵in my life.
+THE ROW:
+    JP: 君が使徒でも↵構わない
+    EN: Angel or not,↵I'm fine.
+rows after it:
+    [SYS-5124]  | JP: 一緒に↵やり直せばいい | EN: We could start↵over.
+    [SYS-5125]  | JP: わからないよ | EN: I don't get it.
+first reviewer says (wrong_meaning, confidence medium): 君が使徒でも構わない means 'I don't care even if you are an Angel'; 'Angel or not, I'm fine' says something about the speaker's state instead.
+first reviewer's suggested English: Even if you're an↵Angel, I don't care.
+
+=== FINDING 24 ===
+id: SYS-5145    kind: System text    scene: PROG/BATTLE.BIN     speaker: -
+rows before it:
+    [SYS-5143]  | JP: 人の気持ちなんて↵どうでもいいんだ | EN: You don't care↵how people feel.
+    [SYS-5144]  | JP: 君も助けて↵くれないんだ | EN: You won't help↵me.
+THE ROW:
+    JP: 君を↵傷つけたくない
+    EN: I won't↵hurt you.
+rows after it:
+    [SYS-5146]  | JP: でも僕は傷ついた | EN: But I was hurt.
+    [SYS-5147]  | JP: 僕の気持ちを↵踏みにじったんだ | EN: You trampled on↵how I felt.
+first reviewer says (wrong_meaning, confidence high): 君を傷つけたくない means 'I don't want to hurt you'; 'I won't hurt you' turns a wish into a promise.
+first reviewer's suggested English: I don't want↵to hurt you.
+
+=== FINDING 25 ===
+id: SYS-5388    kind: System text    scene: PROG/MINIGAME.BIN     speaker: -
+rows before it:
+    [SYS-5387]  | JP: エヴァ初号機の予備電源終了。↵活動限界です。 | EN: Unit-01 power depleted.↵Activation limit!
+THE ROW:
+    JP: 暴走しているΘΑに↵内蔵電源が切れる前に↵追いついて下さい。
+    EN: Catch the berserk ΘA before↵its built-in power dies.
+rows after it:
+    [SYS-5389]  | JP: ΘΑは矢印の方向にいます。↵暴走するΘΑを正面にとらえるほど↵早く追いつくことができます。 | EN: ΘA is toward the arrow.↵Face the berserk ΘA head-on↵to catch it faster.
+first reviewer says (wrong_meaning, confidence medium): The Japanese says to catch the berserk JA before the internal power runs out, and the line before shows that it is Unit-01's power that runs out (activation limit). The English says the power belongs to JA ('its built-in power').
+first reviewer's suggested English: Catch the berserk ΘA before↵your internal power runs out.

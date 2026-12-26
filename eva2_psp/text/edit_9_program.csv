@@ -1,0 +1,9 @@
+﻿jp,was,en,id,src,note
+定数,Const,Fixed,p11414,new,"pulse check: a factor that is the same number every time, no skill counts; one routine copies five letters only"
+"ここにエヴァを配置すると、
+%s分間しか活動出来ません。
+配置しますか？","Deployed here, the Eva can
+only operate for %s minutes.
+Deploy?","Deployed here, the Eva can
+only operate for %d minutes.
+Deploy?",p39324,new,%d: the number in ordinary digits; tools/columns.py (MINUTES) goes with it

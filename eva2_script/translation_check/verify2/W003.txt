@@ -1,0 +1,455 @@
+=== FINDING 1 ===
+id: E002-0251    kind: Ending    scene: E002 劇場版エンディング    speaker: Hyuga
+rows before it:
+    [E002-0243] Aoba | JP: エヴァシリーズ、↵Σ機関を解放しはじめました。▽↵１５年前と同じです。↵セカンドインパクトの初期現象と↵同じ現象が起きています。▽↵アンチΑΤフィールド、↵物質化します。 | EN: Eva series, starting to↵release Σ Engine. It's↵the same as 15 years ago.▽↵The same phenomenon as the initial↵Second Impact is occurring.↵Anti-A.T. Field, materializing.
+    [E002-0244] Staff (female) | JP: エヴァシリーズ、↵Σ機関を解放しはじめました。▽↵１５年前と同じです。↵セカンドインパクトの初期現象と↵同じ現象が起きています。▽↵アンチΑΤフィールド、↵物質化します。 | EN: Eva series, starting to↵release Σ Engine. It's↵the same as 15 years ago.▽↵The same phenomenon as the initial↵Second Impact is occurring.↵Anti-A.T. Field, materializing.
+    [E002-0250] Maya | JP: …！？▽↵そんな、倒したはずの↵エヴァシリーズが…。▽↵エヴァシリーズ、Σ機関を解放。↵これは、セカンドインパクトの↵初期現象と同じだわ！！▽↵アンチΑΤフィールド、↵物質化します。 | EN: ...!?▽↵Impossible, the Eva series↵I should have defeated...▽↵Eva series, Σ Engine released.↵This is the same as the initial↵Second Impact phenomena!!▽↵Anti-A.T. Field, materializing.
+THE ROW:
+    JP: …！？▽↵倒したはずのエヴァシリーズが…。▽↵エヴァシリーズ、Σ機関を解放。↵これは、セカンドインパクトの↵初期現象と同じだ！！▽↵アンチΑΤフィールド、↵物質化します。
+    EN: ...!?▽↵The Eva series I↵should have defeated...▽↵Eva series, Σ Engine released.↵This is the same as the initial↵Second Impact phenomena!!▽↵Anti-A.T. Field, materializing.
+rows after it:
+    [E002-0252] Aoba | JP: …！？▽↵まさか、倒したはずの↵エヴァシリーズが…。▽↵エヴァシリーズ、Σ機関を解放。↵セカンドインパクトの初期現象と↵同じ現象が起こっています！！▽↵アンチΑΤフィールド、物質化！ | EN: ...!? No way, the Eva series↵I should have defeated... Eva↵series, Σ Engine released.▽↵The same phenomenon as the initial↵Second Impact is occurring!!↵Anti-A.T. Field, materializing!
+    [E002-0253] Staff (female) | JP: …！？▽↵そんな、倒したはずの↵エヴァシリーズが…。▽↵エヴァシリーズ、↵Σ機関を解放します！▽↵これは、セカンドインパクトの初期↵現象と同じ事が起きています！！▽↵エヴァシリーズ、Σ機関を解放。↵アンチΑΤフィールド、↵物質化します。 | EN: ...!?▽↵Impossible, the Eva series↵I should have defeated...▽↵Eva series, releasing↵the Σ Engine!▽↵The same thing as the↵Second Impact's initial↵phenomena is happening!!▽↵Eva series, S2 Engine released.↵Anti-A.T. Field, materializing.
+    [E002-0264] Narration | JP: リリスは身体を大気圏外へ起こし↵恍惚の表情を浮かべ、↵１２枚の羽を広げはじめた。▽↵リリスを中心に、↵光が地球を覆いはじめる。 | EN: Lilith raised her body↵outside the atmosphere,↵wore an ecstatic expression,▽↵and began to spread her 12↵wings. Centering on Lilith,↵light began to cover the Earth.
+first reviewer says (wrong_meaning, confidence medium): 倒したはずのエヴァシリーズ means "the Eva series that should have been defeated". The English "The Eva series I should have defeated" makes Hyuga the one who fought them.
+first reviewer's suggested English: ...!?▽↵The Eva series should↵have been defeated...▽↵(rest unchanged)
+
+=== FINDING 2 ===
+id: E002-0252    kind: Ending    scene: E002 劇場版エンディング    speaker: Aoba
+rows before it:
+    [E002-0244] Staff (female) | JP: エヴァシリーズ、↵Σ機関を解放しはじめました。▽↵１５年前と同じです。↵セカンドインパクトの初期現象と↵同じ現象が起きています。▽↵アンチΑΤフィールド、↵物質化します。 | EN: Eva series, starting to↵release Σ Engine. It's↵the same as 15 years ago.▽↵The same phenomenon as the initial↵Second Impact is occurring.↵Anti-A.T. Field, materializing.
+    [E002-0250] Maya | JP: …！？▽↵そんな、倒したはずの↵エヴァシリーズが…。▽↵エヴァシリーズ、Σ機関を解放。↵これは、セカンドインパクトの↵初期現象と同じだわ！！▽↵アンチΑΤフィールド、↵物質化します。 | EN: ...!?▽↵Impossible, the Eva series↵I should have defeated...▽↵Eva series, Σ Engine released.↵This is the same as the initial↵Second Impact phenomena!!▽↵Anti-A.T. Field, materializing.
+    [E002-0251] Hyuga | JP: …！？▽↵倒したはずのエヴァシリーズが…。▽↵エヴァシリーズ、Σ機関を解放。↵これは、セカンドインパクトの↵初期現象と同じだ！！▽↵アンチΑΤフィールド、↵物質化します。 | EN: ...!?▽↵The Eva series I↵should have defeated...▽↵Eva series, Σ Engine released.↵This is the same as the initial↵Second Impact phenomena!!▽↵Anti-A.T. Field, materializing.
+THE ROW:
+    JP: …！？▽↵まさか、倒したはずの↵エヴァシリーズが…。▽↵エヴァシリーズ、Σ機関を解放。↵セカンドインパクトの初期現象と↵同じ現象が起こっています！！▽↵アンチΑΤフィールド、物質化！
+    EN: ...!? No way, the Eva series↵I should have defeated... Eva↵series, Σ Engine released.▽↵The same phenomenon as the initial↵Second Impact is occurring!!↵Anti-A.T. Field, materializing!
+rows after it:
+    [E002-0253] Staff (female) | JP: …！？▽↵そんな、倒したはずの↵エヴァシリーズが…。▽↵エヴァシリーズ、↵Σ機関を解放します！▽↵これは、セカンドインパクトの初期↵現象と同じ事が起きています！！▽↵エヴァシリーズ、Σ機関を解放。↵アンチΑΤフィールド、↵物質化します。 | EN: ...!?▽↵Impossible, the Eva series↵I should have defeated...▽↵Eva series, releasing↵the Σ Engine!▽↵The same thing as the↵Second Impact's initial↵phenomena is happening!!▽↵Eva series, S2 Engine released.↵Anti-A.T. Field, materializing.
+    [E002-0264] Narration | JP: リリスは身体を大気圏外へ起こし↵恍惚の表情を浮かべ、↵１２枚の羽を広げはじめた。▽↵リリスを中心に、↵光が地球を覆いはじめる。 | EN: Lilith raised her body↵outside the atmosphere,↵wore an ecstatic expression,▽↵and began to spread her 12↵wings. Centering on Lilith,↵light began to cover the Earth.
+    [E002-0266] Maya | JP: アンチΑΤフィールド、↵臨界点を突破！▽↵このままでは、個体生命の形が↵維持できません！ | EN: Anti-A.T. Field,↵critical point breached!▽↵At this rate, individual life↵forms cannot be maintained!
+first reviewer says (wrong_meaning, confidence medium): 倒したはずのエヴァシリーズ means "the Eva series that should have been defeated". The English "I should have defeated" makes Aoba the one who fought them.
+first reviewer's suggested English: ...!? No way, the Eva series↵should have been defeated... Eva↵series, Σ Engine released.▽↵(rest unchanged)
+
+=== FINDING 3 ===
+id: E002-0253    kind: Ending    scene: E002 劇場版エンディング    speaker: Staff (female)
+rows before it:
+    [E002-0250] Maya | JP: …！？▽↵そんな、倒したはずの↵エヴァシリーズが…。▽↵エヴァシリーズ、Σ機関を解放。↵これは、セカンドインパクトの↵初期現象と同じだわ！！▽↵アンチΑΤフィールド、↵物質化します。 | EN: ...!?▽↵Impossible, the Eva series↵I should have defeated...▽↵Eva series, Σ Engine released.↵This is the same as the initial↵Second Impact phenomena!!▽↵Anti-A.T. Field, materializing.
+    [E002-0251] Hyuga | JP: …！？▽↵倒したはずのエヴァシリーズが…。▽↵エヴァシリーズ、Σ機関を解放。↵これは、セカンドインパクトの↵初期現象と同じだ！！▽↵アンチΑΤフィールド、↵物質化します。 | EN: ...!?▽↵The Eva series I↵should have defeated...▽↵Eva series, Σ Engine released.↵This is the same as the initial↵Second Impact phenomena!!▽↵Anti-A.T. Field, materializing.
+    [E002-0252] Aoba | JP: …！？▽↵まさか、倒したはずの↵エヴァシリーズが…。▽↵エヴァシリーズ、Σ機関を解放。↵セカンドインパクトの初期現象と↵同じ現象が起こっています！！▽↵アンチΑΤフィールド、物質化！ | EN: ...!? No way, the Eva series↵I should have defeated... Eva↵series, Σ Engine released.▽↵The same phenomenon as the initial↵Second Impact is occurring!!↵Anti-A.T. Field, materializing!
+THE ROW:
+    JP: …！？▽↵そんな、倒したはずの↵エヴァシリーズが…。▽↵エヴァシリーズ、↵Σ機関を解放します！▽↵これは、セカンドインパクトの初期↵現象と同じ事が起きています！！▽↵エヴァシリーズ、Σ機関を解放。↵アンチΑΤフィールド、↵物質化します。
+    EN: ...!?▽↵Impossible, the Eva series↵I should have defeated...▽↵Eva series, releasing↵the Σ Engine!▽↵The same thing as the↵Second Impact's initial↵phenomena is happening!!▽↵Eva series, S2 Engine released.↵Anti-A.T. Field, materializing.
+rows after it:
+    [E002-0264] Narration | JP: リリスは身体を大気圏外へ起こし↵恍惚の表情を浮かべ、↵１２枚の羽を広げはじめた。▽↵リリスを中心に、↵光が地球を覆いはじめる。 | EN: Lilith raised her body↵outside the atmosphere,↵wore an ecstatic expression,▽↵and began to spread her 12↵wings. Centering on Lilith,↵light began to cover the Earth.
+    [E002-0266] Maya | JP: アンチΑΤフィールド、↵臨界点を突破！▽↵このままでは、個体生命の形が↵維持できません！ | EN: Anti-A.T. Field,↵critical point breached!▽↵At this rate, individual life↵forms cannot be maintained!
+    [E002-0267] Hyuga | JP: アンチΑΤフィールド、↵臨界点を突破！▽↵このままでは、個体生命の形が↵維持できません！ | EN: Anti-A.T. Field,↵critical point breached!▽↵At this rate, individual life↵forms cannot be maintained!
+first reviewer says (wrong_meaning, confidence medium): 倒したはずのエヴァシリーズ means "the Eva series that should have been defeated". The English "I should have defeated" makes the staff member the one who fought them.
+first reviewer's suggested English: ...!?▽↵Impossible, the Eva series↵should have been defeated...▽↵(rest unchanged)
+
+=== FINDING 4 ===
+id: E002-0349    kind: Ending    scene: E002 劇場版エンディング    speaker: Yui
+rows before it:
+    [E002-0342] SEELE 01 | JP: 不要な身体を捨て、神と一つに。↵我々の導きにより、全ての生命を↵終末と再生の道を。 | EN: Discard the unnecessary body↵and become one with God.▽↵By our guidance, lead↵all life to the path of↵extinction and rebirth.
+    [E002-0347] Gendo | JP: …ユイ。 | EN: ...Yui.
+    [E002-0348] Gendo | JP: ようやく会えた…。▽↵こうしてお前に会える日を↵ただただ待ち続けていたよ。 | EN: I finally met you...▽↵I just kept waiting and↵waiting for the day I↵could meet you like this.
+THE ROW:
+    JP: 人を傷付けるだけの自分が↵怖かったのね。▽↵自分から、救われたいと↵思っていた。
+    EN: You were scared of being↵someone who just hurts↵people, weren't you.▽↵You wanted, to be saved yourself.
+rows after it:
+    [E002-0351] Gendo | JP: 何もすべきではないと、↵シンジにも…、↵傷つけるくらいなら…。 | EN: That you shouldn't do↵anything, even to Shinji...↵If it means hurting them...
+    [E002-0352] Yui | JP: シンジはあなたを望んでいたわ。↵傷ついたって、いつだって…。 | EN: Shinji wanted you. Even↵if he was hurt, always...
+    [E002-0354] Gendo | JP: …そうか。 | EN: ...I see.
+first reviewer says (wrong_meaning, confidence medium): 自分から、救われたいと思っていた means Gendo wanted to be saved from himself. The English "You wanted, to be saved yourself" loses "from yourself".
+first reviewer's suggested English: You were scared of being↵someone who just hurts↵people, weren't you.▽↵You wanted to be saved from yourself.
+
+=== FINDING 5 ===
+id: E002-0372    kind: Ending    scene: E002 劇場版エンディング    speaker: Kaworu
+rows before it:
+    [E002-0364] Kaworu | JP: そしてリリス、↵君はそれを願ってはいない。▽↵そうだろう…？ | EN: And Lilith, you do↵not desire that.▽↵Isn't that right...?
+    [E002-0368] Narration | JP: カヲルの周りを漂う赤い光を最初に、↵地球の全体から赤い光が↵初号機をめがけて流れていく。 | EN: Starting with the red↵light drifting around↵Kaworu, red light flows▽↵from the whole earth↵toward Unit-01.
+    [E002-0369] Kaworu | JP: 人の心は人にしか開けない。▽↵僕の役目は終ったよ…。↵リリス…、↵これでいいかい？ | EN: A human heart can only↵be opened by a human.▽↵My role is over...↵Lilith... is this alright?
+THE ROW:
+    JP: …リリス、↵…そうか、僕は許されるのか。▽↵ありがとう、リリン…。
+    EN: ...Lilith... I see,↵will I be forgiven?▽↵Thank you, Lilin...
+rows after it:
+    [E002-0381] Narration | JP: 最後の赤い光が初号機へと↵消えていった。▽↵人々の心は補完され、↵安らぎの中に、永遠の刻を↵生きる事になるだろう…。 | EN: The last red light↵faded into Unit-01.▽↵People's hearts are complemented,↵and they will continue to↵live in peace for eternity...
+    [E002-0384] Rei | JP: ありがとう。↵あなたが教えてくれた。▽↵それは、夢…、▽↵それは、涙…、▽↵それは、痛み…、▽↵それは、安らぎ…。▽↵あなたと共に、↵みんなここにあるわ…。 | EN: Thank you. You taught me.▽↵It is, a dream...▽↵It is, tears...▽↵It is, pain...▽↵It is, peace...▽↵Together with you,↵everyone is here...
+    [E002-0387] Rei | JP: ありがとう…。 | EN: Thank you...
+first reviewer says (wrong_meaning, confidence low): そうか、僕は許されるのか is a realization ("I see, so I am forgiven"), followed by thanks. The English turns it into an open question "will I be forgiven?".
+first reviewer's suggested English: ...Lilith... I see,↵so I am forgiven.▽↵Thank you, Lilin...
+
+=== FINDING 6 ===
+id: E003-0020    kind: Ending    scene: E003 父と子の和解エンディング    speaker: Gendo
+rows before it:
+    [E003-0017] Shinji | JP: あの、レバーの甘辛煮とね、↵ネギ味噌巻卵焼き。↵…僕が作ったんだ。 | EN: Um, sweet and savory liver, and↵rolled omelets with green onion↵miso. ...I made them myself.
+    [E003-0018] Gendo | JP: そうか。 | EN: I see.
+    [E003-0019] Shinji | JP: 美味しくない…？ | EN: Isn't it good...?
+THE ROW:
+    JP: いや。
+    EN: No.
+rows after it:
+    [E003-0021] Shinji | JP: アハ…、よかった…。 | EN: Aha... good...
+    [E003-0025] Shinji | JP: 父さん、ビール…？ | EN: Father, beer...?
+    [E003-0026] Shinji | JP: 何か、↵父さんがビール飲むところなんて↵初めて見た…。▽↵やっぱり美味しいんだ、↵ミサトさんも一日に何本も↵飲んでたもんな…。 | EN: It's kind of... the first time↵I've ever seen you drinking↵beer... It really is good, then.▽↵Misato-san drinks several↵cans a day, too...
+first reviewer says (wrong_meaning, confidence medium): Shinji asks 美味しくない…？ and Gendo's いや means "No (it's not bad)", i.e. it tastes fine, which is why Shinji is relieved. In English "Isn't it good?" / "No." reads as Gendo saying it is not good.
+first reviewer's suggested English: It's good.
+
+=== FINDING 7 ===
+id: E004-0111    kind: Ending    scene: E004     speaker: Maya
+rows before it:
+    [E004-0102] Kensuke | JP: 綾波…？ | EN: Ayanami...?
+    [E004-0103] Kaworu | JP: ファースト…。 | EN: First...
+    [E004-0107] Rei | JP: かえるの、みんな…。↵そして、また巡り会うの。 | EN: We are returning, everyone...↵And then, we will meet again.
+THE ROW:
+    JP: …！？▽↵そんな、倒したはずの↵エヴァシリーズが…。▽↵エヴァシリーズ、Σ機関を解放。↵これは、セカンドインパクトの↵初期現象と同じだわ！！▽↵アンチΑΤフィールド、↵物質化します。
+    EN: ...!?▽↵Impossible, the Eva series↵I should have defeated...▽↵Eva series, Σ Engine released.↵This is the same as the initial↵Second Impact phenomena!!▽↵Anti-A.T. Field, materializing.
+rows after it:
+    [E004-0112] Hyuga | JP: …！？▽↵倒したはずのエヴァシリーズが…。▽↵エヴァシリーズ、Σ機関を解放。↵これは、セカンドインパクトの↵初期現象と同じだ！！▽↵アンチΑΤフィールド、↵物質化します。 | EN: ...!?▽↵The Eva series I↵should have defeated...▽↵Eva series, Σ Engine released.↵This is the same as the initial↵Second Impact phenomena!!▽↵Anti-A.T. Field, materializing.
+    [E004-0113] Aoba | JP: …！？▽↵まさか、倒したはずの↵エヴァシリーズが…。▽↵エヴァシリーズ、Σ機関を解放。↵セカンドインパクトの初期現象と↵同じ現象が起こっています！！▽↵アンチΑΤフィールド、物質化！ | EN: ...!? No way, the Eva series↵I should have defeated... Eva↵series, Σ Engine released.▽↵The same phenomenon as the initial↵Second Impact is occurring!!↵Anti-A.T. Field, materializing!
+    [E004-0114] Staff (female) | JP: …！？▽↵そんな、倒したはずの↵エヴァシリーズが…。▽↵エヴァシリーズ、↵Σ機関を解放します！▽↵これは、セカンドインパクトの初期↵現象と同じ事が起きています！！▽↵エヴァシリーズ、Σ機関を解放。↵アンチΑΤフィールド、↵物質化します。 | EN: ...!?▽↵Impossible, the Eva series↵I should have defeated...▽↵Eva series, releasing↵the Σ Engine!▽↵The same thing as the↵Second Impact's initial↵phenomena is happening!!▽↵Eva series, S2 Engine released.↵Anti-A.T. Field, materializing.
+first reviewer says (wrong_meaning, confidence medium): 倒したはずの means 'which we supposedly defeated'; 'the Eva series I should have defeated' reads as 'that I ought to have defeated (but didn't)', implying the defeat never happened.
+first reviewer's suggested English: ...!?▽↵Impossible, the Eva series↵we defeated...▽↵Eva series, Σ Engine released.↵This is the same as the initial↵Second Impact phenomena!!▽↵Anti-A.T. Field, materializing.
+
+=== FINDING 8 ===
+id: E004-0112    kind: Ending    scene: E004     speaker: Hyuga
+rows before it:
+    [E004-0103] Kaworu | JP: ファースト…。 | EN: First...
+    [E004-0107] Rei | JP: かえるの、みんな…。↵そして、また巡り会うの。 | EN: We are returning, everyone...↵And then, we will meet again.
+    [E004-0111] Maya | JP: …！？▽↵そんな、倒したはずの↵エヴァシリーズが…。▽↵エヴァシリーズ、Σ機関を解放。↵これは、セカンドインパクトの↵初期現象と同じだわ！！▽↵アンチΑΤフィールド、↵物質化します。 | EN: ...!?▽↵Impossible, the Eva series↵I should have defeated...▽↵Eva series, Σ Engine released.↵This is the same as the initial↵Second Impact phenomena!!▽↵Anti-A.T. Field, materializing.
+THE ROW:
+    JP: …！？▽↵倒したはずのエヴァシリーズが…。▽↵エヴァシリーズ、Σ機関を解放。↵これは、セカンドインパクトの↵初期現象と同じだ！！▽↵アンチΑΤフィールド、↵物質化します。
+    EN: ...!?▽↵The Eva series I↵should have defeated...▽↵Eva series, Σ Engine released.↵This is the same as the initial↵Second Impact phenomena!!▽↵Anti-A.T. Field, materializing.
+rows after it:
+    [E004-0113] Aoba | JP: …！？▽↵まさか、倒したはずの↵エヴァシリーズが…。▽↵エヴァシリーズ、Σ機関を解放。↵セカンドインパクトの初期現象と↵同じ現象が起こっています！！▽↵アンチΑΤフィールド、物質化！ | EN: ...!? No way, the Eva series↵I should have defeated... Eva↵series, Σ Engine released.▽↵The same phenomenon as the initial↵Second Impact is occurring!!↵Anti-A.T. Field, materializing!
+    [E004-0114] Staff (female) | JP: …！？▽↵そんな、倒したはずの↵エヴァシリーズが…。▽↵エヴァシリーズ、↵Σ機関を解放します！▽↵これは、セカンドインパクトの初期↵現象と同じ事が起きています！！▽↵エヴァシリーズ、Σ機関を解放。↵アンチΑΤフィールド、↵物質化します。 | EN: ...!?▽↵Impossible, the Eva series↵I should have defeated...▽↵Eva series, releasing↵the Σ Engine!▽↵The same thing as the↵Second Impact's initial↵phenomena is happening!!▽↵Eva series, S2 Engine released.↵Anti-A.T. Field, materializing.
+    [E004-0125] Maya | JP: アンチΑΤフィールド、↵臨界点を突破！▽↵このままでは、個体生命の形が↵維持できません！ | EN: Anti-A.T. Field,↵critical point breached!▽↵At this rate, individual life↵forms cannot be maintained!
+first reviewer says (wrong_meaning, confidence medium): 倒したはずの means 'which we supposedly defeated'; 'I should have defeated' reads as a failure to defeat them.
+first reviewer's suggested English: ...!?▽↵The Eva series we↵already defeated...▽↵Eva series, Σ Engine released.↵This is the same as the initial↵Second Impact phenomena!!▽↵Anti-A.T. Field, materializing.
+
+=== FINDING 9 ===
+id: E004-0113    kind: Ending    scene: E004     speaker: Aoba
+rows before it:
+    [E004-0107] Rei | JP: かえるの、みんな…。↵そして、また巡り会うの。 | EN: We are returning, everyone...↵And then, we will meet again.
+    [E004-0111] Maya | JP: …！？▽↵そんな、倒したはずの↵エヴァシリーズが…。▽↵エヴァシリーズ、Σ機関を解放。↵これは、セカンドインパクトの↵初期現象と同じだわ！！▽↵アンチΑΤフィールド、↵物質化します。 | EN: ...!?▽↵Impossible, the Eva series↵I should have defeated...▽↵Eva series, Σ Engine released.↵This is the same as the initial↵Second Impact phenomena!!▽↵Anti-A.T. Field, materializing.
+    [E004-0112] Hyuga | JP: …！？▽↵倒したはずのエヴァシリーズが…。▽↵エヴァシリーズ、Σ機関を解放。↵これは、セカンドインパクトの↵初期現象と同じだ！！▽↵アンチΑΤフィールド、↵物質化します。 | EN: ...!?▽↵The Eva series I↵should have defeated...▽↵Eva series, Σ Engine released.↵This is the same as the initial↵Second Impact phenomena!!▽↵Anti-A.T. Field, materializing.
+THE ROW:
+    JP: …！？▽↵まさか、倒したはずの↵エヴァシリーズが…。▽↵エヴァシリーズ、Σ機関を解放。↵セカンドインパクトの初期現象と↵同じ現象が起こっています！！▽↵アンチΑΤフィールド、物質化！
+    EN: ...!? No way, the Eva series↵I should have defeated... Eva↵series, Σ Engine released.▽↵The same phenomenon as the initial↵Second Impact is occurring!!↵Anti-A.T. Field, materializing!
+rows after it:
+    [E004-0114] Staff (female) | JP: …！？▽↵そんな、倒したはずの↵エヴァシリーズが…。▽↵エヴァシリーズ、↵Σ機関を解放します！▽↵これは、セカンドインパクトの初期↵現象と同じ事が起きています！！▽↵エヴァシリーズ、Σ機関を解放。↵アンチΑΤフィールド、↵物質化します。 | EN: ...!?▽↵Impossible, the Eva series↵I should have defeated...▽↵Eva series, releasing↵the Σ Engine!▽↵The same thing as the↵Second Impact's initial↵phenomena is happening!!▽↵Eva series, S2 Engine released.↵Anti-A.T. Field, materializing.
+    [E004-0125] Maya | JP: アンチΑΤフィールド、↵臨界点を突破！▽↵このままでは、個体生命の形が↵維持できません！ | EN: Anti-A.T. Field,↵critical point breached!▽↵At this rate, individual life↵forms cannot be maintained!
+    [E004-0126] Hyuga | JP: アンチΑΤフィールド、↵臨界点を突破！▽↵このままでは、個体生命の形が↵維持できません！ | EN: Anti-A.T. Field,↵critical point breached!▽↵At this rate, individual life↵forms cannot be maintained!
+first reviewer says (wrong_meaning, confidence medium): 倒したはずの means 'which we supposedly defeated'; 'I should have defeated' reads as a failure to defeat them.
+first reviewer's suggested English: ...!? No way, the Eva series↵we defeated... Eva↵series, Σ Engine released.▽↵The same phenomenon as the initial↵Second Impact is occurring!!↵Anti-A.T. Field, materializing!
+
+=== FINDING 10 ===
+id: E004-0114    kind: Ending    scene: E004     speaker: Staff (female)
+rows before it:
+    [E004-0111] Maya | JP: …！？▽↵そんな、倒したはずの↵エヴァシリーズが…。▽↵エヴァシリーズ、Σ機関を解放。↵これは、セカンドインパクトの↵初期現象と同じだわ！！▽↵アンチΑΤフィールド、↵物質化します。 | EN: ...!?▽↵Impossible, the Eva series↵I should have defeated...▽↵Eva series, Σ Engine released.↵This is the same as the initial↵Second Impact phenomena!!▽↵Anti-A.T. Field, materializing.
+    [E004-0112] Hyuga | JP: …！？▽↵倒したはずのエヴァシリーズが…。▽↵エヴァシリーズ、Σ機関を解放。↵これは、セカンドインパクトの↵初期現象と同じだ！！▽↵アンチΑΤフィールド、↵物質化します。 | EN: ...!?▽↵The Eva series I↵should have defeated...▽↵Eva series, Σ Engine released.↵This is the same as the initial↵Second Impact phenomena!!▽↵Anti-A.T. Field, materializing.
+    [E004-0113] Aoba | JP: …！？▽↵まさか、倒したはずの↵エヴァシリーズが…。▽↵エヴァシリーズ、Σ機関を解放。↵セカンドインパクトの初期現象と↵同じ現象が起こっています！！▽↵アンチΑΤフィールド、物質化！ | EN: ...!? No way, the Eva series↵I should have defeated... Eva↵series, Σ Engine released.▽↵The same phenomenon as the initial↵Second Impact is occurring!!↵Anti-A.T. Field, materializing!
+THE ROW:
+    JP: …！？▽↵そんな、倒したはずの↵エヴァシリーズが…。▽↵エヴァシリーズ、↵Σ機関を解放します！▽↵これは、セカンドインパクトの初期↵現象と同じ事が起きています！！▽↵エヴァシリーズ、Σ機関を解放。↵アンチΑΤフィールド、↵物質化します。
+    EN: ...!?▽↵Impossible, the Eva series↵I should have defeated...▽↵Eva series, releasing↵the Σ Engine!▽↵The same thing as the↵Second Impact's initial↵phenomena is happening!!▽↵Eva series, S2 Engine released.↵Anti-A.T. Field, materializing.
+rows after it:
+    [E004-0125] Maya | JP: アンチΑΤフィールド、↵臨界点を突破！▽↵このままでは、個体生命の形が↵維持できません！ | EN: Anti-A.T. Field,↵critical point breached!▽↵At this rate, individual life↵forms cannot be maintained!
+    [E004-0126] Hyuga | JP: アンチΑΤフィールド、↵臨界点を突破！▽↵このままでは、個体生命の形が↵維持できません！ | EN: Anti-A.T. Field,↵critical point breached!▽↵At this rate, individual life↵forms cannot be maintained!
+    [E004-0127] Aoba | JP: アンチΑΤフィールド、↵臨界点を突破！▽↵このままでは、個体生命の形が↵維持できません！ | EN: Anti-A.T. Field,↵critical point breached!▽↵At this rate, individual life↵forms cannot be maintained!
+first reviewer says (wrong_meaning, confidence medium): 倒したはずの means 'which we supposedly defeated'; 'I should have defeated' reads as a failure to defeat them.
+first reviewer's suggested English: ...!?▽↵Impossible, the Eva series↵we defeated...▽↵Eva series, releasing↵the Σ Engine!▽↵The same thing as the↵Second Impact's initial↵phenomena is happening!!▽↵Eva series, S2 Engine released.↵Anti-A.T. Field, materializing.
+
+=== FINDING 11 ===
+id: E004-0234    kind: Ending    scene: E004     speaker: Ritsuko
+rows before it:
+    [E004-0226] Ritsuko | JP: …あ。 | EN: ...Ah.
+    [E004-0230] Maya | JP: …あれ、何でこんなところに？ | EN: ...Huh, why am I here?
+    [E004-0233] Maya | JP: …えっ？↵そ、そんなはず…。 | EN: ...Eh? T-that shouldn't↵be possible...
+THE ROW:
+    JP: 期待してるわよ、↵あなたの卒業論文を見て↵採用させてもらったの。
+    EN: I'm counting on you. I↵adopted you after looking↵at your graduation thesis.
+rows after it:
+    [E004-0235] Maya | JP: ハイ、頑張ります！！ | EN: Yes, I'll do my best!!
+    [E004-0236] Maya | JP: センパイ…って、↵呼んでもいいですか？ | EN: Senpai... may I call you that?
+    [E004-0237] Maya | JP: あれは、私だわ…。↵ココに入ったばかりの私…。▽↵夢？↵何が、何が起こってるの…？ | EN: That's me... The me↵who just joined...▽↵A dream? What, what↵is happening...?
+first reviewer says (wrong_meaning, confidence medium): 採用させてもらった means Ritsuko hired/recruited Maya after reading her graduation thesis; 'adopted you' suggests adopting a person.
+first reviewer's suggested English: I'm counting on you. I↵hired you after reading↵your graduation thesis.
+
+=== FINDING 12 ===
+id: E004-0387    kind: Ending    scene: E004     speaker: Kaworu
+rows before it:
+    [E004-0379] Kaworu | JP: そしてリリス、↵君はそれを願ってはいない。▽↵そうだろう…？ | EN: And Lilith, you do↵not desire that.▽↵Isn't that right...?
+    [E004-0383] Narration | JP: カヲルの周りを漂う赤い光を最初に、↵地球の全体から赤い光が↵初号機をめがけて流れていく。 | EN: Starting with the red↵light drifting around↵Kaworu, red light flows▽↵from the whole earth↵toward Unit-01.
+    [E004-0384] Kaworu | JP: 人の心は人にしか開けない。▽↵僕の役目は終ったよ…。↵リリス…、↵これでいいかい？ | EN: A human heart can only↵be opened by a human.▽↵My role is over...↵Lilith... is this alright?
+THE ROW:
+    JP: …リリス、↵…そうか、僕は許されるのか。▽↵ありがとう、リリン…。
+    EN: ...Lilith... I see,↵will I be forgiven?▽↵Thank you, Lilin...
+rows after it:
+    [E004-0395] Rei | JP: ありがとう。↵あなたが教えてくれた。▽↵それは、夢…、▽↵それは、涙…、▽↵それは、痛み…、▽↵それは、安らぎ…。▽↵あなたと共に、↵みんなここにあるわ…。 | EN: Thank you. You taught me.▽↵It is, a dream...▽↵It is, tears...▽↵It is, pain...▽↵It is, peace...▽↵Together with you,↵everyone is here...
+    [E004-0398] Rei | JP: ありがとう…。 | EN: Thank you...
+first reviewer says (wrong_meaning, confidence medium): After そうか, 僕は許されるのか is Kaworu's realization 'so I am forgiven' (followed by his thanks); the English turns it back into an open question 'will I be forgiven?'.
+first reviewer's suggested English: ...Lilith... I see,↵so I am forgiven.▽↵Thank you, Lilin...
+
+=== FINDING 13 ===
+id: DRAFT-BA017-0002    kind: Draft or test    scene: BA017 アンビリカルケーブルを切断した時（ＮＰＣ時）    speaker: Maya
+THE ROW:
+    JP: エヴァ初号機のアンビリカル↵ケーブル、切断しました！↵内部電源、活動限界に入ります！
+    EN: Unit-01 umbilical cable, severed!↵Internal power, limit reached!
+rows after it:
+    [DRAFT-BA017-0003] Staff (female) | JP: エヴァ初号機のアンビリカル↵ケーブル、切断しました！↵内部電源、活動限界に入ります！ | EN: Unit-01 umbilical cable, severed!↵Internal power, limit reached!
+    [DRAFT-BA017-0007] Maya | JP: エヴァ弐号機のアンビリカル↵ケーブル、切断しました！↵内部電源、活動限界に入ります！ | EN: Unit-02 umbilical cable, severed!↵Internal power, limit reached!
+    [DRAFT-BA017-0008] Staff (female) | JP: エヴァ弐号機のアンビリカル↵ケーブル、切断しました！↵内部電源、活動限界に入ります！ | EN: Unit-02 umbilical cable, severed!↵Internal power, limit reached!
+first reviewer says (wrong_meaning, confidence medium): 活動限界に入ります means the unit is switching to internal power and its activation-limit countdown is starting; 'limit reached' says it has already run out.
+first reviewer's suggested English: Unit-01 umbilical cable, severed!↵Internal power, activation limit countdown!
+
+=== FINDING 14 ===
+id: DRAFT-BA017-0007    kind: Draft or test    scene: BA017 アンビリカルケーブルを切断した時（ＮＰＣ時）    speaker: Maya
+rows before it:
+    [DRAFT-BA017-0002] Maya | JP: エヴァ初号機のアンビリカル↵ケーブル、切断しました！↵内部電源、活動限界に入ります！ | EN: Unit-01 umbilical cable, severed!↵Internal power, limit reached!
+    [DRAFT-BA017-0003] Staff (female) | JP: エヴァ初号機のアンビリカル↵ケーブル、切断しました！↵内部電源、活動限界に入ります！ | EN: Unit-01 umbilical cable, severed!↵Internal power, limit reached!
+THE ROW:
+    JP: エヴァ弐号機のアンビリカル↵ケーブル、切断しました！↵内部電源、活動限界に入ります！
+    EN: Unit-02 umbilical cable, severed!↵Internal power, limit reached!
+rows after it:
+    [DRAFT-BA017-0008] Staff (female) | JP: エヴァ弐号機のアンビリカル↵ケーブル、切断しました！↵内部電源、活動限界に入ります！ | EN: Unit-02 umbilical cable, severed!↵Internal power, limit reached!
+    [DRAFT-BA017-0012] Maya | JP: エヴァ零号機のアンビリカル↵ケーブル、切断しました！↵内部電源、活動限界に入ります！ | EN: Unit-00 umbilical cable, severed!↵Internal power, limit reached!
+    [DRAFT-BA017-0013] Staff (female) | JP: エヴァ零号機のアンビリカル↵ケーブル、切断しました！↵内部電源、活動限界に入ります！ | EN: Unit-00 umbilical cable, severed!↵Internal power, limit reached!
+first reviewer says (wrong_meaning, confidence medium): Same as BA017-0002: the activation-limit countdown starts; the English says the limit has been reached.
+first reviewer's suggested English: Unit-02 umbilical cable, severed!↵Internal power, activation limit countdown!
+
+=== FINDING 15 ===
+id: DRAFT-BA017-0012    kind: Draft or test    scene: BA017 アンビリカルケーブルを切断した時（ＮＰＣ時）    speaker: Maya
+rows before it:
+    [DRAFT-BA017-0003] Staff (female) | JP: エヴァ初号機のアンビリカル↵ケーブル、切断しました！↵内部電源、活動限界に入ります！ | EN: Unit-01 umbilical cable, severed!↵Internal power, limit reached!
+    [DRAFT-BA017-0007] Maya | JP: エヴァ弐号機のアンビリカル↵ケーブル、切断しました！↵内部電源、活動限界に入ります！ | EN: Unit-02 umbilical cable, severed!↵Internal power, limit reached!
+    [DRAFT-BA017-0008] Staff (female) | JP: エヴァ弐号機のアンビリカル↵ケーブル、切断しました！↵内部電源、活動限界に入ります！ | EN: Unit-02 umbilical cable, severed!↵Internal power, limit reached!
+THE ROW:
+    JP: エヴァ零号機のアンビリカル↵ケーブル、切断しました！↵内部電源、活動限界に入ります！
+    EN: Unit-00 umbilical cable, severed!↵Internal power, limit reached!
+rows after it:
+    [DRAFT-BA017-0013] Staff (female) | JP: エヴァ零号機のアンビリカル↵ケーブル、切断しました！↵内部電源、活動限界に入ります！ | EN: Unit-00 umbilical cable, severed!↵Internal power, limit reached!
+    [DRAFT-BA017-0017] Maya | JP: エヴァ参号機のアンビリカル↵ケーブル、切断しました！↵内部電源、活動限界に入ります！ | EN: Unit-03 umbilical cable, severed!↵Internal power, limit reached!
+    [DRAFT-BA017-0018] Staff (female) | JP: エヴァ参号機のアンビリカル↵ケーブル、切断しました！↵内部電源、活動限界に入ります！ | EN: Unit-03 umbilical cable, severed!↵Internal power, limit reached!
+first reviewer says (wrong_meaning, confidence medium): Same as BA017-0002: the activation-limit countdown starts; the English says the limit has been reached.
+first reviewer's suggested English: Unit-00 umbilical cable, severed!↵Internal power, activation limit countdown!
+
+=== FINDING 16 ===
+id: DRAFT-BA017-0017    kind: Draft or test    scene: BA017 アンビリカルケーブルを切断した時（ＮＰＣ時）    speaker: Maya
+rows before it:
+    [DRAFT-BA017-0008] Staff (female) | JP: エヴァ弐号機のアンビリカル↵ケーブル、切断しました！↵内部電源、活動限界に入ります！ | EN: Unit-02 umbilical cable, severed!↵Internal power, limit reached!
+    [DRAFT-BA017-0012] Maya | JP: エヴァ零号機のアンビリカル↵ケーブル、切断しました！↵内部電源、活動限界に入ります！ | EN: Unit-00 umbilical cable, severed!↵Internal power, limit reached!
+    [DRAFT-BA017-0013] Staff (female) | JP: エヴァ零号機のアンビリカル↵ケーブル、切断しました！↵内部電源、活動限界に入ります！ | EN: Unit-00 umbilical cable, severed!↵Internal power, limit reached!
+THE ROW:
+    JP: エヴァ参号機のアンビリカル↵ケーブル、切断しました！↵内部電源、活動限界に入ります！
+    EN: Unit-03 umbilical cable, severed!↵Internal power, limit reached!
+rows after it:
+    [DRAFT-BA017-0018] Staff (female) | JP: エヴァ参号機のアンビリカル↵ケーブル、切断しました！↵内部電源、活動限界に入ります！ | EN: Unit-03 umbilical cable, severed!↵Internal power, limit reached!
+    [DRAFT-BA017-0022] Maya | JP: エヴァ四号機のアンビリカル↵ケーブル、切断しました！↵内部電源、活動限界に入ります！ | EN: Unit-04 umbilical cable, severed!↵Internal power, limit reached!
+    [DRAFT-BA017-0023] Staff (female) | JP: エヴァ四号機のアンビリカル↵ケーブル、切断しました！↵内部電源、活動限界に入ります！ | EN: Unit-04 umbilical cable, severed!↵Internal power, limit reached!
+first reviewer says (wrong_meaning, confidence medium): Same as BA017-0002: the activation-limit countdown starts; the English says the limit has been reached.
+first reviewer's suggested English: Unit-03 umbilical cable, severed!↵Internal power, activation limit countdown!
+
+=== FINDING 17 ===
+id: DRAFT-BA017-0022    kind: Draft or test    scene: BA017 アンビリカルケーブルを切断した時（ＮＰＣ時）    speaker: Maya
+rows before it:
+    [DRAFT-BA017-0013] Staff (female) | JP: エヴァ零号機のアンビリカル↵ケーブル、切断しました！↵内部電源、活動限界に入ります！ | EN: Unit-00 umbilical cable, severed!↵Internal power, limit reached!
+    [DRAFT-BA017-0017] Maya | JP: エヴァ参号機のアンビリカル↵ケーブル、切断しました！↵内部電源、活動限界に入ります！ | EN: Unit-03 umbilical cable, severed!↵Internal power, limit reached!
+    [DRAFT-BA017-0018] Staff (female) | JP: エヴァ参号機のアンビリカル↵ケーブル、切断しました！↵内部電源、活動限界に入ります！ | EN: Unit-03 umbilical cable, severed!↵Internal power, limit reached!
+THE ROW:
+    JP: エヴァ四号機のアンビリカル↵ケーブル、切断しました！↵内部電源、活動限界に入ります！
+    EN: Unit-04 umbilical cable, severed!↵Internal power, limit reached!
+rows after it:
+    [DRAFT-BA017-0023] Staff (female) | JP: エヴァ四号機のアンビリカル↵ケーブル、切断しました！↵内部電源、活動限界に入ります！ | EN: Unit-04 umbilical cable, severed!↵Internal power, limit reached!
+    [DRAFT-BA017-0027] Maya | JP: エヴァ両機のアンビリカル↵ケーブル、切断しました！↵内部電源、活動限界に入ります！ | EN: Both Evas umbilical↵cable, severed! Internal↵power, limit reached!
+    [DRAFT-BA017-0028] Staff (female) | JP: エヴァ両機のアンビリカル↵ケーブル、切断しました！↵内部電源、活動限界に入ります！ | EN: Both Evas umbilical↵cable, severed! Internal↵power, limit reached!
+first reviewer says (wrong_meaning, confidence medium): Same as BA017-0002: the activation-limit countdown starts; the English says the limit has been reached.
+first reviewer's suggested English: Unit-04 umbilical cable, severed!↵Internal power, activation limit countdown!
+
+=== FINDING 18 ===
+id: DRAFT-BA017-0027    kind: Draft or test    scene: BA017 アンビリカルケーブルを切断した時（ＮＰＣ時）    speaker: Maya
+rows before it:
+    [DRAFT-BA017-0018] Staff (female) | JP: エヴァ参号機のアンビリカル↵ケーブル、切断しました！↵内部電源、活動限界に入ります！ | EN: Unit-03 umbilical cable, severed!↵Internal power, limit reached!
+    [DRAFT-BA017-0022] Maya | JP: エヴァ四号機のアンビリカル↵ケーブル、切断しました！↵内部電源、活動限界に入ります！ | EN: Unit-04 umbilical cable, severed!↵Internal power, limit reached!
+    [DRAFT-BA017-0023] Staff (female) | JP: エヴァ四号機のアンビリカル↵ケーブル、切断しました！↵内部電源、活動限界に入ります！ | EN: Unit-04 umbilical cable, severed!↵Internal power, limit reached!
+THE ROW:
+    JP: エヴァ両機のアンビリカル↵ケーブル、切断しました！↵内部電源、活動限界に入ります！
+    EN: Both Evas umbilical↵cable, severed! Internal↵power, limit reached!
+rows after it:
+    [DRAFT-BA017-0028] Staff (female) | JP: エヴァ両機のアンビリカル↵ケーブル、切断しました！↵内部電源、活動限界に入ります！ | EN: Both Evas umbilical↵cable, severed! Internal↵power, limit reached!
+first reviewer says (wrong_meaning, confidence medium): Same as BA017-0002: the activation-limit countdown starts; the English says the limit has been reached.
+first reviewer's suggested English: Both Evas umbilical↵cable, severed! Internal↵power, limit countdown!
+
+=== FINDING 19 ===
+id: DRAFT-BS999-0047    kind: Draft or test    scene: BS999     speaker: Misato
+rows before it:
+    [DRAFT-BS999-0044] Gendo | JP: はじまったな…。↵全ては、これからだ。 | EN: It has begun....↵Everything is from now on.
+    [DRAFT-BS999-0045] Aoba | JP: 目標、ゼロエリアを突破！↵ジオフロントに向かっています！ | EN: Target passed Zero Area!↵Heading for the Geofront!
+    [DRAFT-BS999-0046] Staff (male) | JP: 目標、ゼロエリアを突破！↵ジオフロントに向かっています！ | EN: Target passed Zero Area!↵Heading for the Geofront!
+THE ROW:
+    JP: エヴァは、リニアレールから↵ジオフロントまで撤退！↵迎撃態勢を取って！
+    EN: Evas, retreat from the↵linear rail to the Geofront!↵Take interception formation!
+rows after it:
+    [DRAFT-BS999-0048] Fuyutsuki | JP: エヴァは、リニアレールから↵ジオフロントまで撤退！↵迎撃態勢を取れ！ | EN: Evas, retreat from the↵linear rail to the Geofront!↵Take interception formation!
+    [DRAFT-BS999-0049] Staff (female) | JP: エヴァは、リニアレールから↵ジオフロントまで撤退、↵急いで迎撃にまわってください！ | EN: Evas, retreat from the↵linear rail to the Geofront,↵hurry to intercept!
+    [DRAFT-BS999-0050] Aoba | JP: 目標、ネルフ本部に侵入。↵すぐに、ここまで来ます！ | EN: Target entered NERV HQ.↵It's coming here, now!
+first reviewer says (wrong_meaning, confidence low): リニアレールからジオフロントまで撤退 means withdraw to the Geofront by way of the linear rail; 'retreat from the linear rail' suggests the Evas are on the rail and must leave it.
+first reviewer's suggested English: Evas, retreat to the Geofront↵via the linear rail!↵Take interception formation!
+
+=== FINDING 20 ===
+id: DRAFT-BS999-0048    kind: Draft or test    scene: BS999     speaker: Fuyutsuki
+rows before it:
+    [DRAFT-BS999-0045] Aoba | JP: 目標、ゼロエリアを突破！↵ジオフロントに向かっています！ | EN: Target passed Zero Area!↵Heading for the Geofront!
+    [DRAFT-BS999-0046] Staff (male) | JP: 目標、ゼロエリアを突破！↵ジオフロントに向かっています！ | EN: Target passed Zero Area!↵Heading for the Geofront!
+    [DRAFT-BS999-0047] Misato | JP: エヴァは、リニアレールから↵ジオフロントまで撤退！↵迎撃態勢を取って！ | EN: Evas, retreat from the↵linear rail to the Geofront!↵Take interception formation!
+THE ROW:
+    JP: エヴァは、リニアレールから↵ジオフロントまで撤退！↵迎撃態勢を取れ！
+    EN: Evas, retreat from the↵linear rail to the Geofront!↵Take interception formation!
+rows after it:
+    [DRAFT-BS999-0049] Staff (female) | JP: エヴァは、リニアレールから↵ジオフロントまで撤退、↵急いで迎撃にまわってください！ | EN: Evas, retreat from the↵linear rail to the Geofront,↵hurry to intercept!
+    [DRAFT-BS999-0050] Aoba | JP: 目標、ネルフ本部に侵入。↵すぐに、ここまで来ます！ | EN: Target entered NERV HQ.↵It's coming here, now!
+    [DRAFT-BS999-0051] Staff (male) | JP: 目標、ネルフ本部に侵入。↵すぐに、ここまで来ます！ | EN: Target entered NERV HQ.↵It's coming here, now!
+first reviewer says (wrong_meaning, confidence low): Same as BS999-0047: the linear rail is the route of retreat, not the place being left.
+first reviewer's suggested English: Evas, retreat to the Geofront↵via the linear rail!↵Take interception formation!
+
+=== FINDING 21 ===
+id: DRAFT-BS999-0049    kind: Draft or test    scene: BS999     speaker: Staff (female)
+rows before it:
+    [DRAFT-BS999-0046] Staff (male) | JP: 目標、ゼロエリアを突破！↵ジオフロントに向かっています！ | EN: Target passed Zero Area!↵Heading for the Geofront!
+    [DRAFT-BS999-0047] Misato | JP: エヴァは、リニアレールから↵ジオフロントまで撤退！↵迎撃態勢を取って！ | EN: Evas, retreat from the↵linear rail to the Geofront!↵Take interception formation!
+    [DRAFT-BS999-0048] Fuyutsuki | JP: エヴァは、リニアレールから↵ジオフロントまで撤退！↵迎撃態勢を取れ！ | EN: Evas, retreat from the↵linear rail to the Geofront!↵Take interception formation!
+THE ROW:
+    JP: エヴァは、リニアレールから↵ジオフロントまで撤退、↵急いで迎撃にまわってください！
+    EN: Evas, retreat from the↵linear rail to the Geofront,↵hurry to intercept!
+rows after it:
+    [DRAFT-BS999-0050] Aoba | JP: 目標、ネルフ本部に侵入。↵すぐに、ここまで来ます！ | EN: Target entered NERV HQ.↵It's coming here, now!
+    [DRAFT-BS999-0051] Staff (male) | JP: 目標、ネルフ本部に侵入。↵すぐに、ここまで来ます！ | EN: Target entered NERV HQ.↵It's coming here, now!
+    [DRAFT-BS999-0052] Misato | JP: 総員、本部から撤退！！ | EN: All personnel, retreat from HQ!!
+first reviewer says (wrong_meaning, confidence low): Same as BS999-0047: the linear rail is the route of retreat, not the place being left.
+first reviewer's suggested English: Evas, retreat to the Geofront↵via the linear rail,↵hurry to intercept!
+
+=== FINDING 22 ===
+id: DRAFT-BS999-0239    kind: Draft or test    scene: BS999     speaker: Misato
+rows before it:
+    [DRAFT-BS999-0236] Misato | JP: シンジ君！ | EN: Shinji-kun!
+    [DRAFT-BS999-0237] Fuyutsuki | JP: 初号機パイロットが…！ | EN: The Unit-01 pilot is...!
+    [DRAFT-BS999-0238] Shinji | JP: 父さん！↵父さんはトウジを殺そうとしたんだ！▽↵この僕の手で！ | EN: Father! Father tried to kill Toji!▽↵With these hands of mine!
+THE ROW:
+    JP: でも、シンジ君。↵ああしなければ、↵あなたがやられていたわ！
+    EN: But, Shinji-kun. If you↵hadn't done that, you would↵have been the one defeated!
+rows after it:
+    [DRAFT-BS999-0240] Fuyutsuki | JP: 聞け！↵ああしなければ、↵キミがやられていたんだぞ！ | EN: Listen! If you hadn't↵done that, you would have↵been the one defeated!
+    [DRAFT-BS999-0241] Staff (female) | JP: しかし、ああしなければ、↵シンジ君がやられていたんですよ！ | EN: However, if he hadn't done↵that, Shinji-kun would↵have been the one defeated!
+    [DRAFT-BS999-0242] Shinji | JP: そんなの関係ないよっ！！ | EN: That doesn't matter!!
+first reviewer says (wrong_meaning, confidence medium): ああしなければ has no subject and refers to NERV switching to the Dummy System ('if that hadn't been done'). The English 'If you hadn't done that' says Shinji did it, when he is protesting that it was done against his will.
+first reviewer's suggested English: But, Shinji-kun. If we↵hadn't done that, you would↵have been the one defeated!
+
+=== FINDING 23 ===
+id: DRAFT-BS999-0240    kind: Draft or test    scene: BS999     speaker: Fuyutsuki
+rows before it:
+    [DRAFT-BS999-0237] Fuyutsuki | JP: 初号機パイロットが…！ | EN: The Unit-01 pilot is...!
+    [DRAFT-BS999-0238] Shinji | JP: 父さん！↵父さんはトウジを殺そうとしたんだ！▽↵この僕の手で！ | EN: Father! Father tried to kill Toji!▽↵With these hands of mine!
+    [DRAFT-BS999-0239] Misato | JP: でも、シンジ君。↵ああしなければ、↵あなたがやられていたわ！ | EN: But, Shinji-kun. If you↵hadn't done that, you would↵have been the one defeated!
+THE ROW:
+    JP: 聞け！↵ああしなければ、↵キミがやられていたんだぞ！
+    EN: Listen! If you hadn't↵done that, you would have↵been the one defeated!
+rows after it:
+    [DRAFT-BS999-0241] Staff (female) | JP: しかし、ああしなければ、↵シンジ君がやられていたんですよ！ | EN: However, if he hadn't done↵that, Shinji-kun would↵have been the one defeated!
+    [DRAFT-BS999-0242] Shinji | JP: そんなの関係ないよっ！！ | EN: That doesn't matter!!
+    [DRAFT-BS999-0243] Misato | JP: でも…。 | EN: But...
+first reviewer says (wrong_meaning, confidence medium): Same as 0239: ああしなければ means 'if that hadn't been done' (the Dummy System), but the English 'If you hadn't done that' makes Shinji the one who did it.
+first reviewer's suggested English: Listen! If that hadn't↵been done, you would have↵been the one defeated!
+
+=== FINDING 24 ===
+id: DRAFT-BS999-0256    kind: Draft or test    scene: BS999     speaker: Maya
+rows before it:
+    [DRAFT-BS999-0253] Misato | JP: やった！ | EN: We did it!
+    [DRAFT-BS999-0254] Fuyutsuki | JP: やったか！ | EN: Did we do it!
+    [DRAFT-BS999-0255] Staff (female) | JP: やった！ | EN: We did it!
+THE ROW:
+    JP: 何これ………………！？↵倒したはずのエヴァシリーズが！
+    EN: What is this..............!? The↵Eva series I should have defeated!
+rows after it:
+    [DRAFT-BS999-0257] Staff (female) | JP: これは………………！？↵倒したはずのエヴァシリーズが…！ | EN: This is..............!? The Eva↵series I should have defeated...!
+    [DRAFT-BS999-0258] Maya | JP: エヴァシリーズ、活動再開…。 | EN: Eva series, resuming activity...
+    [DRAFT-BS999-0259] Staff (female) | JP: エヴァシリーズ、全機、↵活動再開しました………。 | EN: Eva series, all units↵resumed activity.........
+first reviewer says (wrong_meaning, confidence medium): 倒したはずのエヴァシリーズ means 'the Eva series that should have been defeated'. The English 'I should have defeated' makes the operator the one who fought them.
+first reviewer's suggested English: What is this..............!? The↵Eva series should've been defeated!
+
+=== FINDING 25 ===
+id: DRAFT-BS999-0257    kind: Draft or test    scene: BS999     speaker: Staff (female)
+rows before it:
+    [DRAFT-BS999-0254] Fuyutsuki | JP: やったか！ | EN: Did we do it!
+    [DRAFT-BS999-0255] Staff (female) | JP: やった！ | EN: We did it!
+    [DRAFT-BS999-0256] Maya | JP: 何これ………………！？↵倒したはずのエヴァシリーズが！ | EN: What is this..............!? The↵Eva series I should have defeated!
+THE ROW:
+    JP: これは………………！？↵倒したはずのエヴァシリーズが…！
+    EN: This is..............!? The Eva↵series I should have defeated...!
+rows after it:
+    [DRAFT-BS999-0258] Maya | JP: エヴァシリーズ、活動再開…。 | EN: Eva series, resuming activity...
+    [DRAFT-BS999-0259] Staff (female) | JP: エヴァシリーズ、全機、↵活動再開しました………。 | EN: Eva series, all units↵resumed activity.........
+    [DRAFT-BS999-0260] Misato | JP: そんな………。↵ヤツらを倒す方法はないの！？ | EN: No way........ Is there↵no way to defeat them!?
+first reviewer says (wrong_meaning, confidence medium): Same as 0256: 倒したはずの means 'that should have been defeated', not 'I should have defeated'.
+first reviewer's suggested English: This is..............!? The Eva↵series should've been defeated...!
+
+=== FINDING 26 ===
+id: DRAFT-BS999-0308    kind: Draft or test    scene: BS999     speaker: Aoba
+rows before it:
+    [DRAFT-BS999-0305] Fuyutsuki | JP: レイ！ | EN: Rei!
+    [DRAFT-BS999-0306] Maya | JP: レイ！ | EN: Rei!
+    [DRAFT-BS999-0307] Hyuga | JP: レイ！↵くっそおおお…！！ | EN: Rei! Damn iiiiit...!!
+THE ROW:
+    JP: レイ！↵嘘だろぉ、レイッ！！
+    EN: Rei! That's a lie, Rei!!
+rows after it:
+    [DRAFT-BS999-0309] Ritsuko | JP: レイ！↵…馬鹿よ、私なんかのために…。 | EN: Rei! ...You fool, for the↵sake of someone like me...
+    [DRAFT-BS999-0310] Aoba | JP: ………………。▽↵スクリーン回復。↵目標、消失しました…。 | EN: ..............▽↵Screen recovered.↵Target has vanished...
+    [DRAFT-BS999-0311] Staff (male) | JP: ………………。▽↵スクリーン回復。↵目標、消失しました…。 | EN: ..............▽↵Screen recovered.↵Target has vanished...
+first reviewer says (wrong_meaning, confidence medium): 嘘だろぉ is a cry of disbelief ('No way, this can't be'), not an accusation. 'That's a lie' reads as if Aoba is calling something false.
+first reviewer's suggested English: Rei! This can't be, Rei!!
+
+=== FINDING 27 ===
+id: DRAFT-BS999-0642    kind: Draft or test    scene: BS999     speaker: Fuyutsuki
+rows before it:
+    [DRAFT-BS999-0639] Fuyutsuki | JP: 使徒が近づいた時に、↵自動迎撃する施設だ。 | EN: These are facilities that↵automatically intercept↵when an Angel gets close.
+    [DRAFT-BS999-0640] Staff (female) | JP: 使徒が接近した時に、↵自動迎撃する施設です。 | EN: These are facilities that↵automatically intercept↵when an Angel gets close.
+    [DRAFT-BS999-0641] Misato | JP: 攻撃力はエヴァに比べれば↵大した事ないけどね。▽↵で、その辺に出張ってきてる…、 | EN: Their attack power isn't much↵compared to an Eva, though.▽↵And as for the stuff↵deployed around here...
+THE ROW:
+    JP: だが、エヴァに比べれば↵大した事はない。↵時間稼ぎ程度だな。▽↵それから、↵その辺に出しゃばってきている…、
+    EN: But compared to an Eva, it's not↵much. It's just a time-waster.▽↵And as for the stuff that's↵been stepping in around here...
+rows after it:
+    [DRAFT-BS999-0643] Staff (female) | JP: 攻撃力はエヴァに比べ劣りますが、↵このビルが迎撃している間は、↵使徒を全域マップで確認出来ます。▽↵そして、その辺に配置されている…、 | EN: Their attack power is inferior↵to an Eva's, but while this↵building is intercepting,▽↵you can track the Angel on↵the Global Map. And as for the↵units deployed around there...
+    [DRAFT-BS999-0644] Misato | JP:  | EN: 
+    [DRAFT-BS999-0645] Misato | JP: 国連軍も、似たようなもんね。↵わかった？ | EN: The UN Forces are about↵the same. You got it?
+first reviewer says (wrong_meaning, confidence medium): 時間稼ぎ程度 means the facility is only good for buying time. 'A time-waster' says it is useless and wastes time.
+first reviewer's suggested English: But compared to an Eva, it's not↵much. It can only buy time.▽↵And as for the stuff that's↵been stepping in around here...
+
+=== FINDING 28 ===
+id: DRAFT-BS999-0743    kind: Draft or test    scene: BS999     speaker: Staff (male)
+rows before it:
+    [DRAFT-BS999-0740] Misato | JP: ごめんなさい…。 | EN: I'm sorry...
+    [DRAFT-BS999-0741] Maya | JP: 許して…、↵許してちょうだい…。 | EN: Forgive me...↵please forgive me...
+    [DRAFT-BS999-0742] Hyuga | JP: すまない、↵こうするしかないんだ。↵…許してくれ。 | EN: I'm sorry, there is no↵other way. ...Forgive me.
+THE ROW:
+    JP: 今、楽にするから…。
+    EN: I'll make it easier now...
+rows after it:
+    [DRAFT-BS999-0744] Shinji | JP: ねぇ…、↵僕は助かるの…？↵ねぇ…。 | EN: Hey... am I going to↵be saved...? Hey...
+    [DRAFT-BS999-0745] Asuka | JP: 早くぅ…、↵誰か、助けに来てよぉ…。 | EN: Hurry... somebody, come save me...
+    [DRAFT-BS999-0746] Rei | JP: …駄目、動けない…。 | EN: ...No good, I can't move...
+first reviewer says (wrong_meaning, confidence medium): 今、楽にするから said before self-destructing the fused unit means 'I'll end your suffering now / put you out of your pain'. 'I'll make it easier now' loses that sense.
+first reviewer's suggested English: I'll end your suffering now...
+
+=== FINDING 29 ===
+id: DRAFT-BS999-1262    kind: Draft or test    scene: BS999     speaker: Toji
+rows before it:
+    [DRAFT-BS999-1259] Staff (female) | JP: 危険です、↵指示に従って下さい。 | EN: It is dangerous, please↵follow instructions.
+    [DRAFT-BS999-1260] Toji | JP: そんな命令、聞けまへんわ。 | EN: I won't listen to↵orders like that.
+    [DRAFT-BS999-1261] Toji | JP: 冗談でしょ？↵お断りしますわ。 | EN: Are you joking? I refuse.
+THE ROW:
+    JP: そんなん聞けんわ！↵絶対嫌やわ。
+    EN: I won't listen to that!↵I absolutely hate it.
+rows after it:
+    [DRAFT-BS999-1263] Toji | JP: ワシかて自分で行動出来ます！↵口出さんといて下さい。 | EN: I can move on my own,↵you know! Don't butt in!
+    [DRAFT-BS999-1264] Misato | JP: トウジ君っ！！ | EN: Toji-kun!!
+    [DRAFT-BS999-1265] Fuyutsuki | JP: 無茶しおって！！ | EN: You're being reckless!!
+first reviewer says (wrong_meaning, confidence medium): 絶対嫌やわ here is a flat refusal of the order ('absolutely not'). 'I absolutely hate it' reads as dislike, not refusal.
+first reviewer's suggested English: I won't listen to that!↵No way, absolutely not.

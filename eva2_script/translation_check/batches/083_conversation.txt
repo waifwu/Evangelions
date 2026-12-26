@@ -1,0 +1,924 @@
+### IM0918  受動者に「誰か見てるよ」   [Conversation]
+[IM0918-0001] Narration
+JP: $cが、↵話し掛けてきた！
+EN: $c↵struck up a conversation!
+[IM0918-0002] Narration
+JP: $bを、↵見るのを邪魔された！
+EN: Was prevented from↵looking at $b!
+[IM0918-0003] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: ねぇ、見られてますよ！↵気付いてました？
+EN: Hey, you're being watched!↵Did you notice?
+[IM0918-0004] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ねぇ、見られてるよ！↵気付いてた？
+EN: Hey, you're being watched!↵Did you notice?
+[IM0918-0005] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: んふふふふふ～、↵誰かの視線、感じませんか～？
+EN: Mmfufufufu~,↵don't you feel someone's gaze~?
+[IM0918-0006] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: んっふっふ～、↵誰かの視線、感じない？↵見られてるわよ～。
+EN: Nfufu~,↵don't you feel someone's gaze?↵You're being watched~.
+[IM0918-0007] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: …視線、感じませんか？↵ほら、見られてるでしょう？
+EN: ...Don't you feel the gaze?↵Look, you're being watched, right?
+[IM0918-0008] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 視線を感じないの？↵ほら、見られているわよ。
+EN: Don't you feel the gaze?↵Look, you're being watched.
+[IM0918-0009] Misato -> Gendo / Fuyutsuki
+JP: 見られてますよ！↵ほら…！！
+EN: You're being watched!↵Look…!!
+[IM0918-0010] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あなた、見られてるわよぉ！↵フフフフフッ…。
+EN: Someone's watching you!↵Fufufufu...
+[IM0918-0011] Gendo -> anyone
+JP: 見られているぞ…。
+EN: You're being watched…
+[IM0918-0012] Fuyutsuki -> anyone
+JP: 誰か、君を見ているようだが…。
+EN: Someone seems to be↵looking at you…
+[IM0918-0013] Ritsuko -> Gendo / Fuyutsuki
+JP: フフ…、↵見られてますよ。
+EN: Heh heh…↵you're being watched.
+[IM0918-0014] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: フフ…、↵見られてるわよ。
+EN: Hehe...↵someone's watching you.
+[IM0918-0015] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あら？↵見られてますよ。
+EN: Oh?↵You're being watched.
+[IM0918-0016] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あら？↵見られてるわよ。
+EN: Oh?↵You're being watched.
+[IM0918-0017] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: あぁ、さっきから見られてますよ。
+EN: Ah, you've been↵watched for a while.
+[IM0918-0018] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あぁ、さっきから見られてるよ。
+EN: Ah, you've been↵watched for a while.
+[IM0918-0019] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: どうしたんですか？↵見つめられてますよ。
+EN: What's wrong?↵You're being stared at.
+[IM0918-0020] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: どうしたんだよ、↵見られてるぜ？
+EN: What's wrong,↵you're being watched, y'know?
+[IM0918-0021] Kaji -> Gendo / Fuyutsuki
+JP: 見られてますよ。↵お気付きですか？
+EN: You're being watched.↵Have you noticed?
+[IM0918-0022] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 見られてるよ。↵気付いてたかい？
+EN: You're being watched.↵Did you notice?
+[IM0918-0023] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: さっきから、見られてますよ？
+EN: You've been watched↵for a while now?
+[IM0918-0024] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: さっきから、見られてるわよ。
+EN: You've been watched for a while.
+[IM0918-0025] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: ほらほら、↵さっきから見られてますよ。
+EN: Look, look,↵you've been watched for a while.
+[IM0918-0026] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ほらほら、↵さっきから見られとるちゃうんけ？
+EN: Look, look, haven't you↵been watched for a while?
+[IM0918-0027] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: ヘヘヘ…、↵見られてますよ。
+EN: Heh heh heh...↵you're being watched.
+[IM0918-0028] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ヘヘヘ、↵見られてるよ？
+EN: Heh heh heh,↵you're being watched?
+[IM0918-0029] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 今、見られてますよ。↵…わかりますか？
+EN: You're being watched right now.↵...Can you tell?
+[IM0918-0030] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 今、見られてるのわかる…？
+EN: Can you tell you're being↵watched right now...?
+[IM0918-0031] Pen Pen -> anyone
+JP: クァゥ、クァックァ。$m↵ペンペンは、↵ニヤニヤしているようだ。
+EN: Kwau, kwack kwa.$m↵Pen Pen is grinning.
+[IM0918-0032] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: …あ、あの、↵見られてますよ…？
+EN: ...U-um,↵you're being watched...?
+[IM0918-0033] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: …あ、あの、↵見られてるよ？
+EN: ...U-um,↵you're being watched, y'know?
+[IM0918-0034] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あ、あの…、↵見られてるの…知ってます？
+EN: A-um... do you↵know...you're being watched?
+[IM0918-0035] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あ、あのさ…、↵見られてるわよ…？
+EN: U-um...↵you're being watched...?
+[IM0918-0036] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: …あの、↵…見られているんですけど。
+EN: ...Um,↵...you're being watched.
+[IM0918-0037] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: …ねえ、あなた…↵見られてるわよ？
+EN: ...Hey, you...↵you're being watched?
+[IM0918-0038] Misato -> Gendo / Fuyutsuki
+JP: あの…、↵さっきから…、見られてますよ？
+EN: Um… you've been… being↵watched for a while now?
+[IM0918-0039] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あのね…、↵さっきから見られてるわよ？
+EN: Hey... you've been watched↵for a while now, y'know?
+[IM0918-0040] Gendo -> anyone
+JP: …ああ、さっきから、↵…見られているようだが。
+EN: …Ah, seems you've been↵watched for a while now.
+[IM0918-0041] Fuyutsuki -> anyone
+JP: 君の事をだね…、↵…さっきから…、↵見られているようなんだが。
+EN: You, that is…↵seem to have been↵watched for a while.
+[IM0918-0042] Ritsuko -> Gendo / Fuyutsuki
+JP: あの、先ほどからそちらの方…、↵見られてますよ？
+EN: Um, that person over there… has↵been watching you for a while now?
+[IM0918-0043] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ねえ…、↵あなたの事さっきから…、↵見てる人がいるわよ。
+EN: Hey...↵there's someone who's been↵looking at you for a while.
+[IM0918-0044] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あの…、↵見られてますよ？
+EN: Um...↵you're being watched?
+[IM0918-0045] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あのね…、↵あなた、見られてるわよ。
+EN: You know...↵you're being watched.
+[IM0918-0046] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: …あのー、…ほらそこ、↵見られてますよ？
+EN: ...Um... look, over there,↵you're being watched?
+[IM0918-0047] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あのー…、そこから…、↵…見られてるみたいだよ。
+EN: Um... from over↵there... ...looks like↵you're being watched.
+[IM0918-0048] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: あの…、↵見られてるみたい…ですけど…。
+EN: Um... you seem to be↵being watched...though...
+[IM0918-0049] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あの…、ちょっと…、↵見られてるみたいなんだけど…。
+EN: Um... hey...↵looks like you're being watched...
+[IM0918-0050] Kaji -> Gendo / Fuyutsuki
+JP: …あ、あの、↵見られてますよ…。
+EN: …U-um,↵you're being watched….
+[IM0918-0051] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あのさ、↵…お前、…見られてるぞ。
+EN: Hey,↵...you... you're being watched.
+[IM0918-0052] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あの…、↵気付きませんか？↵…見られて…ますよ？
+EN: Um...↵don't you notice?↵...You're being watched?
+[IM0918-0053] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ねぇ…、↵気付かない…？↵見られてるわよ…。
+EN: Hey...↵don't you notice...?↵You're being watched...
+[IM0918-0054] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あの…、あのぉ…、↵…見られてますけど。
+EN: Um... um...↵...you're being watched.
+[IM0918-0055] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あのー、お前さ…、↵見られとるぞ。
+EN: Um, hey you...↵you're being watched.
+[IM0918-0056] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: ちょっと、ちょっと…、↵…見られてますよ？
+EN: Hey, hey...↵...you're being watched?
+[IM0918-0057] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ちょっと、ちょっとってば…、↵…お前、…見られてるよ。
+EN: Hey, hey, come on...↵...you... you're being watched.
+[IM0918-0058] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: …ほら、ちょっと…、↵…見られてますよ。
+EN: ...Look, hey...↵...you're being watched.
+[IM0918-0059] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: …ほら、ごらん。↵…見られてるよ。
+EN: ...Look, see.↵...You're being watched.
+[IM0918-0061] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: …見られてますよ。
+EN: ...You're being watched.
+[IM0918-0062] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: …見られてるよ。
+EN: ...You're being watched.
+[IM0918-0063] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: …その顔、見られてますよ。
+EN: ...That face, it's being watched.
+[IM0918-0064] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: …アンタ、↵見られてんじゃない？
+EN: ...You're being↵watched, aren't you?
+[IM0918-0066] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: …あなた、見られてるわよ。
+EN: ...You're being watched.
+[IM0918-0067] Misato -> Gendo / Fuyutsuki
+JP: …誰かが、見ておられますよ。
+EN: …Someone is watching you.
+[IM0918-0068] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 誰かが、あんたを見てるわよ。
+EN: Somebody's watching you.
+[IM0918-0069] Gendo -> anyone
+JP: …誰か見ているぞ。
+EN: …Someone's watching.
+[IM0918-0070] Fuyutsuki -> anyone
+JP: 君、見られてるんじゃないのかね？
+EN: Aren't you being↵watched?
+[IM0918-0071] Ritsuko -> Gendo / Fuyutsuki
+JP: …どなたか見ておられる↵ようですが。
+EN: …It seems someone↵is watching you.
+[IM0918-0072] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 誰かさんが↵見てるみたいだけど…。
+EN: Looks like a certain someone↵is watching you...
+[IM0918-0073] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: …見られてますよ。↵お気づきですか？
+EN: ...You're being watched.↵Did you notice?
+[IM0918-0074] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ほら、気付かないの？↵あなた、見られてるのよ。
+EN: Look, don't you notice?↵You're being watched.
+[IM0918-0075] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: …誰かに、見られてるようですよ。
+EN: ...Someone seems↵to be watching you.
+[IM0918-0076] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 君の事、見てる人がいるみたい↵だけど。
+EN: Seems there's someone↵watching you.
+[IM0918-0077] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: …ほら、見られてますよ。
+EN: ...Look, you're being watched.
+[IM0918-0078] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: …お前、見られてるぜ。
+EN: ...You're being watched.
+[IM0918-0079] Kaji -> Gendo / Fuyutsuki
+JP: …そちらの方、↵ずっと見られていますよ。
+EN: …That person over there has been↵watching you this whole time.
+[IM0918-0080] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 君を見ている奴がいるみたいだけど。
+EN: Seems there's↵someone watching you.
+[IM0918-0082] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 見られてるわよ…。
+EN: You're being watched...
+[IM0918-0083] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: …誰か見てますよ。
+EN: ...Someone's watching.
+[IM0918-0084] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: お前の事、誰か見とるわ。
+EN: Someone's watching you.
+[IM0918-0085] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: …あなたの事、↵見てる人がいますよ。
+EN: ...There's someone↵watching you.
+[IM0918-0086] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: お前さ、見られてるよ。
+EN: Hey you, you're being watched.
+[IM0918-0087] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: …見られてますよ。↵気付いてあげたらどうですか？
+EN: ...You're being watched.↵Why not acknowledge them?
+[IM0918-0088] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: …見られてるよ。↵気付いてあげたら？
+EN: ...You're being watched.↵Why not acknowledge them?
+[IM0918-0089] Pen Pen -> anyone
+JP: キュゥウゥ～。$m↵ペンペンは、無愛想にしている。
+EN: Kyuuu~.$m↵Pen Pen is being curt.
+[IM0918-0090] Shinji -> anyone
+JP: あっ、↵本当だ…。
+EN: Ah, you're right…
+[IM0918-0091] Asuka -> anyone
+JP: あら、↵…見られてたんだ。
+EN: Oh… I was being↵watched.
+[IM0918-0092] Rei -> anyone
+JP: …何となく、↵視線を感じたと思ったら…。
+EN: …I sort of felt eyes↵on me, and sure enough…
+[IM0918-0093] Misato -> anyone
+JP: あら、やだ！↵いつから見てたのかしら…。
+EN: Oh my! Since when have↵they been watching…
+[IM0918-0094] Gendo -> anyone
+JP: …そうか。↵私は構わんが。
+EN: …I see. I don't mind.
+[IM0918-0095] Fuyutsuki -> anyone
+JP: ああ、やはりそうか。↵何となくわかってたよ。
+EN: Ah, I knew it.↵Somehow I could tell.
+[IM0918-0096] Ritsuko -> anyone
+JP: ああ、私を見ていたのね…。
+EN: Ah, so they were↵looking at me…
+[IM0918-0097] Maya -> anyone
+JP: えっ？↵あら、見られてたのね…。
+EN: Huh? Oh, I was being↵watched…
+[IM0918-0098] Hyuga -> anyone
+JP: ああ、気付かなかった…。
+EN: Ah, I didn't notice…
+[IM0918-0099] Aoba -> anyone
+JP: へぇ、↵見られていたなんて…。
+EN: Huh, being watched…
+[IM0918-0100] Kaji -> anyone
+JP: あぁ…、↵そうだったのか…。
+EN: Ah… so that's how↵it was…
+[IM0918-0101] Hikari -> anyone
+JP: 本当、↵見られていたみたい。
+EN: Really, seems I was↵being watched.
+[IM0918-0102] Toji -> anyone
+JP: あ、ホンマや。↵全然気付かんかった…。
+EN: Oh, it's true. Didn't↵notice at all…
+[IM0918-0103] Kensuke -> anyone
+JP: 見られてたんだ…。↵いつからだったんだろう…？
+EN: I was being watched…↵since when…?
+[IM0918-0104] Kaworu -> anyone
+JP: ああ、やっぱり…。↵僕を見てたのか。
+EN: Ah, I knew it…↵you were looking at me.
+[IM0918-0106] Shinji -> anyone
+JP: 見てたなんて…。↵…でも、どうして僕なんかを？
+EN: Watching me…↵but why me?
+[IM0918-0107] Asuka -> anyone
+JP: えぇ？↵何で私の事、見てたのかしら？
+EN: Huh? Why were they↵looking at me?
+[IM0918-0108] Rei -> anyone
+JP: どうして私を見ていたのかしら…？
+EN: Why were they looking↵at me…?
+[IM0918-0109] Misato -> anyone
+JP: あらら…。↵どうして私を見ていたのかしら？
+EN: Oh dear… why were they↵looking at me?
+[IM0918-0110] Gendo -> anyone
+JP: …私に何か、あったのだろうか？
+EN: …Is something wrong↵with me?
+[IM0918-0111] Fuyutsuki -> anyone
+JP: …私なんぞを見て、不思議な奴だ。
+EN: …Watching someone like↵me, a strange one.
+[IM0918-0112] Ritsuko -> anyone
+JP: あら、私を…？↵なぜかしら…。
+EN: Oh, me…? I wonder why…
+[IM0918-0113] Maya -> anyone
+JP: えぇ？↵私、何かしたかしら…？
+EN: Huh? Did I do↵something…?
+[IM0918-0114] Hyuga -> anyone
+JP: 何だろう…、↵どこか変なところでも↵あるのかな…？
+EN: What is it… is there↵something odd about me…?
+[IM0918-0115] Aoba -> anyone
+JP: あれ？↵どうして俺なんか、↵見ていたんだろう…？
+EN: Huh? Why were they↵looking at me…?
+[IM0918-0116] Kaji -> anyone
+JP: へぇ、俺を見ていたなんて。↵…何だろうな？
+EN: Huh, watching me.↵…What's that about?
+[IM0918-0117] Hikari -> anyone
+JP: どうして、↵私の事見ていたのかしら？
+EN: Why were they looking↵at me?
+[IM0918-0118] Toji -> anyone
+JP: 何やろ？↵ワシの事何で見とんやろな。
+EN: What's this? Why are↵they looking at me?
+[IM0918-0119] Kensuke -> anyone
+JP: 何だろう？↵俺の事を見ていたなんて…。
+EN: What is it? Watching↵me…
+[IM0918-0120] Kaworu -> anyone
+JP: 僕を見ていた…？↵…どうしてなんだろう。
+EN: Looking at me…?↵…I wonder why.
+[IM0918-0122] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そんな事↵あるわけないでしょう？
+EN: There's no way that's↵the case, right?
+[IM0918-0123] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そんな事↵あるわけないだろ？
+EN: As if that could↵be true?
+[IM0918-0124] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: はぁ？↵何を言ってるんですか？
+EN: Huh?↵What are you saying?
+[IM0918-0125] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: はぁ？↵バッカじゃないの？↵何を言ってるのよ！！
+EN: Huh?↵Are you stupid?↵What are you talking about!!
+[IM0918-0126] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 嘘ばっかり…。
+EN: Nothing but lies...
+[IM0918-0127] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 嘘ね…。
+EN: That's a lie...
+[IM0918-0128] Misato -> Gendo / Fuyutsuki
+JP: …またぁ、↵あんまりあてにならないんですけど。
+EN: …There you go again,↵though it's not all that reliable.
+[IM0918-0129] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: …またぁ、↵あんまりあてに出来ないんだけど。
+EN: ...There you go again,↵I can't really count on that.
+[IM0918-0130] Gendo -> anyone
+JP: …お前の勘違いだろう。
+EN: …You're imagining it.
+[IM0918-0131] Fuyutsuki -> anyone
+JP: …つまらない嘘をつくんじゃない。
+EN: …Don't tell silly lies.
+[IM0918-0132] Ritsuko -> Gendo / Fuyutsuki
+JP: 見られてる？↵そんな事はありません。
+EN: Being watched?↵Nothing of the sort.
+[IM0918-0133] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 見られてるって？↵そんな事、あるわけないじゃない。
+EN: Being watched?↵As if that could be true.
+[IM0918-0134] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: また、変な事を言って…。
+EN: Saying weird things again...
+[IM0918-0135] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そんな嘘、↵言うもんじゃないわよ！
+EN: You shouldn't tell↵a lie like that!
+[IM0918-0136] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: 相手に失礼ですよ。↵本当に見ていたかどうか、↵わからないんでしょ？
+EN: It's rude to the other person.↵You don't even know if they were↵really looking, right?
+[IM0918-0137] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 相手に失礼だよ。↵本当に見ていたかどうかなんて、↵わからないでしょ？
+EN: That's rude to them.↵You can't really know whether they↵were watching or not, right?
+[IM0918-0138] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: 誰も俺の事なんか、↵見てないですよ。↵見てないじゃないですか…。
+EN: Nobody's looking at someone↵like me.↵They're not looking, right...
+[IM0918-0139] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 誰も俺の事なんか、見てないよ。↵ほら、見てないじゃないか…。
+EN: Nobody's watching me.↵See, no one's there...
+[IM0918-0140] Kaji -> Gendo / Fuyutsuki
+JP: 誰も見てませんよ。↵どこに、誰が見ているんですか？
+EN: No one's watching.↵Where, and who, is watching?
+[IM0918-0141] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 誰も見てないよ。↵ほら、どこに？↵誰が見てるって言うんだ？
+EN: Nobody's watching.↵See, where?↵Who do you claim is watching?
+[IM0918-0142] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そんなでたらめ、↵言うもんじゃありませんよ。
+EN: You shouldn't tell↵such nonsense.
+[IM0918-0143] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そんなでたらめ、↵言うもんじゃないわよ。
+EN: You shouldn't tell↵such nonsense.
+[IM0918-0144] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: はぁ？↵ワシの事なんか↵見とるわけないでしょ？
+EN: Huh?↵There's no way anyone's↵looking at me, right?
+[IM0918-0145] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: はぁ？↵ワシの事なんか見るわけあらへん。↵何言うとるんや。
+EN: Huh? There's no way↵anyone's looking at me.↵What are you saying.
+[IM0918-0146] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そんな事、絶対にないですよ。
+EN: There's absolutely↵no way that's true.
+[IM0918-0147] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: …そんな事、絶対ないね。
+EN: ...There's absolutely↵no way that's true.
+[IM0918-0148] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あなたの言う事だし、↵それは本当でしょうかね…。
+EN: Coming from you, I wonder↵if that's really true...
+[IM0918-0149] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 君の言う事だもの、↵本当の事とは思えないな…。
+EN: Coming from you, I can't↵think it's true...
+[IM0918-0150] Pen Pen -> anyone
+JP: クゥァ？$m↵ペンペンは、不審な目で見ている。
+EN: Kwaa?$m↵Pen Pen eyes you with↵suspicion.
+
+### IM0927  意見書の作成   [Conversation]
+[IM0927-0002] Misato
+JP: さあ、あとはこいつを↵上に渡せばいいわ。↵肩こった～…。
+EN: There, now all that's left is to↵hand this up.↵My shoulders are stiff~…
+[IM0927-0003] Misato
+JP: う～ん…、↵これじゃ弱いわ。↵説得力ないし…、書き直し！
+EN: Hmm…↵this is weak.↵Not persuasive… rewrite!
+[IM0927-0004] Misato
+JP: さあ出来た！↵こうでもしなきゃ、↵上も動いてくれないからね。
+EN: There, done!↵Unless I do at least this,↵the higher-ups won't move.
+[IM0927-0005] Misato
+JP: これじゃ駄目ね…。↵それより、被害を出さないような↵作戦を考えろって言われる…。
+EN: This won't do… I'll be told↵to think of a strategy with↵no casualties…
+[IM0927-0006] Misato
+JP: 出来たわ！↵上もそのつもりなんだし、↵これがきっかけになればいいわね。
+EN: It's done! The higher-ups↵intend it too, so I hope↵this becomes the trigger.
+[IM0927-0007] Misato
+JP: これじゃあねぇ…、駄目かも…。↵どっちかっていうと、金が要るのは↵エヴァの方だもんね…。
+EN: With this, hmm… might be no↵good… If anything, it's the↵Eva that needs the money…
+[IM0927-0008] Misato
+JP: 出来た。↵人気のない商品に金つぎ込んでも、↵経費の無駄使いなのよ！
+EN: Done. Pouring money into unpopular↵products is a waste of expenses!
+[IM0927-0009] Misato
+JP: ん～…、↵これで納得してもらえるかしら？↵見直さないと駄目みたい…。
+EN: Hmm…↵will this convince them, I wonder?↵Seems I have to revise it…
+
+### IM0928  意見書を審査する   [Conversation]
+[IM0928-0001] Misato
+JP: さて、この意見書は…。↵エヴァ修理効率の見直し…っと。
+EN: Now, this proposal is… Reviewing↵Eva repair efficiency… there.
+[IM0928-0002] Misato
+JP: エヴァ支援施設の修復効率の見直し。↵…ふんふん、どれどれ。
+EN: Reviewing the repair efficiency↵of Eva support facilities.↵…Uh-huh, let's see, let's see.
+[IM0928-0003] Misato
+JP: 何書いてあんの？↵えーと、↵ネルフ対人防衛施設の増強…。
+EN: What's it say? Um, reinforcing↵NERV's anti-personnel↵defense facilities…
+[IM0928-0004] Misato
+JP: 何だろ、この意見書？↵社員食堂の改善…へぇ。
+EN: What's this proposal,↵I wonder? Improving the↵employee cafeteria… huh.
+[IM0928-0007] Narration
+JP: ネルフ対人防衛施設が増強されます。
+EN: NERV's anti-personnel defense↵facilities will be reinforced.
+[IM0928-0009] Misato
+JP: なかなかよく書けてるじゃん！↵ＯＫ、作業の指示を出すわ。
+EN: It's pretty well written! OK,↵I'll issue the work instructions.
+[IM0928-0010] Narration
+JP: 書類に基づき、↵関係各所に作業指示を出しました。
+EN: Based on the documents,↵issued work instructions to↵the relevant departments.
+[IM0928-0015] Misato
+JP: んま～、何書いてるのよ。↵そんな簡単に↵出来るわけないでしょ！$n↵ごみ箱行きよ！
+EN: Geez, what are you writing.↵There's no way it can be done↵that easily!$n↵Into the trash!
+[IM0928-0016] Misato
+JP: 意見書の案が可能なら、↵私が先にやってるわよ。↵無理無理、ごみ箱行き決定！！
+EN: If the proposal were workable I'd↵have done it already. No chance.↵Straight in the bin!!
+[IM0928-0017] Misato
+JP: 金、金、金！！↵それにはこの予算以上の金が↵いるのよ！！$n↵ハイ、ボツ決定！
+EN: Money, money, money!! That↵would take more than this↵budget allows!!$n↵Right, rejected!
+
+### IM1002     [Conversation]
+[IM1002-0001] Shinji -> Shinji / Asuka / Rei / Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu
+JP: そういえば、ペンペンが↵元気がないみたいなんだ…。↵溜息ばかりついて…。
+EN: Come to think, Pen Pen↵seems low… nothing but↵sighs…
+[IM1002-0002] Shinji -> Pen Pen
+JP: ペンペン、元気がないみたい…。↵溜息ばかりついて…。
+EN: Pen Pen seems to have no energy…↵Nothing but sighing…
+[IM1002-0003] Asuka -> anyone
+JP: そういえば、家で靴下とか↵洗濯物が消えるのよね…。↵なぜかしら。
+EN: Come to think, socks and↵laundry vanish at home…↵Why is that.
+[IM1002-0004] Rei -> anyone
+JP: ペンペンが引っ掻いた痕…。↵やっと治ってきたみたい。
+EN: The scratch Pen Pen gave↵me… finally healing.
+[IM1002-0005] Misato -> Gendo / Fuyutsuki
+JP: 先送りにしてました書類は↵明日にでも揃えます。$n↵うちで飼っているペンギンが、↵書類を隠したみたいなんですよ。
+EN: I'll have the paperwork I put off↵ready by tomorrow.$n↵It seems the penguin we keep↵at home hid the documents.
+[IM1002-0006] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ペンペンがね、↵大事な書類隠したみたいなのよ。↵まったくもー、あの子ったら。
+EN: Pen Pen seems to have hidden↵an important document.↵Honestly, that little guy.
+[IM1002-0007] Gendo -> anyone
+JP: 最近、犬や猫がうるさいな。↵そういう時期か…。
+EN: Dogs and cats are noisy↵lately. That season, huh…
+[IM1002-0008] Fuyutsuki -> anyone
+JP: そういえば、最近は実験で↵知能の高い動物が生まれたり↵しているそうだよ。
+EN: They say experiments have↵been producing highly↵intelligent animals lately.
+[IM1002-0009] Ritsuko -> Gendo / Fuyutsuki
+JP: 季節がなくなっても、動物の↵ライフサイクルは変わりませんね。↵今が恋の季節のようですよ。
+EN: Even without seasons, an animal's↵life cycle doesn't change. It↵seems it's mating season now.
+[IM1002-0010] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: それにしても、ペンペンって↵テレビが友達みたいね。$n↵同じペンギン仲間でも↵いればいいんでしょうけど。
+EN: Still, Pen Pen treats the TV↵like a friend.$n↵It'd be nice if he had a fellow↵penguin around, I suppose.
+[IM1002-0011] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 知ってますか？↵今、テレビで話題の天才犬。↵ヨークシャーテリアですよ。
+EN: Do you know? The genius↵dog that's the talk of TV↵now. A Yorkshire terrier.
+[IM1002-0012] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 知ってる？↵今、テレビで話題の天才犬。↵ヨークシャーテリアよ。
+EN: Do you know? The genius↵dog that's the talk of TV↵now. A Yorkshire terrier.
+[IM1002-0013] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: そういや、↵演技の上手い犬がいるそうですね。↵テレビでよく見られるそうですが。
+EN: Come to think of it, there's a dog↵that's good at acting, huh.↵Apparently often seen on TV.
+[IM1002-0014] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そういや、↵演技の上手い犬がいるそうだね。↵テレビでよく見られるらしいけど。
+EN: Come to think of it, there's↵apparently a dog that's a good↵actor. You can often see it on TV.
+[IM1002-9251] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そういや、↵演技の上手い犬がいるそうだね。↵テレビでよく見られるらしいけど。
+EN: Yo, I have an after-party and an↵after-after-party tonight, so I↵won't be reachable for a while.
+[IM1002-0015] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: そういえば、テレビ見ました？↵傑作な演技をする犬がいるんですよ。
+EN: Come to think of it, did↵you see TV? There's a dog↵that does masterful acting.
+[IM1002-0016] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そういえば、テレビ見た？↵傑作な演技をする犬がいるんだよ。↵笑えるぜ～。
+EN: Come to think of it, did↵you watch TV? There's a$n↵dog that gives a masterful↵performance. It's hilarious~.
+[IM1002-0017] Kaji -> Gendo / Fuyutsuki
+JP: ああ、この傷ですか。↵葛城のペンギンですよ。$n↵じゃれついているうちに↵やられたんです。
+EN: Ah, this wound? It's↵from Katsuragi's penguin.$n↵While it was messing↵around with me, it got me.
+[IM1002-0018] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そういや、葛城のペンギンは↵最近食欲がないんじゃないか？↵腹でも壊してるのかな…。
+EN: Come to think of it, hasn't↵Katsuragi's penguin had no$n↵appetite lately? Maybe he's↵got an upset stomach…
+[IM1002-0019] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: ペンギンなんて、↵飼おうと思っても↵なかなか飼えませんよね…。
+EN: Even if you wanted to keep↵a penguin, it's not easy to↵actually keep one, huh...
+[IM1002-0020] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ペンペンってかわいいわよね。↵頭もいいし…。
+EN: Pen Pen's cute, isn't he.↵And smart too...
+[IM1002-0021] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: ペンペンて、↵テレビばっか、見とるんですわ。↵内容わかっとんのかな…。
+EN: Pen Pen just watches TV all↵the time. I wonder if he↵understands what's on...
+[IM1002-0022] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu
+JP: ペンペンの奴、↵ようテレビ見とるようやけど、↵内容わかっとるんか？
+EN: That Pen Pen sure watches↵TV a lot, but does he↵understand the content?
+[IM1002-0023] Toji -> Pen Pen
+JP: ペン公、↵ようテレビ見とるようやけど、↵内容わかっとるんか？
+EN: Pen, you seem to watch TV a lot,↵but do you understand↵what it's about?
+[IM1002-0024] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: ペンペンて意外と凶暴ですよ。↵ほら、これ引っ掻き傷…。
+EN: Pen Pen's surprisingly violent.↵See, these scratch marks...
+[IM1002-0025] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu
+JP: ペンペンて、怒ると怖いな。$n↵見てよ、爪で引っ掻いてくるんだぜ。
+EN: Pen Pen's scary when he's angry.$n↵Look, he scratches at↵you with his claws.
+[IM1002-0026] Kensuke -> Pen Pen
+JP: ペンペンて、怒ると怖いな。
+EN: Pen Pen is scary when he's angry.
+[IM1002-0027] Kaworu -> anyone
+JP: 僕も一度ペンペンに↵会ってみたいな…。
+EN: I'd like to meet Pen Pen↵once…
+
+### IM1003     [Conversation]
+[IM1003-0001] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: エヴァを動かす事が出来るのと、↵戦いが上手いかどうかって、↵やっぱり全然別の事なんですよね…。
+EN: Being able to move an Eva and↵being good at fighting really are↵totally separate things, huh...
+[IM1003-0002] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: エヴァを動かす事が出来るのと、↵戦いが上手いかどうかって、↵やっぱり全然別の事なんだよね…。
+EN: Being able to move an Eva and↵whether you're good at fighting↵are totally different things...
+[IM1003-0003] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: もっと使えるパイロットって↵いないんですか？$n↵今のままじゃ、私の足を引っ張る↵だけなのに。
+EN: Isn't there a more capable↵pilot?$n↵As it is, they just drag me down.
+[IM1003-0004] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: もっと使えるパイロットって↵いないのかしら？$n↵他人は私の足を引っ張る↵だけなのに。
+EN: Isn't there a more useful pilot?$n↵Others just drag me↵down.
+[IM1003-0005] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 私にはまだ、他のパイロットとの↵連携の難しさを感じます。
+EN: I still feel the difficulty of↵coordinating with other pilots.
+[IM1003-0006] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 私にはまだ、他の人との連携は↵難しい…。
+EN: Coordinating with others is still↵hard for me...
+[IM1003-0007] Misato -> Gendo / Fuyutsuki
+JP: 使徒にも色んなタイプがありますね。↵作戦を考える時は、頭が痛いです。
+EN: Angels come in all sorts of↵types. It gives me a headache↵when planning strategy.
+[IM1003-0008] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あ～ぁ、↵今度はいつ使徒とご対面かしら？↵作戦を考えると、頭が痛いわ。
+EN: Ahh, when's our next face-off with↵an Angel, I wonder? Thinking up↵strategies gives me a headache.
+[IM1003-0009] Gendo -> anyone
+JP: 今のパイロット達は、十分に↵エヴァを使いこなせていない…。
+EN: The current pilots don't↵yet fully master the Evas…
+[IM1003-0010] Fuyutsuki -> anyone
+JP: しかし、使徒の能力には↵いつもながら衝撃を受けるよ。$n↵次は一体どんな奴が↵現れるのだろうか。
+EN: The Angels' powers shock↵me as ever.$n↵What kind will appear↵next, I wonder.
+[IM1003-0011] Ritsuko -> Gendo / Fuyutsuki
+JP: 次の戦闘に備えて、パイロットの↵状態が心配されます。何せ、ΑΤの↵変動が激しいものですから。
+EN: In preparation for the next↵battle, we're worried about the↵pilot's condition. After all,$nthe AT fluctuations are so severe.
+[IM1003-0012] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: パイロットのΑΤはどうかしら？↵次の戦闘では、慌てないようにして↵もらいたいものね。
+EN: How's the pilots' AT?↵I'd like them not to panic↵in the next battle.
+[IM1003-0013] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そういえば、パイロットのΑΤが↵気になりますね…。
+EN: Come to think of it, I'm concerned↵about the pilots' AT...
+[IM1003-0014] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そういえば、パイロットのΑΤが↵気になるわね…。↵最近、どうかしら？
+EN: Come to think of it, I'm↵concerned about the pilots'↵AT... How is it lately, I wonder?
+[IM1003-9252] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そういえば、パイロットのΑΤが↵気になるわね…。↵最近、どうかしら？
+EN: Use to slightly restore hunger.
+[IM1003-0015] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: やれやれ、次はどんな使徒が↵来るのやら。↵毎回、予想がつきませんね。
+EN: Good grief, what kind of Angel↵comes next, I wonder. Every↵time, it's unpredictable, huh.
+[IM1003-0016] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: やれやれ、次はどんな使徒が↵来るのやら。↵毎回、予想がつかないよ。
+EN: Good grief, what kind of Angel↵will come next. Every time,↵it's impossible to predict.
+[IM1003-0017] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: そういえば、民間用のシェルターは、↵まだ完成していないところが↵多いらしいですね。
+EN: Come to think of it, many of the↵civilian shelters apparently↵aren't finished yet, huh.
+[IM1003-0018] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そういえば、民間用のシェルターは、↵まだ完成していないところが↵多いらしいよ。
+EN: Come to think of it, many↵of the civilian shelters↵apparently still aren't finished.
+[IM1003-0019] Kaji -> Gendo / Fuyutsuki
+JP: ところで、パイロットはどうです？$n↵まだ子供ですからね、↵無鉄砲でワガママなところも↵あるでしょうしね。
+EN: By the way, how are the pilots?$n↵They're still children, after all,↵so they're bound to be reckless↵and selfish at times.
+[IM1003-0020] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 俺から見ると、パイロットは↵まだまだだな。$n↵ΑΤもいいが、↵戦闘技能も上げた方がいい。
+EN: From where I stand, the pilots↵still have a ways to go.$n↵AT's fine, but they'd do well to↵raise their combat skills too.
+[IM1003-0021] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そういえば今週は、また避難訓練が↵あるんです。$n↵あの、使徒ってのが現れてから↵しょっちゅうなんですよ。
+EN: Come to think of it,↵there's another evacuation↵drill this week.$n↵Since those Angels appeared,↵it's been happening constantly.
+[IM1003-0022] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そういえば今週は、また避難訓練が↵あるのよ。$n↵あの使徒ってのが現れてから、↵もう何回目かしら。
+EN: Come to think of it,↵there's another evacuation↵drill this week.$n↵Since those Angels appeared,↵I wonder how many times it's been.
+[IM1003-0023] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 使徒も暴れるんやったら、↵ヨソ行ってやりゃあええのに。↵そない思いませんか？
+EN: If the Angels are going to↵rampage, they could go do it↵elsewhere. Don't you think so?
+[IM1003-9250] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 使徒も暴れるんやったら、↵ヨソ行ってやりゃあええのに。↵そない思いませんか？
+EN: A man in black is after↵your life. Be careful.
+[IM1003-0024] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 使徒も暴れるんやったら↵ヨソ行ってやりゃええのに。↵そう思わへんか？
+EN: If the Angels are going to↵rampage, they could go do it↵elsewhere. Don't you think so?
+[IM1003-0025] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 使徒ってやつは、いつやって↵来るかとか…、そういうのは↵全然わからないんですか？
+EN: These Angels. When they'll↵come and so on. Is there↵really no way of knowing?
+[IM1003-0026] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 使徒ってやつは、いつやって↵来るかとか…、そういうのは↵全然わからないもんなの？
+EN: These Angels. When they'll↵come and so on. Is there↵really no way of knowing?
+[IM1003-0027] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 近いうちに、使徒が現れます。↵そんな気がしてならないんです。
+EN: Soon, an Angel will appear.↵I can't shake that feeling.
+[IM1003-0028] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 近いうちに、使徒が現れる。↵そんな気がしてならないんだ。
+EN: Soon, an Angel will appear.↵I can't shake that feeling.
+
+### IM1004     [Conversation]
+[IM1004-0001] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 街で売ってる温泉の素って、↵匂いがきついですよね。$n↵本当の温泉の匂いと違いますよね。
+EN: That bath-salt stuff they sell↵in town has a strong smell, huh.$n↵It's different from a↵real hot spring smell.
+[IM1004-0002] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 街で売ってる温泉の素って、↵匂いがきついよね。$n↵本当の温泉の匂いと違うよね。
+EN: The hot-spring bath additives↵sold in town have a strong smell.$n↵Different from a real↵hot spring's smell.
+[IM1004-0003] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あ～ぁ、↵日本は温泉大国なんでしょう？↵一回行ってみたいなぁ…。
+EN: Ahh, Japan's a hot-spring↵powerhouse, right?↵I'd love to go once...
+[IM1004-0004] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あ～ぁ、↵日本てさ、温泉大国なんでしょ？↵いっぺん行ってみたいのよねえ…。
+EN: Ahh, Japan's a hot-spring↵superpower, right?↵I'd love to go once...
+[IM1004-0005] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 私、シャワーだけでなく、↵たまには、お風呂に浸かりたい…。
+EN: Rather than just showers,↵I want to soak in a↵bath once in a while...
+[IM1004-0006] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 私、シャワーばっかりじゃなく、↵たまには、お風呂に浸かりたい…。
+EN: Rather than just showers,↵I want to soak in a↵bath once in a while...
+[IM1004-0007] Misato -> Gendo / Fuyutsuki
+JP: 浅間山地震研究所から、機材の↵修理費用その他請求が来ています。↵結構な額ですよ…。
+EN: A bill from the Mt. Asama↵Seismic Institute for repairs↵has come in. Quite a sum….
+[IM1004-0008] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そういや、浅間山地震研究所から、↵色々請求書が届いているわ…。
+EN: Come to think of it, all sorts↵of invoices have arrived from$n↵the Mt. Asama Seismological↵Research Institute…
+[IM1004-0009] Gendo -> anyone
+JP: 疲れているのかもしれん。↵風呂で寝てしまった…。
+EN: Maybe I'm tired. I fell↵asleep in the bath…
+[IM1004-0010] Fuyutsuki -> anyone
+JP: 冬がないと、楽しみも減るな。↵鍋と熱燗、それに、温泉もか…。
+EN: Without winter, fewer↵joys. Hot pot, warm sake,↵and hot springs too…
+[IM1004-0011] Ritsuko -> Gendo / Fuyutsuki
+JP: そういえば、先日の↵浅間山地震研究所から、↵被害報告書が届いております。
+EN: Come to think of it, a damage↵report has arrived from the$n↵Mt. Asama Seismic Research↵Institute the other day.
+[IM1004-0012] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 先日の戦闘の後始末、↵お金の事で、色々モメそうだわ。
+EN: Cleaning up after the other↵day's battle looks set to cause↵a lot of friction over money.
+[IM1004-0013] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そういえば、先日の浅間山地震↵研究所から、被害報告書が↵届いてますね。…機材の弁償ですか。
+EN: Come to think of it, a↵damage report arrived the↵other day from the Mt. Asama$nSeismology Institute.↵...Equipment compensation?
+[IM1004-0014] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 温泉行きたいな～。↵老舗旅館と温泉…。↵休み欲しいな…。
+EN: I want to go to a hot spring~.↵A long-established inn and a hot↵spring... I want a day off...
+[IM1004-0015] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: そういえば、先日の↵浅間山地震研究所の周辺は、↵温泉街だったそうですね。
+EN: Come to think of it, the↵area around the Mt. Asama↵Seismology Institute the other$nday was apparently a↵hot-spring town, huh.
+[IM1004-0016] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: たまには、慰安旅行で温泉でも↵行けりゃあなぁ。
+EN: It'd be nice to go to a hot spring↵on a company retreat now and then.
+[IM1004-0017] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: そういえば、地震研究所の後始末、↵誰が行くんですかね？
+EN: Come to think of it, who's going↵to handle the cleanup at the↵seismology institute, I wonder?
+[IM1004-0018] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 今度の戦闘の後始末、↵みんな行きたがってるんだ。↵なぜって、近くに温泉があるからさ。
+EN: Everyone wants the cleanup↵after the next battle. Why?↵There's a hot spring nearby.
+[IM1004-0019] Kaji -> Gendo / Fuyutsuki
+JP: しかし、今回の戦闘は、子供には↵激務だったんじゃないですか。$n↵浅間山なら、温泉にでも連れて↵行けばよかったでしょうに。
+EN: Still, wasn't this battle↵grueling labor for a child?$n↵At Mt. Asama, you could at least↵have taken them to a hot spring.
+[IM1004-0020] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: この間の浅間山での戦闘終了後、↵他のスタッフは温泉に行った↵らしいね。
+EN: After the battle at Mt. Asama↵the other day, the other staff↵apparently went to a hot spring.
+[IM1004-0021] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そういえば最近、↵温泉ブームらしいですね。
+EN: Come to think of it,↵there's been a hot spring↵boom lately, they say.
+[IM1004-0022] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そういえば最近、↵温泉ブームみたいね。
+EN: Come to think of it, there's been↵a hot spring boom lately, huh.
+[IM1004-0023] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あー、たまには広いフロで、↵脚伸ばしてくつろぎたいですわ。
+EN: Ahh, once in a while I↵want to stretch my legs↵and relax in a big bath.
+[IM1004-0024] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あー、たまには広いフロで、↵脚伸ばしてくつろぎたいのぉ～。
+EN: Ahh, once in a while I↵want to stretch my legs↵and relax in a big bath~.
+[IM1004-0025] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そういえば、浅間山の地震研究所、↵見学旅行で行った事あります。↵あそこ、温泉だらけですね。
+EN: Come to think of it, I visited↵the Mt. Asama seismology$n↵institute on a field trip. That↵place is full of hot springs.
+[IM1004-0026] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そういえば、浅間山の地震研究所、↵見学旅行で行った事あるよ。↵あそこ、温泉だらけなんだぜ。
+EN: Come to think of it, I visited↵the Mt. Asama seismology$n↵institute on a field trip. That↵place is full of hot springs.
+[IM1004-0027] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 本部の大浴場もいいけど、↵温泉ってものに、↵一度は浸かってみたいですね。
+EN: HQ's big bath is nice too, but↵I'd like to soak in an actual↵hot spring at least once.
+[IM1004-0028] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 本部の大浴場もいいけど、↵温泉ってものに、↵一度は浸かってみたいな。
+EN: HQ's big bath is nice too, but↵I'd like to soak in an actual↵hot spring at least once.
+
+### IM1005     [Conversation]
+[IM1005-0001] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そういえば、新しいパイロットが↵来るんですよね。↵…どんな子供なんだろう。
+EN: Come to think of it, a new pilot's↵coming, right.↵...What kind of kid, I wonder.
+[IM1005-0002] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そういえば、新しいパイロットが↵来るんだよね？↵…どんな子供なんだろう。
+EN: Come to think of it, a new pilot's↵coming, right?↵...I wonder what kind of kid.
+[IM1005-0003] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: セカンド・チルドレンは、↵こちらに向かってるんですか？
+EN: Is the Second Child↵heading this way?
+[IM1005-0004] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: セカンド・チルドレンが↵来日したそうね。↵近々、会う事になると思うわ。
+EN: I hear the Second Child↵has come to Japan. I think↵we'll be meeting soon.
+[IM1005-0005] Misato -> Gendo / Fuyutsuki
+JP: ああそういえば、弐号機と↵パイロットの引き渡しの為の書類、↵出来ております。
+EN: Oh, that reminds me, the↵paperwork for handing over↵Unit-02 and its pilot is ready.
+[IM1005-0006] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: もうすぐ、弐号機パイロットが↵やって来るわね。↵あの子大きくなったかしら？
+EN: The Unit-02 pilot will be↵arriving soon. I wonder↵if that child's grown up.
+[IM1005-0007] Gendo -> anyone
+JP: じき、セカンド・チルドレンが↵到着する。↵少しは戦力になるだろう。
+EN: The Second Child will↵arrive soon. Should be↵some help in battle.
+[IM1005-0008] Fuyutsuki -> anyone
+JP: また新しい子供がやってくる。↵本部も、騒々しくなるんだろうな。
+EN: Another new child comes.↵HQ will get lively again.
+[IM1005-0009] Ritsuko -> Gendo / Fuyutsuki
+JP: そういえば、↵弐号機の引き渡しには、↵誰が行く事になっていますか？
+EN: Come to think of it,↵who is it that's going to go↵for the Unit-02 handover?
+[IM1005-0010] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そういえば、↵弐号機の引き渡しには、↵誰が行く事になってるのかしら？
+EN: Come to think of it,↵who's supposed to go↵for the Unit-02 handover?
+[IM1005-0011] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: もうすぐ、セカンド・チルドレンが↵到着ですね。↵かわいい女の子だそうですね。
+EN: The Second Child arrives soon,↵huh. Apparently a cute girl.
+[IM1005-0012] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: もうすぐ、セカンド・チルドレンが↵到着するわよ。↵かわいい女の子なんだって。
+EN: The Second Child will arrive↵soon. Apparently a cute girl.
+[IM1005-0013] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: ああ、そういえば、↵弐号機パイロットが↵こちらにむかっているそうですね。
+EN: Ah, come to think of it, the↵Unit-02 pilot is apparently↵heading this way, huh.
+[IM1005-0014] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ああ、そういえば、↵弐号機パイロットが↵こちらにむかっているそうだよ。
+EN: Ah, come to think of it,↵the Unit-02 pilot is apparently↵heading this way.
+[IM1005-0015] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: セカンド・チルドレンて、↵どんな子なんでしょうね？
+EN: What kind of kid is the↵Second Child, I wonder?
+[IM1005-0016] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: セカンド・チルドレンて、↵どんな子かな？
+EN: I wonder what kind of kid the↵Second Child is?
+[IM1005-0017] Kaji -> Gendo / Fuyutsuki
+JP: セカンド・チルドレンはなかなかの↵操縦センスを持っていますよ。
+EN: The Second Child has quite↵the knack for piloting.
+[IM1005-0018] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そういや、近々新しい仲間が↵出来るよ。↵ま、楽しみにな。
+EN: Come to think of it, we'll↵have a new comrade before long.↵Well, look forward to it.
+[IM1005-0019] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そういえば、職員室で小耳に↵はさんだんですけど、↵転校生が来るんですよ。
+EN: Come to think of it, I overheard↵in the staff room that a↵transfer student is coming.
+[IM1005-0020] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そういえば、転校生が↵来るんですって。↵職員室で、そんな話を聞いたわ。
+EN: Come to think of it, a transfer↵student is coming, they say.↵I heard that in the staff room.
+[IM1005-0021] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そないいえば、ガッコに↵転校生が来るらしいんですわ。
+EN: Come to think of it,↵seems a transfer student↵is coming to school.
+[IM1005-0022] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: エヴァのパイロットって、↵何を基準に選ばれとるんやろ？
+EN: By what criteria are Eva pilots↵chosen, I wonder?
+[IM1005-0023] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そういえば、横須賀に↵オーバー・ザ・レインボウが↵入るんですよね。$n↵うう、楽しみィ。
+EN: Come to think of it, the Over the↵Rainbow is coming into Yokosuka.$n↵Ooh, I can't wait.
+[IM1005-0024] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そういえば、横須賀に↵オーバー・ザ・レインボウが↵入るんだってさ。$n↵うう、楽しみだなぁ。
+EN: Come to think of it, the↵Over the Rainbow is coming↵into Yokosuka, they say.$n↵Ooh, I can't wait.
+[IM1005-0025] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: セカンド・チルドレンか。↵早く腕前を見てみたいものですね。
+EN: The Second Child, huh.↵I'd like to see their skills soon.
+[IM1005-0026] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: セカンド・チルドレンか。↵早く腕前を見てみたいな。
+EN: The Second Child, huh.↵I want to see their skills soon.
+
+### IM1006     [Conversation]
+[IM1006-0001] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そういえば、技術部の人達って、↵なんだか最近忙しそうですよね。
+EN: Come to think of it, the↵tech department people seem↵kind of busy lately, huh.
+[IM1006-0002] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そういえば、ネルフの技術部の↵人達って最近忙しそうだよ。↵何かあったのかな。
+EN: Come to think of it, the↵people in NERV's Technical$n↵Department seem busy lately.↵I wonder if something happened.
+[IM1006-0003] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そういえば使徒のサンプル、↵アメリカ支部に持って行ったん↵ですよね。
+EN: Come to think of it, they↵took the Angel sample to↵the American branch, right.
+[IM1006-0004] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ネルフのアメリカ支部で、↵今度何か実験をやるそうよ。↵エヴァを使ってね。
+EN: There's apparently going to↵be some experiment at NERV's↵American branch. Using an Eva.
+[IM1006-0005] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: アメリカで、四号機を使った実験を↵予定しているそうですね。↵ここからは誰も行かないんですか？
+EN: They're planning a Unit-04↵experiment in America. Is↵nobody going from here?
+[IM1006-0006] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: アメリカで、四号機を使った実験を↵予定しているそうだけど。↵ここからは誰も行かないのかしら？
+EN: They're apparently planning↵an experiment using Unit-04$n↵in America. Is nobody↵going from here, I wonder?
+[IM1006-0007] Misato -> Gendo / Fuyutsuki
+JP: そういえば、使徒のサンプルが↵ドイツを経由して、アメリカ支部に↵届いたそうです。
+EN: Come to think of it, an Angel↵sample apparently arrived at the↵American branch by way of Germany.
+[IM1006-0008] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そういえば、使徒のサンプルが↵ドイツを経由して、アメリカ支部に↵届いたそうよ。$n↵あんなの何にするつもりかしらねー。
+EN: Come to think of it, an Angel↵sample apparently reached the↵American branch via Germany.$n↵Wonder what they↵mean to do with it.
+[IM1006-0009] Gendo -> anyone
+JP: 使徒のサンプルも、↵いいデータを取る事が出来た。$n↵あとは、アメリカでの実験の報告を↵待つだけだ。
+EN: We got good data from the↵Angel sample too.$n↵Now just to await the↵report from the US tests.
+[IM1006-0010] Fuyutsuki -> anyone
+JP: ここに来て、アメリカも突然↵エヴァの建造を始めたらしい。↵しかし、随分思い切ったものだな。
+EN: Now the US has suddenly↵begun building Evas too.↵Quite a bold move.
+[IM1006-0011] Ritsuko -> Gendo / Fuyutsuki
+JP: 明日、明後日にも↵アメリカ第２支部で、Σ機関の↵搭載実験が行われるそうです。
+EN: Tomorrow or the day after, the↵Σ Engine test runs at the↵American Second Branch.
+[IM1006-0012] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 明日、明後日からは、↵忙しくなりそうだわ。$n↵アメリカの第２支部で、↵大掛かりな実験があるのよ。
+EN: Starting tomorrow or the day↵after, it's going to get busy.$n↵There's a large-scale experiment↵at America's Second Branch.
+[IM1006-0013] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そういえば、アメリカ支部での↵実験が近いんでしたよね。
+EN: Come to think of it, the↵experiment at the American↵branch is coming up, right.
+[IM1006-0014] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そういえば、アメリカ支部での↵実験が近くってね…。↵結構、こっちも忙しいのよ。
+EN: Come to think of it, the↵experiment at the American$n↵branch is coming up... We're↵pretty busy on this end too.
+[IM1006-0015] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: 参号機、四号機が建造されたと↵いう事は、パイロットはもう、↵選出されているんですかね？
+EN: If Unit-03 and Unit-04 have↵been built, does that mean the↵pilots are already chosen?
+[IM1006-0016] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: アメリカで参号機、四号機が↵建造されたらしいよ。↵パイロットはもう決まったのかな？
+EN: Apparently Unit-03 and Unit-04↵were built in America. Have↵the pilots been decided yet?
+[IM1006-0017] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: そういえば、アメリカもここ最近に↵なって、エヴァ、その他関連施設の↵建造に取り掛かったようですね。
+EN: Come to think of it, America↵too has recently started$n↵construction of Evas and↵other related facilities, huh.
+[IM1006-0018] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そういえば、アメリカもここ最近に↵なって、エヴァ、その他関連施設の↵建造に取り掛かったらしいよ。
+EN: Come to think of it, America too↵has recently started building Evas↵and other related facilities.
+[IM1006-0019] Kaji -> Gendo / Fuyutsuki
+JP: …そういえば、↵ドイツでのΣ機関の修復が↵やっと終ったらしいですね。$n↵これから、↵どうされるおつもりです？
+EN: …Come to think of it, the repair↵of the Σ engine in Germany↵has finally finished, it seems.$n↵What do you intend↵to do from here?
+[IM1006-0020] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 今度アメリカで↵面白い実験があるらしいな。↵さて、どうなることやら。
+EN: Apparently there's an interesting↵experiment coming up in America.↵Well, we'll see how it goes.
+[IM1006-0021] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そういえば、ネルフって、↵日本以外にも↵支部がたくさんあるんですね。
+EN: Come to think of it, NERV has lots↵of branches besides Japan, huh.
+[IM1006-0022] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そういえばネルフって、↵日本以外にも、↵支部がたくさんあるのね。
+EN: Come to think of it, NERV has lots↵of branches besides Japan, huh.
+[IM1006-0023] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そういや、アメリカで↵エヴァ作りよるんですか？↵何や、ハデそうな感じしますわ。
+EN: Come to think of it, they're↵building Evas in America?↵Somehow sounds flashy.
+[IM1006-0024] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そういえば、アメリカで↵エヴァ作りよるんですか？↵何や、ハデそうな感じするわ。
+EN: Come to think of it, they're↵building Evas in America?↵Somehow sounds flashy.
+[IM1006-0025] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そういえばエヴァって、参号機と↵四号機が建造されているんですよね。$n↵パイロット、↵まだ決まってないんですか？
+EN: Come to think of it, Unit-03 and↵Unit-04 are being built, right.$n↵Have the pilots not↵been decided yet?
+[IM1006-0026] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そういえばエヴァって、↵参号機と四号機が↵建造されているんだってね。
+EN: Come to think of it,↵apparently Unit-03 and↵Unit-04 are being built.
+[IM1006-0027] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: アメリカでΣ機関の搭載実験が↵あるそうですね。$n↵やっぱり、人間は使徒をわかった↵つもりでしかないんですね。↵いや、同じ人間同士でも…か…。
+EN: There's apparently↵an S2-engine mounting↵experiment in America, right.$n↵Humans really only think they↵understand the Angels. No,↵among fellow humans too, huh...
+[IM1006-0028] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: アメリカでΣ機関の搭載実験が↵あるそうだよ。$n↵やっぱり、人間は使徒をわかった↵つもりでしかないんだね。$n↵いや、人間同士でも同じこと↵なのかな…。
+EN: There's apparently an S2-engine↵mounting experiment in America.$n↵Humans really only think they↵understand the Angels, huh.$n↵No, maybe it's the same↵among humans too...

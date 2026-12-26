@@ -1,0 +1,1114 @@
+### BA005  ○○は距離をとって射撃して   [Battle callout]
+[BA005-0002] Misato
+JP: シンジ君は距離をとって射撃して！
+EN: Shinji-kun, keep your↵distance and fire!
+[BA005-0003] Fuyutsuki
+JP: 初号機は距離をとって射撃！
+EN: Unit-01, keep distance and fire!
+[BA005-0004] Staff (female)
+JP: 初号機パイロットは↵距離をとって射撃して下さい！
+EN: Unit-01 pilot, please↵keep distance and fire!
+[BA005-0008] Misato
+JP: アスカは距離をとって射撃して！
+EN: Asuka, keep your↵distance and fire!
+[BA005-0009] Fuyutsuki
+JP: 弐号機は距離をとって射撃！
+EN: Unit-02, keep distance and fire!
+[BA005-0010] Staff (female)
+JP: 弐号機パイロットは↵距離をとって射撃して下さい！
+EN: Unit-02 pilot, please↵keep distance and fire!
+[BA005-0014] Misato
+JP: レイは距離をとって射撃して！
+EN: Rei, keep your distance and fire!
+[BA005-0015] Fuyutsuki
+JP: 零号機は距離をとって射撃！
+EN: Unit-00, keep distance and fire!
+[BA005-0016] Staff (female)
+JP: 零号機パイロットは↵距離をとって射撃して下さい！
+EN: Unit-00 pilot, please↵keep distance and fire!
+[BA005-0020] Misato
+JP: トウジくんは↵距離をとって射撃して！
+EN: Toji-kun, please keep↵distance and fire!
+[BA005-0021] Fuyutsuki
+JP: 参号機は距離をとって射撃！
+EN: Unit-03, keep distance and fire!
+[BA005-0022] Staff (female)
+JP: 参号機パイロットは↵距離をとって射撃して下さい！
+EN: Unit-03 pilot, please↵keep distance and fire!
+[BA005-0026] Misato
+JP: カヲルくんは↵距離をとって射撃して！
+EN: Kaworu-kun, please↵keep distance and fire!
+[BA005-0027] Fuyutsuki
+JP: 四号機は距離をとって射撃！
+EN: Unit-04, keep distance and fire!
+[BA005-0028] Staff (female)
+JP: 四号機パイロットは↵距離をとって射撃して下さい！
+EN: Unit-04 pilot, please↵keep distance and fire!
+[BA005-0032] Misato
+JP: エヴァ両機は↵距離をとって射撃して！
+EN: Both Evas, keep your↵distance and fire!
+[BA005-0033] Fuyutsuki
+JP: エヴァ両機は距離をとって射撃！
+EN: Both Evas, keep distance and fire!
+[BA005-0034] Staff (female)
+JP: エヴァ両機は、↵距離をとって射撃して下さい！
+EN: Eva pilots, please↵keep distance and fire!
+
+### BA006  ○○は射撃開始   [Battle callout]
+[BA006-0002] Misato
+JP: シンジ君、射撃開始！
+EN: Shinji-kun, commence firing!
+[BA006-0003] Fuyutsuki
+JP: 初号機パイロット、↵射撃開始！
+EN: Unit-01 pilot, commence firing!
+[BA006-0004] Staff (female)
+JP: 初号機パイロットは、↵射撃開始！
+EN: Unit-01 pilot, commence firing!
+[BA006-0008] Misato
+JP: アスカ、射撃開始！
+EN: Asuka, commence firing!
+[BA006-0009] Fuyutsuki
+JP: 弐号機パイロット、↵射撃開始！
+EN: Unit-02 pilot, commence firing!
+[BA006-0010] Staff (female)
+JP: 弐号機パイロットは、↵射撃開始！
+EN: Unit-02 pilot, commence firing!
+[BA006-0014] Misato
+JP: レイ、射撃開始！
+EN: Rei, commence firing!
+[BA006-0015] Fuyutsuki
+JP: 零号機パイロット、↵射撃開始！
+EN: Unit-00 pilot, commence firing!
+[BA006-0016] Staff (female)
+JP: 零号機パイロットは、↵射撃開始！
+EN: Unit-00 pilot, commence firing!
+[BA006-0020] Misato
+JP: トウジ君、射撃開始！
+EN: Toji-kun, commence firing!
+[BA006-0021] Fuyutsuki
+JP: 参号機パイロット、↵射撃開始！
+EN: Unit-03 pilot, commence firing!
+[BA006-0022] Staff (female)
+JP: 参号機パイロットは、↵射撃開始！
+EN: Unit-03 pilot, commence firing!
+[BA006-0026] Misato
+JP: カヲル君、射撃開始！
+EN: Kaworu-kun, commence firing!
+[BA006-0027] Fuyutsuki
+JP: 四号機パイロット、↵射撃開始！
+EN: Unit-04 pilot, commence firing!
+[BA006-0028] Staff (female)
+JP: 四号機パイロットは、↵射撃開始！
+EN: Unit-04 pilot, commence firing!
+[BA006-0032] Misato
+JP: エヴァ両機、射撃開始！
+EN: Both Evas, commence firing!
+[BA006-0033] Fuyutsuki
+JP: エヴァ両機パイロット、↵射撃開始！
+EN: Both Eva pilots, commence firing!
+[BA006-0034] Staff (female)
+JP: エヴァ両機パイロットは↵射撃開始！
+EN: Both Eva pilots commence firing!
+
+### BA007  ○○はその場で待機   [Battle callout]
+[BA007-0002] Misato
+JP: シンジ君はその場で待機！
+EN: Shinji-kun, stand by on position!
+[BA007-0003] Fuyutsuki
+JP: 初号機パイロットは↵その場で待機だ！
+EN: Unit-01 pilot, stand↵by on position!
+[BA007-0004] Staff (female)
+JP: 初号機パイロットは↵その場で待機して下さい！
+EN: Unit-01 pilot, please↵stand by on position!
+[BA007-0008] Misato
+JP: アスカはその場で待機！
+EN: Asuka, stand by on position!
+[BA007-0009] Fuyutsuki
+JP: 弐号機パイロットは↵その場で待機だ！
+EN: Unit-02 pilot, stand↵by on position!
+[BA007-0010] Staff (female)
+JP: 弐号機パイロットは↵その場で待機して下さい！
+EN: Unit-02 pilot, please↵stand by on position!
+[BA007-0014] Misato
+JP: レイはその場で待機！
+EN: Rei, stand by on position!
+[BA007-0015] Fuyutsuki
+JP: 零号機パイロットは↵その場で待機だ！
+EN: Unit-00 pilot, stand↵by on position!
+[BA007-0016] Staff (female)
+JP: 零号機パイロットは↵その場で待機して下さい！
+EN: Unit-00 pilot, please↵stand by on position!
+[BA007-0020] Misato
+JP: トウジ君はその場で待機！
+EN: Toji-kun, stand by on position!
+[BA007-0021] Fuyutsuki
+JP: 参号機パイロットは↵その場で待機だ！
+EN: Unit-03 pilot, stand↵by on position!
+[BA007-0022] Staff (female)
+JP: 参号機パイロットは↵その場で待機して下さい！
+EN: Unit-03 pilot, please↵stand by on position!
+[BA007-0026] Misato
+JP: カヲル君はその場で待機！
+EN: Kaworu-kun, stand by on position!
+[BA007-0027] Fuyutsuki
+JP: 四号機パイロットは↵その場で待機だ！
+EN: Unit-04 pilot, stand↵by on position!
+[BA007-0028] Staff (female)
+JP: 四号機パイロットは↵その場で待機して下さい！
+EN: Unit-04 pilot, please↵stand by on position!
+[BA007-0032] Misato
+JP: エヴァ両機はその場で待機！
+EN: Both Evas, stand by on position!
+[BA007-0033] Fuyutsuki
+JP: エヴァ両機パイロットは↵その場で待機だ！
+EN: Both Eva pilots,↵stand by on position!
+[BA007-0034] Staff (female)
+JP: エヴァ両機パイロットは↵その場で待機して下さい！
+EN: Both Eva pilots, please↵stand by on position!
+
+### BA008  ○○は移動して   [Battle callout]
+[BA008-0002] Misato
+JP: 初号機、↵$fエリアに移動して！
+EN: Unit-01, move to area $f!
+[BA008-0003] Fuyutsuki
+JP: 初号機、↵$fエリアに移動！
+EN: Unit-01, move to area $f!
+[BA008-0004] Staff (female)
+JP: 初号機、$fエリアに↵移動して下さい！
+EN: Unit-01, please move to area $f!
+[BA008-0007] Misato
+JP: 弐号機、↵$fエリアに移動して！
+EN: Unit-02, move to area $f!
+[BA008-0008] Fuyutsuki
+JP: 弐号機、↵$fエリアに移動！
+EN: Unit-02, move to area $f!
+[BA008-0009] Staff (female)
+JP: 弐号機、$fエリアに↵移動して下さい！
+EN: Unit-02, please move to area $f!
+[BA008-0012] Misato
+JP: 零号機、↵$fエリアに移動して！
+EN: Unit-00, move to area $f!
+[BA008-0013] Fuyutsuki
+JP: 零号機、↵$fエリアに移動！
+EN: Unit-00, move to area $f!
+[BA008-0014] Staff (female)
+JP: 零号機、$fエリアに↵移動して下さい！
+EN: Unit-00, please move to area $f!
+[BA008-0017] Misato
+JP: 参号機、↵$fエリアに移動して！
+EN: Unit-03, move to area $f!
+[BA008-0018] Fuyutsuki
+JP: 参号機、↵$fエリアに移動！
+EN: Unit-03, move to area $f!
+[BA008-0019] Staff (female)
+JP: 参号機、$fエリアに↵移動して下さい！
+EN: Unit-03, please move to area $f!
+[BA008-0022] Misato
+JP: 四号機、↵$fエリアに移動して！
+EN: Unit-04, move to area $f!
+[BA008-0023] Fuyutsuki
+JP: 四号機、↵$fエリアに移動！
+EN: Unit-04, move to area $f!
+[BA008-0024] Staff (female)
+JP: 四号機、$fエリアに↵移動して下さい！
+EN: Unit-04, please move to area $f!
+[BA008-0027] Misato
+JP: エヴァ両機、↵$fエリアに移動して！
+EN: Both Evas, move to area $f!
+[BA008-0028] Fuyutsuki
+JP: エヴァ両機、↵$fエリアに移動！
+EN: Both Evas, move to area $f!
+[BA008-0029] Staff (female)
+JP: エヴァ両機、$fエリアに↵移動して下さい！
+EN: Both Evas, please move to area $f!
+
+### BA009  ＥＶＡが使徒にダメージを与えた場合   [Battle callout]
+[BA009-0002] Hyuga
+JP: エヴァ初号機の攻撃、↵使徒に$jのダメージ！
+EN: Unit-01 attack, $j↵damage to Angel!
+[BA009-0003] Staff (male)
+JP: エヴァ初号機の攻撃、↵使徒に$jのダメージ！
+EN: Unit-01 attack, $j↵damage to Angel!
+[BA009-0006] Hyuga
+JP: エヴァ弐号機の攻撃、↵使徒に$jのダメージ！
+EN: Unit-02 attack, $j↵damage to Angel!
+[BA009-0007] Staff (male)
+JP: エヴァ弐号機の攻撃、↵使徒に$jのダメージ！
+EN: Unit-02 attack, $j↵damage to Angel!
+[BA009-0010] Hyuga
+JP: エヴァ零号機の攻撃、↵使徒に$jのダメージ！
+EN: Unit-00 attack, $j↵damage to Angel!
+[BA009-0011] Staff (male)
+JP: エヴァ零号機の攻撃、↵使徒に$jのダメージ！
+EN: Unit-00 attack, $j↵damage to Angel!
+[BA009-0014] Hyuga
+JP: エヴァ参号機の攻撃、↵使徒に$jのダメージ！
+EN: Unit-03 attack, $j↵damage to Angel!
+[BA009-0015] Staff (male)
+JP: エヴァ参号機の攻撃、↵使徒に$jのダメージ！
+EN: Unit-03 attack, $j↵damage to Angel!
+[BA009-0018] Hyuga
+JP: エヴァ四号機の攻撃、↵使徒に$jのダメージ！
+EN: Unit-04 attack, $j↵damage to Angel!
+[BA009-0019] Staff (male)
+JP: エヴァ四号機の攻撃、↵使徒に$jのダメージ！
+EN: Unit-04 attack, $j↵damage to Angel!
+[BA009-0022] Hyuga
+JP: エヴァ両機の攻撃、↵使徒に$jのダメージ！
+EN: Both Evas attack,↵$j damage to Angel!
+[BA009-0023] Staff (male)
+JP: エヴァ両機の攻撃、↵使徒に$jのダメージ！
+EN: Both Evas attack,↵$j damage to Angel!
+[BA009-0026] Hyuga
+JP: ΑΤフィールドとシンクロ率、↵共に上昇！
+EN: A.T. Field and sync↵rate, both increased!
+[BA009-0027] Staff (male)
+JP: ΑΤフィールドとシンクロ率、↵共に上昇！
+EN: A.T. Field and sync↵rate, both increased!
+
+### BA010  ＥＶＡが使徒からダメージを受けた場合   [Battle callout]
+[BA010-0002] Hyuga
+JP: 使徒の攻撃、初号機に↵$jのダメージ！
+EN: Angel attack, $j↵damage to Unit-01!
+[BA010-0003] Staff (male)
+JP: 使徒の攻撃、初号機に↵$jのダメージ！
+EN: Angel attack, $j↵damage to Unit-01!
+[BA010-0006] Hyuga
+JP: 使徒の攻撃、弐号機に↵$jのダメージ！
+EN: Angel attack, $j↵damage to Unit-02!
+[BA010-0007] Staff (male)
+JP: 使徒の攻撃、弐号機に↵$jのダメージ！
+EN: Angel attack, $j↵damage to Unit-02!
+[BA010-0010] Hyuga
+JP: 使徒の攻撃、零号機に↵$jのダメージ！
+EN: Angel attack, $j↵damage to Unit-00!
+[BA010-0011] Staff (male)
+JP: 使徒の攻撃、零号機に↵$jのダメージ！
+EN: Angel attack, $j↵damage to Unit-00!
+[BA010-0014] Hyuga
+JP: 使徒の攻撃、参号機に↵$jのダメージ！
+EN: Angel attack, $j↵damage to Unit-03!
+[BA010-0015] Staff (male)
+JP: 使徒の攻撃、参号機に↵$jのダメージ！
+EN: Angel attack, $j↵damage to Unit-03!
+[BA010-0018] Hyuga
+JP: 使徒の攻撃、四号機に↵$jのダメージ！
+EN: Angel attack, $j↵damage to Unit-04!
+[BA010-0019] Staff (male)
+JP: 使徒の攻撃、四号機に↵$jのダメージ！
+EN: Angel attack, $j↵damage to Unit-04!
+[BA010-0022] Hyuga
+JP: 使徒の攻撃、エヴァ両機に↵$jのダメージ！
+EN: Angel attack, $j↵damage to both Evas!
+[BA010-0023] Staff (male)
+JP: 使徒の攻撃、エヴァ両機に↵$jのダメージ！
+EN: Angel attack, $j↵damage to both Evas!
+[BA010-0026] Hyuga
+JP: ΑΤフィールドとシンクロ率、↵共に低下！
+EN: A.T. Field and sync↵rate, both decreased!
+[BA010-0027] Staff (male)
+JP: ΑΤフィールドとシンクロ率、↵共に低下！
+EN: A.T. Field and sync↵rate, both decreased!
+
+### BA011  兵装ビルが使徒にダメージを与えた場合   [Battle callout]
+[BA011-0001] Aoba
+JP: $fエリア、兵装ビル、攻撃！↵使徒に$jのダメージ！
+EN: Area $f, Armament Building,↵attack! $j damage to Angel!
+[BA011-0002] Staff (male)
+JP: $fエリア、兵装ビル、攻撃！↵使徒に$jのダメージ！
+EN: Area $f, Armament Building,↵attack! $j damage to Angel!
+
+### BA012  使徒が支援ビルにダメージを与えた場合   [Battle callout]
+[BA012-0002] Aoba
+JP: $fエリア電源ビル、↵使徒の攻撃により、↵$jのダメージ！
+EN: Area $f Power Building, took $j↵damage from the Angel's attack!
+[BA012-0003] Staff (male)
+JP: $fエリア電源ビル、↵使徒の攻撃により、↵$jのダメージ！
+EN: Area $f Power Building, took $j↵damage from the Angel's attack!
+[BA012-0007] Aoba
+JP: $fエリア武器庫ビル、↵使徒の攻撃により、↵$jのダメージ！
+EN: Area $f Armory Building,↵took $j damage from↵the Angel's attack!
+[BA012-0008] Staff (male)
+JP: $fエリア武器庫ビル、↵使徒の攻撃により、↵$jのダメージ！
+EN: Area $f Armory Building,↵took $j damage from↵the Angel's attack!
+[BA012-0012] Aoba
+JP: $fエリア兵装ビル、↵使徒の攻撃により、↵$jのダメージ！
+EN: Area $f Armament Building,↵took $j damage from↵the Angel's attack!
+[BA012-0013] Staff (male)
+JP: $fエリア兵装ビル、↵使徒の攻撃により、↵$jのダメージ！
+EN: Area $f Armament Building,↵took $j damage from↵the Angel's attack!
+[BA012-0017] Aoba
+JP: $fエリア防御施設、↵使徒の攻撃により、↵$jのダメージ！
+EN: Area $f Defense Facility,↵took $j damage from↵the Angel's attack!
+[BA012-0018] Staff (male)
+JP: $fエリア防御施設、↵使徒の攻撃により、↵$jのダメージ！
+EN: Area $f Defense Facility,↵took $j damage from↵the Angel's attack!
+
+### BA013  国連軍が使徒にダメージを与えた場合   [Battle callout]
+[BA013-0001] Aoba
+JP: $fエリア、国連軍、攻撃！↵使徒、$jのダメージ！
+EN: Area $f, UN Forces, attack!↵$j damage to Angel!
+[BA013-0002] Staff (male)
+JP: $fエリア、国連軍、攻撃！↵使徒、$jのダメージ！
+EN: Area $f, UN Forces, attack!↵$j damage to Angel!
+
+### BA014  使徒が国連軍にダメージを与えた場合   [Battle callout]
+[BA014-0001] Aoba
+JP: $fエリア、国連軍、↵使徒の攻撃により、↵$jのダメージ！
+EN: Area $f, UN Forces, took $j↵damage from the Angel's attack!
+[BA014-0002] Staff (male)
+JP: $fエリア、国連軍、↵使徒の攻撃により、↵$jのダメージ！
+EN: Area $f, UN Forces, took $j↵damage from the Angel's attack!
+
+### BA015  使徒が支援ビルを破壊した場合   [Battle callout]
+[BA015-0002] Aoba
+JP: $fエリア電源ビル、↵破壊されました！
+EN: Area $f Power Building,↵was destroyed!
+[BA015-0003] Staff (male)
+JP: $fエリア電源ビル、↵破壊されました！
+EN: Area $f Power Building,↵was destroyed!
+[BA015-0007] Aoba
+JP: $fエリア武器庫ビル、↵破壊されました！
+EN: Area $f Armory Building,↵was destroyed!
+[BA015-0008] Staff (male)
+JP: $fエリア武器庫ビル、↵破壊されました！
+EN: Area $f Armory Building,↵was destroyed!
+[BA015-0012] Aoba
+JP: $fエリア兵装ビル、↵破壊されました！
+EN: Area $f Armament↵Building, was destroyed!
+[BA015-0013] Staff (male)
+JP: $fエリア兵装ビル、↵破壊されました！
+EN: Area $f Armament↵Building, was destroyed!
+[BA015-0017] Aoba
+JP: $fエリア防御施設、↵破壊されました！
+EN: Area $f Defense↵Facility, was destroyed!
+[BA015-0018] Staff (male)
+JP: $fエリア防御施設、↵破壊されました！
+EN: Area $f Defense↵Facility, was destroyed!
+
+### BA016  使徒が国連軍を破壊した場合   [Battle callout]
+[BA016-0001] Aoba
+JP: $fエリア、国連軍、↵掃滅しました！
+EN: Area $f, UN Forces, annihilated!
+[BA016-0002] Staff (male)
+JP: $fエリア、国連軍、↵掃滅しました！
+EN: Area $f, UN Forces, annihilated!
+
+### BA017  アンビリカルケーブルを切断した時（ＮＰＣ時）   [Battle callout]
+[BA017-0002] Maya
+JP: エヴァ初号機の↵アンビリカルケーブル、↵切断しました！
+EN: Unit-01's umbilical↵cable, disconnected!
+[BA017-0003] Staff (female)
+JP: エヴァ初号機の↵アンビリカルケーブル、↵切断しました！
+EN: Unit-01's umbilical↵cable, disconnected!
+[BA017-0007] Maya
+JP: エヴァ弐号機の↵アンビリカルケーブル、↵切断しました！
+EN: Unit-02's umbilical↵cable, disconnected!
+[BA017-0008] Staff (female)
+JP: エヴァ弐号機の↵アンビリカルケーブル、↵切断しました！
+EN: Unit-02's umbilical↵cable, disconnected!
+[BA017-0012] Maya
+JP: エヴァ零号機の↵アンビリカルケーブル、↵切断しました！
+EN: Unit-00's umbilical↵cable, disconnected!
+[BA017-0013] Staff (female)
+JP: エヴァ零号機の↵アンビリカルケーブル、↵切断しました！
+EN: Unit-00's umbilical↵cable, disconnected!
+[BA017-0017] Maya
+JP: エヴァ参号機の↵アンビリカルケーブル、↵切断しました！
+EN: Unit-03's umbilical↵cable, disconnected!
+[BA017-0018] Staff (female)
+JP: エヴァ参号機の↵アンビリカルケーブル、↵切断しました！
+EN: Unit-03's umbilical↵cable, disconnected!
+[BA017-0022] Maya
+JP: エヴァ四号機の↵アンビリカルケーブル、↵切断しました！
+EN: Unit-04's umbilical↵cable, disconnected!
+[BA017-0023] Staff (female)
+JP: エヴァ四号機の↵アンビリカルケーブル、↵切断しました！
+EN: Unit-04's umbilical↵cable, disconnected!
+[BA017-0027] Maya
+JP: エヴァ両機の↵アンビリカルケーブル、↵切断しました！
+EN: Both Evas' umbilical↵cables, disconnected!
+[BA017-0028] Staff (female)
+JP: エヴァ両機の↵アンビリカルケーブル、↵切断しました！
+EN: Both Evas' umbilical↵cables, disconnected!
+
+### BA018  アンビリカルケーブルを接続した時（ＮＰＣ時）   [Battle callout]
+[BA018-0002] Maya
+JP: エヴァ初号機、↵アンビリカルケーブル接続。
+EN: Unit-01, umbilical↵cable connected.
+[BA018-0003] Staff (female)
+JP: エヴァ初号機、↵アンビリカルケーブル接続。
+EN: Unit-01, umbilical↵cable connected.
+[BA018-0007] Maya
+JP: エヴァ弐号機、↵アンビリカルケーブル接続。
+EN: Unit-02, umbilical↵cable connected.
+[BA018-0008] Staff (female)
+JP: エヴァ弐号機、↵アンビリカルケーブル接続。
+EN: Unit-02, umbilical↵cable connected.
+[BA018-0012] Maya
+JP: エヴァ零号機、↵アンビリカルケーブル接続。
+EN: Unit-00, umbilical↵cable connected.
+[BA018-0013] Staff (female)
+JP: エヴァ零号機、↵アンビリカルケーブル接続。
+EN: Unit-00, umbilical↵cable connected.
+[BA018-0017] Maya
+JP: エヴァ参号機、↵アンビリカルケーブル接続。
+EN: Unit-03, umbilical↵cable connected.
+[BA018-0018] Staff (female)
+JP: エヴァ参号機、↵アンビリカルケーブル接続。
+EN: Unit-03, umbilical↵cable connected.
+[BA018-0022] Maya
+JP: エヴァ四号機、↵アンビリカルケーブル接続。
+EN: Unit-04, umbilical↵cable connected.
+[BA018-0023] Staff (female)
+JP: エヴァ四号機、↵アンビリカルケーブル接続。
+EN: Unit-04, umbilical↵cable connected.
+[BA018-0027] Maya
+JP: エヴァ両機、↵アンビリカルケーブル接続。
+EN: Both Evas, umbilical↵cable connected.
+[BA018-0028] Staff (female)
+JP: エヴァ両機、↵アンビリカルケーブル接続。
+EN: Both Evas, umbilical↵cable connected.
+
+### BA019  動かない…（ＮＰＣ時）   [Battle callout]
+[BA019-0001] Shinji
+JP: どうしたんだ、↵動かない、動かないよ…。
+EN: What's wrong? It won't↵move, it just won't move...
+[BA019-0003] Asuka
+JP: 動かない…。↵動かないの、動いてくれないの！
+EN: It won't move... It won't move,↵it just won't move for me!
+[BA019-0005] Rei
+JP: 駄目…、動かない…。↵私には…、動かせない。
+EN: No... it won't move...↵I... I can't make it move.
+[BA019-0007] Toji
+JP: 動かへん…。↵ああ、何でや…。↵何で動かへんのや…。
+EN: It won't move... Ah,↵why...? Why won't it move...
+[BA019-0009] Kaworu
+JP: そんな、動かない…。↵僕に動かせないなんて…。↵なぜだ…！！
+EN: This can't be, it won't move... To↵think I can't move it... Why...!!
+[BA019-0011] Maya
+JP: パイロットのシンクロ率が↵低すぎます！↵…これではエヴァは稼動しません！
+EN: Pilot sync rate is too low!↵...The Eva won't operate!
+[BA019-0012] Staff (female)
+JP: パイロットのシンクロ率が↵低すぎます！↵…これではエヴァは稼動しません！
+EN: Pilot sync rate is too low!↵...The Eva won't operate!
+[BA019-0016] Maya
+JP: パイロットのシンクロ率が↵低すぎます！▽↵…これでは、同時荷重攻撃は↵不可能です！
+EN: Pilot sync rate is too low!▽↵...Simultaneous load↵attack is impossible!
+[BA019-0017] Staff (female)
+JP: パイロットのシンクロ率が↵低すぎます！▽↵…これでは、同時荷重攻撃は↵不可能です！
+EN: Pilot sync rate is too low!▽↵...Simultaneous load↵attack is impossible!
+[BA019-0019] Misato
+JP: ここまで来て…、何てことなの！？
+EN: To come this far...↵how could this happen!?
+[BA019-0020] Fuyutsuki
+JP: 万事休すか…。
+EN: Is it all over...?
+[BA019-0021] Staff (female)
+JP: そんな、作戦は失敗なの…。
+EN: This can't be, is the↵mission a failure...?
+[BA019-0023] Hyuga
+JP: 目標、移動を開始しました！
+EN: Target has begun moving!
+[BA019-0024] Staff (male)
+JP: 目標、移動を開始しました！
+EN: Target has begun moving!
+
+### BA020  体内電源０です（ＮＰＣ時）   [Battle callout]
+[BA020-0002] Maya
+JP: エヴァ初号機の予備電源終了。
+EN: Unit-01, backup power depleted.
+[BA020-0003] Staff (female)
+JP: エヴァ初号機の予備電源終了。
+EN: Unit-01, backup power depleted.
+[BA020-0004] Shinji
+JP: そんな…、もう…？
+EN: No way... already...?
+[BA020-0008] Maya
+JP: エヴァ弐号機の予備電源終了。
+EN: Unit-02, backup power depleted.
+[BA020-0009] Staff (female)
+JP: エヴァ弐号機の予備電源終了。
+EN: Unit-02, backup power depleted.
+[BA020-0010] Asuka
+JP: チッ、あと少しあれば…。
+EN: Tch, if I just had a↵little more time...
+[BA020-0014] Maya
+JP: エヴァ零号機の予備電源終了。
+EN: Unit-00, backup power depleted.
+[BA020-0015] Staff (female)
+JP: エヴァ零号機の予備電源終了。
+EN: Unit-00, backup power depleted.
+[BA020-0016] Rei
+JP: ここまでなの…。
+EN: Is this really where it ends...?
+[BA020-0020] Maya
+JP: エヴァ参号機の予備電源終了。
+EN: Unit-03, backup power depleted.
+[BA020-0021] Staff (female)
+JP: エヴァ参号機の予備電源終了。
+EN: Unit-03, backup power depleted.
+[BA020-0022] Toji
+JP: …んのォ、↵ちっくしょおぉ！！
+EN: ...You bastard... DAMN IT ALLLL!!
+[BA020-0026] Maya
+JP: エヴァ四号機の予備電源終了。
+EN: Unit-04, backup power depleted.
+[BA020-0027] Staff (female)
+JP: エヴァ四号機の予備電源終了。
+EN: Unit-04, backup power depleted.
+[BA020-0028] Kaworu
+JP: しまった…！！
+EN: Dammit...!!
+[BA020-0032] Maya
+JP: エヴァ両機の予備電源終了。
+EN: Both Evas, backup power depleted.
+[BA020-0033] Staff (female)
+JP: エヴァ両機の予備電源終了。
+EN: Both Evas, backup power depleted.
+[BA020-0035] Misato
+JP: ここまで来て…、何てことなの！？
+EN: To come this far...↵how could this happen!?
+[BA020-0036] Fuyutsuki
+JP: 万策尽きたか…。
+EN: Are we out of options...?
+[BA020-0037] Staff (female)
+JP: そんな、作戦は失敗なの…。
+EN: This can't be, is the↵mission a failure...?
+[BA020-0039] Hyuga
+JP: 目標、移動を開始しました！
+EN: Target has begun moving!
+[BA020-0040] Staff (male)
+JP: 目標、移動を開始しました！
+EN: Target has begun moving!
+
+### BA021  迎撃開始ライン侵入（ＮＰＣ時）   [Battle callout]
+[BA021-0002] Aoba
+JP: 目標はエヴァ初号機の↵迎撃開始ラインを通過しました！
+EN: Target passed Unit-01's↵interception line!
+[BA021-0003] Staff (male)
+JP: 目標はエヴァ初号機の↵迎撃開始ラインを通過しました！
+EN: Target passed Unit-01's↵interception line!
+[BA021-0005] Shinji
+JP: …来る。↵落ち着け、落ち着いてやれば…。
+EN: ...It's coming. Calm down,↵if I do this calmly...
+[BA021-0006] Shinji
+JP: よし、行こう！
+EN: Alright, let's go!
+[BA021-0007] Shinji
+JP: 大丈夫…、↵やれる、うまくやれる…。
+EN: It's okay... I can do↵this, I can do it well...
+[BA021-0011] Aoba
+JP: 目標はエヴァ弐号機の↵迎撃開始ラインを通過しました！
+EN: Target passed Unit-02's↵interception line!
+[BA021-0012] Staff (male)
+JP: 目標はエヴァ弐号機の↵迎撃開始ラインを通過しました！
+EN: Target passed Unit-02's↵interception line!
+[BA021-0014] Asuka
+JP: 来たわね、私の出番よッ！！
+EN: It's here, my turn!!
+[BA021-0015] Asuka
+JP: 来なさい、↵私がキメてあげるから！！
+EN: Come on, I'll be the↵one to finish you off!!
+[BA021-0016] Asuka
+JP: おあいにくさま。↵アンタは私に倒されるのよッ！
+EN: Too bad for you. You're↵going to be defeated by me!!
+[BA021-9075] Asuka
+JP: おあいにくさま。↵アンタは私に倒されるのよッ！
+EN: Ah, what's wrong,↵in a place like this?
+[BA021-0020] Aoba
+JP: 目標はエヴァ零号機の↵迎撃開始ラインを通過しました！
+EN: Target passed Unit-00's↵interception line!
+[BA021-0021] Staff (male)
+JP: 目標はエヴァ零号機の↵迎撃開始ラインを通過しました！
+EN: Target passed Unit-00's↵interception line!
+[BA021-0023] Rei
+JP: 了解。↵零号機、迎撃に向かいます。
+EN: Understood. Unit-00,↵heading to intercept.
+[BA021-0027] Aoba
+JP: 目標はエヴァ参号機の↵迎撃開始ラインを通過しました！
+EN: Target passed Unit-03's↵interception line!
+[BA021-0028] Staff (male)
+JP: 目標はエヴァ参号機の↵迎撃開始ラインを通過しました！
+EN: Target passed Unit-03's↵interception line!
+[BA021-0030] Toji
+JP: よっしゃぁ、ワシの出番やな！
+EN: Alright, it's my turn!
+[BA021-0031] Toji
+JP: ほな、いっちょ↵パチキかましたらぁ！！
+EN: Well then, time to show↵you what I'm made of!!
+[BA021-0032] Toji
+JP: けっ、あんなやつ…。↵ボコボコにしばいたんねん！！
+EN: Heh, someone like that...↵I'll beat the living↵daylights out of them!!
+[BA021-0036] Aoba
+JP: 目標はエヴァ四号機の↵迎撃開始ラインを通過しました！
+EN: Target passed Unit-04's↵interception line!
+[BA021-0037] Staff (male)
+JP: 目標はエヴァ四号機の↵迎撃開始ラインを通過しました！
+EN: Target passed Unit-04's↵interception line!
+[BA021-0039] Kaworu
+JP: 僕の出番だね。
+EN: It's my turn, then.
+[BA021-0040] Kaworu
+JP: 君にみんなの未来は渡さない…。
+EN: I won't let you have the↵future of everyone...
+[BA021-0041] Kaworu
+JP: 僕はリリンの生き様を見続けたい。↵だから倒す…、君を。
+EN: I want to keep watching↵the way Lilin live. That's↵why I will defeat you.
+[BA021-0045] Aoba
+JP: 目標はエヴァ両機の↵迎撃開始ラインを通過しました！
+EN: Target passed the interception↵line for both Evas!
+[BA021-0046] Staff (male)
+JP: 目標はエヴァ両機の↵迎撃開始ラインを通過しました！
+EN: Target passed the interception↵line for both Evas!
+
+### BA022  再充填、急いで！（ＮＰＣ時）   [Battle callout]
+[BA022-0002] Maya
+JP: エヴァ初号機、↵ポジトロンスナイパーライフル↵発射！
+EN: Unit-01, firing↵Positron sniper rifle!
+[BA022-0003] Staff (male)
+JP: エヴァ初号機、↵ポジトロンスナイパーライフルの↵発射に成功しました！
+EN: Unit-01, Positron sniper↵rifle shot successful!
+[BA022-0006] Maya
+JP: エヴァ弐号機、↵ポジトロンスナイパーライフル↵発射！
+EN: Unit-02, firing↵Positron sniper rifle!
+[BA022-0007] Staff (male)
+JP: エヴァ弐号機、↵ポジトロンスナイパーライフルの↵発射に成功しました！
+EN: Unit-02, Positron sniper↵rifle shot successful!
+[BA022-0010] Maya
+JP: エヴァ零号機、↵ポジトロンスナイパーライフル↵発射！
+EN: Unit-00, firing↵Positron sniper rifle!
+[BA022-0011] Staff (male)
+JP: エヴァ零号機、↵ポジトロンスナイパーライフルの↵発射に成功しました！
+EN: Unit-00, Positron sniper↵rifle shot successful!
+[BA022-0014] Maya
+JP: エヴァ参号機、↵ポジトロンスナイパーライフル↵発射！
+EN: Unit-03, firing↵Positron sniper rifle!
+[BA022-0015] Staff (male)
+JP: エヴァ参号機、↵ポジトロンスナイパーライフルの↵発射に成功しました！
+EN: Unit-03, Positron sniper↵rifle shot successful!
+[BA022-0018] Maya
+JP: エヴァ四号機、↵ポジトロンスナイパーライフル↵発射！
+EN: Unit-04, firing↵Positron sniper rifle!
+[BA022-0019] Staff (male)
+JP: エヴァ四号機、↵ポジトロンスナイパーライフルの↵発射に成功しました！
+EN: Unit-04, Positron sniper↵rifle shot successful!
+[BA022-0021] Misato
+JP: 次！！↵再装填、急いで！
+EN: Next!! Reload, hurry up!
+[BA022-0022] Fuyutsuki
+JP: 次だ！↵再装填を急げ！
+EN: Next! Hurry with the reload!
+[BA022-0023] Staff (female)
+JP: 技術班、再装填急いで下さい！
+EN: Technical team, hurry↵with the reload!
+
+### BA030  ＥＶＡがＥＶＡ量産機にダメージを与えた場合   [Battle callout]
+[BA030-0002] Hyuga
+JP: エヴァ初号機の攻撃、↵エヴァシリーズに$jのダメージ！
+EN: Unit-01 attack, $j↵damage to Eva series!
+[BA030-0003] Staff (male)
+JP: エヴァ初号機の攻撃、↵エヴァシリーズに$jのダメージ！
+EN: Unit-01 attack, $j↵damage to Eva series!
+[BA030-0007] Hyuga
+JP: エヴァ弐号機の攻撃、↵エヴァシリーズに$jのダメージ！
+EN: Unit-02 attack, $j↵damage to Eva series!
+[BA030-0008] Staff (male)
+JP: エヴァ弐号機の攻撃、↵エヴァシリーズに$jのダメージ！
+EN: Unit-02 attack, $j↵damage to Eva series!
+[BA030-0012] Hyuga
+JP: エヴァ零号機の攻撃、↵エヴァシリーズに$jのダメージ！
+EN: Unit-00 attack, $j↵damage to Eva series!
+[BA030-0013] Staff (male)
+JP: エヴァ零号機の攻撃、↵エヴァシリーズに$jのダメージ！
+EN: Unit-00 attack, $j↵damage to Eva series!
+[BA030-0017] Hyuga
+JP: エヴァ参号機の攻撃、↵エヴァシリーズに$jのダメージ！
+EN: Unit-03 attack, $j↵damage to Eva series!
+[BA030-0018] Staff (male)
+JP: エヴァ参号機の攻撃、↵エヴァシリーズに$jのダメージ！
+EN: Unit-03 attack, $j↵damage to Eva series!
+[BA030-0022] Hyuga
+JP: エヴァ四号機の攻撃、↵エヴァシリーズに$jのダメージ！
+EN: Unit-04 attack, $j↵damage to Eva series!
+[BA030-0023] Staff (male)
+JP: エヴァ四号機の攻撃、↵エヴァシリーズに$jのダメージ！
+EN: Unit-04 attack, $j↵damage to Eva series!
+
+### BA031  ＥＶＡがＥＶＡ量産機からダメージを受けた場合   [Battle callout]
+[BA031-0002] Hyuga
+JP: エヴァシリーズの攻撃、↵初号機に$jのダメージ！
+EN: Eva series attack,↵$j damage to Unit-01!
+[BA031-0003] Staff (male)
+JP: エヴァシリーズの攻撃、↵初号機に$jのダメージ！
+EN: Eva series attack,↵$j damage to Unit-01!
+[BA031-0007] Hyuga
+JP: エヴァシリーズの攻撃、↵弐号機に$jのダメージ！
+EN: Eva series attack,↵$j damage to Unit-02!
+[BA031-0008] Staff (male)
+JP: エヴァシリーズの攻撃、↵弐号機に$jのダメージ！
+EN: Eva series attack,↵$j damage to Unit-02!
+[BA031-0012] Hyuga
+JP: エヴァシリーズの攻撃、↵零号機に$jのダメージ！
+EN: Eva series attack,↵$j damage to Unit-00!
+[BA031-0013] Staff (male)
+JP: エヴァシリーズの攻撃、↵零号機に$jのダメージ！
+EN: Eva series attack,↵$j damage to Unit-00!
+[BA031-0017] Hyuga
+JP: エヴァシリーズの攻撃、↵参号機に$jのダメージ！
+EN: Eva series attack,↵$j damage to Unit-03!
+[BA031-0018] Staff (male)
+JP: エヴァシリーズの攻撃、↵参号機に$jのダメージ！
+EN: Eva series attack,↵$j damage to Unit-03!
+[BA031-0022] Hyuga
+JP: エヴァシリーズの攻撃、↵四号機に$jのダメージ！
+EN: Eva series attack,↵$j damage to Unit-04!
+[BA031-0023] Staff (male)
+JP: エヴァシリーズの攻撃、↵四号機に$jのダメージ！
+EN: Eva series attack,↵$j damage to Unit-04!
+
+### BA032  迎撃ビルがＥＶＡ量産機にダメージを与えた場合   [Battle callout]
+[BA032-0001] Aoba
+JP: 兵装ビル、攻撃！↵$jのダメージ！
+EN: Armament Building,↵attack! $j damage!
+[BA032-0002] Staff (male)
+JP: 兵装ビル、攻撃！↵$jのダメージ！
+EN: Armament Building,↵attack! $j damage!
+
+### BA033  ＥＶＡ量産機が支援ビルにダメージを与えた場合   [Battle callout]
+[BA033-0002] Aoba
+JP: 電源ビル、↵$jのダメージ！
+EN: Power building takes $j damage!
+[BA033-0003] Staff (male)
+JP: 電源ビル、↵$jのダメージ！
+EN: Power building takes $j damage!
+[BA033-0007] Aoba
+JP: 武器庫ビル、↵$jのダメージ！
+EN: Armory building↵takes $j damage!
+[BA033-0008] Staff (male)
+JP: 武器庫ビル、↵$jのダメージ！
+EN: Armory building↵takes $j damage!
+[BA033-0012] Aoba
+JP: 兵装ビル、↵$jのダメージ！
+EN: Armament building↵takes $j damage!
+[BA033-0013] Staff (male)
+JP: 兵装ビル、↵$jのダメージ！
+EN: Armament building↵takes $j damage!
+[BA033-0017] Aoba
+JP: 防御施設、↵$jのダメージ！
+EN: Defense facility↵takes $j damage!
+[BA033-0018] Staff (male)
+JP: 防御施設、↵$jのダメージ！
+EN: Defense facility↵takes $j damage!
+[BA033-0022] Aoba
+JP: ネルフ本部、↵$jのダメージ！
+EN: NERV HQ takes $j damage!
+[BA033-0023] Staff (male)
+JP: ネルフ本部、↵$jのダメージ！
+EN: NERV HQ takes $j damage!
+
+### BA034  ＥＶＡ量産機が支援ビルを破壊した場合   [Battle callout]
+[BA034-0002] Aoba
+JP: 電源ビル、↵エヴァシリーズの攻撃により、↵破壊されました！
+EN: Power Building, took damage↵from Eva series, was destroyed!
+[BA034-0003] Staff (male)
+JP: 電源ビル、↵エヴァシリーズの攻撃により、↵破壊されました！
+EN: Power Building, took damage↵from Eva series, was destroyed!
+[BA034-0007] Aoba
+JP: 武器庫ビル、↵エヴァシリーズの攻撃により、↵破壊されました！
+EN: Armory Building, took damage↵from Eva series, was destroyed!
+[BA034-0008] Staff (male)
+JP: 武器庫ビル、↵エヴァシリーズの攻撃により、↵破壊されました！
+EN: Armory Building, took damage↵from Eva series, was destroyed!
+[BA034-0012] Aoba
+JP: 兵装ビル、↵エヴァシリーズの攻撃により、↵破壊されました！
+EN: Armament Building, took damage↵from Eva series, was destroyed!
+[BA034-0013] Staff (male)
+JP: 兵装ビル、↵エヴァシリーズの攻撃により、↵破壊されました！
+EN: Armament Building, took damage↵from Eva series, was destroyed!
+[BA034-0017] Aoba
+JP: 防御施設、↵エヴァシリーズの攻撃により、↵破壊されました！
+EN: Defense Facility, took damage↵from Eva series, was destroyed!
+[BA034-0018] Staff (male)
+JP: 防御施設、↵エヴァシリーズの攻撃により、↵破壊されました！
+EN: Defense Facility, took damage↵from Eva series, was destroyed!
+
+### BA035  ＪＡ２がＥＶＡ量産機にダメージを与えた場合   [Battle callout]
+[BA035-0001] Hyuga
+JP: ΘΑ改、攻撃！↵$jのダメージ！
+EN: ΘΑ Kai, attack! $j damage!
+[BA035-0002] Staff (male)
+JP: ΘΑ改、攻撃！↵$jのダメージ！
+EN: ΘΑ Kai, attack! $j damage!
+
+### BA036  ＪＡ２がＥＶＡ量産機からダメージを受けた場合   [Battle callout]
+[BA036-0001] Hyuga
+JP: エヴァシリーズの攻撃、↵ΘΑ改に↵$jのダメージ！
+EN: Attack by the Eva Series! $j↵damage to Theta-Alpha Kai!
+[BA036-0002] Staff (male)
+JP: エヴァシリーズの攻撃、↵ΘΑ改に↵$jのダメージ！
+EN: Attack by the Eva Series! $j↵damage to Theta-Alpha Kai!
+
+### BA037  兵装ビルが使徒にダメージを与えた場合（ジオフロント戦用）   [Battle callout]
+[BA037-0001] Aoba
+JP: 兵装ビル、攻撃！↵使徒に$jのダメージ！
+EN: Armament building strikes!↵Dealt $j damage to the Angel!
+[BA037-0002] Staff (male)
+JP: 兵装ビル、攻撃！↵使徒に$jのダメージ！
+EN: Armament building strikes!↵Dealt $j damage to the Angel!
+
+### BA038  使徒が支援ビルにダメージを与えた場合（ジオフロント戦用）   [Battle callout]
+[BA038-0002] Aoba
+JP: 電源ビル、↵$jのダメージ！
+EN: Power building takes $j damage!
+[BA038-0003] Staff (male)
+JP: 電源ビル、↵$jのダメージ！
+EN: Power building takes $j damage!
+[BA038-0007] Aoba
+JP: 武器庫ビル、↵$jのダメージ！
+EN: Armory building↵takes $j damage!
+[BA038-0008] Staff (male)
+JP: 武器庫ビル、↵$jのダメージ！
+EN: Armory building↵takes $j damage!
+[BA038-0012] Aoba
+JP: 兵装ビル、↵$jのダメージ！
+EN: Armament building↵takes $j damage!
+[BA038-0013] Staff (male)
+JP: 兵装ビル、↵$jのダメージ！
+EN: Armament building↵takes $j damage!
+[BA038-0017] Aoba
+JP: 防御施設、↵$jのダメージ！
+EN: Defense facility↵takes $j damage!
+[BA038-0018] Staff (male)
+JP: 防御施設、↵$jのダメージ！
+EN: Defense facility↵takes $j damage!
+[BA038-0022] Aoba
+JP: ネルフ本部、↵$jのダメージ！
+EN: NERV HQ takes $j damage!
+[BA038-0023] Staff (male)
+JP: ネルフ本部、↵$jのダメージ！
+EN: NERV HQ takes $j damage!
+
+### BA039  国連軍が使徒にダメージを与えた場合（ジオフロント戦用）   [Battle callout]
+[BA039-0001] Aoba
+JP: 国連軍、攻撃！↵使徒、$jのダメージ！
+EN: UN Forces attack! Angel↵takes $j damage!
+[BA039-0002] Staff (male)
+JP: 国連軍、攻撃！↵使徒、$jのダメージ！
+EN: UN Forces attack! Angel↵takes $j damage!
+
+### BA040  使徒が国連軍にダメージを与えた場合（ジオフロント戦用）   [Battle callout]
+[BA040-0001] Aoba
+JP: 国連軍、↵$jのダメージ！
+EN: UN Forces take $j damage!
+[BA040-0002] Staff (male)
+JP: 国連軍、↵$jのダメージ！
+EN: UN Forces take $j damage!
+
+### BA041  使徒が支援ビルを破壊した場合（ジオフロント戦用）   [Battle callout]
+[BA041-0002] Aoba
+JP: 電源ビル、破壊されました！
+EN: Power supply building↵has been destroyed!
+[BA041-0003] Staff (male)
+JP: 電源ビル、破壊されました！
+EN: Power supply building↵has been destroyed!
+[BA041-0007] Aoba
+JP: 武器庫ビル、破壊されました！
+EN: Armory building↵has been destroyed!
+[BA041-0008] Staff (male)
+JP: 武器庫ビル、破壊されました！
+EN: Armory building↵has been destroyed!
+[BA041-0012] Aoba
+JP: 兵装ビル、破壊されました！
+EN: Armament building↵has been destroyed!
+[BA041-0013] Staff (male)
+JP: 兵装ビル、破壊されました！
+EN: Armament building↵has been destroyed!
+[BA041-0017] Aoba
+JP: 防御施設、破壊されました！
+EN: Defense facility↵has been destroyed!
+[BA041-0018] Staff (male)
+JP: 防御施設、破壊されました！
+EN: Defense facility↵has been destroyed!
+[BA041-9073] Staff (male)
+JP: 防御施設、破壊されました！
+EN: (Huh... he actually thinks about↵things like that...)
+
+### BA042  使徒が国連軍を破壊した場合（ジオフロント戦用）   [Battle callout]
+[BA042-0001] Aoba
+JP: 国連軍、↵掃滅しました！
+EN: UN Forces have been wiped out!
+[BA042-0002] Staff (male)
+JP: 国連軍、↵掃滅しました！
+EN: UN Forces have been wiped out!
+
+### BA043  移動指定ポイントに到着   [Battle callout]
+[BA043-0001] Shinji
+JP: こちら初号機です。↵移動指定ポイントに到着しました。
+EN: This is Unit-01. Arrived at↵designated movement point.
+[BA043-0003] Asuka
+JP: 弐号機、↵移動指定ポイントに到着！
+EN: Unit-02, arrived at↵designated movement point!
+[BA043-0005] Rei
+JP: こちら零号機、↵移動指定ポイントに到着しました。
+EN: This is Unit-00. Arrived at↵designated movement point.
+[BA043-0007] Toji
+JP: こちら参号機、↵移動指定ポイントに着きました。
+EN: This is Unit-03. Arrived at↵designated movement point.
+[BA043-0009] Kaworu
+JP: 四号機です、↵移動指定ポイントに到着しました。
+EN: This is Unit-04. Arrived at↵designated movement point.
+[BA043-0012] Hyuga
+JP: エヴァ両機、↵移動指定ポイントに到着しました。
+EN: Both Eva units have arrived at↵the designated movement point.
+[BA043-0013] Staff (male)
+JP: エヴァ両機、↵移動指定ポイントに到着しました。
+EN: Both Eva units have arrived at↵the designated movement point.
+
+### BA044     [Battle callout]
+[BA044-0002] Shinji
+JP: 嫌です。
+EN: I refuse.
+[BA044-0003] Shinji
+JP: そんな事出来ません。
+EN: I can't do that.
+[BA044-0004] Shinji
+JP: 僕は自分が思う通りにします。
+EN: I'll do what I think is right.
+[BA044-0005] Shinji
+JP: その指示は聞けません。
+EN: I can't follow those orders.
+[BA044-0007] Misato
+JP: シンジ君！！
+EN: Shinji!!
+[BA044-0008] Fuyutsuki
+JP: 指示に従いたまえ！
+EN: Obey your orders!
+[BA044-0009] Staff (female)
+JP: 独断行動は危険です！
+EN: Acting on your own is dangerous!
+[BA044-0012] Asuka
+JP: うるさい！↵アンタの命令なんか聞けないわ。
+EN: Shut up! I won't↵follow your orders.
+[BA044-0013] Asuka
+JP: イヤ、↵絶対にイヤ！
+EN: No, absolutely not!
+[BA044-0014] Asuka
+JP: バカにしないでよ。↵私の事は、私が決めるわ。
+EN: Don't look down on me.↵I decide my own path.
+[BA044-0015] Asuka
+JP: お断りよ。↵黙って見てりゃいいのよ！
+EN: I refuse. Just sit back and watch!
+[BA044-0017] Misato
+JP: アスカっ！！
+EN: Asuka!!
+[BA044-0018] Fuyutsuki
+JP: 命令を無視するつもりか！！
+EN: Are you disobeying orders?!!
+[BA044-0019] Staff (female)
+JP: 弐号機パイロット、↵命令に従って下さい！
+EN: Unit-02 pilot, please↵obey your orders!
+[BA044-0022] Rei
+JP: …命令は聞けません。
+EN: ...I cannot follow those orders.
+[BA044-0023] Rei
+JP: 拒否します…。
+EN: I refuse...
+[BA044-0024] Rei
+JP: どうするかは、私が決めます。
+EN: I will decide what to do.
+[BA044-0025] Rei
+JP: いいえ。↵私は、独断で行動します。
+EN: No. I will act on my own.
+[BA044-0027] Misato
+JP: レイ！！
+EN: REI!!
+[BA044-0028] Fuyutsuki
+JP: 命令違反だぞ！！
+EN: That's an order violation!!
+[BA044-0029] Staff (female)
+JP: 危険です、↵指示に従って下さい。
+EN: It's dangerous,↵please follow orders.
+[BA044-0032] Toji
+JP: そんな命令、聞けまへんわ。
+EN: I can't obey an order like that.
+[BA044-0033] Toji
+JP: 冗談でしょ？↵お断りしますわ。
+EN: You're joking, right? I refuse.
+[BA044-0034] Toji
+JP: そんなん聞けんわ！↵絶対嫌やわ。
+EN: No way I'm listening to↵that! I'd never do it.
+[BA044-0035] Toji
+JP: ワシかて自分で行動出来ます！↵口出さんといて下さい。
+EN: I can move on my own,↵you know! Don't butt in!
+[BA044-0037] Misato
+JP: トウジ君っ！！
+EN: Toji!!
+[BA044-0038] Fuyutsuki
+JP: 無茶しおって！！
+EN: Don't do something reckless!!
+[BA044-0039] Staff (female)
+JP: 参号機パイロット、↵命令違反はいけません。
+EN: Unit-03 pilot, order↵violations are forbidden.
+[BA044-0042] Kaworu
+JP: その指示には納得出来ませんね。
+EN: I can't agree with that order.
+[BA044-0043] Kaworu
+JP: 嫌です、↵それは僕が判断します。
+EN: No way, I'll make my own judgment.
+[BA044-0044] Kaworu
+JP: 知りませんよ、そんな事。
+EN: I don't care about any of that.
+[BA044-0045] Kaworu
+JP: その必要はないと思いますけど。
+EN: I don't think that's necessary.
+[BA044-0047] Misato
+JP: カヲル君！！
+EN: Kaworu!!
+[BA044-0048] Fuyutsuki
+JP: 何を言うか！！↵指示通りに行動するんだ！
+EN: What are you saying?!!↵Act as instructed!
+[BA044-0049] Staff (female)
+JP: 四号機、命令に従って下さい。
+EN: Unit-04, please obey orders.
+
+### BA045     [Battle callout]
+[BA045-0002] Maya
+JP: エヴァ初号機、神経再接続完了！
+EN: Unit-01 neural↵reconnection complete!
+[BA045-0003] Staff (female)
+JP: エヴァ初号機、神経再接続完了！
+EN: Unit-01 neural↵reconnection complete!
+[BA045-0007] Maya
+JP: エヴァ弐号機、神経再接続完了！
+EN: Unit-02 neural↵reconnection complete!
+[BA045-0008] Staff (female)
+JP: エヴァ弐号機、神経再接続完了！
+EN: Unit-02 neural↵reconnection complete!
+[BA045-0012] Maya
+JP: エヴァ零号機、神経再接続完了！
+EN: Unit-00 neural↵reconnection complete!
+[BA045-0013] Staff (female)
+JP: エヴァ零号機、神経再接続完了！
+EN: Unit-00 neural↵reconnection complete!
+[BA045-0017] Maya
+JP: エヴァ参号機、神経再接続完了！
+EN: Unit-03 neural↵reconnection complete!
+[BA045-0018] Staff (female)
+JP: エヴァ参号機、神経再接続完了！
+EN: Unit-03 neural↵reconnection complete!
+[BA045-0022] Maya
+JP: エヴァ四号機、神経再接続完了！
+EN: Unit-04 neural↵reconnection complete!
+[BA045-0023] Staff (female)
+JP: エヴァ四号機、神経再接続完了！
+EN: Unit-04 neural↵reconnection complete!
+[BA045-0027] Maya
+JP: エヴァ両機、神経再接続完了！
+EN: Both Eva units reconnected!
+[BA045-0028] Staff (female)
+JP: エヴァ両機、神経再接続完了！
+EN: Both Eva units reconnected!
+[BA045-9074] Staff (female)
+JP: エヴァ両機、神経再接続完了！
+EN: ...Hey, no! Jumping to a↵conclusion like that...↵I wasn't...doing that.

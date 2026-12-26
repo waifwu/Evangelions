@@ -1,0 +1,818 @@
+### IM1007     [Conversation]
+[IM1007-0001] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: トウジ、あんまり元気ないんです。↵何かいつもと違ってて…。
+EN: Toji doesn't have much↵energy. Somehow he's↵different from usual...
+[IM1007-0002] Shinji -> Asuka / Rei / Gendo / Hikari / Kensuke / Kaworu / Pen Pen
+JP: トウジ、あまり元気ないんだ。↵何かいつもと違ってて…。↵どうしたんだろう。
+EN: Toji doesn't have much energy.↵Somehow he's different from↵usual... What's wrong, I wonder.
+[IM1007-0003] Shinji -> Toji
+JP: トウジ、最近何かあったの？↵何かボンヤリしてる事が多いしさ。
+EN: Toji, did something happen lately?↵You space out a lot.
+[IM1007-0004] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そういえば、↵松代に参号機が届くんですよね。
+EN: Come to think of it, Unit-03's↵arriving at Matsushiro, right.
+[IM1007-0005] Asuka -> Shinji / Rei / Misato / Hikari / Kensuke / Kaworu / Pen Pen
+JP: そういえば、↵松代に参号機が来るんだって。
+EN: Come to think of it,↵Unit-03's coming to Matsushiro.
+[IM1007-0006] Asuka -> Toji
+JP: アンタ、最近どーしちゃったの？↵ずっと溜息ばかりついちゃってさ。
+EN: You, what's gotten into↵you lately? You've been↵sighing this whole time.
+[IM1007-0007] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 参号機のパイロット、↵決まったようですね。
+EN: Seems the Unit-03 pilot↵has been decided.
+[IM1007-0008] Rei -> Shinji / Asuka / Hikari / Kensuke / Kaworu / Pen Pen
+JP: 参号機のパイロット、↵決まったようね。
+EN: The Unit-03 pilot seems to↵have been decided, huh.
+[IM1007-0009] Rei -> Toji
+JP: そういえば、あなたが参号機の↵パイロットだったのね…。
+EN: Come to think of it, you were↵the pilot of Unit-03…
+[IM1007-0010] Misato -> Gendo / Fuyutsuki
+JP: …参号機のパイロットが↵決まりました。$n↵参号機が到着次第、↵松代で起動実験を行います。
+EN: …The pilot for Unit-03↵has been decided.$n↵As soon as Unit-03 arrives,↵we'll conduct the activation↵test at Matsushiro.
+[IM1007-0011] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Kensuke / Kaworu / Pen Pen
+JP: そういえば松代に出張だわ。↵出張計画書、出しとかなきゃ。
+EN: Come to think of it, I've↵got a trip to Matsushiro. I↵need to submit the trip plan.
+[IM1007-0012] Misato -> Toji
+JP: …ねえ、あなたがパイロットに↵なる事はみんなに言ってないの。↵何だか、私からは言いづらくて。
+EN: …Hey, I haven't told everyone↵that you're going to be a pilot.↵It's somehow hard for me to say.
+[IM1007-0013] Gendo -> anyone
+JP: 参号機パイロットのΑΤが↵気になるな…。
+EN: I'm curious about the↵Unit-03 pilot's AT…
+[IM1007-0014] Fuyutsuki -> anyone
+JP: 参号機パイロットのΑΤは、↵いかほどのものだろうな…。
+EN: How high is the Unit-03↵pilot's AT, I wonder…
+[IM1007-0015] Ritsuko -> Gendo / Fuyutsuki
+JP: そういえば、参号機の起動実験は↵機体の到着次第、↵予定通り松代で行います。
+EN: The Unit-03 activation test↵runs at Matsushiro as planned,↵as soon as the unit arrives.
+[IM1007-0016] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Kensuke / Kaworu / Pen Pen
+JP: 松代での参号機の起動実験、↵パイロットのΑΤが、成功のカギね。
+EN: For the Unit-03 activation↵test at Matsushiro, the pilot's↵AT is the key to success.
+[IM1007-0017] Ritsuko -> Toji
+JP: あら、あなたの妹さん、↵医学部に引越しの用意が↵出来てたわよ。
+EN: Oh, your sister's move to the↵medical department↵was all prepared.
+[IM1007-0018] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 参号機って、あのアメリカ製の…。↵もう向こうを発ったんですか？
+EN: Unit-03, that American-made one...↵Has it already left over there?
+[IM1007-0019] Maya -> Shinji / Asuka / Rei / Hikari / Kensuke / Kaworu / Pen Pen
+JP: 参号機、もうアメリカを↵発ったらしいけど…。↵明日にはつくのかしら？
+EN: Unit-03 apparently already↵left America, but... Will it↵arrive tomorrow, I wonder?
+[IM1007-0020] Maya -> Toji
+JP: そうそう、あなたには↵期待しているわよ。↵実験、頑張ってね。
+EN: That's right, I'm counting on you.↵Do your best on the experiment.
+[IM1007-0021] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: 松代での実験に立ち会うスタッフが↵先に、アメリカから↵到着したそうですよ。
+EN: The staff for the Matsushiro↵experiment arrived from↵America ahead of time.
+[IM1007-0022] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Kensuke / Kaworu / Pen Pen
+JP: 今週、アメリカからの技術師が↵いっぱい来るんだってさ。↵参号機の起動実験のためだろうね。
+EN: A lot of engineers from America↵are coming this week. For the↵Unit-03 activation test.
+[IM1007-0023] Hyuga -> Toji
+JP: 君も、実験が終れば↵ネルフの人間だね。↵頑張ってくれよ。
+EN: Once the experiment's over,↵you'll be one of NERV's↵people too. Do your best.
+[IM1007-0024] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: そういえば、松代での起動実験、↵パイロットはΑΤが↵低いように思いますが…。
+EN: Come to think of it, for↵the activation experiment$n↵at Matsushiro, the pilot's↵AT seems low, though...
+[IM1007-0025] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Kensuke / Kaworu / Pen Pen
+JP: やっぱΑΤの高さは重要だよ。↵パイロット以外のヤツにもね。
+EN: A high AT really is important.↵For people other than pilots too.
+[IM1007-0026] Aoba -> Toji
+JP: そういえば、ΑΤはどう？↵君も実験が近いからね。
+EN: Come to think of it,↵how's your AT? Your↵experiment is coming up too.
+[IM1007-0027] Kaji -> Gendo / Fuyutsuki
+JP: そうそう、ここに来て↵エヴァ参号機とは思わぬ収穫ですな。
+EN: Oh yes, coming here and↵getting Eva Unit-03 is↵an unexpected windfall.
+[IM1007-0028] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Kensuke / Kaworu / Pen Pen
+JP: そうそう、ここに来て↵エヴァ参号機を譲り受けるとはね。↵こちらも、思わぬ収穫だよな。
+EN: To think we'd take delivery of↵Unit-03 now. An unexpected↵gain for us too.
+[IM1007-0029] Kaji -> Toji
+JP: トウジくん、不安かい…？↵まあとにかく、ΑΤを上げておけば↵何とか大丈夫さ。
+EN: Toji, are you anxious…? Well,↵anyway, if you raise your↵AT, you'll be okay somehow.
+[IM1007-0030] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 最近、ヘリコプターが多くて↵空がうるさいですね…。↵まるで、何かを警戒してるみたい。
+EN: Lately there are so many↵helicopters, the sky's noisy...↵As if wary of something.
+[IM1007-0031] Hikari -> Shinji / Asuka / Rei / Hikari / Kensuke / Kaworu / Pen Pen
+JP: ね、鈴原ってさ、↵最近様子が変じゃない…？↵何か、空ばっかり見てるし…。
+EN: Hey, isn't Suzuhara acting↵strange lately...?↵He's always looking at the sky...
+[IM1007-9255] Hikari -> Shinji / Asuka / Rei / Hikari / Kensuke / Kaworu / Pen Pen
+JP: ね、鈴原ってさ、↵最近様子が変じゃない…？↵何か、空ばっかり見てるし…。
+EN: The yellow buildings located↵throughout Tokyo-3.▽↵Those are the armory buildings↵where you can swap weapons.
+[IM1007-0032] Hikari -> Toji
+JP: 鈴原、最近元気ないわよ。↵どうか…したの？
+EN: Suzuhara, you've had no energy↵lately. Did something… happen?
+[IM1007-0033] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あの…、妹の事、↵ホンマによろしく頼みます…。↵後生です…。
+EN: Um... about my sister,↵I'm really counting on you...↵I'm begging you...
+[IM1007-0034] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: …なぁ、あんな。$n↵………。$n↵やっぱええわ、何でもない…。
+EN: ...Hey, listen.$n↵.........$n↵Never mind, it's nothing...
+[IM1007-0035] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そういえば、参号機のパイロット、↵決まったんですか？$n↵自分を、↵自分をエヴァンゲリオン参号機の↵パイロットにしてください！
+EN: Come to think of it, has the↵Unit-03 pilot been decided?$n↵Please, please make me↵the pilot of Evangelion Unit-03!
+[IM1007-0036] Kensuke -> Shinji / Asuka / Rei / Hikari / Kensuke / Kaworu / Pen Pen
+JP: そういえば、参号機のパイロット↵決まったのかな？↵俺にやらしてくんないかなぁ。
+EN: Has the Unit-03 pilot been↵decided, I wonder? I wish↵they'd let me do it.
+[IM1007-0037] Kensuke -> Toji
+JP: そういやさ、↵エヴァの参号機が来るんだって。$n↵パイロット、↵俺にやらしてくんないかなぁ。
+EN: Come to think of it,↵Eva Unit-03 is coming.$n↵I wonder if they'd let me↵be the pilot.
+[IM1007-0038] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そういえば、参号機が↵松代に届くのは、明日辺りですか？
+EN: Come to think of it,↵does Unit-03 arrive at↵Matsushiro around tomorrow?
+[IM1007-0039] Kaworu -> Shinji / Asuka / Rei / Hikari / Kensuke / Kaworu / Pen Pen
+JP: そういえば、参号機が↵松代に届くのは、明日辺りかな？
+EN: Come to think of it, Unit-03↵arrives at Matsushiro↵around tomorrow, maybe?
+[IM1007-0040] Kaworu -> Toji
+JP: トウジくん、↵エヴァに乗るのが不安かい？$n↵僕は、ΑΤを上げる事を勧めるよ。
+EN: Toji, are you anxious↵about riding the Eva?$n↵I recommend raising your AT.
+
+### IM1008     [Conversation]
+[IM1008-0001] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そういえば、参号機ってちょっと↵恐い顔なんですね…。
+EN: Come to think of it, Unit-03 has↵kind of a scary face, huh...
+[IM1008-0002] Shinji -> Asuka / Rei / Gendo / Hikari / Kensuke / Kaworu / Pen Pen
+JP: そういえば、参号機ってちょっと↵顔が恐いよね…。
+EN: Come to think of it, Unit-03's↵face is kind of scary, huh...
+[IM1008-0003] Shinji -> Toji
+JP: トウジ、パイロットって↵忙しいだろ？↵もう少し、自由な時間が欲しいよね。
+EN: Toji, being a pilot is↵busy, right? You want a↵little more free time, huh.
+[IM1008-0004] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あ～ぁ、よりによって↵参号機パイロットが鈴原だなんて。↵参号機もついてないですねぇ。
+EN: Ahh, of all people, Suzuhara being↵the Unit-03 pilot.↵Unit-03's out of luck too, huh.
+[IM1008-0005] Asuka -> Shinji / Rei / Misato / Hikari / Kensuke / Kaworu / Pen Pen
+JP: あ～ぁ、よりによって↵参号機パイロットがアイツだなんて。↵参号機もついてないわねぇ。
+EN: Ahh, of all people, that guy being↵the Unit-03 pilot.↵Unit-03's out of luck too, huh.
+[IM1008-0006] Asuka -> Toji
+JP: あんたもさぁ、↵ヒマがあったらΑΤ上げたらどぉ？$n↵実戦で、私の足を引っ張って欲しく↵ないのよね。
+EN: You too, you know, why not raise↵your AT when you have time?$n↵I don't want you dragging me down↵in a real fight.
+[IM1008-0007] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そういえば、最近の整備班、↵エヴァの清掃も追いつかない程↵忙しいんですね。
+EN: Come to think of it, the↵maintenance crew's been so busy$n↵lately they can't even keep up↵with cleaning the Evas, huh.
+[IM1008-0008] Rei -> Shinji / Asuka / Hikari / Kensuke / Kaworu / Pen Pen
+JP: 鈴原君、ずいぶん参号機を↵気に入ったみたい。↵よく、自分で掃除してるもの。
+EN: Suzuhara seems to have taken↵quite a liking to Unit-03.↵He often cleans it himself.
+[IM1008-0009] Rei -> Toji
+JP: 鈴原君、↵パイロットの生活には慣れた？
+EN: Suzuhara, have you gotten↵used to the pilot's life?
+[IM1008-0010] Misato -> Gendo / Fuyutsuki
+JP: そういえば、機体が増えてから↵エヴァの整備もなかなか↵はかどりませんね…。
+EN: Ever since the units increased,↵Eva maintenance hasn't gone↵smoothly….
+[IM1008-0011] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Kensuke / Kaworu / Pen Pen
+JP: そう言えば、参号機が来てから、↵整備の人間は大忙し。↵私も大忙しよ。
+EN: Come to think of it, since Unit-03↵arrived, the maintenance crew's↵been swamped. I'm swamped too.
+[IM1008-0012] Misato -> Toji
+JP: トウジ君、ΑΤの調子どお？↵ファイト、ファイト！↵常に上げる努力をしなくちゃネ。
+EN: Toji, how's your AT?↵Fight, fight! You've got↵to always try to raise it.
+[IM1008-0013] Gendo -> anyone
+JP: パイロットは↵ΑΤを常に高くしておけ。
+EN: Pilots, keep your AT↵high at all times.
+[IM1008-0014] Fuyutsuki -> anyone
+JP: 普段から、ΑΤは６０以上あって↵ほしいものだな。$n↵君の今のΑΤは、どのくらいかね？
+EN: I'd like AT to be over 60↵normally.$n↵What's your AT right now?
+[IM1008-0015] Ritsuko -> Gendo / Fuyutsuki
+JP: ああ、そういえば、↵明日、明後日を使って、↵エヴァの機体の点検を行います。
+EN: Ah, that reminds me, over tomorrow↵and the day after, we'll conduct↵inspections of the Eva units.
+[IM1008-0016] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ああ、そういえば、↵明日、明後日は、↵エヴァの機体の点検があるんだわ。
+EN: Ah, come to think of it,↵tomorrow and the day after$n↵there's a maintenance↵check on the Eva units.
+[IM1008-0017] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そういえば、パイロットのΑΤは↵どうなんでしょうね。↵変化が激しいので、気になります。
+EN: Come to think of it,↵how's the pilots' AT? It$n↵changes so drastically,↵it's got me concerned.
+[IM1008-0018] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そういえば、エヴァの機体を↵洗浄する機械が、調子悪くてね。↵私が調べなきゃいけないの、もー。
+EN: Come to think of it, the↵machine that washes the Eva$n↵units is acting up. I've↵got to investigate it, ugh.
+[IM1008-0019] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: そういえば、新しい機体が↵搬入されてから、技術部の方は↵大忙しのようですね。
+EN: Come to think of it, since the↵new unit was brought in, the tech↵department seems super busy, huh.
+[IM1008-0020] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そういえば、新しい機体が↵搬入されてから、技術部の方は↵大忙しみたいだよ。
+EN: Come to think of it, since the new↵unit was brought in, the Technical↵Department seems to be swamped.
+[IM1008-0021] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: そういや、次の使徒は↵いつ現れるんでしょうね？
+EN: Come to think of it, when will the↵next Angel appear, I wonder?
+[IM1008-0022] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そういや、次の使徒は↵いつ現れるのかな？
+EN: Come to think of it, when will↵the next Angel appear?
+[IM1008-0023] Kaji -> Gendo / Fuyutsuki
+JP: ところで、↵事はシナリオ通りに進んでますか？
+EN: By the way, are things proceeding↵according to the scenario?
+[IM1008-9253] Kaji -> Gendo / Fuyutsuki
+JP: ところで、↵事はシナリオ通りに進んでますか？
+EN: Even if you say that...
+[IM1008-0024] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: どうだ、ΑΤの調子は？$n↵自分の他にΑΤが下がった奴が↵いたら、上げてやるといい。
+EN: How is it, the AT holding up?$n↵If anyone besides you has↵a lowered AT, you'd do↵well to raise it for them.
+[IM1008-0025] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 私、クラスメイトが↵エヴァのパイロットだなんて…、↵何か、変な感じです。
+EN: Having a classmate be↵an Eva pilot... somehow↵it's a strange feeling.
+[IM1008-0026] Hikari -> Shinji / Asuka / Rei / Hikari / Kensuke / Kaworu / Pen Pen
+JP: 私、クラスメイトが↵エヴァのパイロットだなんて…、↵何か、変な感じ…。
+EN: A classmate being an Eva pilot...↵somehow it's a strange feeling...
+[IM1008-0027] Hikari -> Toji
+JP: 鈴原がパイロットかぁ。↵これから学校、なかなか来られなく↵なるんだよね…。
+EN: Suzuhara's a pilot, huh.↵He won't be able to come to school↵much from now on…
+[IM1008-0028] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: みんな、ΑΤ上げろ上げろって↵言いますけど…。↵やっぱ、ΑΤって大事なんですか？
+EN: Everyone says raise your AT, raise↵it... Is AT really that important?
+[IM1008-0029] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: みんな、ΑΤ上げろ上げろって↵言うけどな…。↵やっぱ、ΑΤって大事なんか？
+EN: Everyone says raise your AT, raise↵it... Is AT really that important?
+[IM1008-0030] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そういえば、エヴァのパイロットに↵必要なものって、何ですか？↵それが俺に足りないものかな。
+EN: Come to think of it, what does↵it take to be an Eva pilot?↵Maybe that's what I'm lacking.
+[IM1008-0031] Kensuke -> Shinji / Asuka / Rei / Hikari / Kaworu / Pen Pen
+JP: そういえば、エヴァのパイロットに↵必要なものって何かなぁ？↵それが俺に足りないものなのかな。
+EN: Come to think of it, what does it↵take to be an Eva pilot, I wonder?↵Maybe that's what I'm lacking.
+[IM1008-0032] Kensuke -> Toji
+JP: お前までエヴァのパイロットかよー。↵いいなぁ。
+EN: You're an Eva pilot too, huh.↵Must be nice.
+[IM1008-0033] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 近々、何か起こる気がします。↵ΑΤを上げておいた方がいいかも↵しれない。
+EN: I feel like something's going↵to happen soon. It might↵be better to raise my AT.
+[IM1008-0034] Kaworu -> Shinji / Asuka / Rei / Hikari / Kensuke / Kaworu / Pen Pen
+JP: 近々、何か起こる気がする。↵ΑΤを上げておいた方がいいかも↵しれないな。
+EN: I feel like something's going to↵happen soon.↵Maybe I'd better raise my AT.
+[IM1008-0035] Kaworu -> Toji
+JP: トウジ君、強くなりたければ、↵ΑΤを上げるんだ。$n↵君の命を守るのは、↵君自身のΑΤだよ。
+EN: Toji, if you want to get stronger,↵raise your AT.$n↵What protects your life↵is your own AT.
+
+### IM1009     [Conversation]
+[IM1009-0001] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あの、四号機って↵どんな機体だったんですか？
+EN: Um, what kind of unit↵was Unit-04?
+[IM1009-0002] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ねぇ、消えた四号機って、↵どんな機体だったのかな？
+EN: Hey, what kind of unit was the↵Unit-04 that vanished, I wonder?
+[IM1009-0003] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そういえば、アメリカで消失した↵四号機って、実験中にパイロット↵乗ってたんですか？
+EN: About Unit-04, the one lost in↵America. Was there a pilot↵aboard during the test?
+[IM1009-0004] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そういえば、アメリカで消失した↵四号機って、実験中にパイロット↵乗ってたのかしら？$n↵なんか、他人事じゃないみたい。↵ま、私はそんなヘマしないから↵大丈夫だけど！
+EN: About Unit-04, the one lost in↵America. Was there a pilot↵aboard during the test?$n↵Somehow it doesn't feel like↵someone else's problem. Well,↵I'd never botch it like that!
+[IM1009-0005] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 四号機も、建造後は日本に輸送↵される事になっていたんですか？
+EN: Was Unit-04 also supposed↵to be shipped to Japan↵after construction?
+[IM1009-0006] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 四号機も、建造後は日本に輸送↵される事になっていたのかしら。
+EN: Was Unit-04 also supposed↵to be shipped to Japan after↵construction, I wonder?
+[IM1009-0007] Misato -> Gendo / Fuyutsuki
+JP: それにしても、四号機の消失は↵かなり痛い話ですね。
+EN: Even so, the loss of Unit-04↵is quite a painful matter.
+[IM1009-0008] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: それにしても、四号機の消失は↵かなり痛い話だわ…。
+EN: Still, the disappearance↵of Unit-04 is quite↵a painful matter...
+[IM1009-0009] Gendo -> anyone
+JP: 消失した四号機の回収案について、↵技術班が総力を挙げてくれて↵いるようだ。
+EN: The tech team is giving↵its all on the plan to↵recover the lost Unit-04.
+[IM1009-0010] Fuyutsuki -> anyone
+JP: しかし…四号機の消失、↵ここへ来て、大きな損害だよ。
+EN: Still… the loss of↵Unit-04 is a big blow↵right now.
+[IM1009-0011] Ritsuko -> Gendo / Fuyutsuki
+JP: 消えた四号機については、↵回収案はありますが…。$n↵実行に移すにはまだ、↵問題点が多く残ります。
+EN: As for the vanished Unit-04,↵there are recovery plans, but…$n↵to put them into action, there↵are still many problems remaining.
+[IM1009-0012] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 四号機消失の原因を探るように、↵アメリカ政府から要請があったの。↵何でこっちに言ってくるのかしら？
+EN: The American government requested↵we investigate the cause↵of Unit-04's disappearance.$nWhy come to us about it, I wonder?
+[IM1009-0013] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 四号機の消失、痛かったですね。↵綺麗な機体ってウワサだったのに。
+EN: Losing Unit-04 hurt,↵huh. And it was rumored↵to be a beautiful unit.
+[IM1009-0014] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 四号機の消失、結構痛かったわ。↵綺麗な機体ってウワサだった↵のにね。
+EN: Losing Unit-04 hurt quite a bit.↵And it was rumored to be↵a beautiful unit, too.
+[IM1009-0015] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: そういえば、消失したアメリカ支部。↵未だ原因不明ですかね。↵管理部、調査部は大変ですね。
+EN: Come to think of it, the↵American branch that vanished.↵Is the cause still unknown?$nThe management and↵investigation departments↵must have it rough, huh.
+[IM1009-0016] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そういえば、消失したアメリカ支部。↵未だ原因不明だとさ。↵管理部、調査部は大変だよな。
+EN: Come to think of it, the American↵branch that vanished. The cause↵is apparently still unknown.$nThe Management and Investigation↵Departments have it rough.
+[IM1009-0017] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: 俺、アメリカ支部に勤務って事に↵なってたら、もう生きてなかった↵かもしれないんですね…。
+EN: If I'd been assigned to the↵American branch, I might↵not be alive anymore, huh...
+[IM1009-0018] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 俺、アメリカ支部に勤務って事に↵なってたら、もう生きてなかった↵かもしれないんだな…。
+EN: If I'd ended up assigned↵to the American branch, I↵might not be alive anymore...
+[IM1009-0019] Kaji -> Gendo / Fuyutsuki
+JP: 四号機は、破壊ではなく↵消失ですってね。$n↵何かの拍子に、ひょっこり↵出てくるかもしれませんよ。
+EN: Unit-04 was lost, not destroyed,↵you say.$n↵By some chance, it might just↵pop back up out of nowhere.
+[IM1009-0020] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 四号機は破壊ではなく↵消失だそうだな。$n↵こりゃ、何かの拍子にひょっこり↵出てくるかもしれんぞ。
+EN: Unit-04 apparently disappeared↵rather than being destroyed.$n↵So it might just pop back up↵out of nowhere someday.
+[IM1009-0021] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そういえば、渚君て↵学校じゃ人気者なんですよ。
+EN: Come to think of it, Nagisa is↵popular at school, you know.
+[IM1009-0022] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そういえば、渚君て↵学校で人気者ね。
+EN: Come to think of it, Nagisa is↵popular at school, huh.
+[IM1009-0023] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そういや、何か、↵最近オモロイ話ないですか？↵…あー、やっぱないですか。
+EN: Come to think of it, got↵any interesting stories↵lately? ...Ahh, guess not.
+[IM1009-0024] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そういや、↵何か最近オモロイ話あらへんの？↵…あー、やっぱないか。
+EN: Come to think of it, got↵any interesting stories↵lately? ...Ahh, guess not.
+[IM1009-0025] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そういえば四号機、↵欠番になったんでしょ？$n↵パパもその事で↵大騒ぎだったみたいなんです。
+EN: Come to think of it, Unit-04's↵number was retired, right?$n↵Papa seemed to be in an↵uproar over that too.
+[IM1009-0026] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そういえば四号機、↵欠番になったんだってね。$n↵パパもその事で↵大騒ぎだったみたいだよ。
+EN: Come to think of it, Unit-04's↵number was retired, huh.$n↵Papa seemed to be in an↵uproar over that too.
+[IM1009-0027] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そうそう、そのうちいいものを↵お見せしますよ。
+EN: Right, I'll show you something↵nice before long.
+[IM1009-0028] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そうだ、近いうちに↵面白いものを見せるよ。
+EN: Right, I'll show you something↵interesting before long.
+
+### IM1010     [Conversation]
+[IM1010-0001] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あの…、初号機は↵どうなるんですか？↵もう、使えなくなるとか…。
+EN: Um... what'll happen to Unit-01?↵Like, will it become unusable...?
+[IM1010-0002] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 初号機、どうなるんだろう…。↵もう使えないのかな…。
+EN: What'll become of Unit-01...↵Can it not be used anymore...
+[IM1010-0003] Asuka -> anyone
+JP: エヴァって、あんな得体の知れない↵ものだったなんて…。
+EN: To think Eva was such an↵unfathomable thing…
+[IM1010-0004] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 初号機は、凍結される話も↵出ているそうですね。
+EN: There's talk Unit-01 might↵be frozen, apparently.
+[IM1010-0005] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 初号機は、凍結される話も↵出ているそうよ。
+EN: There's talk Unit-01 might↵be frozen, apparently.
+[IM1010-0006] Misato -> Gendo / Fuyutsuki
+JP: 無限のエネルギーを手に入れた↵エヴァ、ネルフは無敵ですね…。↵恐ろしい事です…。
+EN: An Eva with infinite energy.↵NERV would be invincible...↵A frightening thought...
+[IM1010-0007] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 無限のエネルギーを手に入れた↵エヴァ、ネルフは無敵ね…。↵恐ろしい事だわ。
+EN: An Eva with infinite energy.↵NERV would be invincible...↵A frightening thought.
+[IM1010-0008] Gendo -> anyone
+JP: ゼーレに対して、↵手を打たなければな…。
+EN: We must make a move↵against SEELE…
+[IM1010-0009] Fuyutsuki -> anyone
+JP: 初号機の件、このままでは↵ゼーレが黙っていないぞ。
+EN: On the Unit-01 matter,↵SEELE won't stay silent↵like this.
+[IM1010-0010] Ritsuko -> Gendo / Fuyutsuki
+JP: 初号機の自我が、↵目覚めつつあるようです。
+EN: It seems Unit-01's ego↵is beginning to awaken.
+[IM1010-0011] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: エヴァは、Σ機関を↵手に入れてしまった…。↵目覚めつつある自我とともに。
+EN: The Eva has obtained↵the S2 Engine... along↵with an awakening ego.
+[IM1010-0012] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 次に使徒が襲来した時、↵初号機は使えるんでしょうか？
+EN: When the next Angel attacks,↵will Unit-01 be usable?
+[IM1010-0013] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 次に使徒が襲来した時、↵初号機は使えるのかしら…？
+EN: When the next Angel attacks, will↵Unit-01 be usable, I wonder...?
+[IM1010-0014] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: もし、初号機を凍結という事に↵なれば、戦力はかなり落ちますね。
+EN: If Unit-01 ends up being frozen,↵our combat strength will drop↵quite a bit, huh.
+[IM1010-0015] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: もし、初号機を↵凍結という事になれば、↵戦力はかなり落ちるだろうね。
+EN: If Unit-01 ends up being frozen,↵our fighting strength↵will drop considerably.
+[IM1010-0016] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: 今回の初号機の件について、↵あちこちから不安の声が↵出ているようですよ。
+EN: About this Unit-01 matter,↵voices of anxiety seem to↵be coming from all over.
+[IM1010-0017] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 今回の初号機の件について、↵あちこちから不安の声が↵出ているようなんだ。
+EN: About this Unit-01 matter,↵voices of unease seem to be↵coming from all over.
+[IM1010-0018] Kaji -> Gendo / Fuyutsuki
+JP: 今回の初号機の件、↵委員会、ゼーレの方に話は？$n↵どう言い訳をつけるつもりですか。
+EN: About this Unit-01 matter,↵have you spoken to the↵Committee, to SEELE?$n↵How do you intend↵to explain it away?
+[IM1010-0019] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: どうやら、初号機は↵凍結になるらしいな。↵じき、通達があるだろう。
+EN: It seems Unit-01 is going↵to be frozen.↵There'll be a notice soon.
+[IM1010-0020] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: とても、疲れてるみたいですね。↵何か大変な事でも起きたんですか？
+EN: They look very tired, huh.↵Did something serious happen?
+[IM1010-0021] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: さっき、ネルフのスタッフの人を↵見たわ。$n↵みんな、疲れてるみたいでね、↵何か…あったのかしら？
+EN: I saw some of the NERV staff↵just now.$n↵They all looked worn out.↵Has something... happened?
+[IM1010-0022] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そないいえば、↵最近寝とらんのじゃないですか？$n↵何かこう、↵疲れが顔に出とるようですけど。
+EN: Come to think of it, haven't↵you not been sleeping lately?$n↵The fatigue seems to be↵showing on your face.
+[IM1010-0023] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 何か、ガッコが一番平和なんかなー。
+EN: Somehow, school might be the↵most peaceful place, huh.
+[IM1010-0024] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そういえば何か、最近大変な事が↵あったみたいですね。
+EN: Come to think of it,↵seems something serious↵happened lately, huh.
+[IM1010-0025] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そういやあ、ネルフ本部の方で↵大変な事があったみたいだね。$n↵パパは何も教えてくれないけどさ。
+EN: Come to think of it,↵seems something serious↵happened over at NERV HQ.$n↵Papa won't tell me↵anything, though.
+[IM1010-0026] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 初号機の件については、↵多分、ゼーレが…。↵いえ、何でもないですよ。
+EN: About the Unit-01 matter,↵probably SEELE is...↵No, it's nothing.
+[IM1010-0027] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あのね、君はどう思うか↵知らないけどさ…、$n↵この世には、知らなくていい事の↵ほうがたくさんあるんだ。↵僕はそう思うよ。
+EN: Hey, I don't know how↵you feel about it...$n↵but in this world there are far↵more things you're better off↵not knowing. That's what I think.
+
+### IM1011     [Conversation]
+[IM1011-0001] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そういえば、技術部の人が↵忙しそうですね。↵また何か実験があるのかな？
+EN: Come to think of it, the tech↵department people seem busy. Is↵there another experiment, maybe?
+[IM1011-0002] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 何か、ネルフに行っても↵みんな忙しそうで…、↵居辛いんだよな…。
+EN: Somehow, even when I go to NERV,↵everyone seems busy...↵it's hard to be there...
+[IM1011-0003] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: それにしても、使徒が出ないと↵実験、実験、実験ばっかり。$n↵毎回おんなじ事、↵やってらんないですよ。
+EN: But still, when no Angel↵appears, it's nothing but↵experiments, experiments.$n↵Doing the same thing every time,↵I can't keep it up.
+[IM1011-0004] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: それにしても、使徒が出ないと↵実験、実験、実験ばっかりね。$n↵毎回おんなじ事ばっかり↵やってらんないわよ。
+EN: Still, when there are no Angels,↵it's nothing but experiments,↵experiments, experiments.$n↵I can't keep doing the↵same thing every time.
+[IM1011-0005] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 近いうちにマギの定期検診が↵あるみたいですね。
+EN: Seems there's a regular Magi↵inspection coming up soon.
+[IM1011-0007] Misato -> Gendo / Fuyutsuki
+JP: もうすぐ、マギの定期検診ですね。↵今度は前回より早く終りますよ。
+EN: The Magi's periodic checkup is↵coming up soon. This time it'll↵finish faster than last time.
+[IM1011-0008] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: もうすぐマギの定期検診だわ。↵こりゃ大忙しね。
+EN: The Magi's regular inspection↵is coming up. This'll be hectic.
+[IM1011-0009] Gendo -> anyone
+JP: もうすぐ、マギの定期検診だな。
+EN: The MAGI's routine↵checkup is due soon.
+[IM1011-0010] Fuyutsuki -> anyone
+JP: 使徒出現以来、ネルフ施設は↵突貫工事の部分が多いからな。↵いまいち、精度には不安があるよ。
+EN: Since the Angels came,↵much of NERV was rushed.↵I worry about precision.
+[IM1011-0011] Ritsuko -> Gendo / Fuyutsuki
+JP: マギの定期検診は、↵予定通りに行います。↵次の実験までには終了予定です。
+EN: The Magi's periodic checkup↵will be carried out as planned.$n↵It's scheduled to finish↵before the next experiment.
+[IM1011-0012] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そういえば、しばらく何かと↵忙しい日が続くわ。$n↵ΑΤが下がらなければいいけど。
+EN: Come to think of it, busy days↵of one kind or another are ahead.$n↵I just hope my AT doesn't drop.
+[IM1011-0013] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そういえば、↵今月は何かと忙しいですね。
+EN: Come to think of it,↵this month's busy, huh.
+[IM1011-0014] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そういえば、↵今月は何かと忙しいのよ。$n↵ゆっくり休む暇もないんだから、↵もう！
+EN: Come to think of it, this month's↵busy in all sorts of ways.$n↵I don't even have time to rest↵properly, honestly!
+[IM1011-0015] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: 今月は仕事が多いですけど、↵マギがなかったらもう、↵お手上げですよ。
+EN: There's a lot of work this↵month, but without the Magi,↵we'd be completely stuck.
+[IM1011-0016] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: それにしても仕事が多いよ。↵でも、マギがなかったら、↵いくら時間があっても足りないね。
+EN: Still, there's so much work.↵But without the Magi, no amount↵of time would be enough.
+[IM1011-0017] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: 最近、プリブノーボックスの↵配線の調子が良くないみたいですよ。
+EN: Lately, the Pribnow box wiring↵seems to be acting up.
+[IM1011-0018] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 最近、施設に欠陥のある場所が↵見つかってね。こりゃあ他にも↵あるぞって調べてる最中なんだ。
+EN: Lately we've been finding↵defective spots in the facility.↵We're in the middle of$ninvestigating, figuring↵there must be more.
+[IM1011-0019] Kaji -> Gendo / Fuyutsuki
+JP: 今日も懲りずに↵本部のコンピュータにハックを↵しかける奴がいたようですよ。$n↵当然、未遂に終りましたがね。
+EN: Someone was trying to hack the↵HQ computer again today,↵undeterred as ever.$n↵Of course, it ended in failure.
+[IM1011-0020] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 他人のΑΤを上げるってのは↵なかなか難しいな。↵君なら、どうするかな？
+EN: Raising someone else's AT↵is pretty difficult.↵What would you do, I wonder?
+[IM1011-0021] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: パイロットって、↵そんなに忙しいんですか？$n↵授業中に寝てたり、学校休む事が↵多いから大変なお仕事なのかなって↵思うんですけど。
+EN: Are pilots really that busy?$n↵They sleep during class↵and miss school a lot, so I↵figure it must be a tough job.
+[IM1011-0022] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: パイロットって、そんなに↵忙しいものなのかしら？$n↵授業中に寝てたり、学校休む事が↵多いから、きつい仕事なのかなって↵思うんだけど。
+EN: Are pilots really↵that busy, I wonder?$n↵They sleep during class↵and miss school a lot, so I↵figure it must be a tough job.
+[IM1011-0023] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そういや、他人のΑΤって、↵どないしたら効率よく上がります↵やろか？$n↵ワシにはちと難しいですわ。
+EN: Come to think of it,↵how do you raise someone↵else's AT efficiently?$n↵It's a bit tricky for me.
+[IM1011-0024] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そういや、他人のΑΤって、↵どないしたら効率よく上がるん↵やろか？$n↵なかなか難しいもんやなぁ。
+EN: Come to think of it, how↵do you raise someone else's↵AT efficiently, I wonder?$n↵It's pretty tricky.
+[IM1011-0025] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そういや他人のΑΤを上げるのって↵なかなか大変ですよね。
+EN: Come to think of it,↵raising someone else's↵AT is pretty tough, huh.
+[IM1011-0026] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そういや他人のΑΤを上げるのって↵なかなか大変だよね。
+EN: Come to think of it,↵raising someone else's↵AT is pretty tough, huh.
+[IM1011-0027] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 常に万全に備えて、心身ともに↵健康でありたいものですね。
+EN: You'd want to always be↵fully prepared, healthy↵in body and mind, huh.
+[IM1011-0028] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 常に万全に備えて、心身ともに↵健康でありたいものだよね。
+EN: You'd want to always be↵fully prepared, healthy↵in body and mind, huh.
+
+### IM1012     [Conversation]
+[IM1012-0001] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あの…、↵僕は指示通りに戦うだけだから↵よくわかりませんけど。$n↵使徒の正体って、↵誰も知らないんですよね。
+EN: Um... I just fight as instructed,↵so I don't really understand.$n↵No one knows the Angels'↵true nature, right.
+[IM1012-0002] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あの…、↵僕は言われた通りに戦ってるだけ↵だからよくわからないけど。$n↵使徒の正体って、↵誰も知らないんだよね。$n↵よくわからないものと戦うのって↵なんか…、怖いよね。
+EN: Um...↵I'm just fighting as I'm told,↵so I don't really get it.$n↵Nobody knows the true identity↵of the Angels, right?$n↵Fighting something you↵don't understand is kind↵of...scary, isn't it.
+[IM1012-0003] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: ああ、そうだ。↵現場が少し片付いたら、使徒の↵残骸を見る事が出来るんですよね。
+EN: Ah, right. Once the site's↵cleared up a bit, we can see↵the Angel remains, right.
+[IM1012-0004] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 私ねぇ、大学で↵生物工学を専攻してたの。$n↵だから使徒については、↵生物学的に興味あるのよね～。
+EN: You know, I majored in↵bioengineering in college.$n↵So I'm biologically interested↵in the Angels~.
+[IM1012-0005] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そういえば、使徒の残骸の視察を↵計画していると聞きましたけど…。
+EN: Come to think of it, I heard↵they're planning an inspection↵of the Angel remains...
+[IM1012-0006] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そういえば、使徒の残骸の視察を↵計画してるみたいよ。
+EN: Come to think of it, seems↵they're planning an inspection↵of the Angel remains.
+[IM1012-0007] Misato -> Gendo / Fuyutsuki
+JP: そう言えば、先日の戦闘で倒した↵使徒の外殻とコアのサンプルの↵回収作業は、順調に進んでおります。
+EN: Come to think of it, the recovery↵work on the Angel's outer↵shell and core samples that we$ndefeated in the other day's↵battle is going smoothly.
+[IM1012-0008] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そう言えば、先日の戦闘で倒した↵使徒の外殻とコアのサンプルの↵回収作業、順調に進んでいるみたい。
+EN: Recovery of the outer shell and↵core samples from the Angel we↵defeated seems to be going well.
+[IM1012-0009] Gendo -> anyone
+JP: 使徒のサンプルの回収作業に、↵ドイツから研究班が来るはずだ。
+EN: A research team from↵Germany should come to↵recover the Angel sample.
+[IM1012-0010] Fuyutsuki -> anyone
+JP: いい状態で、↵使徒のサンプルが手に入ったよ。↵早くデータを見たいものだ。
+EN: We got the Angel sample↵in good condition. I want↵to see the data soon.
+[IM1012-0011] Ritsuko -> Gendo / Fuyutsuki
+JP: 一応ご報告しておきますわ。$n↵先日回収した使徒の残骸は、↵現在、科学調査分析部が↵材質の分析を進めております。
+EN: Just a quick report for you.$n↵The Angel remains we recovered↵the other day are currently↵having their material analyzed$nby the scientific investigation↵and analysis dept.
+[IM1012-0012] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ああ、そう。↵先日回収した使徒の残骸だけどね。$n↵現在、科学調査分析部が、↵材質の分析を進めているわ。
+EN: Ah, I see. About the Angel remains↵we recovered the other day.$n↵The Science and Analysis↵Department is currently↵analyzing the material.
+[IM1012-0013] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 早く、使徒の正体が↵つかめるといいですね。↵せめて、糸口だけでも…。
+EN: I hope the Angels' true nature is↵grasped soon.↵Even just a clue, at least...
+[IM1012-0014] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 早く、使徒の正体が↵わかるといいわね。↵せめて、糸口だけでも…。
+EN: I hope the Angels' true nature is↵figured out soon.↵Even just a clue, at least...
+[IM1012-0015] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: この間の戦闘といい、↵使徒は倒した後も、↵撤去作業が大変ですね。
+EN: Even after defeating the Angel,↵the removal work is rough, huh.
+[IM1012-0016] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: この間の戦闘といい、↵使徒は倒した後も、↵撤去作業が大変なんだよ。
+EN: Between this and the recent↵battle, even after the$n↵Angels are defeated, the↵removal work is a real pain.
+[IM1012-0017] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: 使徒の残骸が、極めてよい状態で↵回収出来たようですね。↵技術開発部はもうホクホク顔ですよ。
+EN: The Angel remains were↵recovered in excellent shape.↵Tech Development is beaming.
+[IM1012-0018] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 使徒の残骸が、極めてよい状態で↵回収出来たようだよ。↵技術開発部は、もうホクホク顔さ。
+EN: The Angel remains were↵recovered in excellent shape.↵R&D is already beaming.
+[IM1012-0019] Kaji -> Gendo / Fuyutsuki
+JP: そうそう、使徒の残骸。↵視察に行かれるんですよね？↵ま、めったに見られませんからね。
+EN: Oh yes, the Angel remains.↵You're going to go inspect$n↵them, right? Well, you rarely↵get to see such a thing.
+[IM1012-0020] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 使徒の残骸が回収出来て、↵科学調査分析部は大忙しだな。
+EN: With the Angel remains↵recovered, the Science and↵Analysis Department is swamped.
+[IM1012-0021] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そういえば、ネルフマークの入った↵立ち入り禁止のロープ、あの向こう↵には、何か…あるんですか？
+EN: By the way, that no-entry rope↵with the NERV mark on it. Is↵there something... beyond it?
+[IM1012-0022] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そういえば、ネルフマークの入った↵立ち入り禁止のロープ、あの向こう↵には、何かあるのかしら？
+EN: By the way, that no-entry rope↵with the NERV mark on it. Is↵there something beyond it?
+[IM1012-0023] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 倒した使徒の後始末って、↵えらい作業ですね。
+EN: Cleaning up after a defeated Angel↵is quite a job, huh.
+[IM1012-0024] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 倒した使徒の後始末って、難儀やな。
+EN: Cleaning up after a defeated Angel↵is a real pain, huh.
+[IM1012-0025] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あの使徒ってやつの残骸、↵民間人は見れないんですか？↵一度でいいから見たいなぁ…。
+EN: Can civilians not see the↵remains of those Angels? I'd↵like to see it just once...
+[IM1012-0026] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あの使徒ってやつの残骸、↵民間人は見れないのかなぁ？↵何とかビデオに撮れないかなぁ。
+EN: Can civilians not see the remains↵of those Angels, I wonder?↵Can't I somehow get it on video?
+[IM1012-0027] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そういえば、使徒の回収作業、↵行かれるんですよね。↵その時は僕も同行しますよ。
+EN: Come to think of it, you're going↵on the Angel recovery operation,↵right. I'll come along then too.
+
+### IM1013     [Conversation]
+[IM1013-0001] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そういえば、ネルフと日本政府って↵対立してるんですか…？
+EN: Come to think of it, are↵NERV and the Japanese↵government at odds...?
+[IM1013-0002] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そういえば、ネルフと日本政府って↵対立してるんだよね。
+EN: Come to think of it, NERV↵and the Japanese government↵are at odds, right.
+[IM1013-0003] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: またウルサイ事↵言ってるんでしょう？$n↵使徒に何も打つ手を持ってない↵くせに、うるさい連中だわ。
+EN: They're making a fuss again,↵right?$n↵They've got no means against the↵Angels, yet they're a noisy bunch.
+[IM1013-0004] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: またネルフに対して↵ウルサイ事言ってるみたい。$n↵使徒に何も打つ手を持ってない↵くせに、うるさい連中だわ。
+EN: Seems they're nagging NERV↵again.$n↵They've got no means to deal↵with the Angels themselves,↵yet what a noisy bunch.
+[IM1013-0005] Rei -> anyone
+JP: 旧東京市で、日本重化学工業の↵新兵器披露があるらしいわ…。
+EN: Seems there's a new↵weapon unveiling by Japan↵Heavy Chem in old Tokyo…
+[IM1013-0006] Misato -> Gendo / Fuyutsuki
+JP: 日本重化学工業共同体から↵パーティのお誘いがありました。↵ま、出るだけ出ますけど…。
+EN: There was an invitation to↵a party from the Japan Heavy↵Chemical Industry Consortium.$nWell, I'll show up just↵to make an appearance….
+[IM1013-0007] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 今度出張が入ったわ。↵不細工なヤツに会いにいくのよ。↵名前は、ジェット・アローン。
+EN: I've got a business trip coming↵up. Going to meet an ugly↵thing. Its name is Jet Alone.
+[IM1013-0008] Gendo -> anyone
+JP: 日本政府も、ネルフに主導権を↵奪われて、相当焦っているようだな。
+EN: The Japanese government,↵having lost the lead to↵NERV, seems quite anxious.
+[IM1013-0009] Fuyutsuki -> anyone
+JP: 日本重化学工業共同体が、↵例の奴を完成させたそうだ。
+EN: The Japan Heavy Chem↵Consortium has finished↵that thing, they say.
+[IM1013-0010] Ritsuko -> Gendo / Fuyutsuki
+JP: そういえば、日本重化学工業共同体↵から、ΘΑの完成披露パーティの↵招待状が届きました。
+EN: Come to think of it, from the↵Japan Heavy Chemical Industry↵Consortium, an invitation to$nthe ΘA completion↵celebration party has arrived.
+[IM1013-0011] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 日本重化学工業共同体か…。↵何したって、ネルフの主力兵器に↵かなうわけがないわ…。
+EN: The Japan Heavy-Chemical↵Industries Consortium, huh... No↵matter what they do, it's no match$nfor NERV's main armaments...
+[IM1013-0012] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そういえば、↵日本重化学工業共同体が開発した↵使徒迎撃ロボット、$n↵旧東京市で、お披露目が↵あるそうですね。
+EN: The anti-Angel robot built by↵the Japan Heavy-Chemical↵Industries Consortium$n↵is apparently being unveiled↵in old Tokyo City.
+[IM1013-0013] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ネルフと日本政府って、↵あんまりいい関係じゃないのよ。↵今回も、ちょっとした事があってね。
+EN: NERV and the Japanese↵government aren't on very$n↵good terms. There was a bit↵of an incident this time too.
+[IM1013-0014] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: それにしても、政府も変な意地を↵張らずに、エヴァの力を認めれば↵いいんですけどね。
+EN: I wish the government would↵stop being so stubborn and↵acknowledge the Eva's power.
+[IM1013-0015] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 政府が、エヴァに代わる↵二足歩行型ロボットを↵開発したってさ。$n↵だけど、大した事のない↵作りなんだよ。
+EN: The government apparently↵developed a bipedal↵robot to replace the Eva.$n↵But it's nothing impressive↵in its build.
+[IM1013-0016] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: そういえば、↵もうすぐ日本重化学工業共同体が、↵新兵器のお披露目をするそうですね。
+EN: The Japan Heavy-Chemical↵Industries Consortium is↵unveiling a new weapon soon.
+[IM1013-0017] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そういえば、もうすぐ↵日本重化学工業共同体が、新兵器の↵お披露目をするそうじゃないか。
+EN: Come to think of it, the Japan↵Heavy-Chemical Industries$n↵Consortium is apparently about↵to unveil a new weapon soon.
+[IM1013-0018] Kaji -> Gendo / Fuyutsuki
+JP: そうそう、またケンカを吹っかけて↵きたそうじゃありませんか。
+EN: Oh yes, it seems they've picked a↵fight with us again, haven't they.
+[IM1013-0019] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 上の人間は大変だな。↵日本国政府のやっかみにいちいち↵付き合わないといけないんだからな。
+EN: It's rough for the people↵up top. They have to deal$n↵with every last grudge from↵the Japanese government.
+[IM1013-0020] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 社会授業、ビデオで↵日本重化学工業共同体の↵ビデオを見ました。$n↵責任者の長々した説明ばかりで、↵どんなものを作っているとか、↵映像はほとんどなかったんですよ。
+EN: In social studies we watched a↵video about the Japan Heavy↵Chemical Industry Consortium.$n↵It was all long-winded talk from↵the person in charge. Hardly any↵footage of what they make.
+[IM1013-0021] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 社会の授業の宿題、日本重化学工業↵共同体のビデオのレポートなんだけ↵ど、何書いていいかわからないわ。
+EN: For social studies homework,↵I have to write a report on a↵Japan Heavy-Chemical Industries$nvideo, but I don't↵know what to write.
+[IM1013-0022] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そういや、旧東京市で↵何かあるみたいですね。
+EN: Come to think of it, seems↵something's happening↵in old Tokyo City.
+[IM1013-0023] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そういや、旧東京市で↵何かあるんやって？
+EN: Come to think of it, seems↵something's happening↵in old Tokyo City?
+[IM1013-0024] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: それにしても、やっぱりエヴァって↵最強の戦闘兵器ですね。$n↵アレにかなうものなんて、↵この世にありませんよ。
+EN: But still, the Eva really is the↵ultimate combat weapon, huh.$n↵There's nothing in this world↵that can match it.
+[IM1013-0025] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: それにしても、やっぱりエヴァって↵最強の戦闘兵器だね。$n↵アレにかなうものなんて、↵この世にないよ。
+EN: But still, the Eva really is the↵ultimate combat weapon, huh.$n↵There's nothing in this world↵that can match it.
+[IM1013-0026] Kaworu -> anyone
+JP: この国の政府は、理解に苦しむね。
+EN: This nation's government↵is hard to fathom.
+
+### IM1014     [Conversation]
+[IM1014-0001] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: ドイツから、誰か出向して↵来るとかって聞いたんですけど…。↵どんな人なんですか？
+EN: I heard someone's transferring↵in from Germany... What↵kind of person, I wonder?
+[IM1014-0002] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ドイツから、誰か出向して↵来るとかって聞いたんだけど…。↵どんな人なんだろう？
+EN: I heard someone's being seconded↵over from Germany...↵I wonder what kind of person.
+[IM1014-0003] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そういえば、加持さんは↵いつ来るんですか？↵もう、待ちくたびれたわ。
+EN: Come to think of it, when's Kaji↵coming?↵I'm tired of waiting.
+[IM1014-0004] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 加持さん、いつ日本に来るのかな？↵すぐ来るって言ってたのに。
+EN: When's Kaji-san coming to Japan?↵He said he'd come right away.
+[IM1014-0005] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: ドイツから、特殊監査部の人間が↵入ってくるそうですね。
+EN: Someone from the Special↵Audit Department is coming↵in from Germany, apparently.
+[IM1014-0006] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ドイツ支部から、↵誰か異動して来るらしいわ。↵特殊監査部の人らしいわよ。
+EN: Someone's transferring from the↵German branch. From the↵Special Audit Department.
+[IM1014-0007] Misato -> Gendo / Fuyutsuki
+JP: そういえば、ドイツ支部から↵出向してくる者の書類が届いて↵おりませんが…。$n↵一体、誰が本部の方に…。
+EN: Come to think of it, the↵paperwork for the person being$n↵transferred from the German↵branch hasn't arrived….$n↵Just who is coming↵to headquarters…?
+[IM1014-0008] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あぁあぁ…、↵ドイツから出向って、ひょっとして、↵アイツじゃないかしら…。
+EN: Ahh... the one being↵seconded from Germany,↵could it be...him...?
+[IM1014-0009] Gendo -> anyone
+JP: 人類補完計画の↵要となる“もの”が、じき届く。↵すべてはそれからだ。
+EN: The key to the↵Instrumentality Project↵comes soon. It begins then.
+[IM1014-0010] Fuyutsuki -> anyone
+JP: さあて、あの男が到着するのは、↵何時になるかな…。
+EN: Now, when will that man↵arrive, I wonder…
+[IM1014-0011] Ritsuko -> Gendo / Fuyutsuki
+JP: そういえば、加持リョウジが↵ドイツを発ったそうですわね。
+EN: Come to think of it,↵it seems Ryoji Kaji has↵departed from Germany.
+[IM1014-0012] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ミサトの元恋人が、↵もうすぐ日本につくはずよ。↵ウフフ…。
+EN: Misato's ex-boyfriend should be↵arriving in Japan soon.↵Ufufu...
+[IM1014-0013] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 特殊監査部の異動が↵あったそうですけど…。↵どんな人が来るんでしょうね。
+EN: There was apparently a↵transfer in the Special Audit$n↵Department… I wonder what↵kind of person is coming.
+[IM1014-0014] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 特殊監査部の異動が↵あったそうだけど…。↵どんな人が来るのかしらね。
+EN: There was apparently a↵transfer in the Special Audit$n↵Department… I wonder what↵kind of person is coming.
+[IM1014-0015] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: ああ、そう言えば、↵ドイツ支部から特殊監査部の方が↵異動で見えられるとか…。
+EN: Ah, come to think of it,↵someone from the Special↵Audit Department is apparently$ntransferring in from↵the German branch...
+[IM1014-0016] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ああ、そう言えば、↵ドイツ支部から特殊監査部の人が↵異動でやって来るらしいよ。
+EN: Ah, come to think of it,↵someone from the Special↵Audit Department is apparently$ntransferring here from↵the German branch.
+[IM1014-0017] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: 異動の時期じゃないのに、↵こっちに出向してくる職員が↵いるみたいですね。
+EN: It's not transfer season, yet↵there seems to be a staff member↵being dispatched over here, huh.
+[IM1014-0018] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そういえばさぁ、異動の時期じゃ↵ないのに、こっちに出向してくる↵職員がいるみたいなんだ。
+EN: Come to think of it, even↵though it's not transfer season,$n↵there seems to be a staffer↵being seconded over here.
+[IM1014-0019] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: ミサトさんて、大学時代は↵どんな女性だったんですか？↵私、想像つかない…。
+EN: What kind of woman was Misato↵in her college days?↵I can't imagine it...
+[IM1014-0020] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ミサトさんて、大学時代は↵どんな女性だったのかしら？↵私、想像つかないわ…。
+EN: What kind of woman was Misato↵in her college days, I wonder?↵I can't imagine it...
+[IM1014-0021] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: ところで、ネルフって、↵ホンマに色んな部署があるんですね。
+EN: By the way, NERV really does have↵all sorts of departments, huh.
+[IM1014-0022] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ところで、ネルフって、↵ホンマに色んな部署があるんやな。
+EN: By the way, NERV really does have↵all sorts of departments, huh.
+[IM1014-0023] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: ミサトさんみたいな人と↵一緒に暮らせたら、↵本当にいいでしょうね。$n↵俺、母親がいないから、↵余計に憧れてしまいます。
+EN: If I could live with↵someone like Misato, it'd↵really be wonderful, huh.$n↵Since I've got no mother,↵I admire her all the more.
+[IM1014-0024] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ミサトさんみたいな人と↵一緒に暮らせたら、↵本当にいいだろうなあ。$n↵あぁ～、こんなに歳が離れてる↵自分が恨めしいよ。
+EN: If I could live with someone like↵Misato, it'd really be wonderful.$n↵Aah~, I resent myself for being↵so far apart in age.
+[IM1014-0025] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そういえば、ドイツからの荷物は↵まだ届きませんか？
+EN: Come to think of it,↵has the shipment from↵Germany still not arrived?
+[IM1014-0026] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そういえば、ドイツからの荷物は↵まだ届かないのかな…。
+EN: Come to think of it, the↵shipment from Germany still↵hasn't arrived, huh...
+
+### IM1015     [Conversation]
+[IM1015-0001] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 最近、家で停電が多いんですけど。↵ここはそんな事ないんですか？
+EN: Lately there are a lot↵of blackouts at home.↵Does that not happen here?
+[IM1015-0002] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 最近、停電多くない？↵セットしておいたはずのタイマーが↵よくリセットされてるんだよ。
+EN: Aren't there a lot of blackouts↵lately? The timer I'm sure↵I set often gets reset.
+[IM1015-0003] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 停電多いし、断水多いし、↵住みにくいところですね。
+EN: Blackouts and water cuts. It's↵a hard place to live in.
+[IM1015-0004] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 停電多いわ、断水多いわ、↵ほんっと住みにくいところね。
+EN: Blackouts, water cuts. It's a↵really hard place to live in.
+[IM1015-0005] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 私、明るいところは苦手です。↵暗い方が、落ち着くんです。
+EN: I'm bad with bright places.↵Darker places calm me.
+[IM1015-0006] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 私、明るいところは苦手…。↵暗い方が落ち着くの。
+EN: I'm bad with bright places...↵Darker places calm me.
+[IM1015-0007] Misato -> Gendo / Fuyutsuki
+JP: 政府から何かにつけ書類が送られて↵くるんですけど、中身は↵ただのネルフへの文句ばかり。$n↵よほどネルフは、政府にとっちゃ↵面白くないんでしょうね。
+EN: The government keeps sending↵us paperwork over every little↵thing, but the contents are$nnothing but complaints↵against NERV.$n↵NERV must really be↵quite unpleasant for the↵government to deal with.
+[IM1015-0008] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 政府から何かにつけ書類が↵送られてくるんだけど、中身は↵ただのネルフへの文句ばかり。$n↵よほどネルフは、政府にとっちゃ↵面白くない存在なのね。
+EN: The government keeps sending↵documents over every little$n↵thing, but they're nothing↵but complaints against NERV.$n↵NERV must be an unwelcome↵presence to the government.
+[IM1015-0009] Gendo -> anyone
+JP: 最近何者かが↵動き回っているようだな。↵内部の人間によるものかもしれん。
+EN: Someone's been moving↵about lately. Could be an↵insider.
+[IM1015-0010] Fuyutsuki -> anyone
+JP: そういえば、施設の電気系統の↵チェック、今月はいつもより↵早いんじゃないかな。$n↵ついこの間、あった気がするが…。
+EN: The power check is earlier↵than usual this month.$n↵Feels like we just had one…
+[IM1015-0011] Ritsuko -> Gendo / Fuyutsuki
+JP: 実験施設のエネルギー消費量、↵ばかにならないんですよ。↵ブレーカーが飛びそうなほどに。
+EN: The experimental facility's energy↵consumption is no laughing matter.↵Enough to nearly trip the breaker.
+[IM1015-0012] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 実験施設のエネルギー消費量、↵ばかにならないのよ。↵ブレーカーが飛びそうね。
+EN: The experimental facility's↵energy consumption is no joke.↵The breaker's about to blow.
+[IM1015-9254] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 実験施設のエネルギー消費量、↵ばかにならないのよ。↵ブレーカーが飛びそうね。
+EN: Are you not happy? Isn't it↵proof your work was recognized?
+[IM1015-0013] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そういえば、電気系統の配線の↵点検って、いつでしたっけ？↵もう、終わりましたよね…。
+EN: Come to think of it, when was↵the electrical wiring inspection↵again? It's over now, right...
+[IM1015-0014] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 家に帰った時、停電だったら↵ガッカリするわよね。灯りつかない、↵クーラーつかないでさ。
+EN: It's a letdown to come home to a↵blackout, huh. No lights, no AC.
+[IM1015-0015] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: 最近、町外れで停電が多いですね。$n↵本部のライフラインも、↵外部供給に頼っているから↵イザという時ちょっと心配ですね。
+EN: Lately there are a lot of↵blackouts on the town's outskirts.$n↵HQ's lifelines rely on external↵supply too, so in an emergency↵it's a bit worrying, huh.
+[IM1015-0016] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 最近、停電が多いね。$n↵本部のライフラインも、↵外部供給に頼っているから↵イザという時が心配だよ。
+EN: There've been a lot↵of blackouts lately.$n↵HQ's lifelines rely on external↵supply too, so I worry about↵when an emergency hits.
+[IM1015-0017] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: そういや、節電節電って↵いいますけど…、俺等個人が↵使うのってたかがしれてますよ…。
+EN: Come to think of it, they say save↵power, save power... but what we↵individuals use is negligible...
+[IM1015-0018] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そういや、本部じゃ節電節電って↵いうけど…、俺等個人が使うのって↵たかがしれてるのにな…。
+EN: Come to think of it, HQ↵keeps saying save power,$n↵but…what we individuals↵use is trivial, isn't it...
+[IM1015-0019] Kaji -> Gendo / Fuyutsuki
+JP: ああ、そう。↵ネルフの電気系統の配線資料、↵見せていただきたいんですけど。
+EN: Ah, right. I'd like to have a↵look at the wiring documents↵for NERV's electrical system.
+[IM1015-0020] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: さて、↵俺もしばらく忙しくなるかな…。
+EN: Well, I suppose I'll be↵busy for a while too...
+[IM1015-0021] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 昨日、お昼に↵停電があったみたいなんです。↵開発工事のせいかしら。
+EN: Seems there was a blackout around↵noon yesterday. Because of the↵development construction, maybe.
+[IM1015-0022] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 昨日、お昼に停電があったみたい。↵開発工事のせいかしら。
+EN: Seems there was a blackout around↵noon yesterday. Because of the↵development construction, maybe.
+[IM1015-0023] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 街はしょっちゅう停電になっても、↵ネルフの施設はそんな事↵起きないんですよね。
+EN: The town has blackouts constantly,↵but NERV's facilities don't have↵that kind of thing happen, huh.
+[IM1015-0024] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 街はしょっちゅう停電になっても、↵ネルフの施設はそんな事↵起きへんのやな。$n↵万年クーラーか、ええのぉ…。
+EN: The town has blackouts all the↵time, but it never happens in↵the NERV facility, does it.$n↵Air conditioning all year↵round. Must be nice...
+[IM1015-0025] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 停電になるとすっごい焦りますよ。$n↵灯りがないと、↵人間てパニックになるんですね。
+EN: Blackouts really unnerve me.$n↵Without light, people↵do panic, huh.
+[IM1015-0026] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 停電になると焦るよ！$n↵灯りがないと、↵人間てパニックになるんだな。
+EN: Blackouts are unnerving!$n↵Without light, people really↵do panic, huh.
+[IM1015-0027] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: それにしても、↵本部はまるで迷路ですね。$n↵ここから迷って出られない人も↵いるかもしれませんね。
+EN: But still,↵HQ is like a maze, huh.$n↵Some people might get lost here↵and not find their way out.
+[IM1015-0028] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: それにしても、↵本部はまるで迷路みたいだね。$n↵迷って出られない人も↵いるかもしれないね。
+EN: But still,↵HQ is like a maze, huh.$n↵Some people might get lost↵and not find their way out.

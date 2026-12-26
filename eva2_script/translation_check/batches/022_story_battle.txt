@@ -1,0 +1,1007 @@
+### BS022  戦闘開始   [Battle event]
+[BS022-0003] Aoba
+JP: 目標、移動開始しました！
+EN: Target has begun to move!
+[BS022-0004] Staff (male)
+JP: 目標、移動開始しました！
+EN: Target has begun to move!
+[BS022-0009] Aoba
+JP: 目標、再び形態変化。↵今度は、一本の紐状になりました。
+EN: Target has changed form↵again. This time it has↵become a single strand.
+[BS022-0010] Staff (male)
+JP: 目標、再び形態変化。↵今度は、一本の紐状になりました。
+EN: Target has changed form↵again. This time it has↵become a single strand.
+[BS022-0012] Misato
+JP: 目標の攻撃方法がわからないから、↵いきなり接近するのは危険よ。▽↵絶対に相手の攻撃範囲に↵入らないように！↵相手の後ろを取るのよ。▽↵接近戦は危険だから、↵絶対に避けて！！
+EN: We don't know the target's↵attack method, so approaching↵suddenly is dangerous. Absolutely▽↵stay out of its attack range!↵Get behind it. Close combat is↵too risky-avoid it at all costs!!
+[BS022-0013] Fuyutsuki
+JP: 相手の攻撃パターンが↵わからぬ以上、接近戦は危険だ。▽↵相手の攻撃を避けるため、↵後ろに回り込み、↵遠距離攻撃を仕掛けるんだ。
+EN: As long as we don't know↵its attack pattern, close↵combat is dangerous.▽↵To avoid its attacks,↵circle behind it and↵use long-range attacks.
+[BS022-0014] Hyuga
+JP: 使徒との接近戦は↵絶対に避けるんだ。▽↵目標の後方からの↵遠距離射撃を繰り返す。▽↵これが今言える、↵もっとも安全な方法だ。
+EN: Absolutely avoid close combat↵with the Angel. Attack from behind↵with repeated long-range shots.▽↵That's the safest↵method we can recommend.
+[BS022-0015] Staff (female)
+JP: 目標の攻撃パターンが↵不明のままなので、↵接近戦を避けて下さい。▽↵それから、こちらからは↵相手の攻撃範囲に入らぬよう、↵後方より遠距離射撃をして下さい。
+EN: Since the target's attack↵pattern remains unknown,↵avoid close combat.▽↵Also, stay out of its attack↵range and engage with↵long-range fire from behind.
+[BS022-0020] Aoba
+JP: 目標、移動開始しました！
+EN: Target has begun to move!
+[BS022-0021] Staff (male)
+JP: 目標、移動開始しました！
+EN: Target has begun to move!
+[BS022-0023] Misato
+JP: 使徒の加粒子砲には↵十分気をつけるのよ！
+EN: Be careful of the↵Angel's particle cannon!
+[BS022-0024] Fuyutsuki
+JP: いいな、相手も撃ってくる事を↵忘れるな！！
+EN: Don't forget that it↵can shoot back too!!
+[BS022-0025] Staff (female)
+JP: 使徒の加粒子砲には↵気をつけて下さい！
+EN: Please be careful of the↵Angel's particle cannon!
+[BS022-0030] Aoba
+JP: 目標、移動開始しました！
+EN: Target has begun to move!
+[BS022-0031] Staff (male)
+JP: 目標、移動開始しました！
+EN: Target has begun to move!
+[BS022-0033] Misato
+JP: 全ては二人のシンクロに↵かかってるわ！↵しっかりね！
+EN: Everything depends on your↵synchronization! Do your best!
+[BS022-0034] Fuyutsuki
+JP: 勝敗は、二人のシンクロに↵かかっている！↵頼んだぞ！
+EN: Victory depends on↵your synchronization!↵I'm counting on you!
+[BS022-0039] Aoba
+JP: 目標、移動開始しました！
+EN: Target has begun to move!
+[BS022-0040] Staff (male)
+JP: 目標、移動開始しました！
+EN: Target has begun to move!
+[BS022-0042] Misato
+JP: あの機体には、まだあの子が…。
+EN: That unit still has↵that child inside...
+[BS022-0043] Fuyutsuki
+JP: やむを得ん、倒す他なかろう…。
+EN: There's no choice-we↵must destroy it...
+[BS022-0044] Staff (female)
+JP: 中の子供は…、無事なの…？
+EN: The child inside...↵are they safe...?
+[BS022-0049] Aoba
+JP: 目標、移動開始しました！
+EN: Target has begun to move!
+[BS022-0050] Staff (male)
+JP: 目標、移動開始しました！
+EN: Target has begun to move!
+[BS022-0052] Misato
+JP: トウジ君、トウジ君！！↵返事をして、トウジ君！！
+EN: Toji-kun, Toji-kun!!↵Answer me, Toji-kun!!
+[BS022-0053] Fuyutsuki
+JP: パイロットは？
+EN: What about the pilot?
+[BS022-0054] Staff (female)
+JP: 参号機パイロットは？
+EN: What about the Unit-03 pilot?
+[BS022-0056] Hyuga
+JP: 参号機パイロット、↵呼吸、心拍の反応はありますが↵恐らく…。
+EN: Unit-03 pilot has breathing↵and heartbeat responses, but...
+[BS022-0057] Maya
+JP: 参号機パイロット、↵呼吸、心拍の反応はありますが↵恐らく…。
+EN: Unit-03 pilot has breathing↵and heartbeat responses, but...
+[BS022-0058] Staff (male)
+JP: 参号機パイロット、↵呼吸、心拍の反応はありますが↵恐らく…。
+EN: Unit-03 pilot has breathing↵and heartbeat responses, but...
+[BS022-0060] Misato
+JP: 何とかして助けなきゃ…。
+EN: We have to save them somehow...
+[BS022-0061] Fuyutsuki
+JP: やむを得ん、↵使徒殲滅が先だ…。
+EN: There's no choice-destroying↵the Angel comes first...
+[BS022-9069] Fuyutsuki
+JP: やむを得ん、↵使徒殲滅が先だ…。
+EN: .........▽↵For now, can you tell↵me what's happened?
+[BS022-0062] Staff (female)
+JP: …作戦に移行しましょう。
+EN: ...Let's proceed↵with the operation.
+[BS022-0066] Aoba
+JP: 目標、セントラルドグマを降下中！▽↵ターミナルドグマに↵向かっています！
+EN: Target is descending↵through Central Dogma! It's↵heading for Terminal Dogma!
+[BS022-0067] Staff (male)
+JP: 目標、セントラルドグマを降下中！▽↵ターミナルドグマに↵向かっています！
+EN: Target is descending↵through Central Dogma! It's↵heading for Terminal Dogma!
+[BS022-0069] Misato
+JP: シンジ君。↵早く、彼を止めて！
+EN: Shinji-kun. Hurry, stop him!
+[BS022-0070] Fuyutsuki
+JP: いかなる方法をもってしても、↵目標のターミナルドグマへの↵侵入を阻止しろ！！
+EN: Use any means necessary↵to prevent the target from↵reaching Terminal Dogma!!
+[BS022-0071] Staff (female)
+JP: 初号機パイロットは、↵目標を追撃して下さい！
+EN: Unit-01 pilot, please↵pursue the target!
+[BS022-0076] Aoba
+JP: エヴァシリーズ、↵移動開始しました！
+EN: Eva Series has begun to move!
+[BS022-0077] Staff (male)
+JP: エヴァシリーズ、↵移動開始しました！
+EN: Eva Series has begun to move!
+[BS022-0079] Misato
+JP: 全部で９機か…。↵いい、必ず全機殲滅するのよ！
+EN: A total of 9 units...↵Alright, make sure to↵destroy every single one!
+[BS022-0080] Fuyutsuki
+JP: 全部で９機、全機殲滅しろ！↵いいか、全機殲滅だ！！
+EN: Total of 9 units-destroy them all!↵You hear me, every single one!!
+[BS022-0081] Staff (female)
+JP: 目標数９、全機殲滅して下さい！！
+EN: Target count: 9. Please↵destroy all units!!
+
+### BS030  エヴァ戦闘不能   [Battle event]
+[BS030-0001] Shinji
+JP: わぁぁぁぁぁぁぁぁぁぁ！！
+EN: Waaaaaaaaah!!
+[BS030-0008] Hyuga
+JP: エヴァ初号機、限界です。↵エントリープラグ、↵緊急射出します！
+EN: Unit-01, at its limit.↵Emergency ejecting entry plug!
+[BS030-0009] Staff (male)
+JP: エヴァ初号機、限界です。↵エントリープラグ、↵緊急射出します！
+EN: Unit-01, at its limit.↵Emergency ejecting entry plug!
+[BS030-9068] Staff (male)
+JP: エヴァ初号機、限界です。↵エントリープラグ、↵緊急射出します！
+EN: That's right, at that↵time... I thought I wanted↵to do music one more time...▽↵...But.
+[BS030-0011] Aoba
+JP: 回収班より連絡。↵初号機パイロットを発見、↵無事回収しました！
+EN: Contact from recovery↵team. Unit-01 pilot found↵and safely recovered!
+[BS030-0012] Staff (male)
+JP: 回収班より連絡。↵初号機パイロットを発見、↵無事回収しました！
+EN: Contact from recovery↵team. Unit-01 pilot found↵and safely recovered!
+[BS030-0015] Asuka
+JP: うああああああああああ…！！
+EN: Uaaaaaaaaah...!!
+[BS030-0022] Hyuga
+JP: エヴァ弐号機、限界です。↵エントリープラグ、↵緊急射出します！
+EN: Unit-02, at its limit.↵Emergency ejecting entry plug!
+[BS030-0023] Staff (male)
+JP: エヴァ弐号機、限界です。↵エントリープラグ、↵緊急射出します！
+EN: Unit-02, at its limit.↵Emergency ejecting entry plug!
+[BS030-0025] Aoba
+JP: 回収班より連絡。↵弐号機パイロットを発見、↵無事回収しました！
+EN: Contact from recovery↵team. Unit-02 pilot found↵and safely recovered!
+[BS030-0026] Staff (male)
+JP: 回収班より連絡。↵弐号機パイロットを発見、↵無事回収しました！
+EN: Contact from recovery↵team. Unit-02 pilot found↵and safely recovered!
+[BS030-0029] Rei
+JP: きゃああああああっ！！！
+EN: Kyaaaaaaaaa!!
+[BS030-0036] Hyuga
+JP: エヴァ零号機、限界です。↵エントリープラグ、↵緊急射出します！
+EN: Unit-00, at its limit.↵Emergency ejecting entry plug!
+[BS030-0037] Staff (male)
+JP: エヴァ零号機、限界です。↵エントリープラグ、↵緊急射出します！
+EN: Unit-00, at its limit.↵Emergency ejecting entry plug!
+[BS030-0039] Aoba
+JP: 回収班より連絡。↵零号機パイロットを発見、↵無事回収しました！
+EN: Contact from recovery↵team. Unit-00 pilot found↵and safely recovered!
+[BS030-0040] Staff (male)
+JP: 回収班より連絡。↵零号機パイロットを発見、↵無事回収しました！
+EN: Contact from recovery↵team. Unit-00 pilot found↵and safely recovered!
+[BS030-0043] Toji
+JP: うわぁぁぁぁぁぁぁぁ！
+EN: Waaaaah!
+[BS030-0050] Hyuga
+JP: エヴァ参号機、限界です。↵エントリープラグ、↵緊急射出します！
+EN: Unit-03, at its limit.↵Emergency ejecting entry plug!
+[BS030-0051] Staff (male)
+JP: エヴァ参号機、限界です。↵エントリープラグ、↵緊急射出します！
+EN: Unit-03, at its limit.↵Emergency ejecting entry plug!
+[BS030-0053] Aoba
+JP: 回収班より連絡。↵参号機パイロットを発見、↵無事回収しました！
+EN: Contact from recovery↵team. Unit-03 pilot found↵and safely recovered!
+[BS030-0054] Staff (male)
+JP: 回収班より連絡。↵参号機パイロットを発見、↵無事回収しました！
+EN: Contact from recovery↵team. Unit-03 pilot found↵and safely recovered!
+[BS030-0057] Kaworu
+JP: そんな…バカな………………。
+EN: No... that's impossible...
+[BS030-0064] Hyuga
+JP: エヴァ四号機、限界です。↵エントリープラグ、↵緊急射出します！
+EN: Unit-04, at its limit.↵Emergency ejecting entry plug!
+[BS030-0065] Staff (male)
+JP: エヴァ四号機、限界です。↵エントリープラグ、↵緊急射出します！
+EN: Unit-04, at its limit.↵Emergency ejecting entry plug!
+[BS030-0067] Aoba
+JP: 回収班より連絡。↵四号機パイロットを発見、↵無事回収しました！
+EN: Contact from recovery↵team. Unit-04 pilot found↵and safely recovered!
+[BS030-0068] Staff (male)
+JP: 回収班より連絡。↵四号機パイロットを発見、↵無事回収しました！
+EN: Contact from recovery↵team. Unit-04 pilot found↵and safely recovered!
+[BS030-0072] Hyuga
+JP: エヴァ両機、活動限界です。
+EN: Both Evas, operation↵limit reached.
+[BS030-0073] Staff (male)
+JP: エヴァ両機、活動限界です。
+EN: Both Evas, operation↵limit reached.
+[BS030-0075] Misato
+JP: ここまで来て…、何てことなの！？
+EN: How could this happen↵after coming this far!?
+[BS030-0076] Fuyutsuki
+JP: 万策尽きたか…。
+EN: Are we out of ideas...?
+[BS030-0077] Staff (female)
+JP: そんな、作戦は失敗なの…。
+EN: No, the mission... a failure...?
+[BS030-0079] Hyuga
+JP: 目標、移動を開始しました！
+EN: Target has begun to move!
+[BS030-0080] Staff (male)
+JP: 目標、移動を開始しました！
+EN: Target has begun to move!
+
+### BS031  使徒殲滅   [Battle event]
+[BS031-0002] Hyuga
+JP: 第$d使徒、$e。↵殲滅を確認しました！
+EN: The $dth Angel, $e.↵Target neutralization confirmed!
+[BS031-0003] Staff (male)
+JP: 第$d使徒、$e。↵殲滅を確認しました！
+EN: The $dth Angel, $e.↵Target neutralization confirmed!
+
+### BS032  エヴァ量産機撃破   [Battle event]
+[BS032-0002] Hyuga
+JP: エヴァシリーズ、１機撃破！
+EN: Eva Series, 1 unit destroyed!
+[BS032-0003] Staff (male)
+JP: エヴァシリーズ、１機撃破！
+EN: Eva Series, 1 unit destroyed!
+[BS032-0007] Hyuga
+JP: ２機目撃破！
+EN: 2nd unit destroyed!
+[BS032-0008] Staff (male)
+JP: ２機目撃破！
+EN: 2nd unit destroyed!
+[BS032-0012] Hyuga
+JP: ３機目撃破！
+EN: 3rd unit destroyed!
+[BS032-0013] Staff (male)
+JP: ３機目撃破！
+EN: 3rd unit destroyed!
+[BS032-0017] Hyuga
+JP: ４機目撃破！
+EN: 4th unit destroyed!
+[BS032-0018] Staff (male)
+JP: ４機目撃破！
+EN: 4th unit destroyed!
+[BS032-0022] Hyuga
+JP: ５機目撃破！
+EN: 5th unit destroyed!
+[BS032-0023] Staff (male)
+JP: ５機目撃破！
+EN: 5th unit destroyed!
+[BS032-0026] Aoba
+JP: 気味の悪い奴等だ。↵また活動を再開してきたら、↵どうする…。
+EN: What unsettling things. What↵if they start moving again...
+[BS032-0027] Staff (male)
+JP: まさか、↵また活動を再開したら…。
+EN: No way... what if they↵resume activity again...
+[BS032-0031] Hyuga
+JP: ６機目撃破！
+EN: 6th unit destroyed!
+[BS032-0032] Staff (male)
+JP: ６機目撃破！
+EN: 6th unit destroyed!
+[BS032-0036] Hyuga
+JP: ７機目撃破！
+EN: 7th unit destroyed!
+[BS032-0037] Staff (male)
+JP: ７機目撃破！
+EN: 7th unit destroyed!
+[BS032-0041] Hyuga
+JP: ８機目撃破！↵あと１機！
+EN: 8th unit destroyed! One more!
+[BS032-0042] Staff (male)
+JP: ８機目撃破！↵あと１機！
+EN: 8th unit destroyed! One more!
+
+### BS039  メインシャフト戦でシンジのエヴァが敗北   [Battle event]
+[BS039-0002] Hyuga
+JP: エヴァ初号機、沈黙しました。
+EN: Unit-01 has ceased activity.
+[BS039-0003] Staff (male)
+JP: エヴァ初号機、沈黙しました。
+EN: Unit-01 has ceased activity.
+[BS039-0005] Misato
+JP: ………………………。
+EN: ...........
+[BS039-0006] Fuyutsuki
+JP: ………………………。
+EN: ...........
+[BS039-0007] Gendo
+JP: ………………………。
+EN: ...........
+[BS039-0008] Maya
+JP: ………………………。
+EN: ...........
+[BS039-0009] Staff (female)
+JP: ………………………。
+EN: ...........
+[BS039-0013] Shinji
+JP: …カヲル…君。
+EN: ...Kaworu...-kun.
+[BS039-0014] Kaworu
+JP: さよなら。
+EN: Goodbye.
+
+### BS040  移動指示中にケーブルＭＡＸになった場合   [Battle event]
+[BS040-0000] Narration
+JP: これ以上先へ移動するには、↵アンビリカルケーブルが足りません。▽↵その場合、ケーブル切断して移動を↵継続する事になりますが、よろしい↵ですか？
+EN: To move further ahead, the↵umbilical cable is insufficient.▽↵In that case, you will↵continue moving by cutting↵the cable. Is that acceptable?
+[BS040-0001] Player choice
+JP: ケーブルを↵切断する／キャンセル
+EN: Sever cable /↵Cancel
+
+### BS042     [Battle event]
+[BS042-0001] Misato
+JP: 初号機の神経接続カット！↵急いで！
+EN: Cut Unit-01's neural↵connection! Hurry!
+[BS042-0003] Maya
+JP: 初号機の神経接続、解除！↵再接続するまでの間は、↵初号機は操作不能になります。
+EN: Unit-01 neural↵connection, disengaged!▽↵Until it's reconnected,↵Unit-01 will be inoperable.
+[BS042-0004] Staff (female)
+JP: 初号機の神経接続、解除！↵再接続するまでの間は、↵初号機は操作不能になります。
+EN: Unit-01 neural↵connection, disengaged!▽↵Until it's reconnected,↵Unit-01 will be inoperable.
+[BS042-0006] Misato
+JP: 弐号機の神経接続カット！↵急いで！
+EN: Cut Unit-02's neural connection!▽↵Hurry!
+[BS042-0008] Maya
+JP: 弐号機の神経接続、解除！↵再接続するまでの間は、↵弐号機は操作不能になります。
+EN: Unit-02 neural↵connection, disengaged!▽↵Until it's reconnected,↵Unit-02 will be inoperable.
+[BS042-0009] Staff (female)
+JP: 弐号機の神経接続、解除！↵再接続するまでの間は、↵弐号機は操作不能になります。
+EN: Unit-02 neural↵connection, disengaged!▽↵Until it's reconnected,↵Unit-02 will be inoperable.
+[BS042-0011] Misato
+JP: 零号機の神経接続カット！↵急いで！
+EN: Cut Unit-00's neural connection!▽↵Hurry!
+[BS042-0013] Maya
+JP: 零号機の神経接続、解除！↵再接続するまでの間は、↵零号機は操作不能になります。
+EN: Unit-00 neural↵connection, disengaged!▽↵Until it's reconnected,↵Unit-00 will be inoperable.
+[BS042-0014] Staff (female)
+JP: 零号機の神経接続、解除！↵再接続するまでの間は、↵零号機は操作不能になります。
+EN: Unit-00 neural↵connection, disengaged!▽↵Until it's reconnected,↵Unit-00 will be inoperable.
+[BS042-0016] Misato
+JP: 参号機の神経接続カット！↵急いで！
+EN: Cut Unit-03's neural connection!▽↵Hurry!
+[BS042-0018] Maya
+JP: 参号機の神経接続、解除！↵再接続するまでの間は、↵参号機は操作不能になります。
+EN: Unit-03 neural↵connection, disengaged!▽↵Until it's reconnected,↵Unit-03 will be inoperable.
+[BS042-0019] Staff (female)
+JP: 参号機の神経接続、解除！↵再接続するまでの間は、↵参号機は操作不能になります。
+EN: Unit-03 neural↵connection, disengaged!▽↵Until it's reconnected,↵Unit-03 will be inoperable.
+[BS042-0021] Misato
+JP: 四号機の神経接続カット！↵急いで！
+EN: Cut Unit-04's neural connection!▽↵Hurry!
+[BS042-0023] Maya
+JP: 四号機の神経接続、解除！↵再接続するまでの間は、↵四号機は操作不能になります。
+EN: Unit-04 neural↵connection, disengaged!▽↵Until it's reconnected,↵Unit-04 will be inoperable.
+[BS042-0024] Staff (female)
+JP: 四号機の神経接続、解除！↵再接続するまでの間は、↵四号機は操作不能になります。
+EN: Unit-04 neural↵connection, disengaged!▽↵Until it's reconnected,↵Unit-04 will be inoperable.
+[BS042-0026] Misato
+JP: エヴァ両機の神経接続カット！↵急いで！
+EN: Cut the neural↵connection for both Evas!▽↵Hurry!
+[BS042-0028] Maya
+JP: エヴァ両機の神経接続、解除！↵再接続するまでの間は、↵エヴァ両機は操作不能になります。
+EN: Neural connection for↵both Evas, disengaged!▽↵Until they are reconnected,↵both Evas will be inoperable.
+[BS042-0029] Staff (female)
+JP: エヴァ両機の神経接続、解除！↵再接続するまでの間は、↵エヴァ両機は操作不能になります。
+EN: Neural connection for↵both Evas, disengaged!▽↵Until they are reconnected,↵both Evas will be inoperable.
+
+### BS043     [Battle event]
+[BS043-0002] Narration
+JP: ミサトからパイロットへ↵作戦が伝達されました。
+EN: Mission details have been↵relayed from Misato to the pilot.
+[BS043-0005] Narration
+JP: 冬月からパイロットへ↵作戦が伝達されました。
+EN: Mission details have been relayed↵from Fuyutsuki to the pilot.
+[BS043-0007] Narration
+JP: パイロットへ↵作戦が伝達されました。
+EN: Mission details have been↵relayed to the pilot.
+[BS043-0009] Narration
+JP: 今回の作戦では、$lは↵待機になります。
+EN: For this mission, $l↵will be on standby.
+
+### BS044     [Battle event]
+[BS044-0001] Narration
+JP: エヴァ初号機は使徒を捕食し、↵Σ機関を取りこみました。▽↵内蔵電源が無限になり、↵アンビリカルケーブル無しでの↵稼動が可能になります。
+EN: Eva Unit-01 has devoured the↵Angel and absorbed the Σ Engine.▽↵Its internal power supply is now↵infinite, allowing it to operate↵without an umbilical cable.
+
+### BS045     [Battle event]
+[BS045-0001] Shinji
+JP: こちら、初号機。↵目標を肉眼で発見しました！
+EN: This is Unit-01. Target↵spotted visually!
+[BS045-0004] Asuka
+JP: こちら、弐号機。↵目標を肉眼で発見しました！
+EN: This is Unit-02. Target↵spotted visually!
+[BS045-0007] Rei
+JP: こちら、零号機。↵目標を肉眼で捕捉しました！
+EN: This is Unit-00. Target↵confirmed visually!
+[BS045-0010] Toji
+JP: こちら、参号機。↵目標を肉眼で発見しました！
+EN: This is Unit-03. Target↵spotted visually!
+[BS045-0013] Kaworu
+JP: こちら、四号機。↵目標を肉眼で確認しました！
+EN: This is Unit-04. Target↵confirmed visually!
+
+### BS058  プレイヤーの目的説明＆移動操作説明   [Battle event]
+[BS058-0000] Misato
+JP: シンジ君、聞こえるわね？▽↵早速だけど、あなたは↵このエヴァンゲリオンで人類の敵、↵使徒と戦ってもらいます。
+EN: Shinji, can you hear me? We need↵you to pilot this Evangelion and↵fight the Angels-humanity's enemy.
+[BS058-0001] Shinji
+JP: …で、でも。↵どうすればいいんですか？
+EN: ...B-but. What am↵I supposed to do?
+[BS058-0002] Misato
+JP: ではまず、エヴァの操縦方法に↵ついて説明します。▽↵あなたの手元に、コントローラの↵「左スティック」があるでしょう？▽↵操縦は、その「左スティック」を↵動かしたい方向へ動かせばいいの。↵やってみて。
+EN: First, I'll explain how to↵pilot the Eva. Do you see the↵'Left Stick' on your controller?▽↵To pilot it, just move that↵'Left Stick' in the direction↵you want to go. Give it a try.
+[BS058-0003] Shinji
+JP: は、はい！
+EN: Y-yes!
+
+### BS059  使徒との接敵方法の説明（ミサトの移動指示）   [Battle event]
+[BS059-0000] Misato
+JP: すごいわ、シンジ君。↵いいわよ、その調子！
+EN: That's great, Shinji-kun.↵Good job, keep it up!
+[BS059-0001] Misato
+JP: エヴァは旋回に多少時間が↵かかるけど、我慢して。↵すぐ慣れるわ。
+EN: The Eva takes a little time↵to turn, but hang in there.↵You'll get used to it soon.
+[BS059-0002] Shinji
+JP: あっ、…は、はい。↵何とか…なりそうです。
+EN: Oh... y-yes. I↵think... I can manage.
+[BS059-0003] Hyuga
+JP: 使徒、初号機の迎撃開始ラインを↵通過しました！
+EN: The Angel has passed Unit-01's↵interception start line!
+[BS059-9067] Hyuga
+JP: 使徒、初号機の迎撃開始ラインを↵通過しました！
+EN: Excuse me, but there is↵something I'd like to ask...
+[BS059-0004] Misato
+JP: 来たわね、じゃあ次は↵接敵の仕方を説明するわ。▽↵使徒と戦うには、まず使徒と↵接触する必要があります。▽↵私が指示を出して誘導するから、↵それに従って移動して。
+EN: Here it comes. Now, I'll↵explain how to engage the enemy.↵To fight an Angel, you first▽↵need to make contact with it. I'll↵give you directions and guide you,↵so please move according to them.
+[BS059-0005] Misato
+JP: 移動指示はＡ－１、Ｂ－２など↵エリア名で指示を出します。▽↵あなたは、その指示された↵エリアに向かって移動して！
+EN: I'll give movement orders using↵area names like A-1 or B-2.▽↵You need to move toward↵the area I designate!
+[BS059-0006] Shinji
+JP: でも、エリア名なんて言われても…↵僕、どこかわかりませんよ…。
+EN: But even if you give me↵an area name... I don't↵know where that is...
+[BS059-0007] Misato
+JP: エリア名は%1iボタンを押して↵「全域マップを確認する」で↵確認出来るわ。▽↵やってみて！
+EN: You can check the area names↵by pressing the %1i button and↵selecting 'Check Global Map'.▽↵Try it!
+[BS059-0008] Shinji
+JP: はい！
+EN: Yes!
+
+### BS060  アンビリカルケーブルの説明１（移動範囲制限／電源ビルの繋ぎ変え）   [Battle event]
+[BS060-0000] Misato
+JP: シンジ君、↵エヴァの後ろに付いている↵ケーブルがあるでしょう？
+EN: Shinji-kun, do you see the cable↵attached to the back of the Eva?
+[BS060-0001] Misato
+JP: 
+EN: 
+[BS060-0003] Shinji
+JP: ええ、これは…？
+EN: Yes, what is... this?
+[BS060-0004] Misato
+JP: それはアンビリカルケーブルって↵言って、エヴァの電力供給源なの。
+EN: That's called an umbilical cable.↵It's the Eva's power source.
+[BS060-0005] Shinji
+JP: エヴァって…、↵電気で動いてるんですか？
+EN: Wait, Eva... runs on electricity?
+[BS060-0006] Misato
+JP: そうよ。▽↵この第３新東京市の所々に↵設置されている「電源ビル」から↵電力を供給して動いているの。▽↵だから、エヴァはこのケーブルが↵届く範囲までしか、活動出来ないの。
+EN: That's right. It operates↵by drawing power from↵'Power Buildings' located▽↵throughout Tokyo-3. That's↵why the Eva can only operate↵within the reach of this cable.
+[BS060-0007] Shinji
+JP: でも、こんな広い街…。↵使徒が遠くに現れたら↵どうするんですか？
+EN: But this city is so↵huge... What do we do if↵an Angel appears far away?
+[BS060-0008] Misato
+JP: その時のために、この第３新東京市↵には「電源ビル」が沢山設置されて↵いるの。
+EN: That's why there are so many↵'Power Buildings' installed↵throughout Tokyo-3.
+[BS060-0009] Misato
+JP: 
+EN: 
+[BS060-0010] Shinji
+JP: 
+EN: 
+[BS060-0012] Misato
+JP: 各所の電源ビルにケーブルを↵繋ぎかえながら移動すれば、↵移動距離を延ばせるわ。
+EN: If you move while switching↵the cable connection↵to different Power▽↵Buildings, you can extend↵your operational range.
+[BS060-0013] Shinji
+JP: 手間がかかるんですね。
+EN: That sounds like a lot of trouble.
+[BS060-0014] Misato
+JP: 仕方ないわ。↵これが、今の科学力の限界よ。
+EN: It can't be helped. This↵is the limit of our current↵scientific capability.
+[BS060-0015] Misato
+JP: アンビリカルケーブルを他のビルに↵繋ぎ直す時は、その電源ビルの↵側に立って%1iボタン。▽↵「アンビリカルケーブル接続」の↵コマンドを選べばいいわ。▽↵重要な事だから、忘れないようにね。
+EN: When reconnecting the↵umbilical cable to another↵building, stand next▽↵to that Power Building and press↵the %1i button. Then select↵the 'Connect Umbilical Cable'▽↵command. This is important,↵so don't forget it.
+[BS060-0016] Misato
+JP: 
+EN: 
+[BS060-0017] Shinji
+JP: 
+EN: 
+
+### BS061  アンビリカルケーブルの説明２（切断）   [Battle event]
+[BS061-0000] Maya
+JP: エヴァ初号機。↵アンビリカルケーブル、↵残りわずかです。
+EN: Eva Unit-01. Umbilical↵cable power is running low.
+[BS061-0001] Misato
+JP: シンジ君、エヴァは基本的に↵ケーブルの範囲内でしか↵活動出来ないけど、▽↵予備電源を使えば、ケーブル無しで↵活動することが出来るわ。
+EN: Shinji-kun, normally↵the Eva can only operate↵within the reach of the▽↵cable, but if you use↵the backup power, you can↵operate without the cable.
+[BS061-0002] Shinji
+JP: そ、そうなんですか。
+EN: O-oh, really?
+[BS061-0003] Misato
+JP: ただし、予備電源で活動出来る↵時間はわずかなうえ、電源が↵切れたら、活動停止になるのよ。
+EN: However, the time you can↵operate on backup power↵is very short, and once▽↵the power runs out, it↵shuts down completely.
+[BS061-0004] Shinji
+JP: 活動停止？↵それって、↵動けなくなるって事ですか？
+EN: Shuts down? Does that↵mean it will stop moving?
+[BS061-0005] Misato
+JP: そう。↵だから、本当にイザという時にしか↵使えないの。▽↵もし、ケーブルの残りが↵無くなったら、…その時の判断は↵あなたに任せるわ。
+EN: Exactly. That's why it can only↵be used in an absolute emergency.↵If you run out of cable length...▽↵I'll leave the decision up to you.
+[BS061-0006] Shinji
+JP: …わかりました。
+EN: ...Understood.
+
+### BS062  視界に入ったら格闘戦の説明   [Battle event]
+[BS062-0001] Shinji
+JP: …あっ、あれ、敵。↵ミサトさん、しっ…使徒が↵見えてきました！！
+EN: ...Oh, there. The↵enemy. Misato-san, I-I↵can see the Angel!!
+[BS062-0002] Misato
+JP: 落ち着いて。↵では、これより使徒に対して↵接近戦を行います。
+EN: Stay calm. Now, we will engage↵the Angel in close combat.
+[BS062-0003] Shinji
+JP: はっ、はい！
+EN: Y-yes!
+[BS062-0005] Misato
+JP: 接近戦は、エヴァ周囲の射程に↵使徒を入れ、%1iボタン。▽↵ちゃんと射程内に入っていれば、↵攻撃コマンドが選べるわ。▽↵それから、↵目標を捕らえる位置によって、↵選べる攻撃が変わるから注意して。
+EN: For close combat, get the↵Angel within the Eva's striking↵range and press the %1i button.▽↵If you're properly in range,↵you'll be able to select↵an attack command. Also, be▽↵aware that the available attacks↵will change depending on your↵position relative to the target.
+[BS062-0007] Misato
+JP: 
+EN: 
+[BS062-0008] Shinji
+JP: 射程に入れて、%1iボタン…。↵射程に入れて、%1iボタン…。↵射程に入れて、%1iボタン…。
+EN: Get it in range, press↵%1i button... Get it in↵range, press %1i button...▽↵Get it in range,↵press %1i button...
+
+### BS063  始めてダメージを与えたとき   [Battle event]
+[BS063-0000] Shinji
+JP: …あ、当たった！
+EN: ...Oh, it hit!
+[BS063-0001] Misato
+JP: スゴイわ、シンジ君。↵その調子！
+EN: That's amazing,↵Shinji-kun. Keep it up!
+
+### BS064  始めてダメージを受けたとき   [Battle event]
+[BS064-0000] Shinji
+JP: いっ、痛い…！？↵…くっ、うわぁぁぁぁ！！↵ああああぁぁぁぁぁぁぁぁぁ！！
+EN: Ow, that hurts...!? ...Urgh,↵aaaaaah!! Aaaaaaaaaaaah!!
+[BS064-0001] Misato
+JP: シンジ君、それは幻痛よ！！↵初号機の耐久力はまだあるわ、↵落ち着いて！
+EN: Shinji-kun, that's phantom↵pain! Unit-01 still has↵durability, stay calm!
+[BS064-0002] Shinji
+JP: ………………………………。▽↵射程に入れて、%1iボタン…。↵射程に入れて、%1iボタン…。↵射程に入れて、%1iボタン…。
+EN: ..................................↵... Get it in range,↵press %1i button...▽↵Get it in range, press↵%1i button... Get it in↵range, press %1i button...
+
+### BS065  戦闘ルールの説明（勝利条件と敗北条件）   [Battle event]
+[BS065-0000] Misato
+JP: じゃ、まずは勝利条件と↵敗北条件の復習からね。↵全域マップ、出して！
+EN: Right, first let's review the↵victory and defeat conditions.↵Bring up the global map!
+[BS065-0001] Aoba
+JP: 了解。↵全域マップ、出ます。
+EN: Roger.▽↵Displaying global map.
+[BS065-0002] Aoba
+JP: 
+EN: 
+[BS065-0005] Misato
+JP: これが、あなたが乗っている↵エヴァ初号機。
+EN: This here is Eva Unit-01,↵which you're piloting.
+[BS065-0007] Misato
+JP: そして………、
+EN: And then...
+[BS065-0010] Misato
+JP: これが使徒。
+EN: ...this is the Angel.
+[BS065-0012] Misato
+JP: ここまではいいわね。
+EN: So far so good?
+[BS065-0013] Shinji
+JP: はい。
+EN: Yes.
+[BS065-0014] Misato
+JP: じゃあ、次は使徒の行動目的を↵説明します。▽↵使徒はこの第３新東京市の↵最終防衛ラインである…、
+EN: Alright, next I'll explain↵the Angel's objective.▽↵The Angel is advancing toward↵the final defense line of↵Tokyo-3, which is...
+[BS065-0016] Misato
+JP: ここゼロエリアを目指して↵侵攻します。▽↵そして、↵このゼロエリアの地下にあるのが…、
+EN: ...it's heading↵for this Zero Area.▽↵And beneath this Zero Area lies...
+[BS065-0019] Misato
+JP: 我々の拠点、ネルフ本部。▽↵つまり、ゼロエリアを突破され、↵ここネルフ本部を落とされると、↵ジ・エンド。▽↵これが敗北条件ってわけね。↵あ、もちろん、あなたのエヴァが↵やられても終わりよ。
+EN: ...our base, NERV Headquarters.▽↵In other words, if they↵breach Zero Area and take↵NERV HQ, it's game over.▽↵That's your defeat condition.↵Oh, and of course, if your Eva↵gets destroyed, it's over too.
+[BS065-0021] Shinji
+JP: ………はい。
+EN: .........Yes.
+[BS065-0022] Misato
+JP: じゃあ、次に使徒の行動を↵見てみましょう。▽↵説明しやすくするために、↵時間を速めて見せるわね。▽↵使徒の行動シミュレーションを↵走らせて！
+EN: Alright, now let's look↵at the Angel's behavior.▽↵To make this easier to explain,↵I'm going to speed up time. Run↵the Angel behavior simulation!
+[BS065-0023] Aoba
+JP: 使徒行動シミュレーション、↵スタートします。
+EN: Angel behavior↵simulation starting.
+[BS065-0025] Shinji
+JP: あれっ？▽↵使徒の位置、↵たまにしか映りませんよ。↵どうなってるんですか？
+EN: Huh? The Angel's position...↵it only shows up sometimes.↵What's goin' on?
+[BS065-0026] Misato
+JP: 使徒は強力な妨害電波を放っていて、↵一定時間毎にしか位置を↵確認出来ないの。
+EN: The Angel is emitting↵powerful interference,↵so we can only confirm▽↵its position at set intervals.
+[BS065-0028] Shinji
+JP: それって、使徒と接触するの↵難しくないですか？
+EN: Doesn't that make it really hard↵to make contact with the Angel?
+[BS065-0029] Misato
+JP: そう、それが難しいの。▽↵たまにしか見えない使徒の動きを↵読みながら、エヴァを誘導して↵接触させる。▽↵まっ、難しいけど安心して。↵こう見えても私、↵カンはいい方だから。
+EN: Yeah, that's exactly↵what's difficult.▽↵You have to guide the Eva and make↵contact by reading the movements↵of an Angel you can barely see.▽↵Well, it's tough, but don't↵worry. Believe it or not,↵I've got good intuition.
+[BS065-0030] Shinji
+JP: はぁ………。
+EN: *Sigh*...
+[BS065-0031] Misato
+JP: そして、使徒と接触したら↵あなたがエヴァで戦い…、▽↵殲滅すれば、勝利条件達成ってワケ。↵わかった？
+EN: And once you make contact,↵you fight with the Eva...▽↵Annihilate it, and you've met↵the victory condition. Get it?
+[BS065-0032] Shinji
+JP: ………はい。
+EN: .........Yes.
+[BS065-0033] Misato
+JP: じゃあ、説明ばかりじゃ↵退屈だろうから、↵実践訓練に移りましょうか。
+EN: Well, all this explaining↵must be boring, so let's move↵on to practical training.
+[BS065-0035] Misato
+JP: じゃ、使徒がエヴァ初号機の↵迎撃開始ラインに入る直前から↵始めるわ。
+EN: Alright, we'll start from just↵before the Angel enters Eva↵Unit-01's interception start line.
+[BS065-0036] Shinji
+JP: 迎撃開始ライン？
+EN: Interception start line?
+[BS065-0037] Misato
+JP: あなたの守備範囲みたいなものよ。▽↵そのラインに使徒が侵入したら、↵私が移動指示を出し始めるわ。↵いい？
+EN: Think of it as your↵defensive zone.▽↵Once the Angel crosses that↵line, I'll start giving you↵movement orders. Got it?
+[BS065-0038] Shinji
+JP: はい！
+EN: Yes!
+
+### BS066  全域マップの起動方法   [Battle event]
+[BS066-0000] Aoba
+JP: 使徒、エヴァ初号機の迎撃開始↵ラインに侵入しました！
+EN: The Angel has entered Eva↵Unit-01's interception start line!
+[BS066-0001] Misato
+JP: んじゃ、「全域マップ」の↵起動方法を説明しとくわ。
+EN: Alright, then I'll explain how↵to activate the 'Global Map'.
+[BS066-0002] Misato
+JP: さっきも言ったけど、使徒の位置は↵正確には把握出来ないの。▽↵だから、私の移動指示も↵必ず正しいってわけじゃないのよ。
+EN: Like I said before,↵we can't pinpoint the↵Angel's exact position.▽↵So, my movement orders↵won't always be perfect.
+[BS066-0003] Shinji
+JP: …えぇっ、そうなんですか？↵安心してたのに…。
+EN: ...W-what, seriously? I↵was feeling relieved...
+[BS066-0004] Misato
+JP: だからイザと言う時は、↵あなた自身が使徒の動きを↵読んで判断し、自分で行動して。
+EN: So in a pinch, you'll need↵to read the Angel's movements↵and make your own decisions.
+[BS066-0005] Shinji
+JP: …はい、…大丈夫かな。
+EN: ...Yes, I... hope I can manage.
+[BS066-0006] Misato
+JP: 起動方法は、%1iボタンを押して。▽↵コマンドを呼び出したら↵「全域マップを確認する」を↵選択すれば、起動出来るわ。▽↵わかった？
+EN: To activate it,↵press the %1i button.▽↵Once you bring up the command↵menu, just select 'Check Global↵Map' to open it. You got it?
+[BS066-0007] Shinji
+JP: はい。
+EN: Yes.
+[BS066-0008] Misato
+JP: よし！↵じゃ、シミュレーションを↵続行するわよ。
+EN: Alright! Let's continue↵the simulation.
+[BS066-0009] Narration
+JP: 注意：全域マップ表示中でも、↵時間の経過は停止しないので↵注意して下さい。
+EN: Note: Time will not stop↵while the Global Map is↵displayed, so be careful.
+
+### BS067  アンビリカルケーブルの復習＆切断時の説明。   [Battle event]
+[BS067-0000] Misato
+JP: シンジ君、↵アンビリカルケーブルの役割は↵ちゃんと覚えてる？
+EN: Shinji-kun, do you remember the↵purpose of the umbilical cable?
+[BS067-0001] Shinji
+JP: えっと、エヴァを動かす電源の↵供給ケーブル。▽↵ケーブルの長さは有限で、↵その範囲外に移動するには↵他の電源ビルへの繋ぎ変えが必要。▽↵…でした…よね？
+EN: Uh, it's the power supply cable↵that runs the Eva. The cable↵has a limited length, and to▽↵move outside that range, I have to↵reconnect it to a different Power↵Building. ...That's it, right?
+[BS067-0002] Misato
+JP: ＯＫ、ＯＫ！↵ちゃんと覚えてるわね。▽↵イザという時はケーブルを切断し、↵内部電源のみでの活動も可能。▽↵ただし、内部電源は少なく、↵切れたら活動停止で、一巻の終わり。▽↵緊急手段として、これもちゃんと↵覚えておいてネ。
+EN: OK, OK! You remember↵perfectly. In an emergency,↵you can disconnect the▽↵cable and operate on internal↵power alone. However, the internal↵power is limited, and if it▽↵runs out, the Eva shuts down and↵it's game over. Keep this in mind↵as an emergency measure, okay?
+[BS067-0003] Shinji
+JP: はい。
+EN: Yes.
+[BS067-0004] Misato
+JP: じゃ、引き続き移動指示を行うわよ。
+EN: Alright, I'll continue↵with movement orders.
+
+### BS068  戦闘の復習 ※内容を耐久度の説明に変更。   [Battle event]
+[BS068-0000] Shinji
+JP: あの…、↵使徒、発見しました！
+EN: Um... I've found the Angel!
+[BS068-0001] Misato
+JP: よし、ちゃんと接触出来たわね。▽↵じゃあ、次は接近戦だけど、↵その前に使徒の耐久力の説明を↵しておくわ。
+EN: Good, you made contact.▽↵Now, let's move on to close↵combat, but first I'm going to↵explain the Angel's durability.
+[BS068-0002] Misato
+JP: 
+EN: 
+[BS068-0003] Shinji
+JP: 
+EN: 
+[BS068-0005] Misato
+JP: 使徒の耐久力ってのは、↵使徒がダメージに耐えられる力を↵表すもので、▽↵これを全部削り取れば、↵使徒を殲滅する事が出来るの。↵ここまではわかるわね？
+EN: An Angel's durability represents↵its ability to withstand damage.▽↵If you deplete this entirely,↵you can annihilate the Angel.↵Are you following so far?
+[BS068-0006] Shinji
+JP: はい。↵でも、この色が分かれてるのは？
+EN: Yes. But what's with↵the different colors?
+[BS068-0008] Misato
+JP: 右側の赤色の領域が、↵ΑΤフィールド。
+EN: The red section on the↵right is the A.T. Field.
+[BS068-0009] Shinji
+JP: ΑΤフィールド？
+EN: A.T. Field?
+[BS068-0010] Misato
+JP: まぁ、使徒の防壁みたいなもんね。↵使徒に攻撃を与えた場合、↵右端から減っていくんだけど、▽↵このΑΤフィールドを↵超えられなければ、↵全くダメージは与えられないの。
+EN: Basically, it's like a barrier↵for the Angel. When you↵attack the Angel, it decreases▽↵from the right end, but if you↵don't overcome this A.T. Field,↵you won't deal any damage at all.
+[BS068-0011] Shinji
+JP: 防壁で阻止されるわけですね。
+EN: So it gets blocked by the barrier.
+[BS068-0013] Misato
+JP: そ。↵で、左側の黄色の領域が、耐久力。▽↵ΑΤフィールドを超え、ここまで↵到達する威力の攻撃を当てて↵初めてダメージになるの。
+EN: Exactly. And the yellow section↵on the left is its durability.▽↵You only deal damage when your↵attack is strong enough to pierce↵the A.T. Field and reach this far.
+[BS068-0015] Shinji
+JP: 真中の緑は…、何ですか？
+EN: What's the green one↵in the middle...?
+[BS068-0017] Misato
+JP: 緑色の領域は、ヘイフリックよ。
+EN: The green area is↵the Hayflick limit.
+[BS068-0018] Shinji
+JP: ヘイフリック？
+EN: Hayflick?
+[BS068-0019] Misato
+JP: ヘイフリックとは、自己修復が↵可能な領域を表しているもので、▽↵この領域までのダメージは、↵しばらくすると回復しちゃうの。
+EN: The Hayflick limit represents↵an area capable of self-repair.▽↵Damage dealt up to this point↵will recover after a short time.
+[BS068-0021] Shinji
+JP: つまり、耐久力を減らすには、↵ΑΤフィールドとヘイフリック領域▽↵２つの壁を突破しないと↵いけないわけですね。
+EN: So, in order to reduce↵its durability, I↵have to break through▽↵two walls: the A.T. Field and↵the Hayflick region, right?
+[BS068-0023] Misato
+JP: その通りよ。↵そして、エヴァの耐久力も内容は↵全く同じだから、覚えておいてね。▽↵じゃ、次は使徒に接近して！
+EN: Exactly. The Eva's durability↵works the exact same way,↵so keep that in mind.▽↵Now, move in close to the Angel!
+
+### BS069  射撃武器が命中したら（射程内で発砲したら）   [Battle event]
+[BS069-0000] Shinji
+JP: あ…、当たった…！
+EN: Oh... it hit!
+[BS069-0001] Misato
+JP: 上手いじゃない、シンジ君。
+EN: Not bad, Shinji-kun.
+
+### BS070  耐久度ゲージの説明 ※射撃武器の注意（シャムシエル戦）に内容変更。   [Battle event]
+[BS070-0000] Shinji
+JP: こちら、初号機。↵目標を肉眼で発見しました！
+EN: This is Unit-01. Target↵spotted visually!
+[BS070-0001] Misato
+JP: よし、ちゃんと接触出来たわね。▽↵もし、射撃武器を使うときは↵弾数制限があるから注意して。↵いいわね？
+EN: Good, you made contact. If you↵use ranged weapons, keep in mind↵that you have limited ammo. Okay?
+[BS070-0002] Shinji
+JP: はい。
+EN: Yes.
+
+### BS071  ＡＴフィールド中和の説明   [Battle event]
+[BS071-0000] Shinji
+JP: ミサトさん、今の…、↵中和ってなんですか？
+EN: Misato-san, that just now...↵what is neutralization?
+[BS071-0001] Misato
+JP: エヴァが使徒に接近すると、↵互いのΑΤフィールドが中和され、↵ΑΤフィールドが低下するの。
+EN: When an Eva gets close↵to an Angel, their AT↵Fields neutralize each▽↵other, causing them to weaken.
+[BS071-0002] Shinji
+JP: 互いのって事は………、↵エヴァのΑΤフィールドも！？
+EN: 'Each other's' means...↵the Eva's A.T. Field too!?
+[BS071-0003] Misato
+JP: そう、使徒とエヴァ両方の↵ΑΤフィールドが低下する、▽↵つまり接近戦は、互いの防壁を↵捨てて戦う、ノーガードでの↵殴り合いみたいなものよ。
+EN: That's right. The AT↵Fields of both the Angel↵and the Eva are lowered.▽↵Basically, close combat is↵like an all-out brawl where↵both sides drop their defenses.
+[BS071-0004] Shinji
+JP: …こちらのダメージも↵大きいって事ですよね。
+EN: ...That means we take a lot↵of damage too, doesn't it?
+[BS071-0005] Misato
+JP: でも、ΑΤフィールドを↵中和しないと、使徒にはあまり↵ダメージを与えられないの。▽↵だからΑΤフィールドを中和して、↵接近戦というパターンが↵戦闘のセオリーになるわ。
+EN: But you can't really damage↵the Angel without neutralizing↵its A.T. Field first.▽↵That's why neutralizing the AT↵Field and entering close combat↵is the standard battle theory.
+[BS071-0006] Shinji
+JP: 簡単に…言いますね。
+EN: That's... easy for you to say.
+[BS071-0007] Misato
+JP: 基本的な事よ。↵じゃ、接近戦に移行して。
+EN: It's basic. Now, move↵into close combat.
+
+### BS072  チャージ時間の説明（接近攻撃でダメージを与えたら）   [Battle event]
+[BS072-0000] Misato
+JP: いいわ。その調子よ。
+EN: Good. That's it!
+[BS072-0002] Misato
+JP: 次の攻撃はチャージが完了するまで↵出来ないから、チャージゲージが↵最大まで回復してから攻撃して。▽↵ちなみに、チャージが完了しないと↵攻撃できないのは、使徒の場合も↵全く同じよ。わかった？
+EN: You can't perform↵your next attack until▽↵it's finished charging, so↵wait for the charge gauge to↵recover fully before attacking.▽↵By the way, the Angel also has↵to wait for its charge to finish↵before it can attack. Understand?
+[BS072-0004] Shinji
+JP: はい、わかりました。
+EN: Yes, I understand.
+[BS072-0005] Misato
+JP: じゃあ、今まで説明した事を頭に↵入れて、使徒をやっつけたら↵今日の訓練は終わりよ。▽↵頑張ってね！
+EN: Alright, keep everything↵I've explained in mind,↵and once you take▽↵down that Angel, today's↵training is over. Good luck!
+
+### BS073  戦闘シミュレーション１クリア   [Battle event]
+[BS073-0000] Shinji
+JP: やった、倒した！！▽↵ミサトさん、倒しましたよ！！
+EN: I did it, I beat it!!▽↵Misato-san, I beat it!!
+[BS073-0001] Misato
+JP: 上出来ィ！！↵予想以上の腕前だわ！！▽↵お疲れさま、↵今日の訓練は終わりよ。▽↵今日はゆっくり休んでちょうだい。
+EN: Well done!!▽↵Your skills are better↵than I expected!!▽↵Good work, that's it↵for training today.▽↵Get some good rest today.
+[BS073-0002] Misato
+JP: 今日教えた事、忘れないように↵復習しといてね～！
+EN: Make sure to review what I taught↵you today so you don't forget it!
+
+### BS074  敗北パターン１ 初号機敗北   [Battle event]
+[BS074-0000] Misato
+JP: あっちゃあ～、↵やっぱ難しかったかしら…。
+EN: Aw man... I guess it was↵too hard after all...
+[BS074-0001] Shinji
+JP: すみません…。
+EN: I'm sorry...
+[BS074-0002] Misato
+JP: じゃ、気を取り直して↵復習ついでに、もう一回最初から↵やってみましょうか。
+EN: Well, let's pull ourselves↵together and try it again from↵the beginning as a review.
+[BS074-0003] Player choice
+JP: もう一度↵説明から／もう一度↵実践から／今日はもう↵やめておく
+EN: Start from explanation/↵Start from practice again/↵Quit for today
+[BS074-0005] Shinji
+JP: はい、やります！
+EN: Yes, I'll do it!
+[BS074-0006] Misato
+JP: ＯＫ！↵とことん付き合ってあげるわよ。
+EN: OK! I'll stick with↵you until you get it.
+[BS074-0009] Shinji
+JP: はい、やります！
+EN: Yes, I'll do it!
+[BS074-0010] Misato
+JP: ＯＫ！↵とことん付き合ってあげるわよ。
+EN: OK! I'll stick with↵you until you get it.
+[BS074-0013] Shinji
+JP: いえ、↵今日はもう、やめておきます。
+EN: No, I think I'll stop for today.
+[BS074-0014] Misato
+JP: まあ、先日の戦闘といい、↵急な事だらけで疲れているのかもね。
+EN: Well, with the battle the↵other day and everything↵else, you're probably▽↵just tired from all↵the sudden changes.
+[BS074-0015] Shinji
+JP: …。
+EN: ...
+[BS074-0016] Misato
+JP: わかったわ、↵ちょっと無理させてごめんなさい。↵今日の訓練は終わりにしましょう。▽↵今日、説明した事忘れないように、↵しっかり復習しとくのよ。
+EN: Alright, I'm sorry for↵pushing you too hard. Let's↵end training for today.▽↵Make sure you review↵everything I explained today↵so you don't forget it.
+[BS074-0017] Shinji
+JP: はい。
+EN: Yes.
+
+### BS075  敗北パターン２ ゼロエリア突破   [Battle event]
+[BS075-0002] Aoba
+JP: 使徒、ゼロエリアを突破しました！
+EN: The Angel has broken↵through Zero Area!
+[BS075-0003] Shinji
+JP: しまった！
+EN: Damn it!
+[BS075-0004] Misato
+JP: はい、アウト。▽↵ゼロエリアに踏み込まれる前に↵倒さないと、街の被害も大きく↵なるのよ。▽↵どう、↵もう１回、最初からやりなおす？
+EN: And... that's out.↵If you don't defeat it↵before it steps into Zero▽↵Area, the damage to the city will↵be massive. What do you say, want↵to try again from the beginning?
+[BS075-0005] Player choice
+JP: もう一度↵説明から／もう一度↵実践から／今日はもう↵やめておく
+EN: Start from explanation/Start from↵practice again/Quit for today
+[BS075-0007] Shinji
+JP: …はい、もう一度。
+EN: ...Yes, one more time.
+[BS075-0008] Misato
+JP: じゃ、もう一度最初からよ。↵今度こそ頑張ってね！！
+EN: Alright, from the beginning↵once more. Give it your↵best shot this time!!
+[BS075-0011] Shinji
+JP: …はい、もう一度。
+EN: ...Yes, one more time.
+[BS075-0012] Misato
+JP: じゃ、もう一度最初からよ。↵今度こそ頑張ってね！！
+EN: Alright, from the beginning↵once more. Give it your↵best shot this time!!
+[BS075-0015] Shinji
+JP: いえ、↵もう、…いいです。
+EN: No, I'm... I'm good.
+[BS075-0016] Misato
+JP: でも、実戦じゃ失敗は↵許されないのよ。↵それは忘れないでいてちょうだい。
+EN: But you can't afford to↵fail in actual combat.↵Please don't forget that.
+[BS075-0017] Misato
+JP: ま、でも疲れていたんでしょ。↵ゆっくり休むといいわ。
+EN: Well, you must be tired, though.↵You should get some rest.
+[BS075-0018] Shinji
+JP: はい。
+EN: Yes.
+[BS075-0019] Misato
+JP: じゃあ、今日の訓練は終わり。↵今日教えた事はしっかり↵復習しとくのよ。
+EN: Alright, that's it for today's↵training. Make sure you review↵what I taught you today.
+
+### BS076  敗北パターン３ 体内電源が０になったとき   [Battle event]
+[BS076-0000] Maya
+JP: エヴァ初号機の予備電源、↵ゼロです。↵エヴァ初号機活動停止！
+EN: Eva Unit-01 backup power is at↵zero. Eva Unit-01 shutting down!
+[BS076-0001] Shinji
+JP: あぁ、しまった！
+EN: Ah, damn it!
+[BS076-0002] Misato
+JP: 予備電源が切れたら、エヴァは↵活動停止するって言ったでしょ？↵実戦では絶対に避けるべき事態ね。▽↵さてと、↵もう１回、最初からやりなおす？
+EN: I told you that if the backup↵power runs out, the Eva↵will shut down, didn't I?▽↵This is a situation you absolutely↵must avoid in real combat.▽↵Now then, want to try↵again from the beginning?
+[BS076-0003] Player choice
+JP: もう一度↵説明から／もう一度↵実践から／今日はもう↵やめておく
+EN: Start from explanation/Start from↵practice again/Quit for today
+[BS076-0005] Shinji
+JP: はい、やります！
+EN: Yes, I'll do it!
+[BS076-0006] Misato
+JP: じゃ、もう一度最初から。↵今度は今のような失敗は↵ないようにね！
+EN: Alright, from the beginning↵once more. Make sure you don't↵make the same mistake again!
+[BS076-0009] Shinji
+JP: はい、やります！
+EN: Yes, I'll do it!
+[BS076-0010] Misato
+JP: じゃ、もう一度最初から。↵今度は今のような失敗は↵ないようにね！
+EN: Alright, from the beginning↵once more. Make sure you don't↵make the same mistake again!
+[BS076-0013] Shinji
+JP: いえ、↵今日はもう、やめておきます。
+EN: No, I'll stop for today.
+[BS076-0014] Misato
+JP: まぁ、↵ちょっと疲れているみたいだしね。▽↵体力回復も仕事のうちだから、↵今日は終わりにしましょうか。
+EN: Well, you do look a bit tired.↵Recovery is part of the job,↵so let's call it a day.
+[BS076-0015] Shinji
+JP: はい、すみません…。
+EN: Yes, I'm sorry...
+[BS076-0016] Misato
+JP: そのかわり、今日教えた事は↵しっかり復習しとくのよ。
+EN: In exchange, make sure you↵properly review everything↵I taught you today.
+
+### BS077  戦闘開始時 武器ビルの説明   [Battle event]
+[BS077-0001] Misato
+JP: シンジ君、今回の作戦から、↵第３新東京市の各所に↵交換用の武器を配置しました。
+EN: Shinji-kun, starting↵with this operation,↵we've placed replacement▽↵weapons throughout Tokyo-3.
+[BS077-0002] Fuyutsuki
+JP: 今回の作戦から、↵第３新東京市の各所に↵交換用の武器を配置した。
+EN: Starting with this operation,↵replacement weapons have been↵placed throughout Tokyo-3.
+[BS077-0003] Staff (female)
+JP: 今回の作戦から、↵第３新東京市の各所に↵交換用の武器を配置しました。
+EN: Starting with this operation,↵we've placed replacement↵weapons throughout Tokyo-3.
+[BS077-0004] Misato
+JP: 
+EN: 
+[BS077-0007] Misato
+JP: 第３新東京市の所々に↵配置されている、黄色のビル。↵これが武器を交換する武器庫ビルよ。
+EN: The yellow buildings located↵throughout Tokyo-3.▽↵Those are the armory buildings↵where you can swap weapons.
+[BS077-0008] Fuyutsuki
+JP: 第３新東京市の所々に↵配置されている黄色のビル。↵これが武器を交換する武器庫ビルだ。
+EN: The yellow buildings located↵throughout Tokyo-3.▽↵These are the armory buildings↵for swapping weapons.
+[BS077-0009] Staff (female)
+JP: 第３新東京市の所々に↵配置されている、黄色のビル。↵これが、武器を交換する武器庫です。
+EN: The yellow buildings located↵throughout Tokyo-3. These are↵the armories for swapping weapons.
+[BS077-0010] Shinji
+JP: 黄色のビルですね。
+EN: The yellow buildings, got it.
+[BS077-0012] Misato
+JP: これらのビルにエヴァを隣接させ、↵%1iボタンを押すと、そのビルの↵武器が装備出来るわ。▽↵武器庫の内容は、全域マップでも↵確認出来るから参考にしてね。
+EN: If you move the Eva adjacent to↵these buildings and press the↵%1i button, you can equip that▽↵building's weapons. You can also↵check the armory contents on the↵Global Map, so keep that in mind.
+[BS077-0013] Fuyutsuki
+JP: これらのビルにエヴァを隣接させ、↵%1iボタンを押すとそのビルの↵武器が装備出来る。▽↵武器庫の内容は全域マップでも確認↵出来るから参考にするといいだろう。
+EN: Move the Eva adjacent to these↵buildings and press the %1i button↵to equip that building's weapons.▽↵You can check the armory contents↵on the Global Map as a reference.
+[BS077-0014] Staff (female)
+JP: これらのビルにエヴァを隣接させ、↵%1iボタンを押すと、そのビルの↵武器が装備出来ます。▽↵武器庫の内容は、全域マップでも↵確認出来るので参考にして下さい。
+EN: Move the Eva adjacent to these↵buildings and press the %1i button↵to equip that building's weapons.▽↵You can check the armory↵contents on the Global Map,↵so please use it for reference.
+[BS077-0015] Shinji
+JP: 
+EN: 
+[BS077-0017] Aoba
+JP: 使徒、移動を開始しました！
+EN: The Angel has begun to move!
+[BS077-0018] Staff (male)
+JP: 使徒、移動を開始しました！
+EN: The Angel has begun to move!
+[BS077-0020] Misato
+JP: じゃ、戦闘開始よ。
+EN: Alright, battle start.
+[BS077-0021] Fuyutsuki
+JP: では、戦闘開始だ。↵行きたまえ。
+EN: Now, let the battle↵begin. Proceed.

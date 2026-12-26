@@ -1,0 +1,827 @@
+### IM0771  ΑΤフィールド変形試験   [Conversation]
+[IM0771-0001] Ritsuko
+JP: ΑΤフィールドの変形、↵…やはり、可能だったんだわ。$n↵これで強力な武器に変わる、↵より破壊力のある攻撃が↵出来るはずよ。
+EN: Deforming the AT Field…↵…so it was possible after all.$n↵It becomes a powerful weapon;↵we should manage attacks with↵more destructive power.
+[IM0771-0002] Ritsuko
+JP: ΑΤフィールドの変形…、↵その兆候は確認出来るのに…。↵あと少しなのにね…。
+EN: Deforming the AT Field…↵I can confirm the signs of↵it, but… it's so close…
+[IM0771-0003] Ritsuko
+JP: この方法でも駄目ね…。↵あと何通りあるかしら？
+EN: This method doesn't work↵either… How many more↵ways are there, I wonder?
+[IM0771-0004] Ritsuko
+JP: いえ、出来るはずだわ…。↵今日の成果を生かせば、↵近いうちに答は出るわ。
+EN: No, it should be possible…↵If I make use of today's results,↵the answer will come before long.
+[IM0771-0005] Narration
+JP: ΑΤフィールド変形試験に↵成功しました。
+EN: Successfully completed the↵AT Field deformation test.
+[IM0771-0006] Narration
+JP: ΑΤフィールド変形試験を↵行ないました。
+EN: Conducted the AT Field↵deformation test.
+[IM0771-0007] Narration
+JP: 赤木博士の研究成果により、↵ΑΤフィールド変形試験に↵成功しました。
+EN: Thanks to Dr. Akagi's↵research results, the AT Field↵deformation test was successful.
+
+### IM0772  ΑΤフィールド増幅試験   [Conversation]
+[IM0772-0001] Ritsuko
+JP: ΑΤフィールド増幅試験に↵成功したわ。$n↵次の戦闘では、実用出来るように↵しておかないとね。
+EN: I succeeded in the AT Field↵amplification test.$n↵I'd better make it practical↵for the next battle.
+[IM0772-0002] Ritsuko
+JP: まだだわ…、↵もっと成果を上げなければ、↵この研究は成功と言えないわ。
+EN: Not yet… Unless I get↵more results, this research↵can't be called a success.
+[IM0772-0003] Ritsuko
+JP: パイロットに負担がかからない↵ようにするには…。↵まだまだ課題がありそうね。
+EN: To make sure the pilot↵isn't burdened… There↵still seem to be challenges.
+[IM0772-0004] Ritsuko
+JP: もう少し、データがほしいわね。↵まだ実証するには、↵研究を重ねた方がいいのかも…。
+EN: I'd like a little more data.↵To verify it, I might do better↵to accumulate more research…
+[IM0772-0005] Narration
+JP: ΑΤフィールド増幅試験に↵成功しました。
+EN: Successfully completed the↵AT Field amplification test.
+[IM0772-0006] Narration
+JP: ΑΤフィールド増幅試験を↵行ないました。
+EN: Conducted the AT Field↵amplification test.
+[IM0772-0007] Narration
+JP: 赤木博士の研究成果により、↵ΑΤフィールド増幅試験に↵成功しました。
+EN: Thanks to Dr. Akagi's↵research results, the AT Field↵amplification test was successful.
+
+### IM0773  オペレータ業務   [Conversation]
+[IM0773-0001] Narration
+JP: オペレータ業務を始めます。
+EN: Beginning operator duties.
+[IM0773-0002] Maya -> anyone
+JP: データの集計、終わりっと。↵ええと、他は何かあったかしら…？
+EN: Data tallied. Let's see,↵anything else…?
+[IM0773-0003] Maya -> anyone
+JP: 各部チェック終了！↵データ通りの数値をクリア。↵問題ないわ。
+EN: All sections checked!↵Figures match the data.↵No problem.
+[IM0773-0004] Maya -> anyone
+JP: こっちは、個人用データ。↵これが、閲覧用のデータっと。↵これでＯＫね。
+EN: This is personal data.↵This is the viewing data.↵That's OK.
+
+### IM0774  司令業務   [Conversation]
+[IM0774-0001] Narration
+JP: 司令業務を始めます。
+EN: Beginning Commander duties.
+[IM0774-0002] Gendo
+JP: これでいい…。↵各部署、動きやすくなるだろう。
+EN: This is fine… Each department↵should find it easier to operate.
+[IM0774-0003] Gendo
+JP: この問題は解決だ。↵あとは部下がやってくれる。
+EN: This problem is solved. My↵subordinates will handle the rest.
+[IM0774-0004] Gendo
+JP: こんなものだな。↵しばらくは対処の必要はないな。
+EN: About like this.↵No need to address it for a while.
+
+### IM0775  副司令業務   [Conversation]
+[IM0775-0001] Narration
+JP: 副司令業務を始めます。
+EN: Beginning Sub-Commander duties.
+[IM0775-0002] Fuyutsuki
+JP: ずいぶんはかどったな…。↵ここで仕事をすると、↵研究室を思い出す…。
+EN: That went along quite well…↵Working here reminds me of↵the research lab…
+[IM0775-0003] Fuyutsuki
+JP: ああ、もうこんな時間か…。↵ここらへんで切り上げるか、↵もう少しやるべきか…。
+EN: Ah, it's already this late…↵Shall I wrap up around here,↵or should I do a bit more…
+[IM0775-0004] Fuyutsuki
+JP: この件については…終了か。↵しかしこう、次々と↵問題が尽きないものだな。
+EN: So this matter's finished.↵But the problems just keep↵coming, one after another.
+
+### IM0776  偽造書類、カードを作る   [Conversation]
+[IM0776-0001] Narration
+JP: $oの↵偽造カードを作成します。
+EN: Creating a forged card↵for $o.
+[IM0776-0002] Narration
+JP: $oの↵偽造書類を作成します。
+EN: Creating forged documents↵for $o.
+[IM0776-0003] Shinji
+JP: 誰も来てないね…？↵何とかうまくいったみたい。
+EN: No one came, right…?↵Seems it somehow went well.
+[IM0776-0004] Asuka
+JP: チョロイ、チョロイ。↵さっ、いただいていくわよ～。
+EN: Easy, easy.↵Now, I'll help myself to this~.
+[IM0776-0005] Rei
+JP: 出来たわ…。↵これさえあれば…。
+EN: It's done…↵As long as I have this…
+[IM0776-0006] Misato
+JP: さぁて、出来たわ。↵アシがつかないようにして↵おかないとね。
+EN: Now then, it's done.↵I'd better make sure it can't↵be traced back.
+[IM0776-0007] Gendo
+JP: これでいい。↵しばらくは役に立つだろう…。
+EN: This is fine.↵It'll be useful for a while…
+[IM0776-0008] Fuyutsuki
+JP: 隠れてやるのは好きじゃないが…、↵こいつを手に入れるためには↵いたしかたあるまい。
+EN: I don't like doing things in↵secret, but… to get my hands↵on this, it can't be helped.
+[IM0776-0009] Ritsuko
+JP: 出来たわ…。↵さあ、誰も見ていなかった↵でしょうね。
+EN: It's done…↵Now, no one was watching,↵I hope.
+[IM0776-0010] Maya
+JP: 出来た…！！↵急いで隠さなくっちゃ！！
+EN: Done…!!↵I've got to hide it quickly!!
+[IM0776-0011] Hyuga
+JP: よし、出来た！↵これさえあれば…。
+EN: Alright, done!↵As long as I have this…
+[IM0776-0012] Aoba
+JP: うまく行ったぁ…。↵ひょーっ、緊張したぜ…。
+EN: It went well…↵Phew, that was nerve-wracking…
+[IM0776-0013] Kaji
+JP: ま、こんなモンだな。
+EN: Well, this is about right.
+[IM0776-0014] Toji
+JP: うぅわ～…、やっと出来た。↵ものごっつ緊張するわ。
+EN: Whoaa… finally done.↵That was super nerve-wracking.
+[IM0776-0015] Kaworu
+JP: 大丈夫、誰も見ていない…。
+EN: It's fine, no one's watching…
+[IM0776-0016] Shinji
+JP: ああ、これ以上は無理だ。
+EN: Ah, this is as far as I can go.
+[IM0776-0017] Asuka
+JP: チッ、やばそうね。↵今日はこのくらいにしといた方が↵いいかもね。
+EN: Tch, this looks dangerous.↵Maybe I'd better leave it at↵this much for today.
+[IM0776-0018] Rei
+JP: …これ以上は危険ね。
+EN: …Any more than this is dangerous.
+[IM0776-0019] Misato
+JP: 人が来そうね…。↵一旦止めておいた方がよさそうだわ。
+EN: Someone might come…↵I'd better stop for now.
+[IM0776-0020] Gendo
+JP: 今は危険なようだな…。
+EN: It seems dangerous right now…
+[IM0776-0021] Fuyutsuki
+JP: これは、時間がかかりそうだ。↵別の機会にしておいた方が↵安全かもしれないな。
+EN: This is going to take time.↵It might be safer to leave it↵for another opportunity.
+[IM0776-0022] Ritsuko
+JP: 気付かれたかしら…？↵中断した方がよさそうね。
+EN: Have I been noticed…?↵I'd better break off.
+[IM0776-0023] Maya
+JP: 間に合わないわ…。↵一旦中断しましょう。
+EN: I won't make it in time…↵Let's break off for now.
+[IM0776-0024] Hyuga
+JP: くそぉ、失敗だ。↵最初からやり直しか…。
+EN: Damn, failure. Have to start↵over from the beginning…
+[IM0776-0025] Aoba
+JP: 間に合わない…。↵今回はこれで中断しよう。
+EN: Won't make it…↵Let's break off here this time.
+[IM0776-0026] Kaji
+JP: おっと、タイムオーバーか。↵まあいい。次の機会にするか。
+EN: Oops, time's up, huh. Well,↵fine. Shall I do it next chance.
+[IM0776-0027] Toji
+JP: ああ、もう…。↵ワケわからへん。↵今日は止めといた方がええな。
+EN: Ahh, geez…↵I don't get it.↵I'd better stop for today.
+[IM0776-0028] Kaworu
+JP: 思ったより難しいな…。↵続きは今度がよさそうだ。
+EN: Harder than I thought… The↵rest is best left for next time.
+[IM0776-0029] Narration
+JP: 誰かが来た！
+EN: Someone came!
+[IM0776-0030] Narration
+JP: $oの↵偽造カード作成に成功しました。
+EN: Successfully created a forged card↵for $o.
+[IM0776-0031] Narration
+JP: $oの↵偽造カード作成に失敗しました。
+EN: Failed to create a forged card↵for $o.
+[IM0776-0032] Narration
+JP: $oの↵偽造書類作成に成功しました。
+EN: Successfully created↵forged documents for $o.
+[IM0776-0033] Narration
+JP: $oの↵偽造書類作成に失敗しました。
+EN: Failed to create forged documents↵for $o.
+
+### IM0777  コンピューターにハッキングする   [Conversation]
+[IM0777-0001] Narration
+JP: コンピュータにハッキングします。
+EN: Hacking into the computer.
+[IM0777-0002] Shinji
+JP: …出来た。↵ここも急いで消しておかないと。
+EN: …Done. I'd better hurry↵and erase this part too.
+[IM0777-0003] Asuka
+JP: 何とかここまでたどり着いたわね。↵さて、さっそく拝見よ。
+EN: Somehow I made it this far. Now,↵let me take a look right away.
+[IM0777-0004] Rei
+JP: …あったわ、これなのね。
+EN: …There it is, this is it.
+[IM0777-0005] Misato
+JP: ふうん、手が込んでるじゃないの。↵じゃ、このデータはいただくわ。
+EN: Hmm, quite elaborate, isn't it.↵Well, I'll take this data.
+[IM0777-0006] Gendo
+JP: こいつだ、…あったか。
+EN: This is it… found it.
+[IM0777-0007] Fuyutsuki
+JP: このデータだな。↵なるほど、こういう事か。
+EN: This data, huh.↵I see, so that's how it is.
+[IM0777-0008] Ritsuko
+JP: これでいいわ…。↵ゆっくり見せてもらいましょうか。
+EN: This is fine… Shall I take↵my time looking it over.
+[IM0777-0009] Maya
+JP: あ…すごい…。↵きっと、このデータなんだわ。
+EN: Ah… amazing…↵This must be the data.
+[IM0777-0010] Hyuga
+JP: やった！！↵見たかったのはコイツだよ！
+EN: Yes!!↵This is what I wanted to see!
+[IM0777-0011] Aoba
+JP: こいつはすごいな…。↵苦労した甲斐があった…。
+EN: This is amazing…↵The struggle was worth it…
+[IM0777-0012] Kaji
+JP: …ああ、こいつは。↵ふん、なるほどね…。↵そういう事か。
+EN: …Ah, this is it.↵Hmph, I see…↵So that's how it is.
+[IM0777-0013] Toji
+JP: おっ、やった…！↵ホンマに出来るなんて↵思ってへんかったのに！
+EN: Oh, yes…!↵I never thought it'd↵actually work!
+[IM0777-0014] Kaworu
+JP: 上出来だよ。↵後々、気付かれないように↵しておかないとね。
+EN: Well done.↵I'd better make sure it isn't↵noticed later on.
+[IM0777-0015] Shinji
+JP: 駄目だ…、↵これ以上はわからないよ。
+EN: No good… I can't figure↵out any more than this.
+[IM0777-0016] Asuka
+JP: ああ、もう！↵思った以上に手強いわね。
+EN: Ahh, geez!↵Tougher than I thought.
+[IM0777-0017] Rei
+JP: 駄目だわ。↵これ以上は見つかってしまう。
+EN: No good.↵Any more and I'll be found out.
+[IM0777-0018] Misato
+JP: まずいわね。↵あと少しのところなのに、↵見つかったみたいね。
+EN: This is bad.↵Just when I was so close,↵it seems I've been found.
+[IM0777-0019] Gendo
+JP: セキュリティが働き出したか。↵仕方ない、ここまでにしよう。
+EN: So the security kicked in.↵Can't be helped, let's stop here.
+[IM0777-0020] Fuyutsuki
+JP: これは面倒な仕掛けになっているな。↵下手に手を突っ込まない方が↵いいみたいだ…。
+EN: This is set up as a troublesome↵trap. It seems best not to↵carelessly stick my hand in…
+[IM0777-0021] Ritsuko
+JP: これより先に入れないわ…。↵ヘタに手を加えると、↵証拠を残してしまうわね。
+EN: I can't get any further than↵this… If I carelessly tamper↵with it, I'll leave evidence.
+[IM0777-0022] Maya
+JP: ああ、時間切れ…！！↵残念だけど、ここまでだわ。
+EN: Ah, out of time…!!↵Too bad, but this is it.
+[IM0777-0023] Hyuga
+JP: くそっ、あとちょっとなんだ！↵ああ、駄目だ、↵このままじゃ気付かれちまう。
+EN: Damn, I'm so close!↵Ah, no good,↵at this rate I'll be noticed.
+[IM0777-0024] Aoba
+JP: さすがにガードが硬いな…。↵予想以上だ、これは無理みたいだな。
+EN: The guard's tough, as expected…↵More than I anticipated,↵this seems impossible.
+[IM0777-0025] Kaji
+JP: 拒否されたか…。↵さすが…、それだけの秘密が↵この中にあるんだな…。
+EN: Rejected, huh…↵As expected… there's a secret↵that big inside here…
+[IM0777-0026] Toji
+JP: あ～…、↵そんな簡単に出来るわけ↵ないか…。
+EN: Ahh…↵of course it wouldn't be that↵easy…
+[IM0777-0027] Kaworu
+JP: おっと…、あぶない。↵ここで切っておいた方が↵よさそうだね。
+EN: Oops… dangerous.↵I'd better cut it off here.
+[IM0777-0028] Narration
+JP: $oの↵入手に成功しました。
+EN: I succeeded in obtaining↵$o.
+[IM0777-0029] Narration
+JP: 情報を得ることは出来なかった。
+EN: Couldn't obtain the information.
+
+### IM0778  ジュースを買う   [Conversation]
+[IM0778-0001] Shinji -> anyone
+JP: ジュースでも買おっかな…。
+EN: Maybe I'll buy a drink…
+[IM0778-0002] Asuka -> anyone
+JP: 何か買おうかナ～？
+EN: Shall I buy something~?
+[IM0778-0003] Rei -> anyone
+JP: のどが乾いたわ。
+EN: I'm thirsty.
+[IM0778-0004] Misato -> anyone
+JP: さすがにビールはないわよねぇ。↵何にしよっかな～。
+EN: No beer here, of course.↵What to get~.
+[IM0778-0005] Gendo -> anyone
+JP: 飲み物でも買うか…。
+EN: Maybe I'll buy a drink…
+[IM0778-0006] Fuyutsuki -> anyone
+JP: さあて、何か買うかな？
+EN: Now, shall I buy↵something?
+[IM0778-0007] Ritsuko -> anyone
+JP: コーヒー…、↵そうね、何にしようかしら？
+EN: Coffee…↵hmm, what to get?
+[IM0778-0008] Maya -> anyone
+JP: さて、何を飲もうかしら…？
+EN: Now, what shall I↵drink…?
+[IM0778-0009] Hyuga -> anyone
+JP: どれがいいかな…。
+EN: Which is good…
+[IM0778-0010] Aoba -> anyone
+JP: 今日は何を飲むかな…。
+EN: What to drink today…
+[IM0778-0011] Kaji -> anyone
+JP: 何を飲もうか…。
+EN: What shall I drink…
+[IM0778-0012] Toji -> anyone
+JP: そうやなー…、↵何飲もかなー…。
+EN: Let's see…↵what to drink…
+[IM0778-0013] Kaworu -> anyone
+JP: ジュースか…。↵何がいいかな…。
+EN: Juice, huh…↵what's good…
+[IM0778-0014] Narration
+JP: 所持金が足りません。
+EN: Not enough money.
+[IM0778-0015] Narration
+JP: $oを買いました。
+EN: Bought $o.
+
+### IM0780  ペンペンにかまってみる   [Conversation]
+[IM0780-0001] Shinji -> Pen Pen
+JP: 僕の事、どう思ってるの？↵ご主人様？↵家族？
+EN: What do you think of me?↵Your master?↵Family?
+[IM0780-0002] Shinji -> Pen Pen
+JP: 留守番してる時って↵何してるの？
+EN: What do you do↵while you're house-sitting?
+[IM0780-0003] Shinji -> Pen Pen
+JP: 外に出たいって思う事ある？↵僕は、あんまり出たくないけど…。
+EN: Do you ever want to go↵outside? I don't really↵want to go out, though…
+[IM0780-0004] Shinji -> Pen Pen
+JP: 喋れたら、↵僕の事何て呼んでくれる？
+EN: If you could talk,↵what would you call me?
+[IM0780-0005] Shinji -> Pen Pen
+JP: ご飯、作れたらいいのにねえ。↵帰ったらペンペンのご飯を↵食べるんだ。
+EN: I wish you could cook.↵When I get home I eat↵Pen Pen's food.
+[IM0780-0006] Shinji -> Pen Pen
+JP: お風呂で寝たら困るよ…。↵それと、上がったらちゃんと↵水を切って。$n↵あちこちビショビショだよ。
+EN: Don't fall asleep in the bath…↵And, when you get out, dry off↵properly.$n↵Everywhere's soaking wet.
+[IM0780-0007] Shinji -> Pen Pen
+JP: テレビばっかり見て…。↵ペンペンは視力落ちたりしないの？
+EN: Watching nothing but TV… Doesn't↵your eyesight get worse, Pen Pen?
+[IM0780-9226] Shinji -> Pen Pen
+JP: テレビばっかり見て…。↵ペンペンは視力落ちたりしないの？
+EN: Somehow I'm dead worn out.
+[IM0780-0008] Asuka -> Pen Pen
+JP: お手…。↵って、アンタの爪、すごいわねー。
+EN: Shake…↵Wow, your claws are amazing.
+[IM0780-0009] Asuka -> Pen Pen
+JP: アンタ、私が風呂入ってる時に↵入って来ないでよ。
+EN: You, don't come in↵while I'm taking a bath.
+[IM0780-0010] Asuka -> Pen Pen
+JP: アンタも、さみしいって↵思う事ある…？
+EN: Do you ever feel↵lonely too…?
+[IM0780-0011] Asuka -> Pen Pen
+JP: アンタ太ったんじゃない？↵少しダイエットしなさいよ。↵脂肪をたくわえる必要無いでしょ。
+EN: Haven't you gotten fat?↵Do a little dieting.↵You don't need to store up fat.
+[IM0780-0012] Asuka -> Pen Pen
+JP: ペンペンさぁ、↵たまにはエビ天とか食べたくない？
+EN: Hey Pen Pen, don't you want↵to eat fried shrimp sometimes?
+[IM0780-0013] Asuka -> Pen Pen
+JP: んー…、よく見るとへんな顔ね。↵頬ってどのあたり？↵ここ？　伸びるの？
+EN: Hmm… looking closely, it's↵a strange face. Where are your↵cheeks? Here? Do they stretch?
+[IM0780-0014] Asuka -> Pen Pen
+JP: アンタ、いつもテレビの音↵大きいわよ。
+EN: You, the TV volume is↵always too loud.
+[IM0780-0015] Rei -> Pen Pen
+JP: お風呂、好きなの？
+EN: Do you like baths?
+[IM0780-0016] Rei -> Pen Pen
+JP: どうしたの？↵私は、何もしないわ…。
+EN: What's wrong?↵I won't do anything…
+[IM0780-0017] Rei -> Pen Pen
+JP: その格好、暑そうね？
+EN: That outfit looks hot, doesn't it?
+[IM0780-0018] Rei -> Pen Pen
+JP: あなたも、夢を見るの？
+EN: Do you dream too?
+[IM0780-0019] Rei -> Pen Pen
+JP: 青い色は、誰の色なの？↵あなた知ってる？
+EN: The color blue, whose color is it?↵Do you know?
+[IM0780-0020] Rei -> Pen Pen
+JP: ペンギンって…↵食べられるのかしら？
+EN: Penguins…↵can you eat them, I wonder?
+[IM0780-0021] Misato -> Pen Pen
+JP: ねえ、私のビール飲んでない？
+EN: Hey, you didn't drink↵my beer, did you?
+[IM0780-0022] Misato -> Pen Pen
+JP: ペンペンて、↵入浴剤の匂いが残るわね。
+EN: Pen Pen, the smell of bath salts↵lingers on you.
+[IM0780-0023] Misato -> Pen Pen
+JP: 副司令が言ってたわ。↵寒ブリっていう魚、↵スゴーイおいしいんだって。$n↵もう食べられないらしいけど。
+EN: The Sub-Commander was saying.↵A fish called winter yellowtail is↵super delicious.$n↵Though apparently you↵can't eat it anymore.
+[IM0780-0024] Misato -> Pen Pen
+JP: ペンペ～ン…、↵最近、お風呂長くない…？
+EN: Pen Pen…↵lately, aren't your baths long…?
+[IM0780-0025] Misato -> Pen Pen
+JP: ペンペン、私達ってさぁ、↵お互い、ずっと独身貴族かもね…。
+EN: Pen Pen, you know, the two↵of us might be lifelong↵bachelors, both of us…
+[IM0780-0026] Misato -> Pen Pen
+JP: ペンペンはさぁ、↵家事が出来れば言う事ナシよ。
+EN: Pen Pen, you know, if you could↵do housework, you'd be perfect.
+[IM0780-0027] Misato -> Pen Pen
+JP: いつも留守番させて悪いわね。
+EN: Sorry for always↵making you house-sit.
+[IM0780-0028] Ritsuko -> Pen Pen
+JP: 研究所にいた事を覚えてる？↵覚えてない方がいいかもね。
+EN: Do you remember being at↵the research lab? Maybe↵it's better not to remember.
+[IM0780-0029] Ritsuko -> Pen Pen
+JP: ちゃんと食べさせてもらってる？
+EN: Are you being fed properly?
+[IM0780-0030] Ritsuko -> Pen Pen
+JP: 本当なら繁殖期なのにね。↵一人じゃ寂しいかしら？
+EN: It's actually breeding↵season, you know. Are you↵lonely being alone, I wonder?
+[IM0780-0031] Ritsuko -> Pen Pen
+JP: タイツに爪を立てないでね。
+EN: Don't dig your claws↵into my tights, okay.
+[IM0780-0032] Ritsuko -> Pen Pen
+JP: ブラッシングしてもらってる？
+EN: Are you getting brushed?
+[IM0780-0033] Kaji -> Pen Pen
+JP: すっかりここの主になってるな。
+EN: You've completely become↵the master of the place.
+[IM0780-0034] Kaji -> Pen Pen
+JP: お前も葛城の寝言を↵聞いているのか…。
+EN: Do you listen to Katsuragi's↵sleep-talking too…
+[IM0780-0035] Kaji -> Pen Pen
+JP: ちゃんと健康診断して↵もらってるか？↵ん？
+EN: Are you getting proper↵health checkups?↵Hmm?
+[IM0780-0036] Kaji -> Pen Pen
+JP: どれだけ言葉を理解できるんだ？↵喋れればいいのになぁ。
+EN: How much language can you↵understand? I wish you could talk.
+[IM0780-0037] Hikari -> Pen Pen
+JP: 私、ペンギン触ったの、↵あなたが初めてよ。
+EN: You're the first penguin↵I've ever touched.
+[IM0780-0038] Hikari -> Pen Pen
+JP: あなたって頭がいいのね。
+EN: You're smart, aren't you.
+[IM0780-0039] Hikari -> Pen Pen
+JP: テレビが好きなんですって？↵ちゃんと、理解できてるの？
+EN: I hear you like TV?↵Do you really understand it?
+[IM0780-0040] Hikari -> Pen Pen
+JP: 何が一番好きなの？↵やっぱり、お魚かしらね。
+EN: What do you like best?↵Fish, I suppose.
+[IM0780-0041] Toji -> Pen Pen
+JP: なー、↵ミサトさんと、フロ入ったり↵したんか？
+EN: Hey,↵did you take a bath↵with Misato or something?
+[IM0780-0042] Toji -> Pen Pen
+JP: 男らしい眉しとるのぅ！↵…で、それはホンマに眉なんか？
+EN: You've got manly eyebrows!↵…So, are those really eyebrows?
+[IM0780-0043] Toji -> Pen Pen
+JP: ダニとかおらへんの？↵ワシ、そうゆうの苦手やからなぁ。
+EN: You don't have mites or↵anything? I'm not good↵with that kind of thing.
+[IM0780-0044] Toji -> Pen Pen
+JP: この家おったら↵ごっつ、やかましいんちゃう？
+EN: Living in this house,↵isn't it super noisy?
+[IM0780-0045] Kensuke -> Pen Pen
+JP: あー、↵一回お前と入れ替わってみたいよ。
+EN: Ah, I'd like to swap↵places with you once.
+[IM0780-0046] Kensuke -> Pen Pen
+JP: 結構、機敏に動くんだなぁ…。↵びっくりしたよ。
+EN: You move pretty nimbly, huh…↵I was surprised.
+[IM0780-0047] Kensuke -> Pen Pen
+JP: 雑食なんだね。↵それでこんなに太ってるのか…。
+EN: You're omnivorous, huh.↵So that's why you're this fat…
+[IM0780-0048] Kensuke -> Pen Pen
+JP: かなり力があるねぇ。↵足で蹴られたらきっと↵大怪我するよ。
+EN: You're pretty strong.↵If you kicked me with those feet,↵I'd surely get badly hurt.
+
+### IM0781  ふしぎそうにしている   [Conversation]
+[IM0781-0001] Pen Pen -> anyone
+JP: クゥァ？$m↵ペンペンは、不思議そうにしている。
+EN: Kwaa?$m↵Pen Pen looks puzzled.
+
+### IM0784  よしよしと頭をなでる   [Conversation]
+[IM0784-0001] Narration
+JP: $aは、↵ペンペンの頭をなでた。
+EN: $a patted↵Pen Pen's head.
+
+### IM0785  皮肉を言う   [Conversation]
+[IM0785-0001] Shinji -> Pen Pen
+JP: いいよな、ペンペンは。↵きっと悩みなんか無いんだろうね。
+EN: Must be nice, being Pen Pen. You↵probably don't have any worries.
+[IM0785-0002] Asuka -> Pen Pen
+JP: 存在自体が徳積んでるカンジね。↵ホント、結構よねぇ。
+EN: Your very existence feels↵like it's building good karma.↵Really, you're pretty great.
+[IM0785-0003] Rei -> Pen Pen
+JP: あなたは、自分の時間が↵本当に自分だけのものなのね。↵…いいわね。
+EN: Your time is truly↵yours alone.↵…That's nice.
+[IM0785-0004] Misato -> Pen Pen
+JP: ペンペンはいいわねェ。↵毎日が休みだし、↵わずらわしー仕事もないし。
+EN: Pen Pen's got it good.↵Every day is a day off,↵and no bothersome work.
+[IM0785-0005] Ritsuko -> Pen Pen
+JP: あなたのように生きてみたいわ。↵誰の事も気にせずにね。
+EN: I'd like to try living like you.↵Without minding anyone.
+[IM0785-0006] Kaji -> Pen Pen
+JP: お前は、世界の謎なんて↵興味ないんだろうなあ。$n↵俺もそうだったら、↵違う生き方もあっただろうが…。
+EN: You probably don't care about↵the mysteries of the world, huh.$n↵If I were like that, maybe I'd↵have lived differently too…
+[IM0785-0007] Hikari -> Pen Pen
+JP: ペンペンは誰からも好かれて、↵うらやましいな。$n↵喋らないからだよね。↵私、ついキツイ事言ってしまうから。
+EN: Pen Pen is liked by everyone,↵I'm envious.$n↵It's because you don't talk. I↵always end up saying harsh things.
+[IM0785-0008] Toji -> Pen Pen
+JP: ハァ～、ええのぉ。↵お前はガッコ行かんでもええし、↵入れ替わりたいわ。
+EN: Haa, must be nice.↵You don't have to go to school,↵I'd love to swap.
+[IM0785-0009] Kensuke -> Pen Pen
+JP: 俺、この先受験なんだよ。↵お前にわかるか？　受験って。$n↵って、ペンペンには↵関係ないんだもんな…。↵…いいよなぁ。
+EN: I've got entrance exams coming up.↵Do you understand? Entrance exams.$n↵Well, it's got nothing to do↵with you, Pen Pen…↵…Must be nice.
+
+### IM0790     [Conversation]
+[IM0790-0001] Narration
+JP: ペンペンは、おとなしくしている。
+EN: Pen Pen is staying quiet.
+
+### IM0792  くびをかしげる   [Conversation]
+[IM0792-0001] Narration
+JP: ペンペンは、首を傾げた。
+EN: Pen Pen tilted his head.
+
+### IM0793  ちょっとさびしい   [Conversation]
+[IM0793-0001] Narration
+JP: ペンペンは無視して、↵歩いていってしまった…。
+EN: Pen Pen ignored me and↵walked away…
+[IM0793-0002] Shinji -> Pen Pen
+JP: チェッ、↵無視しなくってもいいじゃないか。
+EN: Tch,↵you don't have to ignore me.
+[IM0793-0003] Asuka -> Pen Pen
+JP: アララ、↵シカトしちゃって…。
+EN: Oh dear,↵you're totally ignoring me…
+[IM0793-0004] Rei -> Pen Pen
+JP: …行ってしまうの？
+EN: …You're leaving?
+[IM0793-0005] Misato -> Pen Pen
+JP: コラ、↵どこ行くの？↵戻っておいでよ…。
+EN: Hey,↵where are you going?↵Come back…
+[IM0793-0006] Ritsuko -> Pen Pen
+JP: 何もしないのに…。
+EN: Even though I'm not↵doing anything…
+[IM0793-0007] Kaji -> Pen Pen
+JP: …おいおい、無視するのか？
+EN: …Hey hey, are you ignoring me?
+[IM0793-0008] Hikari -> Pen Pen
+JP: えぇ…、行っちゃうの？
+EN: Ehh… you're leaving?
+[IM0793-0009] Toji -> Pen Pen
+JP: 何や、シカトかいな…。
+EN: What, ignoring me, huh…
+[IM0793-0010] Kensuke -> Pen Pen
+JP: おぉい…。↵悪い事しないのに、逃げるなよ！
+EN: Heey… I'm not doing↵anything bad, don't run away!
+
+### IM0794  ペンペンのことはほっとく   [Conversation]
+[IM0794-0001] Shinji -> Pen Pen
+JP: 嫌われてるのかなあ…。↵もういいや。
+EN: I wonder if I'm disliked…↵Oh well.
+[IM0794-0002] Asuka -> Pen Pen
+JP: あ～ぁ、行っちゃった。↵だったらいいわ。
+EN: Ahh, he left.↵Fine then.
+[IM0794-0003] Rei -> Pen Pen
+JP: やっぱり、言葉、↵通じてないのかしら…。
+EN: After all, words don't↵get through, I guess…
+[IM0794-0004] Misato -> Pen Pen
+JP: ホントにもぉ～！↵ご主人様を無視するなんて！
+EN: Really, geez!↵Ignoring your master!
+[IM0794-0005] Ritsuko -> Pen Pen
+JP: やっぱり動物ね…。
+EN: He's an animal after all…
+[IM0794-0006] Kaji -> Pen Pen
+JP: ま、いいか。
+EN: Well, whatever.
+[IM0794-0007] Hikari -> Pen Pen
+JP: つまんないの…。
+EN: How boring…
+[IM0794-0008] Toji -> Pen Pen
+JP: ペンギンて、なかなか↵なつかへんモンなんかな…。
+EN: Maybe penguins just don't↵take to people much…
+[IM0794-0009] Kensuke -> Pen Pen
+JP: チェッ、↵冷たいよなぁ…。
+EN: Tch,↵so cold…
+
+### IM0795  受動者にすりよる   [Conversation]
+[IM0795-0001] Pen Pen -> anyone
+JP: グワァ～ァ、↵グァッグァッグァッ。$m↵ペンペンは、↵何か話したがっているようだ。
+EN: Gwaa~,↵gwack gwack gwack.$m↵Pen Pen wants to say↵something.
+
+### IM0796  どうしたの？   [Conversation]
+[IM0796-0001] Shinji -> Pen Pen
+JP: ん…？↵どうしたの？
+EN: Hm…?↵What's up?
+[IM0796-0004] Misato -> Pen Pen
+JP: アラ、どうしたの？
+EN: Oh, what's up?
+[IM0796-0005] Ritsuko -> Pen Pen
+JP: なあに、↵どうしたの？
+EN: What is it,↵what's up?
+[IM0796-0006] Kaji -> Pen Pen
+JP: お、何だ？
+EN: Oh, what?
+[IM0796-0007] Hikari -> Pen Pen
+JP: フフ、↵どうしたの？
+EN: Heh, what's up?
+[IM0796-0008] Toji -> Pen Pen
+JP: よ、↵どないしたん？
+EN: Hey,↵what's up?
+
+### IM0797  グエと鳴く   [Conversation]
+[IM0797-0001] Pen Pen -> anyone
+JP: クワァ～ゥ、クァックァ。$m↵ペンペンは、↵何かを伝えたがっているようだ。
+EN: Kwaa~u, kwack kwa.$m↵Pen Pen wants to tell↵you something.
+
+### IM0798  かわいいしぐさ   [Conversation]
+[IM0798-0001] Narration
+JP: ペンペンは、かわいいしぐさをした。
+EN: Pen Pen made a cute gesture.
+
+### IM0800  かわいいと言う   [Conversation]
+[IM0800-0001] Shinji -> Pen Pen
+JP: へへっ、かわいいなぁ。
+EN: Heh, cute.
+[IM0800-0002] Asuka -> Pen Pen
+JP: フフフ、カワイイじゃない。↵もっと芸を見せなさいよ。
+EN: Hehe, isn't that cute.↵Show me more tricks.
+[IM0800-9228] Asuka -> Pen Pen
+JP: フフフ、カワイイじゃない。↵もっと芸を見せなさいよ。
+EN: Tch, that guy... I'm↵gonna beat it to a pulp!!
+[IM0800-0003] Rei -> Pen Pen
+JP: カワイイのね。
+EN: You're cute.
+[IM0800-0004] Misato -> Pen Pen
+JP: ソレ、かわいいからさ、↵もっとしてよ～。
+EN: That, it's cute, so↵do it more~.
+[IM0800-0005] Ritsuko -> Pen Pen
+JP: 邪気が無くて、可愛いわね。
+EN: So innocent and cute.
+[IM0800-0006] Kaji -> Pen Pen
+JP: ハハハハ、可愛いなあ。
+EN: Hahaha, cute.
+[IM0800-0007] Hikari -> Pen Pen
+JP: わぁ、↵かわい～い。
+EN: Waa,↵so cute.
+[IM0800-0008] Toji -> Pen Pen
+JP: おぅおぅ、↵かわいいやっちゃの～。
+EN: Oh oh,↵what a cute little guy~.
+[IM0800-0009] Kensuke -> Pen Pen
+JP: アハハ、↵かわいいなぁ。
+EN: Ahaha,↵cute.
+
+### IM0801  わかってなさそう   [Conversation]
+[IM0801-0001] Narration
+JP: ペンペンは、言われた事の↵意味がわかってないようだ。
+EN: Pen Pen doesn't seem to understand↵the meaning of what was said.
+
+### IM0803  受動者に伝言を伝える   [Conversation]
+[IM0803-0001] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: $oから↵伝言を預かってますよ。
+EN: I've got a message from↵$o.
+[IM0803-0002] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: $oから、↵伝言を預かってるよ。
+EN: I've got a message↵from $o.
+[IM0803-0003] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: $oから、↵伝言預かってますよ。
+EN: I have a message for you↵from $o.
+[IM0803-0004] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: $oから、↵伝言預かってるわよ。
+EN: I've got a message↵from $o.
+[IM0803-0005] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: $oからの↵伝言があるんですけど。
+EN: There's a message↵from $o.
+[IM0803-0006] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: $oから、伝言よ。
+EN: A message from $o.
+[IM0803-0007] Misato -> Gendo / Fuyutsuki
+JP: あの、$oから↵伝言があるんですが。
+EN: Um, there's a message from↵$o.
+[IM0803-0008] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あのね、$oから↵伝言があるのよ。
+EN: Hey, there's a message↵from $o.
+[IM0803-0009] Gendo -> anyone
+JP: $oから、伝言だ。
+EN: A message from $o.
+[IM0803-0010] Fuyutsuki -> anyone
+JP: 君に$oから↵伝言だよ。
+EN: A message for you↵from $o.
+[IM0803-0011] Ritsuko -> Gendo / Fuyutsuki
+JP: $oから、↵伝言があります。
+EN: There's a message↵from $o.
+[IM0803-0012] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あなたに$oから、↵伝言よ。
+EN: A message for you↵from $o.
+[IM0803-0013] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あの、↵$oから伝言です。
+EN: Um,↵a message from $o.
+[IM0803-0014] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: $oから、伝言があるわ。
+EN: There's a message from $o.
+[IM0803-0015] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: $oから、↵伝言を預かってますよ。
+EN: I've got a message↵from $o.
+[IM0803-0016] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: $oから、↵伝言があるよ。
+EN: There's a message↵from $o.
+[IM0803-0017] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: $oに、↵伝言を頼まれているのですが。
+EN: I've been asked to pass a↵message to $o.
+[IM0803-0018] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: $oから、↵伝言があるんだけど。
+EN: There's a message↵from $o.
+[IM0803-0019] Kaji -> Gendo / Fuyutsuki
+JP: $oから、↵伝言を頼まれましてね。
+EN: I was asked to pass a message↵from $o.
+[IM0803-0020] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: $oから、↵伝言を頼まれてるんだ。
+EN: I've been asked to pass on↵a message from $o.
+[IM0803-0021] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: $oから、↵伝えてほしいって、↵頼まれているんです。
+EN: $o asked me↵to pass something↵along.
+[IM0803-0022] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: $oから、↵伝えてほしいって、頼まれているの。
+EN: $o asked me↵to pass something along.
+[IM0803-0024] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: $oから、↵伝言あるんやけど…。
+EN: There's a message from↵$o...
+[IM0803-0025] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: $oから、↵伝言ありますけど。↵聞きますか？
+EN: There's a message↵from $o.↵Want to hear it?
+[IM0803-0026] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: $oから、伝言だよ。↵聞く？
+EN: A message from $o.↵Want to hear it?
+[IM0803-0027] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: $oから、↵伝言を頼まれているんですけど。
+EN: $o asked me↵to pass along a message.
+[IM0803-0028] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: $oから、↵伝言を頼まれているんだけど。
+EN: $o asked me↵to pass along a message.
+
+### IM0804  どんな伝言？   [Conversation]
+[IM0804-0001] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 僕に、ですか？↵…どんな事なんですか？
+EN: For me?↵...What's it about?
+[IM0804-0002] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: えっ？↵内容は？
+EN: Huh?↵What's it say?
+[IM0804-0003] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あの、どんな事ですか？
+EN: Um, what's it about?
+[IM0804-0004] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: どんな事言ってたの？
+EN: What did they say?
+[IM0804-0005] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 私に、何か…？
+EN: Something for me...?
+[IM0804-0006] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: それで、何か…？
+EN: So, is it something...?
+[IM0804-0007] Misato -> Gendo / Fuyutsuki
+JP: それで私には、何と…？
+EN: So, for me, what...?
+[IM0804-0008] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そんで、私に何て言ってたの？
+EN: So, what did they say to me?
+[IM0804-0009] Gendo -> anyone
+JP: …それで？
+EN: …And?
+[IM0804-0010] Fuyutsuki -> anyone
+JP: …で、何かな？
+EN: …So, what is it?
+[IM0804-0011] Ritsuko -> Gendo / Fuyutsuki
+JP: …で、どのような話なんですか？
+EN: ...So, what kind of story is it?
+[IM0804-0012] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ふうん、どんな事を…？
+EN: Hmm, what sort of thing...?
+[IM0804-0013] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あの…、↵どんな話なんですか？
+EN: Um...↵what's it about?
+[IM0804-0014] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: どんな内容なのかしら？
+EN: What's it about, I wonder?
+[IM0804-0015] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: それで、どのような事を？
+EN: So, what kind of thing?
+[IM0804-0016] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: それで、どんな事を…？
+EN: So, what sort of thing...?
+[IM0804-0017] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: ええと…、どのような事を？
+EN: Um... what kind of thing?
+[IM0804-9227] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: ええと…、どのような事を？
+EN: The staff on site↵seem safe! Return to↵headquarters immediately!
+[IM0804-0018] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: えっと、どんな事をだい？
+EN: Um, what sort of thing?
+[IM0804-0019] Kaji -> Gendo / Fuyutsuki
+JP: はぁ…。↵どのような事を、ですか？
+EN: Haah...↵What kind of thing, you ask?
+[IM0804-0020] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: うん、そうかい。↵で、どんな事をだ？
+EN: Yeah, I see.↵So, what was it?
+[IM0804-0021] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: どんな事を…ですか？
+EN: What sort of thing...?
+[IM0804-0022] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: どんな事を？
+EN: What sort of thing?
+[IM0804-0023] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: へぇ、伝言ですか。↵どないな事ですか？
+EN: Huh, a message.↵What could it be?
+[IM0804-0024] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: へぇ、伝言。↵どんな事やろ？
+EN: Huh, a message.↵What could it be?
+[IM0804-0025] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 俺に…ですか？
+EN: For me...?
+[IM0804-0026] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 俺に？↵どんな話なの？
+EN: For me?↵What's it about?
+[IM0804-0027] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: へぇ、言いにくい事ですか？
+EN: Huh, is it something hard to say?
+[IM0804-0028] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: へぇ、言いにくい事かな？
+EN: Huh, is it something hard to say?

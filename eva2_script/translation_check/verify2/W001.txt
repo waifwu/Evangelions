@@ -1,0 +1,451 @@
+=== FINDING 1 ===
+id: S009-0022    kind: Scenario opening    scene: S009 ＶＳ．ゼーレ （加持プレイ）    speaker: Misato
+rows before it:
+    [S009-0015] Staff (female) | JP: あら、要りませんよ。 | EN: Oh, that won't be necessary.
+    [S009-0016] Kaji | JP: じゃあ、お礼のキスは…？ | EN: How about a thank-you kiss, then?
+    [S009-0017] Kaji | JP:  | EN: 
+THE ROW:
+    JP: お久しぶりねぇ。↵用なら私が伺うわ。
+    EN: Long time no see. I'd have↵come if you needed me.
+rows after it:
+    [S009-0023] Kaji | JP: おっほぉ、そんなに↵怖い顔するなって…。▽↵ひっさしぶりだなぁ、↵また一段と綺麗に↵なったじゃないか。 | EN: Whoa, don't look so scary...▽↵It's been way too long.↵You've gotten even prettier.
+    [S009-0024] Misato | JP: その軽～いところ、相変わらずね。↵で、ここへは何をしに？ | EN: Still lighthearted as ever,↵huh? So, what brings you here?
+    [S009-0025] Kaji | JP: 碇司令から、こっちに↵出向の辞令が出てね。▽↵こっちの特殊監査部に↵配属されたのさ。▽↵ま、仲良くしようや、↵昔みたいにね。 | EN: Commander Ikari assigned me↵to a temporary transfer here.▽↵I'm attached to Special Auditing.▽↵Well, let's get along,↵just like old times.
+first reviewer says (wrong_meaning, confidence medium): 用なら私が伺うわ means 'If you need something, I'll take care of it (ask me)', Misato cutting in on Kaji's flirting; the English 'I'd have come if you needed me' turns it into a past conditional with a different sense.
+first reviewer's suggested English: Long time no see. If you need↵something, you can ask me.
+
+=== FINDING 2 ===
+id: S009-0027    kind: Scenario opening    scene: S009 ＶＳ．ゼーレ （加持プレイ）    speaker: Kaji
+rows before it:
+    [S009-0024] Misato | JP: その軽～いところ、相変わらずね。↵で、ここへは何をしに？ | EN: Still lighthearted as ever,↵huh? So, what brings you here?
+    [S009-0025] Kaji | JP: 碇司令から、こっちに↵出向の辞令が出てね。▽↵こっちの特殊監査部に↵配属されたのさ。▽↵ま、仲良くしようや、↵昔みたいにね。 | EN: Commander Ikari assigned me↵to a temporary transfer here.▽↵I'm attached to Special Auditing.▽↵Well, let's get along,↵just like old times.
+    [S009-0026] Misato | JP: 馬鹿！↵触んないでよ！！ | EN: Dummy! Don't touch me!!
+THE ROW:
+    JP: そんじゃ、碇司令に挨拶してくるわ。▽↵落ち着いたら、酒でも付き合えよ！
+    EN: I'll go greet Commander Ikari.▽↵Once things settle,↵buy me a drink!
+rows after it:
+    [S009-0028] Misato | JP: ………バカ。 | EN: ...Idiot.
+    [S009-0033] Kaji | JP: 加持です。↵ただ今、到着いたしました。 | EN: It's Kaji. I have just arrived.
+    [S009-0034] Gendo | JP: よく来たな。 | EN: Welcome.
+first reviewer says (wrong_meaning, confidence medium): 酒でも付き合えよ asks Misato to join him for a drink; the English 'buy me a drink' adds that she pays.
+first reviewer's suggested English: I'll go greet Commander Ikari.▽↵Once things settle,↵have a drink with me!
+
+=== FINDING 3 ===
+id: F001-0062    kind: Free mode event    scene: F001 ミサトの昇進    speaker: Asuka
+rows before it:
+    [F001-0055] Narration | JP: １時間後…。 | EN: One hour later...
+    [F001-0057] Pen Pen | JP: クゥ～～～～～～～～～、↵………………ゲフゥッ。 | EN: Kuuu~~~~... gefu.
+    [F001-0061] Shinji | JP: ペンペン、ビールばっかり飲んじゃ↵お腹壊すぞ。 | EN: Pen Pen, you'll get a stomach↵ache if you keep drinking beer.
+THE ROW:
+    JP: ペンペン、ビール飲み過ぎで↵お腹壊してもしらないわよ。
+    EN: Pen Pen, I won't know what↵to do if you drink too much↵beer and get a stomach ache.
+rows after it:
+    [F001-0063] Rei | JP: あなた、ビール飲むのね。 | EN: You drink beer, don't you?
+    [F001-0064] Ritsuko | JP: ペンギンがビール飲んで↵大丈夫なのかしら。 | EN: I wonder if it's okay for↵a penguin to drink beer.
+    [F001-0065] Kaji | JP: よぅ、ペン公。↵いい飲みっぷりだな。↵ホント、ご主人様そっくりだ。 | EN: Yo, Pen-bou. You're a good↵drinker. You really are↵just like your master.
+first reviewer says (wrong_meaning, confidence high): お腹壊してもしらないわよ means 'don't blame me if you get a stomach ache' (a warning). The English says Asuka 'won't know what to do'.
+first reviewer's suggested English: Pen Pen, don't come crying to me↵if you drink too much beer↵and get a stomach ache.
+
+=== FINDING 4 ===
+id: F001-0105    kind: Free mode event    scene: F001 ミサトの昇進    speaker: Kensuke
+rows before it:
+    [F001-0102] Hikari | JP: そろそろ帰る時間かな…。↵相田君も、家で心配してるんじゃ↵ない？ | EN: I guess it's time to go home...↵Isn't Aida-kun worried at home?
+    [F001-0103] Kensuke | JP: いや、今夜は俺一人なの。↵いつもの事さ。↵大概、家にいても一人なんだ。 | EN: No, I'm alone tonight.↵It's the usual. I'm usually↵alone when I'm home.
+    [F001-0104] Hikari | JP: ご飯とかは？ | EN: What about your meals?
+THE ROW:
+    JP: 適当に買ってすませるよ。↵だけど、今日は楽しいな。↵こんな風にみんなで食事ってのが。
+    EN: I just buy something suitable.↵But, today is fun. Eating↵like this with everyone.
+rows after it:
+    [F001-0107] Asuka | JP: シンジ、↵ジュースなくなっちゃったわよ。↵買ってきて！ | EN: Shinji, we're out of↵juice. Go buy some!
+    [F001-0108] Shinji | JP: 自分で行けよ…。 | EN: Go yourself...
+    [F001-0109] Asuka | JP: だって、今日はアンタが↵厨房担当でしょ？▽↵客の飲み物まで気を配るのも↵アンタの仕事。 | EN: Because, you're in charge↵of the kitchen today, right?▽↵Taking care of guests'↵drinks is your job too.
+first reviewer says (wrong_meaning, confidence high): 適当に買ってすませる means 'I just buy whatever and make do'. 'Something suitable' misreads 適当.
+first reviewer's suggested English: I just buy whatever's around.↵But, today is fun. Eating↵like this with everyone.
+
+=== FINDING 5 ===
+id: F002-0036    kind: Free mode event    scene: F002 ペンペンの発情    speaker: Hikari
+rows before it:
+    [F002-0033] Ritsuko | JP: アララ、今度は悲しそう…。 | EN: Oh my, now you look sad...
+    [F002-0034] Kaji | JP: 今度は悲しそーな顔して…。↵何か悪いもの食ったか？ | EN: You've got a sad look now...↵Did you eat something bad?
+    [F002-0035] Toji | JP: あん？↵何や何や、今度はガッカリして…。 | EN: Huh? What's this, now↵you're disappointed...
+THE ROW:
+    JP: ペンペン…、今度は悲しそう。↵変ね、どうしたの…？
+    EN: Pen Pen... looking sad again.↵Weird, what's wrong...?
+rows after it:
+    [F002-0037] Kensuke | JP: おいおい…。↵ガッカリしてどうしたんだよ。 | EN: Hey, hey... Why are↵you so disappointed?
+    [F002-0038] Pen Pen | JP: ………。 | EN: ......
+    [F002-0039] Narration | JP: ペンペンは、何か思い立ったように↵ゴミや、脱ぎ捨てた服を持って↵走った。▽↵ペンペンの後をついていくと、↵ゴミと衣類で作られた巣が↵出来ていた。 | EN: As if he'd made up his mind,↵Pen Pen ran off with some↵trash and discarded clothes.▽↵Following Pen Pen, I found a↵nest made of trash and clothing.
+first reviewer says (wrong_meaning, confidence medium): 今度は悲しそう means 'now he looks sad' (Pen Pen was excited a moment ago). 'Looking sad again' implies he was sad before.
+first reviewer's suggested English: Pen Pen... now you look sad.↵Weird, what's wrong...?
+
+=== FINDING 6 ===
+id: F005-0018    kind: Free mode event    scene: F005 アスカ登場    speaker: Misato
+rows before it:
+    [F005-0014] Staff (female) | JP: 太平洋上の国連艦隊です。↵ここからＶＴＯＬで↵移動する事になります。 | EN: The UN fleet on the Pacific. We↵will move there by VTOL from here.
+    [F005-0016] Shinji | JP: 新しい仲間が増えるのか…。↵やっぱり僕と同じ子供なのかな？ | EN: A new comrade is coming...↵I wonder if she's a↵child just like me?
+    [F005-0017] Rei | JP: 私はここで待機ね。 | EN: I'll be on standby here.
+THE ROW:
+    JP: そろそろ時間だわ。▽↵必要な書類は全部あるわね…。↵色々手続きしないといけないし、↵ビールも持ったし。
+    EN: It's about time. Do you have↵all the necessary documents...?▽↵I have to do various procedures,↵and I've got the beer.
+rows after it:
+    [F005-0019] Misato | JP: んじゃ、行ってまいりま～す。 | EN: Alright, I'm heading out.
+    [F005-0020] Gendo | JP: では、エヴァ弐号機の引継ぎ、↵頼んだぞ。 | EN: Then, I'm counting on you for↵the handover of Eva Unit-02.
+    [F005-0021] Fuyutsuki | JP: 国連艦隊の軍人には↵失礼のないようにな。▽↵奴等は頭の硬い連中だからな。 | EN: Don't be rude to the↵UN fleet soldiers.▽↵They're a stubborn bunch.
+first reviewer says (wrong_meaning, confidence medium): 必要な書類は全部あるわね… is Misato checking her own things ('I've got all the documents I need'). The English turns it into a question to someone else.
+first reviewer's suggested English: It's about time. I've got↵all the necessary documents...▽↵I have to do various procedures,↵and I've got the beer.
+
+=== FINDING 7 ===
+id: F005-0025    kind: Free mode event    scene: F005 アスカ登場    speaker: Aoba
+rows before it:
+    [F005-0022] Ritsuko | JP: みんな、留守番頼んだわよ。 | EN: Everyone, I'm counting on↵you to hold down the fort.
+    [F005-0023] Maya | JP: では、いってらっしゃい。 | EN: Well then, have a safe trip.
+    [F005-0024] Hyuga | JP: あとは、ご心配なく。 | EN: Don't worry about the rest.
+THE ROW:
+    JP: 留守は僕らに任せて下さい。
+    EN: Please leave the house to us.
+rows after it:
+    [F005-0026] Kaji | JP: じゃ、アスカによろしく↵伝えといてくれ。 | EN: Well then, please say↵hello to Asuka for me.
+    [F005-0027] Toji | JP: あ～ぁ、ワイは待機かぁ。↵つまらんのー…。 | EN: Ah~, I'm on standby,↵huh. How boring...
+    [F005-0028] Kaworu | JP: いってらっしゃい。 | EN: Have a safe trip.
+first reviewer says (wrong_meaning, confidence low): 留守は僕らに任せて下さい means 'leave things here to us while you're away'. 'Leave the house to us' suggests a home, but this is at NERV.
+first reviewer's suggested English: Leave things here to us↵while you're away.
+
+=== FINDING 8 ===
+id: F007-0105    kind: Free mode event    scene: F007 参号機到着    speaker: Aoba
+rows before it:
+    [F007-0091] Asuka | JP: …。 | EN: ...
+    [F007-0100] Matsushiro staff | JP: エントリープラグ挿入、↵メインロック解除。 | EN: Entry plug inserted,↵main lock released.
+    [F007-0104] Hyuga | JP: もう実験が始まってる時間だろうな。 | EN: It's probably time for↵the experiment to start.
+THE ROW:
+    JP: 慌ててこちらによこしてきた機体だ。↵一筋縄ではいかないんじゃないかな。
+    EN: It's a machine they hurriedly↵sent over. I wonder if it↵won't be easily handled.
+rows after it:
+    [F007-0109] Kaji | JP: フォース・チルドレンが↵この子と言うことは、↵エヴァ参号機のコアは…。 | EN: If this child is the↵Fourth Child, then↵Eva Unit-03's core is...
+    [F007-0110] Maya | JP: …そんなこと私には分かりません！ | EN: ...I don't know↵anything about that!
+    [F007-0120] Ritsuko | JP: 順調ね。↵これなら、即、実戦も可能だわ。 | EN: It's going well. At this rate,↵immediate combat is possible.
+first reviewer says (wrong_meaning, confidence medium): 一筋縄ではいかないんじゃないかな is a prediction that the hastily sent unit probably won't be easy to handle. The English 'I wonder if it won't be easily handled' reads as uncertain or even the opposite.
+first reviewer's suggested English: It's a machine they hurriedly↵sent over. I doubt it'll↵be easy to handle.
+
+=== FINDING 9 ===
+id: F012-0106    kind: Free mode event    scene: F012 使徒のサンプルを見る    speaker: Toji (pilot slot)
+rows before it:
+    [F012-0102] Ritsuko | JP: そうとも言えるわね。↵分析作業が進めば、↵詳しい事はわかるはずよ。 | EN: You could say that. Once the↵analysis work progresses,↵we should know the details.
+    [F012-0104] Toji (pilot slot) | JP: お前、こんな時でも↵何とも思わへんのか？ | EN: You, are you not thinking↵anything even at a time like this?
+    [F012-0105] Rei | JP: ………。▽↵わからない、でも。▽↵綺麗だと思うわ。 | EN: .........▽↵I don't know, but.▽↵I think it's beautiful.
+THE ROW:
+    JP: 変な奴やのー。
+    EN: What a strange guy.
+rows after it:
+    [F012-0107] Rei | JP: …。 | EN: ...
+    [F012-0109] Asuka | JP: コレが同じ生物？ | EN: Is this the same kind of organism?
+    [F012-0110] Kaworu | JP: 使徒から見たら、人間の存在だって↵不思議なモノだと思うよ。 | EN: If you look at it from an Angel's↵perspective, I think human↵existence is also mysterious.
+first reviewer says (wrong_meaning, confidence medium): Toji is talking about Rei (変な奴); 奴 is gender-neutral, but 'guy' makes it sound like he means a male.
+first reviewer's suggested English: What a weirdo.
+
+=== FINDING 10 ===
+id: F013-0043    kind: Free mode event    scene: F013 ＪＡに横やり    speaker: Tokita
+rows before it:
+    [F013-0039] Ritsuko | JP: はい。 | EN: Yes.
+    [F013-0040] Tokita | JP: これは、赤木リツコ博士。↵お越しいただけて光栄の至りです。 | EN: Ah, Dr. Ritsuko Akagi. It is↵an honor that you could come.
+    [F013-0041] Ritsuko | JP: 配布されたこの資料によると、↵内燃機関を内蔵とありますが。▽↵格闘戦を前提とした陸戦兵器に↵リアクターを内蔵する事。▽↵これは、安全面においてリスクが↵大きすぎると思われます。 | EN: According to the distributed↵documents, it has an↵internal combustion engine.▽↵Installing a reactor in↵a land weapon premise on↵close-quarters combat.▽↵This seems too high↵risk in terms of safety.
+THE ROW:
+    JP: ま、これが本機の大きな特徴でして、↵連続１５０日間の作戦行動が↵保証されております。▽↵５分も動けない決戦兵器よりは↵役に立つと思いますが…。
+    EN: Well, this is a major feature,↵and 150 days of continuous↵operation are guaranteed.▽↵I think it's more useful↵than a weapon that can't↵move for 5 minutes...
+rows after it:
+    [F013-0046] Misato | JP: コントロール、人的制御の問題は？ | EN: What about control and↵human control issues?
+    [F013-0048] Tokita | JP: 制御不能に陥り、暴走を許す↵危険極まりない決戦兵器よりは、↵より安全だと思いますよ。▽↵制御出来ない兵器など、ヒステリー↵を起こした女性と同じですよ。↵手に負えません。 | EN: I think it's safer than a↵dangerous weapon that could fall↵out of control and go berserk.▽↵An uncontrollable weapon↵is like a woman having↵hysteria. You can't manage it.
+    [F013-0051] Misato | JP: 何よ！↵ムカツクぅぅぅ！！ | EN: What did you say!↵It's so infuriating!!!
+first reviewer says (wrong_meaning, confidence high): ５分も動けない決戦兵器 is a weapon that can't run even five minutes (the Eva's battery limit). 'a weapon that can't move for 5 minutes' suggests it is immobile for five minutes.
+first reviewer's suggested English: I think it's more useful↵than a weapon that can't↵run for even 5 minutes...
+
+=== FINDING 11 ===
+id: F016-0006    kind: Free mode event    scene: F016 ロンギヌスの槍輸送    speaker: Staff (female)
+THE ROW:
+    JP: ロンギヌスの槍、松代より到着。↵ジオフロント内へ移送します。
+    EN: Spear of Longinus, arrived↵Matsushiro. Transferring↵inside the Geofront.
+rows after it:
+    [F016-0007] Fuyutsuki | JP: 来たか。↵碇、人類補完計画どおりに↵計画を進めるんだろう。 | EN: It's here. Ikari, we'll↵proceed according to Human↵Instrumentality, right?
+    [F016-0008] Gendo | JP: もちろんだ。↵計画は問題無く進められる。 | EN: Of course. The plan↵proceeds without issue.
+    [F016-0010] Staff (male) | JP: ロンギヌスの槍、↵ケイジへの移送終了しました。 | EN: Spear of Longinus, transfer↵to cage is completed.
+first reviewer says (wrong_meaning, confidence high): 松代より到着 means the Spear arrived from Matsushiro. 'arrived Matsushiro' reads as arriving at Matsushiro, and is ungrammatical.
+first reviewer's suggested English: Spear of Longinus arrived↵from Matsushiro. Transferring↵inside the Geofront.
+
+=== FINDING 12 ===
+id: F016-0034    kind: Free mode event    scene: F016 ロンギヌスの槍輸送    speaker: Staff (female)
+rows before it:
+    [F016-0013] Rei | JP: はい、碇司令。 | EN: Yes, Commander Ikari.
+    [F016-0020] Fuyutsuki | JP: 常に血で濡らされた↵ロンギヌスの槍…。 | EN: The Spear of Longinus...↵always stained with blood.
+    [F016-0022] Gendo | JP: 神を殺し、↵また神を生む力を持った槍…。↵事は我々のシナリオ通りだよ。 | EN: A spear with power to↵kill God and create God...↵Things follow our scenario.
+THE ROW:
+    JP: ロンギヌスの槍、松代より到着。↵ジオフロント内へ移送します。
+    EN: Spear of Longinus, arrived↵Matsushiro. Transferring↵inside the Geofront.
+rows after it:
+    [F016-0035] Gendo | JP: 来たか。 | EN: It's here.
+    [F016-0037] Staff (male) | JP: ロンギヌスの槍、↵ケイジへの移送終了しました。 | EN: Spear of Longinus, transfer↵to cage is completed.
+    [F016-0038] Gendo | JP: ご苦労。↵後の作業はレイに引き継ぐ。 | EN: Good work. Handing over↵the remaining work to Rei.
+first reviewer says (wrong_meaning, confidence high): 松代より到着 means arrived from Matsushiro; 'arrived Matsushiro' reads as arriving at Matsushiro.
+first reviewer's suggested English: Spear of Longinus arrived↵from Matsushiro. Transferring↵inside the Geofront.
+
+=== FINDING 13 ===
+id: F016-0061    kind: Free mode event    scene: F016 ロンギヌスの槍輸送    speaker: Staff (female)
+rows before it:
+    [F016-0039] Gendo | JP: レイ、後は頼むぞ。 | EN: Rei, I'm counting on you.
+    [F016-0040] Rei | JP: はい、碇司令。 | EN: Yes, Commander Ikari.
+    [F016-0049] Gendo | JP: 神を殺し、↵また神を生む力を持った↵ロンギヌスの槍…か。 | EN: A spear with power to kill↵God and create God... The↵Spear of Longinus, huh.
+THE ROW:
+    JP: ロンギヌスの槍、松代より到着。↵ジオフロント内へ移送します。
+    EN: Spear of Longinus, arrived↵Matsushiro. Transferring↵inside the Geofront.
+rows after it:
+    [F016-0062] Fuyutsuki | JP: とうとうきたな。↵ロンギヌスの槍…。 | EN: It's finally here. The↵Spear of Longinus...
+    [F016-0064] Staff (male) | JP: ロンギヌスの槍、↵ケイジへの移送終了しました。 | EN: Spear of Longinus, transfer↵to cage is completed.
+    [F016-0065] Fuyutsuki | JP: ご苦労、後の作業はレイに引き継ぐ。↵後は任せたぞ、レイ。 | EN: Good work, handing rest to Rei.↵Leaving the rest to you, Rei.
+first reviewer says (wrong_meaning, confidence high): 松代より到着 means arrived from Matsushiro; 'arrived Matsushiro' reads as arriving at Matsushiro.
+first reviewer's suggested English: Spear of Longinus arrived↵from Matsushiro. Transferring↵inside the Geofront.
+
+=== FINDING 14 ===
+id: F016-0088    kind: Free mode event    scene: F016 ロンギヌスの槍輸送    speaker: Staff (female)
+rows before it:
+    [F016-0065] Fuyutsuki | JP: ご苦労、後の作業はレイに引き継ぐ。↵後は任せたぞ、レイ。 | EN: Good work, handing rest to Rei.↵Leaving the rest to you, Rei.
+    [F016-0066] Rei | JP: はい、冬月副司令。 | EN: Yes, Sub-commander Fuyutsuki.
+    [F016-0075] Fuyutsuki | JP: ここまでは、↵ゼーレのシナリオ通りだな。↵…さて。 | EN: Up to here, it's according to↵SEELE's scenario. ...Now then.
+THE ROW:
+    JP: ロンギヌスの槍、松代より到着。↵ジオフロント内へ移送します。
+    EN: Spear of Longinus, arrived↵Matsushiro. Transferring↵inside the Geofront.
+rows after it:
+    [F016-0091] Staff (male) | JP: ロンギヌスの槍、↵ケイジへの移送終了しました。 | EN: Spear of Longinus, transfer↵to cage is completed.
+    [F016-0092] Staff (female) | JP: 零号機パイロットは、↵ロンギヌスの槍の最終移送を↵お願いします。 | EN: Unit-00 pilot, please carry out↵final transfer of the Spear.
+    [F016-0093] Rei | JP: 了解。 | EN: Acknowledged.
+first reviewer says (wrong_meaning, confidence high): 松代より到着 means arrived from Matsushiro; 'arrived Matsushiro' reads as arriving at Matsushiro.
+first reviewer's suggested English: Spear of Longinus arrived↵from Matsushiro. Transferring↵inside the Geofront.
+
+=== FINDING 15 ===
+id: F023-0007    kind: Free mode event    scene: F023 星を見る    speaker: Toji
+rows before it:
+    [F023-0004] Asuka | JP: ねえ、↵今夜ガッコの屋上に行かない？▽↵流星が見れるかもしれないわよ。 | EN: Hey, wanna go to the school roof?▽↵We might see shooting stars.
+    [F023-0005] Rei | JP: 今夜、一緒に星を見ない？▽↵どこか…、そう、学校の屋上で。↵私、流星を見てみたいの。 | EN: Wanna watch stars↵together tonight?▽↵Somewhere like... the school roof.↵I want to see shooting stars.
+    [F023-0006] Hikari | JP: ねえねえ、↵流星を見てみたいと思わない？▽↵今日なんて、天気もよさそうだし、↵一緒に学校の屋上で見ない？ | EN: Hey, don't you wanna↵see meteor shower?▽↵Weather looks great today, so↵wanna see it on the school roof?
+THE ROW:
+    JP: なあ、↵今夜、屋上で星でも見ぃへんか？▽↵ホラ、あの…、流星が見えるって↵先生とか言うてたやんか。▽↵今日あたりなら見えるんちゃう？
+    EN: Hey, wanna watch↵stars on the roof?▽↵Teacher said we could see stars.▽↵We might see some today, right?
+rows after it:
+    [F023-0008] Kensuke | JP: 屋上で流星を見ない？↵今日が最も多く見れる日なんだ。▽↵俺、前にも見た事があるけど↵スゲー綺麗なんだぜ。 | EN: Wanna see shooting stars on roof?↵Today's the peak day for them.▽↵I've seen them before,↵and they're super pretty.
+    [F023-0009] Kaworu | JP: 今夜、一緒にいて欲しいんだ。↵二人で、星を見たくてね。↵場所は、学校の屋上で。▽↵いいかな…？ | EN: I want you to be with↵me tonight. Just us,↵watching stars on the roof.▽↵Is that okay...?
+    [F023-0011] Shinji | JP: ああ、僕も見てみたかったんだ。↵…その、今まで星なんて↵興味なかったから。▽↵そうだ、他にも誰か誘っておくよ。 | EN: Ah, I wanted to see them too.▽↵...Well, I wasn't really↵into stars before.▽↵Oh, I'll invite others too.
+first reviewer says (wrong_meaning, confidence medium): The Japanese says the teacher said shooting stars (流星) would be visible. The English says the teacher said 'we could see stars', which loses the point of the invitation.
+first reviewer's suggested English: Hey, wanna watch↵stars on the roof?▽↵Teacher said we could see↵shooting stars.▽↵We might see some today, right?
+
+=== FINDING 16 ===
+id: F025-0117    kind: Free mode event    scene: F025 暗殺２（暗殺阻止）    speaker: Rei
+rows before it:
+    [F025-0112] Narration | JP: 黒服の男を追うと、↵$aをつけているようだった。▽↵危険を察知し、↵急いで$aに駆け寄った。 | EN: When I followed the man in black,↵he seemed to be stalking $a.▽↵Sensing danger, I quickly↵ran over to $a.
+    [F025-0115] Shinji | JP: ここは、あぶない！ | EN: It's dangerous here!
+    [F025-0116] Asuka | JP: 早く！！↵走って！！ | EN: Hurry!! Run!!
+THE ROW:
+    JP: あそこまで走るわ。
+    EN: I'll run over there.
+rows after it:
+    [F025-0118] Misato | JP: はやく、こっちへ！！↵その角まで急いで！！ | EN: Hurry, over here!! Make↵it to that corner, quick!!
+    [F025-0119] Gendo | JP: こっちへ走るんだ。↵急げ！！ | EN: Run over here. Hurry!!
+    [F025-0120] Fuyutsuki | JP: 走るぞ。↵全速力でだ！！ | EN: We're running. At full speed!!
+first reviewer says (wrong_meaning, confidence low): Rei is urging the listener to flee with her (あそこまで走るわ, 'we're running over there'). 'I'll run over there' reads as Rei running off alone.
+first reviewer's suggested English: We'll run over there.
+
+=== FINDING 17 ===
+id: F026-0018    kind: Free mode event    scene: F026 暗殺３（暗殺阻止）    speaker: Kaji
+rows before it:
+    [F026-0015] Maya | JP: 私、何も言ってない。↵だから、だから、殺さないで…。 | EN: I didn't say anything. So↵please, don't kill me...
+    [F026-0016] Hyuga | JP: クソ、１対６か…。↵分が悪いな。 | EN: Damn, 1 against 6...↵Odds are against me.
+    [F026-0017] Aoba | JP: くそ、囲まれた…。↵イチかバチか、走るしかない！！ | EN: Damn, surrounded... Double↵or nothing, gotta run!!
+THE ROW:
+    JP: 今度は何人で来た…？↵ずいぶんと、↵てこずらせてきたからな。
+    EN: How many came this↵time...? You sure went↵through a lot of trouble.
+rows after it:
+    [F026-0019] Toji | JP: こンのぉ、↵殺られてたまるか！！ | EN: You bastards, like↵hell I'll be killed!!
+    [F026-0020] Kaworu | JP: ………逃げないよ。↵さあ、撃つといい。 | EN: ...I won't run. Go ahead, shoot.
+    [F026-0029] Narration | JP: 一発の銃弾が身体を突き飛ばした。▽↵薄れる意識の中で最後に見たものは↵冷たい地面に広がる↵自分の血だまりだった。 | EN: A bullet blew through the body.▽↵Last thing seen through fading↵consciousness was a pool of↵blood spreading on cold ground.
+first reviewer says (wrong_meaning, confidence medium): ずいぶんと、てこずらせてきたからな means Kaji has given them a lot of trouble (that is why they sent many men). The English says the attackers went through a lot of trouble, losing the boast.
+first reviewer's suggested English: How many came this↵time...? I have given you↵plenty of trouble, after all.
+
+=== FINDING 18 ===
+id: F027-0126    kind: Free mode event    scene: F027 暗殺４（暗殺阻止）    speaker: Toji
+rows before it:
+    [F027-0123] Hyuga | JP: 走って！！↵立ち止まらずに走って！！ | EN: Run!! Run without stopping!!
+    [F027-0124] Aoba | JP: 危ない、こっちへ！！↵奴等、先回りしている！！ | EN: Watch out, over here!!↵They headed us off!!
+    [F027-0125] Kaji | JP: しばらく我慢して、↵向こうまで走って！！ | EN: Hang in there for a bit,↵run over to that side!!
+THE ROW:
+    JP: さっきから、つけられとる！！↵走って逃げるんや！！
+    EN: Been tailing me for a↵while!! Run and escape!!
+rows after it:
+    [F027-0127] Kaworu | JP: 行ってはいけない。↵この先で待ち構えて、↵撃つつもりなんだ！！ | EN: You mustn't go. They're↵waiting up ahead to shoot you!!
+    [F027-0129] Shinji | JP: え、何だって…！？ | EN: Huh, what did you say...!?
+    [F027-0130] Asuka | JP: ちょっ、聞こえない。↵何よ！？ | EN: Hey, can't hear you. What is it!?
+first reviewer says (wrong_meaning, confidence medium): Toji is rescuing $a and tells them 'You've been tailed for a while!' (つけられとる, passive, about the listener). The English says someone has been tailing Toji himself.
+first reviewer's suggested English: You've been tailed for a↵while!! Run and escape!!
+
+=== FINDING 19 ===
+id: F028-0116    kind: Free mode event    scene: F028 暗殺５（暗殺阻止）    speaker: Narration
+rows before it:
+    [F028-0108] Kaji | JP: 奴等、↵あいつを狙っているんだな。 | EN: They're aiming for them!
+    [F028-0109] Toji | JP: 奴等の狙いはきっと…。↵くそ、はよ行かな…。 | EN: Their target must be...↵Damn, gotta hurry!
+    [F028-0110] Kaworu | JP: 彼等の狙いは、きっと…。▽↵だとしたら、↵こうしてはいられないな。 | EN: Their target must be...▽↵If so, I can't just↵stand around here!
+THE ROW:
+    JP: 黒服の男を追うと、↵$aをつけているようだった。▽↵危険を察知し、↵急いで$aに駆け寄った。
+    EN: Tailing the man in black,↵they were following $a.▽↵Sensing danger, they↵rushed over to $a.
+rows after it:
+    [F028-0120] Shinji | JP: しっかり掴まって！！↵走って！！ | EN: Hold on tight!! Run!!
+    [F028-0121] Asuka | JP: 私に掴まってて、↵早く走って！！ | EN: Hold onto me, run fast!!
+    [F028-0122] Rei | JP: 掴まってて。↵…走るわ。 | EN: Hold on. ...We're running.
+first reviewer says (wrong_meaning, confidence medium): The Japanese says that when you followed the man in black, he seemed to be tailing $a. The English 'Tailing the man in black, they were following $a' makes it read as if the protagonist was following $a.
+first reviewer's suggested English: Tailing the man in black, he↵seemed to be following $a.▽↵Sensing danger, they↵rushed over to $a.
+
+=== FINDING 20 ===
+id: F030-0029    kind: Free mode event    scene: F030 あなたはパイロットですか？    speaker: Kensuke
+rows before it:
+    [F030-0026] Toji | JP: 妹の見舞いや。↵朝からそんな、やいやい言うなや。 | EN: I was visiting my sister. Don't↵nag me so early in the morning.
+    [F030-0027] Kensuke | JP: よ！↵君がパイロットなんだろ？ | EN: Yo! You're the pilot, right?
+    [F030-0028] Shinji | JP: 君は…？ | EN: And you are...?
+THE ROW:
+    JP: あー、俺は相田ケンスケ。↵ケンスケでいーよ。↵仲良くしようぜ。
+    EN: Ah, I'm Kensuke Aida. Just↵Kensuke is fine. Let me↵know if you need anything.
+rows after it:
+    [F030-0030] Shinji | JP: 僕は碇…、碇シンジ。↵あの…、よろしく。 | EN: I'm Ikari... Shinji Ikari.↵Um... nice to meet you.
+    [F030-0031] Kensuke | JP: ハハ、今ケンカしてんのが↵委員長の洞木。▽↵もう一人のジャージが↵鈴原トウジっていって↵俺のつれなんだ。▽↵あーぁ、それにしてもコリャ↵自習どころじゃなくなったな。↵いつものことだけど…。 | EN: Haha, the girl fighting right↵now is Class Rep Horaki.▽↵The other guy in tracksuit↵pants is Toji Suzuhara,↵a friend of mine.▽↵Ah well, looks like studying↵is out of the question now.↵Though that's nothing new...
+    [F030-0032] Narration | JP: 教室では、授業終了のチャイムが↵鳴るまでトウジとヒカリが↵喧嘩を続けていた。 | EN: In the classroom, Toji and↵Hikari kept arguing until↵the final chime sounded.
+first reviewer says (wrong_meaning, confidence medium): 仲良くしようぜ means 'Let's be friends / let's get along'. The English says 'Let me know if you need anything', which is a different offer.
+first reviewer's suggested English: Ah, I'm Kensuke Aida. Just↵Kensuke is fine. Let's↵be friends.
+
+=== FINDING 21 ===
+id: F035-0047    kind: Free mode event    scene: F035 学園祭    speaker: Rei
+rows before it:
+    [F035-0043] Staff (female) | JP: ちょっと、この近所に↵用事があったから寄ってみたの。↵もうクレープ３つも食べちゃった。▽↵それにしてもこの店、↵ガランとしてるわね。 | EN: Hey, I had some business around↵the neighborhood so I dropped↵by. I already ate three crepes!▽↵Either way, this booth is↵totally empty, isn't it?
+    [F035-0045] Shinji | JP: そういや、売れたのは↵女子の手作りクッキーだけだ。↵あとは、誰も何も買ってくれない。 | EN: Come to think of it, the↵only thing that sold were↵the girls' homemade cookies.▽↵No one's bought anything else.
+    [F035-0046] Asuka | JP: こーして見ると、↵まるでいらないモノの↵寄せ集めだもんね…。▽↵私もあんまり買いたいとは↵思わないわね…。 | EN: Looking at it like this,↵it's like a random collection↵of junk nobody wants...▽↵I wouldn't really want to↵buy any of this either...
+THE ROW:
+    JP: お客、来てなかったのね。↵どうりで、ヒマなはずだわ…。
+    EN: No customers came, huh. No↵wonder you were so free...
+rows after it:
+    [F035-0048] Hikari | JP: 品物の配置が悪いのかしら。 | EN: I wonder if the↵item layout is bad.
+    [F035-0049] Hikari | JP: ほら、みんな頑張って！！↵手が空いてる人はチラシを配って↵お客さんに呼びかけて！ | EN: Come on, everybody, do your best!!↵Anyone who's free, hand out↵flyers and call out to customers!
+    [F035-0050] Toji | JP: だーれも客来ぇへん…。↵売れへんかったら、またウチに↵持って帰らんとアカンのか…。 | EN: Noooo one's comin'... If↵these don't sell, I gotta↵haul 'em back home again...?
+first reviewer says (wrong_meaning, confidence medium): Rei is on accounting duty (F035-0006); どうりで、ヒマなはずだわ means 'no wonder I had so little to do'. The English shifts it to the listener: 'No wonder you were so free'.
+first reviewer's suggested English: No customers came, huh. No↵wonder I had nothing to do...
+
+=== FINDING 22 ===
+id: F035-0090    kind: Free mode event    scene: F035 学園祭    speaker: Hikari
+rows before it:
+    [F035-0087] Shinji | JP: やっぱり、客引きって大事なんだな。 | EN: Customer calling↵really is important.
+    [F035-0088] Asuka | JP: やっぱり食器とか服とかって↵売れるのね。 | EN: I guess tableware and↵clothes really do sell well.
+    [F035-0089] Rei | JP: 今日の売り上げ、↵１８万５３３０円…。 | EN: Today's total sales:↵185,330 yen...
+THE ROW:
+    JP: これだけ売れれば御の字よ。↵さあ、後片付けしましょ。
+    EN: If we sold this much, it's a win.↵Come on, let me help clean up.
+rows after it:
+    [F035-0091] Toji | JP: トホホォ…、ワイが出したん↵売れへんどころか壊されとるわ…。 | EN: Ughhh... Not only did my stuff↵not sell, it got broken...
+    [F035-0092] Kensuke | JP: やっぱり、食べ物の店って強いねえ。↵ここの売り上げの３倍らしいよ。 | EN: Food stalls really are strong. I↵hear they made three times ours.
+    [F035-0093] Kaworu | JP: 今日は楽しかったな。↵買ってくれなくっても、↵色んなお客さんと話が出来たよ。 | EN: Today was fun. Even if they↵didn't buy, I got to talk↵to all kinds of customers.
+first reviewer says (wrong_meaning, confidence medium): さあ、後片付けしましょ is Hikari (the class rep) telling everyone 'let's clean up'. The English makes it an offer to help: 'let me help clean up'.
+first reviewer's suggested English: If we sold this much, it's a win.↵Come on, let's clean up.
+
+=== FINDING 23 ===
+id: F035-0117    kind: Free mode event    scene: F035 学園祭    speaker: Narration
+rows before it:
+    [F035-0112] Toji | JP: ワイ、ようけ持ってきたしなぁ…。↵また、ウチまで持って帰るんか…。 | EN: I brought so much stuff↵too... Do I gotta haul↵it back home again...?
+    [F035-0113] Kensuke | JP: チェッ、宣伝頑張ったのになぁ。↵ノド、ガラガラだよ…。 | EN: Dang it, I worked so↵hard promoting. My throat↵is totally raspy...
+    [F035-0114] Kaworu | JP: でも、いい勉強になったな。↵売り上げだけがすべてじゃないしね。 | EN: But it was a good learning↵experience. Sales aren't↵everything, after all.
+THE ROW:
+    JP: 片付けの後の反省会は、↵ほとんど聞いていなかった。▽↵ただただ疲れて、↵みんな重い足を引きずり、↵家路についた。
+    EN: Hardly anyone was listening during↵the debriefing after cleanup.▽↵Just utterly exhausted,↵everyone dragged their heavy↵feet on the way back home.
+first reviewer says (wrong_meaning, confidence low): The narration is in the player's first person: 'I' hardly listened to the post-cleanup review meeting. The English says hardly anyone was listening.
+first reviewer's suggested English: I hardly listened during↵the debriefing after cleanup.▽↵Just utterly exhausted,↵everyone dragged their heavy↵feet on the way back home.
+
+=== FINDING 24 ===
+id: F042-0103    kind: Free mode event    scene: F042 戦略自衛隊侵入（ネルフ職員用）    speaker: Announcement (female voice)
+rows before it:
+    [F042-0100] Hyuga | JP: 何てやつらだ、このままでは↵マギを奪われてしまう。↵そんな事になったら…。 | EN: Horrible bastards, at this↵rate they'll steal the↵MAGI. If that happens...
+    [F042-0101] Fuyutsuki | JP: マギをやつらに渡してはならん。 | EN: We must not hand over↵the MAGI to them.
+    [F042-0102] Staff (male) | JP: ＢＣ兵器だって…？↵くそ、マギが狙いか…。 | EN: BC weapons...? Damn, are↵they after the MAGI...?
+THE ROW:
+    JP: ターミナルドグマ、↵制圧され…　　　　　　　　　　　↵　　　　　　　　
+    EN: Terminal Dogma, suppressed...
+rows after it:
+    [F042-0106] Fuyutsuki | JP: これ以上先に進ませるな！！↵奴らにサードインパクトを↵起こさせるつもりはない。▽↵本部ごと自爆させろ！！ | EN: Don't let them go any further!! We↵won't let them cause Third Impact.▽↵Blow up the entire HQ!!
+    [F042-0107] Misato | JP: まずいわ、ヘブンズドアも↵時間の問題よ。▽↵こうなったら、本部ごと自爆よ！↵みんな、覚悟はいい？ | EN: This is bad, Heaven's Door↵is only a matter of time.▽↵At this rate, we self-destruct↵with the headquarters!↵Is everyone prepared?
+    [F042-0108] Ritsuko | JP: ヘブンズドアを目指しているのね。▽↵アレが奴らの手に渡れば、↵人為的にサードインパクトを↵引き起こされるわ！！▽↵自爆装置を発動させて、↵今すぐに！！ | EN: They're aiming for Heaven's Door.▽↵If that falls into their↵hands, they'll artificially↵trigger Third Impact!!▽↵Activate the self-destruct↵device, right now!!
+first reviewer says (wrong_meaning, confidence low): 制圧され… is the announcement that Terminal Dogma is being taken/overrun by the enemy (cut off mid-sentence). 'Suppressed' is ambiguous and can read as NERV having suppressed something there.
+first reviewer's suggested English: Terminal Dogma has been overr...
+
+=== FINDING 25 ===
+id: F042-1112    kind: Free mode event    scene: F042 戦略自衛隊侵入（ネルフ職員用）    speaker: Narration
+rows before it:
+    [F042-1106] Rei | JP: 駄目。↵私を呼んでる人がいる…。 | EN: No. There is someone calling me...
+    [F042-1107] Gendo | JP: レ、レイ…。↵待て、待つんだ、↵待ってくれ、レイ！！ | EN: R-Rei... Wait! Stop!↵Wait for me, Rei!!
+    [F042-1111] Ritsuko | JP: ………………。 | EN: ..................
+THE ROW:
+    JP: 行ってしまう。↵あの人が行ってしまう。↵多分、ここには戻らないだろう。▽↵これを最後に、私は見限られる。↵リツコは、静かにゲンドウの↵後を追った。▽↵あの人は、間違いなく↵あの場所へと向かうはずだ。
+    EN: He's going. That man is going.↵He probably won't come back here.▽↵This is the last time; I've↵finally been abandoned. Ritsuko↵quietly followed after Gendo.▽↵That man is undoubtedly↵heading for that place.
+rows after it:
+    [F042-1119] Narration | JP: そこには、レイを連れたゲンドウが↵立っていた。 | EN: There stood Gendo,↵with Rei by his side.
+    [F042-1120] Gendo | JP: …。 | EN: ...
+    [F042-1121] Ritsuko | JP: その時がくれば、ここに来ると↵思っていましたわ。 | EN: I thought you might come↵here when the time came.
+first reviewer says (wrong_meaning, confidence medium): これを最後に、私は見限られる is about the future: after this, I will be cast aside. The English says she has already been abandoned.
+first reviewer's suggested English: He's going. That man is going.↵He probably won't come back here.▽↵After this, he'll cast me↵aside. Ritsuko quietly↵followed after Gendo.▽↵That man is undoubtedly↵heading for that place.
+
+=== FINDING 26 ===
+id: F044-0029    kind: Free mode event    scene: F044 シンジ    speaker: Shinji
+rows before it:
+    [F044-0025] Pen Pen | JP: 君が決めるといい。 | EN: You decide.
+    [F044-0026] Shinji | JP: そればっかり。 | EN: Always that.
+    [F044-0027] Pen Pen | JP: たとえば、学校。 | EN: For example, school.
+THE ROW:
+    JP: 学校はいいよ。
+    EN: I'm done with school.
+rows after it:
+    [F044-0030] Pen Pen | JP: そうか、↵じゃあ、よそう。↵ちゃんと決められるじゃないか。 | EN: I see, then let's not.▽↵Look, you can decide for yourself.
+    [F044-0032] Shinji | JP: 別に行くところなんて無いよ。 | EN: I have nowhere else to go.
+    [F044-0033] Pen Pen | JP: じゃあ、ここでいい。↵それも君の意志だ。 | EN: Then here is fine.↵That's also your will.
+first reviewer says (wrong_meaning, confidence medium): 学校はいいよ is declining the suggestion ('No, not school' / 'School's fine, forget it'). 'I'm done with school' suggests he is quitting school altogether.
+first reviewer's suggested English: Not school.
+
+=== FINDING 27 ===
+id: F044-0036    kind: Free mode event    scene: F044 シンジ    speaker: Shinji
+rows before it:
+    [F044-0033] Pen Pen | JP: じゃあ、ここでいい。↵それも君の意志だ。 | EN: Then here is fine.↵That's also your will.
+    [F044-0034] Shinji | JP: 僕、頭がおかしくなったのかな…。 | EN: Am I going crazy...?
+    [F044-0035] Pen Pen | JP: かもね、↵と言えば君は納得するかい？ | EN: Maybe. Would you be↵satisfied if I said that?
+THE ROW:
+    JP: …じゃあ、僕は！？
+    EN: ...Then, what about me!?
+rows after it:
+    [F044-0037] Pen Pen | JP: それは怖いんだね、↵認めたくないんだよね。▽↵大丈夫、おかしくなんかないよ、↵と言えば安心するかな？▽↵でも、そろそろ自分で↵決めたらどうだい？ | EN: That's scary, isn't it?↵You don't want to admit it.▽↵Would you feel safe if↵I said you're not crazy?▽↵But why not decide for yourself?
+    [F044-0038] Shinji | JP: ………。▽↵わかったよ、これは夢だ。 | EN: .........▽↵I get it, this is a dream.
+    [F044-0039] Pen Pen | JP: ＯＫ。↵じゃあ、夢だ。 | EN: OK. Then it's a dream.
+first reviewer says (wrong_meaning, confidence medium): After Pen Pen says 'maybe' to whether he's going crazy, Shinji exclaims 'Then I'm...!?' (i.e. then I really am crazy?). The English 'Then, what about me!?' loses that sense.
+first reviewer's suggested English: ...Then, I really am...!?
+
+=== FINDING 28 ===
+id: F044-0126    kind: Free mode event    scene: F044 シンジ    speaker: Hikari
+rows before it:
+    [F044-0122] Narration | JP: ここに来る前に、↵校舎の前でシンジの姿を見た。▽↵てっきり先に↵来ているものだと思った…。 | EN: Before coming here, I↵saw Shinji by the school.▽↵I thought he'd be here already...
+    [F044-0124] Asuka | JP: あれ、バカシンジのやつ。↵先に来てると思ったのに。 | EN: Wait, that dummy Shinji. I↵thought he'd be here by now.
+    [F044-0125] Rei | JP: 碇君、↵私より先に来ているはずだと↵思ったのに…。 | EN: Ikari-kun, I thought he'd↵have arrived before me...
+THE ROW:
+    JP: 碇君…、↵先に来てたと思ったのに。
+    EN: Ikari-kun...▽↵I thought you'd have↵come here first.
+rows after it:
+    [F044-0127] Toji | JP: シンジのやつ、↵先行ったと思っとったのに。↵トイレかいな？ | EN: Shinji, I thought he'd go first.▽↵In the restroom?
+    [F044-0128] Kensuke | JP: あれ？↵シンジの奴が先だと思ったのに。↵まだ来てないんだ。 | EN: Huh? I thought Shinji would↵be first. He's not here yet.
+    [F044-0129] Kaworu | JP: シンジ君、↵僕より先に来ていた↵はずなんだけどな…。 | EN: Shinji-kun, he should↵have arrived before me...
+first reviewer says (wrong_meaning, confidence medium): Shinji is absent; Hikari is thinking aloud that she thought Ikari-kun had come ahead. The English addresses Shinji as 'you' as if he were present.
+first reviewer's suggested English: Ikari-kun...▽↵I thought he'd have↵come here first.
+
+=== FINDING 29 ===
+id: F046-0111    kind: Free mode event    scene: F046 レイ    speaker: Gendo
+rows before it:
+    [F046-0106] Gendo | JP: これでいいだろう。↵切手を貼って、出すといい。 | EN: This should do. Put a↵stamp on it and send it.
+    [F046-0107] Rei | JP: はい。 | EN: Yes.
+    [F046-0110] Narration | JP: レイは、靴を履いて外へ走った。 | EN: Rei put on her shoes↵and ran outside.
+THE ROW:
+    JP: …思い止まっていればいいが。▽↵幸せになるチャンスは↵どこにでもある…か。
+    EN: I hope she rethinks it.▽↵"A chance for joy↵is everywhere," huh?
+first reviewer says (wrong_meaning, confidence medium): Gendo hopes the unknown letter writer has thought better of suicide (思い止まっていればいいが). 'I hope she rethinks it' reads as if Rei is the one who should reconsider.
+first reviewer's suggested English: I hope they thought better of it.▽↵"A chance for joy↵is everywhere," huh?

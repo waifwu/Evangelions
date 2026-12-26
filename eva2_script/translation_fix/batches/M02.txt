@@ -1,0 +1,220 @@
+=== FIX 1 ===
+id: MW-08-01867    kind: Diary phrase    scene: MW section 8     speaker: all
+limits: one line, no line break; at most 30 bytes
+THE ROW:
+    JP: 三尉に昇進した
+    EN now: made 3rd Lt. 
+what is wrong (wrong_term): 三尉 is the lowest commissioned rank, Second Lieutenant. 'Third Lieutenant' is not a rank in English.
+suggested English: made 2nd Lt.
+
+=== FIX 2 ===
+id: MW-08-01868    kind: Diary phrase    scene: MW section 8     speaker: all
+limits: one line, no line break; at most 30 bytes
+THE ROW:
+    JP: 二尉に昇進した
+    EN now: made 2nd Lt. 
+what is wrong (wrong_term): 二尉 is the rank below 一尉 (Captain), i.e. First Lieutenant. The English says '2nd Lt.', one rank too low, consistent with the shifted ladder.
+suggested English: made 1st Lt.
+
+=== FIX 3 ===
+id: MW-08-01869    kind: Diary phrase    scene: MW section 8     speaker: all
+limits: one line, no line break; at most 30 bytes
+THE ROW:
+    JP: 一尉に昇進した
+    EN now: made 1st Lt. 
+what is wrong (wrong_term): 一尉 is Captain (the established term). The English says '1st Lt.'.
+suggested English: made Captain
+
+=== FIX 4 ===
+id: MW-08-01878    kind: Diary phrase    scene: MW section 8     speaker: all
+limits: one line, no line break; at most 36 bytes
+THE ROW:
+    JP: にアダムを見せられた
+    EN now: was shown Adam 
+what is wrong (wrong_meaning): にアダムを見せられた means the named person showed Adam to the diarist. 'was shown Adam' after the name says the named person was shown it.
+second judge: a real but small inaccuracy. Xにアダムを見せられた means X showed Adam to the diarist; 'was shown Adam' next to the name suggests X was shown it, but the exact diary layout is not visible, so the reversal is likely rather than certain.
+suggested English: showed me Adam 
+
+=== FIX 5 ===
+id: MW-08-01880    kind: Diary phrase    scene: MW section 8     speaker: all
+limits: one line, no line break; at most 42 bytes
+THE ROW:
+    JP: にゲヒルンに連れてこられた
+    EN now: was brought to Gehirn 
+what is wrong (wrong_meaning): にゲヒルンに連れてこられた means the named person brought the diarist to Gehirn. 'was brought to Gehirn' after the name says the named person was brought.
+second judge: a real but small inaccuracy. Xにゲヒルンに連れてこられた means X brought the diarist to Gehirn; 'was brought to Gehirn' after the name reads as X being brought, though the diary layout is not visible.
+suggested English: brought me to Gehirn 
+
+=== FIX 6 ===
+id: MW-08-01890    kind: Diary phrase    scene: MW section 8     speaker: all
+limits: one line, no line break; at most 28 bytes
+THE ROW:
+    JP: の論文を見た
+    EN now: 's paper 
+what is wrong (omission): の論文を見た means 'read/saw X's paper'. The English "'s paper" has no verb, so the action is lost.
+suggested English: 's paper read
+
+=== FIX 7 ===
+id: MW-08-01896    kind: Diary phrase    scene: MW section 8     speaker: all
+limits: one line, no line break; at most 46 bytes
+THE ROW:
+    JP: から南極調査員として推薦された
+    EN now: recommended for pole 
+what is wrong (wrong_meaning): から南極調査員として推薦された means the named person recommended the diarist as an Antarctic surveyor. 'recommended for pole' is close to the opposite-direction row MW-08-01800 and reads as the named person being recommended.
+second judge: a real but small inaccuracy. Xから南極調査員として推薦された means X recommended the diarist as an Antarctic surveyor; 'recommended for pole' leaves the direction unclear and may read as X being recommended. The cited opposite-direction row is not in the batch, so I cannot confirm the clash.
+suggested English: recommended me for the pole 
+
+=== FIX 8 ===
+id: MW-08-01901    kind: Diary phrase    scene: MW section 8     speaker: all
+limits: one line, no line break; at most 36 bytes
+THE ROW:
+    JP: にゲヒルンに誘われた
+    EN now: invited to Gehirn 
+what is wrong (wrong_meaning): にゲヒルンに誘われた means the diarist was invited to Gehirn BY the named person. The English 'invited to Gehirn' is identical to MW-08-01804 (をゲヒルンに誘った, the diarist invited the named person), so the direction is lost or reversed.
+second judge: confirmed as a real error. Xにゲヒルンに誘われた means X invited the diarist to Gehirn, and the English is reportedly identical to the opposite-direction row (をゲヒルンに誘った), so the player cannot tell who invited whom.
+suggested English: invited me to Gehirn 
+
+=== FIX 9 ===
+id: MW-11-02014    kind: Diary phrase    scene: MW section 11     speaker: Shinji
+limits: one line, no line break; at most 52 bytes
+THE ROW:
+    JP: その時は、…ムラムラしちゃいました。
+    EN now: It left me... rather flustered. 
+what is wrong (wrong_meaning): ムラムラしちゃいました means Shinji felt aroused. 'rather flustered' loses the sexual sense that the other speakers' rows keep ('worked up').
+second judge: a real but small inaccuracy. ムラムラ means feeling aroused; 'rather flustered' softens it to embarrassment, unlike the 'worked up' of the parallel rows, but the gist of agitation remains.
+suggested English: It left me... all worked up.
+
+=== FIX 10 ===
+id: MW-11-02219    kind: Diary phrase    scene: MW section 11     speaker: Rei
+limits: one line, no line break; at most 46 bytes
+THE ROW:
+    JP: とてもいい気味だと思いました。
+    EN now: I thought it served them. 
+what is wrong (typo): Japanese says 'I thought it served them right' (とてもいい気味だと思いました). The English drops 'right', leaving 'I thought it served them.', which does not carry the idiom.
+suggested English: I thought it served them right.
+
+=== FIX 11 ===
+id: MW-11-02459    kind: Diary phrase    scene: MW section 11     speaker: Hikari
+limits: one line, no line break; at most 48 bytes
+THE ROW:
+    JP: 私は、さすがに信じられません…。
+    EN now: Even I can't quite believe it...
+what is wrong (addition): さすがに信じられません means 'I really can't believe it' (it is too much to believe). The English 'Even I can't quite believe it' adds an 'even I' comparison the Japanese does not make.
+suggested English: I really can't believe it...
+
+=== FIX 12 ===
+id: MW-12-02553    kind: Diary phrase    scene: MW section 12     speaker: Shinji / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Kensuke / Kaworu
+limits: one line, no line break; at most 44 bytes
+THE ROW:
+    JP: その時は、すっきりしました。
+    EN now: It felt clean then. 
+what is wrong (wrong_meaning): すっきりしました here means the speaker felt refreshed or relieved. 'It felt clean then' reads as a physical sense of cleanliness.
+second judge: a real but small inaccuracy. すっきりしました means felt refreshed or relieved; 'It felt clean' suggests physical cleanliness, a small shift (the event is not visible, so it could fit a bath).
+suggested English: It felt refreshing then.
+
+=== FIX 13 ===
+id: MW-12-02675    kind: Diary phrase    scene: MW section 12     speaker: Kaji
+limits: one line, no line break; at most 38 bytes
+THE ROW:
+    JP: いや、私、驚きました。
+    EN now: No, I was surprised.
+what is wrong (wrong_meaning): いや here is an interjection ('Well, man'), not a denial. 'No, I was surprised.' reads as if contradicting something.
+second judge: a real but small inaccuracy. いや here is Kaji's filler interjection ('well, man'), not a denial; 'No,' reads as contradicting something, though the core 'I was surprised' is intact.
+suggested English: Well, I was surprised.
+
+=== FIX 14 ===
+id: MW-12-02690    kind: Diary phrase    scene: MW section 12     speaker: Asuka
+limits: one line, no line break; at most 50 bytes
+THE ROW:
+    JP: それで、いい気味だと思ったんです。
+    EN now: And I thought it served them. 
+what is wrong (omission): いい気味だと思った means 'I thought it served them right'. The English 'And I thought it served them.' drops 'right', so the idiom is broken and the meaning is lost.
+suggested English: And I thought it served them right.
+
+=== FIX 15 ===
+id: MW-12-02859    kind: Diary phrase    scene: MW section 12     speaker: Maya
+limits: one line, no line break; at most 46 bytes
+THE ROW:
+    JP: 私は、憎しみを感じていました。
+    EN now: I felt nothing but hatred. 
+what is wrong (addition): 憎しみを感じていました only says 'I felt hatred'. 'nothing but' adds an exclusivity the Japanese does not state.
+suggested English: I was feeling hatred.
+
+=== FIX 16 ===
+id: MW-13-02993    kind: Diary phrase    scene: MW section 13     speaker: Gendo
+limits: one line, no line break; at most 45 bytes
+THE ROW:
+    JP: いや、とてもすっきりした。
+    EN now: No, it was really satisfying.
+what is wrong (wrong_meaning): いや, とてもすっきりした: いや is an emphatic interjection ('Indeed, it was very refreshing'), not 'No'. The English 'No, it was really satisfying.' reads as a denial.
+second judge: a real but small inaccuracy. いや is an emphatic interjection, not 'no'; 'No, it was really satisfying' reads oddly as a denial, though the feeling is conveyed.
+suggested English: Well, that was very refreshing.
+
+=== FIX 17 ===
+id: MW-13-03106    kind: Diary phrase    scene: MW section 13     speaker: Gendo
+limits: one line, no line break; at most 46 bytes
+THE ROW:
+    JP: 非常に気持ちが良いものだった。
+    EN now: It was an exceeding fine one. 
+what is wrong (typo): 非常に気持ちが良いものだった means 'it felt exceedingly good'. 'It was an exceeding fine one.' is ungrammatical ('exceeding' for 'exceedingly') and the 'one' is unclear.
+suggested English: It felt exceedingly fine.
+
+=== FIX 18 ===
+id: MW-13-03583    kind: Diary phrase    scene: MW section 13     speaker: Maya
+limits: one line, no line break; at most 52 bytes
+THE ROW:
+    JP: その時は、すごく、死にたくなったわ。
+    EN now: I badly wanted to disappear then. 
+what is wrong (wrong_meaning): The Japanese 死にたくなった says Maya wanted to die; the English softens it to 'wanted to disappear', unlike every other row in this set.
+second judge: a real but small inaccuracy. 死にたくなった is wanting to die; 'wanted to disappear' is a softened euphemism that keeps the despair but weakens it relative to all parallel rows.
+suggested English: I badly wanted to die then.
+
+=== FIX 19 ===
+id: MW-13-03587    kind: Diary phrase    scene: MW section 13     speaker: Hikari
+limits: one line, no line break; at most 60 bytes
+THE ROW:
+    JP: その時は、すごく死んじゃいたいって思ったわ。
+    EN now: I really wanted to disappear back then. 
+what is wrong (wrong_meaning): The Japanese 死んじゃいたいって思った says Hikari wanted to die; the English softens it to 'wanted to disappear'.
+second judge: a real but small inaccuracy. 死んじゃいたいって思った is wanting to die; 'disappear' softens it, though the despair still comes across.
+suggested English: I really wanted to die back then.
+
+=== FIX 20 ===
+id: MW-13-03626    kind: Diary phrase    scene: MW section 13     speaker: Kaji
+limits: one line, no line break; at most 48 bytes
+THE ROW:
+    JP: とてもに組んだよ…。
+    EN now: I really threw myself into it...
+what is wrong (wrong_meaning): The Japanese 'とてもに組んだよ' is a typo for 'とても憎んだよ' (I hated them very much), as every surrounding row in this hatred set shows. The English 'I really threw myself into it' reads it as 取り組んだ and says something unrelated.
+second judge: confirmed as a real error. In this set of 'I hated them' lines, とてもに組んだよ is a typo for とても憎んだよ ('I hated them so much'); 'I really threw myself into it' reads it as 取り組んだ and says something unrelated.
+suggested English: I hated them so much...
+
+=== FIX 21 ===
+id: MW-14-03863    kind: Diary phrase    scene: MW section 14     speaker: Kaji
+limits: one line, no line break; at most 40 bytes
+THE ROW:
+    JP: いや、気持ち良かったね。
+    EN now: No, that felt good.
+what is wrong (wrong_meaning): いや here is an interjection of emphasis ('Man,' / 'Boy,'), not a denial. 'No, that felt good' reads as if Kaji is contradicting something.
+second judge: a real but small inaccuracy. いや is Kaji's emphatic interjection, not a denial; 'No, that felt good' reads as a contradiction, but the meaning 'it felt good' is kept.
+suggested English: Man, that felt good.
+
+=== FIX 22 ===
+id: MW-14-03880    kind: Diary phrase    scene: MW section 14     speaker: Kaji
+limits: one line, no line break; at most 36 bytes
+THE ROW:
+    JP: いや、感心したよ。
+    EN now: No, I was impressed.
+what is wrong (wrong_meaning): いや is an emphatic interjection, not a denial. 'No, I was impressed' reads as a contradiction.
+second judge: a real but small inaccuracy. いや is an emphatic interjection; 'No, I was impressed' reads as a contradiction, but the core meaning survives.
+suggested English: Man, I was impressed.
+
+=== FIX 23 ===
+id: MW-14-04315    kind: Diary phrase    scene: MW section 14     speaker: Fuyutsuki
+limits: one line, no line break; at most 32 bytes
+THE ROW:
+    JP: いや、痛かった。
+    EN now: No, that hurt.
+what is wrong (wrong_meaning): いや is an emphatic interjection ('My, that hurt'), not a denial. 'No, that hurt' reads as if Fuyutsuki is contradicting something.
+second judge: a real but small inaccuracy. いや is an emphatic interjection; 'No, that hurt' reads as a denial, but the core meaning survives.
+suggested English: My, that hurt.

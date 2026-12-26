@@ -1,0 +1,1777 @@
+### MW section 14     [Diary phrase]
+[MW-14-03767] Shinji / Aoba
+JP: だから、感謝したんだ。
+EN: So I was grateful.
+[MW-14-03768] Asuka
+JP: だからね、感謝したの。
+EN: So you see, I was grateful.
+[MW-14-03769] Rei
+JP: それで、感謝したの。
+EN: And so I was grateful.
+[MW-14-03770] Misato / Maya / Hikari
+JP: だから、感謝したわ。
+EN: So I was grateful.
+[MW-14-03771] Gendo
+JP: その時は、感謝したよ。
+EN: I was grateful at the time.
+[MW-14-03772] Fuyutsuki / Hyuga / Kaji
+JP: だから、感謝したよ。
+EN: So I was grateful.
+[MW-14-03773] Ritsuko
+JP: その時は、感謝したわ。
+EN: I was grateful at the time.
+[MW-14-03774] Toji
+JP: せやから、感謝したんよ。
+EN: That's why I were grateful.
+[MW-14-03775] Kensuke
+JP: だから、感謝したんだよ。
+EN: So I really was grateful.
+[MW-14-03776] Kaworu
+JP: だから、感謝したよ…。
+EN: So I was grateful...
+[MW-14-03777] Shinji / Gendo / Fuyutsuki / Aoba / Kensuke / Kaworu
+JP: その時は、好感を持ったよ。
+EN: I took a liking to them then.
+[MW-14-03778] Asuka / Ritsuko / Maya / Hikari
+JP: その時は、好感を持ったわ。
+EN: I took a liking to them then.
+[MW-14-03779] Rei
+JP: その時は、好感が持てたわ。
+EN: I warmed to them at the time.
+[MW-14-03780] Misato
+JP: その時は、好感を持ったわね。
+EN: I warmed to them then. 
+[MW-14-03781] Hyuga
+JP: その時は、好感を持てたよ。
+EN: I could warm to them then.
+[MW-14-03782] Kaji
+JP: その時は、好感を持ったな。
+EN: I took a liking to them then.
+[MW-14-03783] Toji
+JP: その時は、好感持ったわ。
+EN: I took a liking to them then.
+[MW-14-03784] Shinji / Gendo / Fuyutsuki / Hyuga / Aoba / Kaji / Kensuke / Kaworu
+JP: その時は、すっきりしたよ。
+EN: I felt refreshed then.
+[MW-14-03785] Asuka
+JP: その時は、すっきりしたわ～。
+EN: It felt refreshing then. 
+[MW-14-03786] Rei
+JP: その時は、すっきりしたの。
+EN: I felt refreshed then.
+[MW-14-03787] Misato
+JP: その時は、すっきりしたわよ。
+EN: It felt refreshing then. 
+[MW-14-03788] Ritsuko
+JP: その時は、すっきりしたわ…。
+EN: I felt refreshed then...
+[MW-14-03789] Maya / Hikari
+JP: その時は、すっきりしたわ。
+EN: I felt refreshed then.
+[MW-14-03790] Toji
+JP: その時は、すっきりしたで～。
+EN: That were right refreshing then~
+[MW-14-03791] Shinji
+JP: 何か、いい感じだったよ。
+EN: Somehow, it felt good.
+[MW-14-03792] Asuka
+JP: まあ、いい感じだったわね。
+EN: Well, it felt good, didn't it.
+[MW-14-03793] Rei
+JP: いい感じだったわよ。
+EN: It really felt good.
+[MW-14-03794] Misato
+JP: まあ、いい感じだったかな…。
+EN: Well, it felt rather nice...
+[MW-14-03795] Gendo
+JP: いい感じではあったな。
+EN: It did feel good, I'll admit.
+[MW-14-03796] Fuyutsuki
+JP: よい感じだったよ。
+EN: It felt good.
+[MW-14-03797] Ritsuko / Maya / Hikari
+JP: いい感じだったわ。
+EN: It felt good.
+[MW-14-03798] Hyuga / Aoba / Kaji / Kensuke
+JP: いい感じだったよ。
+EN: It felt good.
+[MW-14-03799] Toji
+JP: ええ感じだったわ。
+EN: It felt good.
+[MW-14-03800] Kaworu
+JP: いい感じだったね。
+EN: It felt good, didn't it.
+[MW-14-03801] Shinji
+JP: …嬉しかったな。
+EN: ...That made me happy.
+[MW-14-03802] Asuka
+JP: …嬉しかったわ。
+EN: ...I was happy about it.
+[MW-14-03803] Rei
+JP: …嬉しかった。
+EN: ...I was happy.
+[MW-14-03804] Misato / Ritsuko / Maya
+JP: 嬉しかったわ。
+EN: I was happy.
+[MW-14-03805] Gendo / Hyuga / Aoba / Kaji
+JP: 嬉しかったよ。
+EN: I was happy.
+[MW-14-03806] Fuyutsuki
+JP: 嬉しいと思ったよ。
+EN: It made me happy.
+[MW-14-03807] Hikari
+JP: 嬉しかった…。
+EN: I was happy...
+[MW-14-03808] Toji
+JP: 嬉しかったわー。
+EN: I was so happy.
+[MW-14-03809] Kensuke
+JP: 嬉しかったな。
+EN: I was happy.
+[MW-14-03810] Kaworu
+JP: 嬉しかったんだ…。
+EN: I was happy...
+[MW-14-03811] Shinji / Hyuga / Kaji / Kensuke
+JP: ドキドキしたよ。
+EN: My heart was racing.
+[MW-14-03812] Asuka
+JP: ドキドキしちゃった！
+EN: My heart was pounding!
+[MW-14-03813] Rei / Hikari
+JP: ドキドキしたわ。
+EN: My heart was racing.
+[MW-14-03814] Misato
+JP: ドキドキしたわよ。
+EN: My heart was really racing.
+[MW-14-03815] Gendo
+JP: あの時は、胸が高鳴ったよ。
+EN: My heart was pounding back then.
+[MW-14-03816] Fuyutsuki
+JP: あの時は、胸の高鳴りを感じたよ。
+EN: I felt my heart leap back then. 
+[MW-14-03817] Ritsuko
+JP: ドキドキしたわ…。
+EN: My heart was racing...
+[MW-14-03818] Maya
+JP: ドキドキしちゃった…。
+EN: My heart went and raced...
+[MW-14-03819] Aoba / Kaworu
+JP: ドキドキしたよ…。
+EN: My heart was racing...
+[MW-14-03820] Toji
+JP: ドキドキしたわー。
+EN: My heart was racing away.
+[MW-14-03821] Shinji / Hyuga / Kaji
+JP: その時は、ムラムラしたよ。
+EN: It got me worked up at the time.
+[MW-14-03822] Asuka
+JP: その時は、ムラムラしちゃった。
+EN: It left me flustered then. 
+[MW-14-03823] Rei / Maya
+JP: その時は、ムラムラしたわ…。
+EN: It left me flustered then...
+[MW-14-03824] Misato
+JP: その時は、ムラムラした気分になったわ。
+EN: It left me worked up back then. 
+[MW-14-03825] Gendo
+JP: あの時は、何か込み上げるものを感じた…。
+EN: Something welled up in me then... 
+[MW-14-03826] Fuyutsuki
+JP: あの時は、込み上げる何かがあった…。
+EN: Something welled up back then... 
+[MW-14-03827] Ritsuko
+JP: その時は、ムラムラした気分になったの。
+EN: It left me restless back then. 
+[MW-14-03828] Aoba
+JP: その時は、ムラムラしてきたよ。
+EN: It started working me up. 
+[MW-14-03829] Hikari
+JP: その時は、何だかムラムラしたわ。
+EN: Somehow it left me flustered. 
+[MW-14-03830] Toji
+JP: その時は、ムラムラなったわー。
+EN: Got me worked up back then. 
+[MW-14-03831] Kensuke
+JP: その時は、ムラムラなっちゃったよ。
+EN: It got me worked up back then. 
+[MW-14-03832] Kaworu
+JP: その時は、何かムラムラとしたんだ。
+EN: Somehow it left me flustered. 
+[MW-14-03833] Shinji / Kaworu
+JP: 美味しかったよ。
+EN: It was delicious.
+[MW-14-03834] Asuka / Ritsuko
+JP: 美味しかったわよ。
+EN: It really was delicious.
+[MW-14-03835] Rei
+JP: 美味しかった…。
+EN: It was delicious...
+[MW-14-03836] Misato
+JP: 美味しかったわよ～。
+EN: It was so delicious~
+[MW-14-03837] Gendo / Fuyutsuki
+JP: あれは、美味かったな。
+EN: That was tasty.
+[MW-14-03838] Maya / Hikari
+JP: 美味しかったわ。
+EN: It was delicious.
+[MW-14-03839] Hyuga / Aoba
+JP: 美味かったよ。
+EN: It was tasty.
+[MW-14-03840] Kaji
+JP: あれ、美味かったなぁ。
+EN: That was delicious, wasn't it.
+[MW-14-03841] Toji
+JP: ウマかったわー。
+EN: It were dead tasty.
+[MW-14-03842] Kensuke
+JP: ウマかったよ！
+EN: It was tasty!
+[MW-14-03843] Shinji / Gendo / Fuyutsuki / Hyuga / Aoba / Kaji / Kensuke / Kaworu
+JP: 満足したよ。
+EN: I was satisfied.
+[MW-14-03844] Asuka / Misato / Maya
+JP: 満足したわ。
+EN: I was satisfied.
+[MW-14-03845] Rei / Ritsuko / Hikari
+JP: 満足だったわ。
+EN: I was satisfied.
+[MW-14-03846] Toji
+JP: 満足したわ～。
+EN: I was satisfied~
+[MW-14-03847] Shinji
+JP: 楽しかったな…。
+EN: That was fun...
+[MW-14-03848] Asuka
+JP: 楽しかったわ…。
+EN: That was fun...
+[MW-14-03849] Rei
+JP: 楽しかった…。
+EN: It was fun...
+[MW-14-03850] Misato
+JP: 楽しかったわぁ。
+EN: That was such fun.
+[MW-14-03851] Gendo / Fuyutsuki / Aoba / Kensuke / Kaworu
+JP: 楽しかったよ。
+EN: That was fun.
+[MW-14-03852] Ritsuko / Hikari
+JP: 楽しかったわ。
+EN: That was fun.
+[MW-14-03853] Maya
+JP: 楽しかったわね。
+EN: That was fun, wasn't it.
+[MW-14-03854] Hyuga / Kaji
+JP: 楽しかったな。
+EN: That was fun.
+[MW-14-03855] Toji
+JP: 楽しかったで。
+EN: It were good fun.
+[MW-14-03856] Shinji / Hyuga / Aoba / Kensuke / Kaworu
+JP: 気持ち良かったよ。
+EN: It felt good.
+[MW-14-03857] Asuka
+JP: 気持ち良かった～。
+EN: It felt so good~
+[MW-14-03858] Rei
+JP: 気持ち良かった…。
+EN: It felt good...
+[MW-14-03859] Misato
+JP: 気持ち良かったわ…。
+EN: It felt good...
+[MW-14-03860] Gendo
+JP: 気持ちが良いものだったな。
+EN: It was a pleasant thing.
+[MW-14-03861] Fuyutsuki
+JP: 気持ち良かったよ…。
+EN: It felt good...
+[MW-14-03862] Ritsuko / Maya / Hikari
+JP: 気持ち良かったわ。
+EN: It felt good.
+[MW-14-03863] Kaji
+JP: いや、気持ち良かったね。
+EN: No, that felt good.
+[MW-14-03864] Toji
+JP: 気持ち良かったわ～。
+EN: It felt so good~
+[MW-14-03865] Shinji / Kensuke / Kaworu
+JP: 恥ずかしかったよ。
+EN: That was embarrassing.
+[MW-14-03866] Asuka / Hikari
+JP: 恥ずかしかったわ…。
+EN: That was embarrassing...
+[MW-14-03867] Rei / Hyuga
+JP: 恥ずかしかった…。
+EN: It was embarrassing...
+[MW-14-03868] Misato
+JP: 恥ずかしかったわ～。
+EN: That was so embarrassing~
+[MW-14-03869] Gendo
+JP: 恥ずかしい思いをしたよ。
+EN: It was an embarrassing experience.
+[MW-14-03870] Fuyutsuki
+JP: 恥ずかしく思ったよ。
+EN: I felt embarrassed.
+[MW-14-03871] Ritsuko
+JP: 恥ずかしかったわ。
+EN: That was embarrassing.
+[MW-14-03872] Maya
+JP: 恥ずかしかったわよ。
+EN: That really was embarrassing.
+[MW-14-03873] Aoba
+JP: 恥ずかしかったよ…。
+EN: That was embarrassing...
+[MW-14-03874] Kaji
+JP: 恥ずかしかったな。
+EN: That was embarrassing.
+[MW-14-03875] Toji
+JP: 恥ずかしかったわー…。
+EN: That was so embarrassing...
+[MW-14-9291] Toji
+JP: 恥ずかしかったわー…。
+EN: When I bought juice from↵the vending machine, two↵came out for some reason.
+[MW-14-03876] Shinji / Gendo / Hyuga / Aoba / Kensuke / Kaworu
+JP: 感心したよ。
+EN: I was impressed.
+[MW-14-03877] Asuka / Rei / Ritsuko / Maya / Hikari
+JP: 感心したわ。
+EN: I was impressed.
+[MW-14-03878] Misato
+JP: 感心したわよ。
+EN: I really was impressed.
+[MW-14-03879] Fuyutsuki
+JP: 感心に思ったよ。
+EN: I found it admirable.
+[MW-14-03880] Kaji
+JP: いや、感心したよ。
+EN: No, I was impressed.
+[MW-14-03881] Toji
+JP: 感心したわー。
+EN: I was so impressed.
+[MW-14-03882] Shinji
+JP: やっぱり、好きだと思ったよ。
+EN: I do like them, I thought. 
+[MW-14-03883] Asuka
+JP: 改めて、スキだと思ったの。
+EN: It struck me again that I like them.
+[MW-14-03884] Rei
+JP: 改めて、好きだと、思ったの。
+EN: Again I felt I like them. 
+[MW-14-03885] Misato
+JP: 改めて、好きなんだって思ったわ。
+EN: Again I felt that I like them. 
+[MW-14-03886] Gendo
+JP: 改めて、好意を抱いている事がわかったよ。
+EN: I saw anew that I hold affection. 
+[MW-14-03887] Fuyutsuki
+JP: 改めて、好意を持っている事を認識したよ。
+EN: I recognized anew that I hold regard. 
+[MW-14-03888] Ritsuko
+JP: 改めて、好きなんだと感じたわ。
+EN: Once again I felt I like them.
+[MW-14-03889] Maya
+JP: 改めて、好きなんだって思ったの。
+EN: Again I felt that I like them. 
+[MW-14-03890] Hyuga
+JP: やっぱり、好きなんだって思ったよ。
+EN: I do like them after all. 
+[MW-14-03891] Aoba
+JP: 改めて、好きなんだなと思った…。
+EN: It hit me again, I like them... 
+[MW-14-03892] Kaji
+JP: 改めてさ、好きなんだなと、そう思ったよ。
+EN: Once again I thought that I like them. 
+[MW-14-03893] Hikari
+JP: やっぱり、好きなんだなって思ったの。
+EN: I do like them after all, I thought.
+[MW-14-03894] Toji
+JP: やっぱ、好きなんやって思った。
+EN: Reckon I do like 'em. 
+[MW-14-03895] Kensuke
+JP: 改めて、好きなんだって思ったんだ。
+EN: It hit me again that I like 'em. 
+[MW-14-03896] Kaworu
+JP: 改めて、好きって思ったんだ。
+EN: It struck me again that I like them.
+[MW-14-03897] Shinji
+JP: やっぱり僕、愛しているんだ…。
+EN: I really do love them... 
+[MW-14-03898] Asuka
+JP: やっぱり私、愛しちゃってるみたい。
+EN: Seems I really do love them. 
+[MW-14-03899] Rei
+JP: やっぱり、愛しているって、思うの。
+EN: I do think that I love them. 
+[MW-14-03900] Misato
+JP: やっぱり、愛してるみたい…。
+EN: Seems I really do love them.
+[MW-14-03901] Gendo
+JP: 改めて、愛しているのだと気がついた。
+EN: I saw anew that I love them. 
+[MW-14-03902] Fuyutsuki
+JP: 改めて、愛しているのだと思ったよ。
+EN: Again I thought that I love them. 
+[MW-14-03903] Ritsuko
+JP: やっぱり私、愛してるのよ…。
+EN: I really do love them after all...
+[MW-14-03904] Maya
+JP: やっぱり…、愛してるんです、私…。
+EN: I do... love them, after all... 
+[MW-14-03905] Hyuga
+JP: 僕、愛してるんだなって思いました。
+EN: I realized that I love them. 
+[MW-14-03906] Aoba
+JP: 俺、愛してるんだ…。
+EN: I'm in love...
+[MW-14-03907] Kaji
+JP: 俺、愛してるみたいだ。
+EN: Seems I'm in love.
+[MW-14-03908] Hikari
+JP: 私、すごく愛してるんだな…。
+EN: I really do love them... 
+[MW-14-03909] Toji
+JP: ワイ、やっぱ愛してしもうたみたいや。
+EN: Reckon I've fallen for 'em. 
+[MW-14-03910] Kensuke
+JP: 俺、やっぱ愛してるんだな…。
+EN: I really do love them after all...
+[MW-14-03911] Kaworu
+JP: 僕、愛してるんだ…、やっぱり。
+EN: I do love them... I really do.
+[MW-14-03912] Shinji
+JP: 大切にしたいと思ったよ…。
+EN: I wanted to treasure it...
+[MW-14-03913] Asuka
+JP: 大切にしたいって、思ったわ。
+EN: I wished to cherish it. 
+[MW-14-03914] Rei
+JP: 大切にしたいと思ったわ…。
+EN: I wanted to treasure it...
+[MW-14-03915] Misato
+JP: 大切にしたいと思ったの。
+EN: I wanted to treasure it.
+[MW-14-03916] Gendo
+JP: 大切にしたいと、そう思った…。
+EN: I wished to treasure it... 
+[MW-14-03917] Fuyutsuki
+JP: 大切にせねばと、そう思ったよ。
+EN: I felt it must be treasured. 
+[MW-14-03918] Ritsuko
+JP: 大切にしようと思ったわ。
+EN: I decided to treasure it.
+[MW-14-03919] Maya
+JP: 大切にしたいって、そう思ったわ。
+EN: I wanted to cherish it. 
+[MW-14-03920] Hyuga
+JP: 大切にしようと思ったよ。
+EN: I decided to treasure it.
+[MW-14-03921] Aoba
+JP: 大切にしたいと思ったよ。
+EN: I wanted to treasure it.
+[MW-14-03922] Kaji
+JP: 大切にしたい、そう思ったよ。
+EN: I want to treasure it, I thought.
+[MW-14-03923] Hikari
+JP: 大切にしようと思ったの。
+EN: I decided to treasure it.
+[MW-14-03924] Toji
+JP: 大切にしたいんや…。
+EN: I want to look after it...
+[MW-14-03925] Kensuke
+JP: 大切にしたいんだ。
+EN: I want to treasure it.
+[MW-14-03926] Kaworu
+JP: 大切にしたいと思ったんだ。
+EN: I wanted to treasure it.
+[MW-14-03927] Shinji
+JP: 安心したよ…。
+EN: I was relieved...
+[MW-14-03928] Asuka / Misato / Hyuga
+JP: 安心したわ…。
+EN: I was relieved...
+[MW-14-03929] Rei / Hikari
+JP: 安心したの…。
+EN: I was relieved...
+[MW-14-03930] Gendo / Ritsuko / Aoba / Kaji / Kensuke / Kaworu
+JP: 安心したよ。
+EN: I was relieved.
+[MW-14-03931] Fuyutsuki
+JP: 安心出来たよ。
+EN: I could relax.
+[MW-14-03932] Maya
+JP: 安心したわ。
+EN: I was relieved.
+[MW-14-03933] Toji
+JP: 安心したわー。
+EN: I was so relieved.
+[MW-14-03934] Shinji / Hyuga / Kaworu
+JP: だから、信じたんだ。
+EN: So I believed it.
+[MW-14-03935] Asuka / Misato / Maya / Hikari
+JP: だから、信じたの。
+EN: So I believed it.
+[MW-14-03936] Rei
+JP: だから、信じたわ…。
+EN: So I believed it...
+[MW-14-03937] Gendo / Fuyutsuki
+JP: だから、そう信じた。
+EN: So that's what I believed.
+[MW-14-03938] Ritsuko
+JP: だから、信じたのよ。
+EN: So I believed it.
+[MW-14-03939] Aoba
+JP: だから、信じたのさ。
+EN: So I believed it.
+[MW-14-03940] Kaji / Kensuke
+JP: だから、信じたよ。
+EN: So I believed it.
+[MW-14-03941] Toji
+JP: だから、信じたんや。
+EN: So I believed it.
+[MW-14-03942] Shinji / Gendo / Fuyutsuki / Hyuga / Aoba / Kensuke / Kaworu
+JP: 尊敬したよ。
+EN: I looked up to them.
+[MW-14-03943] Asuka
+JP: ソンケーしたわ。
+EN: I had respect for that.
+[MW-14-03944] Rei / Ritsuko / Maya / Hikari
+JP: 尊敬したわ。
+EN: I looked up to them.
+[MW-14-03945] Misato
+JP: 尊敬したわよ。
+EN: I really looked up to them.
+[MW-14-03946] Kaji
+JP: 尊敬したね。
+EN: I looked up to them.
+[MW-14-03947] Toji
+JP: 尊敬したわー。
+EN: I really looked up to them.
+[MW-14-03948] Shinji / Hyuga / Kensuke
+JP: だから、期待したんだ。
+EN: So I got my hopes up.
+[MW-14-03949] Asuka
+JP: それで、期待したのよ。
+EN: And so I got my hopes up.
+[MW-14-03950] Rei
+JP: だから、期待したわ。
+EN: So I got my hopes up.
+[MW-14-03951] Misato
+JP: だから、期待しちゃった。
+EN: So I went and got my hopes up.
+[MW-14-03952] Gendo / Kaworu
+JP: だから、期待したよ。
+EN: So I got my hopes up.
+[MW-14-03953] Fuyutsuki
+JP: それで、期待したよ。
+EN: And so I got my hopes up.
+[MW-14-03954] Ritsuko
+JP: それで、期待したわ。
+EN: And so I got my hopes up.
+[MW-14-03955] Maya
+JP: だから、期待したのよ。
+EN: So I got my hopes up.
+[MW-14-03956] Aoba
+JP: だから、期待したんだよ。
+EN: So I really got my hopes up.
+[MW-14-03957] Kaji
+JP: で、期待したんだよ。
+EN: And I got my hopes up.
+[MW-14-03958] Hikari
+JP: だから、期待したの。
+EN: So I got my hopes up.
+[MW-14-03959] Toji
+JP: せやから、期待したんよ。
+EN: That's why I got my hopes up.
+[MW-14-03960] Shinji
+JP: だから僕、いい気分だったよ。
+EN: So I was in a good mood. 
+[MW-14-03961] Asuka
+JP: イイ気分だったわ。
+EN: I was in a good mood.
+[MW-14-03962] Rei
+JP: いい気分になったわ。
+EN: It put me in a good mood.
+[MW-14-03963] Misato
+JP: それで、いい気分になったの。
+EN: And so my mood lifted. 
+[MW-14-03964] Gendo
+JP: いい気分だった。
+EN: It felt great.
+[MW-14-03965] Fuyutsuki
+JP: いい気分だったよ。
+EN: It felt great.
+[MW-14-03966] Ritsuko
+JP: それで、いい気分になったのよ。
+EN: And so my mood lifted. 
+[MW-14-03967] Maya
+JP: それで私、気分が良くなったわ。
+EN: And that lifted my mood. 
+[MW-14-03968] Hyuga
+JP: それでいい気分になったんだ。
+EN: And that put me in a good mood.
+[MW-14-03969] Aoba
+JP: ま、それでいい気分になったワケ。
+EN: So that put me in a good mood. 
+[MW-14-03970] Kaji
+JP: それで俺も、いい気分になってね。
+EN: And I felt good about it too. 
+[MW-14-03971] Hikari
+JP: それで私、いい気分になったの。
+EN: And it put me in a good mood. 
+[MW-14-03972] Toji
+JP: そいでワイ、ええ気分なったわー。
+EN: An' I were in a good mood. 
+[MW-14-03973] Kensuke
+JP: 俺、いーい気分だったよ。
+EN: Man, I was in a good mood.
+[MW-14-03974] Kaworu
+JP: それで僕、優越感を感じたんだ。
+EN: And I felt a sense of triumph.
+[MW-14-03975] Shinji / Aoba
+JP: でも、いつもの話だね。
+EN: But it's the usual story.
+[MW-14-03976] Asuka / Rei
+JP: でも、いつもの話ね。
+EN: But it's the usual story.
+[MW-14-03977] Misato
+JP: でも、こんなのいつもの話よね。
+EN: Still, this is the usual. 
+[MW-14-03978] Gendo
+JP: それ以外はないな、何も言う事は…。
+EN: Nothing else. Nothing to say... 
+[MW-14-03979] Fuyutsuki
+JP: 他に言う事は、ないな…。
+EN: Nothing else to say, really...
+[MW-14-03980] Ritsuko
+JP: まあ、普通の、いつもの事よね。
+EN: Well, the usual, as always. 
+[MW-14-03981] Maya
+JP: でも、いつもの普通の話よね。
+EN: But it's the usual, really. 
+[MW-14-03982] Hyuga
+JP: でも、いつもの話だな。
+EN: But it's the usual story.
+[MW-14-03983] Kaji
+JP: でも、いつもの事だよな。
+EN: But it's the usual, right.
+[MW-14-03984] Hikari
+JP: だけど、いつもの事ね。
+EN: But it's the usual, isn't it.
+[MW-14-03985] Toji
+JP: せやけど、いつもの事やな。
+EN: Still, it's the usual, innit.
+[MW-14-03986] Kensuke / Kaworu
+JP: だけど、いつもの事だね。
+EN: But it's the usual, isn't it.
+[MW-14-03987] Shinji / Gendo / Fuyutsuki / Hyuga / Kensuke / Kaworu
+JP: 驚いたよ。
+EN: I was surprised.
+[MW-14-03988] Asuka
+JP: 驚いたわよ～。
+EN: I was so surprised~
+[MW-14-03989] Rei / Maya / Hikari
+JP: 驚いたわ。
+EN: I was surprised.
+[MW-14-03990] Misato
+JP: ビックリしたわよ…。
+EN: That really startled me...
+[MW-14-03991] Ritsuko
+JP: 驚いたわよ。
+EN: I really was surprised.
+[MW-14-03992] Aoba
+JP: ビックリしたよ。
+EN: That startled me.
+[MW-14-03993] Kaji
+JP: 驚いたね。
+EN: I was surprised.
+[MW-14-03994] Toji
+JP: ビックラしたで～。
+EN: Gave me a right start~
+[MW-14-03995] Shinji
+JP: …その時は、困ったよ。
+EN: ...I was stuck, back then.
+[MW-14-03996] Asuka
+JP: あの時は、困ったわ。
+EN: I was at a loss back then.
+[MW-14-03997] Rei / Ritsuko / Maya
+JP: その時は、困ったわ。
+EN: I was stuck at the time.
+[MW-14-03998] Misato
+JP: その時は、困ったわ～。
+EN: I was stuck at the time~
+[MW-14-03999] Gendo
+JP: その時は、困ったよ…。
+EN: I was stuck at the time...
+[MW-14-04000] Fuyutsuki / Aoba / Kaworu
+JP: その時は、困ったよ。
+EN: I was stuck at the time.
+[MW-14-04001] Hyuga
+JP: あの時は、困ったよ。
+EN: I was at a loss back then.
+[MW-14-04002] Kaji
+JP: その時は、困ったね。
+EN: I was stuck at the time.
+[MW-14-04003] Hikari
+JP: その時は、困たわ。
+EN: I was stuck at the time.
+[MW-14-04004] Toji
+JP: その時は、困ったでぇ。
+EN: I were stuck at the time.
+[MW-14-04005] Kensuke
+JP: あン時は、困ったよ。
+EN: I was stuck back then.
+[MW-14-04006] Shinji / Gendo / Fuyutsuki / Hyuga / Aoba / Kensuke / Kaworu
+JP: あの時は、迷ったよ。
+EN: I hesitated back then.
+[MW-14-04007] Asuka / Toji
+JP: あの時は、迷ったわ～。
+EN: I really hesitated back then~
+[MW-14-04008] Rei
+JP: あの時は、迷ったわ…。
+EN: I hesitated back then...
+[MW-14-04009] Misato
+JP: あの時は、迷ったわね。
+EN: I did hesitate back then.
+[MW-14-04010] Ritsuko / Maya
+JP: あの時は、迷ったわ。
+EN: I hesitated back then.
+[MW-14-04011] Kaji
+JP: あの時は、迷ったね。
+EN: I hesitated back then.
+[MW-14-04012] Hikari
+JP: あの時は、迷ったのよ。
+EN: I hesitated back then, you know.
+[MW-14-04013] Shinji / Gendo / Fuyutsuki / Hyuga / Aoba / Kensuke / Kaworu
+JP: 緊張したよ。
+EN: I was tense.
+[MW-14-04014] Asuka / Rei / Misato / Ritsuko / Maya / Hikari
+JP: 緊張したわ。
+EN: I was tense.
+[MW-14-04015] Kaji
+JP: 緊張したね…。
+EN: I was tense...
+[MW-14-04016] Toji
+JP: 緊張したわー。
+EN: I was so tense.
+[MW-14-04017] Shinji
+JP: 心配だったよ。
+EN: I was worried.
+[MW-14-04018] Asuka / Rei
+JP: 心配したわ…。
+EN: I was worried...
+[MW-14-04019] Misato
+JP: …心配したのよ。
+EN: ...I was worried, you know.
+[MW-14-04020] Gendo / Fuyutsuki / Aoba
+JP: 心配したよ…。
+EN: I was worried...
+[MW-14-04021] Ritsuko / Hikari
+JP: 心配したわ。
+EN: I was worried.
+[MW-14-04022] Maya
+JP: 心配したのよ。
+EN: I was worried, you know.
+[MW-14-04023] Hyuga / Kaji / Kensuke / Kaworu
+JP: 心配したよ。
+EN: I was worried.
+[MW-14-04024] Toji
+JP: 心配したで…。
+EN: I were worried...
+[MW-14-04025] Shinji
+JP: いい気味だったよ。
+EN: Served them right.
+[MW-14-04026] Asuka
+JP: いい気味だったわ！
+EN: Served them right!
+[MW-14-04027] Rei
+JP: いい気味だわ…。
+EN: Serves them right...
+[MW-14-04028] Misato
+JP: いい気味だったわよ。
+EN: It served them right.
+[MW-14-04029] Gendo
+JP: いい気味だよ…。
+EN: Serves them right...
+[MW-14-04030] Fuyutsuki
+JP: いい気味だったな。
+EN: Served them right.
+[MW-14-04031] Ritsuko
+JP: いい気味だわ。
+EN: Serves them right.
+[MW-14-04032] Maya
+JP: いい気味なのよ…。
+EN: They had it coming...
+[MW-14-04033] Hyuga / Kaworu
+JP: いい気味だよ。
+EN: Serves them right.
+[MW-14-04034] Aoba
+JP: いい気味だぜ。
+EN: Serves 'em right.
+[MW-14-04035] Kaji
+JP: いい気味さ。
+EN: Serves them right.
+[MW-14-04036] Hikari
+JP: いい気味よ。
+EN: Serves them right.
+[MW-14-04037] Toji
+JP: エエ気味やわ。
+EN: Serves 'em right.
+[MW-14-04038] Kensuke
+JP: いい気味なんだよ。
+EN: They had it coming.
+[MW-14-04039] Shinji
+JP: 可哀相だったな…。
+EN: It was pitiful...
+[MW-14-04040] Asuka / Maya / Hikari
+JP: 可哀相だったわ。
+EN: It was pitiful.
+[MW-14-04041] Rei
+JP: 可哀相だと思ったわ。
+EN: I thought it pitiful.
+[MW-14-04042] Misato
+JP: ちょっと可哀相だったわ。
+EN: It was a little pitiful.
+[MW-14-04043] Gendo / Hyuga / Kaji
+JP: 可哀相だったな。
+EN: It was pitiful.
+[MW-14-04044] Fuyutsuki / Kensuke / Kaworu
+JP: 可哀相だったよ。
+EN: It was pitiful.
+[MW-14-04045] Ritsuko
+JP: 可哀相だったわよ。
+EN: It really was pitiful.
+[MW-14-04046] Aoba
+JP: 可哀相だった…。
+EN: It was pitiful...
+[MW-14-04047] Toji
+JP: 可哀相やったわ。
+EN: It were pitiful.
+[MW-14-04049] Asuka
+JP: 何か、ぎこちなかったみたい。
+EN: It seemed somehow awkward. 
+[MW-14-04050] Rei
+JP: 何か、ぎこちないような感じだった…。
+EN: It felt somehow awkward... 
+[MW-14-04051] Misato
+JP: 何か、ぎこちない感じでね…。
+EN: It felt somehow awkward... 
+[MW-14-04052] Gendo
+JP: 何か、不自然な感じだったが…。
+EN: Something felt unnatural... 
+[MW-14-04053] Fuyutsuki
+JP: 何かな、不自然な様子だったよ。
+EN: Somehow they seemed unnatural.
+[MW-14-04054] Ritsuko
+JP: 何か、ぎこちなさそうだったわ。
+EN: It seemed somehow awkward. 
+[MW-14-04055] Maya
+JP: 何か、ぎこちない様子だったわ。
+EN: They seemed rather awkward. 
+[MW-14-04056] Hyuga
+JP: 何か、ぎこちない様子だったよ。
+EN: They seemed somehow awkward. 
+[MW-14-04057] Aoba
+JP: 何か、ぎこちない様子だったな。
+EN: Seemed kinda awkward, that. 
+[MW-14-04058] Kaji
+JP: 何か、ぎこちなかったね。
+EN: It was somehow awkward.
+[MW-14-04059] Hikari
+JP: 何か、ぎこちないみたい。
+EN: Somehow it seems awkward.
+[MW-14-04060] Toji
+JP: 何や、ぎこちない感じやったわ。
+EN: Felt awkward, somehow. 
+[MW-14-04061] Kensuke
+JP: 何か、ぎこちないって感じだったよ。
+EN: It felt kinda awkward, that. 
+[MW-14-04062] Kaworu
+JP: 何か、ぎこちない感じだった…。
+EN: It felt somehow awkward... 
+[MW-14-04063] Shinji
+JP: でも、どうでもよかったよ。
+EN: But it didn't matter anyway.
+[MW-14-04064] Asuka
+JP: けど、どうでもいい事だわ。
+EN: but it doesn't matter.
+[MW-14-04066] Misato
+JP: でも、どーでもいいわよね。
+EN: But whatever, right?
+[MW-14-04067] Gendo
+JP: どうでもいい事だがね…。
+EN: Not that it matters...
+[MW-14-04068] Fuyutsuki
+JP: …どうでもいい事だよ。
+EN: ...It really doesn't matter.
+[MW-14-04069] Ritsuko
+JP: けれども、どうでもいい事よ。
+EN: Still, it doesn't matter at all.
+[MW-14-04070] Maya
+JP: でも、どうでもいいわ。
+EN: But it doesn't matter.
+[MW-14-04071] Hyuga
+JP: けど、どーでもいいや。
+EN: but whatever, really.
+[MW-14-04072] Aoba
+JP: …どうでもいい事さ。
+EN: ...It doesn't matter either way.
+[MW-14-04073] Kaji
+JP: どうでもいい事だよ。
+EN: It doesn't matter.
+[MW-14-04074] Hikari
+JP: どうでもいいのよ。
+EN: It doesn't matter.
+[MW-14-04075] Toji
+JP: せやけど、どうでもええよな。
+EN: Still, it don't matter much.
+[MW-14-04076] Kensuke
+JP: どうでもいいと思うんだ。
+EN: I think it doesn't matter.
+[MW-14-04077] Kaworu
+JP: どうでもいいと思ったよ。
+EN: I thought it didn't matter.
+[MW-14-04078] Shinji / Hyuga / Kaworu
+JP: …どうしたんだろう？
+EN: ...What happened, I wonder?
+[MW-14-04079] Asuka / Misato / Maya
+JP: …どうしたのかしらね？
+EN: ...I wonder what happened?
+[MW-14-04080] Rei / Ritsuko / Hikari
+JP: …どうしたのかしら？
+EN: ...I wonder what's wrong?
+[MW-14-04081] Gendo / Fuyutsuki
+JP: …どうしたのだろうな。
+EN: ...I wonder what happened.
+[MW-14-04082] Aoba
+JP: …どうしたんだろ？
+EN: ...What's up with that?
+[MW-14-04083] Kaji
+JP: …どうしたんだろうな？
+EN: ...What do you suppose happened?
+[MW-14-04084] Toji
+JP: …どないしたんやろ？
+EN: ...What's gone on there?
+[MW-14-04085] Kensuke
+JP: …どうしたのかな？
+EN: ...I wonder what's up?
+[MW-14-04086] Shinji
+JP: よくわかんなかったよ。
+EN: I didn't get it at all.
+[MW-14-04087] Asuka
+JP: よくわかんなかったわ。
+EN: I didn't get it at all.
+[MW-14-04088] Rei
+JP: よく、わからなかったわ。
+EN: I didn't really understand.
+[MW-14-04089] Misato
+JP: よくわかんなかったわよ。
+EN: I really didn't get it.
+[MW-14-04090] Gendo
+JP: あまり、わからなかったな。
+EN: I didn't really get it.
+[MW-14-04091] Fuyutsuki
+JP: よく理解出来なかったよ。
+EN: I couldn't quite grasp it.
+[MW-14-04092] Ritsuko
+JP: よく理解出来なかったわ。
+EN: I couldn't quite grasp it.
+[MW-14-04093] Maya
+JP: よくわかんなかったわ…。
+EN: I didn't get it at all...
+[MW-14-04094] Hyuga
+JP: よくわからなかったよ。
+EN: I didn't really understand.
+[MW-14-04095] Aoba
+JP: よくわかんなかったよ…。
+EN: I didn't get it at all...
+[MW-14-04096] Kaji / Kensuke
+JP: よく、わからなかったよ…。
+EN: I didn't really understand...
+[MW-14-04097] Hikari
+JP: よくわからなかったわ…。
+EN: I didn't really understand...
+[MW-14-04098] Toji
+JP: よう、わからへんかったわ…。
+EN: I couldn't make head nor tail of it...
+[MW-14-04099] Kaworu
+JP: よく理解出来なかったよ…。
+EN: I couldn't quite grasp it...
+[MW-14-04100] Shinji / Gendo / Fuyutsuki / Hyuga / Aoba / Kaji / Kensuke / Kaworu
+JP: だから、怒ったよ。
+EN: So I got angry.
+[MW-14-04101] Asuka / Hikari
+JP: だから、怒ったわよ。
+EN: So I got angry.
+[MW-14-04102] Rei
+JP: だから、怒ったの。
+EN: So I got angry.
+[MW-14-04103] Misato
+JP: だから、怒ったわ！
+EN: So I got angry!
+[MW-14-04104] Ritsuko
+JP: だから、怒ったのよ。
+EN: So I got angry, you know.
+[MW-14-04105] Maya
+JP: だから、怒ったわ。
+EN: So I got angry.
+[MW-14-04106] Toji
+JP: せやから、怒ったっちゅうねん！
+EN: So I lost me rag, right! 
+[MW-14-04107] Shinji / Hyuga / Aoba / Kaji / Hikari / Kaworu
+JP: 不快だったよ。
+EN: It was unpleasant.
+[MW-14-04108] Asuka / Ritsuko
+JP: 不快だったわ…。
+EN: It was unpleasant...
+[MW-14-04109] Rei
+JP: 不快だった…。
+EN: It was unpleasant...
+[MW-14-04110] Misato / Maya
+JP: 不快だったわ。
+EN: It was unpleasant.
+[MW-14-04111] Gendo
+JP: …不快だった。
+EN: ...It was unpleasant.
+[MW-14-04112] Fuyutsuki
+JP: 不快に思ったよ。
+EN: I found it unpleasant.
+[MW-14-04113] Toji
+JP: 不快やったわー。
+EN: That were unpleasant.
+[MW-14-04114] Kensuke
+JP: 不快だったね。
+EN: It was unpleasant.
+[MW-14-04115] Shinji
+JP: 疲れたよ…。
+EN: I'm worn out...
+[MW-14-04116] Asuka / Ritsuko / Maya / Hikari
+JP: 疲れたわ…。
+EN: I'm worn out...
+[MW-14-04117] Rei
+JP: 疲れた…。
+EN: I'm worn out...
+[MW-14-04118] Misato
+JP: 疲れたわー…。
+EN: I'm so worn out...
+[MW-14-04119] Gendo / Fuyutsuki
+JP: …疲れたよ。
+EN: ...I'm worn out.
+[MW-14-04120] Hyuga / Aoba / Kaji / Kensuke / Kaworu
+JP: 疲れたよ。
+EN: I'm worn out.
+[MW-14-04121] Toji
+JP: 疲れたでー…。
+EN: I'm dead worn out...
+[MW-14-04122] Shinji / Kaji
+JP: 腹が立ったよ。
+EN: It made me angry.
+[MW-14-04123] Asuka / Ritsuko
+JP: 腹が立ったわ！
+EN: It made me angry!
+[MW-14-04124] Rei
+JP: 腹立たしかったわ。
+EN: It was infuriating.
+[MW-14-04125] Misato
+JP: 腹立つわー！！
+EN: It's infuriating!!
+[MW-14-04126] Gendo
+JP: 腹が立ったよ…。
+EN: It made me angry...
+[MW-14-04127] Fuyutsuki
+JP: 腹立たしかったよ。
+EN: It was infuriating.
+[MW-14-04128] Maya
+JP: 腹が立ったわ！！
+EN: It made me angry!!
+[MW-14-04129] Hyuga
+JP: 腹立つよ、なぁ…。
+EN: It's infuriating, isn't it...
+[MW-14-04130] Aoba
+JP: あー、腹立つ！！
+EN: Ugh, that makes me mad!!
+[MW-14-04131] Hikari
+JP: 腹が立ったわよ！！
+EN: It made me so angry!!
+[MW-14-04132] Toji
+JP: 腹立ったっちゅうねん！！
+EN: It made me dead angry, I tell you!!
+[MW-14-04133] Kensuke
+JP: 腹が立ったよ！
+EN: It made me angry!
+[MW-14-04134] Kaworu
+JP: 腹立たしかったよ…。
+EN: It was infuriating...
+[MW-14-04135] Shinji / Rei
+JP: 哀しかった…。
+EN: It was sad...
+[MW-14-04136] Asuka / Misato / Ritsuko / Maya / Kaworu
+JP: 哀しかったわ。
+EN: It was sad.
+[MW-14-04137] Gendo
+JP: 哀しくなったよ…。
+EN: It made me sad...
+[MW-14-04138] Fuyutsuki / Kensuke
+JP: 哀しかったよ。
+EN: It was sad.
+[MW-14-04139] Hyuga
+JP: 哀しくなったよ。
+EN: It made me sad.
+[MW-14-04140] Aoba
+JP: 哀しかったな…。
+EN: It was sad...
+[MW-14-04141] Kaji
+JP: 哀しかったね…。
+EN: It was sad...
+[MW-14-04142] Hikari
+JP: 哀しかったわ…。
+EN: It was sad...
+[MW-14-04143] Toji
+JP: 哀しかったわー…。
+EN: It was so sad...
+[MW-14-04144] Shinji
+JP: いやらしいかったよ。
+EN: That was indecent.
+[MW-14-04145] Asuka
+JP: ヤラシかったわ～。
+EN: That was lewd~
+[MW-14-04146] Rei
+JP: いやらしいと思ったわ。
+EN: I thought it was indecent.
+[MW-14-04147] Misato
+JP: ヤラシかったわよ…。
+EN: That was lewd...
+[MW-14-04148] Gendo
+JP: みだらな様子だった…。
+EN: It was an obscene sight...
+[MW-14-9289] Gendo
+JP: みだらな様子だった…。
+EN: No, it's best you know nothing.↵Stop this foolishness.
+[MW-14-04149] Fuyutsuki
+JP: みだりがわしかった。
+EN: It was indecent.
+[MW-14-04150] Ritsuko
+JP: いやらしかったわよ。
+EN: That was truly indecent.
+[MW-14-04151] Maya
+JP: いやらしかったわ。
+EN: That was indecent.
+[MW-14-04152] Hyuga
+JP: いやらしかったな。
+EN: That was indecent.
+[MW-14-04153] Aoba
+JP: もう、ヤラシーんだよ。
+EN: Honestly, it's so lewd.
+[MW-14-04154] Kaji
+JP: いやらしかったなぁ…。
+EN: That was pretty indecent...
+[MW-14-04155] Hikari
+JP: いやらし、…かったわ。
+EN: That was... indecent.
+[MW-14-04156] Toji
+JP: ヤラシかったわー。
+EN: That were lewd.
+[MW-14-04157] Kensuke
+JP: いやらしかったよ！
+EN: That was indecent!
+[MW-14-04158] Kaworu
+JP: いやらしかったんだよ…。
+EN: It was indecent, I tell you...
+[MW-14-04159] Shinji / Gendo / Kensuke / Kaworu
+JP: 気分が悪くなったよ。
+EN: It made me feel ill.
+[MW-14-04160] Asuka
+JP: 気分、悪くなったわ。
+EN: It made me feel ill.
+[MW-14-04161] Rei / Hikari
+JP: 気分が悪くなったわ。
+EN: It made me feel ill.
+[MW-14-04162] Misato / Ritsuko / Maya
+JP: 気分が悪くなったわよ。
+EN: It really made me feel ill.
+[MW-14-04163] Fuyutsuki
+JP: 気分を害したよ。
+EN: It put me in a foul mood.
+[MW-14-04164] Hyuga / Kaji
+JP: 気分悪くなったよ。
+EN: It made me feel ill.
+[MW-14-04165] Aoba
+JP: 気分悪くなったよ！
+EN: It made me feel ill!
+[MW-14-04166] Toji
+JP: 気分、悪なったわ。
+EN: It made me feel ill.
+[MW-14-04167] Shinji
+JP: …まずかったよ。
+EN: ...It tasted bad, that.
+[MW-14-04168] Asuka
+JP: …マズかったわ。
+EN: ...It tasted awful.
+[MW-14-04169] Rei
+JP: …まずかった。
+EN: ...It tasted bad.
+[MW-14-04170] Misato
+JP: マズかったわ。
+EN: It tasted awful.
+[MW-14-04171] Gendo
+JP: 美味くはなかった。
+EN: It wasn't tasty.
+[MW-14-04172] Fuyutsuki
+JP: 美味くも何ともなかった。
+EN: It wasn't the least bit tasty.
+[MW-14-04173] Ritsuko
+JP: まずかったわ。
+EN: It tasted bad.
+[MW-14-04174] Maya
+JP: まずかったわ…。
+EN: It tasted bad...
+[MW-14-04175] Hyuga
+JP: まずかったよ。
+EN: It tasted bad.
+[MW-14-04176] Aoba
+JP: ありゃ、マズかったぜ…。
+EN: Man, that tasted awful...
+[MW-14-04177] Kaji
+JP: まずかったな…。
+EN: It tasted bad...
+[MW-14-04178] Hikari
+JP: まずかったのよ…。
+EN: It tasted bad, you know...
+[MW-14-04179] Toji
+JP: マズかったでー…。
+EN: That were rotten...
+[MW-14-04180] Kensuke
+JP: マズかったよ。
+EN: It tasted awful.
+[MW-14-04181] Kaworu
+JP: 美味しくなかったよ。
+EN: It wasn't delicious.
+[MW-14-04182] Shinji / Hyuga / Kaji
+JP: 不満だったよ。
+EN: I was dissatisfied.
+[MW-14-04183] Asuka / Rei / Ritsuko / Maya / Hikari
+JP: 不満だったわ。
+EN: I was dissatisfied.
+[MW-14-04184] Misato
+JP: 不満に思ったわ。
+EN: I felt dissatisfied.
+[MW-14-04185] Gendo
+JP: 不満に思ったよ。
+EN: I felt dissatisfied.
+[MW-14-04186] Fuyutsuki
+JP: 不満を感じたよ。
+EN: I felt dissatisfied.
+[MW-14-04187] Aoba / Kensuke
+JP: 不満だったね。
+EN: I was dissatisfied.
+[MW-14-04188] Toji
+JP: 不満やったわ。
+EN: I weren't satisfied.
+[MW-14-04189] Kaworu
+JP: 不満だったな。
+EN: I was dissatisfied.
+[MW-14-04190] Shinji
+JP: つまんなかったな。
+EN: That was boring.
+[MW-14-04191] Asuka
+JP: つまんなかったわ…。
+EN: That was boring...
+[MW-14-04192] Rei / Hikari
+JP: 面白くなかったわ。
+EN: It wasn't fun.
+[MW-14-04193] Misato
+JP: つまらなかったわよ。
+EN: That was truly dull.
+[MW-14-04194] Gendo
+JP: つまらん事だ。
+EN: It's a trivial thing.
+[MW-14-04195] Fuyutsuki
+JP: つまらん話だよ。
+EN: It's a dull story.
+[MW-14-04196] Ritsuko / Maya
+JP: つまらなかったわ。
+EN: That was dull.
+[MW-14-04197] Hyuga / Kaji
+JP: つまらなかったな。
+EN: That was dull.
+[MW-14-04198] Aoba
+JP: つまんなかったよ。
+EN: That was boring.
+[MW-14-04199] Toji
+JP: つまらんかったわー。
+EN: That were dead dull.
+[MW-14-04200] Kensuke / Kaworu
+JP: つまらなかったよ。
+EN: That was dull.
+[MW-14-04201] Shinji / Aoba / Kensuke / Kaworu
+JP: 気持ち悪かったよ。
+EN: That was revolting.
+[MW-14-04202] Asuka / Misato / Ritsuko / Maya
+JP: 気持ち悪かったわ。
+EN: That was revolting.
+[MW-14-04203] Rei
+JP: 気持ち悪かった…。
+EN: It was revolting...
+[MW-14-04204] Gendo
+JP: 気味が悪かったな。
+EN: It was creepy.
+[MW-14-04205] Fuyutsuki / Hyuga
+JP: 気持ちが悪かったよ。
+EN: It was revolting.
+[MW-14-04206] Kaji
+JP: 気持ち悪かったな。
+EN: That was revolting.
+[MW-14-04207] Hikari
+JP: 気持ち悪かったわ…。
+EN: That was revolting...
+[MW-14-04208] Toji
+JP: 気持ち悪かったで…。
+EN: That were gross...
+[MW-14-04209] Shinji
+JP: 死にたい気分になったよ。
+EN: I felt like I wanted to die.
+[MW-14-04210] Asuka
+JP: 死にたくなったわ。
+EN: It made me want to die.
+[MW-14-04211] Rei
+JP: 死にたいと思ったわ。
+EN: I felt like dying.
+[MW-14-04212] Misato
+JP: 死にたくなったわよ！
+EN: It made me want to die!
+[MW-14-04213] Gendo
+JP: 死のうと思ったよ。
+EN: I thought about dying.
+[MW-14-04214] Fuyutsuki
+JP: 死んでしまおうと思ったよ。
+EN: I thought about ending it.
+[MW-14-04215] Ritsuko
+JP: 死んでしまおうかしらって、思ったわ。
+EN: I wondered if I should just die. 
+[MW-14-9290] Ritsuko
+JP: 死んでしまおうかしらって、思ったわ。
+EN: I got hold of that info...
+[MW-14-04216] Maya
+JP: 死んでしまおうと思ったわ。
+EN: I thought about ending it.
+[MW-14-04217] Hyuga
+JP: 死んじまおうかなって思ったよ。
+EN: I thought I might just die. 
+[MW-14-04218] Aoba
+JP: もう、死んじまおうかなって思った。
+EN: I thought maybe I should die. 
+[MW-14-04219] Kaji
+JP: 死んだ方がいいと思ったよ。
+EN: I thought I'd be better off dead.
+[MW-14-04220] Hikari
+JP: 死のうと思ったわ。
+EN: I thought about dying.
+[MW-14-04221] Toji
+JP: もう、死んだろうかなって思ったわ。
+EN: Thought I might just die. 
+[MW-14-04222] Kensuke
+JP: 死んじゃおっかなって、思った…。
+EN: Thought maybe I'd just die... 
+[MW-14-04223] Kaworu
+JP: もう、死のうかと思ったよ。
+EN: I honestly thought of dying.
+[MW-14-04224] Shinji / Gendo / Fuyutsuki / Hyuga / Aoba / Kaji / Hikari / Kensuke / Kaworu
+JP: 呆れたよ。
+EN: I was appalled.
+[MW-14-04225] Asuka
+JP: 呆れたわよ。
+EN: I really was appalled.
+[MW-14-04226] Rei
+JP: 呆れたわ…。
+EN: I was appalled...
+[MW-14-04227] Misato
+JP: 呆れたわよー。
+EN: I was so appalled.
+[MW-14-04228] Ritsuko / Maya
+JP: 呆れたわ。
+EN: I was appalled.
+[MW-14-04229] Toji
+JP: 呆れたわー。
+EN: I was so appalled.
+[MW-14-04230] Shinji
+JP: 僕、嫌いなんだ…。
+EN: I don't like them...
+[MW-14-04231] Asuka
+JP: 私、嫌いなのよね。
+EN: I don't like them, you know.
+[MW-14-04232] Rei / Maya
+JP: 私、嫌いなの。
+EN: I don't like them.
+[MW-14-04233] Misato
+JP: 私、嫌いだわ。
+EN: I don't like them.
+[MW-14-04234] Gendo
+JP: 嫌いなんだ…。
+EN: I don't like them...
+[MW-14-04235] Fuyutsuki
+JP: 嫌いなんだよ。
+EN: I really don't like them.
+[MW-14-04236] Ritsuko
+JP: 私、嫌いよ。
+EN: I don't like them.
+[MW-14-04237] Hyuga
+JP: 僕、嫌いなんだよ。
+EN: I really don't like them.
+[MW-14-04238] Aoba
+JP: 俺、嫌いなんだよね。
+EN: I don't like them, you know.
+[MW-14-04239] Kaji
+JP: 俺、嫌いなんだよ。
+EN: I really don't like them.
+[MW-14-04240] Hikari
+JP: 私、嫌いなのよ。
+EN: I really don't like them.
+[MW-14-04241] Toji
+JP: ワイ、嫌いやわ。
+EN: I don't like that, me.
+[MW-14-04242] Kensuke
+JP: 俺、嫌いなんだ。
+EN: I don't like them.
+[MW-14-04243] Kaworu
+JP: 僕、嫌いなんだ。
+EN: I don't like them.
+[MW-14-04244] Shinji / Gendo / Kaworu
+JP: 憎かった…。
+EN: I hated them...
+[MW-14-04245] Asuka
+JP: 憎かったわ…。
+EN: I hated them...
+[MW-14-04246] Rei
+JP: 憎いかった…。
+EN: I hated them...
+[MW-14-04247] Misato
+JP: 憎かったの…。
+EN: I hated them...
+[MW-14-04248] Fuyutsuki
+JP: 憎かったよ…。
+EN: I hated them...
+[MW-14-04249] Ritsuko
+JP: 憎いと思ったわ。
+EN: I felt hatred for them.
+[MW-14-04250] Maya / Hikari
+JP: 憎かったわ。
+EN: I hated them.
+[MW-14-04251] Hyuga / Kaji / Kensuke
+JP: 憎かったよ。
+EN: I hated them.
+[MW-14-04252] Aoba
+JP: 憎かったな…。
+EN: I hated them...
+[MW-14-04253] Toji
+JP: 憎かったんや…。
+EN: I hated them...
+[MW-14-04254] Shinji
+JP: あんなのいらないよ。
+EN: I don't need that.
+[MW-14-04255] Asuka
+JP: あんなの、いらないもん。
+EN: I don't want that.
+[MW-14-04256] Rei
+JP: あんなもの、いらない。
+EN: I don't need such a thing.
+[MW-14-04257] Misato
+JP: あんなもの、いらないわ。
+EN: I don't need such a thing.
+[MW-14-04258] Gendo / Fuyutsuki
+JP: あんなものは、要らん。
+EN: I have no need for that.
+[MW-14-04259] Ritsuko
+JP: あんなの、いらないわよ。
+EN: I don't need something like that.
+[MW-14-04260] Maya
+JP: あんなもの、いらないわよ。
+EN: I really don't need such a thing.
+[MW-14-04261] Hyuga / Kaji / Kaworu
+JP: あんなの、いらないよ。
+EN: I don't need that.
+[MW-14-04262] Aoba
+JP: あんなの、いらねーよ。
+EN: I don't want that junk.
+[MW-14-04263] Hikari
+JP: あんなの、いらないわ。
+EN: I don't need that.
+[MW-14-04264] Toji
+JP: あんなん、いらんわ。
+EN: I don't need that.
+[MW-14-04265] Kensuke
+JP: あんなの、いらねぇよ。
+EN: I don't need that junk.
+[MW-14-04266] Shinji / Hyuga / Kensuke
+JP: 不安だったよ。
+EN: I was uneasy.
+[MW-14-04267] Asuka / Maya
+JP: 不安になったわ。
+EN: I grew uneasy.
+[MW-14-04268] Rei
+JP: 不安になったわ…。
+EN: I grew uneasy...
+[MW-14-04269] Misato
+JP: 不安だったわ。
+EN: I was uneasy.
+[MW-14-04270] Gendo / Fuyutsuki
+JP: 何か、不安を感じたよ。
+EN: Somehow I felt uneasy.
+[MW-14-04271] Ritsuko
+JP: 何かね、不安になったわ。
+EN: Somehow I grew uneasy.
+[MW-14-04272] Aoba / Kaji / Kaworu
+JP: 不安になったよ。
+EN: I grew uneasy.
+[MW-14-04273] Hikari
+JP: 不安になったの…。
+EN: I grew uneasy...
+[MW-14-04274] Toji
+JP: 不安になったわー。
+EN: I grew so uneasy.
+[MW-14-04275] Shinji / Hyuga / Aoba / Kaji / Kensuke / Kaworu
+JP: 信じられないよ。
+EN: I can't believe it.
+[MW-14-04276] Asuka / Ritsuko
+JP: 信じられないわ…。
+EN: I can't believe it...
+[MW-14-04277] Rei
+JP: 信じられない…。
+EN: I can't believe it...
+[MW-14-04278] Misato
+JP: 信じられないわよ…。
+EN: I really can't believe it...
+[MW-14-04279] Gendo / Fuyutsuki
+JP: 信じられんよ…。
+EN: I can't believe it...
+[MW-14-04280] Maya
+JP: 信じられないわよ。
+EN: I really can't believe it.
+[MW-14-04281] Hikari
+JP: 信じられないわ。
+EN: I can't believe it.
+[MW-14-04282] Toji
+JP: 信じられへんわ。
+EN: I can't believe it.
+[MW-14-04283] Shinji / Gendo / Fuyutsuki / Hyuga / Aoba / Kaji / Kensuke / Kaworu
+JP: 軽蔑したよ。
+EN: I despised it.
+[MW-14-04284] Asuka
+JP: …軽蔑したわ。
+EN: ...I despised it.
+[MW-14-04285] Rei / Toji
+JP: 軽蔑したわ…。
+EN: I despised it...
+[MW-14-04286] Misato
+JP: 軽蔑したわよ。
+EN: I really despised it.
+[MW-14-04287] Ritsuko / Maya / Hikari
+JP: 軽蔑したわ。
+EN: I despised it.
+[MW-14-04288] Shinji / Hyuga / Aoba / Kensuke / Kaworu
+JP: がっかりしたよ。
+EN: I was let down.
+[MW-14-04289] Asuka / Maya
+JP: がっかりしたわ。
+EN: I was let down.
+[MW-14-04290] Rei
+JP: かっかりしたの…。
+EN: I was let down...
+[MW-14-04291] Misato
+JP: ガッカリよ。
+EN: What a letdown.
+[MW-14-04292] Gendo / Fuyutsuki
+JP: 失望したよ。
+EN: I was disappointed.
+[MW-14-04293] Ritsuko
+JP: がっかりしたわよ。
+EN: I was really let down.
+[MW-14-04294] Kaji
+JP: がっかりさ、もう。
+EN: What a letdown, honestly.
+[MW-14-04295] Hikari
+JP: がっかりしたわ…。
+EN: I was let down...
+[MW-14-04296] Toji
+JP: がっかりやわ。
+EN: What a letdown.
+[MW-14-04297] Shinji / Fuyutsuki / Hyuga / Aoba / Kaji / Kensuke / Kaworu
+JP: 悔しかったよ。
+EN: It was frustrating.
+[MW-14-04298] Asuka
+JP: …悔しかったわ。
+EN: ...It was frustrating.
+[MW-14-04299] Rei / Gendo / Maya
+JP: 悔しかった…。
+EN: It was frustrating...
+[MW-14-04300] Misato / Ritsuko / Hikari
+JP: 悔しかったわ。
+EN: It was frustrating.
+[MW-14-04301] Toji
+JP: 悔しかったわー。
+EN: It was so frustrating.
+[MW-14-04302] Shinji
+JP: スカっとしたよ。
+EN: That was satisfying.
+[MW-14-04303] Asuka
+JP: スカッとしたわ～。
+EN: That was satisfying~
+[MW-14-04304] Rei
+JP: 爽快だった…。
+EN: It was refreshing...
+[MW-14-04305] Misato
+JP: スカーッとしたわ。
+EN: That was so satisfying.
+[MW-14-04306] Gendo
+JP: 爽快だった。
+EN: It was refreshing.
+[MW-14-04307] Fuyutsuki
+JP: 爽快だったよ。
+EN: It was refreshing.
+[MW-14-04308] Ritsuko / Maya / Hikari / Toji
+JP: スカッとしたわ。
+EN: That was satisfying.
+[MW-14-04309] Hyuga / Aoba / Kaji / Kensuke / Kaworu
+JP: スカッとしたよ。
+EN: That was satisfying.
+[MW-14-04310] Shinji
+JP: 痛かったよ…。
+EN: That hurt...
+[MW-14-04311] Asuka / Ritsuko / Hikari
+JP: 痛かったわ。
+EN: That hurt.
+[MW-14-04312] Rei
+JP: 痛かった…。
+EN: That hurt...
+[MW-14-04313] Misato
+JP: 痛かったわよ。
+EN: That really hurt.
+[MW-14-04314] Gendo
+JP: 痛かったな…。
+EN: That hurt...
+[MW-14-04315] Fuyutsuki
+JP: いや、痛かった。
+EN: No, that hurt.
+[MW-14-04316] Maya
+JP: 痛かったのよ。
+EN: That hurt, you know.
+[MW-14-04317] Hyuga / Aoba / Kaji / Kensuke
+JP: 痛かったよ。
+EN: That hurt.
+[MW-14-04318] Toji
+JP: 痛かったわー。
+EN: That hurt so much.
+[MW-14-04319] Kaworu
+JP: 痛かったんだ。
+EN: That really hurt.
+[MW-14-04320] Shinji
+JP: 恐かったよ…。
+EN: I was frightened...
+[MW-14-04321] Asuka / Toji
+JP: 恐かったわ。
+EN: I was frightened.
+[MW-14-04322] Rei
+JP: 恐いと思った…。
+EN: I found it frightening...
+[MW-14-04323] Misato / Hikari
+JP: 恐かったわ…。
+EN: I was frightened...
+[MW-14-04324] Gendo
+JP: 恐怖を感じた…。
+EN: I felt terror...
+[MW-14-04325] Fuyutsuki
+JP: 恐ろしかった…。
+EN: It was terrifying...
+[MW-14-04326] Ritsuko
+JP: 恐ろしいと思ったわ。
+EN: I found it terrifying.
+[MW-14-04327] Maya / Aoba
+JP: 恐かった…。
+EN: I was frightened...
+[MW-14-04328] Hyuga
+JP: 恐かったよ。
+EN: I was frightened.
+[MW-14-04329] Kaji
+JP: 恐怖を感じたよ。
+EN: I felt terror.
+[MW-14-04330] Kensuke
+JP: 恐かったんだよ。
+EN: I really was frightened.
+[MW-14-04331] Kaworu
+JP: 恐ろしかったよ…。
+EN: It was terrifying...
+[MW-14-04332] Shinji
+JP: やる気になったんだ。
+EN: It got me motivated.
+[MW-14-04333] Asuka
+JP: やってやろうって気になったの。
+EN: I felt like having a go. 
+[MW-14-04334] Rei
+JP: 闘争心が沸いたの。
+EN: My fighting spirit welled up.
+[MW-14-04335] Misato
+JP: ヤル気が出たわ。
+EN: It got me motivated.
+[MW-14-04336] Gendo
+JP: 意欲を刺激されたよ。
+EN: It stirred my drive.
+[MW-14-04337] Fuyutsuki
+JP: 意欲が湧いてきたよ。
+EN: My drive started welling up.
+[MW-14-04338] Ritsuko
+JP: 意欲が湧いたわ。
+EN: My drive welled up.
+[MW-14-04339] Maya
+JP: だから、意欲が湧いたの。
+EN: So my drive welled up.
+[MW-14-04340] Hyuga
+JP: だから、意欲が湧いたんだ。
+EN: So my drive welled up.
+[MW-14-04341] Aoba / Kensuke
+JP: だから、やる気になったんだ。
+EN: So it got me motivated.
+[MW-14-04342] Kaji
+JP: だから、闘争心を掻き立てられたよ。
+EN: So my fighting spirit was stirred.
+[MW-14-04343] Hikari
+JP: だから、やる気になったの。
+EN: So it got me motivated.
+[MW-14-04344] Toji
+JP: せやから、やったろうやんって思ったわ。
+EN: So I thought, let's have a go. 
+[MW-14-04345] Kaworu
+JP: だから、意欲が出たんだ。
+EN: So it stirred me to action.
+
+### MW section 15     [Diary phrase]
+[MW-15-04346] all except Pen Pen
+JP: で
+EN: at
+[MW-15-04347] Shinji / Asuka / Misato / Ritsuko / Maya / Hikari
+JP: でね、
+EN: , so
+[MW-15-04348] Rei
+JP: で…
+EN: And...
+[MW-15-04349] Gendo / Fuyutsuki / Hyuga / Aoba
+JP: で、
+EN: And, 
+[MW-15-04350] Ritsuko
+JP: でよ、
+EN: And so, 
+[MW-15-04351a] Kaji
+JP: でな、
+EN: so,
+[MW-15-04351b] Toji
+JP: でな、
+EN: So, 
+
+### MW section 16     [Diary phrase]
+[MW-16-04352] all except Pen Pen
+JP: が
+EN: 
+
+### MW section 17     [Diary phrase]
+[MW-17-04353] Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu
+JP: セカンド･インパクトの時、
+EN: During Second Impact,
+[MW-17-04354] Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: １５年前のあの時、
+EN: 15 yrs back,

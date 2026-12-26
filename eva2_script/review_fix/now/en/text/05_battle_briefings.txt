@@ -1,0 +1,389 @@
+======================================================================
+BB001  Let me give you advice
+======================================================================
+
+#0001  --- IF [cmd 22: Fuyutsuki] go to #0002, else go to #0006
+
+#0002  Fuyutsuki 冬月  [voice 29581]
+        Captain Katsuragi, how do you
+        plan to conduct the operation?
+
+#0003  Misato ミサト  [voice 29577]
+        Ah, yes. I'm about
+        to set it up now.
+
+#0004  Fuyutsuki 冬月  [voice 29582]
+        I see. Then allow me to offer some
+        advice on the operation settings.
+
+#0005  Misato ミサト  [voice 29578]
+        Yes. Thank you for your help.
+
+#0006  --- IF [cmd 22: Fuyutsuki] go to #0011, else go to #0007
+
+#0007  Staff (male) ダミーくん  [voice 29583]
+        Have you figured
+        out the operation?
+
+#0008  Misato ミサト  [voice 29579]
+        Well, I'm about to set
+        up the operation now.
+
+#0009  Staff (male) ダミーくん  [voice 29584]
+        If you'd like, I can offer some
+        advice on the operation settings.
+
+#0010  Misato ミサト  [voice 29580]
+        Yes, please do.
+
+#0011  --- [cmd 135: 999]
+
+======================================================================
+BB002  Pilot Selection
+======================================================================
+
+#0000  --- one of the next 2 lines plays  [cmd 5]
+
+#0001  Fuyutsuki 冬月  [voice 29585]
+        Now, about selecting pilots.
+        First, carefully check the status
+        of the units and their pilots.
+        ▽
+        A pilot with low AT or an Eva
+        with low operational status
+        won't be much use in combat.
+        ▽
+        Once you've checked that,
+        decide which pilots to deploy.
+
+#0002  Staff (male) ダミーくん  [voice 29589]
+        I will explain the pilot
+        selection process. First,
+        carefully check the status of the
+        ▽
+        units and their pilots. Deploying
+        a pilot with low AT or an Eva
+        with low operational status won't
+        ▽
+        contribute much to the battle.
+        Once you've finished checking,
+        select the pilots to participate.
+
+#0003  --- [cmd 135: 999]
+
+======================================================================
+BB003  Weapon Choice & Eva Setup
+======================================================================
+
+#0000  --- one of the next 2 lines plays  [cmd 5]
+
+#0001  Fuyutsuki 冬月  [voice 29593]
+        After selecting pilots,
+        set the interception points
+        and equipment for the Evas.
+        ▽
+        Move the cursor with the
+        left stick and select an
+        Eva with the %1i button.
+
+#0002  Staff (male) ダミーくん  [voice 29595]
+        After selecting pilots,
+        set the interception points
+        and equipment for the Evas.
+        ▽
+        Move the cursor with the
+        left stick and select an
+        Eva with the %1i button.
+
+======================================================================
+BB004  First Eva pick
+======================================================================
+
+#0000  --- one of the next 2 lines plays  [cmd 5]
+
+#0001  Fuyutsuki 冬月  [voice 29597]
+        For each Eva, you can
+        perform the following
+        three settings: Move to set
+        ▽
+        interception points, Equip
+        to set equipment, and
+        Info to check Eva status.
+        ▽
+        Once you've tried them all,
+        press the %2i button to
+        finalize the operation.
+
+#0002  Staff (male) ダミーくん  [voice 29600]
+        For each Eva, you can
+        perform these three
+        ▽
+        settings: Move to set interception
+        points, Equip to set equipment,
+        and Info to check Eva status.
+        ▽
+        Once you've tried them
+        all, press the %2i button
+        to confirm the operation.
+
+======================================================================
+BB005  "Set intercept point" info
+======================================================================
+
+#0000  --- IF [cmd 22: Fuyutsuki] go to #0001, else go to #0003
+
+#0001  Fuyutsuki 冬月  [voice 29605]
+        Setting interception points
+        is the most important part
+        of the operation plan.
+        ▽
+        Consider where and how
+        to intercept the Angel
+        based on its appearance
+        ▽
+        point and the positions
+        of weapon buildings. You
+        can also deploy UN forces
+        ▽
+        in addition to Evas, so
+        keep all that in mind and
+        position them optimally.
+
+#0002  Misato ミサト  [voice 29603]
+        Yes.
+
+#0003  --- IF [cmd 22: Fuyutsuki] go to #0006, else go to #0004
+
+#0004  Staff (male) ダミーくん  [voice 29608]
+        Setting interception points
+        is the most important element
+        of the operation plan.
+        ▽
+        Consider where and how to
+        intercept the Angel based on
+        its appearance point and weapon
+        ▽
+        building positions. You can also
+        deploy UN forces, so keep those in
+        mind and position them optimally.
+
+#0005  Misato ミサト  [voice 29604]
+        Thank you, I understand.
+
+#0006  --- [cmd 135: 999]
+
+======================================================================
+BB006  Pick gear
+======================================================================
+
+#0000  --- IF [cmd 22: Fuyutsuki] go to #0001, else go to #0003
+
+#0001  Fuyutsuki 冬月  [voice 29613]
+        Eva's equipment weight affects its
+        movement speed. In other words,
+        heavier weapons will slow it down.
+        ▽
+        Don't forget that equipment
+        can also be swapped at weapon
+        buildings during battle.
+        ▽
+        Choose weapons carefully
+        based on their performance.
+
+#0002  Misato ミサト  [voice 29611]
+        Yes.
+
+#0003  --- IF [cmd 22: Fuyutsuki] go to #0006, else go to #0004
+
+#0004  Staff (male) ダミーくん  [voice 29617]
+        Eva's equipment weight
+        affects its movement speed.
+        ▽
+        Heavier weapons will slow it down.
+        Also, choose weapons carefully
+        based on their performance.
+        ▽
+        Don't forget that equipment
+        can be swapped at weapon
+        buildings during battle.
+
+#0005  Misato ミサト  [voice 29612]
+        OK.
+
+#0006  --- [cmd 135: 999]
+
+======================================================================
+BB007  Info was selected
+======================================================================
+
+#0000  --- one of the next 2 lines plays  [cmd 5]
+
+#0001  Fuyutsuki 冬月  [voice 29621]
+        On this screen, you can check
+        pilot AT, sync rate, and
+        various Eva status information.
+        ▽
+        Use it as a reference when
+        planning your operation.
+
+#0002  Staff (male) ダミーくん  [voice 29623]
+        On this screen, you can check
+        pilot AT, sync rate, and
+        various Eva status information.
+        ▽
+        This should serve as a
+        useful reference when
+        planning your operation.
+
+#0003  --- [cmd 135: 999]
+
+======================================================================
+BB008  Unit-01 unfrozen event
+======================================================================
+
+#0000  --- IF [cmd 22: Gendo] go to #0001, else go to #0009
+
+#0001  --- IF [cmd 22: Fuyutsuki] go to #0002, else go to #0009
+
+#0003  Fuyutsuki 冬月  [voice 29629]
+        ...Ikari.
+
+#0004  Gendo ゲンドウ  [voice 29625]
+        ...I know. Launch Unit-01.
+        The freeze is lifted!
+
+#0005  Fuyutsuki 冬月  [voice 29630]
+        This is urgent. Launch
+        Unit-01 immediately.
+
+#0006  Staff (male) ダミーくん  [voice 29633]
+        Yes, sir!!
+
+#0007  Narration ナレーション
+        Unit-01's freeze has been
+        lifted. Unit-01 is now
+        available for deployment.
+
+#0009  --- IF [cmd 22: Gendo] go to #0010, else go to #0018
+
+#0010  --- IF [cmd 22: Fuyutsuki] go to #0018, else go to #0011
+
+#0012  Gendo ゲンドウ  [voice 29627]
+        Launch Unit-01.
+
+#0013  Staff (male) ダミーくん  [voice 29634]
+        But Unit-01 has a freeze
+        order from the committee...
+
+#0014  Gendo ゲンドウ  [voice 29628]
+        Launch it...
+
+#0015  Staff (male) ダミーくん  [voice 29635]
+        Y-yes, sir! I'll put
+        Unit-01 on standby!!
+
+#0016  Narration ナレーション
+        Unit-01's freeze has been
+        lifted. Unit-01 is now
+        available for deployment.
+
+#0018  --- IF [cmd 22: Fuyutsuki] go to #0019, else go to #0026
+
+#0019  --- IF [cmd 22: Gendo] go to #0026, else go to #0020
+
+#0021  Fuyutsuki 冬月  [voice 29631]
+        We're launching Unit-01.
+
+#0022  Staff (male) ダミーくん  [voice 29636]
+        But Unit-01 has a freeze
+        order from the committee...
+
+#0023  Fuyutsuki 冬月  [voice 29632]
+        What's the point of the Eva
+        if we don't use it? It's
+        no use once we've lost.
+        ▽
+        I'll handle the committee.
+
+#0024  Narration ナレーション
+        Unit-01's freeze has been
+        lifted. Unit-01 is now
+        available for deployment.
+
+#0026  --- IF [cmd 22: Gendo] go to #0033, else go to #0027
+
+#0027  --- IF [cmd 22: Fuyutsuki] go to #0033, else go to #0028
+
+#0029  Staff (female) ダミーさん  [voice 29638]
+        The committee just issued a
+        freeze-lift order for Unit-01.
+        ▽
+        The maintenance team is
+        currently working on the setup.
+
+#0030  Staff (male) ダミーくん  [voice 29637]
+        Understood... So the committee
+        isn't holding back either.
+
+#0031  Narration ナレーション
+        Unit-01's freeze has been
+        lifted. Unit-01 is now
+        available for deployment.
+
+======================================================================
+BB009
+======================================================================
+
+#0000  Fuyutsuki 冬月  [voice 29640]
+        Captain Katsuragi, there
+        are still some commands
+        you haven't tried yet.
+        ▽
+        Select an Eva and try using the
+        commands you haven't tested.
+
+#0001  --- [cmd 135: 999]
+
+======================================================================
+BB010
+======================================================================
+
+#0000  Fuyutsuki 冬月  [voice 29642]
+        It seems the operation is ready...
+        I've taught you everything I can.
+        ▽
+        All that's left is to brief the
+        pilots and begin the battle.
+        Do your best, Captain Katsuragi.
+
+======================================================================
+BB011
+======================================================================
+
+#0000  --- IF [cmd 24: new Unit-01] go to #0001, else go to #0002
+
+#0005  --- one of the next 2 lines plays  [cmd 5]
+
+#0006  Misato ミサト  [voice 29644]
+        Are you ready? I'm about to
+        brief you on the operation.
+        Make sure you absorb it all.
+
+#0007  Staff (female) ダミーさん  [voice 29645]
+        Are you ready? I will now
+        brief you on the operation.
+
+======================================================================
+BB012
+======================================================================
+
+#0000  --- one of the next 2 lines plays  [cmd 5]
+
+#0001  Misato ミサト  [voice 29647]
+        That concludes the
+        outline of this operation.
+
+#0002  Staff (female) ダミーさん  [voice 29648]
+        That concludes the
+        outline of this operation.
+

@@ -1,0 +1,261 @@
+﻿archive,result,note,PS2 x0,PS2 x1,PS2 y0,PS2 y1,face difference,kx,ky,PS2 rows used,pictures
+f01_01,face and sheet,parts differ by at most 2.6,0.25,382.75,0.75,470.75,0.83,1.3564,1.4688,473,2
+f01_02,face and sheet,parts differ by at most 2.9; PS2 frames used: 2 1 0 3 4 5,1.75,382.25,0.25,470.75,0.81,1.3493,1.4703,473,2
+f01_03,face and sheet,parts differ by at most 3.2,2.00,382.25,1.25,471.00,0.70,1.3484,1.4680,473,2
+f01_04,face and sheet,parts differ by at most 2.1; PS2 frames used: 0 1 2 5 5 5,1.25,383.25,1.25,471.00,0.74,1.3546,1.4680,473,2
+f01_05,face and sheet,parts differ by at most 2.5,0.50,382.75,1.25,471.00,0.70,1.3555,1.4680,473,2
+f01_06,face and sheet,parts differ by at most 2.7; PS2 frames used: 2 1 0 3 4 5,0.75,383.75,1.25,471.00,0.82,1.3582,1.4680,473,2
+f01_07,face and sheet,parts differ by at most 3.3,0.75,383.00,0.50,470.75,0.78,1.3555,1.4695,473,2
+f01_08,face and sheet,parts differ by at most 3.0; PS2 frames used: 2 1 0 3 4 5,0.75,383.75,1.00,471.00,0.83,1.3582,1.4688,473,2
+f01_09,face and sheet,parts differ by at most 2.7,1.25,382.50,1.25,471.00,0.76,1.3520,1.4680,473,2
+f01_10,face and sheet,parts differ by at most 3.0,1.25,383.50,0.50,471.00,1.01,1.3555,1.4703,473,2
+f01_11,face and sheet,parts differ by at most 2.8,1.50,383.50,1.25,471.00,0.95,1.3546,1.4680,473,2
+f01_12,left as it is,no PS2 archive of this name,,,,,,,,,
+f01_20,left as it is,no PS2 archive of this name,,,,,,,,,
+f01_21,left as it is,no PS2 archive of this name,,,,,,,,,
+f01_22,left as it is,no PS2 archive of this name,,,,,,,,,
+f01_23,left as it is,no PS2 archive of this name,,,,,,,,,
+f01_24,left as it is,no PS2 archive of this name,,,,,,,,,
+f01_25,left as it is,no PS2 archive of this name,,,,,,,,,
+f01_26,left as it is,no PS2 archive of this name,,,,,,,,,
+f02_01,face and sheet,parts differ by at most 4.1,0.25,383.00,0.75,470.75,1.06,1.3573,1.4688,473,2
+f02_02,face and sheet,parts differ by at most 4.1; PS2 frames used: 2 1 0 3 4 5,1.00,383.50,0.25,470.75,1.39,1.3564,1.4703,473,2
+f02_03,face and sheet,parts differ by at most 3.8,0.25,383.75,0.75,471.00,1.09,1.3599,1.4695,473,2
+f02_04,face and sheet,parts differ by at most 3.7; PS2 frames used: 2 1 0 3 4 5,1.00,383.00,0.25,470.75,1.28,1.3546,1.4703,473,2
+f02_05,face and sheet,parts differ by at most 4.2,0.75,383.00,0.75,470.75,1.03,1.3555,1.4688,473,2
+f02_06,face and sheet,parts differ by at most 4.2,0.25,382.75,1.25,471.00,0.97,1.3564,1.4680,473,2
+f02_07,face and sheet,parts differ by at most 4.1,0.25,383.25,0.25,470.75,1.08,1.3582,1.4703,473,2
+f02_08,face and sheet,parts differ by at most 4.0; PS2 frames used: 2 1 0 3 4 5,0.25,382.75,0.25,470.75,1.23,1.3564,1.4703,473,2
+f02_09,face and sheet,parts differ by at most 4.2; PS2 frames used: 2 1 0 3 4 5,1.25,382.50,1.25,471.00,1.22,1.3520,1.4680,473,2
+f02_10,face and sheet,parts differ by at most 4.1,0.50,383.25,1.25,471.00,0.99,1.3573,1.4680,473,2
+f02_11,face and sheet,parts differ by at most 4.3,1.25,383.00,0.75,470.75,0.93,1.3537,1.4688,473,2
+f02_12,face and sheet,parts differ by at most 3.9,0.25,383.75,0.00,470.75,1.43,1.3599,1.4711,473,2
+f02_13,face and sheet,parts differ by at most 4.2; PS2 frames used: 2 1 0 3 4 5,0.25,383.25,1.25,471.00,1.52,1.3582,1.4680,473,2
+f02_14,face and sheet,parts differ by at most 4.4; PS2 frames used: 2 1 0 3 4 5,1.00,383.00,1.25,471.00,1.64,1.3546,1.4680,473,2
+f02_20,left as it is,no PS2 archive of this name,,,,,,,,,
+f02_21,left as it is,no PS2 archive of this name,,,,,,,,,
+f02_22,left as it is,no PS2 archive of this name,,,,,,,,,
+f02_23,left as it is,no PS2 archive of this name,,,,,,,,,
+f02_24,left as it is,no PS2 archive of this name,,,,,,,,,
+f02_25,left as it is,no PS2 archive of this name,,,,,,,,,
+f02_26,left as it is,no PS2 archive of this name,,,,,,,,,
+f03_01,face and sheet,parts differ by at most 4.0,1.25,382.00,0.75,470.75,0.99,1.3502,1.4688,473,2
+f03_02,face and sheet,parts differ by at most 4.1,0.00,383.00,0.25,470.50,1.06,1.3582,1.4695,473,2
+f03_03,face and sheet,parts differ by at most 4.7,0.50,383.50,1.00,470.75,1.22,1.3582,1.4680,473,2
+f03_04,face and sheet,parts differ by at most 4.5; PS2 frames used: 2 1 0 3 4 5,0.25,383.00,1.00,471.00,1.04,1.3573,1.4688,473,2
+f03_05,face and sheet,parts differ by at most 4.1,1.00,383.00,0.75,470.75,1.09,1.3546,1.4688,473,2
+f03_06,face and sheet,parts differ by at most 4.0,0.00,383.00,1.25,470.75,1.00,1.3582,1.4672,473,2
+f03_07,face and sheet,parts differ by at most 4.2,1.50,383.25,1.00,471.00,0.96,1.3537,1.4688,473,2
+f03_08,face and sheet,parts differ by at most 4.2; PS2 frames used: 2 1 0 3 4 5,1.00,383.00,1.00,471.00,1.24,1.3546,1.4688,473,2
+f03_09,face and sheet,parts differ by at most 3.7,1.75,382.75,0.75,470.75,0.91,1.3511,1.4688,473,2
+f03_10,face and sheet,parts differ by at most 3.7,0.25,383.00,0.75,470.75,1.06,1.3573,1.4688,473,2
+f03_11,face and sheet,parts differ by at most 4.4,1.00,383.25,1.00,471.00,1.03,1.3555,1.4688,473,2
+f03_12,left as it is,the faces differ (mean difference 18.0),,,,,,,,,
+f03_20,left as it is,no PS2 archive of this name,,,,,,,,,
+f03_21,left as it is,no PS2 archive of this name,,,,,,,,,
+f03_22,left as it is,no PS2 archive of this name,,,,,,,,,
+f03_23,left as it is,no PS2 archive of this name,,,,,,,,,
+f03_24,left as it is,no PS2 archive of this name,,,,,,,,,
+f03_25,left as it is,no PS2 archive of this name,,,,,,,,,
+f03_26,left as it is,no PS2 archive of this name,,,,,,,,,
+f04_01,face and sheet,parts differ by at most 3.7,0.75,382.75,1.00,470.75,0.97,1.3546,1.4680,473,2
+f04_02,face and sheet,parts differ by at most 3.8; PS2 frames used: 2 1 0 3 4 5,1.25,383.50,1.00,470.75,1.15,1.3555,1.4680,473,2
+f04_03,face and sheet,parts differ by at most 3.9,1.50,382.25,0.50,470.75,0.95,1.3502,1.4695,473,2
+f04_04,face and sheet,parts differ by at most 3.3; PS2 frames used: 0 1 2 3 3 3,0.50,383.75,0.50,470.75,1.02,1.3590,1.4695,473,2
+f04_05,face and sheet,parts differ by at most 3.6,1.25,383.00,0.00,470.75,1.05,1.3537,1.4711,473,2
+f04_06,face and sheet,parts differ by at most 4.0,0.25,383.00,0.00,470.75,1.04,1.3573,1.4711,473,2
+f04_07,face and sheet,parts differ by at most 3.5,1.00,383.00,0.50,470.75,0.95,1.3546,1.4695,473,2
+f04_08,face and sheet,parts differ by at most 3.6,1.25,383.50,1.00,470.75,0.98,1.3555,1.4680,473,2
+f04_09,face and sheet,parts differ by at most 3.4,1.50,383.50,1.00,470.75,0.97,1.3546,1.4680,473,2
+f04_10,face and sheet,parts differ by at most 3.9,0.75,382.75,1.00,471.00,2.01,1.3546,1.4688,473,2
+f04_11,face and sheet,parts differ by at most 4.2,1.50,382.25,0.75,470.75,1.87,1.3502,1.4688,473,2
+f05_01,face and sheet,parts differ by at most 2.6,0.00,383.00,-0.25,471.00,0.84,1.3582,1.4727,473,2
+f05_02,face and sheet,parts differ by at most 2.8,0.25,383.00,0.75,470.75,0.80,1.3573,1.4688,473,2
+f05_03,face and sheet,parts differ by at most 2.7; PS2 frames used: 0 1 2 3 3 3,0.00,383.00,0.75,470.75,0.79,1.3582,1.4688,473,2
+f05_04,face and sheet,parts differ by at most 2.9; PS2 frames used: 0 1 2 3 3 3,1.00,383.50,1.00,470.75,0.80,1.3564,1.4680,473,2
+f05_05,face only,sheet left as it is: a part differs (mean difference 11.2),0.00,383.00,0.00,470.75,1.03,1.3582,1.4711,473,1
+f05_06,face and sheet,parts differ by at most 3.2; PS2 frames used: 0 1 2 3 3 3,0.25,383.50,0.75,470.25,0.86,1.3590,1.4672,473,2
+f05_07,face and sheet,parts differ by at most 3.3,0.25,383.50,0.75,470.25,0.88,1.3590,1.4672,473,2
+f05_08,face and sheet,parts differ by at most 2.9; PS2 frames used: 2 1 0 3 4 5,0.25,383.75,0.75,470.25,1.00,1.3599,1.4672,473,2
+f05_09,face and sheet,parts differ by at most 2.7,1.25,382.75,1.00,470.75,0.82,1.3528,1.4680,473,2
+f06_01,face and sheet,parts differ by at most 2.7,0.75,383.75,0.00,470.75,1.12,1.3582,1.4711,473,2
+f06_02,face and sheet,parts differ by at most 3.1; PS2 frames used: 2 1 0 3 4 5,0.25,383.25,0.75,470.75,1.28,1.3582,1.4688,473,2
+f06_03,face and sheet,parts differ by at most 2.9,1.25,383.00,0.25,470.75,1.08,1.3537,1.4703,473,2
+f06_04,face and sheet,parts differ by at most 2.5,1.25,383.25,0.00,471.00,1.15,1.3546,1.4719,473,2
+f06_05,face and sheet,parts differ by at most 3.1,0.75,383.75,0.75,470.75,1.09,1.3582,1.4688,473,2
+f06_06,face and sheet,parts differ by at most 2.5,1.00,383.00,0.25,470.50,1.04,1.3546,1.4695,473,2
+f06_07,face and sheet,parts differ by at most 2.9,1.00,382.75,1.25,471.00,1.11,1.3537,1.4680,473,2
+f06_08,face and sheet,parts differ by at most 3.0; PS2 frames used: 2 1 0 3 4 5,0.75,384.00,0.75,470.75,1.32,1.3590,1.4688,473,2
+f06_09,face and sheet,parts differ by at most 3.0,0.75,383.25,0.00,470.75,0.99,1.3564,1.4711,473,2
+f07_01,face and sheet,parts differ by at most 4.4,1.25,382.75,0.75,470.75,1.39,1.3528,1.4688,473,2
+f07_02,face and sheet,parts differ by at most 3.6; PS2 frames used: 2 1 0 3 4 5,0.75,384.00,0.00,470.50,1.43,1.3590,1.4703,473,2
+f07_03,face and sheet,parts differ by at most 3.5; PS2 frames used: 0 1 2 5 5 5,0.75,383.75,0.00,470.50,1.14,1.3582,1.4703,473,2
+f07_04,face and sheet,parts differ by at most 3.6; PS2 frames used: 2 1 0 3 4 5,0.00,383.00,0.50,470.75,1.28,1.3582,1.4695,473,2
+f07_05,face and sheet,parts differ by at most 3.7,1.50,383.25,0.00,470.75,1.33,1.3537,1.4711,473,2
+f07_06,face and sheet,parts differ by at most 3.9,0.50,383.25,0.00,470.75,1.28,1.3573,1.4711,473,2
+f07_07,face and sheet,parts differ by at most 4.0,1.25,383.50,0.00,470.75,1.23,1.3555,1.4711,473,2
+f07_08,face and sheet,parts differ by at most 3.8; PS2 frames used: 2 1 0 3 4 5,0.25,383.00,1.00,471.00,1.35,1.3573,1.4688,473,2
+f07_09,face and sheet,parts differ by at most 3.7,1.00,383.00,0.50,470.75,1.29,1.3546,1.4695,473,2
+f07_10,face and sheet,parts differ by at most 3.8,0.50,382.75,0.50,470.75,1.00,1.3555,1.4695,473,2
+f07_11,face and sheet,parts differ by at most 3.9; PS2 frames used: 2 1 0 3 4 5,1.25,382.75,0.00,470.50,1.29,1.3528,1.4703,473,2
+f07_12,face and sheet,parts differ by at most 3.3; PS2 frames used: 0 1 2 5 5 5,1.50,383.25,1.00,471.00,1.00,1.3537,1.4688,473,2
+f07_13,face and sheet,parts differ by at most 3.9; PS2 frames used: 2 1 0 3 4 5,1.50,382.75,0.00,470.50,1.05,1.3520,1.4703,473,2
+f07_14,face and sheet,parts differ by at most 4.3,0.50,383.25,0.00,470.50,1.26,1.3573,1.4703,473,2
+f07_15,face and sheet,parts differ by at most 4.2,1.25,383.75,1.00,471.00,1.04,1.3564,1.4688,473,2
+f07_16,face and sheet,parts differ by at most 3.9,1.00,383.00,1.00,471.00,0.97,1.3546,1.4688,473,2
+f07_17,face and sheet,parts differ by at most 3.6; PS2 frames used: 2 1 0 3 4 5,0.25,383.25,1.00,471.00,1.07,1.3582,1.4688,473,2
+f07_18,face and sheet,parts differ by at most 3.7,1.50,382.50,0.00,470.75,1.13,1.3511,1.4711,473,2
+f07_19,face and sheet,parts differ by at most 4.4,1.25,382.75,0.75,470.75,1.64,1.3528,1.4688,473,2
+f08_01,face and sheet,parts differ by at most 4.0,1.00,382.75,0.50,470.75,1.07,1.3537,1.4695,473,2
+f08_02,face and sheet,parts differ by at most 4.4; PS2 frames used: 2 1 0 3 4 5,1.50,383.25,1.25,471.00,1.15,1.3537,1.4680,473,2
+f08_03,face and sheet,parts differ by at most 3.8; PS2 frames used: 0 1 2 5 5 5,1.75,382.25,0.25,470.50,0.94,1.3493,1.4695,473,2
+f08_04,face and sheet,parts differ by at most 3.6; PS2 frames used: 2 1 0 3 4 5,1.75,383.50,0.00,470.75,1.13,1.3537,1.4711,473,2
+f08_05,face and sheet,parts differ by at most 4.2,1.75,383.00,0.75,470.75,0.94,1.3520,1.4688,473,2
+f08_06,face and sheet,parts differ by at most 3.8,1.75,381.75,0.75,470.75,0.98,1.3475,1.4688,473,2
+f08_07,face and sheet,parts differ by at most 4.1; PS2 frames used: 2 1 0 3 4 5,0.75,382.75,0.75,470.75,1.02,1.3546,1.4688,473,2
+f08_08,face and sheet,parts differ by at most 3.7; PS2 frames used: 2 1 0 3 4 5,1.00,383.50,0.50,470.75,1.06,1.3564,1.4695,473,2
+f08_09,face and sheet,parts differ by at most 3.7,0.75,383.00,0.50,470.75,0.97,1.3555,1.4695,473,2
+f08_10,face and sheet,parts differ by at most 4.1,1.00,382.75,0.75,470.75,1.55,1.3537,1.4688,473,2
+f08_11,face and sheet,parts differ by at most 4.2; PS2 frames used: 2 1 0 3 4 5,1.75,383.50,0.00,470.75,1.59,1.3537,1.4711,473,2
+f08_12,face and sheet,parts differ by at most 4.3,1.75,381.75,0.75,470.75,1.56,1.3475,1.4688,473,2
+f08_13,left as it is,no PS2 archive of this name,,,,,,,,,
+f09_01,face and sheet,parts differ by at most 4.1,1.50,383.25,1.00,471.00,1.10,1.3537,1.4688,473,2
+f09_02,face and sheet,parts differ by at most 4.0; PS2 frames used: 2 1 0 3 4 5,1.00,383.00,0.75,470.75,1.22,1.3546,1.4688,473,2
+f09_03,face and sheet,parts differ by at most 3.7,1.75,383.00,0.25,470.50,1.02,1.3520,1.4695,473,2
+f09_04,face and sheet,parts differ by at most 3.7,0.75,383.00,0.75,470.75,0.95,1.3555,1.4688,473,2
+f09_05,face and sheet,parts differ by at most 4.0,1.50,382.75,0.50,470.75,1.02,1.3520,1.4695,473,2
+f09_06,face and sheet,parts differ by at most 3.7,1.00,383.25,0.25,470.50,1.06,1.3555,1.4695,473,2
+f09_07,face and sheet,parts differ by at most 3.8,0.50,383.75,1.25,471.00,0.94,1.3590,1.4680,473,2
+f09_08,face and sheet,parts differ by at most 4.4; PS2 frames used: 2 1 0 3 4 5,1.00,383.75,0.50,470.75,1.28,1.3573,1.4695,473,2
+f09_09,face and sheet,parts differ by at most 4.0,1.00,383.25,0.75,470.75,1.12,1.3555,1.4688,473,2
+f09_10,face and sheet,parts differ by at most 5.1,0.75,383.00,0.75,471.00,1.38,1.3555,1.4695,473,2
+f09_11,face and sheet,parts differ by at most 6.9,1.00,383.25,0.25,470.75,2.58,1.3555,1.4703,473,2
+f10_01,face and sheet,parts differ by at most 3.5,0.75,383.00,0.00,470.75,1.18,1.3555,1.4711,473,2
+f10_02,face and sheet,parts differ by at most 3.1; PS2 frames used: 2 1 0 3 4 5,0.25,382.75,0.25,470.75,1.51,1.3564,1.4703,473,2
+f10_03,face and sheet,parts differ by at most 3.5; PS2 frames used: 0 1 2 5 5 5,0.75,383.50,0.75,470.75,1.19,1.3573,1.4688,473,2
+f10_04,face and sheet,parts differ by at most 3.2; PS2 frames used: 2 1 0 3 4 5,1.00,382.50,1.00,471.00,1.24,1.3528,1.4688,473,2
+f10_05,face and sheet,parts differ by at most 3.3,1.50,383.00,0.50,470.75,1.25,1.3528,1.4695,473,2
+f10_06,face and sheet,parts differ by at most 3.1; PS2 frames used: 2 1 0 3 4 5,0.75,383.75,0.75,470.75,1.12,1.3582,1.4688,473,2
+f10_07,face and sheet,parts differ by at most 3.2,0.25,383.50,0.25,470.75,1.24,1.3590,1.4703,473,2
+f10_08,face and sheet,parts differ by at most 3.1; PS2 frames used: 2 1 0 3 4 5,0.75,382.75,0.75,470.75,1.48,1.3546,1.4688,473,2
+f10_09,face and sheet,parts differ by at most 3.7,0.50,382.75,0.25,470.50,1.23,1.3555,1.4695,473,2
+f10_12,left as it is,no PS2 archive of this name,,,,,,,,,
+f11_01,face and sheet,parts differ by at most 3.5,0.00,383.00,0.50,470.75,1.01,1.3582,1.4695,473,2
+f11_02,face and sheet,parts differ by at most 3.4; PS2 frames used: 2 1 0 3 4 5,1.50,383.25,0.25,470.50,1.14,1.3537,1.4695,473,2
+f11_03,face and sheet,parts differ by at most 3.6,1.00,383.50,0.50,470.75,1.05,1.3564,1.4695,473,2
+f11_04,face and sheet,parts differ by at most 3.5,0.75,383.75,0.50,470.75,1.21,1.3582,1.4695,473,2
+f11_05,face and sheet,parts differ by at most 3.8,0.75,384.25,0.50,470.75,1.10,1.3599,1.4695,473,2
+f11_06,face and sheet,parts differ by at most 4.1,0.75,382.75,0.75,471.00,0.96,1.3546,1.4695,473,2
+f11_07,face and sheet,parts differ by at most 3.5,1.25,383.75,0.25,470.75,1.14,1.3564,1.4703,473,2
+f11_08,face and sheet,parts differ by at most 3.8,0.75,384.00,0.50,470.75,1.08,1.3590,1.4695,473,2
+f11_09,face and sheet,parts differ by at most 2.9,1.75,383.00,0.00,470.75,1.13,1.3520,1.4711,473,2
+f12_01,face and sheet,parts differ by at most 3.6,0.50,382.75,0.00,470.75,0.97,1.3555,1.4711,473,2
+f12_02,face and sheet,parts differ by at most 3.6; PS2 frames used: 2 1 0 3 4 5,0.25,383.00,0.25,470.50,1.29,1.3573,1.4695,473,2
+f12_03,face and sheet,parts differ by at most 3.5,1.00,383.00,1.00,471.00,0.89,1.3546,1.4688,473,2
+f12_04,face and sheet,parts differ by at most 3.5; PS2 frames used: 2 1 0 3 4 5,1.75,383.25,1.00,471.00,1.08,1.3528,1.4688,473,2
+f12_05,face and sheet,parts differ by at most 3.6,0.50,382.75,0.25,470.50,0.80,1.3555,1.4695,473,2
+f12_06,face and sheet,parts differ by at most 3.5,0.25,383.75,0.75,470.75,0.90,1.3599,1.4688,473,2
+f12_07,face and sheet,parts differ by at most 3.5,0.25,383.00,0.00,470.75,0.97,1.3573,1.4711,473,2
+f12_08,face and sheet,parts differ by at most 3.4; PS2 frames used: 2 1 0 3 4 5,0.25,382.75,1.00,471.00,1.26,1.3564,1.4688,473,2
+f12_09,face and sheet,parts differ by at most 3.9,1.25,383.25,0.50,470.75,1.04,1.3546,1.4695,473,2
+f13_01,face and sheet,parts differ by at most 3.4,-1.50,386.25,0.00,470.75,1.74,1.3750,1.4711,473,2
+f13_02,face and sheet,parts differ by at most 4.4,-1.25,385.25,0.75,471.00,1.89,1.3706,1.4695,473,2
+f13_03,face and sheet,parts differ by at most 2.3,1.25,382.75,0.75,470.75,0.86,1.3528,1.4688,473,2
+f13_04,face and sheet,parts differ by at most 7.4,0.25,383.50,0.75,471.00,1.95,1.3590,1.4695,473,2
+f13_05,face and sheet,parts differ by at most 4.2,-1.50,385.75,0.50,470.50,1.76,1.3732,1.4688,473,2
+f13_06,face and sheet,parts differ by at most 2.4,1.00,383.00,0.25,470.50,0.94,1.3546,1.4695,473,2
+f13_07,face and sheet,parts differ by at most 3.6,-0.25,384.75,0.25,470.75,1.85,1.3652,1.4703,473,2
+f13_08,face and sheet,parts differ by at most 3.0,1.25,383.00,0.00,470.75,1.55,1.3537,1.4711,473,2
+f13_09,face and sheet,parts differ by at most 2.4,1.00,383.00,0.25,470.75,0.90,1.3546,1.4703,473,2
+f13_10,left as it is,the PSP has other colours,,,,,,,,,
+f13_11,left as it is,the PSP has other colours,,,,,,,,,
+f13_12,left as it is,no PS2 archive of this name,,,,,,,,,
+f13_20,left as it is,no PS2 archive of this name,,,,,,,,,
+f13_21,left as it is,no PS2 archive of this name,,,,,,,,,
+f13_22,left as it is,no PS2 archive of this name,,,,,,,,,
+f13_23,left as it is,no PS2 archive of this name,,,,,,,,,
+f13_24,left as it is,no PS2 archive of this name,,,,,,,,,
+f13_25,left as it is,no PS2 archive of this name,,,,,,,,,
+f13_26,left as it is,no PS2 archive of this name,,,,,,,,,
+f14_01,face and sheet,parts differ by at most 4.2,0.75,383.50,0.25,470.25,0.87,1.3573,1.4688,473,2
+f14_02,face and sheet,parts differ by at most 3.7,0.50,384.00,0.50,470.75,0.82,1.3599,1.4695,473,2
+f14_03,face and sheet,parts differ by at most 3.6,1.75,383.50,0.00,470.75,0.78,1.3537,1.4711,473,2
+f14_04,face and sheet,parts differ by at most 4.0,0.50,383.75,1.00,471.00,0.84,1.3590,1.4688,473,2
+f14_05,face and sheet,parts differ by at most 3.6,1.25,382.75,1.00,471.00,0.77,1.3528,1.4688,473,2
+f14_06,face and sheet,parts differ by at most 3.7,1.50,382.75,0.50,470.75,0.94,1.3520,1.4695,473,2
+f14_07,face and sheet,parts differ by at most 4.1,0.75,383.00,0.25,471.00,0.98,1.3555,1.4711,473,2
+f14_08,face and sheet,parts differ by at most 3.6,0.75,382.75,1.00,470.75,0.80,1.3546,1.4680,473,2
+f14_09,face and sheet,parts differ by at most 3.8,0.25,383.00,0.50,470.75,0.80,1.3573,1.4695,473,2
+f15_01,face and sheet,parts differ by at most 3.9,0.25,382.75,0.00,470.50,1.08,1.3564,1.4703,473,2
+f15_02,face and sheet,parts differ by at most 3.6,0.50,383.00,1.00,470.75,1.07,1.3564,1.4680,473,2
+f15_03,face and sheet,parts differ by at most 3.8,0.75,383.50,0.00,470.50,0.99,1.3573,1.4703,473,2
+f15_04,left as it is,the faces differ (mean difference 65.9),,,,,,,,,
+f15_05,face and sheet,parts differ by at most 3.6,1.25,382.75,1.00,471.00,1.16,1.3528,1.4688,473,2
+f15_06,face and sheet,parts differ by at most 3.4,1.25,382.75,1.00,471.00,0.96,1.3528,1.4688,473,2
+f15_07,face and sheet,parts differ by at most 3.8,1.00,382.50,0.00,470.50,1.07,1.3528,1.4703,473,2
+f15_08,face and sheet,parts differ by at most 4.0,1.00,383.00,1.00,470.75,1.04,1.3546,1.4680,473,2
+f15_09,left as it is,the faces differ (mean difference 20.9),,,,,,,,,
+f15_10,face and sheet,parts differ by at most 4.1,2.00,383.00,0.00,470.50,1.39,1.3511,1.4703,473,2
+f15_11,face and sheet,parts differ by at most 3.6,1.00,383.75,1.00,470.75,1.22,1.3573,1.4680,473,2
+f15_20,left as it is,no PS2 archive of this name,,,,,,,,,
+f15_21,left as it is,no PS2 archive of this name,,,,,,,,,
+f15_22,left as it is,no PS2 archive of this name,,,,,,,,,
+f15_23,left as it is,no PS2 archive of this name,,,,,,,,,
+f15_24,left as it is,no PS2 archive of this name,,,,,,,,,
+f15_25,left as it is,no PS2 archive of this name,,,,,,,,,
+f15_26,left as it is,no PS2 archive of this name,,,,,,,,,
+f15_30,left as it is,no PS2 archive of this name,,,,,,,,,
+f15_31,left as it is,no PS2 archive of this name,,,,,,,,,
+f15_32,left as it is,no PS2 archive of this name,,,,,,,,,
+f15_33,left as it is,no PS2 archive of this name,,,,,,,,,
+f15_34,left as it is,no PS2 archive of this name,,,,,,,,,
+f15_35,left as it is,no PS2 archive of this name,,,,,,,,,
+f15_36,left as it is,no PS2 archive of this name,,,,,,,,,
+f16_01,face and sheet,parts differ by at most 4.1; PS2 frames used: 0 1 2 3 3 5,0.50,383.00,32.50,502.50,0.79,1.3564,1.4688,505,2
+f16_02,face and sheet,parts differ by at most 3.9; PS2 frames used: 0 1 2 3 3 5,1.50,383.50,32.75,502.50,0.89,1.3546,1.4680,505,2
+f16_03,face and sheet,parts differ by at most 3.8; PS2 frames used: 0 0 2 3 4 4,0.50,383.50,32.50,502.00,0.85,1.3582,1.4672,504,2
+f16_04,face and sheet,parts differ by at most 2.4; PS2 frames used: 0 1 2 3 3 3,0.50,383.00,33.00,502.50,0.75,1.3564,1.4672,505,2
+f16_05,face and sheet,parts differ by at most 3.9; PS2 frames used: 0 1 2 3 3 5,1.75,382.00,33.00,502.25,0.87,1.3484,1.4664,505,2
+f16_06,face and sheet,parts differ by at most 3.0; PS2 frames used: 0 1 2 3 3 3,0.25,383.75,32.50,502.75,0.83,1.3599,1.4695,505,2
+f16_07,face and sheet,parts differ by at most 2.9; PS2 frames used: 0 1 2 3 3 3,0.50,383.00,32.25,502.50,0.79,1.3564,1.4695,505,2
+f16_08,face and sheet,parts differ by at most 2.8; PS2 frames used: 0 1 2 3 3 3,0.50,383.50,32.75,502.50,0.88,1.3582,1.4680,505,2
+f16_09,face and sheet,parts differ by at most 3.6; PS2 frames used: 0 1 2 3 3 5,0.00,384.00,32.75,503.00,0.73,1.3617,1.4695,505,2
+f16_10,face only,sheet left as it is: a part differs (mean difference 24.2),0.50,383.50,32.75,502.75,2.28,1.3582,1.4688,505,1
+f17_01,face and sheet,parts differ by at most 3.9,1.00,383.00,1.00,471.00,1.10,1.3546,1.4688,473,2
+f18_01,face and sheet,parts differ by at most 4.3,0.25,382.75,1.25,471.00,1.04,1.3564,1.4680,473,2
+f19_01,face and sheet,parts differ by at most 3.1,1.25,382.50,1.00,471.00,1.12,1.3520,1.4688,473,2
+f62_01,left as it is,no PS2 archive of this name,,,,,,,,,
+f62_02,left as it is,no PS2 archive of this name,,,,,,,,,
+f62_03,left as it is,no PS2 archive of this name,,,,,,,,,
+f62_04,left as it is,no PS2 archive of this name,,,,,,,,,
+f62_05,left as it is,no PS2 archive of this name,,,,,,,,,
+f62_06,left as it is,no PS2 archive of this name,,,,,,,,,
+f62_07,left as it is,no PS2 archive of this name,,,,,,,,,
+f63_01,left as it is,no PS2 archive of this name,,,,,,,,,
+f63_02,left as it is,no PS2 archive of this name,,,,,,,,,
+f63_03,left as it is,no PS2 archive of this name,,,,,,,,,
+f63_04,left as it is,no PS2 archive of this name,,,,,,,,,
+f63_05,left as it is,no PS2 archive of this name,,,,,,,,,
+f63_06,left as it is,no PS2 archive of this name,,,,,,,,,
+f63_07,left as it is,no PS2 archive of this name,,,,,,,,,
+f64_01,left as it is,no PS2 archive of this name,,,,,,,,,
+f64_02,left as it is,no PS2 archive of this name,,,,,,,,,
+f64_03,left as it is,no PS2 archive of this name,,,,,,,,,
+f64_04,left as it is,no PS2 archive of this name,,,,,,,,,
+f64_05,left as it is,no PS2 archive of this name,,,,,,,,,
+f64_06,left as it is,no PS2 archive of this name,,,,,,,,,
+f64_07,left as it is,no PS2 archive of this name,,,,,,,,,
+f65_01,left as it is,no PS2 archive of this name,,,,,,,,,
+f65_02,left as it is,no PS2 archive of this name,,,,,,,,,
+f65_03,left as it is,no PS2 archive of this name,,,,,,,,,
+f65_04,left as it is,no PS2 archive of this name,,,,,,,,,
+f65_05,left as it is,no PS2 archive of this name,,,,,,,,,
+f65_06,left as it is,no PS2 archive of this name,,,,,,,,,
+f65_07,left as it is,no PS2 archive of this name,,,,,,,,,
+f66_01,left as it is,no PS2 archive of this name,,,,,,,,,
+f66_02,left as it is,no PS2 archive of this name,,,,,,,,,
+f66_03,left as it is,no PS2 archive of this name,,,,,,,,,
+f66_04,left as it is,no PS2 archive of this name,,,,,,,,,
+f66_05,left as it is,no PS2 archive of this name,,,,,,,,,
+f66_06,left as it is,no PS2 archive of this name,,,,,,,,,
+f66_07,left as it is,no PS2 archive of this name,,,,,,,,,

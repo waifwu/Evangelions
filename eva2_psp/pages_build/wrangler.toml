@@ -1,0 +1,5 @@
+# What Cloudflare's upload tool needs to know; see README.md. The name becomes the address: https://<name>.pages.dev
+name = "eva2-master"
+pages_build_output_dir = "../pages"
+compatibility_date = "2026-12-17"
+send_metrics = false

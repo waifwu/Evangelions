@@ -1,0 +1,1810 @@
+### (continued) PROG/FREE.BIN     [System text]
+[SYS-3621]
+JP: そうはいっても…
+EN: Even So...
+[SYS-3622]
+JP: 正義アップ
+EN: Justice Up
+[SYS-3623]
+JP: 皆好アップ
+EN: Liked By All Up
+[SYS-3624]
+JP: 力欲アップ
+EN: Power Desire Up
+[SYS-3625]
+JP: そ、そうか…
+EN: Oh
+[SYS-3626]
+JP: ような助言
+EN: Such Advice
+[SYS-3627]
+JP: 仕事に打ち込む
+EN: Focus On Work
+[SYS-3628]
+JP: 良好にする助言
+EN: Good advice
+[SYS-3629]
+JP: 人間関係を
+EN: Relationships
+[SYS-3630]
+JP: 刺激する助言
+EN: Provoke
+[SYS-3631]
+JP: 知識の探求欲を
+EN: Curiosity
+[SYS-3632]
+JP: ΑΤが低くて…
+EN: AT Is Low...
+[SYS-3633]
+JP: なんでもない
+EN: Nothing
+[SYS-3634]
+JP: ＮＰＣ返答
+EN: NPC Reply
+[SYS-3635]
+JP: 元気がないの？
+EN: Feeling Down?
+[SYS-3636]
+JP: どうした、
+EN: What's Wrong
+[SYS-3637]
+JP: 怒る
+EN: Anger
+[SYS-3638]
+JP: 嘘です
+EN: Lie
+[SYS-3639]
+JP: はい、本気です
+EN: Yes
+[SYS-3640]
+JP: 退場復帰処理
+EN: Exit/return
+[SYS-3641]
+JP: ほんとうに？
+EN: Really?
+[SYS-3642]
+JP: そう…
+EN: I see
+[SYS-3643]
+JP: やめます
+EN: Will Stop
+[SYS-3644]
+JP: パイロット
+EN: Pilot
+[SYS-3645]
+JP: 序盤誘導ＩＭ０５
+EN: Early Guide IM 05
+[SYS-3646]
+JP: 序盤誘導ＩＭ０４
+EN: Early Guide IM 04
+[SYS-3647]
+JP: 序盤誘導ＩＭ０３
+EN: Early Guide IM 03
+[SYS-3648]
+JP: 序盤誘導ＩＭ０２
+EN: Early Guide IM 02
+[SYS-3649]
+JP: 序盤誘導ＩＭ０１
+EN: Early Guide IM 01
+[SYS-3650]
+JP: 食事再開
+EN: Resume Meal
+[SYS-3651]
+JP: 駄目
+EN: Bad
+[SYS-3652]
+JP: おじゃまします
+EN: Excuse Me
+[SYS-3653]
+JP: ああ、どうぞ
+EN: Ah
+[SYS-3654]
+JP: いいかな？
+EN: Is It Okay?
+[SYS-3655]
+JP: 一緒に食事、
+EN: Meal Together
+[SYS-3656]
+JP: 着席して食事
+EN: Sit And Eat
+[SYS-3657]
+JP: ハーモニクス後
+EN: After Harmonics
+[SYS-3658]
+JP: いいわよ
+EN: It's Fine
+[SYS-3659]
+JP: 調整を依頼する
+EN: Ask tune
+[SYS-3660]
+JP: シンクロ率の
+EN: Sync Rate
+[SYS-3661]
+JP: 作戦を変更する
+EN: Change plan
+[SYS-3662]
+JP: やるしかないか…
+EN: No choice
+[SYS-3663]
+JP: 決まりね
+EN: Decided
+[SYS-3664]
+JP: 意見を耳打ちする
+EN: Whisper Opinion
+[SYS-3665]
+JP: 作戦に異議はない
+EN: No Objection To Plan
+[SYS-3666]
+JP: 意見を言う
+EN: Give Opinion
+[SYS-3667]
+JP: 何か質問は？
+EN: Any Questions?
+[SYS-3668]
+JP: 計画通りだ
+EN: As Planned
+[SYS-3669]
+JP: 心配ない、
+EN: No Worries
+[SYS-3670]
+JP: そうだな
+EN: Yeah
+[SYS-3671]
+JP: 司令に耳打ちする
+EN: Whisper To Commander
+[SYS-3672]
+JP: 照明を消す
+EN: Turn Off Light
+[SYS-3673]
+JP: 照明をつける
+EN: Turn On Light
+[SYS-3674]
+JP: あなたのためなら
+EN: For Your Sake
+[SYS-3675]
+JP: 今度返してね
+EN: Return It Soon
+[SYS-3676]
+JP: （好意を隠して）
+EN: (Hiding Affection)
+[SYS-3677]
+JP: いえ
+EN:  No 
+[SYS-3678]
+JP: そのうちに…
+EN: Sometime...
+[SYS-3679]
+JP: わかった、
+EN: Got It
+[SYS-3680]
+JP: 収集を依頼する
+EN: Ask gather
+[SYS-3681]
+JP: 受動者に情報
+EN: Info To Target
+[SYS-3682]
+JP: 気まずそうにする
+EN: Look Awkward
+[SYS-3683]
+JP: 意見は言わずに
+EN: Stay quiet
+[SYS-3684]
+JP: きっと大丈夫
+EN: It'll Be Fine
+[SYS-3685]
+JP: そ、そんな…
+EN: Th-That's...
+[SYS-3686]
+JP: 込んじゃった…
+EN: Got Involved...
+[SYS-3687]
+JP: ごめん、使い
+EN: Sorry
+[SYS-3688]
+JP: せっつかないの
+EN: Don't Nag
+[SYS-3689]
+JP: そんなに
+EN: So Much
+[SYS-3690]
+JP: お小遣い下さい
+EN: Allowance?
+[SYS-3691]
+JP: ありがとう
+EN: Thank You
+[SYS-3692]
+JP: 現状会話
+EN: Current talk
+[SYS-3693]
+JP: 受動者と
+EN: With Target
+[SYS-3694]
+JP: ぐっすり寝ている
+EN: Sleeping Soundly
+[SYS-3695]
+JP: 実は起きていたり
+EN: Actually Awake
+[SYS-3696]
+JP: 言えない事を言う
+EN: Say Unspeakable Things
+[SYS-3697]
+JP: 普段なら
+EN: Normally
+[SYS-3698]
+JP: 離れる
+EN: Leave
+[SYS-3699]
+JP: 抱き返す
+EN: Hug Back
+[SYS-3700]
+JP: とりあえず
+EN: For Now
+[SYS-3701]
+JP: 苦笑い
+EN: Wry
+[SYS-3702]
+JP: 寝言を言う
+EN: Talk In Sleep
+[SYS-3703]
+JP: ふてる
+EN: Sulk
+[SYS-3704]
+JP: カーテンを開ける
+EN: Open Curtain
+[SYS-3705]
+JP: ミサトの部屋の
+EN: Misato's Room
+[SYS-3706]
+JP: 引き戸を開ける
+EN: Open the Door
+[SYS-3707]
+JP: アスカの部屋の
+EN: Asuka's Room
+[SYS-3708]
+JP: ふすまを開ける
+EN: Open Fusuma
+[SYS-3709]
+JP: シンジの部屋の
+EN: Shinji's Room
+[SYS-3710]
+JP: 評価を気にする
+EN: Current Status
+[SYS-3711]
+JP: 他人からの
+EN: From Others
+[SYS-3712]
+JP: いやだ
+EN: No Way
+[SYS-3713]
+JP: はいはい
+EN: Yes Yes
+[SYS-3714]
+JP: とってきて
+EN: Go Get It
+[SYS-3715]
+JP: ただいま
+EN: I'm Home
+[SYS-3716]
+JP: 言って行かない
+EN: Say, stay
+[SYS-3717]
+JP: なんだかんだ
+EN: This And That
+[SYS-3718]
+JP: なんか用？
+EN: Need me?
+[SYS-3719]
+JP: 適当なあいづち
+EN: Vague nod
+[SYS-3720]
+JP: もー
+EN: Geez
+[SYS-3721]
+JP: 受動者を呼ぶ
+EN: Call Target
+[SYS-3722]
+JP: だべる
+EN: Chat
+[SYS-3723]
+JP: 生返事
+EN: Vague
+[SYS-3724]
+JP: 使徒出現
+EN: Angel Appears
+[SYS-3725]
+JP: デバック：
+EN: Debug:
+[SYS-3726]
+JP: 落ちこぼれてる…
+EN: Falling Behind...
+[SYS-3727]
+JP: 悪いかも
+EN: Might Be Bad
+[SYS-3728]
+JP: まあまあかな
+EN: So-So I Guess
+[SYS-3729]
+JP: バッチリだよ
+EN: Perfect
+[SYS-3730]
+JP: まかせて、
+EN: Leave It To Me
+[SYS-3731]
+JP: 成績を尋ねる
+EN: Ask grades
+[SYS-3732]
+JP: 受動者に、学校の
+EN: To Target
+[SYS-3733]
+JP: ＮＰＣ冬月専用
+EN: NPC Fuyutsuki
+[SYS-3734]
+JP: ＮＰＣリツコ専用
+EN: NPC Ritsuko Only
+[SYS-3735]
+JP: ＮＰＣミサト専用
+EN: NPC Misato Only
+[SYS-3736]
+JP: アイテムあげる
+EN: Give Item
+[SYS-3737]
+JP: ＮＰＣマヤ専用
+EN: NPC Maya Only
+[SYS-3738]
+JP: 調べてみる
+EN: Investigate
+[SYS-3739]
+JP: 机、棚の周りを
+EN: Desk
+[SYS-3740]
+JP: 所在を確認する
+EN: Check Location
+[SYS-3741]
+JP: 携帯電話で
+EN: By Cell Phone
+[SYS-3742]
+JP: 自分も雑談する
+EN: Chat Too
+[SYS-3743]
+JP: 話に興じる
+EN: Chat
+[SYS-3744]
+JP: たわいもない
+EN: Casual
+[SYS-3745]
+JP: ずっと低いんだ…
+EN: Always Low...
+[SYS-3746]
+JP: 目標ΑΤより
+EN: Than Target AT
+[SYS-3747]
+JP: 調子いいですよ
+EN: Doing Well
+[SYS-3748]
+JP: 下がっちゃった…
+EN: Went Down...
+[SYS-3749]
+JP: どうですか？
+EN: How Is It?
+[SYS-3750]
+JP: 僕のΑΤ
+EN: My AT
+[SYS-3751]
+JP: 黙ってＴＶを見る
+EN: Watch TV Silently
+[SYS-3752]
+JP: 番組について
+EN: About The Show
+[SYS-3753]
+JP: 変える
+EN: Change
+[SYS-3754]
+JP: チャンネルを
+EN: The Channel
+[SYS-3755]
+JP: ＴＶを見る
+EN: Watch TV
+[SYS-3756]
+JP: 受動者と一緒に
+EN: With Target
+[SYS-3757]
+JP: 家で何もしない
+EN: Idle home
+[SYS-3758]
+JP: 学校のお勉強
+EN: School Studies
+[SYS-3759]
+JP: システム：
+EN: System:
+[SYS-3760]
+JP: 行こう
+EN: Go
+[SYS-3761]
+JP: 一緒に釣りに
+EN: Go fish
+[SYS-3762]
+JP: 話しかけてみる
+EN: Try Talking
+[SYS-3763]
+JP: はあい……
+EN: Okay...
+[SYS-3764]
+JP: そうこなくっちゃ
+EN: That's More Like It
+[SYS-3765]
+JP: あっちいって
+EN: Go Away
+[SYS-3766]
+JP: 駄目、
+EN: No
+[SYS-3767]
+JP: しょうがないなあ
+EN: Can't Be Helped
+[SYS-3768]
+JP: 充足率制限警告
+EN: Need cap warn
+[SYS-3769]
+JP: 立ちあがる
+EN: Stand Up
+[SYS-3770]
+JP: そういわないで
+EN: Don't Say That
+[SYS-3771]
+JP: まあまあ、
+EN: Now Now
+[SYS-3772]
+JP: 椅子に座る
+EN: Sit In Chair
+[SYS-3773]
+JP: 黙って勉強
+EN: Study Silently
+[SYS-3774]
+JP: 文句を言う
+EN: Complain
+[SYS-3775]
+JP: 勉強の邪魔をする
+EN: Disturb Studying
+[SYS-3776]
+JP: 座っている
+EN: Sitting
+[SYS-3777]
+JP: ううん、いいよ
+EN: No
+[SYS-3778]
+JP: 相談に乗ろうか？
+EN: Want Advice?
+[SYS-3779]
+JP: あ、そ
+EN: Oh
+[SYS-3780]
+JP: うん、ちょっとね
+EN: Yeah
+[SYS-3781]
+JP: いや、
+EN: No
+[SYS-3782]
+JP: なにか悩みごと？
+EN: Troubled?
+[SYS-3783]
+JP: 入浴する
+EN: Take Bath
+[SYS-3784]
+JP: それとなく離れる
+EN: Quietly Distance
+[SYS-3785]
+JP: みたいだね
+EN: Looks Like
+[SYS-3786]
+JP: …つまらない
+EN: ...Boring
+[SYS-3787]
+JP: なに？
+EN: What?
+[SYS-3788]
+JP: 抱きついて大泣き
+EN: Cling And Cry
+[SYS-3789]
+JP: えー？
+EN: Eh?
+[SYS-3790]
+JP: 本当だよ！
+EN: It's True!
+[SYS-3791]
+JP: 肩を叩く
+EN: Pat Shoulder
+[SYS-3792]
+JP: そうか
+EN: I See
+[SYS-3793]
+JP: 逆ギレする
+EN: Get Defensive
+[SYS-3794]
+JP: 気にするな
+EN: Don't Worry
+[SYS-3795]
+JP: 突き放す
+EN: Push Away
+[SYS-3796]
+JP: 注意する
+EN: Caution
+[SYS-3797]
+JP: 変な奴と思う
+EN: Think odd
+[SYS-3798]
+JP: 心配する
+EN: Worry
+[SYS-3799]
+JP: やっぱり
+EN: As Expected
+[SYS-3800]
+JP: 皮肉を言う
+EN: Say Sarcasm
+[SYS-3801]
+JP: いいって
+EN: It's Fine
+[SYS-3802]
+JP: 言わなくていいよ
+EN: You Don't Have To Say
+[SYS-3803]
+JP: 泣き笑い
+EN: Cry-Laugh
+[SYS-3804]
+JP: 感謝する
+EN: Be Grateful
+[SYS-3805]
+JP: 涙を拭く
+EN: Wipe Tears
+[SYS-3806]
+JP: 励ます
+EN: Cheer
+[SYS-3807]
+JP: してみせる
+EN: Will Show
+[SYS-3808]
+JP: おかしな表情を
+EN: Funny face
+[SYS-3809]
+JP: 声をかける
+EN: Call Out
+[SYS-3810]
+JP: なぐさめの
+EN: Comforting
+[SYS-3811]
+JP: 知らんふり
+EN: Play dumb
+[SYS-3812]
+JP: 呆れる
+EN: Aghast
+[SYS-3813]
+JP: 笑い続ける
+EN: Keep Laughing
+[SYS-3814]
+JP: 意味ありげに
+EN: Meaningfully
+[SYS-3815]
+JP: 何でもないよ～
+EN: It's Nothing~
+[SYS-3816]
+JP: 疑ってみる
+EN: Be Suspicious
+[SYS-3817]
+JP: うんうん
+EN: Uh Huh
+[SYS-3818]
+JP: うなずく
+EN: Nod
+[SYS-3819]
+JP: 間をあけて
+EN: Pause
+[SYS-3820]
+JP: 二人で笑う
+EN: Laugh Together
+[SYS-3821]
+JP: 馬鹿にするように
+EN: Mockingly
+[SYS-3822]
+JP: とぼけてみせる
+EN: Play Dumb
+[SYS-3823]
+JP: 上機嫌になる
+EN: Get Cheerful
+[SYS-3824]
+JP: だろ？
+EN: Right?
+[SYS-3825]
+JP: 何よその態度
+EN: Rude!
+[SYS-3826]
+JP: 事務的に話す
+EN: Speak Formally
+[SYS-3827]
+JP: じゃない
+EN: Isn't It
+[SYS-3828]
+JP: そんな気分
+EN: That Mood
+[SYS-3829]
+JP: 冷たいんだね
+EN: You're Cold
+[SYS-3830]
+JP: あ、あのさ
+EN: Um
+[SYS-3831]
+JP: 力無くあやまる
+EN: Weak sorry
+[SYS-3832]
+JP: ため息をつく
+EN: Sigh
+[SYS-3833]
+JP: なんでもないよ
+EN: It's Nothing
+[SYS-3834]
+JP: 泣きそうな
+EN: Teary
+[SYS-3835]
+JP: ぼーっとしている
+EN: Spacing Out
+[SYS-3836]
+JP: 我に返って
+EN: Snap Out Of It
+[SYS-3837]
+JP: 普通に話す
+EN: Talk Normally
+[SYS-3838]
+JP: 付き合って黙る
+EN: Sit quiet
+[SYS-3839]
+JP: 観察する
+EN: Observe
+[SYS-3840]
+JP: ケゲンに思い
+EN: Suspicious
+[SYS-3841]
+JP: 力無く話しかける
+EN: Weakly Speak To
+[SYS-3842]
+JP: 首をかしげる
+EN: Tilt Head
+[SYS-3843]
+JP: な、なんだよ
+EN: W-What Is It
+[SYS-3844]
+JP: 冷たい返事
+EN: Cold Reply
+[SYS-3845]
+JP: 驚いてみせる
+EN: Act Surprised
+[SYS-3846]
+JP: なれなれしい態度
+EN: Too familiar
+[SYS-3847]
+JP: 意味ありげに笑う
+EN: Laugh Meaningfully
+[SYS-3848]
+JP: 気分良く話す
+EN: Talk Cheerfully
+[SYS-3849]
+JP: 調子はどうだい？
+EN: How's It Going?
+[SYS-3850]
+JP: で話しかける
+EN: Speak With
+[SYS-3851]
+JP: 受動者に上機嫌
+EN: Cheerful
+[SYS-3852]
+JP: まいりました
+EN: I'm Beat
+[SYS-3853]
+JP: うぬぼれる
+EN: Be Conceited
+[SYS-3854]
+JP: あら…
+EN: Oh...
+[SYS-3855]
+JP: 抱かれながら無視
+EN: Ignore While Held
+[SYS-3856]
+JP: たしなめる
+EN: Admonish
+[SYS-3857]
+JP: 喜んでみせる
+EN: Show Joy
+[SYS-3858]
+JP: 抱きつく
+EN: Cling
+[SYS-3859]
+JP: 受動者に
+EN: To Target
+[SYS-3860]
+JP: 私もよ
+EN: Me Too
+[SYS-3861]
+JP: うそつき
+EN: Liar
+[SYS-3862]
+JP: うれしい
+EN: Happy
+[SYS-3863]
+JP: 嫌いだよ
+EN: I Hate You
+[SYS-3864]
+JP: どうかな？
+EN: How About?
+[SYS-3865]
+JP: もちろん
+EN: Of Course
+[SYS-3866]
+JP: まって…今はダメ
+EN: Wait... Not Now
+[SYS-3867]
+JP: 何も答えない
+EN: Don't Answer
+[SYS-3868]
+JP: なぜ離れるの？
+EN: Why Pull Away?
+[SYS-3869]
+JP: 私のこと好き？
+EN: Do You Like Me?
+[SYS-3870]
+JP: 勘ぐる
+EN: Suspect
+[SYS-3871]
+JP: 了解する
+EN: Acknowledge
+[SYS-3872]
+JP: 感心する
+EN: Be Impressed
+[SYS-3873]
+JP: 何でもないと
+EN: It's nothing
+[SYS-3874]
+JP: これ？
+EN: This?
+[SYS-3875]
+JP: 気付かない
+EN: Don't Notice
+[SYS-3876]
+JP: 拒絶する
+EN: Reject
+[SYS-3877]
+JP: 指をからめる
+EN: Hold hands
+[SYS-3878]
+JP: 身を委ねる
+EN: Surrender Self
+[SYS-3879]
+JP: 強く抱きしめる
+EN: Hug Tightly
+[SYS-3880]
+JP: ささやく
+EN: Whisper
+[SYS-3881]
+JP: 何かを渡す
+EN: Give item
+[SYS-3882]
+JP: 手を握る
+EN: Hold Hand
+[SYS-3883]
+JP: 至近距離で話す
+EN: Talk Up Close
+[SYS-3884]
+JP: キスする
+EN: Kiss
+[SYS-3885]
+JP: もっと下を見る
+EN: Look Lower
+[SYS-3886]
+JP: 何でもない
+EN: Nothing
+[SYS-3887]
+JP: 視線を上げていく
+EN: Raise Gaze
+[SYS-3888]
+JP: からかう
+EN: Tease
+[SYS-3889]
+JP: 胸元を隠す
+EN: Hide Chest
+[SYS-3890]
+JP: どうしたの？
+EN: What's Wrong?
+[SYS-3891]
+JP: スケベッ！
+EN: Pervert!
+[SYS-3892]
+JP: どこ見てんの
+EN: Looking where?
+[SYS-3893]
+JP: 身を離す
+EN: Pull Away
+[SYS-3894]
+JP: 嫌がる
+EN: Dislike
+[SYS-3895]
+JP: 目をつぶる
+EN: Close Eyes
+[SYS-3896]
+JP: ウザイよあんた
+EN: You're Annoying
+[SYS-3897]
+JP: 何の用だ？
+EN: What is it?
+[SYS-3898]
+JP: 分かった分かった
+EN: Okay Okay
+[SYS-3899]
+JP: 抱きしめる
+EN: Hug
+[SYS-3900]
+JP: いきなり
+EN: Suddenly
+[SYS-3901]
+JP: 肩をすくめる
+EN: Shrug
+[SYS-3902]
+JP: 怒ってみせる
+EN: Act Angry
+[SYS-3903]
+JP: 完全無視する
+EN: Ignore all
+[SYS-3904]
+JP: あやまるな
+EN: Don't Apologize
+[SYS-3905]
+JP: そう簡単に
+EN: Not So Easily
+[SYS-3906]
+JP: …だから？
+EN: ...So?
+[SYS-3907]
+JP: 言い返す
+EN: Retort
+[SYS-3908]
+JP: 気まずくなる
+EN: Become Awkward
+[SYS-3909]
+JP: 言い訳する
+EN: Make Excuse
+[SYS-3910]
+JP: 鼻で笑う
+EN: Scoff
+[SYS-3911]
+JP: 機密情報を教える
+EN: Tell Classified Info
+[SYS-3912]
+JP: なじる
+EN: Scold
+[SYS-3913]
+JP: 引きつった笑い
+EN: Forced Laugh
+[SYS-3914]
+JP: なだめる
+EN: Calm
+[SYS-3915]
+JP: 同意する
+EN: Agree
+[SYS-3916]
+JP: 黙っている
+EN: Stay Silent
+[SYS-3917]
+JP: 反論してみせる
+EN: Argue Back
+[SYS-3918]
+JP: 急に怒り出す
+EN: Fly Into A Rage
+[SYS-3919]
+JP: 話を切り上げる
+EN: Wrap It Up
+[SYS-3920]
+JP: 気に触る事を言う
+EN: Offend Them
+[SYS-3921]
+JP: 驚く
+EN: Shocked
+[SYS-3922]
+JP: アドバイスする
+EN: Advise
+[SYS-3923]
+JP: （欠番）
+EN: (Deleted)
+[SYS-3924]
+JP: じらす
+EN: Tease
+[SYS-3925]
+JP: 断る
+EN: Refuse
+[SYS-3926]
+JP: ＯＫする
+EN: OK
+[SYS-3927]
+JP: 警告する
+EN: Warn Them
+[SYS-3928]
+JP: 分からないと言う
+EN: Say Don't Know
+[SYS-3929]
+JP: 相談する
+EN: Seek Guidance
+[SYS-3930]
+JP: 頼みごと
+EN: Ask for Favor
+[SYS-3931]
+JP: 機密情報について
+EN: About Classified Info
+[SYS-3932]
+JP: あやまる
+EN: Apologize
+[SYS-3933]
+JP: 再説明
+EN: Repeat
+[SYS-3934]
+JP: ムッとする
+EN: Get Miffed
+[SYS-3935]
+JP: 軽口を叩く
+EN: Make Jokes
+[SYS-3936]
+JP: 返礼
+EN: Repay
+[SYS-3937]
+JP: 優しく微笑む
+EN: Gently Smile
+[SYS-3938]
+JP: 不思議がる
+EN: Be Puzzled
+[SYS-3939]
+JP: 行なう
+EN: Do It
+[SYS-3940]
+JP: 否定的反応を
+EN: Be Negative
+[SYS-3941]
+JP: 心の迷宮に入る
+EN: Enter maze
+[SYS-3942]
+JP: 礼を言う
+EN: Thank
+[SYS-3943]
+JP: 近寄る
+EN: Near
+[SYS-3944]
+JP: 笑いかける
+EN: Smile At
+[SYS-3945]
+JP: 視線をそらす
+EN: Look Away
+[SYS-3946]
+JP: 考える
+EN: Think
+[SYS-3947]
+JP: 受動者について
+EN: About Target
+[SYS-3948]
+JP: 見るのをやめる
+EN: Stop Looking
+[SYS-3949]
+JP: 顔をする
+EN: Make Face
+[SYS-3950]
+JP: 小憎らしい
+EN: Annoying
+[SYS-3951]
+JP: ウットリして見る
+EN: Look Lovestruck
+[SYS-3952]
+JP: 辛そうに見る
+EN: Look Pained
+[SYS-3953]
+JP: 照れる
+EN: Blush
+[SYS-3954]
+JP: 見返す
+EN: Return
+[SYS-3955]
+JP: 見られて無視
+EN: Saw and Ignored
+[SYS-3956]
+JP: 気が付かない
+EN: Don't Notice
+[SYS-3957]
+JP: 視線に
+EN: At Gaze
+[SYS-3958]
+JP: 受動者を見る
+EN: Look At Target
+[SYS-3959]
+JP: 手先を見る
+EN: Look At Hands
+[SYS-3960]
+JP: 動じない
+EN: Unfazed
+[SYS-3961]
+JP: 胸元を見る
+EN: Look At Chest
+[SYS-3962]
+JP: ヘコむ
+EN: Sulk
+[SYS-3963]
+JP: と反感持つ
+EN: Feel Resentment
+[SYS-3964]
+JP: ナニコイツ？
+EN: Who Is This?
+[SYS-3965]
+JP: 一方的に話す
+EN: Talk over
+[SYS-3966]
+JP: と言う
+EN: Say
+[SYS-3967]
+JP: つれないなあ
+EN: You're Cold
+[SYS-3968]
+JP: バカと決め付ける
+EN: Dismiss As Stupid
+[SYS-3969]
+JP: 話をはぐらかす
+EN: Dodge Topic
+[SYS-3970]
+JP: 黙って無視
+EN: Silently Ignore
+[SYS-3971]
+JP: 答える
+EN: Answer
+[SYS-3972]
+JP: 会話を切り上げる
+EN: End Conversation
+[SYS-3973]
+JP: 受動者をしかる
+EN: Scold Target
+[SYS-3974]
+JP: そっけない返事
+EN: Curt Reply
+[SYS-3975]
+JP: 本題は何？
+EN: Get to Point
+[SYS-3976]
+JP: 近づく
+EN: Go Near
+[SYS-3977]
+JP: 無視する
+EN: Ignore
+[SYS-3978]
+JP: 尋ねる
+EN: Inquire
+[SYS-3979]
+JP: 話題をふる
+EN: Bring Up Topic
+[SYS-3980]
+JP: 起点選択
+EN: Pick origin
+[SYS-3981]
+JP: （家出の黒服用記憶）
+EN: (Runaway MIB memory)
+[SYS-3982]
+JP: 補完処理：自宅でＴＶ
+EN: Completion: TV At Home
+[SYS-3983]
+JP: 補完処理：自宅で一人思う
+EN: Completion: Alone At Home
+[SYS-3984]
+JP: 補完処理：自宅で食事
+EN: Fill: Meal home
+[SYS-3985]
+JP: 補完処理：自宅で入浴
+EN: Fill: Bath home
+[SYS-3986]
+JP: 補完処理：自宅で水分補給
+EN: Completion: Water At Home
+[SYS-3987]
+JP: 補完処理：自宅で睡眠
+EN: Fill: Sleep home
+[SYS-3988]
+JP: 補完処理：自宅でトイレ
+EN: Complement: WC at home
+[SYS-3989]
+JP: 業務会話に割り込んでいる
+EN: Interrupting Business Talk
+[SYS-3990]
+JP: 情事に割り込んでいる
+EN: Interrupting Romance
+[SYS-3991]
+JP: 会話に割り込んでいる
+EN: Butting in
+[SYS-3992]
+JP: シャワーを浴びている
+EN: Taking Shower
+[SYS-3993]
+JP: 相手の体を気遣った
+EN: Considered Other's Body
+[SYS-3994]
+JP: 受動者に近づいた
+EN: Approached Target
+[SYS-3995]
+JP: 受動者に尋ねた
+EN: Asked Target
+[SYS-3996]
+JP: アイテムへのトラップ
+EN: Item Trap
+[SYS-3997]
+JP: 冷蔵庫へのトラップ
+EN: Fridge Trap
+[SYS-3998]
+JP: ねぎらっている
+EN: Thanking
+[SYS-3999]
+JP: 邪魔したことをわびている
+EN: Apologizing For Interrupting
+[SYS-4000]
+JP: がんばりをたたえている
+EN: Praising Effort
+[SYS-4001]
+JP: 不調の旨を伝えている
+EN: Reports bad
+[SYS-4002]
+JP: 順調の旨を伝えている
+EN: Reports good
+[SYS-4003]
+JP: 仕事の調子を尋ねている
+EN: Asking About Work
+[SYS-4004]
+JP: 戦闘技能の訓練をしている
+EN: Training Combat Skill
+[SYS-4005]
+JP: 情報技能の訓練をしている
+EN: Training Intel Skill
+[SYS-4006]
+JP: ハッキングをしている
+EN: Hacking
+[SYS-4007]
+JP: 意見書を作成している
+EN: Writing Report
+[SYS-4008]
+JP: 気持ちよさそうだ
+EN: Looks Comfortable
+[SYS-4009]
+JP: 言い返した
+EN: Retorted
+[SYS-4010]
+JP: 受動者に悪口を言った
+EN: Insulted them
+[SYS-4011]
+JP: 目をそらした
+EN: Looked Away
+[SYS-4012]
+JP: にらみかえした
+EN: Glared Back
+[SYS-4013]
+JP: 受動者をにらんでいる
+EN: Glaring At Target
+[SYS-4014]
+JP: 何か警告している
+EN: Warning about something
+[SYS-4015]
+JP: おしゃべりしている
+EN: Chatting
+[SYS-4016]
+JP: 話題をせがんでいる
+EN: Pressing For Topics
+[SYS-4017]
+JP: 情報を伝えた
+EN: Conveyed Info
+[SYS-4018]
+JP: 資料を手渡した
+EN: Gave files
+[SYS-4019]
+JP: そっけない反応をした
+EN: Gave Cold Response
+[SYS-4020]
+JP: 礼を言った
+EN: Gave Thanks
+[SYS-4021]
+JP: 伝言を伝えた
+EN: Msg given
+[SYS-4022]
+JP: 耳をかしている
+EN: Lending Ear
+[SYS-4023]
+JP: 伝言を伝えている
+EN: Delivering Message
+[SYS-4024]
+JP: わかっていない
+EN: Doesn't get it
+[SYS-4025]
+JP: かわいがっている
+EN: Showing Affection
+[SYS-4026]
+JP: かわいいしぐさをした
+EN: Made Cute Gesture
+[SYS-4027]
+JP: グエと鳴いた
+EN: Squawked
+[SYS-4028]
+JP: ペンペンに気付いた
+EN: Noticed Penpen
+[SYS-4029]
+JP: すりよっている
+EN: Nuzzling
+[SYS-4030]
+JP: ペンペンをあきらめた
+EN: Gave Up On Penpen
+[SYS-4031]
+JP: さびしそう
+EN: Looks Lonely
+[SYS-4032]
+JP: くびをかしげている
+EN: Tilting Head
+[SYS-4033]
+JP: 頭をなでている
+EN: Patting Head
+[SYS-4034]
+JP: ふしぎそうな顔
+EN: Curious Face
+[SYS-4035]
+JP: ペンペンにかまっている
+EN: Looking After Penpen
+[SYS-4036]
+JP: ジュースを買っている
+EN: Buying Juice
+[SYS-4037]
+JP: なにか情報を参照している
+EN: Looking Up Information
+[SYS-4038]
+JP: なにか書類を作成している
+EN: Making Some Documents
+[SYS-4039]
+JP: 研究をしている
+EN: Researching
+[SYS-4040]
+JP: 請求書を書いている
+EN: Writing Invoice
+[SYS-4041]
+JP: 始末書を処理している
+EN: Processing Report
+[SYS-4042]
+JP: 残業を片付けている
+EN: Catching Up On Overtime
+[SYS-4043]
+JP: 清算している
+EN: Checking Out
+[SYS-4044]
+JP: 店員に話しかけている
+EN: Talking To Clerk
+[SYS-4045]
+JP: 買い物をしている
+EN: Shopping
+[SYS-4046]
+JP: 小遣いを渡している
+EN: Giving Allowance
+[SYS-4047]
+JP: 応答している
+EN: Responding
+[SYS-4048]
+JP: 軽く挨拶した
+EN: Greeted Lightly
+[SYS-4049]
+JP: 外に出ていった
+EN: Went Outside
+[SYS-4050]
+JP: 立ちあがっている
+EN: Standing Up
+[SYS-4051]
+JP: くつろいでいる
+EN: Relaxing
+[SYS-4052]
+JP: ＥＶＡと施設の現状を見る
+EN: Checking EVA & Facility Status
+[SYS-4053]
+JP: たじろいだ
+EN: Flinched
+[SYS-4054]
+JP: まいっている
+EN: Worn out
+[SYS-4055]
+JP: 不快な返答をした
+EN: Gave Unpleasant Reply
+[SYS-4056]
+JP: はぐらかしている
+EN: Dodging
+[SYS-4057]
+JP: 尋ねている
+EN: Asking
+[SYS-4058]
+JP: 不信に思っている
+EN: Feeling Distrust
+[SYS-4059]
+JP: 考えている
+EN: Thinking
+[SYS-4060]
+JP: 遊びに誘っている
+EN: Inviting To Play
+[SYS-4061]
+JP: 何を食べるか尋ねている
+EN: Asking What To Eat
+[SYS-4062]
+JP: 調子を尋ねている
+EN: Asking How They Are
+[SYS-4063]
+JP: 声をかけている
+EN: Calling Out
+[SYS-4064]
+JP: 批判している
+EN: Criticizing
+[SYS-4065]
+JP: 謎めいた事を言い返した
+EN: Retorted Mysteriously
+[SYS-4066]
+JP: 謎めいた事を言っている
+EN: Being cryptic
+[SYS-4067]
+JP: 黙ってうなずいている
+EN: Nodding Silently
+[SYS-4068]
+JP: 現状について話をしている
+EN: Talking About Current State
+[SYS-4069]
+JP: ショックを受けている
+EN: In Shock
+[SYS-4070]
+JP: ほほえんでいる
+EN: Smiling
+[SYS-4071]
+JP: 何か打ち明けている
+EN: Confessing Something
+[SYS-4072]
+JP: 状況について尋ねている
+EN: Asking About Situation
+[SYS-4073]
+JP: 相手の体を気遣っている
+EN: Concerned
+[SYS-4074]
+JP: 話しかけている
+EN: Talking To
+[SYS-4075]
+JP: 援護ぐらいならできますよ
+EN: At Least I Can Provide Support
+[SYS-4076]
+JP: パイロットはいかが？
+EN: Pilot?
+[SYS-4077]
+JP: 戦闘に出るため本部にいく
+EN: Going To HQ For Battle
+[SYS-9312]
+JP: 戦闘に出るため本部にいく
+EN: An optimist like you wouldn't↵understand a worry like this.
+[SYS-4078]
+JP: 戦闘が……使徒が出たの？
+EN: Battle... Did An Angel Appear?
+[SYS-9310]
+JP: 戦闘が……使徒が出たの？
+EN: Fine, fine. No resting↵over something this minor.
+[SYS-4079]
+JP: ガッカリしている
+EN: Feeling Disappointed
+[SYS-4080]
+JP: 受け取りを承諾した
+EN: Accepted Receipt
+[SYS-4081]
+JP: 喜んで見せている
+EN: Showing Happiness
+[SYS-4082]
+JP: 満足している
+EN: Satisfied
+[SYS-4083]
+JP: あきらめていない
+EN: Not Giving Up
+[SYS-4084]
+JP: かまをかけている
+EN: Baiting
+[SYS-4085]
+JP: 喜んでいる
+EN: Happy
+[SYS-4086]
+JP: 誤解を指摘している
+EN: Notes error
+[SYS-4087]
+JP: 反応の早さに驚いている
+EN: Impressed
+[SYS-4088]
+JP: アイテムを見せている
+EN: Showing Item
+[SYS-4089]
+JP: アイテムを渡している
+EN: Handing Over Item
+[SYS-4090]
+JP: 受け取りを拒否した
+EN: Refused Receipt
+[SYS-4091]
+JP: なに？　と答えた
+EN: Answered "What?"
+[SYS-4092]
+JP: アイテムを差し出している
+EN: Offering Item
+[SYS-4093]
+JP: 何かアイテムを使っている
+EN: Using Some Item
+[SYS-4094]
+JP: 渋々ドアを開けた
+EN: Reluctantly Opened Door
+[SYS-4095]
+JP: あがりこんできた
+EN: Came Right In
+[SYS-4096]
+JP: ヘコんで帰っていった
+EN: Went Home Depressed
+[SYS-4097]
+JP: 入室を頼んでいる
+EN: Asking To Enter
+[SYS-4098]
+JP: ドアを叩いている
+EN: Knocking On Door
+[SYS-4099]
+JP: 立ち去った
+EN: Left
+[SYS-4100]
+JP: 入室を拒絶している
+EN: Refusing Entry
+[SYS-4101]
+JP: 客を招き入れた
+EN: Let guest in
+[SYS-4102]
+JP: 居留守を決め込んでいる
+EN: Playing Dumb
+[SYS-4103]
+JP: 他人の様子を気にしている
+EN: Worried About Others
+[SYS-4104]
+JP: 思いつめた顔で歩いている
+EN: Walking With Worried Face
+[SYS-4105]
+JP: 風呂に入っている
+EN: Taking Bath
+[SYS-4106]
+JP: 考え事をしている
+EN: Lost in Thought
+[SYS-4107]
+JP: 食事している
+EN: Eating
+[SYS-4108]
+JP: 壁に八つ当たりしている
+EN: Venting On Wall
+[SYS-4109]
+JP: 冷蔵庫を開けている
+EN: Opening Fridge
+[SYS-4110]
+JP: 話をしている
+EN: Talking
+[SYS-4111]
+JP: 呼び鈴を押した
+EN: Rang Doorbell
+[SYS-4112]
+JP: トイレに入っている
+EN: In The Toilet
+[SYS-4113]
+JP: 受動者の寝姿を見ている
+EN: Watching Target Sleep
+[SYS-4114]
+JP: シニカルに笑っている
+EN: Laughing Cynically
+[SYS-4115]
+JP: 意外な感想をもった
+EN: Surprised
+[SYS-4116]
+JP: 答えている
+EN: Answering
+[SYS-4117]
+JP: 質問した
+EN: Asked
+[SYS-4118]
+JP: 胸をなでおろした
+EN: Relieved
+[SYS-4119]
+JP: おだて過ぎたようだ
+EN: Seems Like Over-Praised
+[SYS-4120]
+JP: 有頂天
+EN: Elated
+[SYS-4121]
+JP: 我に返ってつっこんだ
+EN: Came To And Interjected
+[SYS-4122]
+JP: おだてが失敗した
+EN: Praise Failed
+[SYS-4123]
+JP: ヨイショしてる
+EN: Flattering
+[SYS-4124]
+JP: ネガティブな反応をした
+EN: Reacted Negatively
+[SYS-4125]
+JP: いい気になった
+EN: Got Cocky
+[SYS-4126]
+JP: おだてている
+EN: Praising
+[SYS-4127]
+JP: 傷の舐め合いを拒否
+EN: Refused Mutual Sympathy
+[SYS-4128]
+JP: 慰めている
+EN: Comforting
+[SYS-4129]
+JP: 調査協力を拒否した
+EN: Refused help
+[SYS-4130]
+JP: 調査協力に承諾した
+EN: Agreed help
+[SYS-4131]
+JP: 調査の協力を依頼している
+EN: Requesting Investigation Help
+[SYS-4132]
+JP: 戦闘訓練を拒否した
+EN: Refused Combat Training
+[SYS-4133]
+JP: 一緒に戦闘訓練している
+EN: Training together
+[SYS-4134]
+JP: 戦闘訓練に誘っている
+EN: Invites train
+[SYS-4135]
+JP: 勉強を拒否した
+EN: Refused Study
+[SYS-4136]
+JP: 一緒に勉強している
+EN: Studying Together
+[SYS-4137]
+JP: 勉強に誘っている
+EN: Inviting To Study
+[SYS-4138]
+JP: 登校を拒否した
+EN: Skipped
+[SYS-4139]
+JP: 一緒に学校に登校
+EN: School together
+[SYS-4140]
+JP: 学校に誘っている
+EN: Inviting To School
+[SYS-4141]
+JP: 仕事をしている
+EN: Working
+[SYS-4142]
+JP: 仕事を邪魔されたくない
+EN: Busy working
+[SYS-4143]
+JP: 仕事が大変らしい
+EN: Seems Work Is Hard
+[SYS-4144]
+JP: 話しかけた
+EN: Spoke To
+[SYS-4145]
+JP: 意見書を審査している
+EN: Reviewing Report
+[SYS-4146]
+JP: 無視して離れた
+EN: Ignored
+[SYS-4147]
+JP: 放って離れた
+EN: Left Alone
+[SYS-4148]
+JP: 黙り込んだ
+EN: Fell Silent
+[SYS-4149]
+JP: 呆れ果てている
+EN: Utterly Amazed
+[SYS-4150]
+JP: 逆ギレしている
+EN: Snapping
+[SYS-4151]
+JP: 相手の非を責めている
+EN: Blaming Other's Fault
+[SYS-4152]
+JP: 承諾している
+EN: Consenting
+[SYS-4153]
+JP: 頼んでいる
+EN: Requesting
+[SYS-4154]
+JP: 冗談を言っている
+EN: Joking
+[SYS-4155]
+JP: 意見書を破り捨てた
+EN: Tore Up Report
+[SYS-4156]
+JP: 意見書を受け取った
+EN: Received Report
+[SYS-4157]
+JP: 受動者に意見書を渡した
+EN: Handed Report To Target
+[SYS-4158]
+JP: 決意を確認した
+EN: Resolved
+[SYS-4159]
+JP: 肯定している
+EN: Affirming
+[SYS-4160]
+JP: 受動者に何かを尋ねた
+EN: Asked Target Something
+[SYS-4161]
+JP: 捨て台詞を言った
+EN: Said Parting Shot
+[SYS-4162]
+JP: むしゃくしゃしている
+EN: Feeling Irritated
+[SYS-4163]
+JP: 気のない返事をしている
+EN: Half-hearted
+[SYS-4164]
+JP: 断定している
+EN: Asserting
+[SYS-4165]
+JP: 強気に言っている
+EN: Saying Confidently
+[SYS-4166]
+JP: 愚痴を続けている
+EN: Continuing To Complain
+[SYS-4167]
+JP: 同意しかねている
+EN: Can't Quite Agree
+[SYS-4168]
+JP: 同意した
+EN: Agreed
+[SYS-4169]
+JP: 受動者に愚痴っている
+EN: Complaining To Target
+[SYS-4170]
+JP: 対処に苦慮している
+EN: Struggling To Handle
+[SYS-4171]
+JP: アドバイスしている
+EN: Advising
+[SYS-4172]
+JP: いや、なんでもない
+EN: No
+[SYS-4173]
+JP: 様子が心配で声をかけた
+EN: Called Out Worried
+[SYS-4174]
+JP: 冗談だったようだ
+EN: Seems It Was A Joke
+[SYS-4175]
+JP: 決意を告げた
+EN: Declared
+[SYS-4176]
+JP: 確認している
+EN: Confirming
+[SYS-4177]
+JP: 何かを打ち明けた
+EN: Confessed Something
+[SYS-4178]
+JP: シンジを学校に強制移動
+EN: Send Shinji
+[SYS-4179]
+JP: 戦闘訓練予告
+EN: Drill notice
+[SYS-4180]
+JP: 寝るのを促される
+EN: Prompted To Sleep
+[SYS-4181]
+JP: ミサトにネルフで会う
+EN: Meet Misato At NERV
+[SYS-9311]
+JP: ミサトにネルフで会う
+EN: A-um, please, go right ahead...!!
+[SYS-4182]
+JP: シンジをネルフに強制移動
+EN: Force Move Shinji To NERV
+[SYS-4183]
+JP: ヘコんでいる
+EN: Down
+[SYS-4184]
+JP: 拒否した
+EN: Refused
+[SYS-4185]
+JP: 着席している
+EN: Sitting
+[SYS-4186]
+JP: 了解している
+EN: Acknowledging
+[SYS-4187]
+JP: 同席を求めている
+EN: Asking To Sit Together
+[SYS-4188]
+JP: 食事をしている
+EN: Eating
+[SYS-4189]
+JP: 何かを頼んでいる
+EN: Requesting Something
+[SYS-4190]
+JP: ゲンドウに耳打ちしている
+EN: Whispering To Gendo
+[SYS-4191]
+JP: 照明を消した
+EN: Lights off
+[SYS-4192]
+JP: 照明をつけた
+EN: Turned On Light
+[SYS-4193]
+JP: 好意を示している
+EN: Showing Goodwill
+[SYS-4194]
+JP: 恩を着せている
+EN: Acting Owed
+[SYS-4195]
+JP: 好意を隠している
+EN: Hiding Goodwill
+[SYS-4196]
+JP: 了承している
+EN: Approving
+[SYS-4197]
+JP: 受動者に頼み事をした
+EN: Asked favor
+[SYS-4198]
+JP: 気まずそうにしている
+EN: Looking Awkward
+[SYS-4199]
+JP: 楽観的な意見を述べている
+EN: Expressing Optimistic Opinion
+[SYS-4200]
+JP: ショックを受けた
+EN: Was Shocked
+[SYS-4201]
+JP: 気まずそうだ
+EN: Looks Awkward
+[SYS-4202]
+JP: お小遣いをせびっている
+EN: Asking For Allowance
+[SYS-4203]
+JP: 現状について話している
+EN: On the situation
+[SYS-4204]
+JP: 起きていたようだ
+EN: Seems Was Awake
+[SYS-4205]
+JP: つぶやいている
+EN: Muttering
+[SYS-4206]
+JP: とりあえず離れている
+EN: Stepping back
+[SYS-4207]
+JP: とりあえず抱き返している
+EN: For Now Hugging Back
+[SYS-4208]
+JP: とりあえず抱きしめている
+EN: For Now Hugging
+[SYS-4209]
+JP: 苦笑いした
+EN: Gave Wry Smile
+[SYS-4210]
+JP: 寝言を言っている
+EN: Talking In Sleep
+[SYS-4211]
+JP: ふてくされている
+EN: Sulking
+[SYS-4212]
+JP: レイ洗面所のカーテン
+EN: Rei Washroom Curtain
+[SYS-4213]
+JP: ミサト洗面所のカーテン
+EN: Misato Washroom Curtain
+[SYS-4214]
+JP: ミサトの引き戸
+EN: Misato's Door
+[SYS-4215]
+JP: シンジの引き戸
+EN: Shinji door
+[SYS-4216]
+JP: アスカの引き戸
+EN: Asuka door
+[SYS-4217]
+JP: シンジのふすま
+EN: Shinji's Door
+[SYS-4218]
+JP: なにか考えている
+EN: Thinking
+[SYS-4219]
+JP: 断った
+EN: Refused
+[SYS-4220]
+JP: 何かを取りに行った
+EN: Went To Get Something

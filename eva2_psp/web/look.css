@@ -1,0 +1,154 @@
+/* The page's own buttons and panels, drawn like the OPTIONS screen of the game: yellow plates for what can be
+   pressed, white plates with green words for what something is set to, the stepped line over the title, and
+   frames with a slanted tab as on STATUS. Loaded after the page's own styles, by start.html and by shell.html. */
+.bar,.panel{
+  --yellow:#ff0;--orange:#ffa200;--value:#1fd01f;--glow:#5ff;
+  --accent:#8ff;--border:#6b5a1d;--muted:#b9b4bd;--text:#dcdcdc;--sel:#00000080;
+  font:500 13px/1.4 "Hiragino Sans","Helvetica Neue",Arial,sans-serif
+}
+
+/* Plates. Where corner-shape is missing the cut corner is a round one. */
+:is(.bar,.panel) :is(button,select),.panel button.primary{
+  --from:var(--yellow);--to:var(--orange);
+  appearance:none;display:inline-flex;align-items:center;justify-content:center;min-height:0;height:28px;margin:0;padding:0 15px 0 21px;
+  font:inherit;line-height:1;white-space:nowrap;color:#dcdcdc;text-shadow:1px 1px 0 #000;cursor:pointer;
+  border:1.5px solid transparent;border-radius:2px 2px 10px;corner-shape:round round bevel;
+  background:
+    linear-gradient(90deg,var(--from) 4px,#0000 4px 6px,var(--from) 6px 8px,#0000 8px 10px,var(--from) 10px 11px,#0000 11px) border-box,
+    linear-gradient(#0b090c,#0b090c) padding-box,
+    linear-gradient(90deg,var(--from),var(--to)) border-box
+}
+:is(.bar,.panel) select{
+  --from:#fff;--to:#b5b5b5;
+  justify-content:flex-start;min-width:9.6em;padding-right:27px;color:var(--value);
+  background:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 7'%3E%3Cpath d='M.5.5h9L5 6.5z' fill='%23ffc400'/%3E%3C/svg%3E") right 11px top 9px/9px 7px no-repeat,
+    linear-gradient(90deg,var(--from) 4px,#0000 4px 6px,var(--from) 6px 8px,#0000 8px 10px,var(--from) 10px 11px,#0000 11px) border-box,
+    linear-gradient(#0b090c,#0b090c) padding-box,
+    linear-gradient(90deg,var(--from),var(--to)) border-box
+}
+/* The chosen plate of the scenario list */
+:is(.bar,.panel) :is(button,select):is(:enabled:hover,:focus-visible,:open,.sel){--from:#fff;--to:#fff;color:#fff;border-color:transparent;outline:none;box-shadow:0 0 7px 1px var(--glow)}
+:is(.bar,.panel) select:is(:enabled:hover,:focus-visible,:open){color:var(--value)}
+:is(.bar,.panel) :is(button,select):active{filter:brightness(.8)}
+:is(.bar,.panel) button:disabled{opacity:.4;cursor:default}
+.bar .note{color:#dcdcdc}
+
+/* The notice in fullscreen, framed like an explanation. The browser's own stands above it, in the middle at the top. */
+.hint{
+  position:fixed;z-index:5;top:max(116px,13vh);left:50%;transform:translateX(-50%);max-width:calc(100vw - 24px);margin:0;padding:9px 20px 7px;
+  font:500 15px/1.4 "Hiragino Sans","Helvetica Neue",Arial,sans-serif;text-align:center;color:#fff;text-shadow:1px 1px 0 #000;
+  border:1.5px solid transparent;border-radius:3px;
+  background:linear-gradient(#0b090c,#0b090c) padding-box,linear-gradient(90deg,#ff0,#ffa200) border-box;
+  pointer-events:none;visibility:hidden;opacity:0;transition:opacity .4s,visibility .4s
+}
+.hint.on{visibility:visible;opacity:1}
+.hint b{color:#1fd01f}
+@media(prefers-reduced-motion:reduce){.hint{transition:none}}
+
+/* The list of a select, with the green bar of the ATTACK LIST. Other browsers and touch screens show their own. */
+@media(hover:hover) and (pointer:fine){
+  :is(.bar,.panel) select,::picker(select){appearance:base-select}
+  select::picker-icon{display:none}
+  ::picker(select){margin-top:4px;padding:4px;background:#0b090c;border:1.5px solid #d0d0d0;border-radius:2px;color:#dcdcdc;font:500 13px/1 "Hiragino Sans","Helvetica Neue",Arial,sans-serif}
+  :is(.bar,.panel) option{min-height:26px;padding:0 24px 0 10px;text-shadow:1px 1px 0 #000;cursor:pointer}
+  :is(.bar,.panel) option::checkmark{display:none}
+  :is(.bar,.panel) option:checked{color:var(--value)}
+  :is(.bar,.panel) option:is(:hover,:focus-visible){color:#fff;outline:none;background:linear-gradient(90deg,#06a23c,#06a23c40)}
+}
+
+/* Panels */
+.panel{
+  height:fit-content;max-height:calc(100dvh - 24px);border:0;border-radius:0;color:var(--text);box-shadow:0 0 0 1px #000,0 10px 50px #000;
+  background:
+    radial-gradient(60% 55% at 82% 38%,#57476470,#0000),
+    radial-gradient(55% 50% at 42% 36%,#330645,#0000),
+    linear-gradient(115deg,#000 14%,#3c000d 48%,#43002a)
+}
+.panel::backdrop{background:#000a}
+.panel-title{
+  flex:none;display:flex;height:48px;margin:0;padding:0;
+  background:linear-gradient(var(--orange),var(--orange)) 0 6px/100% 2px no-repeat
+}
+.panel-title::before{
+  content:"";flex:1;
+  background:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 48'%3E%3Cpath d='M0 0H28V7L0 35Z'/%3E%3Cpath d='M0 35 28 7' fill='none' stroke='%23ffa200' stroke-width='2'/%3E%3C/svg%3E") right top/28px 48px no-repeat,
+    linear-gradient(#000 34px,var(--orange) 34px 36px,#0000 36px) 0 0/calc(100% - 28px) 100% no-repeat
+}
+.panel-title span{
+  padding:10px 14px 0 0;font:bold 36px/1 "Times New Roman",Times,serif;text-transform:uppercase;white-space:nowrap;
+  color:#fff;text-shadow:2px 2px 2px #000;transform:scaleX(.8);transform-origin:100% 0
+}
+.panel-actions{flex:none;display:flex;justify-content:flex-end;align-items:center;gap:8px;padding:10px 16px 14px}
+.panel p{color:var(--muted)}
+
+/* A frame: the gradient is only its edge, so what lies behind shows through. */
+.group,.info{position:relative;background:#0000008c;border-radius:3px}
+.group::before,.info::before{
+  content:"";position:absolute;inset:0;padding:1.5px;border-radius:inherit;pointer-events:none;
+  background:linear-gradient(90deg,var(--yellow),var(--orange));
+  mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0)
+}
+
+/* Controls */
+.panel#controls{width:min(860px,100%)}
+#controls .keys{display:grid;min-height:0;overflow-y:auto;overscroll-behavior:contain;grid-template-columns:1fr 1fr;gap:0 14px;align-items:start;padding:6px 16px 0;scrollbar-color:#8d7a3a #0000;scrollbar-width:thin}
+.group{margin-top:9px;padding:13px 10px 6px 13px}
+.group h3{
+  position:absolute;left:-5px;top:-7px;z-index:1;margin:0;padding:3px 21px 2px 7px;
+  font:bold 11px/1 "Helvetica Neue",Arial,sans-serif;text-transform:uppercase;color:var(--yellow);
+  border:1.5px solid transparent;border-radius:2px;border-bottom-right-radius:14px 100%;corner-shape:round round bevel round;
+  background:linear-gradient(#0b0608,#0b0608) padding-box,linear-gradient(90deg,var(--yellow),var(--orange)) border-box
+}
+.line{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:27px}
+.line .name{padding-top:2px;text-shadow:1px 1px 0 #000}
+.line:hover .name,.line:focus-within .name{color:#fff}
+.set{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:5px}
+.panel button.key{
+  --from:#f2f2f2;--to:#8f8f8f;
+  min-width:27px;height:23px;padding:0 9px 2px 8px;font-size:12px;color:var(--value);border-width:1px;border-radius:1px 1px 6px;
+  background:linear-gradient(#0b090c,#0b090c) padding-box,linear-gradient(90deg,var(--from),var(--to)) border-box
+}
+.panel button.key:is(:hover,:focus-visible){color:var(--value)}
+.panel button.key.add{padding:0 0 2px;color:#dcdcdc;opacity:.6}
+.panel button.key.add:is(:hover,:focus-visible,.waiting){opacity:1}
+.panel button.key.waiting{--from:#fff;--to:#fff;color:#fff;box-shadow:0 0 8px 2px var(--glow)}
+.info{flex:1;min-width:0;height:54px;display:flex;align-items:center;padding:0 13px}
+.info p{padding:0;font-size:13px;line-height:1.45;color:#dcdcdc;text-shadow:1px 1px 0 #000}
+
+/* Saves */
+.slot{border-radius:2px}
+.slot-icon{border-radius:0}
+.slot.sel{border-color:#fff;box-shadow:0 0 7px 1px var(--glow);background:#000000a0}
+.saves-list{padding:8px 16px}
+
+/* Messages: the buttons stand in the middle, and only the one that Enter presses is lit. */
+.panel.notice{width:min(480px,100%)}
+.panel .notice-text{padding:24px 28px 10px;font-size:15px;line-height:1.5;text-align:center;text-wrap:balance;color:#dcdcdc;text-shadow:1px 1px 0 #000}
+.panel-title:not([hidden])+.notice-text{padding-top:12px}
+/* The way to the Home Screen of an iPhone */
+.panel#home{width:min(540px,100%)}
+.way{min-height:0;overflow-y:auto;padding:10px 26px 2px;font-size:15px;line-height:1.45;color:#dcdcdc;text-shadow:1px 1px 0 #000}
+.way p{color:inherit}
+.way ol{margin:8px 0;padding-left:24px}
+.way li{padding:3px 0 3px 4px}
+.way li::marker{color:var(--yellow);font-weight:bold}
+.way b{color:#fff}
+.way svg{width:20px;height:20px;margin:-3px 1px 0;vertical-align:middle;fill:none;stroke:#fff;stroke-width:1.8;stroke-linejoin:round}
+.notice-buttons{flex-wrap:wrap;justify-content:center;padding-bottom:20px}
+.notice-buttons button{min-width:104px}
+.panel .notice-buttons button:hover:not(.sel){--from:var(--yellow);--to:var(--orange);box-shadow:none}
+
+@media(max-width:720px){
+  #controls .keys{grid-template-columns:1fr}
+  .panel .panel-actions{flex-wrap:wrap}
+  .panel .info{flex-basis:100%;height:auto;min-height:54px;padding-block:6px}
+}
+/* The longest title of a panel, "Overwrite this save?", is 14.2 of its letters wide. */
+@media(max-width:600px){
+  :is(#saves-title,#notice-title){margin-top:calc((36px - min(36px,5.6vw))*.8);font-size:min(36px,5.6vw)}
+}
+body.touch .panel button{height:44px}
+body.touch .panel button.key{height:40px;min-width:40px;min-height:0}
+body.touch .line{min-height:46px}

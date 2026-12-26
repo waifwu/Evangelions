@@ -1,0 +1,2217 @@
+﻿where,jp,chosen,others
+PSP_GAME/USRDIR/btl/tabris.har BK058 #0041,"目標、反応消えました。
+使徒………殲滅しました。
+","Target reaction has ceased.
+Angel... eliminated.
+","Target, reaction disappeared.
+Angel......... annihilated.
+"
+PSP_GAME/USRDIR/event/a012.har A012 #0063,"碇、ロンギヌスの槍か？
+確かに使徒は仕留められるかも
+しれん。▽
+だが、ゼーレの許可なしに
+使うのはめんどうだぞ！
+それでも使うのか？
+","Ikari, the Spear of Longinus?
+True, it might kill the Angel.▽
+But using it without SEELE's
+permission is going to be trouble!
+Are you still going to use it?
+","Ikari, the Spear of Longinus?
+We might be able to finish
+the Angel with that.▽
+But it's troublesome to use
+it without SEELE's permission!
+Do you still intend to use it?
+"
+PSP_GAME/USRDIR/event/a012.har A012 #0064,"司令、委員会の許可なしに
+槍を使う事は出来ません。▽
+それに、アダムとエヴァの接触は
+サードインパクトを引き起こす
+可能性があります。
+","Commander, we cannot use the
+Spear without Committee approval.▽
+Also, contact between Adam
+and Eva could potentially
+trigger Third Impact.
+","Commander, we cannot use the Spear
+without Committee permission.▽
+Besides, contact between
+Adam and an Eva could
+trigger a Third Impact.
+"
+PSP_GAME/USRDIR/event/a012.har A012 #0066,"構わん、ロンギヌスの槍を使え。
+レイ、頼んだぞ。
+","Doesn't matter, use Longinus.
+Rei, I'm counting on you.
+","It doesn't matter, use
+the Spear of Longinus.
+Rei, I'm counting on you.
+"
+PSP_GAME/USRDIR/event/b2s12.har B2S12 #0008,"セントラルドグマ、
+１０番から１５番まで開放。
+","Central Dogma, unlocking
+gates 10 through 15.
+","Central Dogma, unlock 10 to 15.
+"
+PSP_GAME/USRDIR/event/b2s12.har B2S12 #0009,"第６マルボルジェ、零号機通過。
+","Unit-00 passing 6th Malebolge.
+","Unit-00 passing
+through the 6th Bolgia.
+"
+PSP_GAME/USRDIR/event/b2s12.har B2S12 #0010,"続いて、１６番から２０番、開放。
+","Unlocking gates 16 through 20.
+","Next, unlock 16 to 20.
+"
+PSP_GAME/USRDIR/event/b2s16.har B2S16 #0007,"カウントダウン入ります。▽
+１０秒前！
+８、７、６、５、４、３、２、１、
+０！
+","Starting countdown.▽
+10 seconds to go! 8,
+7, 6, 5, 4, 3, 2, 1, 0!
+","Countdown starting.▽
+10 seconds to go! 8,
+7, 6, 5, 4, 3, 2, 1, 0!
+"
+PSP_GAME/USRDIR/event/b2s16.har B2S16 #0008,"カウントダウン、入ります。▽
+１０秒前！
+８、７、６、５、４、３、２、１、
+０！
+","Starting countdown.▽
+10 seconds to go! 8,
+7, 6, 5, 4, 3, 2, 1, 0!
+","Countdown starting.▽
+10 seconds to go! 8,
+7, 6, 5, 4, 3, 2, 1, 0!
+"
+PSP_GAME/USRDIR/event/b2s19.har B2S19 #0001,"パイロットは？
+","What about the pilot?
+","Where is the pilot?
+"
+PSP_GAME/USRDIR/event/b2s19.har B2S19 #0003,"パイロットは？
+","What about the pilot?
+","Where is the pilot?
+"
+PSP_GAME/USRDIR/event/b2s32.har B2S32 #0165,"了解。
+","Acknowledged.
+","Understood.
+"
+PSP_GAME/USRDIR/event/b2s37.har B2S37 #0023,"………………。
+","...
+","..................
+ || ............
+ || ..............
+ || ...............
+"
+PSP_GAME/USRDIR/event/b2s38.har B2S38 #0033,"カヲル君！！
+","Kaworu-kun!!
+","Kaworu!!
+"
+PSP_GAME/USRDIR/event/b2s42.har B2S42 #0012,"シンジ君！！
+","Shinji-kun!!
+","Shinji!!
+"
+PSP_GAME/USRDIR/event/b2s43.har B2S43 #0014,"カヲル君！！
+","Kaworu-kun!!
+","Kaworu!!
+"
+PSP_GAME/USRDIR/event/b2s47.har B2S47 #0002,"シンジ君！！
+","Shinji-kun!!
+","Shinji!!
+"
+PSP_GAME/USRDIR/event/b2s56.har B2S56 #0001,"レイ、ドグマを降りて槍を使え。
+","Rei, descend to
+Dogma and use Spear.
+","Rei, go down to Dogma
+and use the Spear.
+"
+PSP_GAME/USRDIR/event/b2s56.har B2S56 #0003,"構わん、ロンギヌスの槍を使え。
+レイ、頼んだぞ。
+","Doesn't matter, use Longinus.
+Rei, I'm counting on you.
+","It doesn't matter, use
+the Spear of Longinus.
+Rei, I'm counting on you.
+"
+PSP_GAME/USRDIR/event/bs101.har BS101 #0005,"………はい。
+",".........Yes.
+","...Yes.
+"
+PSP_GAME/USRDIR/event/bs108.har BS108 #0001,"迎撃開始ラインに入ったわ。
+さあ、２人の連係プレーを
+とくと見せてあげなさい！
+","You've entered the intercept
+line. Now show me what
+your teamwork can do!
+","...It's coming. Calm down,
+if I do this calmly...
+"
+PSP_GAME/USRDIR/event/bs108.har BS108 #0004,"勝敗の鍵は、君達２人の活躍に
+かかっている。
+任せたぞ。
+","The key to victory rests
+on the performance of you
+two. I'm counting on you.
+","Alright, let's go!
+"
+PSP_GAME/USRDIR/event/bs108.har BS108 #0005,"エヴァ両機、迎撃開始ラインに
+入りました！
+","Both Evas have entered
+the intercept line!
+","It's okay... I can do
+this, I can do it well...
+"
+PSP_GAME/USRDIR/event/bs109.har BS109 #0001,"…こ、こちら初号機。
+エヴァ三号機を肉眼で確認しました。▽
+まさか、敵の使徒って…。
+あの、三号機…！？
+","...Th-this is Unit-01. Eva
+Unit-03 visually confirmed.
+No way, the enemy Angel is...▽
+that Unit-03...?!
+","Target passed Unit-02's
+interception line!
+"
+PSP_GAME/USRDIR/event/bs109.har BS109 #0003,"来たわ…。▽
+こちら、弐号機。
+肉眼で目標を確認。▽
+チッ、プラグが排出されてない
+みたいね…。
+","It's here... This is Unit-02.
+Target visually confirmed.▽
+Tch, looks like the plug
+hasn't been ejected...
+","Target passed Unit-02's
+interception line!
+"
+PSP_GAME/USRDIR/event/bs109.har BS109 #0005,"こちら、零号機。
+目標を肉眼で確認…。
+","This is Unit-00. Target
+visually confirmed...
+","It's here, my turn!!
+"
+PSP_GAME/USRDIR/event/bs109.har BS109 #0007,"こちら、四号機…。
+目標である使徒を肉眼で確認…。
+","This is Unit-04... Target
+Angel visually confirmed...
+","Come on, I'll be the
+one to finish you off!!
+"
+PSP_GAME/USRDIR/event/cev0103.har CEV0103 #0053,"どうしたの？
+","What's wrong?
+","What is it?
+ || What happened?
+ || What's up?
+"
+PSP_GAME/USRDIR/event/cev0105.har CEV0105 #0063,"………………。
+","...
+","..................
+ || ............
+ || ..............
+ || ...............
+"
+PSP_GAME/USRDIR/event/cev0109.har CEV0109 #0034,"…はい。
+","...Yes.
+","...Okay.
+"
+PSP_GAME/USRDIR/event/cev0116.har CEV0116 #0025,"………………。
+","...
+","..................
+ || ............
+ || ..............
+ || ...............
+"
+PSP_GAME/USRDIR/event/cev0117.har CEV0117 #0096,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/event/cev0203.har CEV0203 #0021,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/event/cev0203.har CEV0203 #0023,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/event/cev0204.har CEV0204 #0011,"グワ。
+","Guwa.
+","Gwa.
+"
+PSP_GAME/USRDIR/event/cev0204.har CEV0204 #0031,"グワッ…。
+","Guwa!...
+","Gwaa...!
+"
+PSP_GAME/USRDIR/event/cev0303.har CEV0303 #0042,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/event/cev0303.har CEV0303 #0088,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/event/cev0303.har CEV0303 #0136,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/event/cev0303.har CEV0303 #0161,"了解。
+","Acknowledged.
+","Understood.
+"
+PSP_GAME/USRDIR/event/cev0303.har CEV0303 #0180,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/event/cev0309.har CEV0309 #0127,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/event/cev0405.har CEV0405 #0039,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/event/cev0501.har CEV0501 #0009,"フン。
+１５年前と同じか。
+","Hmph. Just like 15 years ago.
+","Hmph. Same as 15 years ago.
+"
+PSP_GAME/USRDIR/event/cev0501.har CEV0501 #0010,"予測しえない出来事に対しては、
+昔からパニック以外の手段を
+持たないのが我々人間ですからね。
+","When facing the unforeseen,
+humans have always panicked.
+","Faced with the unpredictable,
+humans have always had
+no recourse but panic.
+"
+PSP_GAME/USRDIR/event/cev0501.har CEV0501 #0012,"かといって、
+何もしないわけにはいかん。
+","Even so, we can't just do nothing.
+","That said, we can't
+just do nothing.
+"
+PSP_GAME/USRDIR/event/cev0501.har CEV0501 #0013,"そうですな。
+今やエヴァの存在までも
+周知の事実となってしまった。▽
+今日まで隠蔽していた
+ネルフの組織活動も
+ある程度は、公開せざるを得ない。
+","Indeed. Even Eva's existence
+is now public knowledge.▽
+NERV's hidden operations
+must now be made public too.
+","Indeed. Now even Eva's existence
+has become common knowledge.▽
+We must disclose to an extent
+the NERV activities we've
+kept hidden until today.
+"
+PSP_GAME/USRDIR/event/cev0501.har CEV0501 #0017,"使徒の正体、襲来の理由。
+発表しなければならない事は
+山ほどあります。
+","The Angel's identity and
+cause. There are mountains
+of things we must announce.
+","The Angel's identity and cause.
+There is so much to announce.
+"
+PSP_GAME/USRDIR/event/cev0501.har CEV0501 #0018,"ハハハ、
+相手の正体もわからずにかね？
+","Hahaha! Without knowing
+their true nature?
+","Hahaha, without
+knowing their identity?
+"
+PSP_GAME/USRDIR/event/cev0501.har CEV0501 #0019,"もちろん真相は控えます。▽
+が、ネルフでは、考え得る限りの
+ダミーのシナリオ、及びシミュレー
+ションが既に用意してあります。
+","The truth remains
+hidden, of course.▽
+However, NERV has prepared
+countless dummy scenarios.
+","Of course we withhold the truth.▽
+But NERV has already
+prepared all possible dummy
+scenarios and simulations.
+"
+PSP_GAME/USRDIR/event/cev0501.har CEV0501 #0020,"まさか、再び現れるとはな。
+","To think they'd appear again.
+","To think they'd appear again...
+"
+PSP_GAME/USRDIR/event/cev0501.har CEV0501 #0021,"だが、皮肉な事に我々は、この時の
+ために巨額の先行投資をしている。
+","Ironically, we've invested
+heavily just for this moment.
+","Irony is, we made huge advance
+investments for this moment.
+"
+PSP_GAME/USRDIR/event/cev0501.har CEV0501 #0022,"左様。
+現れませんでした、
+ではすまされませんぞ。
+","Indeed. We couldn't afford
+for them not to show up.
+","Indeed. ""They didn't appear""
+won't be an acceptable excuse.
+"
+PSP_GAME/USRDIR/event/cev0501.har CEV0501 #0023,"ネルフとエヴァ、
+無駄にはなりませんでしたな。
+","NERV and the Evas weren't
+a waste after all.
+","NERV and Eva didn't end
+up being a waste, then.
+"
+PSP_GAME/USRDIR/event/cev0501.har CEV0501 #0027,"そいつはわからんよ。
+役に立たなければ、同じ事だ。▽
+いずれにせよ、
+セカンドインパクト。▽
+あの悲劇を繰り返すわけにはいかん。
+","That remains to be seen. If
+useless, it's all the same.▽
+Either way, we cannot
+repeat Second Impact.▽
+That tragedy must
+not happen again.
+","Can't say for sure. If
+useless, it's all the same.▽
+Either way, Second Impact...▽
+We can't repeat that tragedy.
+"
+PSP_GAME/USRDIR/event/cev0501.har CEV0501 #0032,"頭の痛い問題だな。
+","A real headache, isn't it.
+","A real headache of a problem.
+"
+PSP_GAME/USRDIR/event/cev0501.har CEV0501 #0036,"では、ご苦労だったな。
+あとは委員会の仕事だ。▽
+君たちネルフには
+絶大な権限が委譲されている。▽
+今後の進展に期待してるぞ。
+","Thank you for your work. The
+rest is the Committee's job.▽
+NERV has been granted
+vast authority.▽
+We expect great results.
+","Well then, good work. The
+rest is the Committee's job.▽
+Immense authority has been
+delegated to you at NERV.▽
+We expect progress ahead.
+"
+PSP_GAME/USRDIR/event/cev0501.har CEV0501 #0040,"わかっています。
+","Understood.
+","I understand.
+"
+PSP_GAME/USRDIR/event/cev0701.har CEV0701 #0003,"………………。
+","...
+","..................
+ || ............
+ || ..............
+ || ...............
+"
+PSP_GAME/USRDIR/event/cev0701.har CEV0701 #0007,"…はい。
+","...Yes.
+","...Okay.
+"
+PSP_GAME/USRDIR/event/cev0702.har CEV0702 #0008,"…はい。
+","...Yes.
+","...Okay.
+"
+PSP_GAME/USRDIR/event/cev0805.har CEV0805 #0018,"…はい。
+","...Yes.
+","...Okay.
+"
+PSP_GAME/USRDIR/event/cev0805.har CEV0805 #0039,"…はい。
+","...Yes.
+","...Okay.
+"
+PSP_GAME/USRDIR/event/cev0805.har CEV0805 #0061,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/event/cev0810.har CEV0810 #0015,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/event/cev0810.har CEV0810 #0036,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/event/cev1012.har CEV1012 #0024,"…はい。
+","...Yes.
+","...Okay.
+"
+PSP_GAME/USRDIR/event/cev1013.har CEV1013 #0094,"………………。
+","...
+","..................
+ || ............
+ || ..............
+ || ...............
+"
+PSP_GAME/USRDIR/event/cev1101.har CEV1101 #0047,"長旅の後なのに、すまないな。
+","Sorry to call you right
+after such a long trip.
+","Sorry, after such a long trip.
+"
+PSP_GAME/USRDIR/event/cev1107.har CEV1107 #0035,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/event/cev1205.har CEV1205 #0017,"………………。
+","...
+","..................
+ || ............
+ || ..............
+ || ...............
+"
+PSP_GAME/USRDIR/event/cev1210.har CEV1210 #0488,"通信が不可能な施設が
+次々と増えています！
+","Facilities we cannot
+communicate with are
+increasing one after another!
+","The number of facilities
+we've lost communication
+with is increasing!
+"
+PSP_GAME/USRDIR/event/cev1210.har CEV1210 #0489,"進入者の数が多すぎます！
+全てを把握できません！
+","Too many intruders! We can't
+keep track of everything!
+","There are too many intruders!
+We can't keep track of them all!
+"
+PSP_GAME/USRDIR/event/cev1210.har CEV1210 #0495,"地下、第３隔壁破壊。
+第二層に侵入されました。
+","Underground, 3rd bulkhead
+destroyed. They have
+invaded the second level.
+","Underground, 3rd bulkhead
+destroyed. They've
+breached the second level.
+"
+PSP_GAME/USRDIR/event/cev1210.har CEV1210 #0497,"戦自、約一個師団の投入か。
+占拠は時間の問題だな。
+","The JSSDF has deployed
+roughly a division. Occupancy
+is only a matter of time.
+","JSSDF has deployed about
+one division. Occupation
+is only a matter of time.
+"
+PSP_GAME/USRDIR/event/cev1210.har CEV1210 #0498,"戦自、約一個師団の投入か。
+占拠は時間の問題のようだな。
+","JSSDF has deployed about
+one division. Occupation
+is only a matter of time.
+","The JSSDF has deployed roughly
+a division. Occupancy seems
+to be only a matter of time.
+"
+PSP_GAME/USRDIR/event/cev1210.har CEV1210 #0499,"第３ハブステーションの爆発を確認。
+死者多数、損害不明。
+","Explosion confirmed at
+the 3rd hub station. Many
+casualties, damage unknown.
+","Explosion confirmed at
+the 3rd hub station. Many
+dead, damage unknown.
+"
+PSP_GAME/USRDIR/event/cev1210.har CEV1210 #0558,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/event/cev1212.har CEV1212 #0016,"第$d使徒、第３新東京市
+$fエリア付近に出現。
+","The $dth Angel has
+appeared near area $f.
+","The $dth Angel has appeared
+near area $f of Tokyo-3.
+"
+PSP_GAME/USRDIR/event/cev1212.har CEV1212 #0017,"第$d使徒、第３新東京市
+$fエリア付近に出現。
+","The $dth Angel has
+appeared near area $f.
+","The $dth Angel has appeared
+near area $f of Tokyo-3.
+"
+PSP_GAME/USRDIR/event/cev1212.har CEV1212 #0069,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/event/cev1308.har CEV1308 #0036,"………………。
+","...
+","..................
+ || ............
+ || ..............
+ || ...............
+"
+PSP_GAME/USRDIR/event/cev1309.har CEV1309 #0024,"第$d使徒、第３新東京市
+$fエリア付近に出現。
+","The $dth Angel has
+appeared near area $f.
+","The $dth Angel has appeared
+near area $f of Tokyo-3.
+"
+PSP_GAME/USRDIR/event/cev1309.har CEV1309 #0078,"これより戦闘結果報告を行います。
+","We will now present the combat result report.
+","We will now report
+the battle results.
+ || Now beginning the battle report.
+"
+PSP_GAME/USRDIR/event/cev1309.har CEV1309 #0093,"第３新東京市に襲来
+","Invaded Tokyo-3.
+","Attacked Tokyo-3.
+"
+PSP_GAME/USRDIR/event/cev1309.har CEV1309 #0141,"かろうじて、使徒殲滅に成功。
+","They barely succeeded in annihilating the Angel.
+","we barely succeeded in annihilating the Angel.
+ || We barely succeeded in annihilating the Angel.
+"
+PSP_GAME/USRDIR/event/cev1309.har CEV1309 #0146,"しかし、パイロットを失うという
+致命的な損害を受けてしまいました。
+","However, we suffered the fatal loss of a pilot.
+","However, we suffered a fatal loss, losing a pilot.
+"
+PSP_GAME/USRDIR/event/cev1309.har CEV1309 #0154,"以上、報告を終了します。
+","That is all for the report.
+","This concludes the report.
+"
+PSP_GAME/USRDIR/event/cev1311.har CEV1311 #0029,"………………。
+","...
+","..................
+ || ............
+ || ..............
+ || ...............
+"
+PSP_GAME/USRDIR/event/cev1401.har CEV1401 #0022,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/event/cev1402.har CEV1402 #0012,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/event/cev1411.har CEV1411 #0018,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/event/cev1423.har CEV1423 #0011,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/event/cev1427.har CEV1427 #0057,"わかりました。
+","Understood.
+","Very well.
+"
+PSP_GAME/USRDIR/event/cev1501.har CEV1501 #0006,"これより戦闘結果報告を行います。
+","We will now present the combat result report.
+","We will now report
+the battle results.
+ || Now beginning the battle report.
+"
+PSP_GAME/USRDIR/event/cev1501.har CEV1501 #0021,"セントラルドグマに突如出現した
+使徒の正体は、
+","The true identity of the Angel that
+suddenly appeared in Central Dogma
+","The true identity of
+the Angel that suddenly
+appeared in Central Dogma
+"
+PSP_GAME/USRDIR/event/cev1501.har CEV1501 #0031,"フィフス・チルドレン
+「渚・カヲル」であることが判明。
+","was revealed to be the Fifth Child, Kaworu Nagisa.
+","was found to be the Fifth
+Child, Kaworu Nagisa.
+"
+PSP_GAME/USRDIR/event/cev1501.har CEV1501 #0059,"接触に成功し、目標に対し説得を
+試みます。
+","He succeeded in making contact and
+attempted to persuade the target.
+","They succeeded in making contact
+and tried to persuade the target.
+"
+PSP_GAME/USRDIR/event/cev1501.har CEV1501 #0087,"以上、報告を終わります。
+","That is all for the report.
+","This concludes the report.
+"
+PSP_GAME/USRDIR/event/cev1601.har CEV1601 #0032,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/event/f011.har F011 #0109,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/event/f039.har F039 #0028,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/event/f039.har F039 #0058,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/event/levent.har LE003 #0008,"………………。
+","...
+","..................
+ || ............
+ || ..............
+ || ...............
+"
+PSP_GAME/USRDIR/event/levent.har LE009 #0035,"シンジ君！！
+","Shinji-kun!!
+","Shinji!!
+"
+PSP_GAME/USRDIR/event/tev0101.har TEV0101 #0186,"レイ。
+","Rei.
+","...Rei.
+"
+PSP_GAME/USRDIR/event/tev0101.har TEV0101 #0187,"…はい。
+","...Yes.
+","...Okay.
+"
+PSP_GAME/USRDIR/event/tev0213.har TEV0213 #0009,"…はい。
+","...Yes.
+","...Okay.
+"
+PSP_GAME/USRDIR/event/tev0214.har TEV0214 #0005,"わかりました。
+","Understood.
+","Very well.
+"
+PSP_GAME/USRDIR/event/tev0301.har TEV0301 #0079,"静かに！！
+","Quiet!!
+","Quiet down!!
+"
+PSP_GAME/USRDIR/event/tev0401.har TEV0401 #0040,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/event/tev0401.har TEV0401 #0072,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/event/tev0401.har TEV0401 #0073,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/event/tev0405.har TEV0405 #0095,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/event/tev0410.har TEV0410 #0010,"目標はエヴァ初号機の
+迎撃開始ラインを通過しました！
+","Target passed Unit-01's
+interception line!
+","Target passed Unit-01
+interception line!
+"
+PSP_GAME/USRDIR/event/tev0410.har TEV0410 #0011,"目標はエヴァ初号機の
+迎撃開始ラインを通過しました！
+","Target passed Unit-01's
+interception line!
+","Target passed Unit-01
+interception line!
+"
+PSP_GAME/USRDIR/event/tev0411.har TEV0411 #0004,"………………。
+","...
+","..................
+ || ............
+ || ..............
+ || ...............
+"
+PSP_GAME/USRDIR/event/tev0701.har TEV0701 #0022,"予定時刻、目標と戦闘開始。
+","At the scheduled time,
+combat with the target began.
+","At the scheduled time, combat with the target began.
+"
+PSP_GAME/USRDIR/event/tev0701.har TEV0701 #0028,"しかし、目標の分離攻撃により
+エヴァ二体の連携は崩れ、
+","However, the target's
+split attack broke the
+coordination of the two Evas.
+","However, the target's split attack
+broke the coordination of the two Evas.
+"
+PSP_GAME/USRDIR/event/tev0703.har TEV0703 #0012,"第$d使徒、第３新東京市
+$fエリア付近に出現。
+","The $dth Angel has
+appeared near area $f.
+","The $dth Angel has appeared
+near area $f of Tokyo-3.
+"
+PSP_GAME/USRDIR/event/tev0901.har TEV0901 #0014,"第$d使徒、第３新東京市
+$fエリア付近に出現。
+","The $dth Angel has
+appeared near area $f.
+","The $dth Angel has appeared
+near area $f of Tokyo-3.
+"
+PSP_GAME/USRDIR/event/tev0903.har TEV0903 #0049,"空調もストップか…。
+","The air conditioning
+stopped too...
+","Air conditioning stopped too...
+"
+PSP_GAME/USRDIR/event/tev0903.har TEV0903 #0054,"なあに、問題は無い。
+","Nonsense, there's no problem.
+","Don't worry, there's no problem.
+"
+PSP_GAME/USRDIR/event/tev1101.har TEV1101 #0055,"了解。
+","Acknowledged.
+","Understood.
+"
+PSP_GAME/USRDIR/event/tev1104.har TEV1104 #0022,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/event/tev1104.har TEV1104 #0042,"そ、そんな…。
+","Th-That can't be...
+","N-no way...
+"
+PSP_GAME/USRDIR/event/tev1105.har TEV1105 #0022,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/event/tev1106.har TEV1106 #0022,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/event/tev1107.har TEV1107 #0022,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/event/tev1201.har TEV1201 #0010,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/event/tev1203.har TEV1203 #0045,"………………。
+","...
+","..................
+ || ............
+ || ..............
+ || ...............
+"
+PSP_GAME/USRDIR/event/tev1205.har TEV1205 #0051,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/event/tev1303.har TEV1303 #0014,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/event/tev1305.har TEV1305 #0033,"………………。
+","...
+","..................
+ || ............
+ || ..............
+ || ...............
+"
+PSP_GAME/USRDIR/event/tev1307.har TEV1307 #0010,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/event/tev1309.har TEV1309 #0037,"………………。
+","...
+","..................
+ || ............
+ || ..............
+ || ...............
+"
+PSP_GAME/USRDIR/event/tev1309.har TEV1309 #0047,"………………。
+","...
+","..................
+ || ............
+ || ..............
+ || ...............
+"
+PSP_GAME/USRDIR/event/tev1309.har TEV1309 #0206,"了解。
+","Acknowledged.
+","Understood.
+"
+PSP_GAME/USRDIR/event/tev1309.har TEV1309 #0216,"パイロットは？
+","What about the pilot?
+","Where is the pilot?
+"
+PSP_GAME/USRDIR/event/tev1312.har TEV1312 #0006,"ダメだ！
+やっぱりダメだよ、戦えないよ！
+","No! I can't do it after
+all, I can't fight!
+","No! It's no use, I can't fight!
+"
+PSP_GAME/USRDIR/event/tev1312.har TEV1312 #0007,"シンジ、なぜ戦わない？
+","Shinji, why aren't you fighting?
+","Shinji, why won't you fight?
+"
+PSP_GAME/USRDIR/event/tev1312.har TEV1312 #0008,"だって…、
+人、人が乗ってるんだよ！
+父さん！
+","Because... there's a
+person inside! Father!
+","Because... there's a person, a
+person is riding in it! Father!
+"
+PSP_GAME/USRDIR/event/tev1312.har TEV1312 #0009,"構わん。
+そいつは使徒だ。
+我々の敵だ。
+","I don't care. That thing is
+an Angel. It's our enemy.
+","It doesn't matter. That
+is an Angel. Our enemy.
+"
+PSP_GAME/USRDIR/event/tev1312.har TEV1312 #0010,"でも、でも、出来ないよ。
+助けなきゃ！
+人殺しなんて出来ないよ！
+","But, but I can't! I have to
+save him! I can't kill people!
+","But, but, I can't. I have to
+save them! I can't commit murder!
+"
+PSP_GAME/USRDIR/event/tev1312.har TEV1312 #0015,"お前が死ぬぞ。
+","You'll die.
+","You'll be the one to die.
+"
+PSP_GAME/USRDIR/event/tev1312.har TEV1312 #0016,"いいよ。
+人を殺すよりはいいっ！！
+","Fine. That's better
+than killing someone!!
+","That's fine. It's better
+than committing murder!!
+"
+PSP_GAME/USRDIR/event/tev1312.har TEV1312 #0021,"初号機とパイロットのシンクロを
+全面カット。▽
+回路をダミーシステムに
+切り替えろ。
+","Sever all sync between Unit-01
+and the pilot. Switch the
+circuits to the Dummy System.
+","Cut the sync between
+Unit-01 and the pilot.▽
+Switch circuits to
+the Dummy System.
+"
+PSP_GAME/USRDIR/event/tev1312.har TEV1312 #0022,"碇、完成していたのか？
+","Ikari, it's already complete?
+","Ikari, was it finished?
+"
+PSP_GAME/USRDIR/event/tev1312.har TEV1312 #0023,"まだ試作段階だが、
+初号機には搭載してある。
+","It's still in the prototype stage,
+but it's installed in Unit-01.
+","It is still at the
+prototype stage, but it
+is installed in Unit-01.
+"
+PSP_GAME/USRDIR/event/tev1312.har TEV1312 #0024,"しかし、委員会への報告も無しに
+使用するのはマズいぞ。
+","But using it without reporting
+to the committee is problematic.
+","However, using it
+without reporting to the
+Committee is not good.
+"
+PSP_GAME/USRDIR/event/tev1312.har TEV1312 #0025,"今が使う時だ。
+上には私から報告する。
+","Now is the time to use it. I'll
+report to the higher-ups myself.
+","Now is the time to use it. I
+will report to the superiors.
+"
+PSP_GAME/USRDIR/event/tev1312.har TEV1312 #0026,"しかし、ダミーシステムには
+まだ問題が多く…。
+","But the Dummy System
+still has many issues...
+","However, there are still many
+problems with the Dummy System...
+"
+PSP_GAME/USRDIR/event/tev1312.har TEV1312 #0031,"構わん。
+今のパイロットよりは役に立つ。
+やれ。
+","I don't care. It'll be more useful
+than the current pilot. Do it.
+","It doesn't matter. It's
+more useful than the
+current pilot. Do it.
+"
+PSP_GAME/USRDIR/event/tev1312.har TEV1312 #0032,"…はい。
+ダミーシステム切り替え、準備開始！
+","...Yes. Dummy System
+switchover, prepare to begin!
+","...Yes. Dummy System
+switch, prepare to start!
+"
+PSP_GAME/USRDIR/event/tev1312.har TEV1312 #0038,"…何？
+何をしたんだ、父さん！
+","...What? What did you do, Father?!
+","...What? What did you do, Father!
+"
+PSP_GAME/USRDIR/event/tev1312.har TEV1312 #0044,"構わん、システム開放。
+攻撃開始。
+","I don't care. Release
+the system. Begin attack.
+","It doesn't matter, system
+release. Start attack.
+"
+PSP_GAME/USRDIR/event/tev1401.har TEV1401 #0008,"父さん！
+父さんはトウジを殺そうとしたんだ！▽
+この僕の手で！
+","Father! You tried to kill
+Toji! With my own hands!
+","Father! Father tried to kill Toji!▽
+With these hands of mine!
+"
+PSP_GAME/USRDIR/event/tev1401.har TEV1401 #0014,"そんなの関係ないよっ！！
+","I don't care about that!!
+","That doesn't matter!!
+"
+PSP_GAME/USRDIR/event/tev1401.har TEV1401 #0015,"だが、それも事実だ。
+","But that's also a fact.
+","However, that is also a fact.
+"
+PSP_GAME/USRDIR/event/tev1401.har TEV1401 #0020,"そんなこと言って
+これ以上、僕を怒らせないでよ。▽
+初号機の力があれば、
+本部を破壊する事だって出来るよ！
+","Don't say things like that and
+make me angrier than I already am.▽
+With Unit-01's power,
+I could even destroy HQ!
+","Don't make me any angrier
+by saying things like that.▽
+With the power of Unit-01, I
+could even destroy headquarters!!
+"
+PSP_GAME/USRDIR/event/tev1401.har TEV1401 #0031,"ＬＣＬ圧縮濃度を限界まで上げろ。
+子供のダダに
+付き合っている暇はない。
+","Raise the LCL compression density
+to the limit. We don't have time
+to deal with a child's tantrum.
+","Raise the LCL compression
+concentration to the limit.▽
+I don't have time to deal
+with a child's tantrum.
+"
+PSP_GAME/USRDIR/event/tev1401.har TEV1401 #0041,"…かはっ！？
+何をしたんだ…、
+ちくしょう、ちくしょう…！！
+","...Gah?! What did you do...
+damn it, damn it...!!
+","...Kah!? What did you do...
+damn you, damn you...!!
+"
+PSP_GAME/USRDIR/event/tev1401.har TEV1401 #0045,"………父さん。▽
+………トウジ…。
+","...Father. ...Toji...
+",".........Father.▽
+.........Toji...
+"
+PSP_GAME/USRDIR/event/tev1401.har TEV1401 #0056,"………………。
+","...
+","..................
+ || ............
+ || ..............
+ || ...............
+"
+PSP_GAME/USRDIR/event/tev1401.har TEV1401 #0062,"………………。
+","...
+","..................
+ || ............
+ || ..............
+ || ...............
+"
+PSP_GAME/USRDIR/event/tev1401.har TEV1401 #0064,"………………。
+","...
+","..................
+ || ............
+ || ..............
+ || ...............
+"
+PSP_GAME/USRDIR/event/tev1401.har TEV1401 #0071,"………………。
+","...
+","..................
+ || ............
+ || ..............
+ || ...............
+"
+PSP_GAME/USRDIR/event/tev1401.har TEV1401 #0095,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/event/tev1402.har TEV1402 #0007,"………………。
+","...
+","..................
+ || ............
+ || ..............
+ || ...............
+"
+PSP_GAME/USRDIR/event/tev1402.har TEV1402 #0009,"………………。
+","...
+","..................
+ || ............
+ || ..............
+ || ...............
+"
+PSP_GAME/USRDIR/event/tev1403.har TEV1403 #0114,"………………。
+","...
+","..................
+ || ............
+ || ..............
+ || ...............
+"
+PSP_GAME/USRDIR/event/tev1403.har TEV1403 #0115,"………………。
+","...
+","..................
+ || ............
+ || ..............
+ || ...............
+"
+PSP_GAME/USRDIR/event/tev1403.har TEV1403 #0136,"万策尽きたか…。
+","Are we out of options...?
+","Are we out of ideas...?
+"
+PSP_GAME/USRDIR/event/tev1404.har TEV1404 #0003,"エヴァ初号機、活動停止！！
+","Eva Unit-01, deactivated!!
+","Eva Unit-01, inactive!!
+"
+PSP_GAME/USRDIR/event/tev1404.har TEV1404 #0008,"……………………………！？
+","...?!
+",".......................!?
+"
+PSP_GAME/USRDIR/event/tev1404.har TEV1404 #0026,"やはり、…目覚めたのね。
+…彼女が。
+","As I thought... she has
+awakened. ...She has.
+","As expected... she
+awakened. ...She did.
+"
+PSP_GAME/USRDIR/event/tev1404.har TEV1404 #0051,"使徒を…食ってる？
+","It's... eating the Angel?
+","Is it... eating the Angel?
+"
+PSP_GAME/USRDIR/event/tev1404.har TEV1404 #0053,"うっ…………。
+","Ugh...
+","Ugh............
+"
+PSP_GAME/USRDIR/event/tev1404.har TEV1404 #0056,"はじまったな。
+","It's begun.
+","It has begun.
+"
+PSP_GAME/USRDIR/event/tev1404.har TEV1404 #0062,"ああ、全ては、これからだ。
+","Yes, everything starts from here.
+","Ah, everything is from now on.
+"
+PSP_GAME/USRDIR/event/tev1405.har TEV1405 #0096,"シンジ君！！
+","Shinji-kun!!
+","Shinji!!
+"
+PSP_GAME/USRDIR/event/tev1501.har TEV1501 #0012,"綾波…？
+","Ayanami...?
+","Rei...?
+"
+PSP_GAME/USRDIR/event/tev1501.har TEV1501 #0022,"あら、生きて行こうと思えば、
+どこだって天国になるわよ。▽
+だって、生きているんですもの。
+幸せになるチャンスは
+どこにでもあるわ。
+","Anywhere can be paradise if
+you have the will to live.▽
+You're alive, so you always
+have a chance for joy.
+","Oh, anywhere can be paradise
+if you want to live.▽
+After all, you're alive.
+Happiness can be found anywhere.
+"
+PSP_GAME/USRDIR/event/tev1501.har TEV1501 #0030,"シンちゃん…、
+泣いてばかりね。
+","Shin-chan... you're
+just crying again.
+","Shin-chan... you're always crying.
+"
+PSP_GAME/USRDIR/event/tev1507.har TEV1507 #0029,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/event/tev1703.har TEV1703 #0014,"第$d使徒、第３新東京市
+$fエリア付近に出現。
+","The $dth Angel has
+appeared near area $f.
+","The $dth Angel has appeared
+near area $f of Tokyo-3.
+"
+PSP_GAME/USRDIR/event/tev1801.har TEV1801 #0071,"ゼーレからの贈り物か…。
+計画の前倒しを
+老人は狙っているようだ…。
+","A gift from SEELE, huh... It
+seems the old men are aiming
+to push the plan forward...
+","A gift from SEELE, huh...
+The old men seem to be aiming
+to accelerate the schedule...
+"
+PSP_GAME/USRDIR/event/tev1805.har TEV1805 #0044,"何ですって？
+","Say that again?!
+","What did you say?
+"
+PSP_GAME/USRDIR/event/tev1904.har TEV1904 #0071,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/event/tev1905.har TEV1905 #0030,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0007 string 18,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0007 string 19,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0083 string 2,"どうしたの？
+","What's wrong?
+","What is it?
+ || What happened?
+ || What's up?
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0083 string 3,"どうしたんですか？
+","What's the matter?
+","What's wrong?
+ || What is the matter?
+ || Is something wrong?
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0083 string 6,"どうしたの？
+","What's wrong?
+","What is it?
+ || What happened?
+ || What's up?
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0083 string 12,"どうしたの？
+","What's wrong?
+","What is it?
+ || What happened?
+ || What's up?
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0083 string 22,"どうしたの？
+","What's wrong?
+","What is it?
+ || What happened?
+ || What's up?
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0087 string 3,"………………。
+","...
+","..................
+ || ............
+ || ..............
+ || ...............
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0087 string 5,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0087 string 6,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0087 string 7,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0089 string 5,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0089 string 15,"………………。
+","...
+","..................
+ || ............
+ || ..............
+ || ...............
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0098 string 11,"………………。
+
+","...
+","..................
+ || ............
+ || ..............
+ || ...............
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0103 string 12,"どうしたの？
+","What's wrong?
+","What is it?
+ || What happened?
+ || What's up?
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0103 string 14,"どうしたの？
+","What's wrong?
+","What is it?
+ || What happened?
+ || What's up?
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0119 string 6,"…はい。
+","...Yes.
+","...Okay.
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0126 string 5,"どうしたんですか？
+","What's the matter?
+","What's wrong?
+ || What is the matter?
+ || Is something wrong?
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0126 string 6,"どうしたの？
+","What's wrong?
+","What is it?
+ || What happened?
+ || What's up?
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0142 string 1,"………………。
+","...
+","..................
+ || ............
+ || ..............
+ || ...............
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0142 string 2,"………………。
+","...
+","..................
+ || ............
+ || ..............
+ || ...............
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0142 string 3,"………………。
+","...
+","..................
+ || ............
+ || ..............
+ || ...............
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0142 string 4,"………………。
+","...
+","..................
+ || ............
+ || ..............
+ || ...............
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0142 string 5,"………………。
+","...
+","..................
+ || ............
+ || ..............
+ || ...............
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0142 string 6,"………………。
+","...
+","..................
+ || ............
+ || ..............
+ || ...............
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0142 string 7,"………………。
+","...
+","..................
+ || ............
+ || ..............
+ || ...............
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0142 string 8,"………………。
+","...
+","..................
+ || ............
+ || ..............
+ || ...............
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0142 string 9,"………………。
+","...
+","..................
+ || ............
+ || ..............
+ || ...............
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0142 string 10,"………………。
+","...
+","..................
+ || ............
+ || ..............
+ || ...............
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0142 string 11,"………………。
+","...
+","..................
+ || ............
+ || ..............
+ || ...............
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0142 string 12,"………………。
+","...
+","..................
+ || ............
+ || ..............
+ || ...............
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0142 string 13,"………………。
+","...
+","..................
+ || ............
+ || ..............
+ || ...............
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0142 string 14,"………………。
+","...
+","..................
+ || ............
+ || ..............
+ || ...............
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0142 string 15,"………………。
+","...
+","..................
+ || ............
+ || ..............
+ || ...............
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0142 string 16,"………………。
+","...
+","..................
+ || ............
+ || ..............
+ || ...............
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0143 string 1,"どうしたんですか？
+","What's the matter?
+","What's wrong?
+ || What is the matter?
+ || Is something wrong?
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0143 string 8,"どうしたの？
+","What's wrong?
+","What is it?
+ || What happened?
+ || What's up?
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0143 string 12,"どうしたの？
+","What's wrong?
+","What is it?
+ || What happened?
+ || What's up?
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0143 string 14,"どうしたの？
+","What's wrong?
+","What is it?
+ || What happened?
+ || What's up?
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0182 string 1,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0182 string 2,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0182 string 3,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0182 string 4,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0182 string 5,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0182 string 6,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0182 string 7,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0182 string 8,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0182 string 9,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0182 string 10,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0182 string 11,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0182 string 12,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0182 string 13,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0182 string 14,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0182 string 15,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0182 string 16,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0192 string 5,"わかりました。
+","Understood.
+","Very well.
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0193 string 10,"わかりました。
+","Understood.
+","Very well.
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0199 string 9,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0199 string 10,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0220 string 5,"…はい。
+","...Yes.
+","...Okay.
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0221 string 33,"どうしたの？
+","What's wrong?
+","What is it?
+ || What happened?
+ || What's up?
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0264 string 5,"わかりました。
+","Understood.
+","Very well.
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0264 string 13,"わかりました。
+","Understood.
+","Very well.
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0264 string 15,"わかりました。
+","Understood.
+","Very well.
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0319 string 4,"以上が、今回の作戦要綱となります。
+","That concludes the
+outline of this operation.
+","These are the
+operation requirements.
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0319 string 5,"以上が、今回の作戦要綱となります。
+","That concludes the
+outline of this operation.
+","These are the
+operation requirements.
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0321 string 1,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0504 string 83,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0512 string 1,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0512 string 2,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0512 string 3,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0512 string 4,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0512 string 5,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0512 string 6,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0512 string 7,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0512 string 8,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0512 string 9,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0512 string 10,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0512 string 11,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0512 string 12,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0512 string 13,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0512 string 14,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0512 string 15,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0512 string 16,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0576 string 9,"………………。
+","...
+","..................
+ || ............
+ || ..............
+ || ...............
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0598 string 5,"………………。
+","...
+","..................
+ || ............
+ || ..............
+ || ...............
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0598 string 12,"………………。
+","...
+","..................
+ || ............
+ || ..............
+ || ...............
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0796 string 9,"どうしたの？
+","What's wrong?
+","What is it?
+ || What happened?
+ || What's up?
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0808 string 1,"………………。
+","...
+","..................
+ || ............
+ || ..............
+ || ...............
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0913 string 31,"どうしたんですか？
+","What's the matter?
+","What's wrong?
+ || What is the matter?
+ || Is something wrong?
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0913 string 32,"どうしたの？
+","What's wrong?
+","What is it?
+ || What happened?
+ || What's up?
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0913 string 33,"どうしたんですか？
+","What's the matter?
+","What's wrong?
+ || What is the matter?
+ || Is something wrong?
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0913 string 35,"どうしたんですか？
+","What's the matter?
+","What's wrong?
+ || What is the matter?
+ || Is something wrong?
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0913 string 47,"どうしたんですか？
+","What's the matter?
+","What's wrong?
+ || What is the matter?
+ || Is something wrong?
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0913 string 49,"どうしたんですか？
+","What's the matter?
+","What's wrong?
+ || What is the matter?
+ || Is something wrong?
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0913 string 51,"どうしたんですか？
+","What's the matter?
+","What's wrong?
+ || What is the matter?
+ || Is something wrong?
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0913 string 53,"どうしたんですか？
+","What's the matter?
+","What's wrong?
+ || What is the matter?
+ || Is something wrong?
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0913 string 55,"どうしたんですか？
+","What's the matter?
+","What's wrong?
+ || What is the matter?
+ || Is something wrong?
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0913 string 57,"どうしたんですか？
+","What's the matter?
+","What's wrong?
+ || What is the matter?
+ || Is something wrong?
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0914 string 31,"どうしたんですか？
+","What's the matter?
+","What's wrong?
+ || What is the matter?
+ || Is something wrong?
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0914 string 32,"どうしたの？
+","What's wrong?
+","What is it?
+ || What happened?
+ || What's up?
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0914 string 33,"どうしたんですか？
+","What's the matter?
+","What's wrong?
+ || What is the matter?
+ || Is something wrong?
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0914 string 35,"どうしたんですか？
+","What's the matter?
+","What's wrong?
+ || What is the matter?
+ || Is something wrong?
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0914 string 47,"どうしたんですか？
+","What's the matter?
+","What's wrong?
+ || What is the matter?
+ || Is something wrong?
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0914 string 49,"どうしたんですか？
+","What's the matter?
+","What's wrong?
+ || What is the matter?
+ || Is something wrong?
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0914 string 51,"どうしたんですか？
+","What's the matter?
+","What's wrong?
+ || What is the matter?
+ || Is something wrong?
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0914 string 53,"どうしたんですか？
+","What's the matter?
+","What's wrong?
+ || What is the matter?
+ || Is something wrong?
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0914 string 55,"どうしたんですか？
+","What's the matter?
+","What's wrong?
+ || What is the matter?
+ || Is something wrong?
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0914 string 57,"どうしたんですか？
+","What's the matter?
+","What's wrong?
+ || What is the matter?
+ || Is something wrong?
+"
+PSP_GAME/USRDIR/game/imtext.bin IM0917 string 143,"何か用かね…？
+","Do you have some business...?
+","Do you need something...?
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1012 string 5,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1013 string 5,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1061 string 8,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1062 string 5,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1181 string 7,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1182 string 5,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1212 string 5,"どうしたんですか？
+","What's the matter?
+","What's wrong?
+ || What is the matter?
+ || Is something wrong?
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1212 string 6,"どうしたの？
+","What's wrong?
+","What is it?
+ || What happened?
+ || What's up?
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1214 string 9,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1227 string 5,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1227 string 6,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1298 string 3,"………………。
+","...
+","..................
+ || ............
+ || ..............
+ || ...............
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1334 string 5,"………………。
+","...
+","..................
+ || ............
+ || ..............
+ || ...............
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1334 string 12,"………………。
+","...
+","..................
+ || ............
+ || ..............
+ || ...............
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1336 string 21,"………………。
+","...
+","..................
+ || ............
+ || ..............
+ || ...............
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1453 string 3,"………………。
+","...
+","..................
+ || ............
+ || ..............
+ || ...............
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1500 string 18,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1500 string 19,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1507 string 1,"今の体調は、どうですか？
+","I'm nervous...
+I can't settle down,
+and I just find myself$nacting restless.","Um, I'm very...
+very nervous."
+PSP_GAME/USRDIR/game/imtext.bin IM1507 string 16,"今の体調はどうだい？
+","I'm nervous...
+I can't settle down,
+and I just find myself$nacting restless.","The tension makes me
+feel like I can't breathe. || Somehow, I'm very nervous..."
+PSP_GAME/USRDIR/game/imtext.bin IM1507 string 18,"今の体調はどう？
+","I'm nervous...
+I can't settle down,
+and I just find myself$nacting restless.","No, well, I...
+I'm just very nervous. || Um, I'm very...
+very nervous."
+PSP_GAME/USRDIR/game/imtext.bin IM1507 string 25,"今の体調は、どうですか？
+","I'm nervous...
+I can't settle down,
+and I just find myself$nacting restless.","Um, I'm very...
+very nervous."
+PSP_GAME/USRDIR/game/imtext.bin IM1507 string 26,"今の体調はどう？
+","I'm nervous...
+I can't settle down,
+and I just find myself$nacting restless.","No, well, I...
+I'm just very nervous. || Um, I'm very...
+very nervous."
+PSP_GAME/USRDIR/game/imtext.bin IM1507 string 28,"今の体調はどうだい？
+","I'm nervous...
+I can't settle down,
+and I just find myself$nacting restless.","The tension makes me
+feel like I can't breathe. || Somehow, I'm very nervous..."
+PSP_GAME/USRDIR/game/imtext.bin IM1532 string 1,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1532 string 2,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1532 string 3,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1532 string 4,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1532 string 5,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1532 string 6,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1532 string 7,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1532 string 8,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1532 string 9,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1532 string 10,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1532 string 11,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1532 string 12,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1532 string 13,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1532 string 14,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1532 string 15,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1532 string 16,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1536 string 1,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1536 string 2,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1536 string 3,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1536 string 4,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1536 string 5,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1536 string 6,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1536 string 7,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1536 string 8,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1536 string 9,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1536 string 10,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1536 string 11,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1536 string 12,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1536 string 13,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1536 string 14,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1536 string 15,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1536 string 16,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1536 string 17,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1536 string 18,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1536 string 19,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1536 string 20,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1536 string 21,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1536 string 22,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1536 string 23,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1536 string 24,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1536 string 25,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1536 string 26,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1536 string 27,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1536 string 28,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1536 string 29,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1538 string 5,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1538 string 6,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1540 string 1,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1540 string 2,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1540 string 3,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1540 string 4,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1540 string 5,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1540 string 6,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1540 string 7,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1540 string 8,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1540 string 9,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1540 string 10,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1540 string 11,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1540 string 12,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1540 string 13,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1540 string 14,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1540 string 15,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1540 string 16,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1540 string 17,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1540 string 18,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1540 string 19,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1540 string 20,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1540 string 21,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1540 string 22,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1540 string 23,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1540 string 24,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1540 string 25,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1540 string 26,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1540 string 27,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1540 string 28,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1540 string 29,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1544 string 6,"どうしたの？
+","What's wrong?
+","What is it?
+ || What happened?
+ || What's up?
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1544 string 9,"どうした…。
+","What's happened...
+","What happened...
+ || What's wrong...?
+ || What happened...?
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1546 string 1,"どうしたんですか？
+","What's the matter?
+","What's wrong?
+ || What is the matter?
+ || Is something wrong?
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1546 string 2,"どうしたの？
+","What's wrong?
+","What is it?
+ || What happened?
+ || What's up?
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1577 string 9,"ああ…。
+","Yeah...
+","Target passed Unit-00's
+interception line!
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1585 string 3,"………。
+","......
+",".........
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1589 string 9,"そ、そんな…。
+","Th-That can't be...
+","N-no way...
+"
+PSP_GAME/USRDIR/game/imtext.bin IM1838 string 19,"シンジ、遠い目をして
+何か大人っぽい顔するように
+なったんちゃうかなぁ。
+","Shinji's got that distant
+look now... I think he's$n
+starting to look a bit more
+grown-up, don't you think?","Shinji's gotten this
+faraway look, a kind of
+grown-up face, hasn't he."

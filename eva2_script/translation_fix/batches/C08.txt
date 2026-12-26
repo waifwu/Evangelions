@@ -1,0 +1,600 @@
+=== FIX 1 ===
+id: IM0202-0028    kind: Conversation    scene: IM0202 いや、なんでもないよ    speaker: Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0202-0026] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: いやぁ、別に…。↵何でもないんだけどなぁ。 | EN: Did it look that way?↵I wasn't particularly↵lost in thought...
+    [IM0202-0027] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: いいえ、何でもありません。 | EN: ...There's various stuff↵I want to sort out in my head.
+THE ROW:
+    JP: 何でもないよ。↵気を遣ってくれてありがとう。
+    EN now: No, it's nothing.
+rows after it:
+    [IM0202-0029] Pen Pen -> anyone | JP: クァゥ、クァックァ。$m↵ペンペンは、首を横に振った。 | EN: Kwau, kwack kwa.$m↵Pen Pen shook its head.
+what is wrong (omission): JP: 'It's nothing. Thanks for worrying about me.' The EN 'No, it's nothing.' drops the thanks (the thanks was placed on IM0202-0025 instead).
+suggested English: It's nothing.↵Thanks for being considerate.
+
+=== FIX 2 ===
+id: IM0203-0005    kind: Conversation    scene: IM0203 うん、ちょっとね    speaker: Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0203-0003] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 私だって、色々あるんですよ。 | EN: I've got my share of↵things too, you know.
+    [IM0203-0004] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: まあね。↵色々考えるところがあってさ。 | EN: Well, yeah.↵I've got things on my mind.
+THE ROW:
+    JP: ちょっと、考え事が…。
+    EN now: Nn... just a bit.
+rows after it:
+    [IM0203-0006] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: …色々ね、↵考えをまとめたい事があるの。 | EN: I'm a bit lost in thought...
+    [IM0203-0007] Misato -> Gendo / Fuyutsuki | JP: まあ、そんなところです。 | EN: Well, something like that.
+what is wrong (omission): JP: 'I'm just... thinking about something.' The EN 'Nn... just a bit.' drops that she is lost in thought.
+suggested English: I'm a bit lost in thought...
+
+=== FIX 3 ===
+id: IM0203-0006    kind: Conversation    scene: IM0203 うん、ちょっとね    speaker: Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0203-0004] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: まあね。↵色々考えるところがあってさ。 | EN: Well, yeah.↵I've got things on my mind.
+    [IM0203-0005] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: ちょっと、考え事が…。 | EN: Nn... just a bit.
+THE ROW:
+    JP: …色々ね、↵考えをまとめたい事があるの。
+    EN now: I'm a bit lost in thought...
+rows after it:
+    [IM0203-0007] Misato -> Gendo / Fuyutsuki | JP: まあ、そんなところです。 | EN: Well, something like that.
+    [IM0203-0008] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 色々あるのよ、私にも…。 | EN: I've got my share of things too...
+what is wrong (misaligned): JP: 'All sorts of things... there are things I want to sort out in my head.' The EN 'I'm a bit lost in thought...' is the translation of IM0203-0005.
+second judge: confirmed as a real error. JP says there are various things she wants to sort out in her head; the English 'I'm a bit lost in thought...' is the translation of IM0203-0005, part of a shifted block.
+suggested English: ...There are various things↵I want to sort out in my head.
+
+=== FIX 4 ===
+id: IM0203-0013    kind: Conversation    scene: IM0203 うん、ちょっとね    speaker: Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0203-0011] Ritsuko -> Gendo / Fuyutsuki | JP: 気付かれましたか…。↵顔に出すつもりはなかったんですが。 | EN: You noticed... I didn't mean↵to let it show on my face.
+    [IM0203-0012] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: ちょっと…ね。 | EN: It's just...stuff.
+THE ROW:
+    JP: んー…、まあ、色々と…。
+    EN now: Yeah...just a bit. ...Once you↵start thinking, it's endless.
+rows after it:
+    [IM0203-0014] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: ん、…ちょっとね。 | EN: Hmm... well, all↵sorts of things...
+    [IM0203-0015] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji | JP: はい、まあ…。↵色々事情があって。 | EN: Yes, well...↵There are various circumstances.
+what is wrong (misaligned): JP: 'Hmm... well, all sorts of things...' The EN ('Yeah...just a bit. ...Once you start thinking, it's endless.') is the translation of Hikari's IM0203-0022.
+second judge: confirmed as a real error. JP is Maya's 'Hmm... well, all sorts of things...'; the EN is plainly the translation of Hikari's IM0203-0022 ('once you start thinking it's endless').
+suggested English: Hmm... well, all↵sorts of things...
+
+=== FIX 5 ===
+id: IM0203-0014    kind: Conversation    scene: IM0203 うん、ちょっとね    speaker: Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0203-0012] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: ちょっと…ね。 | EN: It's just...stuff.
+    [IM0203-0013] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: んー…、まあ、色々と…。 | EN: Yeah...just a bit. ...Once you↵start thinking, it's endless.
+THE ROW:
+    JP: ん、…ちょっとね。
+    EN now: Hmm... well, all↵sorts of things...
+rows after it:
+    [IM0203-0015] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji | JP: はい、まあ…。↵色々事情があって。 | EN: Yes, well...↵There are various circumstances.
+    [IM0203-0016] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: ま、色々あるんだよ。 | EN: Well, I've got my share of things.
+what is wrong (misaligned): JP: 'Mm... just a bit.' The EN 'Hmm... well, all sorts of things...' is the translation of IM0203-0013.
+second judge: confirmed as a real error. JP is 'Mm... just a bit'; the English 'Hmm... well, all sorts of things...' is the translation of IM0203-0013, part of a shifted block.
+suggested English: Mm... just a bit.
+
+=== FIX 6 ===
+id: IM0203-0021    kind: Conversation    scene: IM0203 うん、ちょっとね    speaker: Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0203-0019] Kaji -> Gendo / Fuyutsuki | JP: ええ、ちょっと…。 | EN: Yes, a bit...
+    [IM0203-0020] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: まあな、↵そりゃ…色々とあるんだ…。 | EN: Well, y'know...↵I've got...things going on...
+THE ROW:
+    JP: …はい。↵ちょっと、悩みが…。
+    EN now: Yeah, well.
+rows after it:
+    [IM0203-0022] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: うん…、ちょっと。↵…考え事するとキリないのよね。 | EN: ...Yes.↵I've got a bit of a worry...
+    [IM0203-0023] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: その、考え事っちゅうか…、↵色々………。 | EN: Well, um...↵I've got things on my mind.
+what is wrong (misaligned): JP: '...Yes. I've got a bit of a worry...' The EN 'Yeah, well.' is the translation of Toji's IM0203-0024 and loses the worry.
+second judge: confirmed as a real error. JP is Hikari's '...Yes. I have a bit of a worry...'; the EN 'Yeah, well.' is the translation of Toji's IM0203-0024 and drops the worry.
+suggested English: ...Yes.↵I've got a bit of a worry...
+
+=== FIX 7 ===
+id: IM0203-0022    kind: Conversation    scene: IM0203 うん、ちょっとね    speaker: Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0203-0020] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: まあな、↵そりゃ…色々とあるんだ…。 | EN: Well, y'know...↵I've got...things going on...
+    [IM0203-0021] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: …はい。↵ちょっと、悩みが…。 | EN: Yeah, well.
+THE ROW:
+    JP: うん…、ちょっと。↵…考え事するとキリないのよね。
+    EN now: ...Yes.↵I've got a bit of a worry...
+rows after it:
+    [IM0203-0023] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: その、考え事っちゅうか…、↵色々………。 | EN: Well, um...↵I've got things on my mind.
+    [IM0203-0024] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: うん、まあな。 | EN: Um, lost in thought, or rather...↵all sorts of things.........
+what is wrong (misaligned): JP: 'Yeah... a bit. Once you start thinking, it's endless.' The EN '...Yes. I've got a bit of a worry...' is the translation of IM0203-0021.
+second judge: confirmed as a real error. JP is 'Yeah... a bit. Once I start thinking it's endless'; the EN is the translation of the previous row IM0203-0021.
+suggested English: Yeah...just a bit. ...Once you↵start thinking, it's endless.
+
+=== FIX 8 ===
+id: IM0203-0024    kind: Conversation    scene: IM0203 うん、ちょっとね    speaker: Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0203-0022] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: うん…、ちょっと。↵…考え事するとキリないのよね。 | EN: ...Yes.↵I've got a bit of a worry...
+    [IM0203-0023] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: その、考え事っちゅうか…、↵色々………。 | EN: Well, um...↵I've got things on my mind.
+THE ROW:
+    JP: うん、まあな。
+    EN now: Um, lost in thought, or rather...↵all sorts of things.........
+rows after it:
+    [IM0203-0025] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: ええ、そうなんです。↵ちょっと…。 | EN: I'm worried about something...
+    [IM0203-0026] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: まあ、その…。↵思う事があってね。 | EN: Yes, that's right.↵Just a bit...
+what is wrong (misaligned): JP: 'Yeah, well.' The EN ('Um, lost in thought, or rather... all sorts of things') is the translation of IM0203-0023.
+second judge: confirmed as a real error. JP is Toji's curt 'Yeah, well.'; the EN ('lost in thought, or rather... all sorts of things') is the translation of IM0203-0023.
+suggested English: Yeah, well.
+
+=== FIX 9 ===
+id: IM0203-0025    kind: Conversation    scene: IM0203 うん、ちょっとね    speaker: Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0203-0023] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: その、考え事っちゅうか…、↵色々………。 | EN: Well, um...↵I've got things on my mind.
+    [IM0203-0024] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: うん、まあな。 | EN: Um, lost in thought, or rather...↵all sorts of things.........
+THE ROW:
+    JP: ええ、そうなんです。↵ちょっと…。
+    EN now: I'm worried about something...
+rows after it:
+    [IM0203-0026] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: まあ、その…。↵思う事があってね。 | EN: Yes, that's right.↵Just a bit...
+    [IM0203-0027] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: ちょっと、↵考えるところがあって…。 | EN: ......I see.
+what is wrong (misaligned): JP: 'Yes, that's right. Just a bit...' The EN 'I'm worried about something...' belongs to another line.
+second judge: confirmed as a real error. JP is Kensuke's 'Yes, that's right. Just a bit...'; the EN 'I'm worried about something...' is the translation of another row (IM0203-0028's 悩んでるんだ).
+suggested English: Yes, that's right.↵Just a bit...
+
+=== FIX 10 ===
+id: IM0203-0026    kind: Conversation    scene: IM0203 うん、ちょっとね    speaker: Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0203-0024] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: うん、まあな。 | EN: Um, lost in thought, or rather...↵all sorts of things.........
+    [IM0203-0025] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: ええ、そうなんです。↵ちょっと…。 | EN: I'm worried about something...
+THE ROW:
+    JP: まあ、その…。↵思う事があってね。
+    EN now: Yes, that's right.↵Just a bit...
+rows after it:
+    [IM0203-0027] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: ちょっと、↵考えるところがあって…。 | EN: ......I see.
+    [IM0203-0028] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 悩んでるんだ…。 | EN: There's a bit I've been↵thinking over...
+what is wrong (misaligned): JP: 'Well, um... I've got some things on my mind.' The EN 'Yes, that's right. Just a bit...' is the translation of IM0203-0025.
+second judge: confirmed as a real error. JP is 'Well, um... I've got some things on my mind'; the EN 'Yes, that's right. Just a bit...' is the translation of IM0203-0025.
+suggested English: Well, um...↵I've got things on my mind.
+
+=== FIX 11 ===
+id: IM0203-0027    kind: Conversation    scene: IM0203 うん、ちょっとね    speaker: Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0203-0025] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: ええ、そうなんです。↵ちょっと…。 | EN: I'm worried about something...
+    [IM0203-0026] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: まあ、その…。↵思う事があってね。 | EN: Yes, that's right.↵Just a bit...
+THE ROW:
+    JP: ちょっと、↵考えるところがあって…。
+    EN now: ......I see.
+rows after it:
+    [IM0203-0028] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 悩んでるんだ…。 | EN: There's a bit I've been↵thinking over...
+    [IM0203-0029] Pen Pen -> anyone | JP: クェ～エ～…。$m↵ペンペンは、力なく鳴いている。 | EN: Kweee~…$m↵Pen Pen cries weakly.
+what is wrong (misaligned): JP: 'There's a bit I've been thinking over...' The EN '......I see.' belongs to another line and does not answer the question.
+second judge: confirmed as a real error. JP is Kaworu's 'There's something I've been thinking over...'; the EN '......I see.' is unrelated and does not answer the question.
+suggested English: There's a bit I've been↵thinking over...
+
+=== FIX 12 ===
+id: IM0203-0028    kind: Conversation    scene: IM0203 うん、ちょっとね    speaker: Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0203-0026] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: まあ、その…。↵思う事があってね。 | EN: Yes, that's right.↵Just a bit...
+    [IM0203-0027] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: ちょっと、↵考えるところがあって…。 | EN: ......I see.
+THE ROW:
+    JP: 悩んでるんだ…。
+    EN now: There's a bit I've been↵thinking over...
+rows after it:
+    [IM0203-0029] Pen Pen -> anyone | JP: クェ～エ～…。$m↵ペンペンは、力なく鳴いている。 | EN: Kweee~…$m↵Pen Pen cries weakly.
+what is wrong (misaligned): JP: 'I'm troubled about something...' The EN 'There's a bit I've been thinking over...' is the translation of IM0203-0027.
+second judge: confirmed as a real error. JP is 'I'm troubled about something...'; the EN is plainly the translation of IM0203-0027, so the row is part of the shifted block even though the gist is close.
+suggested English: I'm worried about something...
+
+=== FIX 13 ===
+id: IM0204-0026    kind: Conversation    scene: IM0204 あ、そ    speaker: Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0204-0024] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: あっそ。 | EN: Whatever.
+    [IM0204-0025] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: ふーん、そうですか。 | EN: Hmm, I see.
+THE ROW:
+    JP: そぉ？
+    EN now: You were thinking pretty↵deeply, huh. It's written↵all over your face.
+rows after it:
+    [IM0204-0027] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: そうですか。 | EN: Is that so.
+    [IM0204-0028] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: そうか。 | EN: I see.
+what is wrong (misaligned): JP: 'Oh yeah?' (a curt acknowledgement). The EN 'You were thinking pretty deeply, huh. It's written all over your face.' is a line from the teasing conversation (IM0205).
+second judge: confirmed as a real error. JP そぉ？ is a curt 'Oh, really?'; the EN about thinking deeply and it being written on the speaker's face is from another conversation.
+suggested English: Oh, really?
+
+=== FIX 14 ===
+id: IM0205-0014    kind: Conversation    scene: IM0205 からかう    speaker: Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0205-0012] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: そんなに暗い顔して↵考え込まなくてもいいじゃない。↵たいした事じゃないんでしょ？ | EN: You don't have to brood↵with such a gloomy face.↵It's not a big deal, right?
+    [IM0205-0013] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 食堂の定食の事でも↵考えていたんじゃないですか？$n↵気に入ってたホルモン定食、↵なくなりましたからね。 | EN: Weren't you thinking about the↵cafeteria set meal?$n↵That offal set meal you liked↵is gone now, you know.
+THE ROW:
+    JP: 好きな子の事でも↵考えていたんでしょ？
+    EN now: You were thinking about a girl↵you like, weren't you?
+rows after it:
+    [IM0205-0015] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji | JP: ひょっとして…、↵総務部との合コン、↵気になってたんですかぁ？ | EN: Could it be...you were curious↵about the mixer with the↵General Affairs Department?
+    [IM0205-0016] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: ハハハ…、↵そんな顔して悩まなくっても。↵真似して見せようか、さっきの顔。 | EN: Hahaha... Don't brood with↵such a face. Want me to↵imitate it, that face just now?
+what is wrong (addition): JP 好きな子 is gender-neutral ('someone you like'), and the listeners include Asuka, Rei and Hikari; the EN specifies 'a girl'.
+suggested English: You were thinking about someone↵you like, weren't you?
+
+=== FIX 15 ===
+id: IM0206-0013    kind: Conversation    scene: IM0206 相談に乗ろうか？    speaker: Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0206-0011] Ritsuko -> Gendo / Fuyutsuki | JP: 私でよければ、うかがいますが。 | EN: If I'll do, I'll hear you out.
+    [IM0206-0012] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: いっしょに解決策を考えて↵あげてもいいわよ。↵どう？ | EN: I could help you think of↵a solution together.↵How about it?
+THE ROW:
+    JP: 私、相談に乗ります。↵大した事は言えないかも↵しれませんが。
+    EN now: So distant.↵You could've just told me first.↵Come on, talk.
+rows after it:
+    [IM0206-0014] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 私に話してごらん。↵何か出来るかもしれないから。 | EN: I'll hear you out.↵I might not be able to say↵anything worthwhile, though.
+    [IM0206-0015] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji | JP: 相談に乗りましょうか？ | EN: Shall I hear you out?
+what is wrong (misaligned): JP: 'I'll hear you out. I might not be able to say anything worthwhile, though.' The EN ('So distant. You could've just told me first. Come on, talk.') is the translation of Hikari's IM0206-0022.
+second judge: confirmed as a real error. JP is Maya's modest offer 'I'll hear you out, though I may not be able to say much'; the EN 'So distant... Come on, talk' is Hikari's IM0206-0022 line.
+suggested English: I'll hear you out.↵I might not be able to say↵anything worthwhile, though.
+
+=== FIX 16 ===
+id: IM0206-0014    kind: Conversation    scene: IM0206 相談に乗ろうか？    speaker: Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0206-0012] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: いっしょに解決策を考えて↵あげてもいいわよ。↵どう？ | EN: I could help you think of↵a solution together.↵How about it?
+    [IM0206-0013] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 私、相談に乗ります。↵大した事は言えないかも↵しれませんが。 | EN: So distant.↵You could've just told me first.↵Come on, talk.
+THE ROW:
+    JP: 私に話してごらん。↵何か出来るかもしれないから。
+    EN now: I'll hear you out.↵I might not be able to say↵anything worthwhile, though.
+rows after it:
+    [IM0206-0015] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji | JP: 相談に乗りましょうか？ | EN: Shall I hear you out?
+    [IM0206-0016] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 話してごらん。↵いい知恵貸してあげるよ。 | EN: Tell me about it.↵I'll lend you some good wisdom.
+what is wrong (misaligned): JP: 'Tell me about it. I might be able to do something.' The EN ('I'll hear you out. I might not be able to say anything worthwhile') is the translation of IM0206-0013 and turns the offer into a disclaimer.
+second judge: confirmed as a real error. JP is 'Try telling me, I might be able to do something'; the EN is the translation of IM0206-0013 and turns the confident offer into a disclaimer.
+suggested English: Try telling me.↵Maybe I can do something.
+
+=== FIX 17 ===
+id: IM0206-0021    kind: Conversation    scene: IM0206 相談に乗ろうか？    speaker: Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0206-0019] Kaji -> Gendo / Fuyutsuki | JP: 遠慮せずに、おっしゃって下さい。↵相談に乗りますから。 | EN: Don't hold back, say it, please.↵I'll listen to your concern.
+    [IM0206-0020] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 俺でよかったら、相談に乗るよ。↵ま、大した事は言えないかも↵しれんが。 | EN: If I'll do, I'll hear you out.↵Well, I might not be able to↵say anything useful, though.
+THE ROW:
+    JP: 一緒に、考えてあげましょうか？
+    EN now: What is it, tell me.↵Even I can be of some use.
+rows after it:
+    [IM0206-0022] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 水臭いわね。↵最初に私に話してくれれば↵よかったのに。さ、話して。 | EN: Shall we think about it together?
+    [IM0206-0023] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: ワシ、口下手ですけど、↵相談、乗りまひょか？ | EN: Then, try telling me.↵I think I can be of some help.
+what is wrong (misaligned): JP: 'Shall we think about it together?' The EN ('What is it, tell me. Even I can be of some use.') is the translation of Toji's IM0206-0024.
+second judge: confirmed as a real error. JP is Hikari's polite 'Shall I think it over with you?'; the EN is Toji's IM0206-0024 line in his voice ('Even I can be of some use').
+suggested English: Shall we think about it together?
+
+=== FIX 18 ===
+id: IM0206-0022    kind: Conversation    scene: IM0206 相談に乗ろうか？    speaker: Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0206-0020] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 俺でよかったら、相談に乗るよ。↵ま、大した事は言えないかも↵しれんが。 | EN: If I'll do, I'll hear you out.↵Well, I might not be able to↵say anything useful, though.
+    [IM0206-0021] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 一緒に、考えてあげましょうか？ | EN: What is it, tell me.↵Even I can be of some use.
+THE ROW:
+    JP: 水臭いわね。↵最初に私に話してくれれば↵よかったのに。さ、話して。
+    EN now: Shall we think about it together?
+rows after it:
+    [IM0206-0023] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: ワシ、口下手ですけど、↵相談、乗りまひょか？ | EN: Then, try telling me.↵I think I can be of some help.
+    [IM0206-0024] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 何や、言うてみい。↵ワシかて何かの役に立つわ。 | EN: I'm bad at talking, but↵shall I hear you out?
+what is wrong (misaligned): JP: 'How distant of you. You could've just told me first. Come on, talk.' The EN 'Shall we think about it together?' is the translation of IM0206-0021.
+second judge: confirmed as a real error. JP is 'How distant of you. You should have told me first. Come on, talk.'; the EN is the translation of IM0206-0021 and loses the reproach.
+suggested English: So distant.↵You could've just told me first.↵Come on, talk.
+
+=== FIX 19 ===
+id: IM0206-0023    kind: Conversation    scene: IM0206 相談に乗ろうか？    speaker: Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0206-0021] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 一緒に、考えてあげましょうか？ | EN: What is it, tell me.↵Even I can be of some use.
+    [IM0206-0022] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 水臭いわね。↵最初に私に話してくれれば↵よかったのに。さ、話して。 | EN: Shall we think about it together?
+THE ROW:
+    JP: ワシ、口下手ですけど、↵相談、乗りまひょか？
+    EN now: Then, try telling me.↵I think I can be of some help.
+rows after it:
+    [IM0206-0024] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 何や、言うてみい。↵ワシかて何かの役に立つわ。 | EN: I'm bad at talking, but↵shall I hear you out?
+    [IM0206-0025] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 相談なら乗りますよ。↵子供だと思わずに、↵言ってみてくださいよ。 | EN: Tell me anything.↵I'll be your support.
+what is wrong (misaligned): JP: 'I'm bad at talking, but shall I hear you out?' The EN ('Then, try telling me. I think I can be of some help.') is the translation of Kensuke's IM0206-0026.
+second judge: confirmed as a real error. JP is Toji's 'I'm bad at talking, but shall I hear you out?'; the EN is Kensuke's IM0206-0026 line.
+suggested English: I'm bad at talking, but↵shall I hear you out?
+
+=== FIX 20 ===
+id: IM0206-0024    kind: Conversation    scene: IM0206 相談に乗ろうか？    speaker: Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0206-0022] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 水臭いわね。↵最初に私に話してくれれば↵よかったのに。さ、話して。 | EN: Shall we think about it together?
+    [IM0206-0023] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: ワシ、口下手ですけど、↵相談、乗りまひょか？ | EN: Then, try telling me.↵I think I can be of some help.
+THE ROW:
+    JP: 何や、言うてみい。↵ワシかて何かの役に立つわ。
+    EN now: I'm bad at talking, but↵shall I hear you out?
+rows after it:
+    [IM0206-0025] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 相談なら乗りますよ。↵子供だと思わずに、↵言ってみてくださいよ。 | EN: Tell me anything.↵I'll be your support.
+    [IM0206-0026] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: じゃあ、話してみてよ。↵何か力になれると思うよ。 | EN: I'll hear you out.↵Don't think of me as a kid,↵go ahead and tell me.
+what is wrong (misaligned): JP: 'What is it, tell me. Even I can be of some use.' The EN 'I'm bad at talking, but shall I hear you out?' is the translation of IM0206-0023.
+second judge: confirmed as a real error. JP is 'What is it, say it. Even I can be of some use.'; the EN is the translation of IM0206-0023.
+suggested English: What is it, tell me.↵Even I can be of some use.
+
+=== FIX 21 ===
+id: IM0206-0025    kind: Conversation    scene: IM0206 相談に乗ろうか？    speaker: Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0206-0023] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: ワシ、口下手ですけど、↵相談、乗りまひょか？ | EN: Then, try telling me.↵I think I can be of some help.
+    [IM0206-0024] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 何や、言うてみい。↵ワシかて何かの役に立つわ。 | EN: I'm bad at talking, but↵shall I hear you out?
+THE ROW:
+    JP: 相談なら乗りますよ。↵子供だと思わずに、↵言ってみてくださいよ。
+    EN now: Tell me anything.↵I'll be your support.
+rows after it:
+    [IM0206-0026] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: じゃあ、話してみてよ。↵何か力になれると思うよ。 | EN: I'll hear you out.↵Don't think of me as a kid,↵go ahead and tell me.
+    [IM0206-0027] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 僕にも解決できる事かも↵しれませんよ。↵話してください。 | EN: It's fine.↵I'll manage on my own.
+what is wrong (misaligned): JP: 'I'll hear you out. Don't think of me as a kid, go ahead and tell me.' The EN ('Tell me anything. I'll be your support.') is the translation of Kaworu's IM0206-0028.
+second judge: confirmed as a real error. JP is 'I'll hear you out; don't think of me as a kid, tell me'; the EN is plainly Kaworu's IM0206-0028 line and loses the 'not a kid' point.
+suggested English: I'll hear you out.↵Don't think of me as a kid,↵go ahead and tell me.
+
+=== FIX 22 ===
+id: IM0206-0026    kind: Conversation    scene: IM0206 相談に乗ろうか？    speaker: Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0206-0024] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 何や、言うてみい。↵ワシかて何かの役に立つわ。 | EN: I'm bad at talking, but↵shall I hear you out?
+    [IM0206-0025] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 相談なら乗りますよ。↵子供だと思わずに、↵言ってみてくださいよ。 | EN: Tell me anything.↵I'll be your support.
+THE ROW:
+    JP: じゃあ、話してみてよ。↵何か力になれると思うよ。
+    EN now: I'll hear you out.↵Don't think of me as a kid,↵go ahead and tell me.
+rows after it:
+    [IM0206-0027] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 僕にも解決できる事かも↵しれませんよ。↵話してください。 | EN: It's fine.↵I'll manage on my own.
+    [IM0206-0028] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 何でも言ってくれよ。↵僕が力になる。 | EN: It might be something even I↵can solve.↵Please tell me.
+what is wrong (misaligned): JP: 'Then try telling me. I think I can be of some help.' The EN ('I'll hear you out. Don't think of me as a kid...') is the translation of IM0206-0025.
+second judge: confirmed as a real error. JP is 'Then try telling me, I think I can help'; the EN is the translation of IM0206-0025.
+suggested English: Then, try telling me.↵I think I can be of some help.
+
+=== FIX 23 ===
+id: IM0206-0027    kind: Conversation    scene: IM0206 相談に乗ろうか？    speaker: Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0206-0025] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 相談なら乗りますよ。↵子供だと思わずに、↵言ってみてくださいよ。 | EN: Tell me anything.↵I'll be your support.
+    [IM0206-0026] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: じゃあ、話してみてよ。↵何か力になれると思うよ。 | EN: I'll hear you out.↵Don't think of me as a kid,↵go ahead and tell me.
+THE ROW:
+    JP: 僕にも解決できる事かも↵しれませんよ。↵話してください。
+    EN now: It's fine.↵I'll manage on my own.
+rows after it:
+    [IM0206-0028] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 何でも言ってくれよ。↵僕が力になる。 | EN: It might be something even I↵can solve.↵Please tell me.
+    [IM0206-0029] Pen Pen -> anyone | JP: グワァ～ァ、↵グァッグァッグァッ。$m↵ペンペンは、話を聞きたいようだ。 | EN: Gwaa~,↵gwack gwack gwack.$m↵Pen Pen wants to listen.
+what is wrong (misaligned): JP: Kaworu offers help: 'It might be something even I can solve. Please tell me.' The EN 'It's fine. I'll manage on my own.' is a refusal line from elsewhere, the opposite of the offer.
+second judge: confirmed as a real error. JP is Kaworu offering help ('It might be something even I can solve; please tell me'); the EN is a refusal line, the opposite.
+suggested English: It might be something even I↵can solve.↵Please tell me.
+
+=== FIX 24 ===
+id: IM0206-0028    kind: Conversation    scene: IM0206 相談に乗ろうか？    speaker: Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0206-0026] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: じゃあ、話してみてよ。↵何か力になれると思うよ。 | EN: I'll hear you out.↵Don't think of me as a kid,↵go ahead and tell me.
+    [IM0206-0027] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 僕にも解決できる事かも↵しれませんよ。↵話してください。 | EN: It's fine.↵I'll manage on my own.
+THE ROW:
+    JP: 何でも言ってくれよ。↵僕が力になる。
+    EN now: It might be something even I↵can solve.↵Please tell me.
+rows after it:
+    [IM0206-0029] Pen Pen -> anyone | JP: グワァ～ァ、↵グァッグァッグァッ。$m↵ペンペンは、話を聞きたいようだ。 | EN: Gwaa~,↵gwack gwack gwack.$m↵Pen Pen wants to listen.
+what is wrong (misaligned): JP: 'Tell me anything. I'll help you.' The EN ('It might be something even I can solve. Please tell me.') is the translation of IM0206-0027.
+second judge: confirmed as a real error. JP is 'Tell me anything, I'll help you'; the English 'It might be something even I can solve. Please tell me.' is the polite IM0206-0027 line, part of a shifted block.
+suggested English: Tell me anything.↵I'll help you out.
+
+=== FIX 25 ===
+id: IM0207-0006    kind: Conversation    scene: IM0207 ううん、いいよ    speaker: Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0207-0004] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 別に、いいわよ。↵ホントは何て事ないから。 | EN: It's fine, really.↵It's actually nothing.
+    [IM0207-0005] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: いえ、いいんです。 | EN: No, it's fine.
+THE ROW:
+    JP: いいの。↵一人で何とかするわ。
+    EN now: Oh, thank you.↵But, it's fine.
+rows after it:
+    [IM0207-0007] Misato -> Gendo / Fuyutsuki | JP: いいえ、そんな…、↵いいんです。 | EN: No, come on...↵it's fine.
+    [IM0207-0008] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: いいって、いいって！↵気にしないで。 | EN: It's fine, it's fine!↵Don't worry about it.
+what is wrong (misaligned): JP: 'It's fine. I'll manage on my own.' EN is the translation of Maya's IM0207-0014 ('Oh, thank you. But it's fine.').
+second judge: confirmed as a real error. JP is Rei's 'It's fine. I'll manage on my own.'; the EN is plainly Maya's IM0207-0014 line and adds a thank-you Rei does not say.
+suggested English: It's fine.↵I'll manage on my own.
+
+=== FIX 26 ===
+id: IM0207-0013    kind: Conversation    scene: IM0207 ううん、いいよ    speaker: Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0207-0011] Ritsuko -> Gendo / Fuyutsuki | JP: いえ、そこまでは…。↵大した事じゃありませんから…。 | EN: No, not that far...↵It's nothing much...
+    [IM0207-0012] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: ううん、いいわ、↵大丈夫。 | EN: No, it's okay,↵I'm fine.
+THE ROW:
+    JP: いえっ、いいんです。↵何とかなりますから…。
+    EN now: I'd like to, but↵I can't explain it well,↵so another time's fine.
+rows after it:
+    [IM0207-0014] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: あら、ありがとう。↵でも、いいのよ。 | EN: No, it's fine.↵It'll work out somehow...
+    [IM0207-0015] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji | JP: はい、でも…、いいんです。↵すみません。 | EN: Yes, but...it's fine.↵Sorry.
+what is wrong (misaligned): JP: 'No, it's fine. It'll work out somehow...' EN is Hikari's IM0207-0022 line ('I'd like to, but I can't explain it well...').
+second judge: confirmed as a real error. JP is Maya's 'No, it's fine, it'll work out somehow'; the EN is Hikari's IM0207-0022 line about not explaining it well and another time.
+suggested English: No, it's fine.↵It'll work out somehow...
+
+=== FIX 27 ===
+id: IM0207-0014    kind: Conversation    scene: IM0207 ううん、いいよ    speaker: Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0207-0012] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: ううん、いいわ、↵大丈夫。 | EN: No, it's okay,↵I'm fine.
+    [IM0207-0013] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: いえっ、いいんです。↵何とかなりますから…。 | EN: I'd like to, but↵I can't explain it well,↵so another time's fine.
+THE ROW:
+    JP: あら、ありがとう。↵でも、いいのよ。
+    EN now: No, it's fine.↵It'll work out somehow...
+rows after it:
+    [IM0207-0015] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji | JP: はい、でも…、いいんです。↵すみません。 | EN: Yes, but...it's fine.↵Sorry.
+    [IM0207-0016] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: いいよ。↵気にしない、気にしない。 | EN: It's fine.↵Don't worry, don't worry.
+what is wrong (misaligned): JP: 'Oh, thank you. But it's fine.' EN is the translation of IM0207-0013 ('No, it's fine. It'll work out somehow...').
+second judge: confirmed as a real error. JP is 'Oh, thank you. But it's fine.'; the EN is plainly the translation of IM0207-0013 and drops the thanks.
+suggested English: Oh, thank you.↵But it's fine.
+
+=== FIX 28 ===
+id: IM0207-0022    kind: Conversation    scene: IM0207 ううん、いいよ    speaker: Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0207-0020] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: いや、いいよ。↵俺個人の事だしな。 | EN: No, it's fine.↵It's my own personal matter.
+    [IM0207-0021] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: いえ、いいんです。 | EN: No, it's fine.
+THE ROW:
+    JP: そうしたいけど、↵うまく話せないから↵また今度でいいわ。
+    EN now: No, you don't have to go that far.↵Sorry for worrying you.
+rows after it:
+    [IM0207-0023] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: いや、そこまでしてもらわんでも↵大丈夫ですから。↵ホンマに…。 | EN: Don't mind it. I'm fine.↵When I've got something↵to discuss, I'll say so.
+    [IM0207-0024] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: いや、そこまでせんでもええわ。↵心配かけてスマンな。 | EN: No, you don't have to do that↵much, I'm fine. Really...
+what is wrong (misaligned): JP: 'I'd like to, but I can't explain it well, so another time is fine.' EN is Toji's IM0207-0024 line ('No, you don't have to go that far. Sorry for worrying you.').
+second judge: confirmed as a real error. JP is Hikari's 'I'd like to, but I can't explain it well, so another time'; the EN is Toji's IM0207-0024 line.
+suggested English: I'd like to, but↵I can't explain it well,↵so another time's fine.
+
+=== FIX 29 ===
+id: IM0207-0023    kind: Conversation    scene: IM0207 ううん、いいよ    speaker: Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0207-0021] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: いえ、いいんです。 | EN: No, it's fine.
+    [IM0207-0022] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: そうしたいけど、↵うまく話せないから↵また今度でいいわ。 | EN: No, you don't have to go that far.↵Sorry for worrying you.
+THE ROW:
+    JP: いや、そこまでしてもらわんでも↵大丈夫ですから。↵ホンマに…。
+    EN now: Don't mind it. I'm fine.↵When I've got something↵to discuss, I'll say so.
+rows after it:
+    [IM0207-0024] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: いや、そこまでせんでもええわ。↵心配かけてスマンな。 | EN: No, you don't have to do that↵much, I'm fine. Really...
+    [IM0207-0025] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: せっかくですけど、↵いいです。↵俺、大丈夫ですよ。 | EN: I don't want to tell anyone↵this. So, sorry. Thanks,↵but I'll pass on the advice.
+what is wrong (misaligned): JP: 'No, you don't need to go that far for me, I'm fine. Really...' EN is Kensuke's IM0207-0026 line ('Don't mind it. I'm fine. When I've got something to discuss, I'll say so.').
+second judge: confirmed as a real error. JP is Toji's 'No need to go that far for me, I'm fine, really'; the EN is Kensuke's IM0207-0026 line.
+suggested English: No, you don't have to do that↵much for me, I'm fine.↵Really...
+
+=== FIX 30 ===
+id: IM0207-0024    kind: Conversation    scene: IM0207 ううん、いいよ    speaker: Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0207-0022] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: そうしたいけど、↵うまく話せないから↵また今度でいいわ。 | EN: No, you don't have to go that far.↵Sorry for worrying you.
+    [IM0207-0023] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: いや、そこまでしてもらわんでも↵大丈夫ですから。↵ホンマに…。 | EN: Don't mind it. I'm fine.↵When I've got something↵to discuss, I'll say so.
+THE ROW:
+    JP: いや、そこまでせんでもええわ。↵心配かけてスマンな。
+    EN now: No, you don't have to do that↵much, I'm fine. Really...
+rows after it:
+    [IM0207-0025] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: せっかくですけど、↵いいです。↵俺、大丈夫ですよ。 | EN: I don't want to tell anyone↵this. So, sorry. Thanks,↵but I'll pass on the advice.
+    [IM0207-0026] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 気にするなよ。↵大丈夫だって。↵相談があるときは、俺から言うよ。 | EN: I appreciate it, but↵it's fine.↵I'm okay.
+what is wrong (misaligned): JP: 'Nah, no need to go that far. Sorry for making you worry.' EN is the translation of IM0207-0023 ('...I'm fine. Really...') and drops the apology.
+second judge: confirmed as a real error. JP is 'Nah, no need to go that far. Sorry for worrying you.'; the EN is plainly the translation of IM0207-0023 and drops the apology, though the gist of declining survives.
+suggested English: No, you don't have to go that far.↵Sorry for worrying you.
+
+=== FIX 31 ===
+id: IM0207-0025    kind: Conversation    scene: IM0207 ううん、いいよ    speaker: Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0207-0023] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: いや、そこまでしてもらわんでも↵大丈夫ですから。↵ホンマに…。 | EN: Don't mind it. I'm fine.↵When I've got something↵to discuss, I'll say so.
+    [IM0207-0024] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: いや、そこまでせんでもええわ。↵心配かけてスマンな。 | EN: No, you don't have to do that↵much, I'm fine. Really...
+THE ROW:
+    JP: せっかくですけど、↵いいです。↵俺、大丈夫ですよ。
+    EN now: I don't want to tell anyone↵this. So, sorry. Thanks,↵but I'll pass on the advice.
+rows after it:
+    [IM0207-0026] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 気にするなよ。↵大丈夫だって。↵相談があるときは、俺から言うよ。 | EN: I appreciate it, but↵it's fine.↵I'm okay.
+    [IM0207-0027] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: いいんです。↵一人で考えたいんです。 | EN: What subject are you doing?↵Show me.
+what is wrong (misaligned): JP: 'Thanks for the offer, but it's fine. I'm okay.' EN is Kaworu's IM0207-0028 line ('I don't want to tell anyone this...').
+second judge: confirmed as a real error. JP is Kensuke's 'Thanks for the offer, but it's fine, I'm okay'; the EN is Kaworu's IM0207-0028 line about not wanting to tell anyone.
+suggested English: I appreciate it, but↵it's fine.↵I'm okay.
+
+=== FIX 32 ===
+id: IM0207-0026    kind: Conversation    scene: IM0207 ううん、いいよ    speaker: Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0207-0024] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: いや、そこまでせんでもええわ。↵心配かけてスマンな。 | EN: No, you don't have to do that↵much, I'm fine. Really...
+    [IM0207-0025] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: せっかくですけど、↵いいです。↵俺、大丈夫ですよ。 | EN: I don't want to tell anyone↵this. So, sorry. Thanks,↵but I'll pass on the advice.
+THE ROW:
+    JP: 気にするなよ。↵大丈夫だって。↵相談があるときは、俺から言うよ。
+    EN now: I appreciate it, but↵it's fine.↵I'm okay.
+rows after it:
+    [IM0207-0027] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: いいんです。↵一人で考えたいんです。 | EN: What subject are you doing?↵Show me.
+    [IM0207-0028] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: この話は誰にも話したくないんだ。↵だから、ごめん。↵せっかくだけど、相談はいいよ。 | EN: It's fine.↵I want to think it over alone.
+what is wrong (misaligned): JP: 'Don't worry about it. I'm fine. When I need to talk, I'll tell you.' EN is the translation of IM0207-0025 ('I appreciate it, but it's fine. I'm okay.').
+second judge: confirmed as a real error. JP is 'Don't worry, I'm fine, I'll come to you when I need to talk'; the EN is the translation of IM0207-0025 and drops the promise.
+suggested English: Don't mind it. I'm fine.↵When I've got something↵to discuss, I'll say so.
+
+=== FIX 33 ===
+id: IM0207-0027    kind: Conversation    scene: IM0207 ううん、いいよ    speaker: Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0207-0025] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: せっかくですけど、↵いいです。↵俺、大丈夫ですよ。 | EN: I don't want to tell anyone↵this. So, sorry. Thanks,↵but I'll pass on the advice.
+    [IM0207-0026] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 気にするなよ。↵大丈夫だって。↵相談があるときは、俺から言うよ。 | EN: I appreciate it, but↵it's fine.↵I'm okay.
+THE ROW:
+    JP: いいんです。↵一人で考えたいんです。
+    EN now: What subject are you doing?↵Show me.
+rows after it:
+    [IM0207-0028] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: この話は誰にも話したくないんだ。↵だから、ごめん。↵せっかくだけど、相談はいいよ。 | EN: It's fine.↵I want to think it over alone.
+    [IM0207-0029] Pen Pen -> anyone | JP: クワァ～ゥ、クァックァ。$m↵ペンペンは、首を横に振っている。 | EN: Kwaa~u, kwack kwa.$m↵Pen Pen shakes its head.
+what is wrong (misaligned): JP: 'It's fine. I want to think it over alone.' EN 'What subject are you doing? Show me.' is Shinji's IM0209-0003 line from another conversation.
+second judge: confirmed as a real error. JP is Kaworu's 'It's fine. I want to think it over alone.'; the EN 'What subject are you doing? Show me.' is from a studying scene and is nonsense here.
+suggested English: It's fine.↵I want to think it over alone.
+
+=== FIX 34 ===
+id: IM0207-0028    kind: Conversation    scene: IM0207 ううん、いいよ    speaker: Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0207-0026] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 気にするなよ。↵大丈夫だって。↵相談があるときは、俺から言うよ。 | EN: I appreciate it, but↵it's fine.↵I'm okay.
+    [IM0207-0027] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: いいんです。↵一人で考えたいんです。 | EN: What subject are you doing?↵Show me.
+THE ROW:
+    JP: この話は誰にも話したくないんだ。↵だから、ごめん。↵せっかくだけど、相談はいいよ。
+    EN now: It's fine.↵I want to think it over alone.
+rows after it:
+    [IM0207-0029] Pen Pen -> anyone | JP: クワァ～ゥ、クァックァ。$m↵ペンペンは、首を横に振っている。 | EN: Kwaa~u, kwack kwa.$m↵Pen Pen shakes its head.
+what is wrong (misaligned): JP: 'I don't want to tell anyone about this. So, sorry. Thanks, but no need for advice.' EN is the translation of IM0207-0027 ('It's fine. I want to think it over alone.').
+second judge: confirmed as a real error. JP is 'I don't want to tell anyone about this, so sorry; thanks, but no advice needed'; the EN is the translation of IM0207-0027.
+suggested English: I don't want to tell anyone↵this. So, sorry. Thanks,↵but I'll pass on the advice.
+
+=== FIX 35 ===
+id: IM0209-0003    kind: Conversation    scene: IM0209 勉強の邪魔をする    speaker: Shinji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0209-0001] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 仕事ですか？↵調べ物みたいですね…。 | EN: Work? Looks like you're↵looking something up...
+    [IM0209-0002] Shinji -> Gendo | JP: 父さん、仕事？↵見てもいい？ | EN: Father, working?↵Can I watch?
+THE ROW:
+    JP: 何の科目やってんの？↵見せてよ。
+    EN now: Studying?↵Doing something so tedious.↵That's easy, isn't it.
+rows after it:
+    [IM0209-0004] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: お勉強ですか？↵私、わかるかも。↵見てあげましょうか？ | EN: Studying?↵I might understand it.↵Shall I take a look?
+    [IM0209-0005] Asuka -> Misato | JP: ふうん、勉強なの。↵確かにミサトには必要だわね。$n↵頭に入れても、すぐ知恵が↵出ていってしまいそうだし。 | EN: Hmm, studying, huh.↵Misato does certainly need it.$n↵Even if she gets it into↵her head, the knowledge↵seems to slip right out.
+what is wrong (misaligned): JP: 'What subject are you doing? Show me.' EN is Asuka's IM0209-0006 line ('Studying? Doing something so tedious. That's easy.').
+second judge: confirmed as a real error. JP is Shinji's 'What subject are you doing? Show me.'; the EN mocking studying as tedious and easy is Asuka's line from the same scene.
+suggested English: What subject are you doing?↵Show me.
+
+=== FIX 36 ===
+id: IM0209-0006    kind: Conversation    scene: IM0209 勉強の邪魔をする    speaker: Asuka -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0209-0004] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: お勉強ですか？↵私、わかるかも。↵見てあげましょうか？ | EN: Studying?↵I might understand it.↵Shall I take a look?
+    [IM0209-0005] Asuka -> Misato | JP: ふうん、勉強なの。↵確かにミサトには必要だわね。$n↵頭に入れても、すぐ知恵が↵出ていってしまいそうだし。 | EN: Hmm, studying, huh.↵Misato does certainly need it.$n↵Even if she gets it into↵her head, the knowledge↵seems to slip right out.
+THE ROW:
+    JP: 勉強？↵セコイことやってるわねー。↵そんなの簡単じゃない。
+    EN now: Are you studying?↵Doesn't seem to be going well.
+rows after it:
+    [IM0209-0007] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 仕事ですか？ | EN: Hmm, you're doing↵this kind of thing?
+    [IM0209-0008] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 勉強してるの？↵進んでないみたいね。 | EN: Is it work?
+what is wrong (misaligned): JP: 'Studying? What a petty thing to be doing. That stuff's easy.' EN is Rei's IM0209-0008 line ('Are you studying? Doesn't seem to be going well.').
+second judge: confirmed as a real error. Asuka says 'Studying? What a petty thing to be doing, that's easy'; the English is Rei's line from IM0209-0008 (not going well), a different line.
+suggested English: Studying? What a petty↵thing to be doing.↵That stuff's easy.
+
+=== FIX 37 ===
+id: IM0209-0007    kind: Conversation    scene: IM0209 勉強の邪魔をする    speaker: Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0209-0005] Asuka -> Misato | JP: ふうん、勉強なの。↵確かにミサトには必要だわね。$n↵頭に入れても、すぐ知恵が↵出ていってしまいそうだし。 | EN: Hmm, studying, huh.↵Misato does certainly need it.$n↵Even if she gets it into↵her head, the knowledge↵seems to slip right out.
+    [IM0209-0006] Asuka -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 勉強？↵セコイことやってるわねー。↵そんなの簡単じゃない。 | EN: Are you studying?↵Doesn't seem to be going well.
+THE ROW:
+    JP: 仕事ですか？
+    EN now: Hmm, you're doing↵this kind of thing?
+rows after it:
+    [IM0209-0008] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 勉強してるの？↵進んでないみたいね。 | EN: Is it work?
+    [IM0209-0009] Misato -> Gendo / Fuyutsuki | JP: あら、調べ物ですか？ | EN: Oh, looking something up?
+what is wrong (misaligned): JP: 'Is it work?' EN 'Hmm, you're doing this kind of thing?' is Maya's IM0209-0016 line.
+second judge: confirmed as a real error. Rei asks the adult 'Is it work?'; the English is Maya's 'you're doing this kind of thing?' line, shifted from another row.
+suggested English: Is it work?
+
+=== FIX 38 ===
+id: IM0209-0008    kind: Conversation    scene: IM0209 勉強の邪魔をする    speaker: Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0209-0006] Asuka -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 勉強？↵セコイことやってるわねー。↵そんなの簡単じゃない。 | EN: Are you studying?↵Doesn't seem to be going well.
+    [IM0209-0007] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 仕事ですか？ | EN: Hmm, you're doing↵this kind of thing?
+THE ROW:
+    JP: 勉強してるの？↵進んでないみたいね。
+    EN now: Is it work?
+rows after it:
+    [IM0209-0009] Misato -> Gendo / Fuyutsuki | JP: あら、調べ物ですか？ | EN: Oh, looking something up?
+    [IM0209-0010] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: あら、オベンキョ中？↵見せて、見せて～。 | EN: Oh, studying?↵Let me see, let me see~.
+what is wrong (misaligned): JP: 'Are you studying? Doesn't seem to be going well.' EN 'Is it work?' is the translation of IM0209-0007.
+second judge: confirmed as a real error. Rei says 'Are you studying? Doesn't seem to be going well'; the English 'Is it work?' belongs to IM0209-0007.
+suggested English: Are you studying?↵Doesn't seem to be going well.

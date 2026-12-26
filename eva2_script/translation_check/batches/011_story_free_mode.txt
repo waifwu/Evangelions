@@ -1,0 +1,1094 @@
+### F026  暗殺３（暗殺阻止）   [Free mode event]
+[F026-0006] Narration
+JP: $aの目の前に↵黒服の男達が立ちはだかった。
+EN: Men in black stood↵in front of $a.
+[F026-0008] Shinji
+JP: しまった…。↵こんなところで…！！
+EN: Damn it... In a↵place like this...!!
+[F026-0009] Asuka
+JP: 狙われてるのはわかってたのに。↵ウカツだったわ…。
+EN: I knew I was targeted.↵I was careless...
+[F026-0010] Rei
+JP: ………。
+EN: ......
+[F026-0011] Misato
+JP: どきなさい！↵アンタ達に殺されるワケにゃあ↵いかないのよ。
+EN: Get out of the way! I won't let↵myself be killed by you guys.
+[F026-0012] Gendo
+JP: ………。
+EN: ......
+[F026-0013] Fuyutsuki
+JP: ………。
+EN: ......
+[F026-0014] Ritsuko
+JP: 手が込んでるわね…。↵そんな大人数で囲まなくっても↵私一人くらい殺せるでしょ。
+EN: How elaborate... Didn't need↵a huge group to kill just me.
+[F026-0015] Maya
+JP: 私、何も言ってない。↵だから、だから、殺さないで…。
+EN: I didn't say anything. So↵please, don't kill me...
+[F026-0016] Hyuga
+JP: クソ、１対６か…。↵分が悪いな。
+EN: Damn, 1 against 6...↵Odds are against me.
+[F026-0017] Aoba
+JP: くそ、囲まれた…。↵イチかバチか、走るしかない！！
+EN: Damn, surrounded... Double↵or nothing, gotta run!!
+[F026-0018] Kaji
+JP: 今度は何人で来た…？↵ずいぶんと、↵てこずらせてきたからな。
+EN: How many came this↵time...? You sure went↵through a lot of trouble.
+[F026-0019] Toji
+JP: こンのぉ、↵殺られてたまるか！！
+EN: You bastards, like↵hell I'll be killed!!
+[F026-0020] Kaworu
+JP: ………逃げないよ。↵さあ、撃つといい。
+EN: ...I won't run. Go ahead, shoot.
+[F026-0029] Narration
+JP: 一発の銃弾が身体を突き飛ばした。▽↵薄れる意識の中で最後に見たものは↵冷たい地面に広がる↵自分の血だまりだった。
+EN: A bullet blew through the body.▽↵Last thing seen through fading↵consciousness was a pool of↵blood spreading on cold ground.
+[F026-0036] Narration
+JP: $aの目の前に↵黒服の男達が立ちはだかった。
+EN: Men in black stood↵in front of $a.
+[F026-0038] Shinji
+JP: しまった…。
+EN: Damn it...
+[F026-0039] Asuka
+JP: くっ…。
+EN: Guh...
+[F026-0040] Rei
+JP: ………。
+EN: ......
+[F026-0041] Misato
+JP: …チィ。
+EN: ...Tch.
+[F026-0042] Gendo
+JP: ………。
+EN: ......
+[F026-0043] Fuyutsuki
+JP: ………。
+EN: ......
+[F026-0044] Ritsuko
+JP: ………。
+EN: ......
+[F026-0045] Maya
+JP: …やだ、殺さないで…。↵殺さないで…。
+EN: ...No, don't kill↵me... Don't kill me...
+[F026-0046] Hyuga
+JP: くそ…。
+EN: Damn it...
+[F026-0047] Aoba
+JP: チッ…。
+EN: Tch...
+[F026-0048] Kaji
+JP: …どうやら、ここまでのようだな。
+EN: ...Guess this is as far as I go.
+[F026-0049] Hikari
+JP: ひ、人を呼ぶわよ…！！
+EN: I-I'll call for help...!!
+[F026-0050] Toji
+JP: 殺る気やな…。↵ほな、こっちから行ったるわ！！
+EN: You're out for blood...↵Then I'm coming at you!!
+[F026-0051] Kensuke
+JP: くっそぉぉぉ！！
+EN: Damn it allllll!!
+[F026-0052] Kaworu
+JP: 抵抗はしない…。↵ほら、撃つといいよ。↵僕の気が変わらないうちに…。
+EN: I won't resist... Go on, shoot.↵Before I change my mind...
+[F026-0067] Narration
+JP: ふと、何かの気配を感じ、↵周りを見渡した。
+EN: Suddenly felt a presence↵and looked around.
+[F026-0069] Shinji
+JP: 僕を追ってきたんだな。↵よし、この道は引き返そう。
+EN: They followed me, huh.↵Alright, let's turn back.
+[F026-0070] Asuka
+JP: この先に、いるわね。↵そうはいくもんですか…。
+EN: They're up ahead. Like↵hell I'll let them...
+[F026-0071] Rei
+JP: この先に、いるみたいね。
+EN: Looks like they're up ahead.
+[F026-0072] Misato
+JP: いる。↵待ち伏せするつもりね。
+EN: They're there. Planning↵an ambush, huh.
+[F026-0073] Gendo
+JP: …そこに、いるな。↵二人…、いや、三人か…。
+EN: ...They're right there.↵Two... no, three of them...?
+[F026-0074] Fuyutsuki
+JP: 奴等か…、↵その角から追いつめるつもりだな。↵ならば…。
+EN: Those guys... They plan to corner↵me at that bend. In that case...
+[F026-0075] Ritsuko
+JP: ………いる。▽↵今度は待ち伏せるつもりね。
+EN: ...They're there.▽↵Planning an ambush this time.
+[F026-0076] Maya
+JP: この先、↵引き返した方がよさそうだわ。
+EN: Up ahead... Better turn back.
+[F026-0077] Hyuga
+JP: おっと、この先にいるな…。↵ここは引き返しておこう…。
+EN: Whoops, they're up ahead...↵Let's turn back here...
+[F026-0078] Aoba
+JP: またいやがる。↵しつこい野郎だぜ。↵さて、どうやって、まこうか。
+EN: They're here again. Persistent↵bastards. Now, how to lose them...
+[F026-0079] Kaji
+JP: いるな…。↵さて、まくにはどっちに走るか…。
+EN: They're there... Now, which↵way to run to lose them...
+[F026-0080] Toji
+JP: おるんやわ、そこに…。↵今なら、走って逃げれるわ。
+EN: They're right there...↵I can run and escape now.
+[F026-0081] Kaworu
+JP: 引き返して、別を行こう。
+EN: Let's turn back↵and go another way.
+[F026-0085] Narration
+JP: 危険な気配を感じ、↵その場を離れた…。
+EN: Sensing danger, left the area...
+[F026-9035] Narration
+JP: 危険な気配を感じ、↵その場を離れた…。
+EN: You'd better brace yourself.↵This time, I don't think↵we'll make it.
+[F026-0090] Narration
+JP: 黒服の男とすれ違った。
+EN: Passed a man in black.
+[F026-0092] Shinji
+JP: …あぶない、行かなくちゃ。
+EN: ...Dangerous, gotta go.
+[F026-0093] Asuka
+JP: 多分、今のは…。
+EN: Probably, that just now was...
+[F026-0094] Rei
+JP: 追った方がよさそうね。
+EN: Better follow them.
+[F026-0095] Misato
+JP: …ハッ、今のは！？
+EN: ...Gasp, that just now!?
+[F026-0096] Gendo
+JP: …いかん、あいつらは。
+EN: ...Bad, those guys are...
+[F026-0097] Fuyutsuki
+JP: まさか、あいつは…。
+EN: No way, that guy is...
+[F026-0098] Ritsuko
+JP: 今のは何かしら…。↵怪しいわね…。
+EN: Wonder what that↵was... Suspicious...
+[F026-0099] Maya
+JP: ひょっとして、今のは…。
+EN: Could it be, that just now...
+[F026-0100] Hyuga
+JP: まずい、↵あいつらが出たという事は…。
+EN: Bad news, if those guys are out...
+[F026-0101] Aoba
+JP: ヤバイ、追いつくか…？
+EN: Shit, can I catch up...?
+[F026-0102] Kaji
+JP: あいつら…、殺るつもりだな。
+EN: Those guys... they mean to kill.
+[F026-0103] Toji
+JP: 何や、銃なんか↵しまいよってからに…。↵いや、まてよ、ひょっとして…。
+EN: What the, putting away a gun...↵No, wait, could it be...
+[F026-0104] Kaworu
+JP: このままじゃ危ない…！！↵あいつらを追わないと。
+EN: It's dangerous like this...!!↵Must follow those guys.
+[F026-0110] Narration
+JP: 黒服の男を追うと、↵$aをつけているようだった。▽↵危険を察知し、↵急いで$aに駆け寄った。
+EN: Following the man in black, he↵seemed to be tailing $a.▽↵Sensing danger, hurried↵over to $a.
+[F026-0113] Shinji
+JP: あぶない！↵ここを引き返して、走って！！
+EN: Watch out! Turn↵back here and run!!
+[F026-0114] Asuka
+JP: 早く！！↵走って、引き返して！！
+EN: Hurry!! Run and turn back!!
+[F026-0115] Rei
+JP: 今来た道を走るわ。
+EN: I'll run back the way we came.
+[F026-0116] Misato
+JP: はやく、こっちへ！！↵人がいる方へ走って！！
+EN: Hurry, over here!! Run↵toward where people are!!
+[F026-0117] Gendo
+JP: 走れ、早くしろ！！
+EN: Run, hurry up!!
+[F026-0118] Fuyutsuki
+JP: こっちへ来るんだ！！
+EN: Come over here!!
+[F026-0119] Ritsuko
+JP: 引き返して！↵早く、走って！！
+EN: Turn back! Hurry, run!!
+[F026-0120] Maya
+JP: ここは危険、走って！！↵早く！！
+EN: Dangerous here, run!! Hurry!!
+[F026-0121] Hyuga
+JP: 引き返して、その方が↵安全だ！！
+EN: Turn back, that way is safer!!
+[F026-0122] Aoba
+JP: 早く走って！！↵手は放さないで！！
+EN: Run fast!! Don't↵let go of my hand!!
+[F026-0123] Kaji
+JP: 今来た道を、そのまま戻って！
+EN: Head right back the way you came!
+[F026-0124] Toji
+JP: その先はアカン！↵こっちに走って！！
+EN: Up ahead is bad↵news! Run this way!!
+[F026-0125] Kaworu
+JP: 走って！！↵この先は危ない！！
+EN: Run!! It's dangerous up ahead!!
+[F026-0127] Shinji
+JP: わぁっ！？↵一体どこから…？
+EN: Whoa!? Where on earth from...?
+[F026-0128] Asuka
+JP: ちょっと、放して！！↵痛いぃ！！
+EN: Hey, let go!! That hurts!!
+[F026-0129] Rei
+JP: …ッ！？
+EN: ...Gasp!?
+[F026-0130] Misato
+JP: えっ、そんな！！↵何がどうなって…！？
+EN: Huh, no way!! What's going on...!?
+[F026-0131] Gendo
+JP: 追手か。↵…すまんな！！
+EN: Pursuers, huh. ...Sorry!!
+[F026-0132] Fuyutsuki
+JP: 君、まさか奴等が…？
+EN: Are those guys... you don't mean?
+[F026-0133] Ritsuko
+JP: ちょっと、↵そんなに引っ張ったら痛い…！！
+EN: Hey, it hurts if you↵pull that hard...!!
+[F026-0134] Maya
+JP: きゃあ、何っ！？
+EN: Eek, what!?
+[F026-0135] Hyuga
+JP: ウワッ、何だ！？
+EN: Whoa, what is it!?
+[F026-0136] Aoba
+JP: ちょっ、↵ま、待った…！！
+EN: Hey, w-wait...!!
+[F026-0137] Kaji
+JP: いてて！！
+EN: Ouch!!
+[F026-0138] Hikari
+JP: きゃああ！？
+EN: Eeeek!?
+[F026-0139] Toji
+JP: な、何やわからんけど、↵走るんか！？
+EN: D-Don't get it, but↵are we running!?
+[F026-0140] Kensuke
+JP: 何、何！？↵ま、待ってよ！！
+EN: What, what!? W-Wait up!!
+[F026-0141] Kaworu
+JP: 痛い…！！↵どこへ連れて行くんだ！？
+EN: It hurts...!! Where↵are you taking me!?
+[F026-0145] Narration
+JP: $aの腕をつかんで、↵全速力でその場を離れた。
+EN: Grabbed $a's arm↵and fled at full speed.
+
+### F027  暗殺４（暗殺阻止）   [Free mode event]
+[F027-0006] Narration
+JP: $aの目の前に↵黒服の男達が立ちはだかった。
+EN: Men in black stood↵in front of $a.
+[F027-0008] Shinji
+JP: ………あなただったんですね。
+EN: ...So it was you.
+[F027-0009] Asuka
+JP: 私をずっと狙っていたのは、↵アンタだったのね。
+EN: The one targeting me↵all this time was you.
+[F027-0010] Rei
+JP: ………。
+EN: ......
+[F027-0011] Misato
+JP: …今度ばかりは、↵逃がさないつもりね。
+EN: ...You don't intend to↵let me get away this time.
+[F027-0012] Gendo
+JP: ………。
+EN: ......
+[F027-0013] Fuyutsuki
+JP: ………。
+EN: ......
+[F027-0014] Ritsuko
+JP: …どうやら、↵逃げられそうにないみたいね。
+EN: ...Looks like I can't↵escape this time.
+[F027-0015] Maya
+JP: …いや、▽↵殺さないで………。
+EN: ...No, don't kill me........
+[F027-0016] Hyuga
+JP: クソ、…逃げられないか。
+EN: Damn it... can't escape, huh.
+[F027-0017] Aoba
+JP: 年貢の納め時か…。
+EN: Guess time's up for me...
+[F027-0018] Kaji
+JP: おやおや、↵逃げ切れたと思ったんだがね。↵やるじゃないか。
+EN: Oh my, and here I thought↵I lost you. Not bad.
+[F027-0019] Toji
+JP: お前ら………。
+EN: You bastards........
+[F027-0020] Kaworu
+JP: 逃げたりはしないよ。▽↵それじゃ、↵さっさと済ませてくれないかな。
+EN: I won't run away.▽↵So, could you just get↵this over with quickly?
+[F027-0031] Narration
+JP: 一発の銃弾が身体を突き飛ばした。▽↵薄れる意識の中で最後に見たものは↵冷たい地面に広がる↵自分の血だまりだった。
+EN: A bullet blew through the body.▽↵Last thing seen through fading↵consciousness was a pool of↵blood spreading on cold ground.
+[F027-0038] Narration
+JP: $aの目の前に↵黒服の男達が立ちはだかった。
+EN: Men in black stood↵in front of $a.
+[F027-0040] Shinji
+JP: そんな、こんなところに…。
+EN: No way, in a place like this...
+[F027-0041] Asuka
+JP: まいたハズだったのに、↵そんな…。
+EN: I was sure I lost them, no way...
+[F027-0042] Rei
+JP: …。
+EN: ...
+[F027-0043] Misato
+JP: くっ、↵うまく追い込んだわね…。
+EN: Guh, you cornered me well...
+[F027-0044] Gendo
+JP: ………。
+EN: ......
+[F027-0045] Fuyutsuki
+JP: ………。
+EN: ......
+[F027-0046] Ritsuko
+JP: 私を消すなんて、↵思いきった選択をしたものだわ。
+EN: To erase me, what a↵bold choice to make.
+[F027-0047] Maya
+JP: 嫌、嫌ぁぁあ…！！↵撃たないで、撃たないでぇぇ…！！
+EN: No, nooooo...!! Don't↵shoot, don't shoot...!!
+[F027-0048] Hyuga
+JP: くそ、後ろにもか…。↵今度こそ、殺る気だな。
+EN: Damn, behind me too...?↵They mean to kill this time.
+[F027-0049] Aoba
+JP: しまった、逃げ道が…。
+EN: Damn it, my escape route...
+[F027-0050] Kaji
+JP: やれやれ、↵どうやら、↵逃がしてもらえないみたいだな。
+EN: Good grief, seems like↵they won't let me get away.
+[F027-0051] Hikari
+JP: ………！！
+EN: ......!!
+[F027-0052] Toji
+JP: いつから、追ってたんや…。
+EN: Since when were↵you following me...
+[F027-0053] Kensuke
+JP: しまった…。
+EN: Damn it...
+[F027-0054] Kaworu
+JP: 殺るなら、さっさと殺ってくれ。↵出来れば、誰にもわからないように↵始末して欲しい。
+EN: If you're gonna kill me, do↵it fast. If possible, dispose↵of me so nobody finds out.
+[F027-0069] Narration
+JP: 誰かが自分をつけているような↵気配がする…。
+EN: I feel a presence as if↵someone is tailing me...
+[F027-0071] Shinji
+JP: また、つけられているんだ。↵逃げなくちゃ…。
+EN: I'm being followed↵again. Must escape...
+[F027-0072] Asuka
+JP: フン、↵捕まってたまるもんですか！！
+EN: Hmph, like hell I'll↵let you catch me!!
+[F027-0073] Rei
+JP: …まただわ。↵誰かがつけてきた。
+EN: ...Again. Someone followed me.
+[F027-0074] Misato
+JP: …さて、どうやって↵逃げ切ろうかしら。
+EN: ...Now then, how↵should I get away?
+[F027-0075] Gendo
+JP: ………。
+EN: ......
+[F027-0076] Fuyutsuki
+JP: ………。
+EN: ......
+[F027-0077] Ritsuko
+JP: ここからなら、↵まだ逃げ切れるわ。
+EN: From here, I can still escape.
+[F027-0078] Maya
+JP: 一気に走れば、↵何とかふりきれるわね…。
+EN: If I run all at once, I↵can manage to shake them...
+[F027-0079] Hyuga
+JP: 囲い込むほど、↵人は集まってないようだな…、↵よし。
+EN: Not enough people gathered↵to surround me... good.
+[F027-0080] Aoba
+JP: 後ろの方が多そうだな。↵このまま先まで走ったほうが↵よさそうだ。
+EN: Looks like more behind me. Better↵run straight ahead from here.
+[F027-0081] Kaji
+JP: まあ、大丈夫か。↵この数なら逃げ切れる。
+EN: Well, should be fine. Can↵escape with this number.
+[F027-0082] Toji
+JP: まだ、そんなに多くはおらんな。↵よっしゃ、走って逃げた方がええわ。
+EN: Not that many yet.↵Alright, better run away.
+[F027-0083] Kaworu
+JP: まだ、僕を狙っている…。↵しつこい人たちだ。
+EN: Still targeting me...↵Persistent bunch.
+[F027-0087] Narration
+JP: 危険な気配を感じ、↵その場を離れた…。
+EN: Sensing danger, left the area...
+[F027-0091] Narration
+JP: 黒服の男とすれ違った。
+EN: Passed a man in black.
+[F027-0093] Shinji
+JP: きっと、あれは…。
+EN: Surely, that was...
+[F027-0094] Asuka
+JP: アイツが狙っているのは…。
+EN: The one he's targeting is...
+[F027-0095] Rei
+JP: いけない、彼らはきっと…！
+EN: Oh no, they must be...!
+[F027-0096] Misato
+JP: あれは………。▽↵このままだと、危ないわ！！
+EN: That was........▽↵At this rate, it's dangerous!!
+[F027-0097] Gendo
+JP: …まさか、↵本当だとすると危ないな。
+EN: ...No way, if that's↵true, it's dangerous.
+[F027-0098] Fuyutsuki
+JP: 奴等の狙いは、まさか…！！
+EN: Their target is, no way...!!
+[F027-0099] Ritsuko
+JP: 今の、嫌な予感がするわね…。
+EN: That just now, I↵have a bad feeling...
+[F027-0100] Maya
+JP: もしかして…。▽↵どうしよう、助けないと…。
+EN: Could it be...▽↵What to do, gotta save them...
+[F027-0101] Hyuga
+JP: 奴等だ、…くそっ。↵奴等をまくにはどうすればいい…？
+EN: It's them... damn it.↵How do I lose them...?
+[F027-0102] Aoba
+JP: まだ間に合う。↵奴等が狙っているのは、きっと…。
+EN: Still in time. Their↵target must be...
+[F027-0103] Kaji
+JP: このままでは殺されるな。↵先回りするか。
+EN: I'll be killed at this rate.↵Should I head them off?
+[F027-0104] Toji
+JP: ひょっとしたら、↵ひょっとするかもしれへん…。↵後、つけてみな…。
+EN: Just maybe, it↵might actually be...▽↵Try following them...
+[F027-0105] Kaworu
+JP: 彼等が探しているのは、↵もしかして…。
+EN: The one they're looking↵for, could it be...
+[F027-0111] Narration
+JP: 黒服の男を追うと、↵$aをつけているようだった。▽↵危険を察知し、↵急いで$aに駆け寄った。
+EN: Following the man in black, he↵seemed to be tailing $a.▽↵Sensing danger, hurried↵over to $a.
+[F027-0115] Shinji
+JP: あぶない！↵ここにいちゃダメだ！！
+EN: Watch out! Can't stay here!!
+[F027-0116] Asuka
+JP: 早く！！↵囲まれるわ！！
+EN: Hurry!! We'll be surrounded!!
+[F027-0117] Rei
+JP: 走るわ。↵追ってくるでしょうけど。
+EN: I'll run. Though↵they'll probably follow.
+[F027-0118] Misato
+JP: こっちへ！！↵うまくまくのよ！！
+EN: Over here!! Shake them off!!
+[F027-0119] Gendo
+JP: 走れ！
+EN: Run!
+[F027-0120] Fuyutsuki
+JP: 向こうは銃を持っている。↵走れ！！
+EN: They have guns over there. Run!!
+[F027-0121] Ritsuko
+JP: ここを離れて、走るのよ！！
+EN: Leave here and run!!
+[F027-0122] Maya
+JP: 私の手をしっかり握って！↵こっちへ走って！！
+EN: Hold my hand tight! Run this way!!
+[F027-0123] Hyuga
+JP: 走って！！↵立ち止まらずに走って！！
+EN: Run!! Run without stopping!!
+[F027-0124] Aoba
+JP: 危ない、こっちへ！！↵奴等、先回りしている！！
+EN: Watch out, over here!!↵They headed us off!!
+[F027-0125] Kaji
+JP: しばらく我慢して、↵向こうまで走って！！
+EN: Hang in there for a bit,↵run over to that side!!
+[F027-0126] Toji
+JP: さっきから、つけられとる！！↵走って逃げるんや！！
+EN: Been tailing me for a↵while!! Run and escape!!
+[F027-0127] Kaworu
+JP: 行ってはいけない。↵この先で待ち構えて、↵撃つつもりなんだ！！
+EN: You mustn't go. They're↵waiting up ahead to shoot you!!
+[F027-0129] Shinji
+JP: え、何だって…！？
+EN: Huh, what did you say...!?
+[F027-0130] Asuka
+JP: ちょっ、聞こえない。↵何よ！？
+EN: Hey, can't hear you. What is it!?
+[F027-0131] Rei
+JP: うッ、…何なの！？
+EN: Guh... what is it!?
+[F027-0132] Misato
+JP: そんな、ウカツだったわ。↵追われていたなんて…。
+EN: No way, I was careless.↵To think I was pursued...
+[F027-0133] Gendo
+JP: 奴等がいたのか…！？
+EN: Those guys were here...!?
+[F027-0134] Fuyutsuki
+JP: 君がなぜここに…！！
+EN: Why are you here...!!
+[F027-0135] Ritsuko
+JP: そんなに走って、一体…。
+EN: Running like that,↵what on earth...
+[F027-0136] Maya
+JP: 痛い、力をゆるめて…！！
+EN: Ouch, loosen your grip...!!
+[F027-0137] Hyuga
+JP: 何てこった、↵追われてたなんて！！
+EN: What a mess, to↵think I was pursued!!
+[F027-0138] Aoba
+JP: いてて、いてて、↵そんなに掴まなくっても…。
+EN: Ouch, ouch, don't grab so tight...
+[F027-0139] Kaji
+JP: 今からまこうと思ったのに…、↵ま、いいか…。
+EN: Was just about to shake↵them off... Oh well...
+[F027-0140] Hikari
+JP: 一体、何が…。↵えっ、えっ…！？
+EN: What on earth... Huh, huuuh...!?
+[F027-0141] Toji
+JP: えっ、でも、↵今から行くとこ逆なんやで！！
+EN: Huh, but, where I'm↵going is opposite!!
+[F027-0142] Kensuke
+JP: び、びっくりした…。↵…な、どうしてここへ…？
+EN: W-What a shock... ...H-How↵come you're here...?
+[F027-0143] Kaworu
+JP: えっ！？↵つけていたのは、まさか…！？
+EN: Huh!? The one tailing↵was, no way...!?
+[F027-0147] Narration
+JP: $aの腕をつかんで、↵全速力でその場を離れた。
+EN: Grabbed $a's arm↵and fled at full speed.
+
+### F028  暗殺５（暗殺阻止）   [Free mode event]
+[F028-0006] Narration
+JP: $aの目の前に数人の黒服の↵男達が立ちはだかった。↵一斉に銃口を向ける。
+EN: Men in black suits↵blocked $a's way.↵They all drew their guns.
+[F028-0014] Shinji
+JP: わ、わぁぁぁぁぁーっ！！
+EN: W-Waaahhh!!
+[F028-0015] Asuka
+JP: ひっ、いやああああああー！！
+EN: Eek! Noooo!!
+[F028-0016] Rei
+JP: ………。
+EN: ......
+[F028-0017] Misato
+JP: くっ、まだ死ねないのよ。↵…まだ。
+EN: Kuh, I can't die yet. ...Not yet.
+[F028-0018] Gendo
+JP: ………。
+EN: ......
+[F028-0019] Fuyutsuki
+JP: ………。
+EN: ......
+[F028-0020] Ritsuko
+JP: 命乞いするつもりもないわ。↵…さあ、撃ったらどう？
+EN: I won't beg for my life.↵...Go ahead, shoot.
+[F028-0021] Maya
+JP: ひぃっ、↵う、撃たないで…。
+EN: Eek! P-Please don't shoot...
+[F028-0022] Hyuga
+JP: フン、↵知り過ぎた報いか…。
+EN: Hmph, my punishment for↵knowing too much, huh...?
+[F028-0023] Aoba
+JP: フン、逃げてみせるさ。↵いつものようにな。↵…死んで、たまるかよ。
+EN: Hmph, I'll get away. Like↵always. ...I'm not dying here!
+[F028-0024] Kaji
+JP: 今度ばかりは確実に消して↵こいと…。↵そう言われたみたいだな。
+EN: This time they were told to make↵sure I'm gone... Or so it seems.
+[F028-0025] Toji
+JP: あかん、↵逃げ道なくなってもうた…。
+EN: No way... I'm trapped...
+[F028-0026] Kaworu
+JP: …あの人が僕を消すと判断したんだ。↵何も言わないよ…。
+EN: ...He decided to erase me.↵I have nothing to say...
+[F028-0035] Narration
+JP: 一発の銃弾が身体を突き飛ばした。▽↵薄れる意識の中で最後に見たものは↵冷たい地面に広がる↵自分の血だまりだった。
+EN: A bullet hit my body.▽↵Losing consciousness, the last↵thing I saw was my own blood↵spreading on the cold ground.
+[F028-0042] Narration
+JP: $aの目の前に数人の黒服の↵男達が立ちはだかった。
+EN: Men in black suits stood↵in front of $a.
+[F028-0044] Shinji
+JP: …くそぉ、どうすれば。
+EN: ...Damn it, what do I do?
+[F028-0045] Asuka
+JP: …こんなところにいたなんて。
+EN: ...To think they were here.
+[F028-0046] Rei
+JP: …。
+EN: ...
+[F028-0047] Misato
+JP: …クッ、↵たいそうなお出迎えだこと。
+EN: ...Tch, what a grand reception.
+[F028-0048] Gendo
+JP: ………。
+EN: ......
+[F028-0049] Fuyutsuki
+JP: ………。
+EN: ......
+[F028-0050] Ritsuko
+JP: 誰に消すように言われたのか、↵それも教えて↵もらえないのかしら…？
+EN: Won't you even tell me who↵ordered you to eliminate me...?
+[F028-0051] Maya
+JP: いや、いや、いやっ！！！↵死にたく、死にたくないぃぃ！！
+EN: No, no, no!!! I↵don't want to die!!
+[F028-0052] Hyuga
+JP: もはや、ここまでか…。
+EN: So this is as far as I go...
+[F028-0053] Aoba
+JP: これが俺の最期か。↵…へへ、何てこった。
+EN: Is this my end?↵...Heh, what a joke.
+[F028-0054] Kaji
+JP: さすがに、↵これじゃあ逃げられないな。
+EN: As expected, I can't↵escape this one.
+[F028-0055] Hikari
+JP: …それで、私を撃つのね。
+EN: ...So, you're gonna shoot me.
+[F028-0056] Toji
+JP: くそぉ、↵こんなところで死ぬんか…！！
+EN: Damn it! Am I really gonna↵die in a place like this?!
+[F028-0057] Kensuke
+JP: くっ！！
+EN: Kuh!!
+[F028-0058] Kaworu
+JP: 誰が僕を消すと…？▽↵いや、やっぱりいい。↵さあ、早く僕を撃つといい。
+EN: Who wants to erase me...?▽↵No, never mind.↵Go ahead, shoot me.
+[F028-0073] Narration
+JP: 自分を狙っているであろう、↵あちこちから怪しい気配がする。↵立ち止まって、辺りを見回す。
+EN: Feeling suspicious presences↵all around targeting them,↵they stopped and looked around.
+[F028-0075] Shinji
+JP: …。
+EN: ...
+[F028-0076] Asuka
+JP: …。
+EN: ...
+[F028-0077] Rei
+JP: …。
+EN: ...
+[F028-0078] Misato
+JP: …。
+EN: ...
+[F028-0079] Gendo
+JP: …。
+EN: ...
+[F028-0080] Fuyutsuki
+JP: …。
+EN: ...
+[F028-0081] Ritsuko
+JP: …。
+EN: ...
+[F028-0082] Maya
+JP: …。
+EN: ...
+[F028-0083] Hyuga
+JP: …。
+EN: ...
+[F028-0084] Aoba
+JP: …。
+EN: ...
+[F028-0085] Kaji
+JP: …。
+EN: ...
+[F028-0086] Toji
+JP: …。
+EN: ...
+[F028-0087] Kaworu
+JP: …。
+EN: ...
+[F028-0091] Narration
+JP: 危険な気配を感じ、↵その場を離れた…。
+EN: Sensing danger, they↵left the area...
+[F028-0096] Narration
+JP: 黒服の男とすれ違った。
+EN: Passed by a man in black.
+[F028-0098] Shinji
+JP: あれは！？
+EN: Is that...!?
+[F028-0099] Asuka
+JP: まさか…ね。↵つけてみた方がいいかしら。
+EN: It can't be... Should I tail them?
+[F028-0100] Rei
+JP: 後を追った方がよさそうね。
+EN: I'd better follow them.
+[F028-0101] Misato
+JP: 怪しいわね。
+EN: How suspicious.
+[F028-0102] Gendo
+JP: …まさか、あいつを狙って。
+EN: ...Don't tell me, they're↵after that person.
+[F028-0103] Fuyutsuki
+JP: 今のは…。▽↵…早めに手を打った方が↵よさそうだな。
+EN: That was...▽↵...Better handle this soon.
+[F028-0104] Ritsuko
+JP: …誰を狙ってるつもりかしら。↵ひょっとして…。
+EN: ...Who are they targeting?↵Could it be...?
+[F028-0105] Maya
+JP: 嫌な予感がするわ…。↵彼らは、ひょっとすると…。
+EN: I have a bad feeling...↵Could they be...?
+[F028-0106] Hyuga
+JP: 匂うな…。↵後を追ってみるか。
+EN: Smells fishy...↵Should I follow them?
+[F028-0107] Aoba
+JP: 奴等の車…、↵くそ、追いつけるか…。
+EN: Their car... Damn,↵can I catch up?!
+[F028-0108] Kaji
+JP: 奴等、↵あいつを狙っているんだな。
+EN: They're aiming for them!
+[F028-0109] Toji
+JP: 奴等の狙いはきっと…。↵くそ、はよ行かな…。
+EN: Their target must be...↵Damn, gotta hurry!
+[F028-0110] Kaworu
+JP: 彼等の狙いは、きっと…。▽↵だとしたら、↵こうしてはいられないな。
+EN: Their target must be...▽↵If so, I can't just↵stand around here!
+[F028-0116] Narration
+JP: 黒服の男を追うと、↵$aをつけているようだった。▽↵危険を察知し、↵急いで$aに駆け寄った。
+EN: Tailing the man in black,↵they were following $a.▽↵Sensing danger, they↵rushed over to $a.
+[F028-0120] Shinji
+JP: しっかり掴まって！！↵走って！！
+EN: Hold on tight!! Run!!
+[F028-0121] Asuka
+JP: 私に掴まってて、↵早く走って！！
+EN: Hold onto me, run fast!!
+[F028-0122] Rei
+JP: 掴まってて。↵…走るわ。
+EN: Hold on. ...We're running.
+[F028-0123] Misato
+JP: はやく！！↵急いで走って！！
+EN: Hurry!! Run fast!!
+[F028-0124] Gendo
+JP: 逃げろ、逃げるんだ！！
+EN: Run, get out of here!!
+[F028-0125] Fuyutsuki
+JP: 全速力で走りだせ！↵奴等から逃げるんだ！！
+EN: Run at full speed!↵Escape from them!!
+[F028-0126] Ritsuko
+JP: そこまで走ったら、人がいるわ。↵そしたら奴等も諦めるわ！！↵走って！！
+EN: If we run there, there's people.↵Then they'll give up!! Run!!
+[F028-0127] Maya
+JP: はやく、一緒に走って！！
+EN: Hurry, run with me!!
+[F028-0128] Hyuga
+JP: 案の定だ！↵奴等が狙ってる、早く走って！！
+EN: Just as I thought! They're↵aiming for you, run!!
+[F028-0129] Aoba
+JP: 危ない！！↵奴等、銃口を向けていた。↵急いで逃げて！！
+EN: Watch out!! They aimed↵their guns. Hurry and run!!
+[F028-0130] Kaji
+JP: こっちだ！！↵全力で走って！！
+EN: Over here!! Run with↵all your might!!
+[F028-0131] Toji
+JP: アカン、危ない！！↵猛ダッシュで走るんや！！
+EN: No way, watch out!!↵Make a break for it!!
+[F028-0132] Kaworu
+JP: こっちへ！！↵少しきついけど走って！！
+EN: Over here!! It's tough, but run!!
+[F028-0134] Shinji
+JP: わぁぁ、↵誰かと思ったらッ！？
+EN: Waaah, I wondered who it was!?
+[F028-0135] Asuka
+JP: キャー、↵何すんの！？
+EN: Eek, what are you doing!?
+[F028-0136] Rei
+JP: …誰！？
+EN: ...Who!?
+[F028-0137] Misato
+JP: ええっ、こんなところで、↵一体何を！？
+EN: What, in a place like this,↵what on earth are you doing!?
+[F028-0138] Gendo
+JP: …走れば、いいんだな。
+EN: ...I just need to run, right?
+[F028-0139] Fuyutsuki
+JP: よくわからんが、↵君にまかせよう。
+EN: I don't really get it,↵but I'll leave it to you.
+[F028-0140] Ritsuko
+JP: ちょっとッ、↵そんなに早く走れないのに…。
+EN: Hey, I can't run that fast...
+[F028-0141] Maya
+JP: ま、待って、↵そんなに速く走れない…。
+EN: W-Wait, I can't run so fast...
+[F028-0142] Hyuga
+JP: まさか、↵追われていたなんて…、！？
+EN: No way, were we being chased...!?
+[F028-0143] Aoba
+JP: 奴等が…、↵こっちで逃げれるのか…！？
+EN: They're... Can we↵escape this way...!?
+[F028-0144] Kaji
+JP: そっちにまで追われていたとは、↵驚きだよ…。
+EN: To think we were chased↵there too, I'm surprised...
+[F028-0145] Hikari
+JP: 何で、何であんな奴等に↵追われる事になったのよッ！
+EN: Why, why are we being↵chased by those guys?!
+[F028-0146] Toji
+JP: うわあぁぁぁ、↵タンマ…、ちょっとタンマ！！
+EN: Uwaaaah, time out...↵just a minute!!
+[F028-9034] Toji
+JP: うわあぁぁぁ、↵タンマ…、ちょっとタンマ！！
+EN: What's wrong?↵All lost in thought like that.
+[F028-0147] Kensuke
+JP: チクショウ！！↵どこまで走ればいいんだぁぁ！！
+EN: Damn it!! How far↵do we gotta run!!
+[F028-0148] Kaworu
+JP: 僕の事を、↵心配して来てくれたんだ…。
+EN: You came out of concern for me...
+[F028-0152] Narration
+JP: $aの腕をつかんで、↵全速力でその場を離れた。
+EN: Grabbed $a's arm↵and fled at full speed.
+
+### F029  結婚式   [Free mode event]
+[F029-0005] Narration
+JP: 何か葉書が落ちている。▽↵葛城ミサト様…。▽↵ミサト宛の友人からの↵結婚報告の葉書だ。▽↵そういえば、結婚式に↵出席するとか言ってたっけ…。▽↵とうとう、↵行かずじまいだったんだ…。
+EN: A postcard is lying on the ground.▽↵To Misato Katsuragi...▽↵It's a wedding announcement card↵from one of Misato's friends.▽↵Come to think of it, didn't↵she say she was going↵to attend a wedding...?▽↵In the end, she never↵got around to going...
+[F029-0014] Misato
+JP: 何やってんのよ、遅かったじゃない。↵結婚式に間に合わないじゃない。↵急いで！
+EN: What are you doing? You're↵late. We're not going to make↵it to the wedding. Hurry up!
+[F029-0015] Ritsuko
+JP: 御祝儀は用意したの？↵んもう、結婚式始まっちゃうわよ。↵待ち合わせするんじゃなかったわ。
+EN: Did you prepare the gift↵money? Geez, the wedding↵is about to start.▽↵I shouldn't have↵agreed to meet up.
+[F029-0016] Kaji
+JP: 結婚式、もうすぐ始まるぞ。↵まさか結婚式がある事、↵忘れてたんじゃないだろうな？
+EN: The wedding is starting soon. You↵didn't forget about it, did you?
+[F029-0017] Shinji
+JP: あれ、今日は大学の時の友達の↵結婚式に招待されているんじゃ↵なかったっけ…？
+EN: Ah, weren't you invited to a↵college friend's wedding today...?
+[F029-0018] Asuka
+JP: なにノンキにしてるの？↵今日は知り合いの結婚式に↵出席するんじゃなかったの？
+EN: Why are you so laid-back?↵Weren't you supposed to attend↵an acquaintance's wedding today?
+[F029-0019] Rei
+JP: 今日は結婚式に参加するんじゃ？
+EN: Weren't you participating↵in a wedding today?
+[F029-0020] Hikari
+JP: あれ？↵今日は結婚式があるとか…。↵時間、まだいいんですか？
+EN: Huh? I thought there was↵a wedding today... Are↵you still good on time?
+[F029-0021] Toji
+JP: 今日は大学の友人の結婚式に↵行くんちゃいますのん？↵間に合うんですか？
+EN: Weren't you going to your↵college friend's wedding today?↵Will you make it in time?
+[F029-0022] Kensuke
+JP: 今日は学生時代の友人の結婚式に↵招待されているんでしょ？▽↵用意とか、しなくていいんですか？
+EN: Weren't you invited↵to your student-day↵friend's wedding today?▽↵Don't you need to get ready?
+[F029-0024] Misato
+JP: それがさ、スーツのボタンが↵飛んじゃってさ…。▽↵裁縫道具なんてあったかしら？
+EN: Well, a button on my↵suit popped off...▽↵Do we have a sewing kit around?
+[F029-0025] Misato
+JP: ああ～ン、やっぱりミエ張って↵小さいサイズを買ったのは↵失敗だったわ。
+EN: Aahn, buying a smaller↵size just to show off↵was definitely a mistake.
+[F029-0026] Ritsuko
+JP: ごめんなさい、↵ちょっと仕事で来るのが↵遅れちゃったのよ。
+EN: I'm sorry, I got↵delayed a bit by work.
+[F029-0027] Kaji
+JP: 大丈夫、↵披露宴にさえ間にあえばいいさ。▽↵結婚式はどうせ親族しか↵参加出来ないはずだからな。
+EN: It's fine, as long as we↵make it to the reception.▽↵Only relatives are allowed to↵attend the ceremony anyway.
+[F029-0029] Misato
+JP: 急ぎなさいよ、全く。↵あ～、私も靴出さなくっちゃ！！
+EN: Hurry up, seriously. Ah, I↵have to get my shoes out too!!
+[F029-0030] Ritsuko
+JP: 呆れるわ、全く。↵式場に遅れて入るのは↵ゴメンだからね。
+EN: I'm amazed, seriously. I hate↵arriving late to the venue.
+[F029-0031] Kaji
+JP: まあいいさ。↵結婚式は少しくらい↵待っててもらえる、わけないな。
+EN: Well, whatever. It's not↵like they'll wait for us↵even if we're a little late.
+[F029-0032] Shinji
+JP: そんなことだから↵結婚も遅れるんですよ。
+EN: That's why your↵marriage is delayed too.
+[F029-0033] Asuka
+JP: お土産、持ってきてネ～。
+EN: Bring back some souvenirs~.
+[F029-0034] Rei
+JP: …。
+EN: ...
+[F029-0035] Hikari
+JP: 結婚式かぁ…。↵憧れちゃうなぁ。
+EN: A wedding... I yearn for one.
+[F029-0036] Toji
+JP: 結婚式といえば、↵メロンが出るんやったな…。▽↵今は、もちっとシャレたモンが↵出るんかな？
+EN: Speaking of weddings, they↵usually serve melons, right?▽↵I wonder if they serve↵something more stylish nowadays?
+[F029-0037] Kensuke
+JP: …とかく大人は大変だなァ。
+EN: ...Adulthood is↵tough in many ways.
+[F029-0044] Narration
+JP: 式場に着いた時には、↵チャペルでの結婚式が↵終ったばかりだった。▽↵会場へ走っている途中、↵偶然にも花嫁の投げたブーケを↵キャッチした。▽↵披露宴のあとの２次会、３次会は↵ほとんど同窓会状態になり、↵明け方まで友人達と飲み明かした。
+EN: When we arrived at the venue,↵the ceremony in the chapel had↵just finished. While running to▽↵the hall, I happened to catch the↵bouquet thrown by the bride. The↵after-party and the next after-▽↵party after the reception felt↵almost like a school reunion, and↵I drank with friends until dawn.
+[F029-0053] Misato
+JP: 今夜はチョッチ、↵結婚式で遅くなるから、↵適当にナンか食べといてね。
+EN: I'll be a little late tonight↵because of the wedding, so↵please eat something on your own.
+[F029-0054] Kaji
+JP: よお、今夜は結婚式の二次会、↵三次会があるから、↵しばらく連絡はとれないからな。
+EN: Yo, I have an after-party and an↵after-after-party tonight, so I↵won't be reachable for a while.
+[F029-0055] Ritsuko
+JP: 今日は大学の時の友人の↵結婚式があるの。▽↵今日は本部に戻る事はないから、↵何かあったら明日話してね。
+EN: I have a college↵friend's wedding today.▽↵I won't be returning to↵HQ today, so if there's↵anything, tell me tomorrow.
+[F029-0057] Shinji
+JP: そうなんだ、結婚式かぁ、↵僕も一度くらいは出席してみたいな。
+EN: I see, a wedding. I'd like↵to attend one at least once.
+[F029-0058] Asuka
+JP: 結婚式ねぇ、↵他人の一瞬の幸せに同席して、↵なにが楽しいんだか。
+EN: A wedding, huh. What's so fun↵about sitting through someone↵else's brief moment of happiness?
+[F029-0069] Misato
+JP: あら、ごめんなさい。↵チョッチ急いでるの、じゃ！
+EN: Ah, sorry. I'm in a↵bit of a hurry, bye!
+[F029-0070] Kaji
+JP: おっとごめんよ、↵急いでるんだ。↵どいてくれ、すまない！
+EN: Oops, sorry. I'm in a hurry.↵Excuse me, out of the way!
+[F029-0071] Ritsuko
+JP: あら、ごめんなさいね。↵先を急がせて。
+EN: Oh, I'm sorry. Please↵excuse my hurry.
+[F029-0073] Rei
+JP: ……？
+EN: ...?
+[F029-0074] Hikari
+JP: あんなに急いで…、↵何があるんだろう？
+EN: Rushing like that... I↵wonder what's going on?
+[F029-0075] Toji
+JP: 何や、あない慌てて、↵なんかあるんやろか？
+EN: What's with the panic?↵Did something happen?
+[F029-0076] Kensuke
+JP: どうしたんだろう、↵だいぶ慌ててたけど…。▽↵何かに遅刻しそうなのかな？
+EN: I wonder what happened, they↵seemed in quite a rush...▽↵Maybe they're about to↵be late for something?
+
+### F030  あなたはパイロットですか？   [Free mode event]
+[F030-0006] Narration
+JP: 授業中、パソコンのディスプレイに↵クラスメイトからのメールが↵表示された。
+EN: During class, an email↵from a classmate was↵displayed on the PC screen.
+[F030-0007] Narration
+JP: 「あなたはパイロットですか？↵　Ｙ／Ｎ」
+EN: "Are you a pilot? Y/N"
+[F030-0008] Narration
+JP: …？
+EN: ...?
+[F030-0009] Narration
+JP: 二列前の女子がこちらを覗っている。↵このメールは彼女が↵送信したのだろうか。
+EN: A girl two rows ahead↵is looking back. Did she↵send this email, I wonder?
+[F030-0010] Narration
+JP: 返事をタイプした。
+EN: I typed out a reply.
+[F030-0013] Narration
+JP: 「はい」
+EN: "Yes"
+[F030-0014] Narration
+JP: 送信…。
+EN: Sent...
+[F030-0019] Narration
+JP: その途端、教室がどよめいた。↵全員にモニターされていたのか…。
+EN: Right then, the classroom buzzed.↵Was everyone monitoring it...?
+[F030-0020] Hikari
+JP: 静かに！！
+EN: Quiet down!!
+[F030-0021] Kensuke
+JP: いいんじゃねーの、委員長。↵どーせ、自習なんだしサ。
+EN: Who cares, Class Rep?↵It's self-study anyway.
+[F030-0022] Hikari
+JP: だから、静かにしておかなくちゃ↵いけないんじゃない。
+EN: That's exactly why we↵need to keep it quiet!
+[F030-0024] Toji
+JP: おはようさん。
+EN: Mornin'.
+[F030-0025] Hikari
+JP: 鈴原ってば、遅刻よ！
+EN: Suzuhara, you're late!
+[F030-0026] Toji
+JP: 妹の見舞いや。↵朝からそんな、やいやい言うなや。
+EN: I was visiting my sister. Don't↵nag me so early in the morning.
+[F030-0027] Kensuke
+JP: よ！↵君がパイロットなんだろ？
+EN: Yo! You're the pilot, right?
+[F030-0028] Shinji
+JP: 君は…？
+EN: And you are...?
+[F030-0029] Kensuke
+JP: あー、俺は相田ケンスケ。↵ケンスケでいーよ。↵仲良くしようぜ。
+EN: Ah, I'm Kensuke Aida. Just↵Kensuke is fine. Let me↵know if you need anything.
+[F030-0030] Shinji
+JP: 僕は碇…、碇シンジ。↵あの…、よろしく。
+EN: I'm Ikari... Shinji Ikari.↵Um... nice to meet you.
+[F030-0031] Kensuke
+JP: ハハ、今ケンカしてんのが↵委員長の洞木。▽↵もう一人のジャージが↵鈴原トウジっていって↵俺のつれなんだ。▽↵あーぁ、それにしてもコリャ↵自習どころじゃなくなったな。↵いつものことだけど…。
+EN: Haha, the girl fighting right↵now is Class Rep Horaki.▽↵The other guy in tracksuit↵pants is Toji Suzuhara,↵a friend of mine.▽↵Ah well, looks like studying↵is out of the question now.↵Though that's nothing new...
+[F030-9036] Kensuke
+JP: ハハ、今ケンカしてんのが↵委員長の洞木。▽↵もう一人のジャージが↵鈴原トウジっていって↵俺のつれなんだ。▽↵あーぁ、それにしてもコリャ↵自習どころじゃなくなったな。↵いつものことだけど…。
+EN: Then, make sure it doesn't stay↵just talk, please. Something↵always comes up, after all.
+[F030-0032] Narration
+JP: 教室では、授業終了のチャイムが↵鳴るまでトウジとヒカリが↵喧嘩を続けていた。
+EN: In the classroom, Toji and↵Hikari kept arguing until↵the final chime sounded.
+
+### F031  綾波のふともも   [Free mode event]
+[F031-0007] Shinji
+JP: ねえねえ、↵さっきの体育の時間に↵女子のことチラチラ見てたよね。
+EN: Hey, hey, you were peeking↵at the girls during P.E.↵earlier, weren't you?
+[F031-0008] Toji
+JP: なあ、お前、体育の時間、↵女子の方ばっかり見てたやろ？
+EN: Hey, man, during P.E., you↵were lookin' at the girls↵the whole time, right?
+[F031-0009] Kensuke
+JP: なあ、お前さっきの体育の時間、↵女子のことジーと見てただろ？
+EN: Hey, you were staring at the girls↵during P.E. earlier, weren't you?
+[F031-0010] Kaworu
+JP: さっきの体育の時間、君はずっと↵女の子ばかり見ていたようだけど…。
+EN: During P.E. class earlier, it↵seemed like you were looking↵at nothing but the girls...
+[F031-0012] Shinji
+JP: え？　僕が…？
+EN: Huh? Me...?
+[F031-0013] Toji
+JP: な、何や突然…。
+EN: Wh-What's this all of a sudden...?
+[F031-0014] Kensuke
+JP: 俺が？
+EN: Me?
+[F031-0015] Kaworu
+JP: そうかい？
+EN: Is that so?
+[F031-0017] Shinji
+JP: そうそう、変な目で見てただろ。
+EN: Yeah, yeah, you had that↵creepy look in your eyes.
+[F031-0018] Toji
+JP: 何ちゅーたって、↵第二次成長絶好調、やもんなぁ。↵ウヒヒヒヒヒ…。
+EN: Well, no wonder! You're in the↵prime of puberty! Ehehehehe...
+[F031-0019] Kensuke
+JP: うーん、わかるぜ、お前の気持ち。↵やっぱ、男の子だもんなぁ。
+EN: Yeah, man, I get how you feel.↵You're a guy, after all.
+[F031-0020] Kaworu
+JP: 興味があるのかい？
+EN: Are you interested in them?
+[F031-0022] Shinji
+JP: ねえ、誰が気になるのさ、教えてよ。
+EN: Hey, who are you into? Tell me!
+[F031-0023] Toji
+JP: お前も隅に置けんやっちゃな。↵で、誰なんや、気になるんは…。
+EN: You sly dog, you. So who↵is it? Who're you into...?
+[F031-0024] Kensuke
+JP: 秘密にしといてやるからさ、↵誰なの？↵教えてよ、気になる子をさ…。
+EN: I'll keep it a secret, so come↵on, who is it? Tell me which↵girl you've got your eye on...
+[F031-0025] Kaworu
+JP: それで、↵君はどの娘に興味があるのかい？
+EN: So, which girl are↵you interested in?
+[F031-0027] Shinji
+JP: そ、そんなんじゃないよ！
+EN: Th-That's not it at all!
+[F031-0028] Toji
+JP: アホ！↵ワシはナイッスバディな↵オネーサマしか興味あらへん。
+EN: Idiot! I'm only interested↵in ladies with nice bodies!
+[F031-0029] Kensuke
+JP: いや、その、あの…。
+EN: No, well, uh...
+[F031-0030] Kaworu
+JP: 興味があるのは君だろう？↵僕はどちらかというと、↵そういう君に興味があるよ。
+EN: Aren't you the one↵interested? If anything,↵I'm more interested in you.
+[F031-0039] Asuka
+JP: アンタ、気を付けなさいよ。↵体育の授業中、男子から↵変な目で見られてたわよ。
+EN: You better watch out. During↵P.E. class, the guys were↵giving you creepy looks.
+[F031-0040] Rei
+JP: 体育の授業中、↵あなたのことを↵見ていた男子がいたわ。
+EN: During P.E. class, there↵was a guy looking at you.
+[F031-0041] Hikari
+JP: ねえ、さっき体育の授業で↵一部の男子が、あなたのこと、↵ジーっと見てたのよ…。
+EN: Hey, during P.E. class↵earlier, some of the guys↵were staring right at you...
+[F031-0043] Asuka
+JP: ゲッ！！↵何よソレ！！
+EN: Gah!! What's up with that?!
+[F031-0044] Rei
+JP: …？
+EN: ...?
+[F031-0045] Hikari
+JP: ヤダッ！！↵…それっ、本当？
+EN: Eew!! ...Wait, is that true?
+[F031-0047] Asuka
+JP: あいつらの頭の中、↵覗いてみたいものね。
+EN: I'd love to take a look↵inside their heads.
+[F031-0048] Rei
+JP: でも、別に悪意があるわけでは↵ないんでしょう。
+EN: Still, I'm sure they↵didn't mean any harm by it.
+[F031-0049] Hikari
+JP: ったく、もっと別の事に↵頭を使えないのかしら？
+EN: Gosh, can't they use their↵heads for something else?
+[F031-0051] Asuka
+JP: そのうち仕返ししてやるわ。
+EN: I'll pay them back↵sooner or later.
+[F031-0052] Rei
+JP: 私は別に、気にしないわ。
+EN: It doesn't really bother me.
+[F031-0053] Hikari
+JP: ヤだな…、↵これからもそんな風に↵見られるなんて…。
+EN: Gross... To think they're gonna↵keep looking at me like that...

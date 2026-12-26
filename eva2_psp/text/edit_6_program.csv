@@ -1,0 +1,101 @@
+﻿jp,was,en,id,src,note
+"ＥＶＡ%s　戦闘行動リスト
+
+戦闘行動名称　　　　　　ΑΤ条件
+","EVA %s Battle Actions
+
+Action                      AT req.
+","EVA %s Battle Actions
+
+Action{204}AT{318}Impulse{444}Sync skill
+",p12293,new,one line for all four heads
+インパルス　シンクロ技能,Impulse  Sync skill, ,p12292,new,the two heads now stand in the line above
+"エヴァとパイロット情報
+
+エヴァ　耐久力　パイロット　　ΑΤ　インパルス","Eva & Pilot Info
+
+Eva   Durab.  Pilot        AT  Impulse","Eva & Pilot Info
+
+Eva{>168}Durability{204}Pilot{>360}AT{>450}Impulse
+",p12295,new,columns; the line break at the end was missing
+"配備武器情報
+
+武器名称　　　　　　　　　　　射程限界　攻撃力
+","Weapon Info
+
+Weapon                    Range  Attack
+","Weapon Info
+
+Weapon{>330}Range{>450}Attack
+",p12296,new,columns
+"ネルフ総合情報
+
+第３新東京市稼働状態　%s％
+第３新東京市復興予算　%s億円
+支援施設修復効率　　　%s％
+
+エヴァ補修予算　　　　%s億円
+エヴァ補修効率　　　　%s％
+","NERV General Info
+
+Tokyo-3 status   %s pct
+Tokyo-3 budget  %s x100M yen
+Facility repair      %s pct
+
+Eva budget         %s x100M yen
+Eva repair rate    %s pct
+","NERV General Info
+
+Tokyo-3 status{>228}%s{|}%%
+Tokyo-3 budget{>228}%s{|} x100M yen
+Facility repair{>228}%s{|}%%
+
+Eva budget{>228}%s{|} x100M yen
+Eva repair rate{>228}%s{|}%%
+",p12297,new,columns
+"ネルフ総合情報
+
+マヤ仕事性能　　　　　%s
+日向仕事性能　　　　　%s
+青葉仕事性能　　　　　%s
+
+ネルフ対人防衛能力　　%s％
+","NERV General Info
+
+Maya work rating    %s
+Hyuga work rating   %s
+Aoba work rating     %s
+
+NERV anti-intruder  %s pct
+","NERV General Info
+
+Maya work rating{>228}%s
+Hyuga work rating{>228}%s
+Aoba work rating{>228}%s
+
+NERV anti-intruder{>228}%s{|}%%
+",p12298,new,columns
+"ＥＶＡ%sの稼動状況　…　ロスト
+","EVA %s status ... Lost
+","EVA %s status ...{>330}Lost
+",,new,columns
+"第３新東京市の被害　…　　　　%6s
+","Tokyo-3 damage ... %6s
+","Tokyo-3 damage ...{>330}%s
+",,new,columns
+"支援施設の稼動状況　…　　　%3D％
+","Support facility ... %3D％
+","Support facility ...{>318}%d{|}%%%%
+",,new,columns
+"ＥＶＡ%sの稼動状況　…　%3D％
+","EVA %s status ... %3D％
+","EVA %s status ...{>318}%d{|}%%%%
+",,new,columns
+"関心%-4D
+好意%-4D
+評価：%s","Intr %-4D
+Like %-4D
+Rate:%s","Intr{66}%d
+Like{66}%d
+Rate{66}%s",p12257,new,columns
+%3d消費,Cost%3d,Cost %d,p11510,new,like Min %d and Max %d beside it

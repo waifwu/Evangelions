@@ -1,0 +1,818 @@
+### IM0890  まあね   [Conversation]
+[IM0890-0001] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: まあ、これが僕の仕事ですから…。↵いい成果を出したいですからね。
+EN: Well, this is my job, after all...↵I want to produce good results.
+[IM0890-0002] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: まあね、僕の仕事だもん。↵いい成果を出さないと。
+EN: Well, it's my job.↵Got to produce good results.
+[IM0890-0003] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 当然ですよ！↵私はいつだって、パーフェクト↵なんですよ！
+EN: Obviously!↵I'm always perfect!
+[IM0890-0004] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: トーゼン！↵私はいつだってパーフェクトよ！
+EN: Of course!↵I'm always perfect!
+[IM0890-0005] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: この調子を維持するのが、↵私の仕事ですから。
+EN: Maintaining this pace is my job.
+[IM0890-0006] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: この調子を維持するのが、↵私の仕事だもの。
+EN: Maintaining this pace is my job.
+[IM0890-0007] Misato -> Gendo / Fuyutsuki
+JP: 他の仕事も次から次に↵やって来ますからね。↵ボヤボヤ出来ないんですよ。
+EN: Other work keeps coming one after↵another, after all.↵I can't dawdle, you see.
+[IM0890-0008] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 当然でしょ、↵これ終っても、次また仕事が↵舞い込むんだから。
+EN: Of course. Even when this is↵done, the next job comes↵flying in.
+[IM0890-0009] Gendo -> anyone
+JP: ああ、今やっと一段落ついた。
+EN: Ah, just reached a↵stopping point.
+[IM0890-0010] Fuyutsuki -> anyone
+JP: …やって、当然の事だよ。↵そっちの方はいいのかね？
+EN: …It's only natural. Are↵things fine on your end?
+[IM0890-0011] Ritsuko -> Gendo / Fuyutsuki
+JP: まあ毎日が、努力の日々ですよ。
+EN: Well, every day is↵a day of effort.
+[IM0890-0012] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 何言ってるのよ、↵毎日頑張っているわよ。
+EN: What are you saying,↵I work hard every day.
+[IM0890-0013] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: まあ、作業自体は↵いつもと変わらないのですが、↵気を抜くことなく、努力してます。
+EN: The work itself is no different↵from usual, but I'm keeping↵up the effort.
+[IM0890-0014] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: まあね、作業自体は↵いつもと変わらないんだけど、↵積み重ねが大事なのよ。
+EN: Well, the work itself is no↵different from usual, but↵the accumulation matters.
+[IM0890-0015] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: ま、当然ですよ。
+EN: Well, naturally.
+[IM0890-0016] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: まあね、↵この仕事はみんなのために、さ。↵頑張らないとね！
+EN: Well, this work is for everyone's↵sake. Got to give it my all!
+[IM0890-0017] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: 当然ですよ！↵俺、この仕事に誇りを↵持ってますから。
+EN: Naturally!↵I take pride in this work.
+[IM0890-0018] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 当然さ。↵俺、この仕事に誇りを↵持っているんだ。
+EN: Of course.↵I take pride in↵this work.
+[IM0890-0019] Kaji -> Gendo / Fuyutsuki
+JP: まあ、いい仕事環境に恵まれて↵いますからね。↵おかげさまで…。
+EN: Well, I'm blessed with a good work↵environment, after all.↵Thanks to everyone...
+[IM0890-0020] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: まあな…。↵こう見えても、苦労が多いんだぜ。↵ま、そんだけやりがいがあるけどな。
+EN: Well... Believe it or not,↵it's a lot of trouble. But↵it's just as rewarding.
+[IM0890-0021] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: ええ、当然っすよ！
+EN: Yes, naturally!
+[IM0890-0022] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あたりまえやん！↵お前の方はどうなんや？
+EN: Obviously!↵How about you?
+[IM0890-0023] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: まあ、そうは言っても、↵いつもと同じですよ。
+EN: Well, even so, it's↵the same as always.
+[IM0890-0024] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: まあね、普段の努力さ。
+EN: Well, it's my usual effort.
+
+### IM0891  この状態が続くといいんですが…   [Conversation]
+[IM0891-0001] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 今日のところは…。↵明日はどんな成果が出るか↵わからないですよ。
+EN: For today, anyway...↵There's no telling what results↵tomorrow will bring.
+[IM0891-0002] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 今日のところはね…。↵明日はどんな成果が出るか↵わからないしね。
+EN: For today, anyway...↵I don't know what kind of results↵tomorrow will bring.
+[IM0891-0003] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そうですね、ずっとこの状態なら↵いいんですけど…。↵ま、大丈夫か！
+EN: Right, it'd be nice if it stayed↵like this the whole time...↵Well, it'll be fine!
+[IM0891-0004] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そうね、↵ずっとこの状態ならいいけど…。↵ま、大丈夫か！
+EN: Right, I hope it stays↵like this the whole time...↵Well, it'll be fine!
+[IM0891-0005] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: この状態を↵維持出来ればいいんですけど…。
+EN: I hope I can maintain↵this state...
+[IM0891-0006] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: この状態を↵維持していきたいわ…。
+EN: I want to keep↵maintaining this state...
+[IM0891-0007] Misato -> Gendo / Fuyutsuki
+JP: 今日はこんなですけどね…。↵明日もはかどってくれれば↵いいんですけど…。
+EN: It's like this today, though...↵I hope tomorrow progresses too...
+[IM0891-0008] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 今日の仕事はこんなにスムーズ↵なんだけど、明日の仕事は↵どうかしらね…。
+EN: Today's work is going↵this smoothly, but I↵wonder about tomorrow's...
+[IM0891-0009] Gendo -> anyone
+JP: そうだな、↵この調子を維持出来ればいいな…。
+EN: Yeah, I hope I can keep↵this pace…
+[IM0891-0010] Fuyutsuki -> anyone
+JP: まあな、↵この調子で続けていきたいものだよ。
+EN: Well, I'd like to keep↵going at this pace.
+[IM0891-9236] Fuyutsuki -> anyone
+JP: まあな、↵この調子で続けていきたいものだよ。
+EN: Nothing happened? It seems↵there is someone targeting↵your life. Please be careful.
+[IM0891-0011] Ritsuko -> Gendo / Fuyutsuki
+JP: …それでも、↵この状態が続くといいんです↵けどね…。
+EN: ...Still,↵I hope this state continues,↵though...
+[IM0891-0012] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: …それでも、↵この状態が続くといいんだけれど…。
+EN: ...Still,↵I hope this state keeps up...
+[IM0891-0013] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 今は、大丈夫なんですけどね。↵そのうち、大変になるかも↵しれませんし…。
+EN: It's fine now, but...↵it might get rough↵eventually...
+[IM0891-0014] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 今は大丈夫なんだけど…。↵そのうち、大変になるかも↵しれないしね…。
+EN: It's fine now, but...↵it might get rough↵eventually...
+[IM0891-0015] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: んー、この調子を維持出来たら↵いいんですけどね。↵ま、頑張りますよ。
+EN: Hmm, it'd be nice if I could↵maintain this pace, though.↵Well, I'll do my best.
+[IM0891-0016] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: んー、この調子を維持出来たら↵いいんだけどね。↵ま、頑張るさ。
+EN: Hmm, it'd be nice if I could↵keep this pace up.↵Well, I'll do my best.
+[IM0891-0017] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: 今は好調ですけど、そのうち↵不調の波が来るのかも…。↵まあ、努力します。
+EN: Right now I'm in good↵form, but a wave of slumps$n↵might come eventually...↵Well, I'll make an effort.
+[IM0891-0018] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 今は好調だけどさ、そのうち↵不調の波が来るのかも…ってな。↵まあ、努力するしかないけどね。
+EN: Things are good now, but a slump↵might come eventually...↵Well, all I can do is try.
+[IM0891-0019] Kaji -> Gendo / Fuyutsuki
+JP: はい、とりあえず今は…。↵この調子を、維持出来りゃ↵いいんですけどね。
+EN: Yes, for now...↵I hope I can maintain this↵pace, though.
+[IM0891-0020] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: とりあえずな…。↵この調子を、維持出来りゃ↵いいんだが。
+EN: For now, anyway...↵I just hope I can keep↵this pace up.
+[IM0891-0021] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 調子悪い時もあるかもしれません↵けどね…。↵山あり谷ありですわ…。
+EN: There may be times it goes badly,↵though...↵Ups and downs...
+[IM0891-0022] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ま、ずっとこの調子だったら↵ええわな。
+EN: Well, it'd be nice if it stayed↵like this the whole time.
+[IM0891-0023] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: ええ、↵この調子が続けばいいんですけどね。
+EN: Yes,↵I hope this pace continues.
+[IM0891-0024] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: うん。↵この調子が続くといいな…。
+EN: Yeah.↵I hope this pace continues...
+
+### IM0892  ごめん、邪魔したみたいね   [Conversation]
+[IM0892-0001] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: …すみません、邪魔でしたか？
+EN: ...Sorry, was I in the way?
+[IM0892-0002] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: …あ、…邪魔…だった？
+EN: ...Ah... was I...in the way?
+[IM0892-0003] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あら、↵もしかして、邪魔しちゃいました？
+EN: Oh,↵did I possibly disturb you?
+[IM0892-0004] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あら、邪魔だったかしら？
+EN: Oh, was I in the way?
+[IM0892-0005] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 邪魔したみたいですね。↵…すみません。
+EN: Seems I disturbed you.↵...Sorry.
+[IM0892-0006] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: …邪魔したみたいね。
+EN: ...Seems I disturbed you.
+[IM0892-0007] Misato -> Gendo / Fuyutsuki
+JP: あら、↵…お邪魔みたいだったですね。↵どうぞ、お続け下さい…。
+EN: Oh,↵...seems I disturbed you.↵Go ahead, continue...
+[IM0892-0008] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ひょっとして邪魔しちゃった？↵…ごっめーん！
+EN: Did I maybe interrupt you?↵...Sorry!
+[IM0892-0009] Gendo -> anyone
+JP: …ああ、邪魔したようだな。↵すまない。
+EN: …Ah, I intruded. Sorry.
+[IM0892-0010] Fuyutsuki -> anyone
+JP: おっとそれじゃ、↵…邪魔してしまったな。
+EN: Oops, then…↵I've intruded.
+[IM0892-0011] Ritsuko -> Gendo / Fuyutsuki
+JP: それじゃ、↵…邪魔したみたいですね。↵中断させて申し訳ありません。
+EN: Well then,↵...seems I disturbed you.↵Sorry for interrupting.
+[IM0892-0012] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あら、邪魔しちゃったわね…。↵仕事を中断させて悪かったわね。
+EN: Oh, I interrupted you...↵Sorry for cutting into your work.
+[IM0892-0013] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あっ、邪魔しちゃったみたいですね。↵すみません…。↵忙しいのに、話しかけたりして…。
+EN: Ah, seems I disturbed you.↵Sorry... for talking to↵you when you're busy...
+[IM0892-0014] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あっ、邪魔しちゃったみたいね。↵ごめんね…、忙しいのに↵話しかけたりして…。
+EN: Ah, seems I disturbed you.↵Sorry...for talking to you↵when you're busy...
+[IM0892-0015] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: あの、お忙しいところを↵邪魔したようで…。↵すみません…。
+EN: Um, I seem to have disturbed you↵when you're busy...↵Sorry...
+[IM0892-0016] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: じゃあ…、忙しいところを↵邪魔しちゃったね…。↵ごめん…。
+EN: Well then... I interrupted you↵when you're busy...↵Sorry...
+[IM0892-0017] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: あっ、お邪魔みたいでしたね…。↵じゃあ、俺はこれで…。
+EN: Ah, seems I disturbed you...↵Then, I'll be off...
+[IM0892-0018] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あっ、↵ひょっとして邪魔だったかな？↵いや～、悪い、悪い！
+EN: Oh, did I maybe get in the way?↵Ah, sorry, sorry!
+[IM0892-0019] Kaji -> Gendo / Fuyutsuki
+JP: あ、こりゃ、お邪魔でしたか。↵忙しいところ、すみませんね。
+EN: Ah, oh, did I disturb you? Sorry↵to bother you when you're busy.
+[IM0892-0020] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そっか、悪かったな。↵邪魔したみたいで…。
+EN: I see, my bad.↵Seems I interrupted you...
+[IM0892-0021] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あの…、↵声、かけん方がよかったですか？↵…何か、邪魔してもうて。
+EN: Um...↵was it better not to call out?↵...Seems I disturbed you.
+[IM0892-0022] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: えっと…、↵声かけん方がよかったか…？↵…邪魔してもうたみたいで。
+EN: Umm...↵was it better not to call out...?↵...Seems I disturbed you.
+[IM0892-0023] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: …あっ、じゃあ、↵邪魔してしまいましたね。↵…すみません。
+EN: ...Ah, well,↵seems I disturbed you.↵...Sorry.
+[IM0892-0024] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: …あっ、じゃあ、邪魔したね。↵…ごめん。
+EN: ...Ah, well, I disturbed you.↵...Sorry.
+
+### IM0893  あら、大変ね   [Conversation]
+[IM0893-0001] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: …大変なんですね。
+EN: ...That's rough, huh.
+[IM0893-0002] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: …大変だね。
+EN: ...That's rough.
+[IM0893-0003] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: へーぇ、大変そうですねえ。
+EN: Huh, that looks rough.
+[IM0893-0004] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: へーぇ、大変そうねえ。↵私じゃ手伝えないしねー。
+EN: Huh, looks rough.↵I can't help, though.
+[IM0893-0005] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: …大変そうですね。
+EN: ...That looks rough.
+[IM0893-0006] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: …大変ね。
+EN: ...That's rough.
+[IM0893-0007] Misato -> Gendo / Fuyutsuki
+JP: 大変そうですね…。
+EN: That looks rough, huh...
+[IM0893-0008] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: アララ、大変そうね…。
+EN: Oh dear, that looks rough...
+[IM0893-0009] Gendo -> anyone
+JP: そうか、↵こんな時に大変だな。
+EN: I see, rough at a time↵like this.
+[IM0893-0010] Fuyutsuki -> anyone
+JP: 大変だな…、↵まあ、地道にこなせばいい。
+EN: Rough… well, just plug↵away steadily.
+[IM0893-0011] Ritsuko -> Gendo / Fuyutsuki
+JP: 大変ですね、↵これ以外にも抱えている仕事が↵あるのでしょう？
+EN: That's rough, huh.↵You've got other work you're↵handling besides this too, right?
+[IM0893-0012] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 大変ね…、↵あなたの仕事はこれだけじゃ↵ないのにね。
+EN: Rough, huh...↵and this isn't even↵all of your work.
+[IM0893-0013] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: …それは、大変ですね。
+EN: ...That's rough.
+[IM0893-0014] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あら、大丈夫なの？
+EN: Oh, are you okay?
+[IM0893-0015] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: ああ、大変ですね…。
+EN: Ah, that's rough, huh...
+[IM0893-0016] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 大変そうだね…。
+EN: That looks rough...
+[IM0893-0017] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: ああ、大変なんですね。
+EN: Ah, that's rough, huh.
+[IM0893-0018] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 焦る事ないと思うけど、↵うーん、大変そうだなぁ。
+EN: I don't think there's need to↵rush, but hmm, that looks rough.
+[IM0893-0019] Kaji -> Gendo / Fuyutsuki
+JP: そいつは大変ですね。
+EN: That's rough, huh.
+[IM0893-0020] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そいつは大変だな。
+EN: That sounds rough.
+[IM0893-0021] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 見ても、パッとしませんけど、↵大変なんですね…。
+EN: It doesn't look like much, but↵it's rough, huh...
+[IM0893-0022] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そうか、お前も大変やなぁ。↵頑張りや。
+EN: I see, you've got it rough too.↵Hang in there.
+[IM0893-0023] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: …ふうん、大変ですね。
+EN: ...Hmm, that's rough.
+[IM0893-0024] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ふうん、努力しないとね。
+EN: Hmm, you've got to make an effort.
+
+### IM0894  使徒は待ってくれませんから…   [Conversation]
+[IM0894-0001] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: でも、僕の調子なんて関係なく、↵使徒はやって来ますからね。
+EN: But, regardless of my condition,↵the Angels come, after all.
+[IM0894-0002] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: でも、僕の調子なんて関係なく、↵使徒はやって来るだろうからね。
+EN: But the Angels will come↵regardless of how I'm doing.
+[IM0894-0003] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: んー…、大変な時でも、使徒が↵やって来るかもしれませんしね。
+EN: Hmm... even at a rough time,↵the Angels might come, after all.
+[IM0894-0004] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: んー…、大変な時でも、使徒が↵やって来るかもしれないでしょ。
+EN: Hmm... even at a rough time, the↵Angels might come, right.
+[IM0894-0005] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 使徒は、こちらの都合なんて↵考えていません。↵私は、出来る事をします。
+EN: The Angels don't consider our↵circumstances.↵I'll do what I can.
+[IM0894-0006] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 使徒は、こちらの都合なんて↵考えないわ。↵私は、出来る事をするわ。
+EN: The Angels don't consider our↵circumstances.↵I'll do what I can.
+[IM0894-0007] Misato -> Gendo / Fuyutsuki
+JP: 敵が現れた時の作戦要項を作成↵しているんです。$n↵何がなんでもやらないと、↵いざって時に、使徒は待って↵くれませんからね。
+EN: I'm creating the operation↵outline for when an enemy appears.$n↵I've got to do it no matter what;↵when it comes to it, the Angels↵won't wait, after all.
+[IM0894-0008] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 敵が現れた時の作戦要項を作成↵しているのよ。$n↵何がなんでもやんないと、↵使徒はこっちの都合なんて↵おかまいなしだからね。
+EN: I'm drawing up the↵operational guidelines↵for when an enemy appears.$n↵It has to get done no matter what,↵since the Angels won't consider↵our convenience.
+[IM0894-0009] Gendo -> anyone
+JP: …こうしている間にも、↵使徒が現れるかもしれんからな。
+EN: …An Angel could appear↵even as we speak.
+[IM0894-0010] Fuyutsuki -> anyone
+JP: 使徒はいつ現れるかわからんからな。↵こんな仕事は、さっさと済ませて↵おきたいんだが…。
+EN: No telling when an Angel↵comes. I'd like to finish↵this work quickly…
+[IM0894-0011] Ritsuko -> Gendo / Fuyutsuki
+JP: まったく…、↵使徒は待ってくれないというのに…。
+EN: Honestly...↵and here the Angels won't wait...
+[IM0894-0012] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 大変よ。↵使徒が仕事終るまで↵待ってくれたらいいんだけど…。
+EN: It's tough.↵I wish the Angels would wait↵until my work's done...
+[IM0894-0013] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: でも、使徒は↵待ってくれませんからね。↵頑張らなくっちゃ！！
+EN: But, the Angels↵won't wait, after all.↵I've got to work hard!!
+[IM0894-0014] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: うーん、でも、↵使徒は待ってくれないからね。
+EN: Hmm, but,↵the Angels won't wait, after all.
+[IM0894-0015] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: だからと言って、↵使徒は待ってくれませんよ。
+EN: That said, the Angels won't↵wait for us.
+[IM0894-0016] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: でもさ、↵使徒は待ってくれないよ。
+EN: But you know,↵the Angels won't wait.
+[IM0894-0017] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: ええ、でも…、↵使徒がこんな時に来たら。$n↵俺の仕事が済むまで↵待ってくれるわけないですよね。
+EN: Yes, but... if an Angel↵came at a time like this.$n↵There's no way it'd wait until↵my work is done.
+[IM0894-0018] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 大変、大変…ってね。↵何とか作業を済ませないと、↵使徒は待ってくれないからな。
+EN: Busy, busy...you know. We've got↵to get the work done somehow,↵since the Angels won't wait.
+[IM0894-0019] Kaji -> Gendo / Fuyutsuki
+JP: やれやれ…、↵使徒は待ってくれないというのに…。
+EN: Good grief...↵and here the Angels won't wait...
+[IM0894-0020] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: やれやれ…、この忙しさでも、↵使徒は待ってくれないって↵いうのにな…。
+EN: Good grief...as busy as this is,↵the Angels won't wait↵for us...
+[IM0894-0021] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: せやけど、使徒が出たら↵行かなアカンでしょ？
+EN: But when an Angel appears,↵you've got to go, right?
+[IM0894-0022] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: せやけど、使徒が出たら↵調子なんか関係ないんやろ。↵行かなアカンのちゃう？
+EN: But when an Angel appears, your↵condition won't matter, right.↵You've got to go, don't you?
+[IM0894-0023] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: でも、調子が戻るまで↵使徒は待ってくれませんしね。
+EN: But the Angels won't↵wait until your condition↵recovers, after all.
+[IM0894-0024] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: でも、調子が戻るまで↵使徒は待ってくれないよ。
+EN: But the Angels won't wait until↵your condition recovers.
+
+### IM0899  受動者にたわいもない話   [Conversation]
+[IM0899-0001] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そうだ、学校に出す書類、↵保護者の印鑑が要るんです。$n↵父さん、そういうの↵やってくれるのかな…。
+EN: Right, for the documents↵to submit to school, I↵need a guardian's seal.$n↵Will Father do that kind↵of thing, I wonder...
+[IM0899-0002] Shinji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そうだった、学校に出す書類、↵保護者の印鑑が要るんだ。↵僕の場合…どうすればいいんだろ。
+EN: That's right, the documents for↵school need a guardian's seal.↵In my case... what should I do?
+[IM0899-0003] Shinji -> Gendo
+JP: ねぇ、学校に提出する書類、↵父さんの印鑑が要るんだ。
+EN: Hey, for the documents to submit↵to school, I need Father's seal.
+[IM0899-0004] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: ああ、そうだ。$n↵家のお風呂の水道、水が濁るんです。↵サビじゃないけど、白く濁って…、↵空気をたくさん含んでるからかな。
+EN: Oh, that's right.$n↵The tap water in our bath comes↵out cloudy. It's not rust,↵but a white cloudiness...$n↵I wonder if it's because↵there's a lot of air in it.
+[IM0899-0005] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ああ、そうだ。$n↵家のお風呂の水道、水が濁るんだ。↵サビじゃないけど、白く濁って…、↵空気をたくさん含んでるからかな。
+EN: Oh, right.$n↵The bath tap at home↵runs cloudy. Not rust,$n↵but a white cloudiness…↵Maybe it's full of air.
+[IM0899-0006] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: ああ、僕、授業ちゃんと↵聞いてるんですけど…。授業の↵遅れがなかなか取り戻せないんです。
+EN: Ah, I listen to the lessons↵properly, but... I just can't seem↵to catch up on what I've missed.
+[IM0899-0007] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ねえ、授業ちゃんと聞いてるけど…。↵授業の遅れが、なかなか↵取り戻せないんだよ。
+EN: Hey, I listen to the lessons↵properly, but... I just can't seem↵to catch up on what I've missed.
+[IM0899-0008] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 僕、どうしたらいいんでしょうか。↵先生がもう大学の事まで考えないと↵いけないって言うんです。$n↵まだ先の話なのに。
+EN: What should I do? My↵teacher says I have to think↵about university already.$n↵It's still so far off.
+[IM0899-0009] Shinji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ねえ、もう大学の事まで↵考えなくちゃいけないのかなあ？↵まだ先の話なのに。
+EN: Hey, do I really have to think↵about university already?↵It's still so far off.
+[IM0899-0010] Shinji -> Gendo
+JP: ねえ、もう大学の事まで↵考えなくちゃいけないんだって。↵まだ先の話なのに。
+EN: Hey, they say we already have↵to think about college. Even↵though it's still a way off.
+[IM0899-0011] Shinji -> anyone
+JP: ああ、学校、↵給食だったらいいのにな。$n↵そしたら毎日、弁当のこととか↵考えなくてもいいのに。
+EN: I wish school↵served lunch.$n↵Then I would not have to think↵about packing a bento every day.
+[IM0899-0012] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: この話、聞いて欲しいんですけど、↵僕は、学校の規則が厳しいとは↵思わないんですよ。$n↵みんな何かと不満はあるようだけど。↵…そうなのかなぁ。
+EN: I'd like you to listen to↵this, but I don't think the↵school rules are strict.$n↵Everyone seems to have↵complaints, though. ...I wonder↵if that's really how it is.
+[IM0899-0013] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ねえ、僕さ、学校の規則は↵厳しいと思わないよ。$n↵みんな何かと不満はあるようだけど。↵…そうなのかなぁ。
+EN: Hey, I don't think the↵school rules are strict.$n↵Everyone seems to have↵complaints, though. ...I wonder↵if that's really how it is.
+[IM0899-0014] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: ああ、知ってますか？↵チェロの手入れって↵面倒くさいんですよ。
+EN: Oh, did you know? Taking care↵of a cello is a real pain.
+[IM0899-0015] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ああ、知ってる？↵チェロの手入れって面倒くさいんだ。
+EN: Did you know?↵Looking after a cello is↵such a hassle.
+[IM0899-0016] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あの、僕は、電話が苦手なんです…。↵相手の顔が見えないから。$n↵見えない方がいいって時も↵あるけど…。
+EN: Um, I'm not good with phone↵calls... Because you can't↵see the other person's face.$n↵Though there are times when it's↵better not to see...
+[IM0899-0017] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あの、僕さ、電話って苦手なんだ。↵相手の顔が見えないから。$n↵見えない方がいいって時も↵あるけどね…。
+EN: I am not good with phone calls.↵You cannot see the other↵person's face.$nThough sometimes not seeing it↵is better...
+[IM0899-0018] Shinji -> anyone
+JP: ああそうだ…。↵制服のほつれ直したいけど、↵裁縫とかあんまり得意じゃないし…。
+EN: Oh, right...↵I want to fix the fraying on my↵uniform, but I am bad at sewing...
+[IM0899-0019] Asuka -> anyone
+JP: 日本人って、たかだかお茶に↵どーしてやったらゴッチャゴチャと↵漢字の商品名つけんのかしら。$n↵紅茶と間違えて、↵麦茶買っちゃったわよ。
+EN: Why do Japanese people↵give such complicated↵kanji names to just tea?$n↵I bought barley tea by mistake,↵thinking it was black tea.
+[IM0899-0020] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 私、最近食べてるものが、↵濃い味ばっかりで…。↵舌がどうにかなってしまいそう。
+EN: Lately everything I eat has such↵strong flavors...↵I feel like something's going to$nhappen to my tongue.
+[IM0899-0021] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 私さぁ、最近食べてるものが↵濃い味ばっかりよ…。↵舌がおかしくなりそうだわ。
+EN: Everything I eat lately is↵heavily seasoned...↵My tongue is going numb.
+[IM0899-0022] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 私、授業あんまり聞いて↵ないんですよね～。$n↵話聞いてると眠くなっちゃうし…。
+EN: I don't really listen↵to the lessons.$n↵Listening to the lectures↵just makes me sleepy-.
+[IM0899-0023] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 私、授業あんまり聞いてないの。$n↵なんか話聞いてると、↵眠くなるのよね。
+EN: I don't really listen↵to the lessons.$n↵Listening to the lectures↵just makes me sleepy.
+[IM0899-0024] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あ～ぁ、↵この国にはレディーファーストって↵言葉はないんですか？
+EN: Aah, does this country not↵know the phrase↵"ladies first"...?
+[IM0899-0025] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あ～ぁ、↵この国にはレディーファーストって↵言葉はないのかしら…。
+EN: Aah, does this country not↵know the phrase↵"ladies first"...?
+[IM0899-0026] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あのー…、日本食って、↵ワサビとかショウガとかネギとか…。↵やたら食べ物に入ってるけど、$n↵どーして日本人て、あーゆーのが↵好きなんですか？
+EN: Um... Japanese food has so much↵wasabi and ginger and green onions↵in it...$n↵Why do Japanese people like↵that kind of stuff?
+[IM0899-0027] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あのさぁ、日本食って、↵ワサビとかショウガとかネギとか…。↵やたら食べ物に入ってるけど、$n↵どーして日本人て、↵あーゆーのが好きなワケ？
+EN: Um, Japanese food has so much↵wasabi and ginger and green onions↵in it...$n↵Why do Japanese people like↵that kind of stuff?
+[IM0899-0028] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 私の箸の使い方って変ですか？↵気にしてはないんですけど、↵そうなのかなって思って。
+EN: Is the way I use chopsticks weird?↵I don't really worry about it,↵but I was wondering if it is.
+[IM0899-0029] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ねえ、私の箸の使い方って変なの？↵んー、気にしてはないけど、↵そうなのかしら～って思って。
+EN: Hey, is the way I hold my↵chopsticks strange?↵I do not mind, I just wondered.
+[IM0899-0030] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そうそう、↵いっつもビデオのタイマーが↵リセットされてるんです。$n↵どうやらペンペンがいじってるせい↵らしいんですけど。
+EN: Oh right, the timer on the↵VCR is always being reset.$n↵It seems it's because Pen-Pen's↵been messing with it.
+[IM0899-0031] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あっ、そーそー、↵いっつもビデオのタイマーが↵リセットされてるんだけど。$n↵ペンペンがいじってるせいなの。↵まったくもー！！
+EN: Oh, right, the recorder timer↵keeps getting reset.$nIt is Pen Pen messing with it.↵Honestly!!
+[IM0899-0032] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: ああ、そうそう、↵進路調査のアンケート、↵白紙で出したんです。$n↵私、別に書くことないですから。
+EN: Oh, that's right, I handed↵in my career survey blank.$n↵I didn't have anything↵in particular to write.
+[IM0899-0033] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あっ、そうそう、↵進路調査のアンケート、↵私、白紙で出したわ。$n↵別に書くことないんだもの。
+EN: Oh, that's right, I handed in my↵career survey blank.$n↵I didn't have anything↵in particular to write.
+[IM0899-0034] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あーあ、読書感想文なんて、↵宿題にしないでほしいわ。$n↵毎日、本なんて読むヒマないって↵いうのに…。
+EN: Ugh, I wish they wouldn't give↵us book reports as homework.$n↵I don't have time to↵read books every day...
+[IM0899-0035] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あーあ、読書感想文なんて↵宿題にしないで欲しいわよねえ。↵本なんて読むヒマないっての！
+EN: Ugh, I wish they wouldn't give us↵book reports as homework.↵I don't have time to read books!
+[IM0899-0036] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: …ったく、学校の授業って↵タイクツですよ。$n↵もっとアタマいい話してもらいたい↵のに。
+EN: …Sheesh, school classes↵are so boring.$n↵Wish they'd teach↵smarter stuff.
+[IM0899-0037] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: …ったく、学校の授業って↵タイクツね。$n↵もっとアタマいい話して↵くれないかしら。
+EN: ...Geez, school↵lessons are so boring.$n↵I wish they'd talk about something↵more intelligent.
+[IM0899-0038] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: やっぱ何だかんだ言って、↵男は顔ですよ。$n↵性格は、私にさえ優しければ↵問題ないですね。
+EN: When all's said and done, for↵men, it's all about looks.$n↵As for personality, as↵long as they're kind to↵me, there's no problem.
+[IM0899-0039] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: やっぱ何だかんだ言って、↵男は顔よね。↵性格は私にさえ優しければいいわ。
+EN: Say what you like, with men it↵comes down to the face. As for↵character, kind to me is enough.
+[IM0899-0040] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 何だか何も楽しむ事無く、↵一気に大人になってしまいそうです。$n↵…あーぁ、花のない青春て、↵寂しいですねぇ…。
+EN: Somehow I feel like I will just↵turn into an adult without ever↵enjoying anything.$n...Aah, a youth with no flowers↵is a lonely thing...
+[IM0899-0041] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 何だかさあ、何も楽しむ事無く、↵一気に大人になってしまいそう。$n↵…あーぁ、花のない青春て、↵寂しいわよねぇ…。
+EN: Somehow I feel like I will just↵turn into an adult without ever↵enjoying anything.$n...Aah, a youth with no flowers↵is a lonely thing...
+[IM0899-0042] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: それにしても、日本て本当に↵セミがうるさいんですね。$n↵木が多いわけでもないのに、↵どこにいるのかしら？
+EN: Even so, the cicadas in Japan↵are so loud.$nThere are not even many trees.↵Where are they all?
+[IM0899-0043] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: それにしても、日本て本当に↵セミがうるさいのね。$n↵木が多いわけでもないのに、↵どこにいるのかしら？
+EN: Even so, the cicadas in Japan↵are so loud.$nThere are not even many trees.↵Where are they all?
+[IM0899-0044] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そういえば、雑誌のモデルに↵ならないかって、よく声を↵かけられるんです。$n↵でも、お子様の雑誌じゃあ↵ちょっとやる気起きませんね…。
+EN: People often ask me to model↵for magazines.$nBut they are kids' magazines...↵I cannot get excited about it.
+[IM0899-0045] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そういえば、雑誌のモデルに↵ならないかって、よく声を↵かけられるの。$n↵でも、ガキの雑誌じゃねえ…、↵やる気起きないわ。
+EN: People often ask me to model↵for magazines.$nBut they are kids' magazines...↵I cannot get excited about it.
+[IM0899-0046] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 私…、音楽なんて聴かないんです↵けど、学校で聴くコーラスは、↵いいと思います。
+EN: I... I don't listen to music,↵but I think the chorus we↵hear at school is nice.
+[IM0899-0047] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 私、音楽なんて聴かないけど、↵学校で聴くコーラスはいいと思うわ。
+EN: I don't listen to music,↵but I think the chorus we↵hear at school is nice.
+[IM0899-0048] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 一人で居ると、何を食べればいいか↵よくわからないんです。
+EN: When I am alone, I am not sure↵what I should eat.
+[IM0899-0049] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 一人で居ると、何を食べればいいか↵よくわからない。
+EN: When I'm alone, I'm not sure↵what I should eat.
+[IM0899-0050] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 夜、起きている事が多くなりました。↵何かを思ったりする事も…。↵昔は…そんな事なかったのですが…。
+EN: I have started staying awake↵more at night. Thinking about$n↵things, as well... It never↵used to be like that before...
+[IM0899-0051] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 夜、起きている事が多くなったの。↵何かを、思ったりする事も…。↵昔は…そんな事なかった。
+EN: I've started staying awake↵more at night. And thinking$n↵about things... It never↵used to be like that.
+[IM0899-0052] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 毎日、暑いですね…。↵…一日中、水の中にいられれば↵いいんですけど。
+EN: It is hot every day, isn't it...↵...I wish I could stay in the↵water all day.
+[IM0899-0053] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 毎日暑いわ…。↵…一日中、水の中にいられれば↵いいのに。
+EN: It's hot every day...↵...I wish I could stay in the↵water all day.
+[IM0899-0054] Rei -> anyone
+JP: 私、家の側で、↵色の変わる花火を見たわ。↵本当に花みたいで、綺麗だった。
+EN: I saw some color-changing↵fireworks near my house. They↵were really like flowers,$nso beautiful.
+[IM0899-0055] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 最近思うんです。↵お互いに怖いものが違うというのは↵都合がいいのかもしれません。
+EN: I've been thinking lately.↵It might be convenient$n↵that the things we're↵afraid of are different.
+[IM0899-0056] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 最近思うの…。↵お互いに怖いものが違うというのは↵都合がいいのかもしれないわ。
+EN: I have been thinking lately...↵Maybe it is convenient that we↵are afraid of different things.
+[IM0899-0057] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そういえば、↵違う自分を発見する時があります。$n↵でも、変わらない自分も↵認識するんです。
+EN: Come to think of it, there↵are times when I discover a↵different version of myself.$n↵But I also recognize the part that↵remains unchanged.
+[IM0899-0058] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そういえば私…、↵違う自分を発見する時があるの。↵でも、変わらない自分も、認識する。
+EN: Come to think of it...↵sometimes I discover a↵different version of myself.$nBut I also recognize the↵part that doesn't change.
+[IM0899-0059] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: さっき見た場面…、前にも見た事が↵あるような気がして…。↵デジャ・ヴというものでしょうか？
+EN: That scene just now... I feel↵like I've seen it before...↵Is this what they call deja vu?
+[IM0899-0060] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ねえ、さっき見た場面…、前にも↵見た事があるような気がする…。$n↵もしかして、デジャ・ヴって…↵この事かしら…？
+EN: Hey, that scene just now...↵I feel like I've seen↵it before somewhere...$n↵I wonder if this is what↵they call... deja vu?
+[IM0899-0061] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そういえば、最近、足が痛みます。↵今の靴も、少しきゅうくつで…。
+EN: Come to think of it, my feet have↵been hurting lately. My current↵shoes are also a bit tight...
+[IM0899-0062] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そういえば、最近足が痛いの。↵今の靴も、少しきゅうくつだし。
+EN: Come to think of it, my feet↵have been hurting lately. My↵current shoes are a bit tight too.
+[IM0899-0063] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そういえば、よく大人は↵子供に戻りたい、子供は大人に↵なりたいっていいますけど…、$n↵もしそうなれても、↵何が変わるんでしょうね…。
+EN: Come to think of it, adults↵often say they want to be$n↵children again, and children↵say they want to be adults…$n↵But even if that happened, I↵wonder what would really change...
+[IM0899-0064] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そういえば、よく大人は↵子供に戻りたい、子供は大人に↵なりたいっていうけれど…、$n↵もしそうなれても、↵何が変わるっていうのかしら。
+EN: Come to think of it, adults↵often say they want to be$n↵children again, and children↵say they want to be adults...$n↵But even if that happened, I↵wonder what would really change.
+[IM0899-0065] Misato -> Gendo / Fuyutsuki
+JP: この世からビールが消えたら、↵生きていく楽しみがないですよ。↵そのくらいビールが好きなんです。
+EN: If beer vanished from this↵world there'd be no joy in↵living. That's how I love it.
+[IM0899-0066] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: この世からビールが消えたら、↵生きていく楽しみなんて無いわ～。↵わかるぅ？
+EN: If beer vanished from this world,↵there would be no joy in living.↵You get it?
+[IM0899-0067] Misato -> Gendo / Fuyutsuki
+JP: アイタタ…、肩が…。↵湿布を張ると匂いが気になるし、↵つらいんですよ…。
+EN: Ow ow...my shoulder...↵The smell of the compress↵bothers me, so it's hard...
+[IM0899-0068] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 肩が凝るわ…。↵湿布を張ると匂いが気になるし↵オバサンくさいし。$n↵誰かもんで欲しいわ…。
+EN: My shoulders are so stiff...↵Patches smell, and they make me↵feel like an old lady.$n↵I wish someone would rub them...
+[IM0899-0069] Misato -> Gendo / Fuyutsuki
+JP: そうそう、ビールについてる↵クーポンたまっても、↵一度も応募した事無いんですよ。$n↵もったいなくって。↵誰かかわりに出してくれれば↵いいんですけどねえ。
+EN: Right, even when the coupons↵that come with beer pile up,↵I've never once entered.$n↵It feels wasteful.↵It'd be nice if someone would↵enter for me.
+[IM0899-0070] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あぁ、そうだ、ビールについてる↵クーポン、たまっても一度も応募↵したこと無いのよ。$n↵誰かかわりに出してくれないかなー。
+EN: Oh, right, those beer coupons.↵I collect them and never once↵send them in.$nI wish someone would do it for me.
+[IM0899-0071] Misato -> Gendo / Fuyutsuki
+JP: ああ、私、雑誌の結婚適齢期の↵テストをやってみたんですよ。↵…そしたら、私…。$n↵もう、とっくに婚期が過ぎ去って↵しまったみたいなんです…。
+EN: Ah, I took one of those↵magazine tests for prime↵marrying age. ...And then, I...$n↵Apparently my window for marriage↵long since passed me by...
+[IM0899-0072] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そうそう、雑誌の結婚適齢期の↵テストをやってみたんだけど。↵…そしたら、私ね…。$n↵もう、とっくに婚期が過ぎ去って↵しまったみたいなのよ～。↵あぁ～…、切ないわぁ…。
+EN: Oh right, I tried a↵marriageable age test in a↵magazine. ...And then, well...$n↵It seems like my chance↵for marriage has already$n↵long since passed-. Ahh...↵how heart-wrenching...
+[IM0899-0073] Misato -> Gendo / Fuyutsuki
+JP: …はぁ～…、↵インスタントばっかの食事も↵反省はしているんですよ。$n↵でも手作りとなると、↵なかなか面倒なんですよねえ。
+EN: ...Haah~...↵I do regret eating nothing but↵instant food.$n↵But cooking from scratch↵is such a hassle.
+[IM0899-0074] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: インスタントばっかの食事も、↵チョッチ反省はしてるのよ。↵でもやっぱメンドーでね～。
+EN: I do feel a little bad about↵eating nothing but instant food.↵But cooking is such a pain.
+[IM0899-0075] Misato -> Gendo / Fuyutsuki
+JP: 私ったらまた↵お風呂掃除忘れちゃって。$n↵…ホント、家事は↵向いていないんです。
+EN: There I go forgetting to↵clean the bath again.$n↵...Really, I'm not cut out↵for housework.
+[IM0899-0076] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 私ってばまたお風呂掃除忘れてたわ。↵…まったくダメよね～、私ったら。
+EN: I forgot to clean the bath again.↵...I am hopeless, honestly.
+[IM0899-0077] Misato -> Gendo / Fuyutsuki
+JP: 昨日は書類の読み過ぎで…、↵頭が少しぼんやりします。$n↵…まだ残りがあるし、大変ですよ。
+EN: Yesterday I read too↵many documents...↵my head's a bit foggy.$n↵...And there's still↵more, it's rough.
+[IM0899-0078] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 昨日は書類の読み過ぎで↵頭がぼーっとするわ。$n↵…まだ残りがあるし大変よ。↵もう！！
+EN: I read so many documents yesterday↵my head is fuzzy.$n↵...And there is still more to go.↵Ugh!!
+[IM0899-0079] Misato -> Gendo
+JP: 一日中テレビ見て、ビール飲んで↵たいなんて…かなりゼータクな↵望みですよねえ。$n↵でも、碇司令もそうしたいって↵思う事、あるでしょう？
+EN: Watching TV and drinking↵beer all day long...that's↵quite a luxurious wish, huh.$n↵But, Commander Ikari surely↵thinks he'd like to do↵that too sometimes, right?
+[IM0899-0080] Misato -> Fuyutsuki
+JP: 一日中テレビ見て、ビール飲んで↵たいなんて…かなりゼータクな↵望みですよね。$n↵でも、副司令もそうしたいって↵思う事、あるでしょう？
+EN: Watching TV and drinking↵beer all day long...that's↵quite a luxurious wish, huh.$n↵But, Vice Commander surely↵thinks he'd like to do↵that too sometimes, right?
+[IM0899-0081] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あ～ぁ、↵一日中テレビ見て、↵ビール飲んでたいわ。$n↵くーっ、ささやかながらに↵かなりゼータクな望みよね。
+EN: Aaah,↵I want to watch TV all day↵and drink beer.$n↵A small wish, but a pretty↵luxurious one, huh.
+[IM0899-0082] Misato -> Gendo / Fuyutsuki
+JP: 私、別の生き方あったのかなって、↵ときどき思うんです。$n↵…すみません、ヘンな事言って。
+EN: Sometimes I wonder whether there↵was another way to live.$n...Sorry, sorry.↵That was a strange thing to say.
+[IM0899-0083] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 私、別の生き方あったのかなって、↵ときどき思うのよ。$n↵…ゴメンゴメン、↵ヘンな事言っちゃったわね。
+EN: Sometimes I wonder whether there↵was another way to live.$n...Sorry, sorry.↵That was a strange thing to say.
+[IM0899-0084] Misato -> Gendo / Fuyutsuki
+JP: あーぁ…車が泥だらけですよ。↵そろそろ洗車してあげたいんです↵けど、ついつい忘れてしまって…。
+EN: Ahh...my car's covered in mud.↵I want to wash it soon, but↵I keep forgetting...
+[IM0899-9235] Misato -> Gendo / Fuyutsuki
+JP: あーぁ…車が泥だらけですよ。↵そろそろ洗車してあげたいんです↵けど、ついつい忘れてしまって…。
+EN: I'm gonna kick your ass!!
+[IM0899-0085] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あーぁ、車が泥だらけよ。↵そろそろ洗車してあげたいけど、↵ついつい忘れてしまうのよね。
+EN: Aah, my car is covered in mud.↵I keep meaning to wash it,↵but I always forget.
+[IM0899-0086] Misato -> Gendo / Fuyutsuki
+JP: …家でも外でも仕事ばかり。↵きっと結婚したら、今よりハードな↵生活になるんでしょうね。$n↵…ま、結婚なんてどうでも↵いいんですけど。
+EN: ...Nothing but work at home↵and out. If I got married, life↵would surely get harder than now.$n↵...Well, marriage doesn't↵matter to me anyway.
+[IM0899-0087] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: …家でも外でも仕事なのよ。↵きっと結婚したら今よりハードな↵生活かも。$n↵ヤダ、ゾッとする～。↵家事なんて出来っこないわ…。
+EN: It is work at home and work out.↵If I married, life would probably↵be even harder.$nUgh, what a thought.↵I could never manage housework...
+[IM0899-0088] Misato -> Gendo / Fuyutsuki
+JP: 私、あんまりモノに執着する↵タイプじゃないんですよ。$n↵…でも仮に結婚したら、↵モノ捨てられない主婦になったり↵するのかなって思うんです。
+EN: I am not the type to get attached↵to possessions.$n...But if I married, would I turn↵into a housewife who cannot↵throw anything away?
+[IM0899-0089] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 私、あんまりモノに執着する↵タイプじゃないのよね。$n↵…でも仮に結婚したら、↵モノ捨てられない主婦に↵なっちゃうのかしら？
+EN: I am not the type to get attached↵to possessions.$n...But if I married, would I turn↵into a housewife who cannot↵throw anything away?
+[IM0899-0090] Misato -> Gendo / Fuyutsuki
+JP: そうそう、男の人と住むと、↵すぐ家中が汚れるんですって。$n↵同棲している友人が言ってたんです↵けど、そんなもんですか？
+EN: Oh yes, they say a house goes↵filthy the moment you live↵with a man.$n↵A friend of mine who lives with↵someone said so. Is that how↵it really is?
+[IM0899-0091] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そうそう、知ってる？↵男の人と住むと、すーぐ家中が↵汚れるそうよ。$n↵同棲した友達が言ってたけど、↵でも、実際そうなのよねェ…。
+EN: Oh right, did you know? They say↵that when you live with a man, the↵whole house gets dirty right away.$n↵A friend who lived with someone↵said so, but it really is true...
+[IM0899-0092] Misato -> Gendo / Fuyutsuki
+JP: そうそう、私はビールのツマミが↵無い時は、とりあえずマヨネーズが↵ツマミです。$n↵それも無いなら、塩なめます。↵経済的でしょ？
+EN: Right, when I've got no↵snack for my beer, I just↵use mayonnaise as a snack.$n↵If I don't have that, I lick salt.↵Economical, right?
+[IM0899-0093] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そうそう、私ね、ビールのツマミが↵無い時はとりあえず、マヨネーズが↵ツマミなの。$n↵それも無いなら塩よ、塩。↵経済的っしょ？
+EN: When I have nothing to snack on↵with my beer, I go for mayonnaise.$nIf there is none of that, salt.↵Economical, right?
+[IM0899-0094] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 意識して見せる所は見せる！↵バーンとね。$n↵それこそが女の主題、↵美しくある秘訣なのよ！！$n↵やっぱ見られてると↵意識しちゃうもんね～。
+EN: If you're going to show off, show↵it off consciously! With a bang.$n↵That is a woman's theme,↵the secret to being beautiful!!$n↵After all, you do become conscious↵of it when you're being watched-.
+[IM0899-0095] Misato -> Gendo / Fuyutsuki
+JP: まとまった休みがあればいいですね。↵でも、現状の事を考えると、↵そうも行きませんけど…。
+EN: It'd be nice to have a↵solid break. But given the$n↵current situation, that's↵not really possible…
+[IM0899-0096] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: まとまった休みが欲しいわね。↵どこへ行くわけでもなく、↵ずっとゴロゴロしていたいわ…。
+EN: I want a proper holiday.↵Not going anywhere, just↵lazing around the whole time...
+[IM0899-0097] Misato -> Gendo / Fuyutsuki
+JP: 本当は、私のマンション、↵ペット禁止なんです。$n↵だから、今居るペンギンは内緒で↵飼ってるんです。↵ペットというより、家族ですけど。
+EN: Actually, my apartment doesn't↵allow pets.$n↵So I'm keeping this penguin↵secretly. More than a↵pet, it's family, though.
+[IM0899-0098] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 本当はウチのマンション、↵ペット禁止なの。$n↵だからペンペンは内緒で飼ってるの。↵ペットというより家族だけどね。
+EN: Actually, pets are banned↵in our building.$n↵So Pen Pen is a secret.↵Though he is more family than pet.
+[IM0899-0099] Misato -> Gendo / Fuyutsuki
+JP: 毎日陽射しが強いですねえ。↵ＵＶ対策に、年中金かけないと↵いけないなんて…。$n↵もう、肌を休ませる暇も↵ありませんよ。
+EN: The sun's strong every↵day. Having to spend money↵year-round on UV protection...$n↵I don't even have time to↵let my skin rest.
+[IM0899-0100] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 毎日陽射しが強いわよねえ。↵もう、ＵＶ対策に年中↵金かけなくっちゃならないなんて…。
+EN: The sun is so strong every day.↵Having to spend money on UV care↵all year round...
+[IM0899-0101] Misato -> Gendo / Fuyutsuki
+JP: ねえ、夜眠れない時って↵どうします？$n↵私はひたすら目を閉じるように↵しているんですが、気持ち良く↵眠れる方法ってありますか？
+EN: Hey, what do you do when you↵can't sleep at night?$n↵I just keep my eyes closed,↵but is there a way to sleep↵comfortably?
+[IM0899-0102] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ねえ、↵夜眠れない時ってどうする？$n↵私はひたすら目を閉じるように↵してるけど、気持ち良く眠れる↵方法ってないのかしら？
+EN: Hey, what do you do when↵you cannot sleep at night?$nI just keep my eyes shut, but is↵there a better way to drift off?
+[IM0899-0103] Gendo -> anyone
+JP: 国連の能力も落ちているな、↵エヴァ程度の予算も↵ひねり出せんとは…。
+EN: The U.N. weakens as well.↵Unable to scrape together even↵the budget for an Eva...
+[IM0899-0104] Gendo -> anyone
+JP: 保険？　そんなもの、↵これからの時代には不要になる。
+EN: Insurance? Such things will be↵unnecessary in the age to come.
+[IM0899-0105] Gendo -> anyone
+JP: 最近、体の何処かがいつも不調でな。↵年をとらんと、若さの良さが↵理解できないとは、皮肉なものだな。
+EN: Something always aches now.↵Ironic that one cannot grasp the↵value of youth until it is gone.
+[IM0899-0106] Gendo -> anyone
+JP: エヴァと使徒の存在、↵意外と世論は受け入れたな。$n↵まあ、ネルフ広報部による↵情報操作のおかげだが。
+EN: Public opinion accepted the Evas↵and the Angels more readily than↵expected.$nThanks to NERV public relations↵managing the information.
+[IM0899-0107] Gendo -> anyone
+JP: 日本だけでなく、他の国の軍隊も↵ネルフには闘争心むき出しだな。$n↵まったく、敵は誰か↵わかっているのか疑問だよ。
+EN: Not only Japan, but other nations'↵militaries bare their teeth↵at NERV.$nI wonder whether they remember↵who the enemy is.
+[IM0899-0108] Gendo -> anyone
+JP: ネルフの食堂は、↵どうも学食くさくて馴染めんな。↵幹部用の食堂でも検討してみるか。
+EN: The NERV canteen feels too much↵like a school cafeteria.↵Perhaps an executive one is due.
+[IM0899-0109] Gendo -> anyone
+JP: 金を使う場所がなくて困るな。↵金ばかり貯まって、↵使い道が無いのは空しい…。
+EN: Nowhere to spend money.↵It only piles up, and having↵no use for it is hollow...
+[IM0899-0110] Gendo -> anyone
+JP: エヴァとネルフの足かせが無ければ、↵世界の経済はもっと成長していた↵だろうな。$n↵戦争特需なんて、昔の話だ。
+EN: Without the Evas and NERV as a↵millstone, the world economy would↵have grown further.$nWartime demand is a thing↵of the past.
+[IM0899-0111] Gendo -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: ネルフの空調が寒いのは、↵マギのためだ。せいぜい人間は↵厚着でもするがいいさ。
+EN: The reason the NERV AC is↵so cold is for MAGI. Humans↵should just dress warmly.
+[IM0899-0112] Gendo -> anyone
+JP: 若い奴がいるもんだな。↵トイレの壁が殴られてヘコんでいた。
+EN: The young ones make themselves↵known. Someone punched a dent↵into the restroom wall.
+[IM0899-0113] Fuyutsuki -> anyone
+JP: 人間は常に、神を創造してきた。↵人間には、話しかける何かが↵必要なのだろう。$n↵君は、どう思うかね？
+EN: Humans have always created gods.↵Perhaps we simply need something↵to speak to.$n↵What do you think?
+[IM0899-0114] Fuyutsuki -> anyone
+JP: 私はいつもこう思うよ…。↵未来の進化の可能性を期待できない↵のは、遺伝的に愚かな事だ。$n↵未来を探さぬ限り、↵未来を見る事は無理だ。
+EN: I always think this… To↵not be able to expect the$n↵possibility of future evolution↵is genetically foolish.$n↵Unless we search for the↵future, it is impossible↵to see the future.
+[IM0899-0115] Fuyutsuki -> anyone
+JP: そういえば、大学の教え子から↵金沢の絵葉書を貰ったよ。↵私がまだ若い頃の風景だ。$n↵今はもう、見る事が出来ない↵風景だな…。
+EN: A former student sent me a↵postcard of Kanazawa.↵A view from when I was young.$nA landscape one can no longer↵see today...
+[IM0899-0116] Fuyutsuki -> anyone
+JP: こう言うと、君は驚くかな？↵私はね、子供の頃は毎日野球を↵していたんだよ。$n↵その割に、ちっとも↵上達せんかったがね。
+EN: Would you be surprised if I told↵you this? When I was a child,↵I played baseball every day.$n↵Despite that, I↵didn't improve at all.
+[IM0899-0117] Fuyutsuki -> anyone
+JP: いや、知ってるかね？↵世の中、正しいサウナの入り方を↵知らん輩が多すぎるよ。
+EN: Say, did you know? Too↵many folks don't know the↵right way to use a sauna.
+[IM0899-0118] Fuyutsuki -> anyone
+JP: 君は最近、身体を動かして↵いるかね？↵たまには自然の中を歩くといい。$n↵軽く登山をした後の疲労は↵不快ではないよ。身体が自然を↵求めているのがわかるはずだ。
+EN: Have you been physically↵active lately? It's good to↵walk in nature sometimes.$n↵The fatigue after a light↵climb isn't unpleasant.$n↵You should feel your body↵craving the natural world.
+[IM0899-0119] Fuyutsuki -> anyone
+JP: ああ、そうだ。君はどうかな。↵私は、乗り物で移動中寝たり↵するのは、どうも苦手でな。$n↵ましてや、長旅となると気が滅入る。
+EN: Oh, and what about you?↵I have never been able to sleep↵while traveling.$nA long journey is worse still.
+[IM0899-0120] Fuyutsuki -> anyone
+JP: ああ、そういえば↵食堂の鴨南蛮ソバが消えたが、↵…気に入っていただけに残念だ。
+EN: Come to think of it, the duck↵soba is gone from the canteen.↵...A shame. I rather liked it.
+[IM0899-0121] Fuyutsuki -> anyone
+JP: そういえば、↵朝起きる時間が、だんだんと↵早くなってな…。$n↵きっと、歳をとった証拠なんだな。
+EN: I find myself waking earlier↵and earlier...$n↵Proof of age, no doubt.
+[IM0899-0122] Fuyutsuki -> anyone
+JP: 科学の最高峰は、すべてぼやけた↵縁を持った姿をしている…。$n↵科学の可能性の中に、神を見出す↵のは自然な事なのかもしれんな。↵君はそうは思わないか？
+EN: The highest peaks of science↵all have blurred edges...$n↵It may be natural to find God↵within the possibilities of↵science. Don't you think so?
+[IM0899-0123] Ritsuko -> Gendo / Fuyutsuki
+JP: 昔ほど、肌の調子も良くなくて…。↵老化もシビアに受け止めるべき↵ですね。
+EN: My skin's not in as good shape↵as it used to be... I should↵take aging seriously too, huh.
+[IM0899-0124] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 昔ほど肌の調子も良くないわ。↵老化もシビアに受け止めるべきよね。
+EN: My skin is not what it used to be.↵I should face aging honestly.
+[IM0899-0125] Ritsuko -> Gendo / Fuyutsuki
+JP: そう…、先月発表された論文、興味↵深いテーマでしたわ。時間があれば、↵じっくり読んで見たいですわね。
+EN: I see...the paper published↵last month had a fascinating$n↵theme. If I had time, I'd↵love to read it carefully.
+[IM0899-9237] Ritsuko -> Gendo / Fuyutsuki
+JP: そう…、先月発表された論文、興味↵深いテーマでしたわ。時間があれば、↵じっくり読んで見たいですわね。
+EN: Hey, what's with that huge↵luggage? Where is he going?
+[IM0899-0126] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そうそう、先月発表された論文、↵興味深いテーマだったわ。$n↵時間があれば、↵じっくり読んで見たいわね。
+EN: Oh right, that paper↵published last month had↵a very interesting theme.$n↵If I have time,↵I'd like to sit down and read it.
+[IM0899-0127] Ritsuko -> Gendo / Fuyutsuki
+JP: ご存知ですか？$n↵しんきろうを見る夢は、↵偽りの愛や約束を追いかけて↵いるという、暗示らしいですわ。
+EN: Did you know?$n↵Dreaming of seeing a mirage is↵apparently an omen that you're↵chasing false love and promises.
+[IM0899-0128] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ねえ、知ってる？$n↵しんきろうを見る夢はね、↵偽りの愛や約束を、追いかけている↵暗示だっていうの。$n↵…本当かしらね。
+EN: Hey, did you know?$n↵They say dreaming of a mirage↵is a sign that you're chasing↵after false love or promises.$n↵...I wonder if it's true.
+[IM0899-0129] Ritsuko -> Gendo
+JP: 司令は、↵Ｅ計画をどのようにお考えですか？$n↵私達は再建者に過ぎませんわ。↵…創造主に代わって。
+EN: Commander, how do you view↵Project E?$n↵We're nothing but rebuilders.↵...In place of the creator.
+[IM0899-0130] Ritsuko -> Fuyutsuki
+JP: 副司令は、↵Ｅ計画をどのようにお考えですか？$n↵私達は再建者に過ぎませんわ。↵…創造主に代わって。
+EN: Vice Commander, how do you view↵Project E?$n↵We're nothing but rebuilders.↵...In place of the creator.
+[IM0899-0131] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あなたは、エヴァをどう思う？↵私達はね、再建者に過ぎないの。↵…創造主に代わってね。$n↵わからないなら、別にいいのよ…。
+EN: What do you think of the↵Eva? We are nothing more$n↵than reconstructors. ...In↵place of the Creator.$n↵If you don't understand,↵that's fine...
+[IM0899-0132] Ritsuko -> Gendo / Fuyutsuki
+JP: こんな言葉ご存知ですか？↵お肌の手入れは、心の手入れ。$n↵…今テレビで流れている、↵ＣＭでの売り文句です。↵的をついたコピーですよね。
+EN: Do you know this phrase?↵Caring for your skin is↵caring for your heart.$n↵...It's an ad slogan running on↵TV right now.↵A well-aimed copy, isn't it.
+[IM0899-0133] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 聞いた事あるかしら？↵お肌の手入れは、心の手入れ。$n↵…テレビで流れている↵ＣＭでの売り文句よ。↵ホント、うまい事言うわね。
+EN: Have you heard this?↵Skin care is heart care.$n↵...It's a sales pitch from↵a TV commercial. They really↵have a way with words.
+[IM0899-0134] Ritsuko -> Gendo / Fuyutsuki
+JP: フフ…仕事ばっかりだからって、↵遊びに誘ってもらえないのも、↵少し寂しいですわね…。
+EN: Hehe...just because I'm always↵working, not being invited out↵to play is a little lonely too...
+[IM0899-0135] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 仕事ばっかりだからって、↵遊びに誘ってもらえないのも↵少し寂しいわね…。
+EN: Just because I am always working,↵nobody invites me out.↵That is a little lonely...
+[IM0899-0136] Ritsuko -> Gendo / Fuyutsuki
+JP: 今度、打ち上げられる人工衛星の↵作業現場に神主を呼んで、↵安全祈願をするらしいですよ。$n↵まったく、前時代的な光景ですわね。
+EN: Apparently they're going to↵call a Shinto priest to the work$n↵site of the satellite launching↵soon, to pray for safety.$n↵Honestly, such an↵antiquated sight.
+[IM0899-0137] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 今度、打ち上げられる人工衛星の↵作業現場に神主を呼んで、↵安全祈願をするらしいわ。$n↵いつの時代になっても続く、↵日本的な光景よねぇ。
+EN: Apparently, they're calling↵a Shinto priest to the work$n↵site of the satellite being↵launched soon to pray for safety.$n↵No matter the era, it's a uniquely↵Japanese scene that continues on.
+[IM0899-0138] Ritsuko -> Gendo / Fuyutsuki
+JP: 少し貧血気味なんです。↵コーヒーの飲み過ぎでしょうけど、↵カフェイン不足の方が辛いですわ。
+EN: I'm a bit anemic.↵It's probably too much coffee, but↵caffeine withdrawal is worse.
+[IM0899-0139] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 少し貧血気味みたい。↵コーヒーの飲み過ぎでしょうけど、↵カフェイン不足の方が辛いわ。
+EN: I feel a bit anemic.↵Probably too much coffee, but↵going without caffeine is worse.
+[IM0899-0140] Ritsuko -> Gendo / Fuyutsuki
+JP: 私、最近耳鳴りがするんです。$n↵こういう時は、仕事に集中するのが↵一番の特効薬ですわね。
+EN: Lately I've had↵ringing in my ears.$n↵At times like these, focusing on↵work is the best cure.
+[IM0899-0141] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 私、最近耳鳴りがするのよ。$n↵こういう時は、仕事に集中するのが↵一番の特効薬だけど。
+EN: My ears have been ringing lately.$n↵The best cure at times like this↵is to bury myself in work.
+[IM0899-0142] Ritsuko -> Gendo / Fuyutsuki
+JP: 女の事は良く分らない…。↵オトコはすぐそう言いますよね。$n↵少しは自分から解ろうとしてるの↵かしらね…。↵待っていられないのが女なのに。
+EN: I don't understand women...↵Men say that so easily.$n↵Do they even try to understand↵on their own, I wonder...↵Women are the ones who can't wait.
+[IM0899-0143] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 女の事は良く分らない…。↵オトコはすぐそう言うわよね。$n↵少しは自分から解ろうとしてるの↵かしらね。↵待っていられないのが、女なのに。
+EN: "I don't understand women well..."↵Men are so quick to say that.$n↵I wonder if they ever try↵to understand on their own.$nEven though women are the ones↵who can't wait.
+[IM0899-0144] Ritsuko -> Gendo / Fuyutsuki
+JP: 祖母から素敵な日傘を貰ったん↵ですが、陽射しを歩く事はないし、↵使う事はなさそうで…残念です。
+EN: Grandmother gave me a lovely↵parasol, but I never walk in↵the sun, so it'll go unused.
+[IM0899-0145] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 祖母から素敵な日傘を貰ったけれど、↵陽射しを歩く事はないし、↵使う事はなさそうだわ。残念ね…。
+EN: My grandmother gave me a lovely↵parasol, but I never walk in the↵sun, so I doubt I will use it.
+[IM0899-0146] Ritsuko -> Gendo / Fuyutsuki
+JP: 猫って、色んな生き方を↵教えてくれるんですよ。↵特にオンナとしての生き方を。$n↵真似出来そうにはありませんが、↵学ばされます。
+EN: Cats teach you all kinds of ways↵to live.↵Especially how to live as a woman.$nI could never copy them,↵but they do teach you.

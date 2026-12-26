@@ -1,0 +1,532 @@
+=== FIX 1 ===
+id: IM0816-0007    kind: Conversation    scene: IM0816 深入りするなと警告する    speaker: Misato -> Gendo / Fuyutsuki
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0816-0005] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: これ以上謎を追い続けたら、↵いつか…消されますよ。 | EN: If you keep chasing the mystery,↵someday...you'll be erased.
+    [IM0816-0006] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: これ以上機密に触れようとするなら↵…あなた死ぬわ。 | EN: If you try to touch classified↵info any further...you'll die.
+THE ROW:
+    JP: …そろそろ、警告の一つでも↵受けたんじゃないですか？↵今は動かない方がいいですよ。
+    EN now: ...Isn't it about time you got↵a warning or two?↵You'd better not move now.
+rows after it:
+    [IM0816-0008] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 忠告しておくわね。↵あなた、このままなら死ぬわよ。↵機密を追うのはやめなさい。 | EN: I'll warn you.↵At this rate, you'll die.↵Stop chasing after secrets.
+    [IM0816-0009] Gendo -> anyone | JP: 謎解きゴッコはそこまでにしておけ。↵お前の命取りになるぞ…。 | EN: Enough playing detective.↵It'll cost you your life…
+what is wrong (wrong_meaning): The Japanese asks whether the listener hasn't already received a warning or two by now ('受けたんじゃないですか'). The English 'Isn't it about time you got a warning' makes it sound like a warning is still to come.
+second judge: a real but small inaccuracy. JP asks whether the listener hasn't already had a warning by now; 'Isn't it about time you got a warning' leans toward a future warning, but the threat and advice still come through.
+suggested English: ...Haven't you gotten a warning↵or two by now?↵You'd better not move now.
+
+=== FIX 2 ===
+id: IM0851-0023    kind: Conversation    scene: IM0851 受動者の悪口を言う    speaker: Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0851-0021] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: あなたって本当に無能で↵見栄っ張りなんですってね。↵みんながあなたをそう言ってるわ！ | EN: You're really incompetent↵and vain, I hear. Everyone↵says so about you!
+    [IM0851-0022] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: あなたって自己陶酔が激しくて↵わがままで、自己中心的で、↵本っ当に嫌になるわ！！ | EN: You're so full of yourself,↵selfish and self-centered.↵It's truly sickening!!
+THE ROW:
+    JP: いつ会うても、何を考えとんのか↵さっぱりわかりませんわ。$n↵実は、何も考えてへんのと↵違いますか？
+    EN now: Whenever we meet I can't↵tell what they're thinking.$n↵Maybe they're not↵thinking at all?
+rows after it:
+    [IM0851-0024] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: いつ会うても何を考えとんのか、↵さっぱりわからん…。$n↵実は、何も考えてへんのと↵ちゃうか？ | EN: Whenever we meet I can't↵tell what they're thinking…$n↵Maybe they're not↵thinking at all?
+    [IM0851-0025] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 冷酷、非情、薄情者…！！↵あなたみたいな人がネルフを↵動かしているなんて！！ | EN: Cold, heartless, uncaring...!!↵To think someone like you↵runs NERV!!
+what is wrong (wrong_meaning): Toji is insulting the listener to their face: 'whenever we meet I have no idea what you're thinking; maybe you're not thinking at all?'. The English uses 'they', as if he were talking about a third person.
+second judge: confirmed as a real error. In this scene the speaker insults the listener to their face (polite 違いますか addressed to them, like Hikari's and Kensuke's 'you' lines); 'they' turns it into gossip about someone else.
+suggested English: Whenever we meet I can't↵tell what you're thinking.$n↵Maybe you're not↵thinking at all?
+
+=== FIX 3 ===
+id: IM0851-0024    kind: Conversation    scene: IM0851 受動者の悪口を言う    speaker: Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0851-0022] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: あなたって自己陶酔が激しくて↵わがままで、自己中心的で、↵本っ当に嫌になるわ！！ | EN: You're so full of yourself,↵selfish and self-centered.↵It's truly sickening!!
+    [IM0851-0023] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: いつ会うても、何を考えとんのか↵さっぱりわかりませんわ。$n↵実は、何も考えてへんのと↵違いますか？ | EN: Whenever we meet I can't↵tell what they're thinking.$n↵Maybe they're not↵thinking at all?
+THE ROW:
+    JP: いつ会うても何を考えとんのか、↵さっぱりわからん…。$n↵実は、何も考えてへんのと↵ちゃうか？
+    EN now: Whenever we meet I can't↵tell what they're thinking…$n↵Maybe they're not↵thinking at all?
+rows after it:
+    [IM0851-0025] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 冷酷、非情、薄情者…！！↵あなたみたいな人がネルフを↵動かしているなんて！！ | EN: Cold, heartless, uncaring...!!↵To think someone like you↵runs NERV!!
+    [IM0851-0026] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: お前見てるとイライラすることが↵多すぎるんだよ！↵俺の前に現れるなよ！ | EN: There's just too much about you↵that irritates me!↵Don't appear before me!
+what is wrong (wrong_meaning): Same as IM0851-0023: the insult is aimed at the listener ('you'), but the English says 'they', which makes it sound like it is about someone else.
+second judge: confirmed as a real error. Same line to the listener (ちゃうか addressed to them); 'they' misplaces who is being insulted.
+suggested English: Whenever we meet I can't↵tell what you're thinking…$n↵Maybe you're not↵thinking at all?
+
+=== FIX 4 ===
+id: IM0902-0132    kind: Conversation    scene: IM0902 受動者に尋ねる    speaker: Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0902-0130] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今の気分だけど、どう？ | EN: (He really is the lowest...)
+    [IM0902-0131] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji | JP: 今のご気分についてですが、↵どうでしょうか？ | EN: Regarding your current↵state of mind, how are you?
+THE ROW:
+    JP: 今の気分はどうだい？
+    EN now: Agony... true agony...↵That's the only way↵to describe it.
+rows after it:
+    [IM0902-0133] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji | JP: 今のご気分はいかがですか？ | EN: How are you feeling right now?
+    [IM0902-0134] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今の気分はどう？ | EN: Agony... true agony...↵That's the only way↵to describe it.
+what is wrong (misaligned): The Japanese is Hyuga asking how the listener is feeling right now. The English is an answer line ("Agony... true agony...") from a mood-reply row.
+second judge: confirmed as a real error. Hyuga asks 'How are you feeling now?'; the English is an answer line ('Agony...') from elsewhere.
+suggested English: How are you feeling right now?
+
+=== FIX 5 ===
+id: IM0902-0134    kind: Conversation    scene: IM0902 受動者に尋ねる    speaker: Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0902-0132] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今の気分はどうだい？ | EN: Agony... true agony...↵That's the only way↵to describe it.
+    [IM0902-0133] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji | JP: 今のご気分はいかがですか？ | EN: How are you feeling right now?
+THE ROW:
+    JP: 今の気分はどう？
+    EN now: Agony... true agony...↵That's the only way↵to describe it.
+rows after it:
+    [IM0902-0135] Kaji -> Gendo / Fuyutsuki | JP: 今のご気分について、↵聞かせていただけないでしょうか？ | EN: Could you tell me how↵you are feeling right now?
+    [IM0902-0136] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今の気分はどうなんだ？ | EN: (He really is the lowest...)
+what is wrong (misaligned): The Japanese is Aoba asking how the listener is feeling now. The English is an answer line ("Agony... true agony...") from a mood-reply row.
+second judge: confirmed as a real error. Aoba asks 'How are you feeling now?'; the English is an answer line ('Agony...').
+suggested English: How are you feeling now?
+
+=== FIX 6 ===
+id: IM0902-0161    kind: Conversation    scene: IM0902 受動者に尋ねる    speaker: Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0902-0159] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今の体調だけど、どう？ | EN: How's your health, well?
+    [IM0902-0160] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji | JP: 今のご体調についてですが、↵どうでしょうか？ | EN: About your current physical↵condition, how is it?
+THE ROW:
+    JP: 今の体調はどうだい？
+    EN now: I'm nervous...↵I can't settle down,↵and I just find myself$nacting restless.
+rows after it:
+    [IM0902-0162] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji | JP: 今の体調はいかがですか？ | EN: How is your health?
+    [IM0902-0163] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今の体調はどう？ | EN: I'm nervous...↵I can't settle down,↵and I just find myself$nacting restless.
+what is wrong (misaligned): The Japanese is Hyuga asking how the listener's physical condition is now. The English is an answer line about being nervous and restless.
+second judge: confirmed as a real error. Hyuga asks how the listener's physical condition is; the English is an answer about being nervous and restless.
+suggested English: How's your physical↵condition now?
+
+=== FIX 7 ===
+id: IM0902-0163    kind: Conversation    scene: IM0902 受動者に尋ねる    speaker: Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0902-0161] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今の体調はどうだい？ | EN: I'm nervous...↵I can't settle down,↵and I just find myself$nacting restless.
+    [IM0902-0162] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji | JP: 今の体調はいかがですか？ | EN: How is your health?
+THE ROW:
+    JP: 今の体調はどう？
+    EN now: I'm nervous...↵I can't settle down,↵and I just find myself$nacting restless.
+rows after it:
+    [IM0902-0164] Kaji -> Gendo / Fuyutsuki | JP: 今のご体調について、↵聞かせていただけないでしょうか？ | EN: Could you tell me about your↵current physical condition?
+    [IM0902-0165] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今の体調はどうなんだ？ | EN: (He really is the lowest...)
+what is wrong (misaligned): The Japanese is Aoba asking how the listener's physical condition is now. The English is an answer line about being nervous and restless.
+second judge: confirmed as a real error. Aoba asks how the listener's physical condition is; the English is an answer about being nervous and restless.
+suggested English: How's your physical↵condition now?
+
+=== FIX 8 ===
+id: IM0902-0179    kind: Conversation    scene: IM0902 受動者に尋ねる    speaker: Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0902-0177] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 今、何をしたい気分なんですか？ | EN: My heart's pounding...↵Ah... what is this?↵I'm extremely excited...
+    [IM0902-0178] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何をしたい気分？ | EN: What do you feel like↵doing right now?
+THE ROW:
+    JP: 今、何をしたい気分ですか？
+    EN now: M-my heart's pounding...↵Ah... what is this?↵I'm extremely excited...
+rows after it:
+    [IM0902-0180] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何をしたい気分…？ | EN: What do you feel like↵doing right now...?
+    [IM0902-0181] Misato -> Gendo / Fuyutsuki | JP: 今、何をされたい気分ですか？ | EN: What do you feel like↵having done to you right now?
+what is wrong (misaligned): The Japanese is Rei politely asking what the listener feels like doing now. The English is an answer line about a pounding heart and excitement.
+second judge: confirmed as a real error. Rei politely asks what the listener feels like doing now; the English is an answer line about a pounding heart.
+suggested English: What do you feel↵like doing now?
+
+=== FIX 9 ===
+id: IM0902-0184    kind: Conversation    scene: IM0902 受動者に尋ねる    speaker: Fuyutsuki -> anyone
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0902-0182] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何をしたい気分なの？ | EN: M-my heart's pounding...↵Ah... what is this?↵I'm extremely excited...
+    [IM0902-0183] Gendo -> anyone | JP: 今、何をしたい気分なのか？ | EN: What kind of mood are↵you in right now?
+THE ROW:
+    JP: 今、何をしたい気分なのかな？
+    EN now: My heart's pounding...↵Ah... what is this?↵I'm extremely excited...
+rows after it:
+    [IM0902-0185] Ritsuko -> Gendo / Fuyutsuki | JP: 今、何をされたい気分なので↵しょうか？ | EN: What kind of thing do you↵feel like having done to↵you right now?
+    [IM0902-0186] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何をしたい気分なの？ | EN: M-my heart's pounding...↵Ah... what is this?↵I'm extremely excited...
+what is wrong (misaligned): The Japanese is Fuyutsuki asking what the listener feels like doing now. The English is an answer line about a pounding heart and excitement.
+second judge: confirmed as a real error. Fuyutsuki asks what the listener feels like doing now; the English is an answer line about a pounding heart.
+suggested English: What do you feel↵like doing now?
+
+=== FIX 10 ===
+id: IM0905-0010    kind: Conversation    scene: IM0905 退院した受動者を気遣うセリフ    speaker: Aoba -> Shinji / Asuka / Rei / Toji / Kaworu
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0905-0008] Maya -> Shinji / Asuka / Rei / Toji / Kaworu | JP: あらっ、もう大丈夫なの？ | EN: Oh, are you alright already?
+    [IM0905-0009] Hyuga -> Shinji / Asuka / Rei / Toji / Kaworu | JP: 退院おめでとう。↵でも、本当にもう大丈夫なのかい？ | EN: Congratulations on being↵discharged. But are↵you really okay now?
+THE ROW:
+    JP: もう、治ったんだ。↵でも、しばらくは↵無理しない方がいいよ。
+    EN now: I'm all better now.↵But you'd better not↵overdo it for a while.
+rows after it:
+    [IM0905-0011] Kaji -> Shinji / Asuka / Rei / Toji / Kaworu | JP: よう、もういいのかい？↵心配したぞ。 | EN: Yo, are you better now?↵I was worried.
+    [IM0905-0012] Hikari -> Shinji / Asuka / Rei / Toji / Kaworu | JP: 少し、顔色悪くない？↵退院って、本当に大丈夫なの？ | EN: You look a little pale. Being↵discharged, are you really all↵right?
+what is wrong (wrong_meaning): In this block Aoba is checking on a pilot just discharged from hospital: もう、治ったんだ means 'So you're better now.' The English 'I'm all better now' makes Aoba the one who recovered.
+second judge: confirmed as a real error. As in IM0673-0010, Aoba says the discharged listener is better; 'I'm all better now' makes Aoba the patient.
+suggested English: So you're all better now.↵But you'd better not↵overdo it for a while.
+
+=== FIX 11 ===
+id: IM0911-0076    kind: Conversation    scene: IM0911 受動者達の会話に割り込む    speaker: Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0911-0074] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji | JP: あ～ぁ、↵また馬鹿話ですか？ | EN: Ahh,↵silly talk again?
+    [IM0911-0075] Kaji -> Gendo / Fuyutsuki | JP: こそこそと何を話してるんですか？↵別のところでやって欲しいですね。 | EN: What are you whispering about? I'd↵like you to do it elsewhere, huh.
+THE ROW:
+    JP: 子供じゃあるまいし、↵もう少し静かに出来ないんですか？
+    EN now: You're not a child. Could you↵not be a little quieter?
+rows after it:
+    [IM0911-0077] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: また、その話ですか？↵飽きもせんと、よう喋りますね…。 | EN: That story again? You never tire↵of it, you sure talk a lot...
+    [IM0911-0078] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 少し、うるさいんですけど。 | EN: You're a bit noisy.
+what is wrong (wrong_meaning): もう少し静かに出来ないんですか is 'Can't you be a little quieter?'. 'Could you not be a little quieter?' can read as asking them not to be quieter.
+second judge: a real but small inaccuracy. JP is 'Can't you be a little quieter?'; 'Could you not be a little quieter?' is understandable but can read as asking them not to be quieter.
+suggested English: You're not a child. Can't you↵be a little quieter?
+
+=== FIX 12 ===
+id: IM0911-0166    kind: Conversation    scene: IM0911 受動者達の会話に割り込む    speaker: Ritsuko -> Gendo / Fuyutsuki
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0911-0164] Gendo -> anyone | JP: …チッ。 | EN: …Tch.
+    [IM0911-0165] Fuyutsuki -> anyone | JP: …何だね。↵君は横から…。 | EN: …What is it. You, from↵the side…
+THE ROW:
+    JP: 私、この二人で話を↵していたかったんですけど。
+    EN now: I wanted to talk with just↵these two, though.
+rows after it:
+    [IM0911-0167] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 私、この二人で話を↵したかったんだけど…。 | EN: I wanted to talk with↵just the two of us, though...
+    [IM0911-0168] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 何です？↵盗み聞きですか？ | EN: What?↵Eavesdropping?
+what is wrong (wrong_meaning): この二人で話をしていたかった means Ritsuko wanted to keep talking just between the two of them (her and her partner). 'with just these two' implies she wanted to talk with two other people.
+second judge: confirmed as a real error. Ritsuko is one of the pair being interrupted and wanted to talk just the two of them; 'with just these two' makes her a third party wanting to talk to two others.
+suggested English: I wanted it to be just↵the two of us talking, though.
+
+=== FIX 13 ===
+id: IM0911-0182    kind: Conversation    scene: IM0911 受動者達の会話に割り込む    speaker: Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0911-0180] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: あぁ？↵構って欲しいんですか？ | EN: Huh?↵Do you want attention?
+    [IM0911-0181] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: あぁ？↵構って欲しいワケ？ | EN: Huh?↵You want attention?
+THE ROW:
+    JP: 話に加わりたいんですか？↵…しょうがないですね。
+    EN now: You want to join the conversation?↵...You're hopeless.
+rows after it:
+    [IM0911-0183] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 話に加わりたいの？↵…しょうがないな。 | EN: You want to join the conversation?↵...You're hopeless.
+    [IM0911-0184] Pen Pen -> anyone | JP: …グヮァ～～～。 | EN: ...Gwaaaah...
+what is wrong (wrong_meaning): …しょうがないですね here is resigned acceptance ('Oh well, I suppose it can't be helped', letting the interrupter join). 'You're hopeless' turns it into an insult.
+second judge: a real but small inaccuracy. しょうがないですね here is resigned acceptance of the interrupter joining; 'You're hopeless' keeps the exasperation but loses the letting-them-join sense.
+suggested English: You want to join the conversation?↵...Oh well, I suppose so.
+
+=== FIX 14 ===
+id: IM0911-0183    kind: Conversation    scene: IM0911 受動者達の会話に割り込む    speaker: Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0911-0181] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: あぁ？↵構って欲しいワケ？ | EN: Huh?↵You want attention?
+    [IM0911-0182] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 話に加わりたいんですか？↵…しょうがないですね。 | EN: You want to join the conversation?↵...You're hopeless.
+THE ROW:
+    JP: 話に加わりたいの？↵…しょうがないな。
+    EN now: You want to join the conversation?↵...You're hopeless.
+rows after it:
+    [IM0911-0184] Pen Pen -> anyone | JP: …グヮァ～～～。 | EN: ...Gwaaaah...
+    [IM0911-0185] Narration | JP: ３人の会話は、↵明るい雰囲気だった。 | EN: The three-way conversation↵had a cheerful atmosphere.
+what is wrong (wrong_meaning): …しょうがないな is resigned acceptance ('Oh well, if you must'), not 'You're hopeless'.
+second judge: a real but small inaccuracy. しょうがないな is resigned 'oh well, if you must'; 'You're hopeless' reads as only a put-down, though the exasperation is kept.
+suggested English: You want to join the conversation?↵...Oh well, if you must.
+
+=== FIX 15 ===
+id: IM0912-0116    kind: Conversation    scene: IM0912 受動者達の情事を邪魔する    speaker: Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0912-0114] Fuyutsuki -> anyone | JP: …い、いや、↵これは違うんだ…。 | EN: …N-no, this isn't what↵it looks like…
+    [IM0912-0115] Ritsuko -> Gendo / Fuyutsuki | JP: …ち、違います！↵私は一方的にやられただけ↵なんです！ | EN: ...N-no! I was just being↵done to one-sidedly!
+THE ROW:
+    JP: …ち、違うわ！↵私は一方的にやられていただけよ！
+    EN now: ...N-no! I was just being↵had my way with, one-sidedly!
+rows after it:
+    [IM0912-0117] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: …あ、あの、これは、演技です。↵そんな事するわけ…、↵…ないじゃないですか。 | EN: ...Ah, um, this is acting.↵There's no way I'd do↵something like that, right?
+    [IM0912-0118] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: …あ、あの、これは、演技。↵私がそんな事するわけ…、↵…ないじゃない。 | EN: ...Ah, um, this is acting.↵There's no way I'd do↵something like that...right?
+what is wrong (typo): 'I was just being had my way with' is ungrammatical; the Japanese says Ritsuko was only on the receiving end, one-sidedly.
+suggested English: ...N-no! It was all one-sided,↵I was just on the receiving end!
+
+=== FIX 16 ===
+id: IM0912-0136    kind: Conversation    scene: IM0912 受動者達の情事を邪魔する    speaker: Rei -> anyone
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0912-0134] Shinji -> anyone | JP: …た、助かった。 | EN: …S-saved.
+    [IM0912-0135] Asuka -> anyone | JP: …よかった、↵…危ないトコだった。 | EN: …Thank goodness,↵…that was close.
+THE ROW:
+    JP: …助かったわ。
+    EN now: ...That was a help.
+rows after it:
+    [IM0912-0137] Misato -> anyone | JP: あ～ん、助かった…。 | EN: Ahh, saved…
+    [IM0912-0138] Gendo -> anyone | JP: …助かった。 | EN: …Saved.
+what is wrong (wrong_meaning): 助かったわ here is relief at being rescued from the situation ('I'm saved'), like the other speakers' lines. 'That was a help' reads as thanking someone for assistance.
+second judge: a real but small inaccuracy. 助かったわ is relief at being rescued, like the other speakers' 'saved'; 'That was a help' reads more like thanks for assistance, but the point survives.
+suggested English: ...I'm saved.
+
+=== FIX 17 ===
+id: IM0913-0071    kind: Conversation    scene: IM0913 受動者達の険悪な会話に割り込む    speaker: Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0913-0069] Fuyutsuki -> anyone | JP: 何を話している？ | EN: What are you talking about?
+    [IM0913-0070] Ritsuko -> Gendo / Fuyutsuki | JP: 何を話しておられるんですか？ | EN: What are you talking about?
+THE ROW:
+    JP: 何を話してるのかしら？
+    EN now: I wonder what they're↵talking about?
+rows after it:
+    [IM0913-0072] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: あら、↵何を話してるんですか？ | EN: Oh, what are you↵talking about?
+    [IM0913-0073] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: あら、↵何の話？ | EN: Oh, what's this about?
+what is wrong (wrong_meaning): Ritsuko is addressing the two people arguing ('what are you talking about, I wonder?'). The English 'what they're talking about' turns it into a remark about third parties instead of a question to them.
+second judge: a real but small inaccuracy. Ritsuko is addressing the arguing pair (かしら softening a question to them); 'what they're talking about' makes it a remark about third parties, though musing aloud is a possible reading.
+suggested English: I wonder what you're↵talking about?
+
+=== FIX 18 ===
+id: IM0915-0051    kind: Conversation    scene: IM0915 受動者達の業務会話に割り込む    speaker: Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0915-0049] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 私語が多いですよね…。 | EN: There's a lot of chatter, huh...
+    [IM0915-0050] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 仕事中なのにさ、↵喋ってばっかりだね。 | EN: You're on the clock, yet↵you're doing nothing but chatting.
+THE ROW:
+    JP: お喋りばっかり。↵私達子供には説教するくせに、↵大人って勝手！
+    EN now: All talk. Lecturing us↵children while they're at it.↵Adults are so selfish!
+rows after it:
+    [IM0915-0052] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: ちょっと、声うるさい。↵それと、ワザとらしい言い方↵やめたら？ | EN: Hey, you're loud.↵And how about you drop the↵put-on way of talking?
+    [IM0915-0053] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 言う事が大袈裟ですね。↵何の話かと思ったわ。 | EN: You put it so dramatically.↵I wondered what it was about.
+what is wrong (wrong_meaning): 説教するくせに means 'even though they lecture us kids' (hypocrisy: adults chat while scolding children for it). 'while they're at it' says they lecture in addition, losing the point.
+second judge: a real but small inaccuracy. 説教するくせに means 'even though they lecture us kids' (hypocrisy); 'while they're at it' loses that link, though 'adults are selfish' still lands.
+suggested English: All talk. And they lecture↵us kids about it.↵Adults are so selfish!
+
+=== FIX 19 ===
+id: IM0915-0067    kind: Conversation    scene: IM0915 受動者達の業務会話に割り込む    speaker: Kaji -> Gendo / Fuyutsuki
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0915-0065] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji | JP: さっきから、↵私語が多いんじゃないですか？ | EN: Isn't there a lot of chatter↵for a while now?
+    [IM0915-0066] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: おい、さっきから↵私語が多いんじゃないのか？ | EN: Hey, aren't you two chatting↵a lot over there?
+THE ROW:
+    JP: そんな事、いちいち話す事でも↵ないでしょうに…。
+    EN now: That's not something to talk about↵one by one, though...
+rows after it:
+    [IM0915-0068] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 邪魔だよ。↵いちいち話す事でもないだろうに。 | EN: You're in the way. It's hardly↵worth stopping to talk about.
+    [IM0915-0069] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: んも～、↵少し騒がしいんとちゃいますか？ | EN: Come on~,↵aren't you being a bit noisy?
+what is wrong (wrong_meaning): いちいち話す事でもない means 'it's not something you need to bother discussing'. 'talk about one by one' misreads いちいち literally.
+second judge: a real but small inaccuracy. いちいち話す事でもない means 'it's not worth bothering to talk about'; 'talk about one by one' is a garbled literal reading, though the dismissive gist is guessable.
+suggested English: That's hardly worth↵going on about, though...
+
+=== FIX 20 ===
+id: IM0917-0066    kind: Conversation    scene: IM0917 受動者に「誰を見てる？」    speaker: Misato -> Gendo / Fuyutsuki
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0917-0064] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: …誰を見ているんですか。 | EN: ...Who are you looking at.
+    [IM0917-0065] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: …誰を見てるの。 | EN: ...Who are you looking at.
+THE ROW:
+    JP: へぇ、これはまた…。↵一体、誰を見ているんですか？
+    EN now: Well now, this again…↵Just who are you looking at?
+rows after it:
+    [IM0917-0067] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: へぇ、こりゃまた…。↵一体誰を見ているのかしらね？ | EN: Oh, well now...↵Just who could you be looking at?
+    [IM0917-0068] Gendo -> anyone | JP: …フン、何を見ている。 | EN: …Hmph, what are you↵looking at.
+what is wrong (wrong_meaning): これはまた is an exclamation of surprise ('well, well'), not 'again'. 'this again' implies it happened before.
+second judge: a real but small inaccuracy. これはまた is a 'well, well' exclamation of surprise; 'this again' wrongly implies a repeat occurrence.
+suggested English: Well, well…↵Just who are you looking at?
+
+=== FIX 21 ===
+id: IM0917-0132    kind: Conversation    scene: IM0917 受動者に「誰を見てる？」    speaker: Kaworu -> anyone
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM0917-0130] Toji -> anyone | JP: いや、その、↵そんな事なくって…。↵あの～、まいったな…。 | EN: No, um, it's not that…↵Ugh, this is awkward…
+    [IM0917-0131] Kensuke -> anyone | JP: いえっ、いえ、↵見てなんか…、あの…。 | EN: No, no,↵I wasn't looking… um…
+THE ROW:
+    JP: 僕は、僕はその…、↵見てる、なんて…。
+    EN now: I, I was, um…↵looking, well…
+rows after it:
+    [IM0917-0133] Pen Pen -> anyone | JP: …グヮァ～～～。 | EN: ...Gwaaaah...
+    [IM0917-0134] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 何の用ですか…？ | EN: What do you want...?
+what is wrong (wrong_meaning): 見てる、なんて is a flustered denial ('Me, looking? Hardly...'). The English 'I was... looking' reads as an admission.
+second judge: a real but small inaccuracy. 見てる、なんて… is a flustered denial ('me, looking? as if...'); 'I was... looking' reads as an admission, though the fluster is kept.
+suggested English: I, I wasn't, um…↵looking or anything…
+
+=== FIX 22 ===
+id: IM1004-0013    kind: Conversation    scene: IM1004     speaker: Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM1004-0011] Ritsuko -> Gendo / Fuyutsuki | JP: そういえば、先日の↵浅間山地震研究所から、↵被害報告書が届いております。 | EN: Come to think of it, a damage↵report has arrived from the$n↵Mt. Asama Seismic Research↵Institute the other day.
+    [IM1004-0012] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 先日の戦闘の後始末、↵お金の事で、色々モメそうだわ。 | EN: Cleaning up after the other↵day's battle looks set to cause↵a lot of friction over money.
+THE ROW:
+    JP: そういえば、先日の浅間山地震↵研究所から、被害報告書が↵届いてますね。…機材の弁償ですか。
+    EN now: Come to think of it, a↵damage report arrived the↵other day from the Mt. Asama$nSeismology Institute.↵...Equipment compensation?
+rows after it:
+    [IM1004-0014] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 温泉行きたいな～。↵老舗旅館と温泉…。↵休み欲しいな…。 | EN: I want to go to a hot spring~.↵A long-established inn and a hot↵spring... I want a day off...
+    [IM1004-0015] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji | JP: そういえば、先日の↵浅間山地震研究所の周辺は、↵温泉街だったそうですね。 | EN: Come to think of it, the↵area around the Mt. Asama↵Seismology Institute the other$nday was apparently a↵hot-spring town, huh.
+what is wrong (wrong_meaning): As in IM1004-0011, 先日の modifies the institute and the report has now arrived (届いてますね); the English says the report arrived the other day.
+second judge: a real but small inaccuracy. 先日の modifies the institute and the report has just come in; the English says the report arrived the other day, a small timing slip.
+suggested English: Come to think of it, a damage↵report's come in from the↵Mt. Asama Seismology$nInstitute from the other day.↵...Equipment compensation?
+
+=== FIX 23 ===
+id: IM1004-0018    kind: Conversation    scene: IM1004     speaker: Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM1004-0016] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: たまには、慰安旅行で温泉でも↵行けりゃあなぁ。 | EN: It'd be nice to go to a hot spring↵on a company retreat now and then.
+    [IM1004-0017] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji | JP: そういえば、地震研究所の後始末、↵誰が行くんですかね？ | EN: Come to think of it, who's going↵to handle the cleanup at the↵seismology institute, I wonder?
+THE ROW:
+    JP: 今度の戦闘の後始末、↵みんな行きたがってるんだ。↵なぜって、近くに温泉があるからさ。
+    EN now: Everyone wants the cleanup↵after the next battle. Why?↵There's a hot spring nearby.
+rows after it:
+    [IM1004-0019] Kaji -> Gendo / Fuyutsuki | JP: しかし、今回の戦闘は、子供には↵激務だったんじゃないですか。$n↵浅間山なら、温泉にでも連れて↵行けばよかったでしょうに。 | EN: Still, wasn't this battle↵grueling labor for a child?$n↵At Mt. Asama, you could at least↵have taken them to a hot spring.
+    [IM1004-0020] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: この間の浅間山での戦闘終了後、↵他のスタッフは温泉に行った↵らしいね。 | EN: After the battle at Mt. Asama↵the other day, the other staff↵apparently went to a hot spring.
+what is wrong (wrong_meaning): 今度の戦闘の後始末 here refers to the cleanup after this recent battle (the Mt. Asama one, near the hot springs); the English says 'the next battle', a battle that has not happened yet.
+second judge: a real but small inaccuracy. 今度の戦闘 here is the recent Mt. Asama battle (near the hot springs, per the surrounding rows); 'the next battle' points to a future battle, a small-talk slip.
+suggested English: Everyone wants the cleanup↵after this last battle. Why?↵There's a hot spring nearby.
+
+=== FIX 24 ===
+id: IM1007-0027    kind: Conversation    scene: IM1007     speaker: Kaji -> Gendo / Fuyutsuki
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM1007-0025] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Kensuke / Kaworu / Pen Pen | JP: やっぱΑΤの高さは重要だよ。↵パイロット以外のヤツにもね。 | EN: A high AT really is important.↵For people other than pilots too.
+    [IM1007-0026] Aoba -> Toji | JP: そういえば、ΑΤはどう？↵君も実験が近いからね。 | EN: Come to think of it,↵how's your AT? Your↵experiment is coming up too.
+THE ROW:
+    JP: そうそう、ここに来て↵エヴァ参号機とは思わぬ収穫ですな。
+    EN now: Oh yes, coming here and↵getting Eva Unit-03 is↵an unexpected windfall.
+rows after it:
+    [IM1007-0028] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Kensuke / Kaworu / Pen Pen | JP: そうそう、ここに来て↵エヴァ参号機を譲り受けるとはね。↵こちらも、思わぬ収穫だよな。 | EN: To think we'd take delivery of↵Unit-03 now. An unexpected↵gain for us too.
+    [IM1007-0029] Kaji -> Toji | JP: トウジくん、不安かい…？↵まあとにかく、ΑΤを上げておけば↵何とか大丈夫さ。 | EN: Toji, are you anxious…? Well,↵anyway, if you raise your↵AT, you'll be okay somehow.
+what is wrong (wrong_meaning): ここに来て means 'at this point / now'. The English reads it literally as 'coming here and getting Eva Unit-03'. The sibling row IM1007-0028 gets it right with 'now'.
+second judge: a real but small inaccuracy. ここに来て means 'at this point/now'; 'coming here and getting' is overly literal but the windfall of Unit-03 is clear.
+suggested English: Oh yes, getting Eva Unit-03↵at this point is↵an unexpected windfall.
+
+=== FIX 25 ===
+id: IM1008-0027    kind: Conversation    scene: IM1008     speaker: Hikari -> Toji
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM1008-0025] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 私、クラスメイトが↵エヴァのパイロットだなんて…、↵何か、変な感じです。 | EN: Having a classmate be↵an Eva pilot... somehow↵it's a strange feeling.
+    [IM1008-0026] Hikari -> Shinji / Asuka / Rei / Hikari / Kensuke / Kaworu / Pen Pen | JP: 私、クラスメイトが↵エヴァのパイロットだなんて…、↵何か、変な感じ…。 | EN: A classmate being an Eva pilot...↵somehow it's a strange feeling...
+THE ROW:
+    JP: 鈴原がパイロットかぁ。↵これから学校、なかなか来られなく↵なるんだよね…。
+    EN now: Suzuhara's a pilot, huh.↵He won't be able to come to school↵much from now on…
+rows after it:
+    [IM1008-0028] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: みんな、ΑΤ上げろ上げろって↵言いますけど…。↵やっぱ、ΑΤって大事なんですか？ | EN: Everyone says raise your AT, raise↵it... Is AT really that important?
+    [IM1008-0029] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: みんな、ΑΤ上げろ上げろって↵言うけどな…。↵やっぱ、ΑΤって大事なんか？ | EN: Everyone says raise your AT, raise↵it... Is AT really that important?
+what is wrong (wrong_meaning): Hikari says this to Toji himself: 'So you're a pilot. You won't be able to come to school much from now on.' The English uses 'He won't be able to come', as if she were speaking about him to someone else.
+second judge: a real but small inaccuracy. Hikari is speaking to Toji (来られなくなるんだよね addresses him); 'He won't be able' shifts the addressee, though the same person is meant.
+suggested English: So you're a pilot, Suzuhara.↵You won't be able to come to↵school much from now on…
+
+=== FIX 26 ===
+id: IM1010-0022    kind: Conversation    scene: IM1010     speaker: Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM1010-0020] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: とても、疲れてるみたいですね。↵何か大変な事でも起きたんですか？ | EN: They look very tired, huh.↵Did something serious happen?
+    [IM1010-0021] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: さっき、ネルフのスタッフの人を↵見たわ。$n↵みんな、疲れてるみたいでね、↵何か…あったのかしら？ | EN: I saw some of the NERV staff↵just now.$n↵They all looked worn out.↵Has something... happened?
+THE ROW:
+    JP: そないいえば、↵最近寝とらんのじゃないですか？$n↵何かこう、↵疲れが顔に出とるようですけど。
+    EN now: Come to think of it, haven't↵you not been sleeping lately?$n↵The fatigue seems to be↵showing on your face.
+rows after it:
+    [IM1010-0023] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 何か、ガッコが一番平和なんかなー。 | EN: Somehow, school might be the↵most peaceful place, huh.
+    [IM1010-0024] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: そういえば何か、最近大変な事が↵あったみたいですね。 | EN: Come to think of it,↵seems something serious↵happened lately, huh.
+what is wrong (typo): The Japanese asks 'Haven't you been sleeping lately?'. The English double negative, 'haven't you not been sleeping', is ungrammatical and confusing.
+suggested English: Come to think of it, haven't↵you been sleeping lately?$n↵The fatigue seems to be↵showing on your face.
+
+=== FIX 27 ===
+id: IM1016-0004    kind: Conversation    scene: IM1016     speaker: Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM1016-0002] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: それにしても、↵ファーストって大事にされてますね。↵あの子に何があるんですか？ | EN: But still, the First sure↵is treasured, huh. What's↵so special about that kid?
+    [IM1016-0003] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: ファーストって↵ひいきされてるわね。 | EN: The First sure gets↵favored.
+THE ROW:
+    JP: そういえば、何か任務を↵言い渡されると聞いていますが。↵まだ、いいんですか？
+    EN now: Come to think of it, I heard↵you'll be handed some mission.↵Is it still not time yet?
+rows after it:
+    [IM1016-0005] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 私、明日か明後日、↵何か…任務があるみたいなの。 | EN: Tomorrow or the day after, I↵seem to have some...mission.
+    [IM1016-0006] Misato -> Gendo / Fuyutsuki | JP: そういえば、専用ゲートの準備は↵済んでおりますが…。↵まだ荷物は到着しないんですか？ | EN: Come to think of it, the↵dedicated gate preparations$n↵are complete, but… Has the↵cargo still not arrived?
+what is wrong (wrong_meaning): Rei says she has heard that she will be given a mission and asks whether she is still not needed yet (compare IM1016-0005). The English says the listener ("you") will be handed the mission.
+second judge: confirmed as a real error. Rei says she has heard she will be given a mission and asks if it is still not time (her parallel line to the children, IM1016-0005, says the mission is hers); the English assigns the mission to the listener.
+suggested English: Come to think of it, I heard↵I'll be handed some mission.↵Is it still not time yet?
+
+=== FIX 28 ===
+id: IM1023-0017    kind: Conversation    scene: IM1023     speaker: Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM1023-0015] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji | JP: 最近、天体望遠鏡が売れてますね。↵きっと、流星群が↵近づいているからなんでしょうね。 | EN: Lately, astronomical telescopes↵are selling, huh. Surely↵it's because the meteor$nshower is approaching.
+    [IM1023-0016] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 最近、天体望遠鏡が売れてるん↵だって。きっと、流星群が↵近づいているからなんだろうね。 | EN: Telescopes are selling well↵lately. Surely because a↵meteor shower's approaching.
+THE ROW:
+    JP: そういえば、流星群が見れるのは↵何日後でしたっけ？$n↵ジオフロントからも↵星が見えればいいですよね。
+    EN now: Come to think of it, how↵many days until we can see↵the meteor shower again?$n↵It'd be nice if we could see the↵stars from the Geofront too, huh.
+rows after it:
+    [IM1023-0018] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: そういえば、流星群が見れるのは↵何日後だったっけ？↵新聞に載ってるかな？ | EN: Come to think of it, how many days↵until the meteor shower again?↵Wonder if it's in the paper?
+    [IM1023-0019] Kaji -> Gendo / Fuyutsuki | JP: そういや、ここ最近夜に↵雨が降りませんね。↵夜中には星が綺麗に見えますよ。 | EN: Come to think of it, it hasn't↵rained at night lately. Late at↵night the stars look beautiful.
+what is wrong (wrong_meaning): でしたっけ means "what was it again?" (Aoba is trying to remember the date). The English says "until we can see the meteor shower again", which suggests the shower is being seen a second time.
+second judge: a real but small inaccuracy. でしたっけ is 'what was it again?'; placing 'again' after 'meteor shower' makes it read like a repeat showing.
+suggested English: Come to think of it, how many↵days until we can see the↵meteor shower, again?$n↵It'd be nice if we could see the↵stars from the Geofront too, huh.
+
+=== FIX 29 ===
+id: IM1023-0018    kind: Conversation    scene: IM1023     speaker: Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM1023-0016] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 最近、天体望遠鏡が売れてるん↵だって。きっと、流星群が↵近づいているからなんだろうね。 | EN: Telescopes are selling well↵lately. Surely because a↵meteor shower's approaching.
+    [IM1023-0017] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji | JP: そういえば、流星群が見れるのは↵何日後でしたっけ？$n↵ジオフロントからも↵星が見えればいいですよね。 | EN: Come to think of it, how↵many days until we can see↵the meteor shower again?$n↵It'd be nice if we could see the↵stars from the Geofront too, huh.
+THE ROW:
+    JP: そういえば、流星群が見れるのは↵何日後だったっけ？↵新聞に載ってるかな？
+    EN now: Come to think of it, how many days↵until the meteor shower again?↵Wonder if it's in the paper?
+rows after it:
+    [IM1023-0019] Kaji -> Gendo / Fuyutsuki | JP: そういや、ここ最近夜に↵雨が降りませんね。↵夜中には星が綺麗に見えますよ。 | EN: Come to think of it, it hasn't↵rained at night lately. Late at↵night the stars look beautiful.
+    [IM1023-0020] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: そういや、↵ここ最近夜に雨が降らないな。↵夜中、すみずみまで星が見られるよ。 | EN: Come to think of it, it↵hasn't rained at night$n↵lately. You can see stars↵all across the sky at night.
+what is wrong (wrong_meaning): だったっけ means "what was it again?" (recalling the date). The English "until the meteor shower again" suggests it is a repeat showing.
+second judge: a real but small inaccuracy. だったっけ is 'what was it again?'; 'until the meteor shower again?' reads like a repeat showing.
+suggested English: Come to think of it, how many↵days till the meteor shower,↵again? Wonder if it's in the paper?
+
+=== FIX 30 ===
+id: IM1036-0009    kind: Conversation    scene: IM1036     speaker: Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM1036-0007] Fuyutsuki -> anyone | JP: 音楽でも聴いて、↵ゆっくりする時間が欲しいね。↵今の生活には潤いがない…。 | EN: I'd like time to relax↵and listen to music. This↵life lacks warmth…
+    [IM1036-0008] Ritsuko -> Gendo / Fuyutsuki | JP: サードがもう少し↵精神的に強くなれば…。↵何か趣味でもあればいいのですが…。 | EN: If only the Third were a little↵stronger in spirit…. A hobby↵would do him good….
+THE ROW:
+    JP: 何か自分の心を落ち着かせる↵趣味があったら、↵私もずいぶん楽なんだけど。
+    EN now: If I had a hobby that calmed↵my heart, I'd have↵a much easier time of it.
+rows after it:
+    [IM1036-0010] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 私、小さい頃に↵オルガンやってたんです。↵今は弾きたくてもピアニカくらい…。 | EN: I used to play the organ when I↵was little. Now, even if I want↵to, it's just the melodica...
+    [IM1036-0011] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 私、小さい頃に↵オルガンやってたのよ。↵今は弾きたくてもピアニカくらい…。 | EN: I used to play the organ when I↵was little. Now, even if I want↵to, it's just the melodica...
+what is wrong (wrong_meaning): The Japanese says things would be much easier for Ritsuko if someone (in context Shinji, as in her line IM1036-0008) had a hobby that calmed him. The English has Ritsuko wish she herself had such a hobby.
+second judge: a real but small inaccuracy. 私も…楽なんだけど ('it'd make things easier for me too') and the parallel line about the Third suggest the hobby is for someone else, not Ritsuko; the JP is somewhat ambiguous, so not confirmed.
+suggested English: If he had a hobby that↵calmed him down, it'd make↵things much easier for me.
+
+=== FIX 31 ===
+id: IM1039-0015    kind: Conversation    scene: IM1039     speaker: Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [IM1039-0013] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 最近の女の子のスカートは、↵短すぎるよね。↵もう、バカみたいだよ。$n↵こっちは見るつもりもないのに、↵まるで覗くなといわんばかりに↵スカート押さえたりしてサ。 | EN: Girls' skirts these days are↵too short.↵It's just ridiculous.$n↵I've got no intention of looking,↵yet they hold their skirts↵down as if to say 'don't peek.'
+    [IM1039-0014] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji | JP: まいりましたよ、↵女性職員に叩かれて…。$n↵転んだ時にスカートの下見たって↵思われたみたいなんです。 | EN: I was in trouble, hit by a female↵staff member...$n↵When I fell, she seemed to think↵I looked under her skirt.
+THE ROW:
+    JP: まいったな、女性職員に叩かれて…。$n↵転んだ時にスカートの下見たって↵思われたみたいなんだ。
+    EN now: What a mess, getting hit↵by a female staffer...$n↵Seems she thought I looked up her↵skirt when she tripped and fell.
+rows after it:
+    [IM1039-0016] Kaji -> Gendo / Fuyutsuki | JP: それにしても今日は風が強いですね。↵明日もこんな調子ですかね。 | EN: Even so, the wind sure is↵strong today. Will tomorrow↵be like this too, I wonder.
+    [IM1039-0017] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: それにしても今日は風が強いな。↵明日もこんな調子なのかな？ | EN: Still, it's windy today. Wonder↵if tomorrow will be like this too?
+what is wrong (wrong_meaning): The Japanese most naturally has Aoba being the one who fell (as the English of IM1039-0014 renders the same line). The English says the female staffer tripped and fell.
+second judge: a real but small inaccuracy. 転んだ時に most naturally means when Aoba fell (as the sibling row renders it); the English has the staffer fall, though the accusation of peeking is kept.
+suggested English: What a mess, getting hit↵by a female staffer...$n↵Seems she thought I looked up her↵skirt when I tripped and fell.
+
+=== FIX 32 ===
+id: BT0003-0040    kind: Battle conversation    scene: BT0003 尋ねる    speaker: Rei
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [BT0003-0038] Shinji | JP: 実は僕も気にしてるんだ。↵大丈夫なのかなって…。 | EN: Actually I'm worried too.↵Wondering if it's okay…
+    [BT0003-0039] Asuka | JP: いよいよヤバイかも…。↵あ～ん、どうにかしてェ。 | EN: Might really be in↵trouble now… Ahh, do↵something!
+THE ROW:
+    JP: そろそろ活動限界かもしれない。
+    EN now: Might be nearing the↵activity limit.
+rows after it:
+    [BT0003-0041] Toji | JP: もう、ヤバイんと違うか…？↵はよ、カタつけたいところやわ。 | EN: Isn't this bad now…?↵I'd like to wrap it up↵quick.
+    [BT0003-0042] Kaworu | JP: 思ったより、ひどい状態だよ。↵仕方ない、僕がそうして↵しまったんだし…。 | EN: Worse shape than I↵thought. Can't help it,↵I did this myself…
+what is wrong (wrong_term): 活動限界 is the established term 'activation limit'; the English says 'activity limit'.
+suggested English: Might be nearing the↵activation limit.
+
+=== FIX 33 ===
+id: BT0017-0006    kind: Battle conversation    scene: BT0017     speaker: Narration
+limits: lines of at most 34 columns; at most 3 lines on a page; new page with $n
+rows before it:
+    [BT0017-0004] Narration | JP: 参号機のアンビリカルケーブルの↵残りが無くなりました。 | EN: Unit-03 is out of↵umbilical cable.
+    [BT0017-0005] Narration | JP: 四号機のアンビリカルケーブルの↵残りが無くなりました。 | EN: Unit-04 is out of↵umbilical cable.
+THE ROW:
+    JP: エヴァ両機のアンビリカル↵ケーブルの残りが無くなりました。
+    EN now: Both Evas is out of↵umbilical cable.
+rows after it:
+    [BT0017-0007] Narration | JP: ケーブルを切断しますか？↵切断後は内部電源が減少します。↵０になると活動停止です。 | EN: Sever the cable? After↵severing, internal power↵drops. At 0, you shut down.
+    [BT0017-0008] Maya | JP: エヴァ初号機のアンビリカル↵ケーブル、切断しました。 | EN: Eva Unit-01 umbilical cable↵severed.
+what is wrong (typo): Subject-verb agreement error: 'Both Evas is out of umbilical cable.'
+suggested English: Both Evas are out of↵umbilical cable.
+
+=== FIX 34 ===
+id: DB-01-10    kind: NERV database    scene: DB01 人類補完計画の内容：一般情報    speaker: -
+limits: lines of at most 42 columns; at most 6 lines on a page; new page with $n
+THE ROW:
+    JP: 人類補完計画の内容：一般情報↵情報コード：ＣＤＹＥ７ＰＦ２↵↵　Ｅ計画、アダム計画と並ぶネルフの三大↵計画の一つで、ゼーレがもっとも重要視する↵ものである。
+    EN now: Human Instrumentality Project: General↵Info Info Code: ＣＤＹＥ７ＰＦ２↵$n　One of NERV's three great projects↵alongside the E Project and the Adam↵Project, and the one SEELE values most.
+what is wrong (typo): The header is broken so that it reads 'Human Instrumentality Project: General' followed by a line 'Info Info Code:', a visible doubled 'Info' the player will notice. The Japanese header is the normal 'General Info / Info Code' pair.
+suggested English: Human Instrumentality Project: General Info↵Info Code: ＣＤＹＥ７ＰＦ２↵$n　One of NERV's three great projects↵alongside the E Project and the Adam↵Project, and the one SEELE values most.

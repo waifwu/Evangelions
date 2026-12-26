@@ -1,0 +1,418 @@
+=== FINDING 1 ===
+id: IM0003-0190    kind: Conversation    scene: IM0003 尋ねる    speaker: Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+rows before it:
+    [IM0003-0188b] Maya -> Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何をしたい気分なの？ | EN: I feel wonderful.↵But I'm nervous, too...↵It's all so exciting.
+    [IM0003-0189] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji | JP: 今、何をされたい気分なので↵しょうか？ | EN: What kind of thing do you↵feel like having done to↵you right now?
+THE ROW:
+    JP: 今、何をしたい気分なのかな？
+    EN: I feel like I'm about to let↵my true feelings slip out.
+rows after it:
+    [IM0003-0191] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji | JP: 今、何をされたい気分ですか？ | EN: What kind of thing do you↵feel like having done to you?
+    [IM0003-0192] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何をしたい気分なのかな？ | EN: I have this strange feeling.↵It's probably not a good thing...↵Feeling this way...
+first reviewer says (misaligned, confidence high): JP: Hyuga asks what the listener feels like doing now. EN is a reply about letting true feelings slip.
+first reviewer's suggested English: What do you feel like↵doing right now?
+
+=== FINDING 2 ===
+id: IM0003-0191    kind: Conversation    scene: IM0003 尋ねる    speaker: Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+rows before it:
+    [IM0003-0189] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji | JP: 今、何をされたい気分なので↵しょうか？ | EN: What kind of thing do you↵feel like having done to↵you right now?
+    [IM0003-0190] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何をしたい気分なのかな？ | EN: I feel like I'm about to let↵my true feelings slip out.
+THE ROW:
+    JP: 今、何をされたい気分ですか？
+    EN: What kind of thing do you↵feel like having done to you?
+rows after it:
+    [IM0003-0192] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何をしたい気分なのかな？ | EN: I have this strange feeling.↵It's probably not a good thing...↵Feeling this way...
+    [IM0003-0193] Kaji -> Gendo / Fuyutsuki | JP: 今、何をされたい気分ですかな？ | EN: What kind of things do you↵feel like having done to you?
+first reviewer says (wrong_meaning, confidence high): JP 何をされたい気分 is honorific される toward superiors: 'What would you like to do now?'. EN reads it as passive: 'what do you feel like having done to you'.
+first reviewer's suggested English: What would you like↵to do right now?
+
+=== FINDING 3 ===
+id: IM0003-0192    kind: Conversation    scene: IM0003 尋ねる    speaker: Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+rows before it:
+    [IM0003-0190] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何をしたい気分なのかな？ | EN: I feel like I'm about to let↵my true feelings slip out.
+    [IM0003-0191] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji | JP: 今、何をされたい気分ですか？ | EN: What kind of thing do you↵feel like having done to you?
+THE ROW:
+    JP: 今、何をしたい気分なのかな？
+    EN: I have this strange feeling.↵It's probably not a good thing...↵Feeling this way...
+rows after it:
+    [IM0003-0193] Kaji -> Gendo / Fuyutsuki | JP: 今、何をされたい気分ですかな？ | EN: What kind of things do you↵feel like having done to you?
+    [IM0003-0194] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何をしたい気分かな？ | EN: What do you feel like↵doing right now?
+first reviewer says (misaligned, confidence high): JP: Aoba asks what the listener feels like doing now. EN is a reply about having a strange feeling.
+first reviewer's suggested English: What do you feel like↵doing right now?
+
+=== FINDING 4 ===
+id: IM0003-0193    kind: Conversation    scene: IM0003 尋ねる    speaker: Kaji -> Gendo / Fuyutsuki
+rows before it:
+    [IM0003-0191] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji | JP: 今、何をされたい気分ですか？ | EN: What kind of thing do you↵feel like having done to you?
+    [IM0003-0192] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何をしたい気分なのかな？ | EN: I have this strange feeling.↵It's probably not a good thing...↵Feeling this way...
+THE ROW:
+    JP: 今、何をされたい気分ですかな？
+    EN: What kind of things do you↵feel like having done to you?
+rows after it:
+    [IM0003-0194] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何をしたい気分かな？ | EN: What do you feel like↵doing right now?
+    [IM0003-0195] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 今、何をしたい気分なんですか？ | EN: I feel like I want to be held...↵My heart is racing.↵It's a bit embarrassing.
+first reviewer says (wrong_meaning, confidence high): JP 何をされたい気分ですかな is honorific される toward Gendo/Fuyutsuki: 'What would you like to do now?'. EN reads it as passive: 'what do you feel like having done to you'.
+first reviewer's suggested English: And what would you like↵to do right now?
+
+=== FINDING 5 ===
+id: IM0003-0195    kind: Conversation    scene: IM0003 尋ねる    speaker: Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+rows before it:
+    [IM0003-0193] Kaji -> Gendo / Fuyutsuki | JP: 今、何をされたい気分ですかな？ | EN: What kind of things do you↵feel like having done to you?
+    [IM0003-0194] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何をしたい気分かな？ | EN: What do you feel like↵doing right now?
+THE ROW:
+    JP: 今、何をしたい気分なんですか？
+    EN: I feel like I want to be held...↵My heart is racing.↵It's a bit embarrassing.
+rows after it:
+    [IM0003-0196] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何をしたい気分なの？ | EN: I want to be held tight...↵My heart is pounding.↵It's... kind of embarrassing.
+    [IM0003-0197] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 今、何したい気分ですか？ | EN: What do you feel like↵doing right now?
+first reviewer says (misaligned, confidence high): JP: Hikari asks what the listener feels like doing now. EN is a reply about wanting to be held.
+first reviewer's suggested English: What do you feel like↵doing right now?
+
+=== FINDING 6 ===
+id: IM0003-0196    kind: Conversation    scene: IM0003 尋ねる    speaker: Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+rows before it:
+    [IM0003-0194] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何をしたい気分かな？ | EN: What do you feel like↵doing right now?
+    [IM0003-0195] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 今、何をしたい気分なんですか？ | EN: I feel like I want to be held...↵My heart is racing.↵It's a bit embarrassing.
+THE ROW:
+    JP: 今、何をしたい気分なの？
+    EN: I want to be held tight...↵My heart is pounding.↵It's... kind of embarrassing.
+rows after it:
+    [IM0003-0197] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 今、何したい気分ですか？ | EN: What do you feel like↵doing right now?
+    [IM0003-0198] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何したい気分なん？ | EN: What're you in the mood↵to do right now?
+first reviewer says (misaligned, confidence high): JP: Hikari asks what the listener feels like doing now. EN is a reply about wanting to be held tight.
+first reviewer's suggested English: What do you feel like↵doing right now?
+
+=== FINDING 7 ===
+id: IM0003-0199    kind: Conversation    scene: IM0003 尋ねる    speaker: Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+rows before it:
+    [IM0003-0197] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 今、何したい気分ですか？ | EN: What do you feel like↵doing right now?
+    [IM0003-0198] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何したい気分なん？ | EN: What're you in the mood↵to do right now?
+THE ROW:
+    JP: 今、何をしたい気分ですか？
+    EN: I-I have this...↵strange feeling.↵I wish I knew what to do.
+rows after it:
+    [IM0003-0200] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何をしたい気分なの？ | EN: I-I have this... strange↵feeling. I wish I could↵do something about it.
+    [IM0003-0201] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 今、何をしたい気分ですか？ | EN: It's a strange... feeling↵like nothing I've ever↵experienced before.
+first reviewer says (misaligned, confidence high): JP: Kensuke asks what the listener feels like doing now. EN is a reply about having a strange feeling.
+first reviewer's suggested English: What do you feel like↵doing right now?
+
+=== FINDING 8 ===
+id: IM0003-0200    kind: Conversation    scene: IM0003 尋ねる    speaker: Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+rows before it:
+    [IM0003-0198] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何したい気分なん？ | EN: What're you in the mood↵to do right now?
+    [IM0003-0199] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 今、何をしたい気分ですか？ | EN: I-I have this...↵strange feeling.↵I wish I knew what to do.
+THE ROW:
+    JP: 今、何をしたい気分なの？
+    EN: I-I have this... strange↵feeling. I wish I could↵do something about it.
+rows after it:
+    [IM0003-0201] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 今、何をしたい気分ですか？ | EN: It's a strange... feeling↵like nothing I've ever↵experienced before.
+    [IM0003-0202] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何をしたい気分なの？ | EN: It's a strange... feeling↵like nothing I've ever$n↵experienced before. I wonder↵if you'd understand...
+first reviewer says (misaligned, confidence high): JP: Kensuke asks what the listener feels like doing now. EN is a reply about having a strange feeling.
+first reviewer's suggested English: What do you feel like↵doing right now?
+
+=== FINDING 9 ===
+id: IM0003-0201    kind: Conversation    scene: IM0003 尋ねる    speaker: Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+rows before it:
+    [IM0003-0199] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 今、何をしたい気分ですか？ | EN: I-I have this...↵strange feeling.↵I wish I knew what to do.
+    [IM0003-0200] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何をしたい気分なの？ | EN: I-I have this... strange↵feeling. I wish I could↵do something about it.
+THE ROW:
+    JP: 今、何をしたい気分ですか？
+    EN: It's a strange... feeling↵like nothing I've ever↵experienced before.
+rows after it:
+    [IM0003-0202] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何をしたい気分なの？ | EN: It's a strange... feeling↵like nothing I've ever$n↵experienced before. I wonder↵if you'd understand...
+    [IM0003-0203] Pen Pen -> anyone | JP: クゥァ～。$m↵ペンペンは、$bの↵欲望を伺っている。 | EN: Kwaaa!$m↵Pen Pen seems to be looking↵at $b's desires.
+first reviewer says (misaligned, confidence high): JP: Kaworu asks what the listener feels like doing now. EN is a reply about a strange, unfamiliar feeling.
+first reviewer's suggested English: What do you feel like↵doing right now?
+
+=== FINDING 10 ===
+id: IM0003-0202    kind: Conversation    scene: IM0003 尋ねる    speaker: Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+rows before it:
+    [IM0003-0200] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何をしたい気分なの？ | EN: I-I have this... strange↵feeling. I wish I could↵do something about it.
+    [IM0003-0201] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 今、何をしたい気分ですか？ | EN: It's a strange... feeling↵like nothing I've ever↵experienced before.
+THE ROW:
+    JP: 今、何をしたい気分なの？
+    EN: It's a strange... feeling↵like nothing I've ever$n↵experienced before. I wonder↵if you'd understand...
+rows after it:
+    [IM0003-0203] Pen Pen -> anyone | JP: クゥァ～。$m↵ペンペンは、$bの↵欲望を伺っている。 | EN: Kwaaa!$m↵Pen Pen seems to be looking↵at $b's desires.
+first reviewer says (misaligned, confidence high): JP: Kaworu asks what the listener feels like doing now. EN is a reply about a strange, unfamiliar feeling.
+first reviewer's suggested English: What do you feel like↵doing right now?
+
+=== FINDING 11 ===
+id: IM0010-0436    kind: Conversation    scene: IM0010 答える    speaker: Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+rows before it:
+    [IM0010-0434b] Kaworu -> Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 複雑な気分…。↵自分でもよくわからないような、↵複雑な気分なんだよ。 | EN: A complex mood...↵I'm in a complex mood that I don't↵even understand myself.
+    [IM0010-0435] Pen Pen -> anyone | JP: クェ…。$m↵ペンペンは、複雑な気持ちのようだ。 | EN: Kue...$m↵Pen-Pen seems to have↵complex feelings.
+THE ROW:
+    JP: きっと…、↵心が弱いんだと思います。
+    EN: I'm sure... it's because↵I have a weak heart.
+rows after it:
+    [IM0010-0437] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: きっと…、↵心が弱いんだと思うよ。 | EN: I'm sure... it's because↵I have a weak heart.
+    [IM0010-0438] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 心が弱い感じですね。↵傷つきやすいし。 | EN: Isn't it because your heart is↵weak? You're quite easily hurt.
+first reviewer says (wrong_meaning, confidence medium): This block answers a question about another person (the other speakers say 'that guy has a weak heart'). きっと心が弱いんだと思います means 'I'm sure their heart is weak'; the English makes Shinji say he himself has a weak heart.
+first reviewer's suggested English: I'm sure... it's because↵they have a weak heart.
+
+=== FINDING 12 ===
+id: IM0010-0437    kind: Conversation    scene: IM0010 答える    speaker: Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+rows before it:
+    [IM0010-0435] Pen Pen -> anyone | JP: クェ…。$m↵ペンペンは、複雑な気持ちのようだ。 | EN: Kue...$m↵Pen-Pen seems to have↵complex feelings.
+    [IM0010-0436] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: きっと…、↵心が弱いんだと思います。 | EN: I'm sure... it's because↵I have a weak heart.
+THE ROW:
+    JP: きっと…、↵心が弱いんだと思うよ。
+    EN: I'm sure... it's because↵I have a weak heart.
+rows after it:
+    [IM0010-0438] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 心が弱い感じですね。↵傷つきやすいし。 | EN: Isn't it because your heart is↵weak? You're quite easily hurt.
+    [IM0010-0439] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 心が弱いんじゃないの？↵傷つきやすいしさぁ。 | EN: Isn't it because your↵heart is weak? You're quite↵easily hurt, after all.
+first reviewer says (wrong_meaning, confidence medium): Same line as 0436: the Japanese judges the person being asked about, but the English says 'I have a weak heart'.
+first reviewer's suggested English: I'm sure... it's because↵they have a weak heart.
+
+=== FINDING 13 ===
+id: IM0010-0438    kind: Conversation    scene: IM0010 答える    speaker: Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+rows before it:
+    [IM0010-0436] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: きっと…、↵心が弱いんだと思います。 | EN: I'm sure... it's because↵I have a weak heart.
+    [IM0010-0437] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: きっと…、↵心が弱いんだと思うよ。 | EN: I'm sure... it's because↵I have a weak heart.
+THE ROW:
+    JP: 心が弱い感じですね。↵傷つきやすいし。
+    EN: Isn't it because your heart is↵weak? You're quite easily hurt.
+rows after it:
+    [IM0010-0439] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 心が弱いんじゃないの？↵傷つきやすいしさぁ。 | EN: Isn't it because your↵heart is weak? You're quite↵easily hurt, after all.
+    [IM0010-0440] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 心が、弱いんだと思います。 | EN: I think my heart is weak.
+first reviewer says (wrong_meaning, confidence medium): 心が弱い感じですね。傷つきやすいし。 describes the person being asked about ('Seems they have a weak heart. They're easily hurt, too.'). The English addresses the listener: 'your heart is weak... You're quite easily hurt.'
+first reviewer's suggested English: They seem to have a weak↵heart. They're easily hurt, too.
+
+=== FINDING 14 ===
+id: IM0010-0439    kind: Conversation    scene: IM0010 答える    speaker: Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+rows before it:
+    [IM0010-0437] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: きっと…、↵心が弱いんだと思うよ。 | EN: I'm sure... it's because↵I have a weak heart.
+    [IM0010-0438] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 心が弱い感じですね。↵傷つきやすいし。 | EN: Isn't it because your heart is↵weak? You're quite easily hurt.
+THE ROW:
+    JP: 心が弱いんじゃないの？↵傷つきやすいしさぁ。
+    EN: Isn't it because your↵heart is weak? You're quite↵easily hurt, after all.
+rows after it:
+    [IM0010-0440] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 心が、弱いんだと思います。 | EN: I think my heart is weak.
+    [IM0010-0441] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 心が、弱いんだと思うの。 | EN: I think my heart is weak.
+first reviewer says (wrong_meaning, confidence medium): 心が弱いんじゃないの？傷つきやすいしさぁ。 is about the person being asked about ('Isn't their heart weak? They get hurt easily.'). The English says 'your heart' and 'You're easily hurt', aiming it at the listener.
+first reviewer's suggested English: Isn't their heart weak?↵They get hurt so easily,↵after all.
+
+=== FINDING 15 ===
+id: IM0010-0440    kind: Conversation    scene: IM0010 答える    speaker: Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+rows before it:
+    [IM0010-0438] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 心が弱い感じですね。↵傷つきやすいし。 | EN: Isn't it because your heart is↵weak? You're quite easily hurt.
+    [IM0010-0439] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 心が弱いんじゃないの？↵傷つきやすいしさぁ。 | EN: Isn't it because your↵heart is weak? You're quite↵easily hurt, after all.
+THE ROW:
+    JP: 心が、弱いんだと思います。
+    EN: I think my heart is weak.
+rows after it:
+    [IM0010-0441] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 心が、弱いんだと思うの。 | EN: I think my heart is weak.
+    [IM0010-0442] Misato -> Gendo / Fuyutsuki | JP: そうですね、↵結構、心に弱いところが↵あるようですけど。 | EN: Well, it seems I have quite a↵few weak spots in my heart.
+first reviewer says (wrong_meaning, confidence medium): 心が、弱いんだと思います means 'I think their heart is weak' (about the person asked about); the English says 'I think my heart is weak'.
+first reviewer's suggested English: I think their heart is weak.
+
+=== FINDING 16 ===
+id: IM0010-0441    kind: Conversation    scene: IM0010 答える    speaker: Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+rows before it:
+    [IM0010-0439] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 心が弱いんじゃないの？↵傷つきやすいしさぁ。 | EN: Isn't it because your↵heart is weak? You're quite↵easily hurt, after all.
+    [IM0010-0440] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 心が、弱いんだと思います。 | EN: I think my heart is weak.
+THE ROW:
+    JP: 心が、弱いんだと思うの。
+    EN: I think my heart is weak.
+rows after it:
+    [IM0010-0442] Misato -> Gendo / Fuyutsuki | JP: そうですね、↵結構、心に弱いところが↵あるようですけど。 | EN: Well, it seems I have quite a↵few weak spots in my heart.
+    [IM0010-0443] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: そうね、↵結構、心に弱いところが↵あるみたいだけど。 | EN: Well, it seems I have quite a↵few weak spots in my heart.
+first reviewer says (wrong_meaning, confidence medium): Same as 0440: 'I think their heart is weak' rendered as 'I think my heart is weak'.
+first reviewer's suggested English: I think their heart is weak.
+
+=== FINDING 17 ===
+id: IM0010-0442    kind: Conversation    scene: IM0010 答える    speaker: Misato -> Gendo / Fuyutsuki
+rows before it:
+    [IM0010-0440] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 心が、弱いんだと思います。 | EN: I think my heart is weak.
+    [IM0010-0441] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 心が、弱いんだと思うの。 | EN: I think my heart is weak.
+THE ROW:
+    JP: そうですね、↵結構、心に弱いところが↵あるようですけど。
+    EN: Well, it seems I have quite a↵few weak spots in my heart.
+rows after it:
+    [IM0010-0443] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: そうね、↵結構、心に弱いところが↵あるみたいだけど。 | EN: Well, it seems I have quite a↵few weak spots in my heart.
+    [IM0010-0444] Gendo -> anyone | JP: あいつは、心が弱い。 | EN: That guy has a weak heart.
+first reviewer says (wrong_meaning, confidence medium): 結構、心に弱いところがあるようですけど says the person asked about seems to have quite a few weak spots; the English makes Misato say she herself has them.
+first reviewer's suggested English: Well, they seem to have quite a↵few weak spots in their heart.
+
+=== FINDING 18 ===
+id: IM0010-0443    kind: Conversation    scene: IM0010 答える    speaker: Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+rows before it:
+    [IM0010-0441] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 心が、弱いんだと思うの。 | EN: I think my heart is weak.
+    [IM0010-0442] Misato -> Gendo / Fuyutsuki | JP: そうですね、↵結構、心に弱いところが↵あるようですけど。 | EN: Well, it seems I have quite a↵few weak spots in my heart.
+THE ROW:
+    JP: そうね、↵結構、心に弱いところが↵あるみたいだけど。
+    EN: Well, it seems I have quite a↵few weak spots in my heart.
+rows after it:
+    [IM0010-0444] Gendo -> anyone | JP: あいつは、心が弱い。 | EN: That guy has a weak heart.
+    [IM0010-0445a] Fuyutsuki -> Shinji | JP: ああ、あいつは、↵弱い心の持ち主だよ。 | EN: Yeah, that guy possesses↵a weak heart.
+first reviewer says (wrong_meaning, confidence medium): Same as 0442: the weak spots belong to the person asked about, not to Misato as the English says.
+first reviewer's suggested English: Well, they seem to have quite a↵few weak spots in their heart.
+
+=== FINDING 19 ===
+id: IM0010-0489    kind: Conversation    scene: IM0010 答える    speaker: Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+rows before it:
+    [IM0010-0487] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: ああ、ホンマにアカン、↵駄目な奴っすわー。 | EN: Ah, he's really no↵good, a hopeless guy.
+    [IM0010-0488] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: ああ、ホンマにアカン、↵駄目な奴やわ。 | EN: Ah, he's really no↵good, a hopeless guy.
+THE ROW:
+    JP: ああ、駄目駄目ですよ。↵本当に何をしても駄目なんですから。
+    EN: Ah, no good, no good.↵Really, nothing I do works out.
+rows after it:
+    [IM0010-0490] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: ああ、駄目駄目だよ。↵本当に何をしても駄目なんだから。 | EN: Ah, no good, no good.↵Really, nothing I do works out.
+    [IM0010-0491] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: あまり良くない印象しかないですね。↵何かいいところってありました？ | EN: I've only got a not-so-good↵impression. Did they↵have any good points?
+first reviewer says (wrong_meaning, confidence high): 本当に何をしても駄目なんですから is about the person being judged ('really, nothing they do goes right'). The English says 'nothing I do works out', making Kensuke talk about himself.
+first reviewer's suggested English: Ah, no good, no good.↵Really, nothing they do works out.
+
+=== FINDING 20 ===
+id: IM0010-0490    kind: Conversation    scene: IM0010 答える    speaker: Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+rows before it:
+    [IM0010-0488] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: ああ、ホンマにアカン、↵駄目な奴やわ。 | EN: Ah, he's really no↵good, a hopeless guy.
+    [IM0010-0489] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: ああ、駄目駄目ですよ。↵本当に何をしても駄目なんですから。 | EN: Ah, no good, no good.↵Really, nothing I do works out.
+THE ROW:
+    JP: ああ、駄目駄目だよ。↵本当に何をしても駄目なんだから。
+    EN: Ah, no good, no good.↵Really, nothing I do works out.
+rows after it:
+    [IM0010-0491] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: あまり良くない印象しかないですね。↵何かいいところってありました？ | EN: I've only got a not-so-good↵impression. Did they↵have any good points?
+    [IM0010-0492] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: あまり良くない印象しかないね。↵何かいいところってあったかな？ | EN: I've only got a not-so-good↵impression. Did they↵have any good points?
+first reviewer says (wrong_meaning, confidence high): Same as 0489: 'nothing they do goes right' rendered as 'nothing I do works out'.
+first reviewer's suggested English: Ah, no good, no good.↵Really, nothing they do works out.
+
+=== FINDING 21 ===
+id: IM0010-0495    kind: Conversation    scene: IM0010 答える    speaker: Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+rows before it:
+    [IM0010-0493] Pen Pen -> anyone | JP: クゥァ？$m↵ペンペンは、首を傾げた。 | EN: Kwaa?$m↵Pen Pen tilts his head.
+    [IM0010-0494] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 普通の人ですよ。 | EN: They're an ordinary person.
+THE ROW:
+    JP: 普通の人だよ。
+    EN: O-Oh, thank you.
+rows after it:
+    [IM0010-0496] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 普通の人なんじゃないですか？ | EN: They're an ordinary↵person, aren't they?
+    [IM0010-0497] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 普通の人なんじゃない？ | EN: Thank you...
+first reviewer says (misaligned, confidence high): 普通の人だよ means 'They're an ordinary person'; the English 'O-Oh, thank you.' is the reply to some other line.
+first reviewer's suggested English: They're an ordinary person.
+
+=== FINDING 22 ===
+id: IM0010-0497    kind: Conversation    scene: IM0010 答える    speaker: Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+rows before it:
+    [IM0010-0495] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 普通の人だよ。 | EN: O-Oh, thank you.
+    [IM0010-0496] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 普通の人なんじゃないですか？ | EN: They're an ordinary↵person, aren't they?
+THE ROW:
+    JP: 普通の人なんじゃない？
+    EN: Thank you...
+rows after it:
+    [IM0010-0498] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 普通の人だと思いますけど。 | EN: I think they're an↵ordinary person, though.
+    [IM0010-0499] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 普通の人だと思うけど。 | EN: ...Thank you.
+first reviewer says (misaligned, confidence high): 普通の人なんじゃない？ means 'Aren't they just an ordinary person?'; the English 'Thank you...' belongs to another line.
+first reviewer's suggested English: They're an ordinary↵person, aren't they?
+
+=== FINDING 23 ===
+id: IM0010-0499    kind: Conversation    scene: IM0010 答える    speaker: Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+rows before it:
+    [IM0010-0497] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 普通の人なんじゃない？ | EN: Thank you...
+    [IM0010-0498] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 普通の人だと思いますけど。 | EN: I think they're an↵ordinary person, though.
+THE ROW:
+    JP: 普通の人だと思うけど。
+    EN: ...Thank you.
+rows after it:
+    [IM0010-0500] Misato -> Gendo / Fuyutsuki | JP: ああ、普通の人ですよ。 | EN: Ah, they're an ordinary person.
+    [IM0010-0501] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: ああ、普通の人よ。 | EN: Ah, an ordinary person.
+first reviewer says (misaligned, confidence high): 普通の人だと思うけど means 'I think they're an ordinary person'; the English '...Thank you.' belongs to another line.
+first reviewer's suggested English: I think they're an↵ordinary person, though.
+
+=== FINDING 24 ===
+id: IM0045-0009    kind: Conversation    scene: IM0045 頼みごと    speaker: Gendo -> anyone
+rows before it:
+    [IM0045-0007] Misato -> Gendo / Fuyutsuki | JP: 折り入って、頼みがあるんですけど。 | EN: I have a special favor to ask.
+    [IM0045-0008] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: チョッチお願いがあって…ネ。 | EN: I've got a teeny↵favor to ask...y'know?
+THE ROW:
+    JP: ………。$n↵お前に頼みがある…。
+    EN: ...What interests me?↵It's nothing but $o.$n↵Now, what do you think?
+rows after it:
+    [IM0045-0010] Fuyutsuki -> anyone | JP: 君に、頼みがあってな…。 | EN: I'm interested in $o.$n↵What do you think about it?
+    [IM0045-0011] Ritsuko -> Gendo / Fuyutsuki | JP: あの、お願いがあるんですが…。 | EN: Um, I have a favor to ask...
+first reviewer says (misaligned, confidence high): Japanese: Gendo says '......I have a favor to ask of you.' English is a line from a different action about what interests him and asking the listener's opinion of $o.
+first reviewer's suggested English: ......$n↵I have a favor to ask of you...
+
+=== FINDING 25 ===
+id: IM0045-0010    kind: Conversation    scene: IM0045 頼みごと    speaker: Fuyutsuki -> anyone
+rows before it:
+    [IM0045-0008] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: チョッチお願いがあって…ネ。 | EN: I've got a teeny↵favor to ask...y'know?
+    [IM0045-0009] Gendo -> anyone | JP: ………。$n↵お前に頼みがある…。 | EN: ...What interests me?↵It's nothing but $o.$n↵Now, what do you think?
+THE ROW:
+    JP: 君に、頼みがあってな…。
+    EN: I'm interested in $o.$n↵What do you think about it?
+rows after it:
+    [IM0045-0011] Ritsuko -> Gendo / Fuyutsuki | JP: あの、お願いがあるんですが…。 | EN: Um, I have a favor to ask...
+    [IM0045-0012] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: お願いがあるのよ…。 | EN: I have a favor to ask...
+first reviewer says (misaligned, confidence high): Japanese: Fuyutsuki says 'I have a favor to ask of you.' English talks about being interested in $o and asks the listener's opinion, from a different action.
+first reviewer's suggested English: I have a favor to ask of you...
+
+=== FINDING 26 ===
+id: IM0045-0029    kind: Conversation    scene: IM0045 頼みごと    speaker: Pen Pen -> anyone
+rows before it:
+    [IM0045-0027] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: ちょっと、頼み事があるんですが。 | EN: Um, I've got a bit↵of a favor to ask.
+    [IM0045-0028] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 頼みがあるんだ…。 | EN: I have a favor to ask...
+THE ROW:
+    JP: クワァ～ゥ、クァックァ。$m↵ペンペンは、↵何かを訴えているようだ。
+    EN: Kua.$m↵Pen-Pen is asking about $o.
+rows after it:
+    [IM0045-0030] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: あの、↵１０００円…今、必要なんです。↵持ってませんか？ | EN: Um,↵1000 yen...I need it now.↵Do you have it?
+    [IM0045-0031] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: …お金が要るんだ。↵…１０００円、…なんだけど。↵持ってないかな？ | EN: ...I need money.↵...1000 yen... that is.↵Got any?
+first reviewer says (misaligned, confidence high): Japanese: 'Pen Pen seems to be appealing for something.' English says Pen-Pen is asking about $o, a line from a topic-based action.
+first reviewer's suggested English: Kua.$m↵Pen-Pen seems to be↵pleading for something.
+
+=== FINDING 27 ===
+id: IM0045-0038    kind: Conversation    scene: IM0045 頼みごと    speaker: Gendo -> anyone
+rows before it:
+    [IM0045-0036] Misato -> Gendo / Fuyutsuki | JP: 申し上げにくいんですけど…、↵４０００円…程、↵都合出来ないでしょうか？ | EN: It's hard to say, but...↵could you manage about↵4,000 yen?
+    [IM0045-0037] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: お財布の中、大寒波なのよ。↵お願い、４０００円チョーダイ…。 | EN: My wallet's in a deep freeze.↵Please, gimme 4000 yen...
+THE ROW:
+    JP: 急で無理な金額だと思うが、↵５００００円…、持ってないか？
+    EN: What do you think about yourself?
+rows after it:
+    [IM0045-0039] Fuyutsuki -> anyone | JP: 今、手持ちがなくてな…、↵４００００円必要なんだ。↵君、持っているかね？ | EN: I'd like to hear a little about↵yourself.
+    [IM0045-0040] Ritsuko -> Gendo / Fuyutsuki | JP: 申し訳ありません、↵３００００円、都合して↵いただきたいのですが。 | EN: I'm sorry, but I'd like you↵to lend me 30,000 yen.
+first reviewer says (misaligned, confidence high): Japanese: Gendo asks whether the listener has 50,000 yen, admitting it is a sudden, unreasonable sum. English 'What do you think about yourself?' is from another action.
+first reviewer's suggested English: I know it's sudden and a lot,↵but do you have 50,000 yen?
+
+=== FINDING 28 ===
+id: IM0045-0039    kind: Conversation    scene: IM0045 頼みごと    speaker: Fuyutsuki -> anyone
+rows before it:
+    [IM0045-0037] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: お財布の中、大寒波なのよ。↵お願い、４０００円チョーダイ…。 | EN: My wallet's in a deep freeze.↵Please, gimme 4000 yen...
+    [IM0045-0038] Gendo -> anyone | JP: 急で無理な金額だと思うが、↵５００００円…、持ってないか？ | EN: What do you think about yourself?
+THE ROW:
+    JP: 今、手持ちがなくてな…、↵４００００円必要なんだ。↵君、持っているかね？
+    EN: I'd like to hear a little about↵yourself.
+rows after it:
+    [IM0045-0040] Ritsuko -> Gendo / Fuyutsuki | JP: 申し訳ありません、↵３００００円、都合して↵いただきたいのですが。 | EN: I'm sorry, but I'd like you↵to lend me 30,000 yen.
+    [IM0045-0041] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: ちょっと今、↵お金持っていなくって…。$n↵…３００００円、↵貸してもらえないかしら？ | EN: I don't have any↵money on me right now...$n↵...could you lend me↵30000 yen?
+first reviewer says (misaligned, confidence high): Japanese: Fuyutsuki has no cash on hand, needs 40,000 yen, and asks if the listener has it. English asks to hear about the listener, from another action.
+first reviewer's suggested English: I'm short on cash right now...↵I need 40,000 yen.↵Do you have it?
+
+=== FINDING 29 ===
+id: IM0045-0058    kind: Conversation    scene: IM0045 頼みごと    speaker: Pen Pen -> anyone
+rows before it:
+    [IM0045-0056] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: ２０００円、↵いただけないでしょうか？ | EN: Could I have↵2000 yen?
+    [IM0045-0057] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: ２０００円、持ってないかい？↵今からちょっと、必要なんだ。 | EN: Got 2000 yen?↵I need some right now.
+THE ROW:
+    JP: クゥァ～。$m↵ペンペンは、↵物欲しそうな顔をしている。
+    EN: Kuu.$m↵Pen-Pen wants to know↵about you.
+rows after it:
+    [IM0045-0059] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 何か食べ物ないですか？↵お腹がすいて…。 | EN: Got any food?↵I'm hungry...
+    [IM0045-0060] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 何も食べてないんだ…。↵食べ物、持ってない？ | EN: I haven't eaten anything...↵Got any food?
+first reviewer says (misaligned, confidence high): Japanese: 'Pen Pen has a covetous look on his face' (money request). English says Pen-Pen wants to know about you.
+first reviewer's suggested English: Kuu.$m↵Pen-Pen looks like he↵wants something.
+
+=== FINDING 30 ===
+id: IM0045-0067    kind: Conversation    scene: IM0045 頼みごと    speaker: Gendo -> anyone
+rows before it:
+    [IM0045-0065] Misato -> Gendo / Fuyutsuki | JP: オススメのおいしいモノ、↵私にも食べさせてもらえませんか？ | EN: Could you let me eat some of that↵tasty recommended thing too?
+    [IM0045-0066] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: お腹すいちゃって…。↵なんか食べるのちょうだい。 | EN: I've gotten hungry...↵Give me something to eat.
+THE ROW:
+    JP: 食事の代わりになるようなものを、↵持ってきてもらえないか。
+    EN: Lately, I've been thinking about↵relationships with others.$n↵What do you think about others?
+rows after it:
+    [IM0045-0068] Fuyutsuki -> anyone | JP: 何か、うまいものはないかな。↵君の見立てで何か持ってきて↵もらえないだろうか？ | EN: I've been worried about how to↵interact with others.$n↵How do you think I can get along↵well with them?
+    [IM0045-0069] Ritsuko -> Gendo / Fuyutsuki | JP: 何か、軽食になるようなものを↵お持ちでしたら↵いただきたいのですが。 | EN: If you have something that'd make↵a light snack, I'd like↵to have some.
+first reviewer says (misaligned, confidence high): Japanese: Gendo asks the listener to bring him something to serve as a meal. English is about relationships with others, from another action.
+first reviewer's suggested English: Could you bring me something↵that will do in place of a meal?

@@ -1,0 +1,1071 @@
+### F084  ペナルティー暗殺７   [Free mode event]
+[F084-0004] Narration
+JP: 怪しげな黒服の男が、↵まるで誰かを探しているようだ…。
+EN: A shady man in black... He↵seems to be looking for someone.
+[F084-0006] Shinji
+JP: …？▽↵あいつは…、確か前にも。
+EN: ...?▽↵That guy... I've seen him before.
+[F084-0007] Asuka
+JP: …？▽↵今のは…、アイツだわ…。
+EN: ...?▽↵That person just↵now... It was him...
+[F084-0008] Rei
+JP: …？
+EN: ...?
+[F084-0009] Rei
+JP: あの男…、この間も…。
+EN: That man... the↵other day as well...
+[F084-0010] Misato
+JP: …？▽↵ひょっとして、この間の…。
+EN: ...?▽↵Could he be the one↵from that time...?
+[F084-0011] Gendo
+JP: …？▽↵あいつか。↵性懲りもなく…。
+EN: ...?▽↵That guy again. He↵never gives up...
+[F084-0012] Fuyutsuki
+JP: …？▽↵奴は…、ゼーレの刺客だな。
+EN: ...?▽↵He is... an assassin from SEELE.
+[F084-0013] Ritsuko
+JP: …？▽↵あの男…、今度は誰を…。
+EN: ...?▽↵That man... who is↵he after now...?
+[F084-0014] Maya
+JP: …？▽↵あの男が持っていたのは、↵偽造ＩＤ？↵だとしたら…。
+EN: ...?▽↵Was that a fake ID↵in his hand? If so...
+[F084-0015] Hyuga
+JP: …？▽↵待てよ、確かこの間の…。
+EN: ...?▽↵Wait, I'm sure he's↵the one from...
+[F084-0016] Aoba
+JP: …？▽↵あいつ！↵…あの男がいるという事は…。
+EN: ...?▽↵Him! If he's here, that means...
+[F084-0017] Kaji
+JP: …？▽↵ゼーレの差し金か。↵もし、そうならば…。
+EN: ...?▽↵SEELE's doing? If↵that's the case...
+[F084-0018] Toji
+JP: …？▽↵アンニャロ…、↵また誰か狙ってるんか？
+EN: ...?▽↵That jerk... is he↵after someone again?
+[F084-0019] Kaworu
+JP: …？▽↵あの男…、↵ゼーレが向けた人間だな…。
+EN: ...?▽↵That man... he was↵sent by SEELE...
+[F084-0022] Narration
+JP: 不吉な予感を感じ、$aの↵もとへ走った。
+EN: Sensing an ill omen,↵I ran to $a.
+[F084-0026] Shinji
+JP: 一体何だよ、↵急いでるのに…。
+EN: What is it? I'm in a hurry...
+[F084-0027] Asuka
+JP: ちょっと、私、↵急いでるんだけど…。
+EN: Hey, I'm in a bit of↵a rush right now...
+[F084-0028] Rei
+JP: 何かしら…？↵私、急いでるんだけど…。
+EN: What is it? I'm in↵a hurry, you know...
+[F084-0029] Misato
+JP: ねー、急いでるんだけど。↵何か用？
+EN: Hey, I'm in a rush.↵Need something?
+[F084-0030] Gendo
+JP: 私は今忙しい。↵用なら、早く言え。
+EN: I'm busy right now. If↵it's business, speak up.
+[F084-0031] Fuyutsuki
+JP: 私は用事があるんだよ。↵話があるなら手短に頼むよ。
+EN: I have things to↵do. Keep it brief.
+[F084-0032] Ritsuko
+JP: なあに？↵私、急いでるのよ。
+EN: What? I'm in a hurry, okay?
+[F084-0033] Maya
+JP: 私、急いでるんだけど…。↵用事なの？
+EN: I'm in a rush... Is it important?
+[F084-0034] Hyuga
+JP: まいったな、急いでるんだけど。↵何か用かな…。
+EN: Man, I'm in a hurry.↵What do you want?
+[F084-0035] Aoba
+JP: 俺、急いでるんだけど…。↵何か話があるの？
+EN: I'm in a rush... You↵have something to say?
+[F084-0036] Kaji
+JP: 何か用か？↵ちょっと急いでるんだが…。
+EN: Need something? I'm↵in a bit of a hurry...
+[F084-0037] Hikari
+JP: 急いでるんだけど…、↵何か用なの？
+EN: I'm in a hurry...↵What do you need?
+[F084-0038] Toji
+JP: ワシ、急いどんのや。↵何か用かいな？
+EN: I'm in a rush. What's up?
+[F084-0039] Kensuke
+JP: 何だ、何か用？↵俺、急いでるんだけど。
+EN: What, need something?↵I'm in a hurry.
+[F084-0040] Kaworu
+JP: ちょっと急いでるんだけど…。↵僕に何か用だったのかい？
+EN: I'm in a bit of a hurry.↵Did you need something?
+[F084-0044] Shinji
+JP: 一体何ですか、↵僕、急いでるんですけど…。
+EN: What is it? I'm in↵a bit of a hurry...
+[F084-0045] Asuka
+JP: ちょっと、私、↵急いでるんですけど…。
+EN: Wait, I am in a hurry right now...
+[F084-0046] Rei
+JP: 何ですか…？↵私、急いでるんですけど…。
+EN: What is it? I'm in↵a hurry, you see...
+[F084-0047] Misato
+JP: あのー、私、ちょっと↵急いでるんですけど。↵何か用ですか？
+EN: Um, I'm in a bit of a rush.↵Do you need something?
+[F084-0048] Gendo
+JP: 私は今忙しい。↵用なら、早く言え。
+EN: I'm busy right now. If↵it's business, speak up.
+[F084-0049] Fuyutsuki
+JP: 私は用事があるんだよ。↵話があるなら手短に頼むよ。
+EN: I have things to do.↵Keep it brief, please.
+[F084-0050] Ritsuko
+JP: 何でしょうか？↵私、急いでいるんですが。
+EN: Yes? I'm in a hurry right now.
+[F084-0051] Maya
+JP: 私、急ぐんですけど…。↵用事でしょうか？
+EN: I'm in a rush... Is it important?
+[F084-0052] Hyuga
+JP: あの、急いでるんですけど。↵何か用ですかね…。
+EN: Um, I'm in a hurry.↵Do you need something?
+[F084-0053] Aoba
+JP: ちょっと、急いでるんですけど…。↵何か話でも…？
+EN: Wait, I'm in a rush...↵Something to say?
+[F084-0054] Kaji
+JP: 何か用でしょうか？↵今、ちょっと急いでるんですが…。
+EN: Do you need something?↵I'm in a bit of a hurry...
+[F084-0055] Hikari
+JP: 私、急いでるんですけど…、↵何か用ですか？
+EN: I'm in a hurry... What is it?
+[F084-0056] Toji
+JP: ワシ、急ぐんですけど…。↵何か用ですか？
+EN: I'm in a rush. What do you need?
+[F084-0057] Kensuke
+JP: 何か用ですか？↵俺、急いでるんですけど。
+EN: Do you need something?↵I am in a hurry.
+[F084-0058] Kaworu
+JP: ちょっと急いでるんですけど…。↵僕に何か用だったんですか？
+EN: I'm in a bit of a hurry. Did↵you need me for something?
+[F084-0061] Shinji
+JP: その…どうしても話さないと↵いけないと思って。▽↵君の命を狙っている男が↵いるんだよ！
+EN: I just had to tell you.▽↵Someone's after your life!
+[F084-0062] Asuka
+JP: その前に話を聞いて！↵アンタの命を狙ってる男がいるわ。↵今も側に。…気を付けなさいよ！
+EN: Listen to me first! A↵man is after your life.↵He's close... be careful!
+[F084-0063] Rei
+JP: 命を狙われてるのよ、あなた。↵きっと、今も伺ってるわ。↵気をつけて…。
+EN: Your life is being targeted. He's↵probably watching. Be careful...
+[F084-0064] Misato
+JP: 急いでるところを悪かったわね。↵その前に、アンタの事、↵何者かが狙っているのよ。▽↵気を付けなさいよ。
+EN: Sorry you're in a rush.↵But someone is after you.▽↵Watch your back.
+[F084-0065] Gendo
+JP: それは悪かったな。↵だが、何者かがお前の命を↵狙っている。
+EN: My bad. But someone's↵trying to kill you.
+[F084-0066] Fuyutsuki
+JP: そうか、では、気づいていたのかな。↵君の命が狙われている事を…。
+EN: I see. So did you realize?↵That your life is in danger...
+[F084-0067] Ritsuko
+JP: あまり出歩かない方がいいわよ。↵あなたを狙ってる人間がいるのよ。
+EN: Don't go out much.↵Someone is targeting you.
+[F084-0068] Maya
+JP: でも、これだけは聞いて。↵あなたを殺そうと、↵狙っている男がいるわ。
+EN: But listen to this. A↵man is out to kill you.
+[F084-0069] Hyuga
+JP: こっちも君に急用なんだよ。↵いいかい、君を狙っている男が↵いるようだ。▽↵よく、注意して行動するんだ。↵いいな。
+EN: I'm in a hurry too.↵A man is after you.▽↵Be very careful. Understood?
+[F084-0070] Aoba
+JP: そんな事より、いいか、聞け！↵お前、命を狙われてるぞ！！
+EN: Forget that, listen!↵Someone's after your life!!
+[F084-0071] Kaji
+JP: そりゃ悪かったな。↵だが、お前は命を狙われているんだ。▽↵きっと、↵今もつけてきているはずだ。↵気をつけろよ。
+EN: My bad. But your life↵is being targeted.▽↵He's likely following you.
+[F084-0072] Toji
+JP: せやけどお前、狙われとるんやで。↵悠長にしとる場合やないぞ。↵ええか、気ぃつけとけよ…。
+EN: But you're being targeted.↵Don't be so relaxed.▽↵Stay alert...
+[F084-0073] Kaworu
+JP: 僕も急ぎだったんだ。↵君が無事か心配だったからね。▽↵君は、命を狙われているんだ。↵ある男にね…。
+EN: I was in a hurry too.↵I was worried about you.▽↵Someone's after your life.
+[F084-0076] Shinji
+JP: その…どうしても話さないと↵いけないと思って。▽↵あなたの命を狙っている男が↵いるみたいなんです。
+EN: I just had to tell you.▽↵Someone seems to↵be after your life.
+[F084-0077] Asuka
+JP: その前に話を聞いて！↵あなたの命を狙ってる男がいるわ。↵今も、きっと側に。▽↵…気をつけて下さいよ！
+EN: Listen to me first! A man is↵after your life. He's close...▽↵Be careful!
+[F084-0078] Rei
+JP: 命を狙われています。↵きっと、今も伺ってるでしょう。↵気をつけて下さい…。
+EN: Your life is being targeted.↵He's probably watching.↵Please be careful...
+[F084-0079] Misato
+JP: 急いでるところ申し訳ありませんが、↵その前に…、あなたの命を↵狙っている者がいます。▽↵お気をつけて下さい。
+EN: Sorry for the rush, but↵someone is after your life.▽↵Please be careful.
+[F084-0080] Gendo
+JP: それは悪かったな。↵だが、何者かがお前の命を↵狙っている。
+EN: My bad. But someone's↵trying to kill you.
+[F084-0081] Fuyutsuki
+JP: そうか、↵では、気づいていたのかな。↵君の命が狙われている事を…。
+EN: I see. So did you realize?↵That your life is in danger...
+[F084-0082] Ritsuko
+JP: あまり出歩かない方が↵よろしいですよ。▽↵あなたを狙ってる人間が↵いるようですから。
+EN: You shouldn't go out.▽↵Someone seems to be targeting you.
+[F084-0083] Maya
+JP: これだけはお伝えしなければと↵思いまして…。▽↵あなたを殺そうと、狙っている↵男がいるみたいなんです。
+EN: I had to tell you this...▽↵A man seems to be out to kill you.
+[F084-0084] Hyuga
+JP: こっちも急用なんですよ。↵いいですか、あなたを狙っている↵男がいるようですよ。▽↵よく、注意して行動して下さい。↵いいですね。
+EN: I'm in a hurry too. Listen,↵a man seems to be after you.▽↵Be careful.
+[F084-0085] Aoba
+JP: そんな事より、聞いて下さい！↵命を狙われています、↵外出は控えてもらえないでしょうか。
+EN: Forget that, listen! Your life↵is at risk. Please stay inside.
+[F084-0086] Kaji
+JP: そりゃ悪かったですな。↵ですが、↵命を狙われているようですよ。▽↵きっと、↵今もつけてきているはずです。↵どうか、お気をつけ下さい。
+EN: My bad. But it seems↵your life is at risk.▽↵He's likely following you.
+[F084-0087] Toji
+JP: せやけど、狙われとるんですよ。↵悠長にしとる場合やないですよ。↵ホンマ、気ぃつけといて下さい…。
+EN: But you're being targeted.↵Don't be so relaxed.▽↵Please stay alert...
+[F084-0088] Kaworu
+JP: 僕もあなたに急ぎの用ですよ。↵無事か心配でしたからね。▽↵命を狙われているようです、↵ある男に…。
+EN: I'm in a hurry too. I↵was worried about you.▽↵A man is after your life.
+[F084-0090] Shinji
+JP: …！？
+EN: ...!?
+[F084-0091] Asuka
+JP: …！？
+EN: ...!?
+[F084-0092] Rei
+JP: …！？
+EN: ...!?
+[F084-0093] Misato
+JP: …！？
+EN: ...!?
+[F084-0094] Gendo
+JP: …！？
+EN: ...!?
+[F084-0095] Fuyutsuki
+JP: …！？
+EN: ...!?
+[F084-0096] Ritsuko
+JP: …！？
+EN: ...!?
+[F084-0097] Maya
+JP: …！？
+EN: ...!?
+[F084-0098] Hyuga
+JP: …！？
+EN: ...!?
+[F084-0099] Aoba
+JP: …！？
+EN: ...!?
+[F084-0100] Kaji
+JP: …！？
+EN: ...!?
+[F084-0101] Hikari
+JP: …！？
+EN: ...!?
+[F084-0102] Toji
+JP: …！？
+EN: ...!?
+[F084-0103] Kensuke
+JP: …！？
+EN: ...!?
+[F084-0104] Kaworu
+JP: …！？
+EN: ...!?
+[F084-0105] Narration
+JP: $aに危険を知らせました。
+EN: Warned $a of the danger.
+[F084-0113] Narration
+JP: 突然、$aは、黒服の男達に↵囲まれた！！
+EN: Suddenly, $a was↵surrounded by men in black!!
+[F084-0121] Shinji
+JP: …！？
+EN: ...!?
+[F084-0122] Asuka
+JP: …！？
+EN: ...!?
+[F084-0123] Rei
+JP: …！？
+EN: ...!?
+[F084-0124] Misato
+JP: …！？
+EN: ...!?
+[F084-0125] Gendo
+JP: …！？
+EN: ...!?
+[F084-0126] Fuyutsuki
+JP: …！？
+EN: ...!?
+[F084-0127] Ritsuko
+JP: …！？
+EN: ...!?
+[F084-0128] Maya
+JP: …！？
+EN: ...!?
+[F084-0129] Hyuga
+JP: …！？
+EN: ...!?
+[F084-0130] Aoba
+JP: …！？
+EN: ...!?
+[F084-0131] Kaji
+JP: …！？
+EN: ...!?
+[F084-0132] Hikari
+JP: …！？
+EN: ...!?
+[F084-0133] Toji
+JP: …！？
+EN: ...!?
+[F084-0134] Kensuke
+JP: …！？
+EN: ...!?
+[F084-0135] Kaworu
+JP: …！？
+EN: ...!?
+
+### F085  ペナルティー暗殺８   [Free mode event]
+[F085-0004] Narration
+JP: 怪しげな黒服の男が、↵まるで誰かを探しているようだ…。
+EN: A suspicious man in black... He↵seems to be looking for someone.
+[F085-0006] Shinji
+JP: あの男…。↵誰を探しているんだ？
+EN: That man... Who is he looking for?
+[F085-0007] Asuka
+JP: あの男…。↵殺し屋だわ…。
+EN: That man... He's an assassin...
+[F085-0008] Rei
+JP: あの男…。↵あとをつけた方がいいわね。
+EN: That man... Better follow him.
+[F085-0009] Misato
+JP: あの男…、↵ネルフの人間じゃないわ。↵私の目は誤魔化せないわよ。
+EN: That man... he's not from↵NERV. You can't fool my eyes.
+[F085-0010] Gendo
+JP: あの男…。↵そうか、あの老人達の仕業か。
+EN: That man... I see, the↵work of those old men.
+[F085-0011] Fuyutsuki
+JP: あの男…、↵フン、老人達の雑用係だな。
+EN: That man... Hmph, just a↵lackey for the old men.
+[F085-0012] Ritsuko
+JP: あの男…。↵もしかして…。
+EN: That man... Could it be...?
+[F085-9061] Ritsuko
+JP: あの男…。↵もしかして…。
+EN: It made me awfully angry!
+[F085-0013] Maya
+JP: あの男…。↵そういえば、↵キナ臭い話になってたわね…。
+EN: That man... Now that I think↵about it, things got fishy...
+[F085-0014] Hyuga
+JP: あの黒服の男は…。
+EN: That man in black...
+[F085-0015] Aoba
+JP: あの男…。↵何かを狙っているようだな。
+EN: That man... He seems↵to be after something.
+[F085-0016] Kaji
+JP: あの男…。↵ゼーレめ、しつこい奴等だ。
+EN: That man... SEELE...↵they're persistent.
+[F085-0017] Toji
+JP: あの男…。↵きっと殺し屋やわ。↵絶対、そうやわ…。
+EN: That man... He's gotta be an↵assassin. No doubt about it...
+[F085-0018] Kaworu
+JP: あの男は…。↵ゼーレが動くとは、厄介だな…。
+EN: That man... If SEELE is↵moving, this is trouble...
+[F085-0021] Narration
+JP: 不吉な予感を感じ、$aの↵もとへ走った。
+EN: Sensing an ill omen,↵I ran to $a.
+[F085-0025] Shinji
+JP: あれ、どうしたの？↵怖い顔しちゃって…。
+EN: Huh? What's wrong? You↵have a scary look...
+[F085-0026] Asuka
+JP: キビシー顔して、どーかしたの？
+EN: What's with the stern↵face? Something wrong?
+[F085-0027] Rei
+JP: 何…？
+EN: What...?
+[F085-0028] Misato
+JP: どーしたの、↵真剣な顔しちゃって。
+EN: What is it? You look so serious.
+[F085-0029] Gendo
+JP: どうした…。
+EN: What's wrong...?
+[F085-0030] Fuyutsuki
+JP: やあ、君か。↵気配がすると思ったら↵君だったんだな。
+EN: Oh, it's you. I felt a presence,↵and it was you after all.
+[F085-0031] Ritsuko
+JP: いつになく、険しい顔ね。↵どうしたのかしら？
+EN: Such a grim look.↵What's the matter?
+[F085-0032] Maya
+JP: フフフ、どうしたの？↵そんなに怖い顔しちゃって。
+EN: Hehehe, what's wrong?↵Why such a scary face?
+[F085-0033] Hyuga
+JP: お、そんなに険しい表情して↵どうしたんだ？
+EN: Oh? Why the grim↵expression? What happened?
+[F085-0034] Aoba
+JP: 俺、何かした？↵そんなに怖い顔して↵どーしたんだよ。
+EN: Did I do something?↵Why the scary look?
+[F085-0035] Kaji
+JP: 険しい顔して、どうした？↵俺、何もしてないぞ。
+EN: Why the grim face?↵I didn't do anything.
+[F085-0036] Hikari
+JP: ど、どうしたの？↵そんなに怖い顔して…。
+EN: Wh-what's wrong? Why↵such a scary look...?
+[F085-0037] Toji
+JP: 何か、怒ってるんか？↵そないな顔して…。
+EN: Are you mad? With↵a face like that...
+[F085-0038] Kensuke
+JP: ど、どうしたんだよ…。↵俺に何か怒ってるとか…。
+EN: Wh-what's the matter?↵Are you mad at me...?
+[F085-0039] Kaworu
+JP: その顔、↵何か真剣な話のようだね。
+EN: Looking at you, it seems↵like something serious.
+[F085-0043] Shinji
+JP: どうしたんですか？↵そんなに、怖い顔して…。
+EN: What is the matter? You↵have such a scary look...
+[F085-0044] Asuka
+JP: キビシー顔して、↵どーかしたんですか？
+EN: Such a stern face.↵Is something wrong?
+[F085-0045] Rei
+JP: 何か…？
+EN: Is something wrong...?
+[F085-0046] Misato
+JP: どうしたんですか、↵真剣な顔して…。↵何か深刻な事でも…。
+EN: What is it? You look so↵serious... Is it something grave?
+[F085-0047] Gendo
+JP: どうした…。
+EN: What happened...?
+[F085-0048] Fuyutsuki
+JP: やあ、君か。↵気配がすると思ったら↵君だったんだな。
+EN: Oh, it's you. I felt a presence,↵and it was you after all.
+[F085-0049] Ritsuko
+JP: いつになく、険しい顔ですね。↵どうしたんですか？
+EN: Such a grim look.↵What's the matter?
+[F085-0050] Maya
+JP: あの、何かありました？↵いえ、あまりにも険しい表情を↵されているものですから…。
+EN: Um, did something happen? You↵have such a grim expression...
+[F085-0051] Hyuga
+JP: あの…、僕、何かしましたか？↵いえ、怖い顔をなさっている↵ものですから…。
+EN: Um... did I do something?↵You just have such a↵scary look on your face...
+[F085-0052] Aoba
+JP: あの、俺が何か…？↵え、怒ってらっしゃるんじゃ、↵ないんですか？
+EN: Uh, did I...? Wait,↵you're not mad?
+[F085-0053] Kaji
+JP: おや？↵険しい顔して、どうされました？
+EN: Oh? Why the grim↵face? What happened?
+[F085-0054] Hikari
+JP: ど、どうしたんですか？↵そんなに怖い顔して…。
+EN: Wh-what is it? Why↵such a scary look...?
+[F085-0055] Toji
+JP: 何か、怒ってるんですか？↵そないなコワい顔して…。
+EN: Are you angry? You have↵such a scary face...
+[F085-0056] Kensuke
+JP: ど、どうしたんですか…？↵俺に何か怒ってるとか…。
+EN: Wh-what is it...?↵Are you mad at me...?
+[F085-0057] Kaworu
+JP: その顔は、↵何か真剣な話のようですね。
+EN: That look... it seems↵like something serious.
+[F085-0060] Shinji
+JP: 黒服の男を見た？↵そいつが君を狙ってるんだ！
+EN: See the man in black?↵He's after you!
+[F085-0061] Asuka
+JP: 黒服の男は？↵そいつ、ずっとアンタを↵つけ狙っているのよ。
+EN: Where's the man in black?↵He's been stalking you.
+[F085-0062] Rei
+JP: 黒い服の男が、↵あなたをつけているわ。↵気をつけた方がいいわ。
+EN: A man in black is following↵you. You'd better be careful.
+[F085-0063] Misato
+JP: 気をつけるのよ。↵黒い服の男があなたを狙っているわ。
+EN: Stay alert. A man in↵black is after you.
+[F085-0064] Gendo
+JP: 黒服の男が、お前の命を狙っている。↵気をつけた方がいい。
+EN: A man in black is after↵your life. Be careful.
+[F085-0065] Fuyutsuki
+JP: 黒服の男が、ずっと尾行している。▽↵君は今、命を狙われているようだぞ。
+EN: A man in black is tailing you.▽↵It looks like your↵life is in danger.
+[F085-0066] Ritsuko
+JP: 黒服の男を見なかった？↵そいつが、↵あなたの命を狙っているのよ！
+EN: See a man in black?↵He's after your life!
+[F085-0067] Maya
+JP: ここから逃げて。↵黒服の男があなたの命を↵狙っているわ！！
+EN: Get out of here! A man in↵black is out to kill you!!
+[F085-0068] Hyuga
+JP: 黒い服の男が、君をつけている。↵とにかくここを離れよう。
+EN: A man in black is following↵you. Let's just leave.
+[F085-0069] Aoba
+JP: 黒服の男が、君を尾行している。↵恐らく、この先でも↵待ち構えているだろう。▽↵一緒にまくから、ついてくるんだ。↵いいな。
+EN: A man in black is tailing you.↵He's likely lying in wait ahead.▽↵Follow me, we'll shake↵him together. Got it?
+[F085-0070] Kaji
+JP: 黒服の男が君を狙っている。↵気をつけろ、奴はすぐ側にいる。
+EN: A man in black is after↵you. Watch out, he's close.
+[F085-0071] Toji
+JP: 黒服の男がお前を狙ってる。↵ずっとワイがつけて来たんや。↵よう、周り見て行動せえよ。
+EN: A man in black is after↵ya. I've been tailin' him.↵Keep your eyes peeled.
+[F085-0072] Kaworu
+JP: 黒服の男が、君を狙っている。↵彼等は、ネルフの人間じゃない。↵ゼーレの人間だ…。
+EN: A man in black is after you. They↵aren't NERV. They're from SEELE...
+[F085-0075] Shinji
+JP: 黒服の男を見ました？↵そいつがあなたを狙ってる↵みたいなんです！
+EN: See the man in black?↵It seems he's after you!
+[F085-0076] Asuka
+JP: 黒服の男は？↵そいつ、ずっとあなたを↵つけ狙っているのよ。
+EN: Where's the man in black?↵He's been stalking you.
+[F085-0077] Rei
+JP: 黒い服の男が、↵あなたをつけています。↵気をつけて下さい。
+EN: A man in black is following↵you. Please be careful.
+[F085-0078] Misato
+JP: お気をつけて下さい。↵黒い服の男があなたを狙っています。
+EN: Please stay alert. A man↵in black is after you.
+[F085-0079] Gendo
+JP: 黒服の男が、お前の命を狙っている。↵気をつけた方がいい。
+EN: A man in black is after↵your life. Be careful.
+[F085-0080] Fuyutsuki
+JP: 黒服の男が、ずっと尾行している。▽↵君は今、命を狙われているようだぞ。
+EN: A man in black is tailing you.▽↵It looks like your↵life is in danger.
+[F085-0081] Ritsuko
+JP: 黒服の男を見ました？↵そいつが、あなたの命を狙って↵いるようです。
+EN: See the man in black? He↵seems to be after your life.
+[F085-0082] Maya
+JP: ここから逃げて下さい。↵黒服の男があなたの命を↵狙っているようなんです！！
+EN: Please escape! A man in black↵seems to be after your life!!
+[F085-0083] Hyuga
+JP: 黒い服の男が、↵あなたをつけているようです。↵とにかくここを離れましょう。
+EN: A man in black seems to↵be following you. Let's↵just get out of here.
+[F085-0084] Aoba
+JP: 黒服の男が、あなたを尾行している。▽↵恐らく、この先でも↵待ち構えているでしょう。▽↵一緒にまくから、ついて来て下さい。↵いいですね？
+EN: A man in black is tailing you.↵He's likely lying in wait ahead.▽↵Follow me, we'll shake↵him together. Okay?
+[F085-0085] Kaji
+JP: 黒服の男が↵あなたを狙っているようです。▽↵相手は、↵恐らくゼーレのものと思われます。
+EN: A man in black seems↵to be after you.▽↵They are likely from SEELE.
+[F085-0086] Toji
+JP: 黒服の男が狙っとるみたいですよ。↵ずっとワイがつけてきました。↵よう、周り見て注意して下さい。
+EN: A man in black is after↵ya. I've been tailin' him.↵Keep your eyes peeled.
+[F085-0087] Kaworu
+JP: 黒服の男が、あなたを狙っています。▽↵彼等は、ネルフの人間じゃない。↵ゼーレの人間ですよ…
+EN: A man in black is after you.▽↵They aren't NERV.↵They're from SEELE...
+[F085-0089] Shinji
+JP: …！？
+EN: ...!?
+[F085-0090] Asuka
+JP: …！？
+EN: ...!?
+[F085-0091] Rei
+JP: …！？
+EN: ...!?
+[F085-0092] Misato
+JP: …！？
+EN: ...!?
+[F085-0093] Gendo
+JP: …！？
+EN: ...!?
+[F085-0094] Fuyutsuki
+JP: …！？
+EN: ...!?
+[F085-0095] Ritsuko
+JP: …！？
+EN: ...!?
+[F085-0096] Maya
+JP: …！？
+EN: ...!?
+[F085-0097] Hyuga
+JP: …！？
+EN: ...!?
+[F085-0098] Aoba
+JP: …！？
+EN: ...!?
+[F085-0099] Kaji
+JP: …！？
+EN: ...!?
+[F085-0100] Hikari
+JP: …！？
+EN: ...!?
+[F085-0101] Toji
+JP: …！？
+EN: ...!?
+[F085-0102] Kensuke
+JP: …！？
+EN: ...!?
+[F085-0103] Kaworu
+JP: …！？
+EN: ...!?
+[F085-0104] Narration
+JP: $aに危険を知らせました。
+EN: Warned $a of the danger.
+[F085-0112] Narration
+JP: 突然、$aは、黒服の男達に↵囲まれた！！
+EN: Suddenly, $a was↵surrounded by men in black!!
+[F085-0120] Shinji
+JP: …！？
+EN: ...!?
+[F085-0121] Asuka
+JP: …！？
+EN: ...!?
+[F085-0122] Rei
+JP: …！？
+EN: ...!?
+[F085-0123] Misato
+JP: …！？
+EN: ...!?
+[F085-0124] Gendo
+JP: …！？
+EN: ...!?
+[F085-0125] Fuyutsuki
+JP: …！？
+EN: ...!?
+[F085-0126] Ritsuko
+JP: …！？
+EN: ...!?
+[F085-0127] Maya
+JP: …！？
+EN: ...!?
+[F085-0128] Hyuga
+JP: …！？
+EN: ...!?
+[F085-0129] Aoba
+JP: …！？
+EN: ...!?
+[F085-0130] Kaji
+JP: …！？
+EN: ...!?
+[F085-0131] Hikari
+JP: …！？
+EN: ...!?
+[F085-0132] Toji
+JP: …！？
+EN: ...!?
+[F085-0133] Kensuke
+JP: …！？
+EN: ...!?
+[F085-0134] Kaworu
+JP: …！？
+EN: ...!?
+
+### F086  レリエル戦後、シンジ   [Free mode event]
+[F086-0003] Shinji
+JP: …。▽↵不思議だな…。↵家に帰れるって事が。▽↵また、生きてここに帰って。↵何もなかったように↵いつもの生活があるなんて。
+EN: ...▽↵It's strange...▽↵Being able to go home. Coming↵back alive and having a↵life like nothing happened.
+[F086-0006] Shinji
+JP: それは幸せなのかな…。▽↵それを幸せっていうのかな…。
+EN: Is that happiness?▽↵Is that what they call happiness?
+[F086-0010] Shinji
+JP: …誰の？↵僕の幸せ…。↵違う…。▽↵生きている限り、↵結局、嫌いな事と一緒に生きて↵いかないといけないんだ。▽↵生きていると↵嫌な事ばかりなんだ。
+EN: ...Whose? My happiness... No.▽↵As long as I live, I must↵live with things I hate.▽↵Life is just full of↵unpleasant things.
+[F086-0011] Shinji
+JP: ………。
+EN: ......
+[F086-0015] Shinji
+JP: でも、僕は敵を倒して、↵またこの生活へ戻ってきた…。▽↵何で帰って来たんだろう…。
+EN: But I beat the enemy and↵returned to this life.▽↵Why did I come back?
+[F086-0019] Shinji
+JP: みんなが喜ぶから。↵使徒を倒すとみんなが喜ぶから。
+EN: Because everyone's happy. When I↵beat an Angel, everyone is happy.
+[F086-0023] Shinji
+JP: …それじゃ、↵僕じゃなくても出来る事だ。▽↵嫌ならやめてもよかったんだ。▽↵でも、捨て切れないんだ。
+EN: ...Then anyone could do it.▽↵I could've quit if I hated it.▽↵But I can't just↵throw it all away.
+[F086-0025] Asuka
+JP: 
+EN: 
+[F086-0026] Rei
+JP: 
+EN: 
+[F086-0027] Misato
+JP: 
+EN: 
+[F086-0028] Ritsuko
+JP: 
+EN: 
+[F086-0029] Fuyutsuki
+JP: 
+EN: 
+[F086-0030] Hyuga
+JP: 
+EN: 
+[F086-0031] Maya
+JP: 
+EN: 
+[F086-0032] Aoba
+JP: 
+EN: 
+[F086-0033] Kaji
+JP: 
+EN: 
+[F086-0034] Toji
+JP: 
+EN: 
+[F086-0035] Kensuke
+JP: 
+EN: 
+[F086-0036] Hikari
+JP: 
+EN: 
+[F086-0037] Kaworu
+JP: 
+EN: 
+[F086-0038] Pen Pen
+JP: 
+EN: 
+[F086-0039] Narration
+JP: 
+EN: 
+[F086-0044] Shinji
+JP: 違う…。↵会いたいと、思うんだ。↵そう、思ったんだ…。
+EN: No... I want to see them.↵That's what I thought...
+[F086-0045] Gendo
+JP: 
+EN: 
+[F086-0047] Gendo
+JP: 
+EN: 
+[F086-0048] Shinji
+JP: 僕は、会えると信じて↵ここに帰るんだ…。
+EN: Believing I'll see↵them, I return here...
+[F086-0053] Narration
+JP: ふと、シンジの声が↵聞こえた気がした…。
+EN: Suddenly, I felt like I↵heard Shinji's voice...
+
+### F087  エヴァ融合後、シンジ   [Free mode event]
+[F087-0003] Shinji
+JP: あの時、エヴァに乗ったあと…、↵僕はどうなっていたんだろう。
+EN: After boarding the Eva...↵what happened to me?
+[F087-0006] Shinji
+JP: エントリープラグの中にいた↵はずなんだ。▽↵誰かに会ったような気がする。↵誰に会ったんだろう。↵誰かに会ったはずだ…。
+EN: I was inside the plug...▽↵I feel like I met someone. Who↵was it? I'm sure I met someone...
+[F087-0007] Shinji
+JP: 綾波…？
+EN: Ayanami...?
+[F087-0009] Shinji
+JP: アスカ…？
+EN: Asuka...?
+[F087-0011] Shinji
+JP: ミサトさん…？
+EN: Misato-san...?
+[F087-0012] Shinji
+JP: ううん、違う。↵あの時、僕は母さんの↵におい…を感じた。
+EN: No, that's not it. Then,↵I felt my mother's scent...
+[F087-0014] Gendo (flashback)
+JP: セカンドインパクトの後に↵生きていくのか、↵この子は…、この地獄に。
+EN: Will he live in this hell...↵after Second Impact?
+[F087-0015] Yui (flashback)
+JP: あら、生きて行こうと思えば、↵どこだって天国になるわよ。▽↵だって、生きているんですもの。↵幸せになるチャンスは↵どこにでもあるわ。
+EN: Oh, anywhere can be paradise↵if you want to live.▽↵After all, you're alive.↵Happiness can be found anywhere.
+[F087-0016] Gendo (flashback)
+JP: そうか、そうだったな。
+EN: I see. You're right.
+[F087-0017] Shinji
+JP: 父さん…、↵母さん…。
+EN: Father... Mother...
+[F087-0019] Yui (flashback)
+JP: シンジ…。
+EN: Shinji...
+[F087-0020] Shinji
+JP: 母さん…。
+EN: Mother...
+[F087-0021] Yui (flashback)
+JP: シンちゃん…、↵泣いてばかりね。
+EN: Shin-chan... you're always crying.
+[F087-0022] Shinji
+JP: 母さん…。
+EN: Mother...
+[F087-0026] Asuka
+JP: バカシンジ、↵何よ、ボーッとしちゃってさ。
+EN: Dummy Shinji! Why are↵you just spacing out?
+[F087-0027] Misato
+JP: シンちゃん、↵疲れてるんじゃないの。↵ダイジョーブ？
+EN: Shin-chan, aren't you↵tired? Are you okay?
+[F087-0028] Pen Pen
+JP: グワァ。
+EN: Quack!
+[F087-0029] Shinji
+JP: ウワッ！？
+EN: Whoa!?
+[F087-0031] Asuka
+JP: やっぱり、最近変よ。
+EN: I knew it, you've been↵acting strange lately.
+[F087-0032] Misato
+JP: あれから調子はどうなの…？↵何かとね、こっちは心配だから…。
+EN: How are you feeling since↵then...? We've been worried.
+[F087-0033] Pen Pen
+JP: クー。
+EN: Coo.
+[F087-0034] Shinji
+JP: …。
+EN: ...
+[F087-0035] Shinji
+JP: ううん、僕は何も…。↵大丈夫…。
+EN: No, it's nothing... I'm fine...
+[F087-0040] Narration
+JP: ふと、シンジの声が↵聞こえた気がした…。
+EN: For a moment, I thought↵I heard Shinji's voice...
+
+### F088  フリーターンチュートリアル   [Free mode event]
+[F088-0002] Ritsuko
+JP: 今、サード・チルドレンは↵どうしてるの？
+EN: How's the Third Child doing?
+[F088-0003] Misato
+JP: ぐっすり寝ているわ、私の家で。↵そろそろ起きる頃ね。
+EN: Sleeping at my place.↵He'll be waking up soon.
+[F088-0004] Ritsuko
+JP: いい？　わかってるでしょうけど↵エヴァを動かすには、パイロットの↵ΑΤの状態が大きく作用するの。▽↵彼のΑΤ高くしときなさいよ！
+EN: Listen, pilot AT↵affects Eva operation.▽↵Keep his AT high!
+[F088-0005] Misato
+JP: それは、彼次第よ。
+EN: That's up to him.
+[F088-0006] Ritsuko
+JP: それじゃ、あなたの監督する↵意味がないでしょ！▽↵ま、一緒に生活する事が↵逆効果にならない事を祈るわ…。
+EN: No point in supervision then!▽↵Hope living together↵won't backfire...
+[F088-0007] Misato
+JP: ΑΤを上げる基本は↵良好な人間関係か…。↵覚えておくわ。
+EN: Raising AT is based on good↵relations... I'll remember.
+[F088-0008] Ritsuko
+JP: 忘れないでね。↵人類の未来もミサト次第よ！
+EN: Don't forget. Humanity's↵future is up to you, Misato!
+[F088-0014] Misato
+JP: おはようシンジ君、↵昨夜はよく眠れた？
+EN: Morning, Shinji-kun.↵Did you sleep well?
+[F088-0015] Shinji
+JP: …はい、何とか。
+EN: ...Yes, well enough.
+[F088-0017] Misato
+JP: あらためてよろしく。↵私は葛城ミサト。▽↵シンジ君、あなたは今日から↵私と一緒に生活するのよ。
+EN: Nice to meet you. I'm Misato.▽↵Shinji, from today↵you'll live with me.
+[F088-0018] Shinji
+JP: カツラギ、さん…。
+EN: Katsuragi-san...
+[F088-0019] Misato
+JP: ミサトでいいわ。↵ここはあなたの家なんだから、↵遠慮するこたぁないのよ。
+EN: Misato is fine. This is↵your home now, don't be shy.
+[F088-0020] Shinji
+JP: はい、ミサトさん…。
+EN: Yes, Misato-san...
+[F088-0021] Misato
+JP: あなたはエヴァのパイロットとして、↵今後、この家で生活してもらいます。▽↵モチロン、学生なんだから↵学校にも行ってもらうわよ。▽↵ネルフの任務が優先されるけど、↵それ以外の時は自由に行動して↵構わないわ。
+EN: As an Eva pilot, you'll live here.▽↵You'll also go to school.▽↵NERV comes first, but↵otherwise you're free.
+[F088-0023] Misato
+JP: 外へのドアはそこから行けるの。↵こことネルフだったら、↵自由に行き来して構わないわ。▽↵学校は転入届を出しておくから↵もうチョッチ待ってネ。
+EN: The exit is over there. Go↵between here and NERV freely.▽↵School transfer is↵pending, just wait a bit.
+[F088-0025] Shinji
+JP: じゃあ、僕はまず↵何をすればいいんですか？
+EN: Then, what should I do first?
+[F088-0026] Misato
+JP: さっきも言ったでしょ。↵あなたの好きなように↵行動して構わないわ！
+EN: Like I said, you can↵do whatever you like!
+[F088-0027] Misato
+JP: ただし、明日行われる戦闘訓練まで、↵しっかりΑΤを上げること。↵目標はΑΤ５０以上、いいわね。
+EN: But raise your AT before↵tomorrow's training.↵Goal is AT 50+, okay?
+[F088-0028] Narration
+JP: 色んな人、場所の前で↵%1iボタンを押して下さい。▽↵その場の状況で、↵様々な行動を行う事が出来ます。▽↵また、他の人達と仲が良くなると↵自分のΑΤを上げることができます。▽↵明日行われる戦闘訓練まで、↵がんばってΑΤを上げて下さい。
+EN: Press %1i near people or places.▽↵Various actions can be taken.▽↵Making friends raises AT.▽↵Raise it for tomorrow's drill.
+
+### F089  新エヴァ登場   [Free mode event]
+[F089-0004] Fuyutsuki
+JP: 本当にやるんだな…。↵ゼーレに対する口実は↵用意しているのか。
+EN: Are you really doing this? Do↵you have an excuse for SEELE?
+[F089-0005] Gendo
+JP: 実戦で証明すればいい。
+EN: We just need to prove↵it in actual combat.
+[F089-0006] Fuyutsuki
+JP: 現場の方は大丈夫か。
+EN: Is everything okay on-site?
+[F089-0007] Gendo
+JP: 問題ない。↵全ては赤木博士にまかせてある。
+EN: No problem. I've left↵it all to Dr. Akagi.
+[F089-0011] Misato
+JP: ちょっと、これはどういう事？
+EN: Wait, what's the meaning of this?
+[F089-0012] Ritsuko
+JP: その資料に書かれていることが↵全てよ。▽↵エヴァの用途別特殊完装、↵ありていにいえば↵エヴァのパワーアップね。
+EN: The documents say it all.▽↵Specialized loadouts for the↵Evas. In short, power-ups.
+[F089-0013] Misato
+JP: でも、これは…、↵汎用性を犠牲にした特殊装甲、↵何と戦うつもりなの！
+EN: But this armor sacrifices↵versatility. What are↵you planning to fight?!
+[F089-0014] Ritsuko
+JP: …。▽↵安心して、作業は大方終了。↵次の戦闘には間に合わせるわ。
+EN: ...▽↵Don't worry, work is↵almost done. It'll be↵ready for the next battle.
+[F089-0017] Aoba
+JP: このスペックは一体…。
+EN: These specs... what on earth?
+[F089-0018] Hyuga
+JP: どうしたっていうんだろう？↵初号機は白兵戦に特化、↵弐号機は筋肉強化…。▽↵零号機にいたってはΑΤの↵積極的中和を行う仕様だよ…。
+EN: What happened? Unit-01 is for↵melee, Unit-02 for muscles...▽↵and Unit-00 for active↵AT field neutralization.
+[F089-0020] Maya
+JP: わ、私は何も聞いてません…。
+EN: I-I haven't heard anything...
+[F089-0023] Shinji
+JP: ねえ、アスカは聞いた？
+EN: Hey, did you hear, Asuka?
+[F089-0024] Asuka
+JP: エヴァの改装のこと？↵今より強くなるんでしょ。▽↵まあ、パワーアップ出来て↵よかったじゃない。
+EN: The refits? They're↵getting stronger.▽↵It's good we're↵getting a power-up.
+[F089-0025] Shinji
+JP: どんな風になるのかなあ…。
+EN: I wonder what they'll be like...
+[F089-0026] Rei
+JP: 作業はほぼ終了しているそうよ。↵次の戦闘には新しい機体で↵出撃出来るわ。
+EN: The work is nearly finished.↵You can deploy in the↵new units next battle.
+
+### F090  新武器登場   [Free mode event]
+[F090-0003] Hyuga
+JP: 支援兵器、到着しました。
+EN: Support weapons have arrived.
+[F090-0004] Staff (male)
+JP: 支援兵器、到着しました。
+EN: Support weapons have arrived.
+[F090-0006] Ritsuko
+JP: 積み荷の点検、よろしく。↵出力の調整がまだらしいわ、↵早めにチェック可能な状態にして。
+EN: Check the cargo. Output isn't↵set. Get them ready ASAP.
+[F090-0007] Staff (female)
+JP: 積み荷の点検を始めましょう。▽↵出力の調整もまだですし、↵早めにチェック可能な状態に↵しておかないと。
+EN: Checking the cargo.▽↵Output isn't set.↵Get them ready ASAP.
+[F090-0011] Misato
+JP: マステマとデュアルソーかあ、↵とんでもない武器ね。
+EN: Mastema and Dual Saw...↵Incredible weapons.
+[F090-0012] Staff (male)
+JP: マステマとデュアルソーですか…。
+EN: Mastema and Dual Saw...
+[F090-0014] Hyuga
+JP: 点検が済んだら、↵いよいよ実戦配備です。▽↵兵器ビルへの搬入は、↵そう手間取らないでしょう。
+EN: After inspection, they deploy.▽↵Moving them to armories is easy.
+[F090-0015] Staff (female)
+JP: 点検が済んだら、↵いよいよ実戦配備です。▽↵兵器ビルへの搬入には、↵そう手間取らないでしょう。
+EN: After inspection, they deploy.▽↵Moving them to armories is easy.
+[F090-0018] Misato
+JP: ちゃんとパイロットにも、↵使いこなしてもらえるかしら。
+EN: I wonder if the pilots↵can master them.
+[F090-0019] Staff (male)
+JP: パイロットにも、早く馴れて↵もらえばいいですね。
+EN: I hope the pilots get↵used to them soon.
+[F090-9062] Staff (male)
+JP: パイロットにも、早く馴れて↵もらえばいいですね。
+EN: During that time, we planned a simultaneous↵load attack operation using two Evas.▽↵The units used in the operation were...
+
+### F091  フリーターンチュートリアル２回目   [Free mode event]
+[F091-0004] Misato
+JP: 昨日のシミュレーションは↵どうだった？↵操縦のコツはつかめたかしら？
+EN: How was yesterday's drill? Did↵you get the hang of piloting?
+[F091-0005] Shinji
+JP: あんなのでいいのか↵自信がまだ…。
+EN: I'm not sure if I↵was doing it right...
+[F091-0006] Misato
+JP: あなたなら大丈夫、↵すぐに上手くなるわ。▽↵で、どう？↵ここでの生活は？
+EN: You'll be fine,↵you'll improve soon.▽↵So, how's life here?
+[F091-0007] Shinji
+JP: …まだ、馴れないし、↵なかなか思う通りにΑΤが↵上がってくれないんです。
+EN: ...I'm not used to it. And my↵AT doesn't go up like I'd like.
+[F091-0008] Misato
+JP: そうね、いろんな人と話したと↵思うけど、中には相手の事を↵怒らせた事もあるんじゃない？▽↵人によっては、その時の機嫌が↵悪かったり、アナタの事を良く↵思っていなかった場合があるわ。▽↵そんな時は時間をおいて、↵別な場所で話し掛けるといいのよ。▽↵もう一つアドバイス。▽↵同じ行動を繰り返すと↵相手を不快にさせたり、↵あなたへの関心は低くなっていくわ。
+EN: Right. You might have annoyed some↵people. Some might be in a bad↵mood or dislike you. If so, try▽↵speaking elsewhere later. Also,↵repeating the same action makes↵people bored or uncomfortable.
+[F091-0009] Misato
+JP: 恋愛といっしょね。↵マンネリ男は嫌われるのよ。▽↵同じ行動は避け、いろんな行動で↵コミュニケーションしてネ。
+EN: Just like romance. A↵man of habit is a bore.▽↵Try different ways↵of communicating.
+[F091-0010] Shinji
+JP: わかりました…。
+EN: I understand...
+[F091-0011] Shinji
+JP: そういえば、ΑΤが変化しても、↵時間が経ったら勝手に元に戻って↵しまうのは何故なんですか？
+EN: By the way, why does AT return to↵normal on its own after a while?
+[F091-0012] Misato
+JP: あら、大切なこと↵伝えるのを忘れてたわ。
+EN: Oh, I forgot to tell↵you something vital.
+[F091-9063] Misato
+JP: あら、大切なこと↵伝えるのを忘れてたわ。
+EN: No, nothing...↵I don't want to do anything...
+[F091-0013] Misato
+JP: ΑΤは、いわば気分みたいなもの、↵楽しい行動で上昇し、不快な行動で↵減少する傾向にあるのよ。▽↵でも、その気分は永遠に続かずに、↵時間が経てば薄れていくの。▽↵勝手にΑΤが変化するのはそのせい。↵いわば、その人のニュートラルな↵ΑΤの値に近づいていくの。
+EN: AT is like a mood. Fun things↵raise it, unpleasant things lower↵it. But moods fade over time.▽↵That's why AT changes on↵its own. It returns to↵your "neutral" AT value.
+[F091-0014] Misato
+JP: でも楽しい行動が多いほど、↵ニュートラルなΑΤは上昇して↵いくわ。▽↵みんなと仲良くして、楽しい気分で↵いれば、あなたのニュートラルな↵ΑΤもどんどん上がっていくわよ。
+EN: But more fun actions will↵raise your neutral AT level.▽↵Get along with others↵and be happy, and your↵base AT will keep rising!
+[F091-0015] Shinji
+JP: うまくやって行けるかな…。
+EN: I wonder if I can do it...
+[F091-0016] Misato
+JP: ちょっと、さっそく↵不安な気持ちにならないの！↵ΑΤが下がるわよ！
+EN: Hey, don't start worrying!↵Your AT will drop!
+[F091-0017] Misato
+JP: そうそう、今日から学校に行ける↵ように手続きしといたわ。▽↵学校でも友達作って、↵しっかりΑΤ上げてちょうだい。
+EN: Oh, right. I've set up↵your school transfer.▽↵Make friends and raise↵your AT there too!
+
+### F092  フリーターンチュートリアル３回目   [Free mode event]
+[F092-0002] Ritsuko
+JP: アラ、シンジ君。
+EN: Oh, Shinji-kun.
+[F092-0003] Shinji
+JP: どうも…。
+EN: Hello...
+[F092-0004] Misato
+JP: ねえ、レイは？↵退院したんでしょ？
+EN: Hey, where's Rei? She↵was discharged, right?
+[F092-0005] Ritsuko
+JP: ええ、あそこで↵司令と話をしているわ。
+EN: Yes, she's over there↵talking to the Commander.
+[F092-0006] Misato
+JP: レイ、ちょっと紹介するから↵来てくれる？
+EN: Rei, could you come here? I'd↵like to introduce someone.
+[F092-0008] Shinji
+JP: ………？
+EN: ...?
+[F092-0010] Shinji
+JP: …あの子？↵確かあの時の…。
+EN: ...That girl? I↵remember her from...
+[F092-0011] Misato
+JP: 彼女は、綾波レイ。↵零号機パイロットよ。↵仲良くしてあげてね。
+EN: This is Rei Ayanami. The pilot↵of Unit-00. Try to get along.
+[F092-0012] Shinji
+JP: あ、あの僕は…、碇シンジ。↵よろしく…。
+EN: U-Um, I'm... Shinji Ikari.↵Nice to meet you...
+[F092-0013] Rei
+JP: よろしく。
+EN: Nice to meet you.
+[F092-0014] Ritsuko
+JP: 零号機の修理も済んだわ。↵いつでも出撃可能よ。
+EN: Repairs on Unit-00 are done.↵It's ready to deploy anytime.
+[F092-0015] Misato
+JP: そぉ、ゴクローサン。↵なるべくなら、しばらく使徒も↵来てほしくないんだけどね…。
+EN: I see, good work. I'd prefer if↵the Angels stayed away a while...
+[F092-0016] Misato
+JP: ま、そんな事よりアンタ達さ、↵仲良くやってチョーダイ。▽↵ΑΤを上げるのも大切だけど、↵人間関係も良好に。▽↵人間関係が良くなると、同じ行動↵でも相手の反応が良くなったり…、▽↵今まで出来なかった行動が↵出来るようになるわ。▽↵たとえば相手にいきなり↵抱きついちゃったりネ～。
+EN: Anyway, you two need to get along.▽↵Raising AT is vital, but keep↵human relations good too.▽↵Good relations improve↵how people react to you...▽↵And you can do things↵you couldn't before.▽↵Like giving someone a↵sudden hug, for example!
+[F092-0017] Shinji
+JP: 冗談はやめて下さい…！！
+EN: Please stop joking...!!
+[F092-0018] Misato
+JP: あらやだ、照れちゃってるぅ。↵ま、とにかくΑΤを上げるためには↵良好な人間関係は不可欠よ。▽↵ハイ、だからアンタ達は↵今日からオトモダチ～！↵いいわね！！
+EN: Oh my, you're blushing!↵Well, good relations are↵essential for raising AT.▽↵So from today on, you two↵are buddies! Understood?!
+[F092-0019] Shinji
+JP: …あの、
+EN: ...Um,
+[F092-0020] Shinji
+JP: ………………ハイ。
+EN: ...Yes.
+[F092-0021] Rei
+JP: ………。
+EN: ......
+
+### F094     [Free mode event]
+[F094-0004] Narration
+JP: これまでシンジが生活していた↵部屋は、新たな同居人のアスカが↵使用することになりました。
+EN: Asuka, the new roommate,↵will now use the room↵Shinji lived in until now.
+[F094-0009] Narration
+JP: これからは、↵この部屋がシンジの部屋です。
+EN: From now on, this room↵will be Shinji's room.
+
+### F095     [Free mode event]
+[F095-0013] Narration
+JP: 使徒との戦闘による被害で↵第３新東京市はその都市機能を失い、↵住民は全員疎開しました。▽↵これからの生活は、ネルフ施設の↵「自室」で行われます。
+EN: Tokyo-3's functions are gone.↵All residents evacuated.▽↵Life now continues at NERV.
+[F095-0019] Narration
+JP: 使徒との攻防で、↵第３新東京市は都市機能を失い、↵何もない廃墟と化した…。▽↵早朝だというのに、↵疎開用の大型バスが↵何台も通りすぎていく。▽↵自分も、次のバスでこの街から↵出て行かなければならない…。
+EN: Battle ruined Tokyo-3,↵turning it into a wasteland...▽↵Many buses pass.▽↵I must leave on the next one.
+[F095-0021] Narration
+JP: 陽が昇る…。
+EN: The sun rises...
+[F095-0024] Narration
+JP: 何もなかった。↵昨日まであった、あの風景。↵何もかもが消えていた。▽↵家族が手を振っている。↵もう、バスが出る時間だ。↵ここへ戻る事も、もうないだろう。
+EN: It's all gone. Yesterday's↵scenery... vanished.▽↵My family waves.↵I won't come back.
+[F095-0029] Narration
+JP: 強い風が吹いていた。
+EN: A strong wind blew.
+[F095-0032] Pen Pen
+JP: ……………………。
+EN: ........................
+[F095-0033] Narration
+JP: 激しい振動と爆風が↵最後の記憶だった。▽↵何が起こったのかわからなかった。▽↵ただ…、▽↵いつも、窓から見る外の世界が↵何もない廃墟になっている…。▽↵そして、↵今まで過ごしていた部屋も↵何も、見当たらない…。
+EN: Shaking and a blast↵were my last memories.▽↵I don't know what happened.▽↵But...▽↵The world is a ruin...▽↵My room is gone too...
+[F095-0034] Pen Pen
+JP: グワッ…。
+EN: Gwaa...!
+[F095-0035] Narration
+JP: 使徒との攻防で、↵第３新東京市は都市機能を失い、↵何もない廃墟と化したのである。▽↵自分と同じく、家を失った人間達が↵列をなして歩いている。↵皆、うつむきながら…。▽↵昔…、同じような光景を↵見たことがあった。▽↵人々が全てを奪い去られたあの日に↵似ていると思った。
+EN: Tokyo-3 became a ruin↵after the battle.▽↵People walk in line,↵looking down...▽↵I've seen this before.▽↵Like the day they lost everything.
+[F095-0036] Pen Pen
+JP: グワ。
+EN: Gwa.
+[F095-0037] Narration
+JP: そして、あの時のように↵誰かが迎えに来てくれるはずだ。▽↵そう願って、↵流れる人ごみを見つめていた…。▽↵もうすぐ、陽が昇る…。
+EN: Like then, someone↵will come for me.▽↵I watch the crowd, hoping...▽↵Soon, the sun will rise...

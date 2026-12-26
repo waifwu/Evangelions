@@ -1,0 +1,399 @@
+=== FINDING 1 ===
+id: IM0003-0183    kind: Conversation    scene: IM0003 尋ねる    speaker: Gendo -> anyone
+rows before it:
+    [IM0003-0181] Misato -> Gendo / Fuyutsuki | JP: 今、何をされたい気分ですか？ | EN: What do you feel like↵having done to you right now?
+    [IM0003-0182] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何をしたい気分なの？ | EN: It's like... a feeling welling↵up from deep within my body.↵And yet, it feels so strange...
+THE ROW:
+    JP: 今、何をしたい気分なのか？
+    EN: What kind of mood are↵you in right now?
+rows after it:
+    [IM0003-0184] Fuyutsuki -> anyone | JP: 今、何をしたい気分なのかな？ | EN: I feel excited and restless.↵It's as if my emotions are↵surging blindly.
+    [IM0003-0185] Ritsuko -> Gendo / Fuyutsuki | JP: 今、何をされたい↵気分なのでしょうか？ | EN: What kind of thing do you↵feel like having done↵to you right now?
+first reviewer says (wrong_meaning, confidence medium): JP asks what the listener feels like doing now. EN asks what kind of mood they are in, which is the separate 'how are you feeling' question.
+first reviewer's suggested English: What do you feel like↵doing right now?
+
+=== FINDING 2 ===
+id: IM0003-0203    kind: Conversation    scene: IM0003 尋ねる    speaker: Pen Pen -> anyone
+rows before it:
+    [IM0003-0201] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 今、何をしたい気分ですか？ | EN: It's a strange... feeling↵like nothing I've ever↵experienced before.
+    [IM0003-0202] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今、何をしたい気分なの？ | EN: It's a strange... feeling↵like nothing I've ever$n↵experienced before. I wonder↵if you'd understand...
+THE ROW:
+    JP: クゥァ～。$m↵ペンペンは、$bの↵欲望を伺っている。
+    EN: Kwaaa!$m↵Pen Pen seems to be looking↵at $b's desires.
+first reviewer says (wrong_meaning, confidence medium): JP 欲望を伺っている: Pen Pen is inquiring about $b's desires (what $b wants to do), matching the other characters' question. EN 'looking at $b's desires' is vague and does not convey asking.
+first reviewer's suggested English: Kwaaa!$m↵Pen Pen seems to be asking↵what $b wants to do.
+
+=== FINDING 3 ===
+id: IM0007-0012    kind: Conversation    scene: IM0007 そっけない返事    speaker: Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+rows before it:
+    [IM0007-0010] Asuka -> Gendo | JP: そうなんですか。$m↵$aは、そっけない返事をした。 | EN: Is that so.$m↵$a gave a blunt reply.
+    [IM0007-0011] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: そーですか。$m↵$aは、そっけない返事をした。 | EN: Is that so.$m↵$a gave a curt reply.
+THE ROW:
+    JP: あっそ。$m↵$aは、そっけない返事をした。
+    EN: Oh well.$m↵$a gave a curt reply.
+rows after it:
+    [IM0007-0013] Rei -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: …そうですか。$m↵$aは、そっけない返事をした。 | EN: ...Is that so.$m↵$a gave a curt reply.
+    [IM0007-0014] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: …そう。$m↵$aは、そっけない返事をした。 | EN: ...I see.$m↵$a gave a curt reply.
+first reviewer says (wrong_meaning, confidence low): JP あっそ is a dismissive 'Oh, really' / 'Whatever'. EN 'Oh well.' expresses resignation instead.
+first reviewer's suggested English: Whatever.$m↵$a gave a curt reply.
+
+=== FINDING 4 ===
+id: IM0010-0239    kind: Conversation    scene: IM0010 答える    speaker: Misato -> Gendo / Fuyutsuki
+rows before it:
+    [IM0010-0237] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: いつもより心地いい、↵すがすがしい感じがします。 | EN: It's more pleasant than usual.↵I feel refreshed.
+    [IM0010-0238] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: いつもより心地いい、↵すがすがしい感じがするわ。 | EN: It's more pleasant than usual.↵I feel refreshed.
+THE ROW:
+    JP: 普段よりは、いい感じ。↵爽快な気分ですね。
+    EN: It feels better than usual.↵Refreshed, isn't it?
+rows after it:
+    [IM0010-0240] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 普段よりはいい感じ。↵爽快な気分カナ？ | EN: It feels better than usual.↵Refreshed, maybe?
+    [IM0010-0241] Gendo -> anyone | JP: いつもよりは爽快だ。 | EN: I'm more refreshed than usual.
+first reviewer says (wrong_meaning, confidence medium): 爽快な気分ですね is Misato stating her own mood (I'm feeling refreshed); 'Refreshed, isn't it?' reads as a question to the listener or a remark about something else.
+first reviewer's suggested English: It feels better than usual.↵I'm feeling refreshed.
+
+=== FINDING 5 ===
+id: IM0010-0390    kind: Conversation    scene: IM0010 答える    speaker: Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+rows before it:
+    [IM0010-0388] Ritsuko -> Gendo / Fuyutsuki | JP: 何だか自然と、↵照れくさい感じに↵なってしまうんです…。 | EN: I just naturally end up↵feeling self-conscious...
+    [IM0010-0389] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 何だか自然と、↵照れくさい感じに↵なってしまうの…。 | EN: I just naturally end up↵feeling self-conscious...
+THE ROW:
+    JP: ワクワクするような感じで、↵はにかんじゃうような気持ちです。
+    EN: I'm feeling excited, like I want↵to be shy...
+rows after it:
+    [IM0010-0391] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: ワクワクするような感じで、↵はにかんじゃうような気持ちなの。↵…ウフフ。 | EN: I'm feeling excited, like I want↵to be shy... Hehe.
+    [IM0010-0392] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji | JP: 何だか、恥かしくって…、↵決まりが悪い感じですね。 | EN: I feel so embarrassed...↵It's quite awkward.
+first reviewer says (wrong_meaning, confidence medium): ワクワクするような感じで、はにかんじゃうような気持ち means she feels excited and bashful; the English 'like I want to be shy' misstates the feeling.
+first reviewer's suggested English: I'm feeling excited,↵and kind of bashful...
+
+=== FINDING 6 ===
+id: IM0010-0391    kind: Conversation    scene: IM0010 答える    speaker: Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+rows before it:
+    [IM0010-0389] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 何だか自然と、↵照れくさい感じに↵なってしまうの…。 | EN: I just naturally end up↵feeling self-conscious...
+    [IM0010-0390] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: ワクワクするような感じで、↵はにかんじゃうような気持ちです。 | EN: I'm feeling excited, like I want↵to be shy...
+THE ROW:
+    JP: ワクワクするような感じで、↵はにかんじゃうような気持ちなの。↵…ウフフ。
+    EN: I'm feeling excited, like I want↵to be shy... Hehe.
+rows after it:
+    [IM0010-0392] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji | JP: 何だか、恥かしくって…、↵決まりが悪い感じですね。 | EN: I feel so embarrassed...↵It's quite awkward.
+    [IM0010-0393] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 何だか恥かしくって…、↵決まりが悪い感じだよ。 | EN: I feel so embarrassed...↵It's quite awkward.
+first reviewer says (wrong_meaning, confidence medium): Same as 0390: 'excited and bashful' rendered as 'excited, like I want to be shy'.
+first reviewer's suggested English: I'm feeling excited,↵and kind of bashful... Hehe.
+
+=== FINDING 7 ===
+id: IM0010-0734    kind: Conversation    scene: IM0010 答える    speaker: Gendo -> anyone
+rows before it:
+    [IM0010-0732] Misato -> Gendo / Fuyutsuki | JP: あの気力のない顔…、↵何があったのかしら…。 | EN: That listless face...↵what happened, I wonder...
+    [IM0010-0733] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: あの気力のない顔…、↵何があったのやら…。 | EN: That listless face…↵what happened…
+THE ROW:
+    JP: 少しは頭を冷やすといい。
+    EN: You should cool your head a bit.
+rows after it:
+    [IM0010-0735] Fuyutsuki -> anyone | JP: 随分、ふぬけになっておったな。 | EN: You've become quite a coward.
+    [IM0010-0736] Ritsuko -> Gendo / Fuyutsuki | JP: 今なんて、とんだ腰抜けですわ。 | EN: Right now they're an utter coward.
+first reviewer says (wrong_meaning, confidence low): In this block the speakers comment on a third person who has gone timid; Gendo's 少しは頭を冷やすといい most likely means that person should cool their head. The English tells the listener 'You should cool your head'.
+first reviewer's suggested English: It'll do him good to cool his head a bit.
+
+=== FINDING 8 ===
+id: IM0010-0735    kind: Conversation    scene: IM0010 答える    speaker: Fuyutsuki -> anyone
+rows before it:
+    [IM0010-0733] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: あの気力のない顔…、↵何があったのやら…。 | EN: That listless face…↵what happened…
+    [IM0010-0734] Gendo -> anyone | JP: 少しは頭を冷やすといい。 | EN: You should cool your head a bit.
+THE ROW:
+    JP: 随分、ふぬけになっておったな。
+    EN: You've become quite a coward.
+rows after it:
+    [IM0010-0736] Ritsuko -> Gendo / Fuyutsuki | JP: 今なんて、とんだ腰抜けですわ。 | EN: Right now they're an utter coward.
+    [IM0010-0737] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 今なんて、とんだ腰抜けよ。 | EN: Right now, an utter↵coward.
+first reviewer says (wrong_meaning, confidence medium): Fuyutsuki is describing the third person being discussed: 'he has become quite spineless' (随分、ふぬけになっておったな). The English addresses the listener ('You've become...'), changing who is meant.
+first reviewer's suggested English: He's become quite spineless.
+
+=== FINDING 9 ===
+id: IM0010-0751    kind: Conversation    scene: IM0010 答える    speaker: Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+rows before it:
+    [IM0010-0749] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: けっ、↵あんなヤツ、いい気味やわ。 | EN: Feh, someone like that,↵serves them right.
+    [IM0010-0750] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: ここ最近、ビクビクしちゃって、↵何なんですかね！ | EN: Jumping at shadows lately.↵Whatever is the matter!
+THE ROW:
+    JP: ここ最近、ビクビクしちゃって、↵何なんだよ！
+    EN: Jumping at shadows lately.↵What's got into you!
+rows after it:
+    [IM0010-0752] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: すっかり小さくなってしまって…。↵かわいそうな人です。 | EN: They've shrunk down completely...↵A pitiable person.
+    [IM0010-0753] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: すっかり小さくなってしまって…。↵かわいそうな人だよ。 | EN: They've shrunk down completely...↵A pitiable person.
+first reviewer says (wrong_meaning, confidence medium): Kensuke complains about the third person being discussed: 'they've been jumpy lately, what's with them!' (何なんだよ). The English 'What's got into you!' addresses the listener instead.
+first reviewer's suggested English: Jumping at shadows lately.↵What's with them!
+
+=== FINDING 10 ===
+id: IM0012-0092    kind: Conversation    scene: IM0012 話をはぐらかす    speaker: Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+rows before it:
+    [IM0012-0090] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: まあ、そんな事よりさ、↵俺は君の話が聞きたいね。$m↵$aは、話をはぐらかした。 | EN: Well, more importantly,↵I'd rather hear your story.$m↵$a dodged the subject.
+    [IM0012-0091] Kaji -> Gendo / Fuyutsuki | JP: おや？↵それについては、前にも↵尋ねられたのではないですか？$m↵$aは、話をはぐらかした。 | EN: Oh?↵Didn't you ask me about↵that before?$m↵$a dodged the question.
+THE ROW:
+    JP: おや？↵それについては、前にも↵尋ねたんじゃなかったかな？$m↵$aは、話をはぐらかした。
+    EN: Oh? Didn't I ask you↵about that before?$m↵$a dodged the subject.
+rows after it:
+    [IM0012-0093] Kaji -> Gendo / Fuyutsuki | JP: それはですね…、ああ、↵また今度にでもお答えしますよ。↵それより、仕事の話ですが…。$m↵$aは、話をはぐらかした。 | EN: That's, you see... ah,↵I'll answer another time.↵More importantly, about work...$m↵$a dodged the question.
+    [IM0012-0094] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 聞いてばっかりじゃなくってさ、↵たまには何か話してくれよ。$m↵$aは、話をはぐらかした。 | EN: Don't just ask questions↵all the time; tell me↵something once in a while.$m↵$a dodged the subject.
+first reviewer says (wrong_meaning, confidence medium): 前にも尋ねたんじゃなかったかな, like the polite version 尋ねられたのでは (IM0012-0091), has Kaji deflecting by saying the listener already asked that before. The English makes Kaji the one who asked.
+first reviewer's suggested English: Oh? Didn't you ask me↵about that before?
+
+=== FINDING 11 ===
+id: IM0012-0105    kind: Conversation    scene: IM0012 話をはぐらかす    speaker: Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+rows before it:
+    [IM0012-0103] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: …イタタ、↵体育で打ったところが痛むんですよ。↵えっと、何の話でしたっけ？$m↵$aは、話をはぐらかした。 | EN: ...Ow, the place I got↵hit in PE is hurting. Um,↵what were we talking about?$m↵$a dodged the subject.
+    [IM0012-0104] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: …イタタ、↵体育で打ったところが痛むのよ。↵えっと、何の話だったかしら？$m↵$aは、話をはぐらかした。 | EN: ...Ow, the place I got↵hit in PE is hurting. Um,↵what were we talking about?$m↵$a dodged the subject.
+THE ROW:
+    JP: ちょっと待って下さい、↵電話かしら？$n↵あら、違う…。↵何だったのかしら？$m↵$aは、話をはぐらかした。
+    EN: Please wait a second,↵is that the phone?$n↵Oh, no...↵What was I saying?$m↵$a dodged the subject.
+rows after it:
+    [IM0012-0106] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: ちょっと待って、電話かしら？↵あら、違う…。↵何だったのかしら？$m↵$aは、話をはぐらかした。 | EN: Wait a second, is that the phone?↵Oh, no...↵What was I saying?$m↵$a dodged the subject.
+    [IM0012-0107] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: そんな事より、今日の野球の結果、↵どうなんでしょうねえ？↵気になってしゃあないですわ～。$m↵$aは、話をはぐらかした。 | EN: Forget that, I wonder how today's↵baseball game turned out?↵I'm so curious I can't stand it-.$m↵$a dodged the subject.
+first reviewer says (wrong_meaning, confidence medium): 何だったのかしら after mistaking a sound for the phone means 'What was that, then?' (the sound). The English 'What was I saying?' changes it to forgetting her own topic.
+first reviewer's suggested English: Please wait a second,↵is that the phone?$n↵Oh, no...↵What was that?
+
+=== FINDING 12 ===
+id: IM0012-0106    kind: Conversation    scene: IM0012 話をはぐらかす    speaker: Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+rows before it:
+    [IM0012-0104] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: …イタタ、↵体育で打ったところが痛むのよ。↵えっと、何の話だったかしら？$m↵$aは、話をはぐらかした。 | EN: ...Ow, the place I got↵hit in PE is hurting. Um,↵what were we talking about?$m↵$a dodged the subject.
+    [IM0012-0105] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: ちょっと待って下さい、↵電話かしら？$n↵あら、違う…。↵何だったのかしら？$m↵$aは、話をはぐらかした。 | EN: Please wait a second,↵is that the phone?$n↵Oh, no...↵What was I saying?$m↵$a dodged the subject.
+THE ROW:
+    JP: ちょっと待って、電話かしら？↵あら、違う…。↵何だったのかしら？$m↵$aは、話をはぐらかした。
+    EN: Wait a second, is that the phone?↵Oh, no...↵What was I saying?$m↵$a dodged the subject.
+rows after it:
+    [IM0012-0107] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: そんな事より、今日の野球の結果、↵どうなんでしょうねえ？↵気になってしゃあないですわ～。$m↵$aは、話をはぐらかした。 | EN: Forget that, I wonder how today's↵baseball game turned out?↵I'm so curious I can't stand it-.$m↵$a dodged the subject.
+    [IM0012-0108] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: そんな事より今日の野球の結果、↵どうなんやろ～？↵気になってしゃあないわあ。$m↵$aは、話をはぐらかした。 | EN: Forget that, I wonder how today's↵baseball game turned out-?↵I'm so curious I can't stand it.$m↵$a dodged the subject.
+first reviewer says (wrong_meaning, confidence medium): Same as IM0012-0105: 何だったのかしら refers to the sound she thought was the phone, not to what she was saying.
+first reviewer's suggested English: Wait a second, is that the phone?↵Oh, no...↵What was that?
+
+=== FINDING 13 ===
+id: IM0030-0047    kind: Conversation    scene: IM0030 受動者について考える    speaker: Kaworu -> anyone
+rows before it:
+    [IM0030-0045] Toji -> anyone | JP: （あー、面くらうわ…。↵　ごっつ気ィ悪なったわ…。↵　ホンマ、ヤなやっちゃなー。） | EN: (Man, I'm stunned... I feel really↵grossed out... Seriously, what an↵unpleasant guy-.)
+    [IM0030-0046] Kensuke -> anyone | JP: （何でみんなは、こんな奴と↵　一緒にいられるんだろう？↵　…理解出来ないよ。） | EN: (How can everyone else stand to be↵with someone like this? ...I just↵don't get it.)
+THE ROW:
+    JP: （下世話なくせに、平然と生きて↵　いられるんだね…。↵　本当、君は最悪だよ。）
+    EN: (You're so worldly, yet you live↵your life so unbothered... You↵really are the worst.)
+rows after it:
+    [IM0030-0048] Pen Pen -> anyone | JP: …グヮァ～～～。$m↵ペンペンは、$bを↵最悪だと考えている。 | EN: ...Gwaaaa-.$m↵Pen-Pen thinks↵$b is the worst.
+    [IM0030-0049] Shinji -> anyone | JP: （ああ、もう…。こいつって、↵　本当に憎たらしい奴だなぁ…。） | EN: (Ah, geez... this person is↵truly odious...)
+first reviewer says (wrong_meaning, confidence medium): 下世話なくせに means 'even though you're so vulgar/lowbrow'; 'worldly' reads as experienced or sophisticated, which loses the insult.
+first reviewer's suggested English: (You're so vulgar, yet you live↵your life so unbothered... You↵really are the worst.)
+
+=== FINDING 14 ===
+id: IM0030-0113    kind: Conversation    scene: IM0030 受動者について考える    speaker: Shinji -> anyone
+rows before it:
+    [IM0030-0111] Kaworu -> anyone | JP: （世の中、こんなヒドイ奴が↵　居るもんなんだな…。↵　勉強になるよ…。） | EN: (I didn't know there were people↵this terrible in the world... It's↵certainly an education...)
+    [IM0030-0112] Pen Pen -> anyone | JP: …グヮァ～～～。$m↵ペンペンは、$bを↵ひどい奴と思っているようだ。 | EN: ...Gwaaaa-.$m↵Pen-Pen seems to think $b is↵a terrible person.
+THE ROW:
+    JP: （こんなにつまらない奴だったかな。↵　俗物だよ、俗物…。）
+    EN: (Was he always this boring?↵What a commoner, a commoner...)
+rows after it:
+    [IM0030-0114] Asuka -> anyone | JP: （何か俗っぽいのよねぇ。↵　…カッコ悪い感じ。） | EN: (There's something so common about↵them. ...It's just not cool.)
+    [IM0030-0115] Rei -> anyone | JP: （…こんなのを、↵　俗物というのかしら…。） | EN: (...I wonder if this is what↵they call a commoner...)
+first reviewer says (wrong_meaning, confidence medium): 俗物 means a shallow, vulgar, worldly person (a philistine), not a 'commoner' (someone of low social rank). The same mistranslation runs through this thought set.
+first reviewer's suggested English: (Was he always this boring?↵What a philistine, a philistine...)
+
+=== FINDING 15 ===
+id: IM0030-0115    kind: Conversation    scene: IM0030 受動者について考える    speaker: Rei -> anyone
+rows before it:
+    [IM0030-0113] Shinji -> anyone | JP: （こんなにつまらない奴だったかな。↵　俗物だよ、俗物…。） | EN: (Was he always this boring?↵What a commoner, a commoner...)
+    [IM0030-0114] Asuka -> anyone | JP: （何か俗っぽいのよねぇ。↵　…カッコ悪い感じ。） | EN: (There's something so common about↵them. ...It's just not cool.)
+THE ROW:
+    JP: （…こんなのを、↵　俗物というのかしら…。）
+    EN: (...I wonder if this is what↵they call a commoner...)
+rows after it:
+    [IM0030-0116] Misato -> anyone | JP: （俗物め…。↵　見ていて呆れちゃうくらいよ。） | EN: (You vulgar person... I'm↵simply amazed by you.)
+    [IM0030-0117] Gendo -> anyone | JP: （この俗物が…。） | EN: (This commoner...)
+first reviewer says (wrong_meaning, confidence medium): 俗物 is a vulgar, shallow person, not a 'commoner' of low rank.
+first reviewer's suggested English: (...I wonder if this is what↵they call a philistine...)
+
+=== FINDING 16 ===
+id: IM0030-0117    kind: Conversation    scene: IM0030 受動者について考える    speaker: Gendo -> anyone
+rows before it:
+    [IM0030-0115] Rei -> anyone | JP: （…こんなのを、↵　俗物というのかしら…。） | EN: (...I wonder if this is what↵they call a commoner...)
+    [IM0030-0116] Misato -> anyone | JP: （俗物め…。↵　見ていて呆れちゃうくらいよ。） | EN: (You vulgar person... I'm↵simply amazed by you.)
+THE ROW:
+    JP: （この俗物が…。）
+    EN: (This commoner...)
+rows after it:
+    [IM0030-0118] Fuyutsuki -> anyone | JP: （俗にまみれてるな。） | EN: (Drowning in worldliness.)
+    [IM0030-0119] Ritsuko -> anyone | JP: （俗物！！↵　最低だわ、こんな奴！！） | EN: (Commoner!! A person like this↵is the lowest!!)
+first reviewer says (wrong_meaning, confidence medium): この俗物が is 'this vulgar philistine', not 'this commoner'.
+first reviewer's suggested English: (This philistine...)
+
+=== FINDING 17 ===
+id: IM0030-0119    kind: Conversation    scene: IM0030 受動者について考える    speaker: Ritsuko -> anyone
+rows before it:
+    [IM0030-0117] Gendo -> anyone | JP: （この俗物が…。） | EN: (This commoner...)
+    [IM0030-0118] Fuyutsuki -> anyone | JP: （俗にまみれてるな。） | EN: (Drowning in worldliness.)
+THE ROW:
+    JP: （俗物！！↵　最低だわ、こんな奴！！）
+    EN: (Commoner!! A person like this↵is the lowest!!)
+rows after it:
+    [IM0030-0120] Maya -> anyone | JP: （やだやだ、こんな人と↵　一緒にいるなんて…。） | EN: (No, no, I can't believe I'm↵with a person like this...)
+    [IM0030-0121] Hyuga -> anyone | JP: （どういう奴かと思っていたら、↵　どうしようもない俗物だよ。） | EN: (I wondered what kind of person↵he was, and he's just a hopeless↵commoner.)
+first reviewer says (wrong_meaning, confidence medium): 俗物 is a vulgar, shallow person, not a 'commoner'.
+first reviewer's suggested English: (Philistine!! A person like this↵is the lowest!!)
+
+=== FINDING 18 ===
+id: IM0030-0121    kind: Conversation    scene: IM0030 受動者について考える    speaker: Hyuga -> anyone
+rows before it:
+    [IM0030-0119] Ritsuko -> anyone | JP: （俗物！！↵　最低だわ、こんな奴！！） | EN: (Commoner!! A person like this↵is the lowest!!)
+    [IM0030-0120] Maya -> anyone | JP: （やだやだ、こんな人と↵　一緒にいるなんて…。） | EN: (No, no, I can't believe I'm↵with a person like this...)
+THE ROW:
+    JP: （どういう奴かと思っていたら、↵　どうしようもない俗物だよ。）
+    EN: (I wondered what kind of person↵he was, and he's just a hopeless↵commoner.)
+rows after it:
+    [IM0030-0122] Aoba -> anyone | JP: （本当、こいつは嫌になるくらいの↵　俗物なんだよな。） | EN: (Seriously, this guy is such a↵tiringly common person.)
+    [IM0030-0123] Kaji -> anyone | JP: （奴はとんでもない俗物だな…。） | EN: (He's an outrageous commoner...)
+first reviewer says (wrong_meaning, confidence medium): どうしようもない俗物 is 'a hopeless philistine', not 'a hopeless commoner'.
+first reviewer's suggested English: (I wondered what kind of person↵he was, and he's just a hopeless↵philistine.)
+
+=== FINDING 19 ===
+id: IM0030-0123    kind: Conversation    scene: IM0030 受動者について考える    speaker: Kaji -> anyone
+rows before it:
+    [IM0030-0121] Hyuga -> anyone | JP: （どういう奴かと思っていたら、↵　どうしようもない俗物だよ。） | EN: (I wondered what kind of person↵he was, and he's just a hopeless↵commoner.)
+    [IM0030-0122] Aoba -> anyone | JP: （本当、こいつは嫌になるくらいの↵　俗物なんだよな。） | EN: (Seriously, this guy is such a↵tiringly common person.)
+THE ROW:
+    JP: （奴はとんでもない俗物だな…。）
+    EN: (He's an outrageous commoner...)
+rows after it:
+    [IM0030-0124] Hikari -> anyone | JP: （そうそう、俗物って言葉が↵　ぴったりだわよね。） | EN: (Yes, exactly, "commoner" is the↵perfect word.)
+    [IM0030-0125] Toji -> anyone | JP: （お前なんか、↵　どーしよーもないヤツやんか！！↵　勘弁したってくれや！） | EN: (You're just a hopeless guy!!↵Give me a break!)
+first reviewer says (wrong_meaning, confidence medium): とんでもない俗物 is 'an outrageous philistine', not 'commoner'.
+first reviewer's suggested English: (He's an outrageous philistine...)
+
+=== FINDING 20 ===
+id: IM0030-0124    kind: Conversation    scene: IM0030 受動者について考える    speaker: Hikari -> anyone
+rows before it:
+    [IM0030-0122] Aoba -> anyone | JP: （本当、こいつは嫌になるくらいの↵　俗物なんだよな。） | EN: (Seriously, this guy is such a↵tiringly common person.)
+    [IM0030-0123] Kaji -> anyone | JP: （奴はとんでもない俗物だな…。） | EN: (He's an outrageous commoner...)
+THE ROW:
+    JP: （そうそう、俗物って言葉が↵　ぴったりだわよね。）
+    EN: (Yes, exactly, "commoner" is the↵perfect word.)
+rows after it:
+    [IM0030-0125] Toji -> anyone | JP: （お前なんか、↵　どーしよーもないヤツやんか！！↵　勘弁したってくれや！） | EN: (You're just a hopeless guy!!↵Give me a break!)
+    [IM0030-0126] Kensuke -> anyone | JP: （身近にこんな奴がいたなんて。↵　何だか俺が恥ずかしいよ…。） | EN: (To think someone like this was↵so close. I'm embarrassed for↵myself...)
+first reviewer says (wrong_meaning, confidence medium): The word called perfect is 俗物 (vulgar philistine), not 'commoner'.
+first reviewer's suggested English: (Yes, exactly, "philistine" is the↵perfect word.)
+
+=== FINDING 21 ===
+id: IM0030-0127    kind: Conversation    scene: IM0030 受動者について考える    speaker: Kaworu -> anyone
+rows before it:
+    [IM0030-0125] Toji -> anyone | JP: （お前なんか、↵　どーしよーもないヤツやんか！！↵　勘弁したってくれや！） | EN: (You're just a hopeless guy!!↵Give me a break!)
+    [IM0030-0126] Kensuke -> anyone | JP: （身近にこんな奴がいたなんて。↵　何だか俺が恥ずかしいよ…。） | EN: (To think someone like this was↵so close. I'm embarrassed for↵myself...)
+THE ROW:
+    JP: （…うん、俗物って言葉が↵　ぴったりだよ。）
+    EN: (...Yeah, "commoner" is the↵perfect word.)
+rows after it:
+    [IM0030-0128] Pen Pen -> anyone | JP: グァッ、グヴゥゥゥ、グァ！！$m↵ペンペンは、$bを↵俗物と思っているようだ。 | EN: Gwa! Gwuuuuu, gwa!!$m↵Pen-Pen seems to think $b is↵a commoner.
+    [IM0030-0129] Shinji -> anyone | JP: （何だか、気持ち悪い…。） | EN: (Somehow, it's creepy...)
+first reviewer says (wrong_meaning, confidence medium): The word called perfect is 俗物 (vulgar philistine), not 'commoner'.
+first reviewer's suggested English: (...Yeah, "philistine" is the↵perfect word.)
+
+=== FINDING 22 ===
+id: IM0030-0128    kind: Conversation    scene: IM0030 受動者について考える    speaker: Pen Pen -> anyone
+rows before it:
+    [IM0030-0126] Kensuke -> anyone | JP: （身近にこんな奴がいたなんて。↵　何だか俺が恥ずかしいよ…。） | EN: (To think someone like this was↵so close. I'm embarrassed for↵myself...)
+    [IM0030-0127] Kaworu -> anyone | JP: （…うん、俗物って言葉が↵　ぴったりだよ。） | EN: (...Yeah, "commoner" is the↵perfect word.)
+THE ROW:
+    JP: グァッ、グヴゥゥゥ、グァ！！$m↵ペンペンは、$bを↵俗物と思っているようだ。
+    EN: Gwa! Gwuuuuu, gwa!!$m↵Pen-Pen seems to think $b is↵a commoner.
+rows after it:
+    [IM0030-0129] Shinji -> anyone | JP: （何だか、気持ち悪い…。） | EN: (Somehow, it's creepy...)
+    [IM0030-0130] Asuka -> anyone | JP: （キモッ！↵　鳥肌出ちゃう！！↵　コイツ、気持ち悪ぅ！！） | EN: (Gross! It gives me goosebumps!!↵This guy is so creepy-!!)
+first reviewer says (wrong_meaning, confidence medium): Pen Pen thinks $b is a 俗物 (vulgar, shallow person), not a 'commoner'.
+first reviewer's suggested English: Gwa! Gwuuuuu, gwa!!$m↵Pen-Pen seems to think $b is↵a philistine.
+
+=== FINDING 23 ===
+id: IM0036-0107    kind: Conversation    scene: IM0036 否定的反応を行なう    speaker: Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+rows before it:
+    [IM0036-0105] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: あまり、そういう感じには↵見えないけどね。 | EN: You don't really come across↵that way, though.
+    [IM0036-0106] Kaji -> Gendo / Fuyutsuki | JP: しかし、↵本当にそのような気分で↵いらっしゃるんですか？ | EN: But, are you really in↵that kind of mood?
+THE ROW:
+    JP: しかしねぇ、↵本当にそんな気分なのかな…？
+    EN: But really, are they↵actually in such a mood…?
+rows after it:
+    [IM0036-0108] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: それは、…本当ですか？ | EN: Is that...true?
+    [IM0036-0109] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: ふうん。↵それ、本当なの…？ | EN: Hmm.↵Is that...true?
+first reviewer says (wrong_meaning, confidence medium): Kaji is asking the listener whether they are really in that mood (本当にそんな気分なのかな). The English says "are they", which points to some third person.
+first reviewer's suggested English: But really, are you↵actually in such a mood…?
+
+=== FINDING 24 ===
+id: IM0037-0012    kind: Conversation    scene: IM0037 不思議がる    speaker: Hikari -> anyone
+rows before it:
+    [IM0037-0010] Aoba -> anyone | JP: …はぁ？↵礼を言われるような事、↵言ったかな…？$m↵青葉は、不思議そうな顔をした。 | EN: ...Huh?↵Did I say something worth↵being thanked for...?$m↵Aoba had a puzzled↵look on his face.
+    [IM0037-0011] Kaji -> anyone | JP: へっ？↵そんなに知りたかったのかな…？$m↵加持は、不思議そうな顔をした。 | EN: Heh? Did they want to↵know that badly...?$m↵Kaji had a puzzled↵look on his face.
+THE ROW:
+    JP: …？↵お礼を言う程の事かしら？$m↵ヒカリは、不思議そうな顔をした。
+    EN: ...?↵Is it something worth an apology?$m↵Hikari had a puzzled↵look on her face.
+rows after it:
+    [IM0037-0013] Toji -> anyone | JP: …へっ？↵そんな礼なんて…。$m↵トウジは、不思議そうな顔をした。 | EN: ...Heh?↵No need for thanks...$m↵Toji had a puzzled↵look on his face.
+    [IM0037-0014] Kensuke -> anyone | JP: …変なの。↵大した事じゃないのに。$m↵ケンスケは、不思議そうな顔をした。 | EN: ...Strange.↵It's not that big of a deal.$m↵Kensuke had a puzzled look on↵his face.
+first reviewer says (wrong_meaning, confidence high): お礼を言う程の事かしら asks whether it is worth thanking her for. The English says "worth an apology".
+first reviewer's suggested English: ...?↵Is it really worth thanking me for?$m↵Hikari had a puzzled↵look on her face.
+
+=== FINDING 25 ===
+id: IM0040-0066    kind: Conversation    scene: IM0040 軽口を叩く    speaker: Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+rows before it:
+    [IM0040-0064] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: そんなに固くならなくても↵いいのに…。 | EN: You don't have to be↵so stiff...
+    [IM0040-0065] Misato -> Gendo / Fuyutsuki | JP: あらやだ、可愛くないですよ～！ | EN: Oh dear, that's not cute~!
+THE ROW:
+    JP: あらやだ、可愛くないわ！
+    EN: Oh my, how unpleasant!
+rows after it:
+    [IM0040-0067] Gendo -> anyone | JP: まあいい、↵いずれ嫌でも顔を合わせる事に↵なるだろうからな…。 | EN: Oh well, we'll end up facing each↵other eventually whether we like↵it or not...
+    [IM0040-0068] Fuyutsuki -> anyone | JP: そうか、君がそういう態度なら↵仕方ない。 | EN: I see, if that's the↵attitude you're going to↵take, it can't be helped.
+first reviewer says (wrong_meaning, confidence low): 可愛くないわ is Misato calling the listener bratty or not cute, as in the parallel row IM0040-0065. "How unpleasant!" loses the jab at the listener.
+first reviewer's suggested English: Oh my, you're no fun at all!
+
+=== FINDING 26 ===
+id: IM0044-0024    kind: Conversation    scene: IM0044 機密情報について    speaker: Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+rows before it:
+    [IM0044-0022] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: お願いです。↵私に本当の事を教えて欲しいんです。 | EN: Please.↵I want you to tell me the truth.
+    [IM0044-0023] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: あなたにお願いがあるの。↵本当の事を教えてもらえないかしら。 | EN: I have a favor to ask.↵Could you tell me the truth?
+THE ROW:
+    JP: あの、今から聞く事、何も↵言わんと答えてもらえますか…？
+    EN: Um, what I'm about to ask,↵could you answer without↵saying anything...?
+rows after it:
+    [IM0044-0025] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: あのさ、今から聞く事、何も↵言わんと教えてもらえんやろか？ | EN: Hey, what I'm about to ask,↵could you tell me without↵saying anything?
+    [IM0044-0026] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 俺、ちょっと気になる事が↵あるんですけど…。 | EN: There's something that's been↵on my mind...
+first reviewer says (wrong_meaning, confidence low): 何も言わんと答えて means 'answer without making a fuss / no questions asked'; the literal English 'answer without saying anything' is self-contradictory.
+first reviewer's suggested English: Um, what I'm about to ask,↵could you just answer it,↵no questions asked...?
+
+=== FINDING 27 ===
+id: IM0044-0025    kind: Conversation    scene: IM0044 機密情報について    speaker: Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+rows before it:
+    [IM0044-0023] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: あなたにお願いがあるの。↵本当の事を教えてもらえないかしら。 | EN: I have a favor to ask.↵Could you tell me the truth?
+    [IM0044-0024] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: あの、今から聞く事、何も↵言わんと答えてもらえますか…？ | EN: Um, what I'm about to ask,↵could you answer without↵saying anything...?
+THE ROW:
+    JP: あのさ、今から聞く事、何も↵言わんと教えてもらえんやろか？
+    EN: Hey, what I'm about to ask,↵could you tell me without↵saying anything?
+rows after it:
+    [IM0044-0026] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 俺、ちょっと気になる事が↵あるんですけど…。 | EN: There's something that's been↵on my mind...
+    [IM0044-0027] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 俺さ、ちょっと気になる事が↵あるんだよ…。 | EN: Hey, there's something that's been↵on my mind...
+first reviewer says (wrong_meaning, confidence low): 何も言わんと教えて means 'tell me without making a fuss / no questions asked'; the literal English 'tell me without saying anything' is self-contradictory.
+first reviewer's suggested English: Hey, what I'm about to ask,↵could you just tell me,↵no questions asked?
+
+=== FINDING 28 ===
+id: IM0044-0059    kind: Conversation    scene: IM0044 機密情報について    speaker: Pen Pen -> anyone
+rows before it:
+    [IM0044-0057] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: $oについて…。↵さあ、知っている事を↵僕に話して下さい。 | EN: About $o...↵Now, please tell me↵what you know.
+    [IM0044-0058] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: $oについて…。↵さあ、知っている事を↵僕に話してくれるかい？ | EN: About $o...↵Now, will you tell me↵what you know?
+THE ROW:
+    JP: クワァ～ゥ、クァックァ。$m↵ペンペンは、何か言っているようだ。
+    EN: Quau-uu, quack-quack.$m↵Pen-Pen is asking something.
+first reviewer says (wrong_meaning, confidence medium): The Japanese narration says Pen Pen 'seems to be saying something' (何か言っているようだ); the English states he is asking something.
+first reviewer's suggested English: Quau-uu, quack-quack.$m↵Pen-Pen seems to be saying↵something.
+
+=== FINDING 29 ===
+id: IM0050-0091    kind: Conversation    scene: IM0050 ＯＫする    speaker: Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+rows before it:
+    [IM0050-0089] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: あんまり深入りしない方がいいよ。↵もうやめたら？ | EN: You'd better not get too deeply↵involved. Why not stop already?
+    [IM0050-0090] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: あまり危ない事しない方が↵いいんじゃないですか？ | EN: Shouldn't you not do such↵dangerous things?
+THE ROW:
+    JP: 私、知らないからね…。↵アンタもこんな事↵さっさと忘れたら？
+    EN: I don't know anything, okay...↵Why don't you hurry up and↵forget this too?
+rows after it:
+    [IM0050-0092] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: これを手にするという事は、↵どういう事か、おわかりですね？↵…気を付けてください。 | EN: You understand what it means to↵hold this, don't you?↵...Be careful.
+    [IM0050-0093] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 本当は、あなたのような人が↵手にする物じゃないのよ…。 | EN: Truth is, it's not something↵someone like you should have...
+first reviewer says (wrong_meaning, confidence medium): 私、知らないからね means 'Don't blame me / I'm washing my hands of it', not 'I don't know anything'.
+first reviewer's suggested English: Don't come crying to me...↵Why don't you hurry up and↵forget this too?

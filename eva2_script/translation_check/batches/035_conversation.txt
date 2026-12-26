@@ -1,0 +1,826 @@
+### (continued) IM0010  答える   [Conversation]
+[IM0010-1462] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: たまには、仕事よりも↵人付き合いを楽しみたいわね。
+EN: Now and then I'd rather↵enjoy company than work.
+[IM0010-1463] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: やっぱり、友達を↵大事にしないと駄目ですよね…。↵今、そう思っています。
+EN: You really have to treasure your↵friends, don't you...↵I'm thinking that now.
+[IM0010-1464] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: やっぱり、友達を↵大事にしないと駄目よね…。↵今、そう思っていたの。
+EN: You really have to treasure your↵friends, don't you...↵I was just thinking that.
+[IM0010-1465] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: 気が合う人と、↵一緒に居たい気分です。
+EN: I'm in the mood to be with↵someone I click with.
+[IM0010-1466] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 気が合う人と、↵一緒に居たい気分なんだ。
+EN: I'm in the mood to be with↵someone I click with.
+[IM0010-1467] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: 気を遣わないでいい人と、↵何か楽しみたいなって気分です。
+EN: I'm in the mood to enjoy↵something with someone I↵don't have to be formal with.
+[IM0010-1468] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 気を遣わないでいい奴と、↵何か楽しみたい気分だよ。
+EN: I'm in the mood to enjoy something↵with someone I can relax around.
+[IM0010-1469] Kaji -> Gendo / Fuyutsuki
+JP: 心を許せる者と、↵ゆっくり酒でも飲みたい気分ですね。
+EN: I'm in the mood to slowly↵drink with someone I↵can open up to, huh.
+[IM0010-1470] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 心を許せる者と、↵ゆっくり酒でも飲みたい気分だね。
+EN: I feel like a slow drink↵with someone I can trust.
+[IM0010-1471] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: …友達と、楽しい時間を↵過ごしたい気分です。
+EN: ...I'm in the mood to spend↵fun time with friends.
+[IM0010-1472] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: …友達と、楽しい時間を↵過ごしたい気分なの。
+EN: ...I'm in the mood to spend↵fun time with friends.
+[IM0010-1473] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: やっぱ、友情ですよ！↵ワイ、友情に生きようと↵思ってますねん。
+EN: It's got to be friendship!↵I'm thinking of living↵for friendship.
+[IM0010-1474] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: やっぱ友情やで！↵ワイ、友情に生きようと↵思ってんねん。
+EN: It's got to be friendship!↵I'm thinking of living↵for friendship.
+[IM0010-1475] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 俺、家族の次に大事なのは↵友達だから、…友達を大事に↵したいって思ってます。
+EN: Next to family, friends are↵what matter most to me, so...I↵want to treasure my friends.
+[IM0010-1476] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 俺、家族の次に大事なのは↵友達だから、…友達を大事に↵したいって思ってる。
+EN: Next to family, friends are↵what matter most to me, so...I↵want to treasure my friends.
+[IM0010-1477] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 気の合う友達と、一緒に時間を↵過ごしたいと思っています。
+EN: I've been thinking I want to spend↵time with friends I click with.
+[IM0010-1478] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 気の合う友達と、一緒に時間を↵過ごしたいと思っているよ。
+EN: I've been thinking I want to spend↵time with friends I click with.
+[IM0010-1479] Pen Pen -> anyone
+JP: クゥ～ゥ、クュ。$m↵ペンペンは、人恋しいようだ。
+EN: Quu-uu, kyu.$m↵Pen-Pen seems lonely for company.
+[IM0010-1480] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 一人じゃなく…、↵安心出来る人と一緒に居たいです。
+EN: Not alone... I want to be↵with someone reassuring.
+[IM0010-1481] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 一人じゃなく…、↵安心出来る人と一緒に居たいな。
+EN: Not alone... I want to be↵with someone reassuring.
+[IM0010-1482] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 今、側に居たい人がいるんです。↵…その、変な意味じゃなくて。
+EN: There's someone I want by my side↵right now. ...Not in a weird way.
+[IM0010-1483] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 今、側に居たい人がいるの。↵…変な意味じゃなくてよ。↵その人と一緒に居たい気分なの。
+EN: There's someone I want by my side↵now. ...Not in a weird way. I'm in↵the mood to be with that person.
+[IM0010-1484] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 大事な人と…、↵一緒に居たい気分です。
+EN: I'm in the mood to be with↵someone important.
+[IM0010-1485] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 大事な人と…、↵一緒に居たい気分…。
+EN: I'm in the mood to be with↵someone important...
+[IM0010-1486] Misato -> Gendo / Fuyutsuki
+JP: 大事にしたいと思う人の側に↵居てあげたい…。↵そんな気分です。
+EN: I want to be by the side of↵someone I want to cherish...↵That's the kind of mood I'm in.
+[IM0010-1487] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 大事にしたいと思う人の側に↵居てあげたい…。↵そんな気分なの…。
+EN: I want to be by someone I↵cherish… that's how I↵feel…
+[IM0010-1488] Gendo -> anyone
+JP: 自分にとって、↵かけがえのない者と↵一緒に居たい気分だ。
+EN: I feel like being with someone↵truly irreplaceable to me.
+[IM0010-1489] Fuyutsuki -> anyone
+JP: 心から大事な人と、↵一緒に過ごしたい気分だよ。
+EN: I feel like spending time with↵someone I truly care about.
+[IM0010-1490] Ritsuko -> Gendo / Fuyutsuki
+JP: 大切な人と、↵一緒に過ごしたい気分です。
+EN: I'm in the mood to spend time↵with someone precious.
+[IM0010-1491] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 大切な人と、↵一緒に過ごしたい気分…。
+EN: I feel like spending time↵with someone precious…
+[IM0010-1492] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 身内のように大事な人と、↵一緒に居たい気分です。
+EN: I'm in the mood to be with someone↵as important as family.
+[IM0010-1493] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 身内のように大事な人と、↵一緒に居たい気分なの。
+EN: I'm in the mood to be with someone↵as important as family.
+[IM0010-1494] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: 僕にとって大事な人と、↵一緒に居たい気分です。
+EN: I'm in the mood to be with↵someone important to me.
+[IM0010-1495] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 僕にとって大事な人と、↵一緒に居たい気分なんだ。
+EN: I'm in the mood to be with↵someone important to me.
+[IM0010-1496] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: 大事な人と、一緒に話したり↵していたい気分です。
+EN: I'm in the mood to talk and↵be with someone important.
+[IM0010-9106] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: 大事な人と、一緒に話したり↵していたい気分です。
+EN: Don't go... Kaworu-kun,↵don't go!! Then neither of↵us would be alone anymore!!
+[IM0010-1497] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 大事な人と、一緒に話したり↵していたい気分なんだ。
+EN: I'm in the mood to talk and spend↵time with someone important to me.
+[IM0010-1498] Kaji -> Gendo / Fuyutsuki
+JP: 今いる大事な人と…、↵一緒に時間を共有していたい、↵そんな気分なんです。
+EN: I'm in the mood to share time↵together with the precious↵person I have now.
+[IM0010-1499] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 今いる大事な人と…、↵一緒に時間を共有していたい、↵そんな気分なんだ。
+EN: I feel like sharing time↵with the precious person↵here with me now.
+[IM0010-1500] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 兄弟のように大事な人と、↵一緒にのんびり過ごしたい気分↵なんです。
+EN: I'm in the mood to relax↵together with someone as↵important as a sibling.
+[IM0010-1501] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 兄弟のように大事な人と、↵一緒にのんびり過ごしたい気分なの。
+EN: I'm in the mood to relax↵together with someone as↵important as a sibling.
+[IM0010-1502] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: ごっつ、大事に思うてる人と、↵一緒に居たい気分なんです。
+EN: I'm in the mood to be with someone↵I care about a great deal.
+[IM0010-1503] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ごっつ、大事に思うてる人と、↵一緒に居たい気分やわあ。
+EN: I'm in the mood to be with someone↵I care about a great deal.
+[IM0010-1504] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: パパと同じ様に大事な人と↵一緒に居て、家族のように↵していたいんです。
+EN: I want to be with someone↵as important as Papa↵and be like a family.
+[IM0010-1505] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: パパと同じ様に大事な人と↵一緒に居て、家族のように↵していたいんだ。
+EN: I want to be with someone↵as important as Papa↵and be like a family.
+[IM0010-1506] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 僕の大事な人と、↵一緒に食事をしたり、↵話したりしたいんです。
+EN: I want to eat and talk together↵with someone important to me.
+[IM0010-1507] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 僕の大事な人と、↵一緒に食事をしたり、↵話したりしたいんだ。
+EN: I want to eat and talk together↵with someone important to me.
+[IM0010-1508] Pen Pen -> anyone
+JP: クゥ～ゥ、クュ。$m↵ペンペンは、↵可愛がって欲しいようだ。
+EN: Quu-uu, kyu.$m↵Pen-Pen seems to↵want some affection.
+
+### IM0011  黙って無視   [Conversation]
+[IM0011-0001] Shinji -> anyone
+JP: …。$m↵シンジは、無視している。
+EN: ...$m↵Shinji is ignoring you.
+[IM0011-0002] Asuka -> anyone
+JP: …。$m↵アスカは、無視して↵髪をいじっている。
+EN: ...$m↵Asuka is ignoring you and fiddling↵with her hair.
+[IM0011-0003] Rei -> anyone
+JP: …。$m↵レイは、無視している。
+EN: ...$m↵Rei is ignoring you.
+[IM0011-0004] Misato -> anyone
+JP: …。$m↵ミサトは、無視して↵爪をいじっている。
+EN: ...$m↵Misato is ignoring you and↵fiddling with her nails.
+[IM0011-0005] Gendo -> anyone
+JP: …。$m↵ゲンドウは、無視している。
+EN: ..............$m↵Gendo is ignoring you.
+[IM0011-0006] Fuyutsuki -> anyone
+JP: …。$m↵冬月は、無視している。
+EN: ..............$m↵Fuyutsuki is ignoring you.
+[IM0011-0007] Ritsuko -> anyone
+JP: …。$m↵リツコは、無視している。
+EN: ..............$m↵Ritsuko is ignoring you.
+[IM0011-0008] Maya -> anyone
+JP: …。$m↵マヤは、無視している。
+EN: ..............$m↵Maya is ignoring you.
+[IM0011-0009] Hyuga -> anyone
+JP: …。$m↵日向は、無視して↵眼鏡を拭いている。
+EN: ..............$m↵Hyuga is ignoring you and↵wiping his glasses.
+[IM0011-0010] Aoba -> anyone
+JP: …。$m↵青葉は、無視して↵髪をかき上げている。
+EN: ..............$m↵Aoba is ignoring you and↵brushing back his hair.
+[IM0011-0011] Kaji -> anyone
+JP: …。$m↵加持は、無視して溜息をついた。
+EN: ..............$m↵Kaji ignored you and sighed.
+[IM0011-0012] Hikari -> anyone
+JP: …。$m↵ヒカリは、困った顔で無視している。
+EN: ..............$m↵Hikari is ignoring you with↵a troubled look.
+[IM0011-0013] Toji -> anyone
+JP: …。$m↵トウジは、目線を外して↵無視している。
+EN: ..............$m↵Toji is looking away and↵ignoring you.
+[IM0011-0014] Kensuke -> anyone
+JP: …。$m↵ケンスケは、面白くなさそうに↵無視している。
+EN: ..............$m↵Kensuke is ignoring you with↵a look of displeasure.
+[IM0011-0015] Kaworu -> anyone
+JP: …。$m↵カヲルは、無視している。
+EN: ..............$m↵Kaworu is ignoring you.
+[IM0011-0016] Pen Pen -> anyone
+JP: …。$m↵ペンペンは、無視している。
+EN: ..............$m↵Pen-Pen is ignoring you.
+
+### IM0012  話をはぐらかす   [Conversation]
+[IM0012-0001] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そ、そうだ…、↵一億円手に入れたら↵どんな使い道があると思います…？$m↵$aは、話をはぐらかした。
+EN: Oh right… what would you↵do with a hundred million↵yen…?$m↵$a dodged the question.
+[IM0012-0002] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そ、そうだ…、僕、ミサトさんが↵うどん食べながらくしゃみして↵鼻からうどん出したの見たよ…。$m↵$aは、話をはぐらかした。
+EN: Th-That's right... I saw Misato↵sneeze while eating udon and a↵noodle came out of her nose...$m↵$a dodged the subject.
+[IM0012-0003] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: こ、この前病院のスリッパ、↵履いたまま帰っちゃって…。↵そんな事とかないですか…？$m↵$aは、話をはぐらかした。
+EN: I wore the hospital↵slippers home the other↵day… Ever do that…?$m↵$a dodged the question.
+[IM0012-0004] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ね、ねえ…、買い物でお釣り渡され↵る時、ちょうど何円って言われるの、↵あれって変な言い方だよね、$n↵だってちょうどじゃないのにさ…。$m↵$aは、話をはぐらかした。
+EN: H-Hey... when they give you↵change while shopping and say,$n↵"That makes exactly X yen,"↵isn't that a weird way to put it?$n↵I mean, it's not actually↵the exact price...$m↵$a dodged the subject.
+[IM0012-0005] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あ、そうそう、授業中、↵蚊を叩いたつもりだったのに、↵手をどけたらハチだったんですよ…。$m↵$aは、話をはぐらかした。
+EN: Ah, right, during class, I thought↵I'd swatted a mosquito, but when↵I moved my hand it was a bee...$m↵$a dodged the question.
+[IM0012-0006] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あ、あのね…、家の冷蔵庫の奥に↵水が溜まってて、何かと思ったら↵レタスが腐って溶けてたんだ。$m↵$aは、話をはぐらかした。
+EN: U-Um, you know... there was↵water pooling at the back of$n↵the fridge, and when I checked↵what it was, a head of lettuce$nhad rotted and melted.$m↵$a dodged the subject.
+[IM0012-0007] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そ、そう言われても…。↵僕、慌てると何言ってるのか、↵わかんなくなっちゃうんです…。$m↵$aは、話をはぐらかした。
+EN: U-um… when I panic I↵stop making sense…$m↵$a dodged the question.
+[IM0012-0008] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あ、あのね…、この前、体育の↵時間に走ってたら、カナブンが↵眉間に直撃して倒れちゃったんだ。$m↵$aは、話をはぐらかした。
+EN: U-Um, you know... the other↵day while I was running in PE,$n↵a drone beetle hit me right↵between the eyes and I fell down.$m↵$a dodged the subject.
+[IM0012-0009] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あ、えっと…、↵学校のクラブ活動でも↵やってみたいなーって…。$n↵あ、でも無理ですよね…。↵どうせ、あれこれ忙しいし…。$m↵$aは、話をはぐらかした。
+EN: Ah, um...↵I'd love to try a school club↵activity too...$n↵Ah, but that's impossible,↵huh... I'm busy with↵this and that anyway...$m↵$a dodged the question.
+[IM0012-0010] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: …こ、この間の事なんだけど、↵インスタントヤキソバの↵お湯を捨てるの知らなくって…、$n↵そのまま食べちゃってたのね。↵どうりでまずいと思ったわ。$m↵$aは、話をはぐらかした。
+EN: ...Th-The other day, I didn't know↵you were supposed to drain the↵water from instant yakisoba...$n↵So I just ate it like↵that. No wonder I thought↵it tasted terrible.$m↵$a dodged the subject.
+[IM0012-0011] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そ、そう…、↵最近ストレッチを始めたんです。$n↵一緒にやってみませんか？↵いい気分転換になりますよ。$m↵$aは、話をはぐらかした。
+EN: Oh… I started stretching↵lately.$n↵Want to try together? A↵nice refresher.$m↵$a dodged the question.
+[IM0012-0012] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: それよりさ、お腹鳴らなかった？↵お腹空いてるの？↵私の聞き違いかしら…？$m↵$aは、話をはぐらかした。
+EN: Besides that, didn't your stomach↵just growl? Are you hungry? Or↵did I just mishear things...?$m↵$a dodged the subject.
+[IM0012-0013] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あ、そうだ！$n↵そろそろ日本食にも慣れてきたから、↵和食の店にでも連れてって↵くださいよ。$m↵$aは、話をはぐらかした。
+EN: Oh, right!$n↵I'm used to Japanese food↵now-take me to a washoku↵place sometime.$m↵$a dodged the question.
+[IM0012-0014] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そ、そうだ…、↵私、モカシンがほしいんだけど、↵どんな色が似合うと思う…？$m↵$aは、話をはぐらかした。
+EN: Th-That's right... I want a↵pair of moccasins, what color↵do you think would suit me...?$m↵$a dodged the subject.
+[IM0012-0015] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そ、そうだ…、↵今度ワンピース買おうと↵思うんですけど、$n↵どんな色が似合うか、↵見立ててもらえますか？$m↵$aは、話をはぐらかした。
+EN: Oh right… I'm thinking of↵buying a dress.$n↵Could you help me pick a↵color that suits me?$m↵$a dodged the question.
+[IM0012-0016] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そ、そうだ…、↵たまには宅配ピザとらない？↵一人じゃ頼みにくいでしょ？$m↵$aは、話をはぐらかした。
+EN: Th-That's right... Why don't we↵order pizza once in a while? It's↵hard to order just for one, right?$m↵$a dodged the subject.
+[IM0012-0017] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そ、そういえば、↵今日もモデルのスカウトに↵声かけられちゃいました…。$m↵$aは、話をはぐらかした。
+EN: Oh, a model scout↵approached me again↵today…$m↵$a dodged the question.
+[IM0012-0018] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そ、そういえば、↵今日もモデルのスカウトに↵声かけられたのよ…。$m↵$aは、話をはぐらかした。
+EN: Th-That reminds me, I↵was approached by a model↵scout again today...$m↵$a dodged the subject.
+[IM0012-0019] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 学校ではみんな、↵独りにならないようにしてるんです。↵…私には、わからない感覚です。$m↵$aは、話をはぐらかした。
+EN: Everyone at school tries to make↵sure they aren't alone. ...It's↵a feeling I don't understand.$m↵$a dodged the subject.
+[IM0012-0020] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: …腕が…変な感じ…。$m↵$aは、話をはぐらかした。
+EN: ...My arm... feels strange...$m↵$a dodged the subject.
+[IM0012-0021] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: …虫が駄目ですか？↵みんな、苦手みたいなんです。↵同じ…生き物なのに…。$m↵$aは、話をはぐらかした。
+EN: ...Do you dislike bugs? Everyone↵seems to be bad with them. Even↵though they are the same...$nliving things...$m↵$a dodged the subject.
+[IM0012-0022] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: …そうだわ、私、↵学校の自由観察のレポート、↵ナマコの観察にするわ。$n↵なぜかあなたを見たら、↵そう思いついたわ。$m↵$aは、話をはぐらかした。
+EN: ...That's right, I'll do my school↵independent study report on↵observing sea cucumbers.$n↵For some reason, looking at you↵gave me that idea.$m↵$a dodged the subject.
+[IM0012-0023] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: …今日は、洗濯をする日だわ。$m↵$aは、話をはぐらかした。
+EN: ...Today is laundry day.$m↵$a dodged the subject.
+[IM0012-0024] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 私、何だか肌がヒリヒリする。$m↵$aは、話をはぐらかした。
+EN: My skin... it's tingling somehow.$m↵$a dodged the subject.
+[IM0012-0025] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: また…、↵そんな目つきをするんですね。↵いつもそうなんですか？$m↵$aは、話をはぐらかした。
+EN: Again... you have that look in↵your eyes.↵Is it always like that?$m↵$a dodged the subject.
+[IM0012-0026] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あなたは、辛いものが好きなの…？$m↵$aは、話をはぐらかした。
+EN: Do you like spicy food...?$m↵$a dodged the subject.
+[IM0012-0027] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 手が冷たい…、しびれる感じ…。↵冷房の利き過ぎる部屋は、↵嫌いです…。$m↵$aは、話をはぐらかした。
+EN: My hands are cold... a↵numbing sensation... I$n↵dislike rooms where the air↵conditioning is too strong...$m↵$a dodged the subject.
+[IM0012-0028] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 手が冷たい…、しびれる感じ…。↵冷房の利き過ぎる部屋は、嫌い…。$m↵$aは、話をはぐらかした。
+EN: My hands are cold... a↵numbing sensation... I$n↵dislike rooms where the air↵conditioning is too strong...$m↵$a dodged the subject.
+[IM0012-0029] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 何かの匂いがする…。↵いつものあなたの匂いと、↵さっきまでの、過去の匂い…。$m↵$aは、話をはぐらかした。
+EN: I smell something... Your usual↵scent, and the scent of the↵past, until just a moment ago...$m↵$a dodged the subject.
+[IM0012-0030] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 何かの匂い…。↵あなたからするわ。↵さっきまでの、過去の匂い…。$m↵$aは、話をはぐらかした。
+EN: A certain scent... coming from↵you. The scent of the past,↵until just a moment ago...$m↵$a dodged the subject.
+[IM0012-0031] Misato -> Gendo / Fuyutsuki
+JP: あ、あ…、↵くしゃみ…出そう…です。↵…アレ？　おさまりました。$m↵$aは、話をはぐらかした。
+EN: Ah, ah...↵I feel a sneeze...coming...↵...Huh? It settled.$m↵$a dodged the question.
+[IM0012-0032] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そういえば最近、睦月、弥生、葉月、↵そんな月の名前を取った名前を↵よく聞くけれど…、$n↵１２月生まれの師走ちゃんって↵名前もあるらしいわよ。↵何か忙しそうな名前でしょ？$m↵$aは、話をはぐらかした。
+EN: Come to think of it, lately↵I often hear names taken$n↵from the old months, like↵Mutsuki, Yayoi, or Hazuki...$n↵but apparently there's↵also the name Shiwasu-chan↵for someone born in$nDecember. Sounds like a busy name,↵doesn't it?$m↵$a dodged the subject.
+[IM0012-0033] Misato -> Gendo / Fuyutsuki
+JP: あ、そう…、↵今月のスケジュールについて↵なんですけど…、$n↵あ、別に、今する話でも↵ないんですけどね…。$m↵$aは、話をはぐらかした。
+EN: Ah, right... it's about↵this month's schedule...$n↵ah, it's not something we have to↵talk about now, though...$m↵$a dodged the question.
+[IM0012-0034] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そ、そう、私ったらこの間酔って↵電車に乗ろうとしたんだけど↵結局乗り遅れちゃって…。$n↵私ったらおバカよね～。$m↵$aは、話をはぐらかした。
+EN: Th-That's right, the other↵day I was drunk and tried$n↵to catch a train, but I↵ended up missing it...$n↵I'm such an idiot-.$m↵$a dodged the subject.
+[IM0012-0035] Misato -> Gendo / Fuyutsuki
+JP: そ、そう…、あのー、↵今度…食事でも行きませんか？$m↵$aは、話をはぐらかした。
+EN: R-right... um,↵want to go for a meal...sometime?$m↵$a dodged the question.
+[IM0012-0036] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そ、そう、私ね、↵この前いきなりガス欠しちゃって。↵メチャクチャ焦っちゃったぁ。$m↵$aは、話をはぐらかした。
+EN: Th-That's right, the other↵day I suddenly ran out of↵gas. I was so panicked.$m↵$a dodged the subject.
+[IM0012-0037] Misato -> Gendo / Fuyutsuki
+JP: アイタタ…、↵ちょっと、昨夜のアルコールが↵残っているみたいで…。$m↵$aは、話をはぐらかした。
+EN: Ow ow...↵seems last night's alcohol is↵still with me a bit...$m↵$a dodged the question.
+[IM0012-0038] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あー、スゴイ事思いついた！！↵猿が去る………。↵なんちってー…。$m↵$aは、話をはぐらかした。
+EN: Ah, I thought of something great!!↵The monkey left (saru ga saru)...↵Just kidding-...$m↵$a dodged the subject.
+[IM0012-0039] Misato -> Gendo / Fuyutsuki
+JP: そ、そういえば、↵さっきお腹が鳴ったんですが、↵別に気づかれませんでしたか？$m↵$aは、話をはぐらかした。
+EN: O-oh, by the way, my stomach↵growled just now. You didn't↵notice, did you?$m↵$a dodged the subject.
+[IM0012-0040] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そ、そういえば、↵さっきお腹が鳴ったんだけど、↵気づかなかったわよね？$m↵$aは、話をはぐらかした。
+EN: Th-That reminds me, my↵stomach just growled, but↵you didn't notice, did you?$m↵$a dodged the subject.
+[IM0012-0041] Misato -> Gendo / Fuyutsuki
+JP: あの、私、変な寝グセ↵ついていませんか？$n↵何か、手で触ったらハネてるような↵気がするのですが…。$m↵$aは、話をはぐらかした。
+EN: Um, do I have a weird bit↵of bedhead?$n↵When I touched it with my hand, it↵felt like it was sticking up...$m↵$a dodged the question.
+[IM0012-0042] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あの、私、変な寝グセついてない？↵何か手で触ったらハネてるような↵気がするんだけど…。$m↵$aは、話をはぐらかした。
+EN: Um, do I have a weird case of↵bedhead? I feel like my hair is↵sticking up when I touch it...$m↵$a dodged the subject.
+[IM0012-0043] Gendo -> anyone
+JP: ああ、↵すまない、今耳鳴りが…。$m↵$aは、話をはぐらかした。
+EN: Ah, sorry, my ears are↵ringing right now...$m↵$a dodged the subject.
+[IM0012-0044] Gendo -> anyone
+JP: そんな事より…、↵クーラーが強すぎるな…。$m↵$aは、話をはぐらかした。
+EN: More importantly...↵The AC is too strong...$m↵$a dodged the subject.
+[IM0012-0045] Gendo -> anyone
+JP: 何か言ったか…？↵昨日は考え事があって、↵あまり寝ていない…。$m↵$aは、話をはぐらかした。
+EN: Did you say something...?↵I had things on my mind yesterday,↵so I didn't sleep much...$m↵$a dodged the subject.
+[IM0012-0046] Fuyutsuki -> anyone
+JP: そういえば、宝くじは買ったかね？↵私も久しぶりに買ってみたんだが…。$m↵$aは、話をはぐらかした。
+EN: Come to think of it, did you buy a↵lottery ticket? I tried buying one↵for the first time in a while...$m↵$a dodged the subject.
+[IM0012-0047] Fuyutsuki -> anyone
+JP: …しかし、外の気温と屋内の↵気温差にはまいってしまう。↵四季のあった時代が懐かしいよ。$m↵$aは、話をはぐらかした。
+EN: ...However, the temperature↵difference between inside↵and outside is just too much.$nI miss the days when↵we had four seasons.$m↵$a dodged the subject.
+[IM0012-0048] Fuyutsuki -> anyone
+JP: …そういえば、ここ最近、↵感染症が増えているらしい。↵体力をつけておかんとな。$m↵$aは、話をはぐらかした。
+EN: ...Come to think of it, it↵seems that infectious diseases$n↵have been increasing lately.↵I need to build up my strength.$m↵$a dodged the subject.
+[IM0012-0049] Fuyutsuki -> anyone
+JP: いや…そんな事など聞いても、↵つまらん事しか言えないよ。$m↵$aは、話をはぐらかした。
+EN: No... even if you ask about↵such things, I can only↵give you trivial answers.$m↵$a dodged the subject.
+[IM0012-0050] Fuyutsuki -> anyone
+JP: ん…？　ああ、すまない。↵今の質問は何だったかな。↵よく聞こえなかったんでね…。$m↵$aは、話をはぐらかした。
+EN: Hmm...? Ah, sorry.↵What was that question?↵I didn't hear you clearly...$m↵$a dodged the subject.
+[IM0012-0051] Ritsuko -> Gendo / Fuyutsuki
+JP: …そういえば、↵先月お渡した書類に、↵目を通されましたか？$m↵$aは、話をはぐらかした。
+EN: ...Come to think of it, did you↵look over the documents I↵handed you last month?$m↵$a dodged the question.
+[IM0012-0052] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そういえば、↵また体重が減ったのよ。↵きっと、疲れてるのね。$m↵$aは、話をはぐらかした。
+EN: Come to think of it, I've lost↵weight again. I must be tired.$m↵$a dodged the subject.
+[IM0012-0053] Ritsuko -> Gendo / Fuyutsuki
+JP: あっ、前髪が目に入った…。↵そろそろ切らないとね…。$m↵$aは、話をはぐらかした。
+EN: Ah, my bangs got in my eye...↵I've got to cut them soon...$m↵$a dodged the question.
+[IM0012-0054] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ああ、ファンデーションが↵浮いてきたわ…。↵油取り紙はどこだったかしら？$m↵$aは、話をはぐらかした。
+EN: Ah, my foundation is getting↵cakey... I wonder where my↵oil blotting paper went?$m↵$a dodged the subject.
+[IM0012-0055] Ritsuko -> Gendo / Fuyutsuki
+JP: あの…、↵鏡見てこられた方が良いですよ…。$m↵$aは、話をはぐらかした。
+EN: Um...↵you'd better go check a mirror...$m↵$a dodged the question.
+[IM0012-0056] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そんな事より、↵視力がまた落ちたみたい…。↵目がかすむわ…。$m↵$aは、話をはぐらかした。
+EN: More importantly, it seems my↵eyesight has dropped again...↵My vision is blurry...$m↵$a dodged the subject.
+[IM0012-0057] Ritsuko -> Gendo / Fuyutsuki
+JP: 今度の実験の予算には、↵一言申し上げたい事が…。↵長くなるので、次の機会にでも…。$m↵$aは、話をはぐらかした。
+EN: About the budget for the↵next experiment, there's$n↵something I'd like to say…↵It's long, so another time...$m↵$a dodged the question.
+[IM0012-0058] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: それより、肌荒れがわかる？↵メイク落とさず、眠る事が多いから↵色素が沈着したみたい…。$m↵$aは、話をはぐらかした。
+EN: Besides that, can you tell my↵skin is breaking out? Since$n↵I often fall asleep without↵removing my makeup, it seems$nI've got some pigmentation...$m↵$a dodged the subject.
+[IM0012-0059] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: …すみません、何でしたっけ？↵ちょっと、目がかすんで…。$m↵$aは、話をはぐらかした。
+EN: ...Sorry, what was it again?↵My vision went a bit blurry...$m↵$a dodged the subject.
+[IM0012-0060] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: …ごめん、ちょっと…。↵目が、かすんじゃって…。↵何だったかしら…？$m↵$aは、話をはぐらかした。
+EN: ...Sorry, just... My↵vision went blurry for a↵moment... What was it...?$m↵$a dodged the subject.
+[IM0012-0061] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: ああ、そういえば…、$n↵ここ最近、断水が多いようですね…。↵ネルフの施設は関係ないですけど、↵第３新東京市は水不足だそうで。$m↵$aは、話をはぐらかした。
+EN: Ah, come to think of it...$n↵There've been many water↵cut-offs lately... It doesn't$n↵affect NERV, but apparently↵Tokyo-3 is short on water.$m↵$a dodged the subject.
+[IM0012-0062] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そういえばさあ、↵ねえ、ここ最近断水が↵多いんでしょう？$n↵私は、家であまり水を使わないから↵わからないけど…。$m↵$aは、話をはぐらかした。
+EN: Come to think of it,↵hey, there've been a lot of water↵cut-offs lately, right?$n↵I don't use much water at home, so↵I wouldn't know, but...$m↵$a dodged the subject.
+[IM0012-0063] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: …それより、↵私も話があったんですよ。↵…でも、あれ？　何だったかしら？$m↵$aは、話をはぐらかした。
+EN: ...Besides that,↵I had something to tell you too.↵...But, wait? What was it?$m↵$a dodged the subject.
+[IM0012-0064] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: …それより、私も話があったのよ。↵…でも、あれ？　何だったかしら？$m↵$aは、話をはぐらかした。
+EN: ...Besides that, I had↵something to tell you too.↵...But, wait? What was it?$m↵$a dodged the subject.
+[IM0012-0065] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: …また、おかしな事聞くんですね。↵ただ答えるのもつまらないし、↵…フフフッ。$m↵$aは、話をはぐらかした。
+EN: ...Asking strange things again,↵I see. Just answering would↵be boring, so... heheheh.$m↵$a dodged the subject.
+[IM0012-0066] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: …また、おかしな事聞くのね。↵ただ答えるのもつまらないし、↵どうしよっかナ…フフフッ。$m↵$aは、話をはぐらかした。
+EN: ...Asking strange things↵again, I see. Just answering$n↵would be boring, so what↵should I do... heheheh.$m↵$a dodged the subject.
+[IM0012-0067] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: …ええっ、それ、↵僕が答えるんですか？↵そんな事より、別の話しましょうよ。$m↵$aは、話をはぐらかした。
+EN: ...Ehh, I have to answer that?↵Never mind that, let's talk about↵something else.$m↵$a dodged the question.
+[IM0012-0068] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: …ええっ、それ僕が答えるの？↵つまんない話だよ、そんな事より↵別の話じゃダメかい？$m↵$aは、話をはぐらかした。
+EN: ...Eh, I'm the one who has↵to answer that? It's a boring$n↵story. Can't we talk about↵something else instead?$m↵$a dodged the subject.
+[IM0012-0069] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: それより、日報をためてるんですよ。↵さっさと済ませたいんですけど↵何をしたか詳しく思い出せなくて。$m↵$aは、話をはぐらかした。
+EN: My daily reports have piled up.↵I want them done fast, but I↵can't recall what I did.$m↵$a dodged the question.
+[IM0012-0070] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: それより僕、日報をためてるんだ。↵さっさと、済ませたいんだけど、↵何をしたか詳しく思い出せなくて。$m↵$aは、話をはぐらかした。
+EN: Besides that, I've got a↵backlog of daily reports. I$n↵want to get them done, but I↵can't remember specifically$nwhat I did.$m↵$a dodged the subject.
+[IM0012-0071] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: それより、僕の机にあった本、↵捨てられちゃったんですか？↵…まだ続きだったんですけど。$m↵$aは、話をはぐらかした。
+EN: More to the point, was the↵book on my desk thrown away?↵...I wasn't finished with it.$m↵$a dodged the question.
+[IM0012-0072] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: それよりさ、仕事場に置いてあった↵読みかけの本が捨てられてたんだ。↵高かったから、悔しくてさ…。$m↵$aは、話をはぐらかした。
+EN: Besides that, a book I was↵reading at work got thrown$n↵away. It was expensive,↵so I'm really frustrated…$m↵$a dodged the subject.
+[IM0012-0073] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: それより、施設の中の空気が↵乾燥してませんか？↵ノドがやられたみたいなんですよ。$m↵$aは、話をはぐらかした。
+EN: More to the point, isn't↵the air inside the facility↵dry? My throat's gone bad.$m↵$a dodged the question.
+[IM0012-0074] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: それより僕、↵ノドをやられたみたいなんだよ。↵施設内は空気が乾燥しているからね。$m↵$aは、話をはぐらかした。
+EN: Besides that, it seems my throat↵is sore. The air inside the↵facility is so dry, you know.$m↵$a dodged the subject.
+[IM0012-0075] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: はい…？↵ちょっと今、何と言ったのか↵よく聞こえなかったもので…。$m↵$aは、話をはぐらかした。
+EN: Yes...?↵Sorry, I couldn't quite catch↵what you just said...$m↵$a dodged the question.
+[IM0012-0076] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ゴメン…。↵ちょっと今、何て言ったのか↵よく聞こえなかったんだよ…。$m↵$aは、話をはぐらかした。
+EN: Sorry... I couldn't really↵hear what you just said...$m↵$a dodged the subject.
+[IM0012-0077] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: …うー、↵何だか、バテ気味なんです…。$n↵家で茶漬けにしょうゆかけて↵食べたら、胃が痛んで…。$m↵$aは、話をはぐらかした。
+EN: ...Ugh,↵I'm kind of worn out...$n↵I ate rice with tea and↵soy sauce at home and my↵stomach started hurting...$m↵$a dodged the question.
+[IM0012-0078] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: …うー、↵何だかバテ気味なんだよ…。$n↵家で茶漬けにしょうゆかけて↵食べたら、胃が痛んで…。$m↵$aは、話をはぐらかした。
+EN: ...Ugh, I'm feeling↵a bit worn out...$n↵I ate some chazuke with↵soy sauce at home, and↵now my stomach hurts...$m↵$a dodged the subject.
+[IM0012-0079] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: いやぁ、大した事言えないし、↵そんなのいいじゃないですか。$m↵$aは、話をはぐらかした。
+EN: Well, I can't say anything↵worthwhile, so forget about that.$m↵$a dodged the question.
+[IM0012-0080] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: いやぁ、大した事言えないし、↵そんなのいいじゃないか。$m↵$aは、話をはぐらかした。
+EN: Ah, I don't have much to↵say, so it's fine, isn't it?$m↵$a dodged the subject.
+[IM0012-0081] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: そんな事より、そろそろ俺、↵髪を切った方がいいですかね？$m↵$aは、話をはぐらかした。
+EN: Never mind that, should I get↵a haircut soon?$m↵$a dodged the question.
+[IM0012-0082] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そんな事より、そろそろ俺、↵髪を切った方がいいかな？$m↵$aは、話をはぐらかした。
+EN: More importantly, do you think↵I should get a haircut soon?$m↵$a dodged the subject.
+[IM0012-0083] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: …ハックション！！↵どうも、寝冷えしたみたいで。$m↵$aは、話をはぐらかした。
+EN: ...Achoo!! Sorry, seems I↵caught a chill sleeping.$m↵$a dodged the question.
+[IM0012-0084] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: …ハックション！！↵どうも、寝冷えしちまってさ…。$m↵$aは、話をはぐらかした。
+EN: ...A-choo!! I seem to↵have caught a cold from↵sleeping in the chill...$m↵$a dodged the subject.
+[IM0012-0085] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: それより、職場の俺のギター、↵うるさいですか…？↵音出さないようにしてますけど…。$m↵$aは、話をはぐらかした。
+EN: More to the point, is my guitar↵at work too loud...? I'm trying↵to keep the sound down...$m↵$a dodged the question.
+[IM0012-0086] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: それよりさ、今度ライブやるんだ。↵大学時代の連れと一緒にね。↵ギターやるから、顔出してよ。$m↵$aは、話をはぐらかした。
+EN: Besides that, I'm doing a gig soon↵with some friends from university.↵I'll be on guitar, so come by.$m↵$a dodged the subject.
+[IM0012-0087] Kaji -> Gendo / Fuyutsuki
+JP: …そんな事を聞かれても、↵どう話せばいいですかね…。$m↵$aは、話をはぐらかした。
+EN: ...Even if you ask me that,↵how should I put it...$m↵$a dodged the question.
+[IM0012-0088] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: …そんな事を聞かれても、↵どう話せばいいかな…。$m↵$aは、話をはぐらかした。
+EN: ...Even if you ask me that,↵I don't know how to answer...$m↵$a dodged the subject.
+[IM0012-0089] Kaji -> Gendo / Fuyutsuki
+JP: 私の事より、↵最近のゼーレの動きは↵どうですかね？$m↵$aは、話をはぐらかした。
+EN: Never mind me,↵how's SEELE's movements↵lately?$m↵$a dodged the question.
+[IM0012-0090] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: まあ、そんな事よりさ、↵俺は君の話が聞きたいね。$m↵$aは、話をはぐらかした。
+EN: Well, more importantly,↵I'd rather hear your story.$m↵$a dodged the subject.
+[IM0012-0091] Kaji -> Gendo / Fuyutsuki
+JP: おや？↵それについては、前にも↵尋ねられたのではないですか？$m↵$aは、話をはぐらかした。
+EN: Oh?↵Didn't you ask me about↵that before?$m↵$a dodged the question.
+[IM0012-0092] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: おや？↵それについては、前にも↵尋ねたんじゃなかったかな？$m↵$aは、話をはぐらかした。
+EN: Oh? Didn't I ask you↵about that before?$m↵$a dodged the subject.
+[IM0012-0093] Kaji -> Gendo / Fuyutsuki
+JP: それはですね…、ああ、↵また今度にでもお答えしますよ。↵それより、仕事の話ですが…。$m↵$aは、話をはぐらかした。
+EN: That's, you see... ah,↵I'll answer another time.↵More importantly, about work...$m↵$a dodged the question.
+[IM0012-0094] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 聞いてばっかりじゃなくってさ、↵たまには何か話してくれよ。$m↵$aは、話をはぐらかした。
+EN: Don't just ask questions↵all the time; tell me↵something once in a while.$m↵$a dodged the subject.
+[IM0012-0095] Kaji -> Gendo / Fuyutsuki
+JP: ああ、それよりも…。↵以前頼まれてた仕事の件、↵書類を出しておきましたけど…。$m↵$aは、話をはぐらかした。
+EN: Ah, more importantly... About↵the work you asked me for before,↵I submitted the documents...$m↵$a dodged the question.
+[IM0012-0096] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ああ、ちょっと頭が疲れてるんだ。↵そういうのはしばらく↵後にしてくれよ。$m↵$aは、話をはぐらかした。
+EN: Ah, my head is a bit tired.↵Let's save that for later.$m↵$a dodged the subject.
+[IM0012-0097] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: …そうそう、↵この後雨じゃなかったですか？↵家に干してきた服は大丈夫かな…。$m↵$aは、話をはぐらかした。
+EN: ...Oh right, wasn't it supposed↵to rain later? I wonder if↵my laundry at home is okay...$m↵$a dodged the subject.
+[IM0012-0098] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そうそう、↵家に干してきた服大丈夫かな…。↵後から、雨降るような気がする。$m↵$aは、話をはぐらかした。
+EN: Oh right, I wonder if my laundry↵at home is okay... I have a↵feeling it's going to rain later.$m↵$a dodged the subject.
+[IM0012-0099] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: …いやだ、そんな事↵急に答えられませんよ。$m↵$aは、話をはぐらかした。
+EN: ...Oh stop it, I can't answer↵something like that so suddenly.$m↵$a dodged the subject.
+[IM0012-0100] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: やぁだ、そんな事↵急に答えられないわよ。$m↵$aは、話をはぐらかした。
+EN: Oh please, I can't answer↵something like that so suddenly.$m↵$a dodged the subject.
+[IM0012-0101] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 私の話なんて聞いても↵あんまり面白くないですよ…。$m↵$aは、話をはぐらかした。
+EN: Listening to my stories won't be↵very interesting...$m↵$a dodged the subject.
+[IM0012-0102] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 私の話なんか聞いても、↵ちっとも面白くないわよ…。$m↵$aは、話をはぐらかした。
+EN: Listening to my stories won't be↵interesting at all...$m↵$a dodged the subject.
+[IM0012-0103] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: …イタタ、↵体育で打ったところが痛むんですよ。↵えっと、何の話でしたっけ？$m↵$aは、話をはぐらかした。
+EN: ...Ow, the place I got↵hit in PE is hurting. Um,↵what were we talking about?$m↵$a dodged the subject.
+[IM0012-0104] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: …イタタ、↵体育で打ったところが痛むのよ。↵えっと、何の話だったかしら？$m↵$aは、話をはぐらかした。
+EN: ...Ow, the place I got↵hit in PE is hurting. Um,↵what were we talking about?$m↵$a dodged the subject.
+[IM0012-0105] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: ちょっと待って下さい、↵電話かしら？$n↵あら、違う…。↵何だったのかしら？$m↵$aは、話をはぐらかした。
+EN: Please wait a second,↵is that the phone?$n↵Oh, no...↵What was I saying?$m↵$a dodged the subject.
+[IM0012-0106] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ちょっと待って、電話かしら？↵あら、違う…。↵何だったのかしら？$m↵$aは、話をはぐらかした。
+EN: Wait a second, is that the phone?↵Oh, no...↵What was I saying?$m↵$a dodged the subject.
+[IM0012-0107] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そんな事より、今日の野球の結果、↵どうなんでしょうねえ？↵気になってしゃあないですわ～。$m↵$aは、話をはぐらかした。
+EN: Forget that, I wonder how today's↵baseball game turned out?↵I'm so curious I can't stand it-.$m↵$a dodged the subject.
+[IM0012-0108] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そんな事より今日の野球の結果、↵どうなんやろ～？↵気になってしゃあないわあ。$m↵$aは、話をはぐらかした。
+EN: Forget that, I wonder how today's↵baseball game turned out-?↵I'm so curious I can't stand it.$m↵$a dodged the subject.
+[IM0012-0109] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: どうしても、答えなアカンですか？↵いやー…、恥ずかしいですわ。$m↵$aは、話をはぐらかした。
+EN: Do I really have to answer?↵Man... this is embarrassin'.$m↵$a dodged the subject.
+[IM0012-0110] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: どーしても答えなアカンの？↵ええやん、そんなのー…。↵いやー、もう恥ずかしいわ。$m↵$aは、話をはぐらかした。
+EN: Do I really gotta answer?↵Who cares about that-...↵Man, this is so embarrassin'.$m↵$a dodged the subject.
+[IM0012-0111] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 何か…ちょっとハラの調子↵おかしいんですわ…。↵え、何か聞きましたか？$m↵$aは、話をはぐらかした。
+EN: My... stomach's feelin'↵a bit weird... Eh,↵did you ask somethin'?$m↵$a dodged the subject.
+[IM0012-0112] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 何か…ちょっとハラの調子↵おかしいんやわ…。↵え？　今さっき何か聞いたんか？$m↵$aは、話をはぐらかした。
+EN: My... stomach's feelin'↵a bit weird... Eh? Did↵you just ask somethin'?$m↵$a dodged the subject.
+[IM0012-0113] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: ああ、そうそう。↵今、小銭が落ちた音、↵しませんでしたか？$m↵$aは、話をはぐらかした。
+EN: Oh, that's right.↵Didn't you hear the sound of a↵coin dropping just now?$m↵$a dodged the subject.
+[IM0012-0114] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ああ、そうそう。↵さっき、小銭が落ちた音↵せえへんかったか？$m↵$aは、話をはぐらかした。
+EN: Oh, that's right.↵Didn't you hear the sound of a↵coin dropping just now?$m↵$a dodged the subject.
+[IM0012-0115] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あれ、何か言いました？↵さっき足がかゆぅて↵聞いてなかったんですわ。$m↵$aは、話をはぐらかした。
+EN: Huh, did you say somethin'?↵My leg was itchy just now, so↵I wasn't listenin'.$m↵$a dodged the subject.
+[IM0012-0116] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あれ、何か言うたか？↵さっき、足がかゆぅて↵聞いてへんかったわ。$m↵$aは、話をはぐらかした。
+EN: Huh, did you say somethin'?↵My leg was itchy just now, so↵I wasn't listenin'.$m↵$a dodged the subject.
+[IM0012-0117] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: …そういえばネルフの人って、↵普段は何を食べてるんですか？↵いつも忙しそうだし。$n↵パパも食事はほとんど↵ネルフの施設でばっかり。↵一体何を食べてるのかな…？$m↵$aは、話をはぐらかした。
+EN: ...Come to think of it, what↵do NERV people usually eat?↵They always seem so busy.$n↵My dad has almost all his meals↵at the NERV facilities. I wonder↵what on earth he's eating...?$m↵$a dodged the subject.
+[IM0012-0118] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: …そういえば、ネルフの人って、↵普段は何を食べてるんだろ？↵いつも忙しそうだしね。$n↵パパも食事はほとんど↵ネルフの施設でばっかり。↵一体何を食べてんだろ…？$m↵$aは、話をはぐらかした。
+EN: ...Come to think of it, what↵do NERV people usually eat?↵They always seem so busy.$n↵My dad has almost all his meals↵at the NERV facilities. I wonder↵what on earth he's eating...?$m↵$a dodged the subject.
+[IM0012-0119] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: ええ、いきなり質問…ですか？↵そんなすぐに答えられませんよ。$m↵$aは、話をはぐらかした。
+EN: Wait, a question... all↵of a sudden? I can't↵answer that so quickly.$m↵$a dodged the subject.
+[IM0012-0120] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ええ、いきなり質問かよ？↵そんなすぐに答えられないよ。$m↵$aは、話をはぐらかした。
+EN: Wait, a question all of a sudden?↵I can't answer that so quickly.$m↵$a dodged the subject.
+[IM0012-0121] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そんな事より、↵自分もパイロットになれませんか？↵俺、やる気ありますよ！$m↵$aは、話をはぐらかした。
+EN: Forget that, can't I↵become a pilot too? I've↵got the motivation for it!$m↵$a dodged the subject.
+[IM0012-0122] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: …そんな事より、↵次の授業、俺、当てられそうだよ。↵頭ン中、それで一杯なんだよ。$m↵$aは、話をはぐらかした。
+EN: ...Forget that, I think↵I'm gonna get called on in$n↵the next class. My head is↵completely full with that.$m↵$a dodged the subject.
+[IM0012-0123] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あっ、と！　今日何日でしたっけ？↵確か新作のゲーム発売日だった↵ハズなんですよね。$m↵$aは、話をはぐらかした。
+EN: Oops! What was the date today?↵I'm pretty sure it was the↵release date for a new game.$m↵$a dodged the subject.
+[IM0012-0124] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: おっと！　今日、何日だったっけ？↵確か新作のゲーム、↵発売日だったハズなんだよね。$m↵$aは、話をはぐらかした。
+EN: Oops! What's the date today?↵I'm pretty sure it was the↵release date for a new game.$m↵$a dodged the subject.
+[IM0012-0125] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: …僕の事、そんなに興味あります？↵それより僕、あなたの話の方を↵聞かせてもらいたいですね。$m↵$aは、話をはぐらかした。
+EN: ...Are you that interested in↵me? I'd rather hear you tell↵me stories about yourself.$m↵$a dodged the subject.
+[IM0012-0126] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: …僕の事、そんなに興味ある？↵それより僕、君についての話を↵聞かせてもらいたいね。$m↵$aは、話をはぐらかした。
+EN: ...Are you that interested in↵me? I'd rather hear you tell↵me stories about yourself.$m↵$a dodged the subject.
+[IM0012-0127] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: …そうだ、今何時かな？↵時間わかりますか？$m↵$aは、話をはぐらかした。
+EN: ...Right, I wonder what time↵it is? Do you know the time?$m↵$a dodged the subject.
+[IM0012-0128] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 今、何時だろう…。↵あ、君、今何時だかわかるかい？$m↵$aは、話をはぐらかした。
+EN: I wonder what time it is now...↵Ah, do you know what time it is?$m↵$a dodged the subject.
+[IM0012-0129] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: …変な事聞くんですね。$n↵ここに来るまで、そんな風にヒトと↵付き合ったことがないですから。↵何か、少しおかしくて…。$m↵$aは、話をはぐらかした。
+EN: ...You ask such strange things.$n↵I've never interacted with↵humans like this before coming↵here. It feels a bit odd...$m↵$a dodged the subject.
+[IM0012-0130] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: …変な事聞くんだね。$n↵ここに来るまで、そんな風にヒトと↵付き合ったことがないからね。↵何だか、少しおかしくてさ…。$m↵$aは、話をはぐらかした。
+EN: ...You ask such strange things.$n↵I've never interacted with↵humans like this before coming↵here. It feels a bit odd...$m↵$a dodged the subject.
+[IM0012-0131] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: …ハハハ、↵本当に聞きたいのは、↵そんな事ですか？$m↵$aは、話をはぐらかした。
+EN: ...Hahaha,↵is that really what you wanted↵to ask?$m↵$a dodged the subject.
+[IM0012-0132] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: …フフフ、君が聞きたいのは、↵本当にそんな事なのかな？$m↵$aは、話をはぐらかした。
+EN: ...Hehe, is that really what you↵wanted to ask?$m↵$a dodged the subject.
+[IM0012-0133] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: …はい？↵今、僕に何か聞きましたか？↵聞き逃してしまいました…。$m↵$aは、話をはぐらかした。
+EN: ...Yes?↵Did you ask me something?↵I missed it...$m↵$a dodged the subject.
+[IM0012-0134] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: …え？↵今、僕に何か聞いたかい？↵聞き逃してしまったよ。$m↵$aは、話をはぐらかした。
+EN: ...Eh?↵Did you ask me something?↵I missed it.$m↵$a dodged the subject.
+[IM0012-0135] Pen Pen -> anyone
+JP: …クォッ。$m↵ペンペンは、知らんふりをしている。
+EN: ...Quack.$m↵Pen-Pen is feigning ignorance.
+
+### IM0013  バカと決め付ける   [Conversation]
+[IM0013-0001] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: なにバカな事言ってんですか？
+EN: What stupid stuff are you saying?
+[IM0013-0002] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: なにバカな事言ってるのさ…。
+EN: What silly thing are you saying...
+[IM0013-0003] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: もー、なんでくだらない事ばっかり↵言うんですか？
+EN: Come on, why do you say nothing↵but trivial stuff?
+[IM0013-0004] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 何言ってんの？↵バッカみたい。
+EN: What are you saying?↵How stupid.
+[IM0013-0005] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: …私には興味のない話です。
+EN: ...It's a story I'm↵not interested in.
+[IM0013-0006] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: なに？↵くだらない話ね。
+EN: What?↵Boring story.
+[IM0013-0007] Misato -> Gendo / Fuyutsuki
+JP: 馬鹿げた話です。
+EN: It's a silly story.
+[IM0013-0008] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 何かと思ったら…。↵くっだらな～い。
+EN: And here I wondered…↵How duuumb.
+[IM0013-0009] Gendo -> anyone
+JP: つまらん話だ。↵そんな事で話しかけるな。
+EN: A trivial conversation. Do not↵speak to me about such things.
+[IM0013-0010] Fuyutsuki -> anyone
+JP: …まったく、くだらん話だ。
+EN: ...Really, a worthless↵conversation.
+[IM0013-0011] Ritsuko -> Gendo / Fuyutsuki
+JP: …馬鹿げた話ですわ。↵もっと別の事だと思ってましたが…。
+EN: ...It's a silly story.↵I thought it was something else...
+[IM0013-0012] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 話ってそれかしら？↵つまらない話ね。
+EN: Is that the story? A dull↵one.
+[IM0013-0013] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: …はぁ？↵それって、ふざけてるんですか？
+EN: ...Huh?↵Are you kidding me?
+[IM0013-0014] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 何だ、そーゆー事…。↵つまんないの。
+EN: What, so that's it...↵How boring.
+[IM0013-0015] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: ハハハ…、↵そんな話、馬鹿げてますよ。
+EN: Hahaha...↵that kind of talk is absurd.
+[IM0013-0016] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 何だ、つまんない話だね。
+EN: What, that's a boring story.
+[IM0013-9107] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 何だ、つまんない話だね。
+EN: , told them I dislike them
+[IM0013-0017] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: 冗談でしょう？↵そんなくだらない話なんて…。
+EN: You're joking, right?↵Such a trivial story...
+[IM0013-0018] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そりゃないよ。↵もっと違う話と思っていたのに。↵バカらしい。
+EN: Come on.↵And here I thought it'd be↵something different. Ridiculous.
+[IM0013-0019] Kaji -> Gendo / Fuyutsuki
+JP: また何かと思ったら…。↵馬鹿馬鹿しい。
+EN: I wondered what it was again...↵How absurd.
+[IM0013-0020] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: やっぱりな、結局そういう話か。↵聞いてソンしたよ。
+EN: Figures, so that's the↵story. Waste of my time.
+[IM0013-0021] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: つまんない話ですね。
+EN: Boring story.
+[IM0013-0022] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: なーんだ、つまんない話ね。
+EN: What, boring story.
+[IM0013-0023] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 何や、そんなアホみたいな↵ハナシやったんですか？↵…脱力してもうた。
+EN: What, was it such a stupid↵story?↵...That drained me.
+[IM0013-0024] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 何アホな事言うてんねん。↵もっとマシな話せえよ。
+EN: What stupid stuff are you saying.↵Talk about something better.
+[IM0013-9108] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 何アホな事言うてんねん。↵もっとマシな話せえよ。
+EN: I felt hatred for them.
+[IM0013-0025] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: アハハハハ…。↵そんなバカみたいな事も↵たまには言うんですね。
+EN: Ahahaha...↵So you say stupid stuff↵like that once in a while.
+[IM0013-0026] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: バカバカしい話。↵何言ってんだよ。
+EN: What a ridiculous story.↵What are you saying.
+[IM0013-0027] Kaworu -> anyone
+JP: 取るに足らない話だよ。↵くだらない…。
+EN: A conversation of no consequence.↵Pointless...
+[IM0013-0028] Pen Pen -> anyone
+JP: …クォッ。$m↵ペンペンは、つまらなさそうに↵あくびをしている。
+EN: ...Quack.$m↵Pen-Pen is yawning↵as if he's bored.
+[IM0013-0029] Shinji -> anyone
+JP: 何だ、馬鹿みたい…。
+EN: What, that's just stupid...
+[IM0013-0030] Asuka -> anyone
+JP: 何よ、バッカみたい。
+EN: What, that's just stupid.
+[IM0013-0031] Rei -> anyone
+JP: 馬鹿げてるわ。
+EN: It's absurd.
+[IM0013-0032] Misato -> anyone
+JP: あ～ぁ、馬鹿みたい。
+EN: Geez, that's just stupid.
+[IM0013-0033] Gendo -> anyone
+JP: 馬鹿らしい。
+EN: Absurd.
+[IM0013-0034] Fuyutsuki -> anyone
+JP: 実に馬鹿馬鹿しい。
+EN: Truly preposterous.
+[IM0013-0035] Ritsuko -> anyone
+JP: 本当、馬鹿みたい。
+EN: Really, it's just stupid.
+[IM0013-0036] Maya -> anyone
+JP: 何かしら、もう！
+EN: What on earth, really!
+[IM0013-0037] Hyuga -> anyone
+JP: 何だ…。
+EN: What is it...
+[IM0013-0038] Aoba -> anyone
+JP: あーぁ、馬鹿みたい。
+EN: Geez, that's just stupid.
+[IM0013-0040] Hikari -> anyone
+JP: 何だ、馬鹿みたいだわ。
+EN: What, that's just stupid.
+[IM0013-0041] Toji -> anyone
+JP: アホくさ。
+EN: Idiocy.
+[IM0013-0042] Kensuke -> anyone
+JP: ちぇ、↵馬鹿みたい。
+EN: Cheh,↵that's just stupid.
+[IM0013-0043] Kaworu -> anyone
+JP: …ふん、くだらない。
+EN: ...Hmph, pointless.
+[IM0013-0044] Pen Pen -> anyone
+JP: …クォッ。$m↵ペンペンは、馬鹿にしているようだ。
+EN: ...Quack.$m↵Pen-Pen seems to be mocking you.
+[IM0013-0045] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: ちょっと、何見てるんですか？↵気持ち悪いですよ。
+EN: Hey, what are you looking at?↵It's creepy.
+[IM0013-0046] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ドコ見てるの？↵気味が悪いよ。
+EN: What are you looking at?↵It's creepy.
+[IM0013-0047] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 気持ち悪ぅ～い。↵手なんかマジマジ見ないで下さい。
+EN: So creepy~.↵Don't stare at my hand like that.
+[IM0013-0048] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 何してんのよ。↵バッカみたい。
+EN: What are you doing.↵How stupid.
+[IM0013-0049] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: …不快です。↵見ないで下さい。
+EN: ...It's unpleasant.↵Please don't look.
+[IM0013-0050] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 何故、手ばかり見ているの？↵あなた少し、変？
+EN: Why do you keep looking at my↵hand? Are you a bit...strange?
+[IM0013-0051] Misato -> Gendo / Fuyutsuki
+JP: あのー…、↵気になります。↵見ないで下さいますか？
+EN: Um...↵it bothers me.↵Could you not look, please?
+[IM0013-0052] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ほらぁ、手ェばっかり見ないの！↵何のつもりか知らないけど、↵気持ち悪いわよ。
+EN: Stop staring at my hands!$n↵Don't know your game,↵but it's creepy.
+[IM0013-0053] Gendo -> anyone
+JP: 私の手ばかり見るな。
+EN: Do not stare only at my hands.
+[IM0013-0054] Fuyutsuki -> anyone
+JP: 何を見ておるか！↵つまらん事ばっかり↵頭にあるんじゃないのかね？
+EN: What are you looking at! Don't↵you have anything better than↵trivial things on your mind?
+[IM0013-0055] Ritsuko -> Gendo / Fuyutsuki
+JP: …そんなところばかり↵見ないで下さい。
+EN: ...Don't look only at places↵like that, please.
+[IM0013-0056] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ホラ、人の手ばかり見ないの。
+EN: Hey, stop staring at my↵hands.
+[IM0013-0057] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そんなに見ないで下さい。↵私の手を見て、なに変な事↵考えてるんですか？
+EN: Please don't stare so much.↵Looking at my hand, what weird↵things are you thinking?
+[IM0013-0058] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あのねー…。↵そんなに、手を見ないでくれる？↵気になるのよね。
+EN: Hey... Could you not stare at↵my hand so much? It bothers me.
+[IM0013-0059] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: そんなに手を見つめないで下さいよ。↵恥ずかしいですから。
+EN: Don't stare at my hand so much,↵please. Because it's embarrassing.
+[IM0013-0060] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 手を見てるの？↵よせよ、気持ち悪いなぁ。
+EN: Looking at my hand?↵Stop it, it's creepy.
+[IM0013-0061] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: 何故、手ばかり見てるんですか？↵気になりますよ…。
+EN: Why are you looking only at↵my hand? It bothers me...
+[IM0013-0062] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: はい、おしまい。↵手ばっか見るんじゃないよ。↵気味が悪い…。
+EN: Okay, that's it.↵Don't just stare at my hand.↵It's unsettling...
+[IM0013-0063] Kaji -> Gendo / Fuyutsuki
+JP: 何ですか？↵人の手、まじまじ見て…。
+EN: What is it?↵Staring at my hand...
+[IM0013-0064] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: おい、何を手ばっかり見てる？↵見るんならもっと違うところを↵見てくれよ。
+EN: Hey, why stare at my↵hands? Look somewhere else↵if you must.
+[IM0013-0065] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 何で、手ばっかり見るんですか？↵ひょっとして…何か、↵変な事考えてませんか？
+EN: Why do you keep looking at↵my hand? Could it be...you're↵thinking something weird?
+[IM0013-0066] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: な、何よ。↵…まさか私の手を見て、何か変な事↵考えてるんじゃないでしょうね？
+EN: Wh-what. ...Don't tell me↵you're looking at my hand↵and thinking something weird?
+[IM0013-0067] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: さっきからワシの手ぇばっかり見て。↵ヘンですよ。$n↵何か、悪いモンでも↵食べたんちゃいます？
+EN: You've been staring at my hand.↵That's strange.$n↵Did you eat something↵bad or something?
+[IM0013-0068] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 気色悪いわ～。↵何を人の手、ジロジロ見てんねん。
+EN: That's creepy~. What are you↵staring at people's hands for.
+[IM0013-0069] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: さっきから、手をチラチラ見て…。↵何か、不気味ですよ…。
+EN: You've been glancing at my hand...↵It's kind of creepy...
+[IM0013-0070] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 手ぇばっかり見たって↵何も出ないよ。
+EN: Staring at my hand↵won't get you anything.
+[IM0013-0071] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 僕の手が何か…？↵気持ち悪いから↵見ないでくれますか？
+EN: Is there something with↵my hand...? It's gross,↵so could you not look?
+[IM0013-0072] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: どうしたのかな？↵僕の手をなめるように見て。↵まともじゃないよ。
+EN: What's wrong? Staring at↵my hand like you'd lick↵it. That's not normal.
+[IM0013-0073] Pen Pen -> anyone
+JP: …グヮァ～～～。$m↵ペンペンは、不機嫌になったようだ。
+EN: ...Gwaaaa-.$m↵Pen-Pen seems to↵have become grumpy.

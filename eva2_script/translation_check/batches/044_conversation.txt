@@ -1,0 +1,934 @@
+### (continued) IM0054  アドバイスする   [Conversation]
+[IM0054-0037] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そんな事はないわ。↵あなた、何でもちゃんと↵やれているもの。
+EN: That's not true at all.↵You handle everything↵just fine.
+[IM0054-0038] Gendo -> anyone
+JP: そう思い込んでいるだけだ。↵自信を持て。
+EN: You're just convinced of that.↵Have confidence.
+[IM0054-0039] Fuyutsuki -> anyone
+JP: そうかね？↵そんな事はないと思うが。
+EN: Is that so?↵I don't think that's the case.
+[IM0054-0040] Ritsuko -> Gendo / Fuyutsuki
+JP: そんな事はありません。↵少し疲れておられるだけでしょう。
+EN: That's not the case. You're↵probably just a little tired.
+[IM0054-0041] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そんな事はないわ。↵少し疲れているだけよ。↵あなたは何も問題ないのだから。
+EN: That's not true.↵You're just a little tired.↵There's nothing wrong with you.
+[IM0054-0042] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そんな事はないと思いますけど。↵気にし過ぎですよ。
+EN: I don't think that's the case.↵You worry too much.
+[IM0054-0043] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 気にし過ぎよ。↵そんな事はないと思うわ。
+EN: You worry too much.↵I don't think that's the case.
+[IM0054-0044] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: そうですか？↵でも、そんなに気にしなくても↵大丈夫ですよ。
+EN: Is that so?↵But you don't have to worry↵that much, it's fine.
+[IM0054-0045] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そうかなぁ？↵けど、そんなに気にしなくても↵いいと思うよ。
+EN: You think so?↵But I don't think you need↵to worry that much.
+[IM0054-0046] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: はぁ…、しかし、↵そう気にするほどの事でも↵ないと思いますが。
+EN: Haah...but, I don't think it's↵something to worry about↵that much.
+[IM0054-0047] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そう…かなぁ。↵そんなに気にするほどでも↵ないと思うよ。
+EN: You think...so?↵I don't think it's worth↵worrying that much about.
+[IM0054-0048] Kaji -> Gendo / Fuyutsuki
+JP: ハハハ…、自信がないなんて、↵そんな事はないでしょう。↵大丈夫ですよ。
+EN: Haha... No confidence? Surely↵not. You'll be fine.
+[IM0054-0049] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ハハ…、自信がないって、↵そんなに悩む事はないよ。↵君なら大丈夫だって。
+EN: Haha... no confidence, huh?↵Don't fret over it so much.↵You'll be fine, I promise.
+[IM0054-0050] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 大丈夫ですよ。↵そんな事気にすると↵キリがないですよ。
+EN: It's fine.↵Worrying about that kind of thing↵is endless.
+[IM0054-0051] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 大丈夫よ。↵そんな事はねぇ、気にすると↵キリないわよ。
+EN: It's fine.↵Worrying about that kind of thing↵is endless, you know.
+[IM0054-0052] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 大丈夫ですよ。↵今ちょっとだけ、そんな気分↵なんですわ。
+EN: It's fine.↵You're just in that mood↵for a little bit right now.
+[IM0054-0053] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 大丈夫やて。↵今ちょっとだけ、そんな気分↵なんちゃう？
+EN: It's fine.↵Aren't you just in that↵mood for a little bit right now?
+[IM0054-0054] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 自信…、ですか？↵大丈夫ですよ！↵明日はまた違ってますから。
+EN: Confidence...?↵It's fine!↵Tomorrow will be different again.
+[IM0054-0055] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 自信がない…？↵大丈夫、明日にはまた違う気分に↵なっているって！
+EN: No confidence...?↵It's fine, tomorrow you'll be in↵a different mood again!
+[IM0054-0056] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 自信がないと言うのは、↵何も出来ない、手に付かないという↵時に初めて言えばいいんですよ。$n↵今、そんなにひどい状態では↵ないんでしょう？
+EN: You should only say you've got no↵confidence when you truly can't do↵anything at all.$n↵Right now you're not in that↵bad a state, are you?
+[IM0054-0057] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 自信がないと言うのは、↵何も出来ない、手に付かないという↵時に初めて言えばいいんだよ。$n↵今、そんなにひどい状態では↵ないんだろう？
+EN: You should only say you've got no↵confidence when you truly can't do↵anything at all.$n↵Right now you're not in that↵bad a state, are you?
+[IM0054-0058] Pen Pen -> anyone
+JP: グェ！！　グァ！！$m↵ペンペンは、首を横に振った。
+EN: Gue!! Gua!!$m↵Pen-Pen shook his head.
+[IM0054-0059] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: でも、そのわりには↵元気そうじゃないですか。
+EN: But for all that, don't you↵look pretty well?
+[IM0054-0060] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: でも、そのわりには↵元気そうじゃない？
+EN: But for all that, don't you↵look pretty well?
+[IM0054-0061] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: でも、元気そうじゃないですか。↵とても自信がない人には↵見えませんけど。
+EN: But you look well, don't you.↵You don't look like someone↵with no confidence at all.
+[IM0054-0062] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 元気そうじゃん。↵自信がないってフリ、してる↵だけじゃないの。
+EN: You look well.↵Aren't you just pretending↵to have no confidence?
+[IM0054-0063] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 自信がない人には見えません。↵元気なんじゃないですか。
+EN: You don't look like↵someone with no confidence.↵Aren't you doing fine?
+[IM0054-0064] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 嘘ね。↵あなた元気そうだもの。
+EN: That's a lie.↵You look perfectly well.
+[IM0054-0065] Misato -> Gendo / Fuyutsuki
+JP: またぁ、そんな事言って。↵元気そうじゃないですか。
+EN: Come on, saying that.↵You look perfectly healthy.
+[IM0054-0066] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 何言ってるのよ、元気そうじゃない。
+EN: What are you talking about?↵You look perfectly fine.
+[IM0054-0067] Gendo -> anyone
+JP: そう言うが、元気そうだな。↵暇だからそういう事を↵考えるのだろう。
+EN: You say that, but you look well.↵You probably think about those↵things because you have free time.
+[IM0054-0068] Fuyutsuki -> anyone
+JP: 寝言を言ってるんじゃないよ。↵君、元気そうじゃないか。
+EN: Stop talking in your sleep.↵You look fine, don't you.
+[IM0054-0069] Ritsuko -> Gendo / Fuyutsuki
+JP: それにしては、↵元気そうじゃないですか？
+EN: For that, don't you look↵perfectly healthy?
+[IM0054-0070] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 元気そうね。↵たまには自信がないとでも↵言ってみたいんでしょ？
+EN: You seem well. You just want↵to say 'I've got no confidence'↵now and then, don't you?
+[IM0054-0071] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 元気そうなのに、↵よくそんな言葉が出ますね…。
+EN: You look well, yet↵such words come out of you...
+[IM0054-0072] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 元気そうなのに、↵よくそんな言葉が出てくるわねぇ。
+EN: You look well, yet↵such words come out of you.
+[IM0054-0073] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: ハハハ、いつものグチですか？↵何言ってるんですか、↵元気そのものじゃないですか。
+EN: Hahaha, your usual griping?↵What are you saying, you look↵perfectly healthy.
+[IM0054-0074] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ハハハ、いつものグチかい？↵何言ってるんだよ、↵元気そのものじゃないか。
+EN: Hahaha, your usual griping?↵What are you talking about,↵you're the picture of health.
+[IM0054-0075] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: 自信に満ち満ちた顔をして↵何言ってるんですか。
+EN: What are you saying with a face↵so full of confidence.
+[IM0054-0076] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 自信に満ち満ちた顔をして↵何言ってんだよ。
+EN: What are you saying with that↵face brimming with confidence.
+[IM0054-0077] Kaji -> Gendo / Fuyutsuki
+JP: ああ、それはきっと、↵自信があり過ぎて…、↵そんな事を言ってしまうんですよ。
+EN: Ah, that's surely because you've↵got too much confidence...↵and so you end up saying that.
+[IM0054-0078] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ああ、それはきっと、↵自信があり過ぎて…、↵そんな事を言ってしまうんだよ。
+EN: Ah, that's surely because you've↵got too much confidence... that's↵why you say things like that.
+[IM0054-0079] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 元気そうじゃないですか。↵自信がないというのは、↵その反対の状態を言うんですよ。
+EN: You look well, don't you.↵No confidence means the↵opposite state of that.
+[IM0054-0080] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 元気そうじゃない。↵自信がないというのは、↵その反対の状態を言うんだけど。
+EN: You look well, don't you.↵No confidence means the↵opposite state of that.
+[IM0054-0081] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そら冗談でしょ？↵自信ないんやったら、↵そないに明るぅ出来ませんわ。
+EN: That's a joke, right? If↵you had no confidence, you↵couldn't be this cheerful.
+[IM0054-0082] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そら冗談やろ？↵自信ないんやったら、↵そないに明るぅ出来へんで。
+EN: That's a joke, right? If↵you had no confidence, you↵couldn't be this cheerful.
+[IM0054-0083] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: まさか、そんな風には↵とてもとても…。↵元気そうじゃないですか。
+EN: No way, not at all like that...↵You look well, don't you.
+[IM0054-0084] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: まさか、そんな風には↵とてもとても…。↵元気そうじゃないか。
+EN: No way, not at all like that...↵You look well, don't you.
+[IM0054-0085] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 大丈夫ですよ。↵自信がなかったら、そんなに↵ゆったりとは構えていられませんよ。
+EN: It's fine. If you had no↵confidence, you couldn't↵stay this relaxed.
+[IM0054-0086] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 大丈夫だよ。↵自信がなかったら、そんなに↵ゆったりとは構えてられないよ。
+EN: It's fine. If you had no↵confidence, you couldn't↵stay this relaxed.
+[IM0054-0088] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 大丈夫ですよ。↵自分の思う通りにぶつかったら↵いいと思います。
+EN: It's fine.↵I think you should just go at it↵the way you see fit.
+[IM0054-0089] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 大丈夫だよ。↵自分の思う通りにぶつかったら↵いいと思うよ。
+EN: It's fine.↵I think you should just go at it↵the way you see fit.
+[IM0054-0090] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 行動あるのみ、ですよ。↵きっと大丈夫ですから。
+EN: Nothing but action, that's it.↵It'll surely be fine.
+[IM0054-0091] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 悩まず、行動あるのみ！↵コレがイチバンね。↵アンタなら大丈夫だって！
+EN: Don't brood, just act!↵That's the best way.↵You'll be fine!
+[IM0054-0092] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: いい結果を出せると思います。
+EN: I think you can get a good result.
+[IM0054-0093] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あなたなら、いい結果を↵出せると思うわ。
+EN: I think you can get a good result.
+[IM0054-0094] Misato -> Gendo / Fuyutsuki
+JP: 大丈夫ですよ。↵結果を恐れない事が、↵今のアドバイスです！
+EN: It's fine.↵Not fearing the result is↵my advice right now!
+[IM0054-0095] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 大丈夫、大丈夫！↵結果を恐れる事なかれ！↵これが、私からのアドバイスよ。
+EN: It's fine, it's fine!↵Fear not the outcome!↵That's my advice to you.
+[IM0054-0096] Gendo -> anyone
+JP: 今のお前に、アドバイスはない。↵大丈夫という事だ。
+EN: I have no advice for the current↵you. It means you'll be fine.
+[IM0054-0097] Fuyutsuki -> anyone
+JP: あまり、こういう相談は↵受けた事はないが…。↵君なら、大丈夫じゃないのかね。
+EN: I haven't really received this↵kind of consultation before...↵But surely you'll be fine.
+[IM0054-0098] Ritsuko -> Gendo / Fuyutsuki
+JP: 不安なんですか？↵恋は盲目と言いますからね。↵でも、大丈夫ですよ。
+EN: Are you anxious?↵They say love is blind, after all.↵But, it's fine.
+[IM0054-0099] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 不安なの？↵恋は盲目と言うものね。↵でも、あなたなら大丈夫よ。
+EN: Feeling anxious?↵They do say love is blind.↵But you'll be just fine.
+[IM0054-0100] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 悩むより、さっさと結果を↵出しましょう。↵大丈夫ですよ、自信を持って！
+EN: Rather than agonizing, let's↵get the result out quick.↵It's fine, have confidence!
+[IM0054-0101] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 悩むより、さっさと結果を↵出しちゃえば？↵大丈夫、自信を持って！
+EN: Rather than agonizing, why not↵just get the result out quick?↵It's fine, have confidence!
+[IM0054-0102] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: 大丈夫ですよ。↵僕はそう思います。
+EN: It's fine.↵That's what I think.
+[IM0054-0103] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 大丈夫。↵僕はそう思うよ。
+EN: It's okay.↵That's what I think.
+[IM0054-0104] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: 結果オーライ、大丈夫ですよ。↵いずれにしろ、白黒付けないと↵落ち着けないでしょう？
+EN: All's well that ends well.↵Either way, you can't settle↵without knowing black or white.
+[IM0054-0105] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 結果オーライ、大丈夫だよ。↵いずれにしろ、白黒付けないと↵落ち着けないだろ？
+EN: All's well that ends well.↵Either way, you can't settle↵until it's black and white.
+[IM0054-0106] Kaji -> Gendo / Fuyutsuki
+JP: 結果が怖いんですか？↵それじゃ、何も進みませんよ。↵まずは、気持ちを伝えて下さい。
+EN: Afraid of the result? Then↵nothing will progress. First,↵convey your feelings, please.
+[IM0054-0107] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 結果が怖いかい？↵それじゃ、何も進まないよ。↵まずは、気持ちを伝えてみろよ。
+EN: Afraid of how it'll turn out?↵Nothing will move forward$n↵that way. First, just try↵telling them how you feel.
+[IM0054-0108] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: じゃあ、気持ちを伝えましょう！↵大丈夫、大丈夫ですって。↵ちゃんと伝えるんですよ！
+EN: Then, tell them how you feel!↵It's fine, it's fine.↵Tell them properly, okay!
+[IM0054-0109] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: じゃあ、気持ちを伝えましょ。↵大丈夫、大丈夫って。↵いい？　ちゃーんと伝えるのよ！
+EN: Then, tell them how you feel.↵It's fine, it's fine.↵Got it? Tell them properly!
+[IM0054-0110] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: フラれたりなんかしませんて！↵大丈夫ですよ。
+EN: You won't get dumped!↵It's fine.
+[IM0054-0111] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: お前がフラれたりなんか↵するもんかい。↵大丈夫やて！
+EN: As if you'd ever get dumped.↵It's fine!
+[IM0054-0112] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そんなに心配ですか？↵でも、大丈夫ですよ！↵俺、わかりますから。
+EN: You're that worried?↵But it's fine!↵I just know it.
+[IM0054-0113] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そんなに心配？↵大丈夫だよ、きっと。↵俺、わかるもん。
+EN: You're that worried?↵It's fine, surely.↵I just know it.
+[IM0054-0114] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 大丈夫ですよ。↵安心して気持ちを伝えて下さい。
+EN: It's fine. Please relax↵and tell them how you feel.
+[IM0054-0115] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 大丈夫。↵安心して気持ちを伝えてごらん。
+EN: It's fine. Relax and try↵telling them how you feel.
+[IM0054-0116] Pen Pen -> anyone
+JP: クェエ～、クックァァ、クァ。$m↵ペンペンは、↵頑張ってと言っているようだ。
+EN: Kueee-, kukkuaaa-, kua.$m↵Pen-Pen seems to be saying,↵"Do your best."
+[IM0054-0117] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: もう少し、努力してみましょうか？↵頑張れば気持ちは伝わりますよ。
+EN: Shall we try a little harder?↵If you work at it, your feelings↵will get through.
+[IM0054-0118] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: もう少し努力してみようよ。↵頑張れば、きっと気持ちは↵伝わるはずだよ。
+EN: Let's try a little harder. If you↵make the effort, your feelings↵should surely get through.
+[IM0054-0119] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: じゃあ、頑張りましょ！↵恋に努力は付き物なんですから。
+EN: Then, let's do our best!↵Effort is part and parcel of love.
+[IM0054-0120] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: じゃあ、頑張る事ね。↵恋に努力は付き物なのよ！
+EN: Then, keep at it. Effort↵goes hand in hand with love!
+[IM0054-0121] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そうね、頑張ればいいんじゃ↵ないでしょうか？↵出来る限り、いい印象を与えるとか。
+EN: Right, why not try hard?↵Like making as good an impression↵as possible.
+[IM0054-0122] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そうね、頑張ってみたら？↵出来る限り、いい印象を与えるのよ。
+EN: Right, why not try hard? Make as↵good an impression as you can.
+[IM0054-0123] Misato -> Gendo / Fuyutsuki
+JP: まずは頑張ってみましょう。↵頑張る事で、恋も何とかなるもん↵です！
+EN: First, let's try our best.↵By working at it, love works↵out somehow too!
+[IM0054-0124] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: まずは努力。頑張る事ね。↵そうすりゃ恋だって何とか↵なるものよ。
+EN: First comes effort. Just keep↵trying. Do that and even love↵will work itself out somehow.
+[IM0054-0125] Gendo -> anyone
+JP: 努力次第だ。↵出来る限りの事をするといい。
+EN: It depends on your effort.↵You should do as much as you can.
+[IM0054-0126] Fuyutsuki -> anyone
+JP: 何事にも努力だ。↵こちらの努力を見れば、↵相手の心も変わるかもしれん。
+EN: Effort is required for everything.↵If they see your effort,↵their heart might change too.
+[IM0054-0127] Ritsuko -> Gendo / Fuyutsuki
+JP: 頑張ってみたらどうでしょう？↵相手の一部になる程に、↵尽くすのはどうでしょうか？
+EN: How about trying your best? How↵about devoting yourself until you↵become a part of the other person?
+[IM0054-0128] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 相手にとってなくてはならない↵存在になるよう、頑張ってみたら↵いいんじゃない？
+EN: Why not try to become someone↵the other person can't do without?
+[IM0054-0129] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: それは、頑張ってみないと↵わかりません。$n↵でも、その努力が、↵恋の楽しいところですよ。
+EN: That, you won't↵know until you try.$n↵But that effort is the fun part↵of love.
+[IM0054-0130] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: それは、頑張ってみないと↵わかんないわよ。$n↵でも、その努力が、↵恋の楽しいところなんだけどね。
+EN: That, you won't↵know until you try.$n↵But that effort is the fun part↵of love, you know.
+[IM0054-0131] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: やっぱり、努力が必要ですよ。↵相手といる時間を増やす事が↵大事です。
+EN: After all, effort is necessary.↵Increasing time with the↵other person is important.
+[IM0054-0132] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: やっぱり、努力はしないと。↵相手と過ごす時間を増やすんだよ。
+EN: You've got to make an↵effort, after all. Spend↵more time with the person.
+[IM0054-0133] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: まあ、努力は必要ですね。↵相手に、よい印象を与える事が↵大事ですよ。
+EN: Well, effort is necessary.↵Giving the other person a good↵impression is important.
+[IM0054-0134] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 相手にいい印象を与える事！↵そういう努力の積み重ねが↵実を結ぶんだよ。
+EN: Give them a good impression!↵Stacking up efforts like that↵is what bears fruit.
+[IM0054-0135] Kaji -> Gendo / Fuyutsuki
+JP: まあ、頑張り次第なんですが…。↵相手の望む事は、かなえてあげる↵とか…。
+EN: Well, it depends on your effort,↵but... like granting what the↵other person wishes for...
+[IM0054-0136] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: まあ、頑張り次第だよな。↵相手の望みはかなえてあげる↵とか…。
+EN: Well, it comes down to effort.↵Like granting the other person's↵wishes, maybe...
+[IM0054-0137] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そのために頑張らないと！↵相手にとって、必要な人になれば↵いいんですよ。
+EN: You've got to try for that!↵Just become someone the other↵person needs.
+[IM0054-0138] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そのために努力するのよ！↵相手にとって、必要だと思われる↵ようにね！
+EN: You make an effort for that!↵So they'll think of you as↵someone they need!
+[IM0054-0139] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 頑張ったらええやないですか。↵悩むよりまず、相手と仲良くなる↵ように動くんですよ。
+EN: Why not try hard. Rather↵than agonizing, first move↵to get closer to the person.
+[IM0054-0140] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 頑張ったらええやん。↵悩むよりまず、相手と仲良くなる↵ように動くんや。
+EN: Why not try hard. Rather↵than agonizing, first move↵to get closer to the person.
+[IM0054-0141] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: まあ、頑張れば…。↵贈り物とか、おだててみるとか↵いろいろ手はあるじゃないですか。
+EN: Well, if you put the work in...↵Gifts, a bit of flattery.↵There are plenty of ways.
+[IM0054-0142] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: まあ、頑張れば…。↵贈り物とか、おだててみるとか↵いろいろ手はあるじゃないか。
+EN: Well, if you put the work in...↵Gifts, a bit of flattery.↵There are plenty of ways.
+[IM0054-0143] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 頑張ってみたらどうですか？↵とにかく話しかけて、いい印象を↵与えるんですよ。
+EN: Why not give it a try?↵Just talk to them a lot and make↵a good impression.
+[IM0054-0144] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 頑張ってみたら？↵たくさん話しかけて、いい人だと↵思われればいいんだよ。
+EN: Why not give it a try? Just↵talk to them a lot and get them↵to think you're a good person.
+[IM0054-0145] Pen Pen -> anyone
+JP: クェエ～、クックァァ、クァ。$m↵ペンペンは、励ましているようだ。
+EN: Queee-, quqquaa, qua.$m↵Pen-Pen seems to↵be cheering you on.
+[IM0054-0146] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 僕からは何とも言えません。↵ちょっと難しいかも…。
+EN: I can't really say.↵It might be a bit hard...
+[IM0054-0147] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 僕には何とも言えないよ。↵難しいし、無責任な事は↵言いたくないし。
+EN: I can't really say.↵It's hard, and I don't want↵to say anything irresponsible.
+[IM0054-0148] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: えぇ…、無理ですよ。↵駄目だった時の心の準備をした方が↵いいんじゃないですか？
+EN: Ehh... it's impossible. Shouldn't↵you prepare yourself mentally↵for if it doesn't work out?
+[IM0054-0149] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 無理なんじゃない？↵駄目だった時の心の準備をした方が↵いいと思うケド。
+EN: Isn't it a lost cause? I↵think you'd better prepare$n↵yourself mentally for↵if it doesn't work out.
+[IM0054-0150] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 難しいので、私の助言には↵自信がありません。
+EN: It's difficult, so I've got no↵confidence in my advice.
+[IM0054-0151] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 難しいわね。私には、アドバイス↵出来る自信がないわ。
+EN: That's tough. I don't↵have confidence I can↵give advice on it.
+[IM0054-0152] Misato -> Gendo / Fuyutsuki
+JP: ウ～ン…、↵チト、無理なんじゃないですか？↵気長に努力する他、ないと思います。
+EN: Hmm...↵isn't that a bit impossible?↵I think there's no choice but$nto patiently make an effort.
+[IM0054-0153] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ウ～ン…、↵チト無理かもね～。↵気長に努力する他、ないんじゃ…。
+EN: Hmm~... That might be a tall↵order~. Nothing for it but to↵keep at it patiently, I'd say...
+[IM0054-0154] Gendo -> anyone
+JP: まあ、難しいだろうな。↵私には何とも言えん…。
+EN: Well, it'll probably be difficult.↵I can't say anything for sure...
+[IM0054-0155] Fuyutsuki -> anyone
+JP: わからんな…。↵まあ、無理かもしれんしな。
+EN: I don't know...↵Well, it might be impossible.
+[IM0054-0156] Ritsuko -> Gendo / Fuyutsuki
+JP: 無理とは言いませんが…、↵難しいですね。
+EN: I won't say it's impossible,↵but... it's difficult, huh.
+[IM0054-0157] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 無理とは言わないけれど…、↵難しいわね。
+EN: I won't say it's impossible,↵but... it'll be tough.
+[IM0054-0158] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: えぇ…、↵今の調子じゃ、↵無理なんじゃないんですか？
+EN: Eh...↵at this rate,↵isn't it impossible?
+[IM0054-0159] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: えぇ…、↵今の調子じゃ、↵無理なんじゃないの？
+EN: Eh...↵at this rate,↵isn't it impossible?
+[IM0054-0160] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: 難しいですよね。↵すみません、↵僕には何とも言えません。
+EN: It's tough, huh.↵Sorry, I can't really↵say anything.
+[IM0054-0161] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 難しいよ…。↵僕には何とも言えないし…。
+EN: It's tough...↵I can't really say anything...
+[IM0054-0162] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: それは無理、いえ、難しいのでは。↵今、気持ちを伝えたりするのは↵かえって危険ですよ。
+EN: That's impossible, no, isn't it↵hard. Conveying your feelings↵now would be dangerous, actually.
+[IM0054-0163] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: それは…、難しいんじゃ…。↵今、気持ちを伝えたりするのは↵かえって危険だと思うよ。
+EN: That's…going to be↵hard... Telling them how$n↵you feel right now would↵only be dangerous, I think.
+[IM0054-0164] Kaji -> Gendo / Fuyutsuki
+JP: 無理ですよ。↵こういう事は、諦めも肝心ですよ。
+EN: It's impossible.↵With this kind of thing, giving up↵is important too.
+[IM0054-0165] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 無理なんじゃないか？↵こういう事はな、諦めも肝心だぞ。
+EN: Isn't it a lost cause? With↵things like this, knowing↵when to give up matters too.
+[IM0054-0166] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: ちょっと、無理かもしれませんよ。↵つらいでしょうけど…。
+EN: It might be tough, but it may be↵impossible...though it's hard.
+[IM0054-0167] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: つらいかもしれないけど、↵私に言わせるなら…無理だと思うわ。
+EN: It might be painful, but if you↵ask me...I think it's impossible.
+[IM0054-0168] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: いやー…、↵諦めた方が、ええと思いますわ。
+EN: Nah...↵I think it's better to give up.
+[IM0054-0169] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: いやー…、↵諦めた方がええんちゃう？
+EN: Nah...↵isn't it better to give up?
+[IM0054-0170] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 無理じゃないですか？↵だって、印象悪いですよ。
+EN: Isn't it impossible?↵I mean, the impression's bad.
+[IM0054-0171] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 無理だよ。↵印象悪いもん。
+EN: It's impossible.↵The impression's bad.
+[IM0054-0172] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 無理ですよ。↵僕は、諦める事を勧めます。
+EN: It's impossible.↵I recommend giving up.
+[IM0054-0173] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 無理だよ。↵僕なら、諦める方を勧めるよ。
+EN: It's impossible. If it were↵me, I'd recommend giving up.
+[IM0054-0174] Pen Pen -> anyone
+JP: クゥ～ゥ、クュ。$m↵ペンペンは、悩んでいるようだ。
+EN: Kuuu-uu, kyu.$m↵Pen-Pen seems to be troubled.
+[IM0054-0175] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: いい人間関係に恵まれて…、↵大丈夫じゃないですか。
+EN: You're blessed with good↵relationships... aren't you fine?
+[IM0054-0176] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: いい人間関係に恵まれて、↵悩む必要なんかないと思うよ。
+EN: You're blessed with good↵relationships, so I don't think↵there's any need to worry.
+[IM0054-0177] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 全然、問題ないじゃないですか。↵それを言うなら、みんなが可哀相↵ですよ。
+EN: There's no problem at all.↵If you say that, everyone else↵is pitiable.
+[IM0054-0178] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 全然、問題ないじゃない。↵それを言うなら、みんなが可哀相。
+EN: There's no problem at all.↵If anything, everyone↵else has it worse.
+[IM0054-0179] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 心配しなくても、誰も悪く↵思っていたりはしません。↵胸を、張って下さい。
+EN: You needn't worry, nobody↵thinks badly of you.↵Hold your head high.
+[IM0054-0180] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 胸を張って。↵心配ないわ、誰も悪く思ってる↵人なんかいないから。
+EN: Hold your head high.↵No need to worry, nobody thinks↵badly of you.
+[IM0054-0181] Misato -> Gendo / Fuyutsuki
+JP: それについては問題ないですよ。↵誰も嫌ったりはしていませんから。
+EN: About that, there's no problem.↵Because nobody dislikes you.
+[IM0054-0182] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: それなら問題ないわ。↵誰もあなたの事、嫌いじゃないもの。
+EN: Then there's no problem.↵Nobody dislikes you at all.
+[IM0054-0183] Gendo -> anyone
+JP: 悩むな。↵お前は、いい人間関係を築けている。
+EN: Don't worry.↵You've built good relationships.
+[IM0054-0184] Fuyutsuki -> anyone
+JP: しかしな、↵君は何も気にする事はないだろう？
+EN: But,↵you have nothing to worry about,↵do you?
+[IM0054-0185] Ritsuko -> Gendo / Fuyutsuki
+JP: まさか。↵みんな慕っているんですよ？
+EN: No way. Everyone looks↵up to you, you know?
+[IM0054-0186] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: まさか。↵みんなあなたを慕っていると↵いうのにね。
+EN: No way.↵And here everyone↵is so fond of you.
+[IM0054-9133] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: まさか。↵みんなあなたを慕っていると↵いうのにね。
+EN: 029 : When a hijacked EVA wrecks the UN force
+[IM0054-0187] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そんな、気にする事はないですよ。
+EN: There's no need to↵worry about that.
+[IM0054-0188] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そんな、気にしないでいいわよ。
+EN: Come on, no need to↵worry about that.
+[IM0054-0189] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: アハハ…、そんな、ねえ。↵みんな、悪く思っていたりなんか↵しませんよ。
+EN: Ahaha... come on, now.↵Nobody thinks badly↵of you or anything.
+[IM0054-0190] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: みんな、悪く思っていたりなんて↵ないよ。↵気にするなって！
+EN: Nobody thinks badly of you↵or anything.↵Don't worry about it!
+[IM0054-0191] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: 人間関係…？↵別に悪いところなんて、↵ないじゃないですか。
+EN: Relationships...?↵There's nothing wrong↵with them, is there.
+[IM0054-0192] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 人間関係が悪いの…？↵そんな事ないんじゃない？↵むしろ、順調だろ？
+EN: Your relationships are↵bad...? I don't think that's$n↵the case. If anything,↵they're going well, right?
+[IM0054-0193] Kaji -> Gendo / Fuyutsuki
+JP: 順調じゃないですか。↵心配するような事は、微塵も↵ありませんよ。
+EN: It's going well, isn't it.↵There's not a shred of anything↵to worry about.
+[IM0054-0194] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 順調じゃないか。↵心配するような事は、↵微塵もないと思うが。
+EN: Things are going well, aren't↵they? I don't think there's the↵slightest thing to worry about.
+[IM0054-0195] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: どうしてですか？↵今のままで十分じゃないですか。
+EN: Why?↵Aren't you fine just as you are?
+[IM0054-0196] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: どうして？↵今のままで十分じゃない。
+EN: Why?↵Aren't you fine just as you are?
+[IM0054-0197] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そんな、誰かとギスギスしたところ↵見た事ないですけど…。↵思い過ごしやないですか？
+EN: I've never seen you on edge with↵anyone like that...↵Aren't you overthinking it?
+[IM0054-0198] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そんな誰かとギスギスしたところ↵見た事ないわ…。↵思い過ごしちゃうんか？
+EN: I've never seen you on edge with↵anyone like that...↵Aren't you overthinking it?
+[IM0054-0199] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 心配し過ぎですよ！↵誰も悪く思ってないのに…。$n↵僕との間も、↵悪いと思っていたんですか？
+EN: You worry too much!↵Nobody thinks badly of you...$n↵Did you think things were bad↵between us too?
+[IM0054-0200] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 心配し過ぎだよ！↵誰も悪く思ってないのに…。$n↵僕との間も、↵悪いと思っていたのかい？
+EN: You worry too much!↵Nobody thinks badly of you...$n↵Did you think things were bad↵between us too?
+[IM0054-0201] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 人間関係？↵円満じゃないですか。↵何を心配しているんですか？
+EN: Relationships?↵They're perfectly fine.↵What are you worried about?
+[IM0054-0202] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 人間関係？↵円満じゃないか。↵何を心配しているんだい？
+EN: Relationships?↵They're perfectly fine.↵What are you worried about?
+[IM0054-0204] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そんなに心配する事は↵ないんじゃないですか？↵みんな普通にしてますよ。
+EN: There's no need to worry↵that much, is there?↵Everyone's acting normally.
+[IM0054-0205] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そんなに心配しなくても…。↵みんな普通にしてるよ。↵別に問題があるワケじゃないんだし。
+EN: You don't have to worry so much...↵Everyone's acting normally.↵It's not like there's a problem.
+[IM0054-0206] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 特に悪くなったりしたわけでも↵ないでしょう？↵いつも通り、普通ですよ。
+EN: It's not like things got worse↵in particular, right?↵It's normal, same as always.
+[IM0054-0207] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 特に悪くなったんじゃないでしょ？↵そんなの普通よ、アンタが勘違い↵してるだけ。
+EN: Things haven't gotten worse in↵particular, right? That's normal,↵you're just misunderstanding.
+[IM0054-0208] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そうでしょうか？↵あなたも、まわりも、↵普通にしていると思います。
+EN: Is that so? I think you↵and everyone around you↵are acting normally.
+[IM0054-0209] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そう思う？↵みんな普通よ。あなたが一人で、↵おびえているだけ。
+EN: You think so?↵Everyone's normal. You're just↵frightened all on your own.
+[IM0054-0210] Misato -> Gendo / Fuyutsuki
+JP: 人間関係ですか…？↵いつものように、変わりないと↵思いますよ。
+EN: Relationships...?↵As always, no different,↵I'd say.
+[IM0054-0211] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 人間関係…？↵いつものように変わりないと↵思うんだけど。
+EN: Relationships...?↵They seem the same as always↵to me, though.
+[IM0054-0212] Gendo -> anyone
+JP: 良くも悪くも、↵いつも通りのようだが…。
+EN: For better or worse,↵you seem the same as always...
+[IM0054-0213] Fuyutsuki -> anyone
+JP: 何がそんなに心配かね？↵いつも通りじゃないか。
+EN: What are you so worried about?↵Aren't you the same as always.
+[IM0054-0214] Ritsuko -> Gendo / Fuyutsuki
+JP: 悩み過ぎですよ。↵普通にしていればいいんじゃ↵ないですか。
+EN: You worry too much.↵Wouldn't it be fine to just↵act normally?
+[IM0054-0215] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 悩み過ぎよ。↵今までのように、普通にしていたら↵いいじゃない。
+EN: You worry too much. Just act↵normally, like you always have.
+[IM0054-0216] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そう思いますか？↵いつもと変わりませんよ？
+EN: You think so?↵It's the same as always, you know?
+[IM0054-0217] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そう思う？↵いつもと変わらないのに。
+EN: You think so?↵It's the same as always.
+[IM0054-0218] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: 人との付き合い方でも、↵悪いところはないですから、↵気にしないでいいですよ。
+EN: There's nothing wrong with how you↵get along with people either, so↵don't worry about it.
+[IM0054-0219] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 人との付き合い方でも、↵別に悪いところはないけど…。↵気にするなよ。
+EN: There's nothing wrong with how you↵deal with people either...↵Don't worry about it.
+[IM0054-0220] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: 普通に、みんなといい関係は↵築けていると思いますけど。↵ええ、もちろん私とも…。
+EN: I think you're building↵good relationships with$n↵everyone normally. Yes,↵with me too, of course...
+[IM0054-0221] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 普通に、みんなといい関係は↵築けていると思うけど。↵もちろん俺とも…。
+EN: I think you build good↵relationships with everyone just↵fine. With me too, of course...
+[IM0054-0222] Kaji -> Gendo / Fuyutsuki
+JP: そのままでいいんじゃないですか？↵別に悪い噂なんて聞きませんし。
+EN: Isn't it fine as is? I don't↵hear any bad rumors, after all.
+[IM0054-0223] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そのままでいいんじゃない？↵別に悪い噂なんて聞かないし。
+EN: Aren't you fine as you↵are? I don't hear any↵bad rumors or anything.
+[IM0054-0224] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 普通ですよ。↵だって、みんなとも↵普通に話せるでしょう？
+EN: It's normal.↵I mean, you can talk with everyone↵normally, right?
+[IM0054-0225] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 普通よ、普通。↵だって、みんなとも↵普通に話せるでしょう？
+EN: It's normal, normal.↵I mean, you can talk with everyone↵normally, right?
+[IM0054-0226] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そんな、気にせんでも。↵普通に人付き合いが出来てるや↵ないですか。
+EN: Even without worrying that↵much. You're getting along↵with people fine, aren't you.
+[IM0054-0227] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そないに気にせんでも、↵普通に人付き合い出来てるやん。
+EN: Even without worrying↵that much, you're getting↵along with people fine.
+[IM0054-0228] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 人間関係が悪かったら、↵僕ともこうして話してませんよ。↵大丈夫ですって！
+EN: If your relationships were bad,↵you wouldn't be talking with me↵like this. It's fine, I promise!
+[IM0054-0229] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 人間関係が悪かったら、↵僕ともこうして話してないよ。↵大丈夫だって！
+EN: If your relationships were bad,↵you wouldn't be talking with me↵like this. It's fine, I promise!
+[IM0054-0230] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 普通に誰とでも付き合えてるし、↵そんなに臆病にならなくても↵いいですよ。
+EN: You get along with anyone fine, so↵you don't have to be↵so timid.
+[IM0054-0231] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 普通に誰とでも付き合えてるし、↵そんなに臆病にならなくても↵いいんじゃないかな。
+EN: You get along with anyone fine, so↵you don't have to be↵so timid.
+[IM0054-0232] Pen Pen -> anyone
+JP: グェ！！　グァ！！$m↵ペンペンは、頭をひねった。
+EN: Gue!! Gwa!!$m↵Pen-Pen cocked his head.
+[IM0054-0233] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そうですね、人付き合いが↵苦手なんですよね。↵どうしたらいいんでしょう？
+EN: That's right, you're bad↵with people, huh. What↵should you do, I wonder?
+[IM0054-0234] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 人付き合いが苦手なんだよね。↵どうしたらいいんだろう…？↵僕には難しいな…。
+EN: I'm bad with people, you see.↵What should I do...?↵It's hard for me...
+[IM0054-9135] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 人付き合いが苦手なんだよね。↵どうしたらいいんだろう…？↵僕には難しいな…。
+EN: Thereafter, Kaworu Nagisa will continue, as before, to
+[IM0054-0235] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 人付き合いが苦手なんじゃ、↵どうしようもないですからねー。↵まあ、人付き合いは慎重に、ですね。
+EN: If you're bad with people, there's↵nothing to be done, huh. Well,↵engage with people carefully.
+[IM0054-0236] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 人付き合いが苦手じゃ、↵どうにもならないもんね。↵慎重に行動する事ね。
+EN: If you're bad with people, there's↵nothing to be done, is there.↵Just act carefully.
+[IM0054-0237] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 人と向き合うのが、難しいんですね。↵無理をすると、裏目に出るから、↵自然体でいいと思います。
+EN: Facing people is hard for you,↵huh. Forcing it backfires, so↵I think being natural is best.
+[IM0054-0238] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 人と向き合うのが、難しいのね。↵無理をすると、裏目に出るから、↵自然体でいいと思うわ。
+EN: Facing people is hard for you,↵huh. Forcing it backfires, so↵I think being natural is best.
+[IM0054-0239] Misato -> Gendo / Fuyutsuki
+JP: 人付き合いが苦手なんですか？↵でも、自分で改善していくしか↵ないですからね。
+EN: Bad at socializing?↵But you have no choice but to↵improve it yourself, after all.
+[IM0054-0240] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 人付き合いが苦手なの？↵でもねー、自分で改善して↵いくしかないんじゃない？
+EN: Bad with people, are you?↵But y'know, you've just got to↵improve that yourself, don't you?
+[IM0054-0241] Gendo -> anyone
+JP: 人付き合いが苦手なんだな。↵まずは一人、仲を深めて、↵次にまただれかと仲を深めるといい。
+EN: So you're bad at socializing.↵First, deepen your bond with one↵person, then try with another.
+[IM0054-0242] Fuyutsuki -> anyone
+JP: 人付き合いが苦手か…。↵これはもう、慣れだ。↵自分でどうにかするしかない。
+EN: Bad at socializing, huh...↵It's just a matter of getting used↵to it. You have to manage it$nyourself.
+[IM0054-0243] Ritsuko -> Gendo / Fuyutsuki
+JP: 人付き合いが駄目なんでしょう？↵だったら、人の為に何かを↵始めるのはどうでしょうか？
+EN: You're no good at socializing,↵right? Then, how about starting↵something for others' sake?
+[IM0054-0244] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 人付き合いが駄目なんでしょう？↵だったら、人の為に何かを↵始めるのはどうかしら？
+EN: You're no good with people, right?↵Then how about starting to do↵something for others?
+[IM0054-0245] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 他人と接する事が苦手なんですよね。↵でも、どのみち人に触れない事には↵何も変わりませんよ。
+EN: You're bad with people, huh.↵But nothing changes unless↵you engage with them.
+[IM0054-0246] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 他人と接する事が、苦手なのよね。↵でも、どのみち人に触れない事には↵何も変わらないわ。
+EN: You're bad with people, huh.↵But nothing changes unless↵you engage with them.
+[IM0054-0247] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: 人と付き合う事が、苦手ですか。↵でも、色んな方法で↵少しずつ仲良くなればいいですよ。
+EN: Bad with dealing with people?↵But you can get closer little↵by little in all sorts of ways.
+[IM0054-0248] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 人と付き合う事が、苦手か。↵でも、色んな方法で↵少しずつ仲良くなればいいよ。
+EN: Bad with dealing with people,↵huh. But you can get closer little↵by little in all sorts of ways.
+[IM0054-0249] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: 人付き合いが苦手なんですよね…。↵相手の為に何かをするとか、↵好かれる努力をしましょうよ。
+EN: You're bad with socializing,↵huh… Let's do something$n↵for others, make an↵effort to be liked.
+[IM0054-0250] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 人付き合いが苦手なんだな…。↵相手の為に何かをするとか、↵好かれる努力をしてみたら？
+EN: Bad with people, huh...↵Why not do something for others,↵or make an effort to be liked?
+[IM0054-0251] Kaji -> Gendo / Fuyutsuki
+JP: 人付き合いが苦手…ですか。↵誰か一人、仲がいい人がいれば↵いいんじゃないですか？
+EN: Bad at socializing...huh.↵Wouldn't it be fine to have just↵one person you're close with?
+[IM0054-0252] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 人付き合いが苦手か…。↵誰か一人、仲いい奴がいれば↵いいんじゃないか？
+EN: Bad with people, huh...↵Wouldn't it be enough to have↵just one good friend?
+[IM0054-0253] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 人付き合いが苦手なんですよね。↵無理してみんなと仲良くしなくても↵いいと思いますけど…。
+EN: You're bad with people, huh.↵I don't think you must force↵yourself to get on with all...
+[IM0054-0254] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 人付き合いが苦手なのよね。↵無理してみんなと仲良くしなくても、↵いいと思うけど…。
+EN: You're bad with people, huh.↵I don't think you must force↵yourself to get on with all...
+[IM0054-0255] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 人と話すのが、怖いんですか…。↵せやけど、塞ぐっちゅうのが↵一番アカンのとちゃいますか？
+EN: Talking to people scares you...↵But isn't shutting yourself↵away the worst thing to do?
+[IM0054-0256] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 人と話すのが、怖いんか…。↵せやけど、塞ぐっちゅうのが↵一番アカンのとちゃう？
+EN: Talking to people scares you...↵But isn't shutting yourself↵away the worst thing to do?
+[IM0054-0257] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: でも人付き合いが苦手なんじゃ…。$n↵他人と話さない事には、↵何も始まりませんよ。
+EN: But you're bad with people, huh...$n↵Nothing starts unless you↵talk to others.
+[IM0054-0258] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: でも人付き合いが苦手なんじゃ…。$n↵他人と話さない事には、↵何も始まらないんだよ。
+EN: But you're bad with people, huh...$n↵Nothing starts unless you↵talk to others.
+[IM0054-0259] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: ヒトと触れ合うのが怖いんですね？↵でも、そうやって人を避けていたら、↵何も解決しませんよ。
+EN: You're scared of connecting↵with people, huh? But avoiding↵people like that solves nothing.
+[IM0054-0260] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ヒトと触れ合うのが怖いんだね。↵でも、そうやって人を避けていたら、↵何も解決しないよ。
+EN: You're scared of connecting↵with people, huh. But avoiding↵people like that solves nothing.
+[IM0054-0261] Pen Pen -> anyone
+JP: クゥァ～。$m↵ペンペンは、↵難しそうな顔をしている。
+EN: Kuaaa-.$m↵Pen-Pen has a troubled look↵on his face.
+[IM0054-0262] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: やっぱり心配ですか？↵大丈夫ですよ。
+EN: Worried after all?↵It's fine.
+[IM0054-0263] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 心配なの？↵でも、きっと大丈夫だよ。
+EN: Worried?↵But I'm sure it'll be fine.
+[IM0054-0264] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 大丈夫ですよ。↵このくらいの被害は、予測された事↵なんでしょう？
+EN: It's fine.↵Damage this much↵was predicted, right?
+[IM0054-0265] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 大丈夫よ。↵このくらいの被害は、↵予想出来たんだから。
+EN: It's fine.↵Damage this much↵was to be expected.
+[IM0054-0266] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 大丈夫ですよ。↵今、心配するのは早すぎます。
+EN: It's fine.↵It's too early to worry now.
+[IM0054-0267] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: きっと大丈夫よ。↵今、心配するのはまだ早いわ。
+EN: It'll surely be fine.↵It's still too early to worry now.
+[IM0054-0268] Misato -> Gendo / Fuyutsuki
+JP: これより被害が大きくならないよう、↵私が頑張ります。↵ですから、大丈夫ですよ！
+EN: I'll work hard so the↵damage doesn't grow bigger↵than this. So, it's fine!
+[IM0054-0269] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: これ以上被害が増えないように↵私が頑張ってるんだから。↵大丈夫、大丈夫！
+EN: I'm working hard to keep↵the damage from spreading further.↵It's fine, it's fine!
+[IM0054-0270] Gendo -> anyone
+JP: 心配するな、予測の範囲だ。
+EN: Don't worry, it's within the↵scope of our predictions.
+[IM0054-0271] Fuyutsuki -> anyone
+JP: 大丈夫だ。↵多少の被害はやむを得んよ。
+EN: It's fine.↵A certain amount of damage is↵unavoidable.
+[IM0054-0272] Ritsuko -> Gendo / Fuyutsuki
+JP: 多少の被害はあれど、↵深刻な状態ではありません。↵ご安心を。
+EN: There's some damage, but it's not↵a serious state.↵Rest assured.
+[IM0054-0273] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 安心なさい。↵多少の被害あっても、↵深刻になるほどじゃないわ。
+EN: Rest easy.↵Even if there's some damage,↵it's nothing serious.
+[IM0054-0274] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 大丈夫ですよ。↵被害といっても、修復可能な範囲↵ですから。
+EN: It's fine.↵Even the damage is within↵a repairable range.
+[IM0054-0275] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 大丈夫。↵被害だって、まだ修復可能な範囲↵なんだから。
+EN: It's fine.↵The damage is still within↵a repairable range.
+[IM0054-0278] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: 我々がいるんですよ。↵大丈夫ですって。
+EN: We're here.↵It'll be fine.
+[IM0054-9134] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: 我々がいるんですよ。↵大丈夫ですって。
+EN: I honestly couldn't care less. 
+[IM0054-0279] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 俺らが何のために↵頑張っていると思う？↵大丈夫だって！
+EN: What do you think we're all↵working so hard for?↵It'll be fine!
+[IM0054-0280] Kaji -> Gendo / Fuyutsuki
+JP: 心配ですか？↵被害はそんなに大きくはないはず↵ですが。
+EN: Worried?↵The damage shouldn't be↵that large, though.
+[IM0054-0281] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 心配かい？無理もないか…。↵被害はそんなに大きくない。↵大丈夫だろう。
+EN: Worried? Can't blame you...↵The damage isn't that great.↵We'll be fine.
+[IM0054-0282] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 私、大丈夫だと思います。↵こんなに学校だって↵普通に行けているんだし。
+EN: I think it's fine.↵We're able to go to school↵this normally, after all.
+[IM0054-0283] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 大丈夫よ。↵危なかったら学校なんて↵行けないと思うし。
+EN: It's fine. If it were↵dangerous, I don't think↵we could even go to school.
+[IM0054-0284] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 大丈夫ですよ。↵まだこの街やって、↵ちゃんと機能してるやないですか。
+EN: It's fine.↵This city's still↵functioning properly, isn't it.
+[IM0054-0285] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 大丈夫やって。↵まだこの街やって、↵ちゃんと機能しているやないか。
+EN: It's fine.↵This city's still↵functioning properly, isn't it.
+[IM0054-0286] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 大丈夫ですよ。↵でも、俺がパイロットだったら、↵もっと大丈夫だったかも？
+EN: It's fine.↵But if I were the pilot,↵it might be even more fine?
+[IM0054-0287] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 大丈夫だよ！↵でも、俺がパイロットだったら、↵もっと大丈夫だったかもよ？
+EN: It's fine!↵But if I were the pilot,↵it might be even more fine?
+[IM0054-0288] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 大丈夫ですよ。↵その証拠に、上が何も言って↵こないんでしょう？
+EN: It's fine.↵The proof is that the higher-ups↵haven't said anything, right?
+[IM0054-0289] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 大丈夫だよ、僕にはわかる。↵もし危なくなったら、↵大人の連中が騒がしくするよ。
+EN: It's fine, I can tell.↵If it got dangerous,↵the adults would make a fuss.
+[IM0054-0290] Pen Pen -> anyone
+JP: クワァ～ゥ、クァックァ。$m↵ペンペンは、呑気そうに鳴いた。
+EN: Quau-uu, quack-quack.$m↵Pen-Pen let out a carefree cry.
+[IM0054-0291] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 僕にはわかりません…。↵ただ、前ほど悠長にしていられなく↵なったのはわかりますけど。
+EN: I don't know...↵I just understand we can't afford↵to be as leisurely as before.
+[IM0054-0292] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 僕にはわからないよ…。↵ただ、前ほど悠長にしていられなく↵なったのはわかるんだけど。
+EN: I don't know... But I do↵understand we can't afford↵to be as leisurely as before.
+[IM0054-0293] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: どうかしら…、↵戦況は、微妙な感じですよね。
+EN: I wonder... the battle↵situation's delicate, huh.
+[IM0054-0294] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: さあね、↵戦局は微妙な状況みたいだし。
+EN: Who knows, the battle↵situation seems delicate.
+[IM0054-0295] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: これから、というところでしょう。↵戦局は、流動的ですから。
+EN: Maybe it's a matter of↵what comes next. The battle↵situation's fluid, after all.
+[IM0054-0296] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 戦局は、流動的だから。↵これから、というところなのかも。
+EN: The battle situation↵is fluid. Maybe it's a↵matter of what comes next.
+[IM0054-0297] Misato -> Gendo / Fuyutsuki
+JP: 今まで最善を尽くしては来ましたが、↵戦況は微妙ですね。
+EN: I've done my best so far, but the↵battle situation's delicate, huh.
+[IM0054-0298] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 今まで最善を尽くして来たけど、↵戦況は微妙なところよ。↵頼りない事を言って、ゴメンね。
+EN: I've done my best up to↵now, but the battle's at$n↵a delicate point. Sorry to↵give you such a shaky answer.
+[IM0054-0299] Gendo -> anyone
+JP: 戦局か…。↵微妙だな。
+EN: The state of the war...↵It's delicate.
+[IM0054-0300] Fuyutsuki -> anyone
+JP: まだ、どちらともいえんな。↵ここらが正念場だ。
+EN: It could still go either way.↵This is the critical moment.
+[IM0054-0301] Ritsuko -> Gendo / Fuyutsuki
+JP: まだ、先が見えません。↵いずれにしろ、慎重に動かねば↵なりません。
+EN: I still can't see ahead.↵Either way, we've got to↵move carefully.
+[IM0054-0302] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: まだ先が見えないわ。↵いずれにしろ、慎重に動かないと↵いけないようね。
+EN: The road ahead is still unclear.↵Either way, it seems we'll have to↵move carefully.
+[IM0054-0303] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: どうでしょうね…。↵私もわかりません。↵微妙ですからね。
+EN: I wonder...↵I don't know either.↵It's delicate.
+[IM0054-0304] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: どうかしら…。↵私も、わからないの。
+EN: I wonder...↵I don't know either.
+[IM0054-0305] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: どうなるんでしょうね…。↵被害も、少なくはありませんしね。
+EN: What'll become of it, huh...↵The damage isn't small either.
+[IM0054-0306] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: どうなるんだろうね…。↵被害も、少なくはないしね。
+EN: I wonder what'll happen...↵The damage isn't small either.
+[IM0054-0307] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: 一概には言えませんね。↵戦局は微妙ですから。
+EN: I can't say for sure.↵The battle situation's delicate.
+[IM0054-0308] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 一概には言えないよな。↵戦局は微妙だから。
+EN: You can't say for sure.↵The battle situation's delicate.
+[IM0054-0309] Kaji -> Gendo / Fuyutsuki
+JP: どうでしょうかね。↵こちらが聞きたいところですがね。
+EN: How about it, I wonder.↵I'd like to ask you that.
+[IM0054-0310] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: さあな…。↵こっちが聞きたいよ…。
+EN: Who knows...↵I'd like to ask that myself...
+[IM0054-0311] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: どうなるんでしょうね…。↵私にはわかりません。
+EN: I wonder what'll happen...↵I don't know.
+[IM0054-0312] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 私にはわからないわ。↵でも、前みたいに安心出来ないん↵だよね。
+EN: I don't know.↵But I can't feel at ease↵like before.
+[IM0054-0313] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: さあ、どうなりますやろ？↵ただ、前みたいに大丈夫とは、↵言えませんわ。
+EN: Well, I wonder what'll happen?↵Only, I can't say it's fine↵like before.
+[IM0054-0314] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: さあ、どうなるんやろ？↵ただ、前みたいに大丈夫って↵言えへんわ。
+EN: Well, I wonder what'll happen?↵Only, I can't say it's fine↵like before.
+[IM0054-0315] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: どうでしょうね？↵パパもそれを聞くと、↵急によそよそしくなるんですよ。
+EN: I wonder?↵When Papa hears that, he suddenly↵gets distant too.
+[IM0054-0316] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: どうだろうね？↵パパもそれを聞くと、↵急によそよそしくなるんだよ。
+EN: I wonder?↵When Papa hears that, he suddenly↵gets distant too.
+[IM0054-0317] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そうですね…、↵今は…とても微妙なところに、↵人類は立たされていますね…。
+EN: Right...↵humanity stands in a very↵delicate place right now...
+[IM0054-0318] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そうだね…、↵今はとても微妙なところに↵人類は立たされているよ…。
+EN: Right...↵humanity stands in a very↵delicate place right now...
+[IM0054-0319] Pen Pen -> anyone
+JP: クゥァ～。$m↵ペンペンは、首を傾げている。
+EN: Kuaaa-.$m↵Pen-Pen is tilting his head.
+[IM0054-0320] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: わかりません…。↵でも、僕もうすうす、↵覚悟はしてます。
+EN: I don't know... But somehow↵I'm bracing myself for it.
+[IM0054-0321] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: わからない…。↵でも、何となく覚悟はしてるんだ。
+EN: I don't know...↵But somehow I'm braced for it.
+[IM0054-0322] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 私に聞くなんて、↵相当の事なんですね…。↵覚悟した方が、いいんですよね？
+EN: For you to ask me, it must be↵something serious, huh...↵I'd better brace myself, right?
+[IM0054-0323] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: くやしいけど、↵覚悟しておいた方がいいみたいね。
+EN: It's frustrating, but it seems↵we'd better brace ourselves.
+[IM0054-0324] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そうですね、↵覚悟はしておいた方が↵いいと思います。
+EN: Right,↵I think you'd better↵brace yourself.
+[IM0054-0325] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そうね、↵覚悟は、しておいた方がいいわ。
+EN: Right,↵you'd better brace yourself.
+[IM0054-0326] Misato -> Gendo / Fuyutsuki
+JP: 最善を尽くしてきましたが、↵万が一の覚悟はされておいて下さい。
+EN: I've done my best, but↵please be prepared for↵the worst just in case.
+[IM0054-0327] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 覚悟をしておいた方がいいかもね。↵あってはならない事だけれども…。
+EN: It might be best to brace↵yourself. Though it's something↵that should never happen...
+[IM0054-0328] Gendo -> anyone
+JP: 覚悟しておけ。↵ただ、望みは捨てるな。
+EN: Be prepared.↵However, do not give up hope.
+[IM0054-0329] Fuyutsuki -> anyone
+JP: …あってはならん事だが、↵覚悟はしておいた方がいいな。
+EN: ...It shouldn't happen, but you↵had best be prepared.
+[IM0054-0330] Ritsuko -> Gendo / Fuyutsuki
+JP: 予想以上の被害ですし…、↵我々も覚悟しておいた方が↵よさそうですね。
+EN: The damage is beyond↵expectations... we'd better↵brace ourselves too, huh.
+[IM0054-0331] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 予想以上の被害だわ…、↵私達も覚悟しておいた方が↵よさそうね。
+EN: The damage is worse than↵expected... We'd best↵prepare ourselves as well.
+[IM0054-0332] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: …。$n↵そんな事、聞かないで下さい…。↵何か、希望が出るような事を↵言って下さいよ。
+EN: ...$n↵Please don't ask me that...↵Please say something that↵gives me a little hope.
+[IM0054-0333] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: …。$n↵そんな事、聞かないで…。↵何か、希望が出るような事を↵言ってちょうだいよ。
+EN: ...$n↵Don't ask me that...↵Please say something that↵gives me a little hope.
+[IM0054-0334] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: 先の事はわかりません…。↵…ただ、覚悟はしています。
+EN: I don't know what lies ahead...↵...But I'm braced for it.
+[IM0054-0335] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 先の事はわからないよ…。↵…ただ、覚悟はしている↵つもりなんだ。
+EN: I don't know what lies ahead...↵...But I do mean to↵brace myself for it.
+[IM0054-0336] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: 何としてもここで粘らないと、↵我々の負けですよ…。
+EN: Unless we hold out here no↵matter what, it's our loss...
+[IM0054-0337] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 何としてもここで粘らないと、↵俺達の負けになるんだよ…。
+EN: If we don't dig in here no matter↵what, it'll mean our defeat...
+[IM0054-0338] Kaji -> Gendo / Fuyutsuki
+JP: それは、この状況をまだ↵受け入れられないんですね？↵ま、覚悟はしていますよ…。
+EN: So, you still can't accept this↵situation, huh?↵Well, I'm braced for it...
+[IM0054-0339] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: それは、この状況をまだ↵受け入れられないんだな？↵ま、覚悟はしているよ…。
+EN: So you still can't accept↵this situation, huh? Well,↵I've steeled myself for it...
+[IM0054-0340] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 私達そろそろこの街から↵出て行く事になりそうだから…。↵危ないんじゃないかって、思います。
+EN: It looks like we'll be leaving↵this city soon, so...↵I think it's dangerous.
+[IM0054-0341] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 私達、そろそろこの街から↵出て行く事になりそうだから…。↵危ないんじゃないかって思うわ。
+EN: It looks like we'll be leaving↵this city soon, so...↵I think it's dangerous.
+[IM0054-0342] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: もう、アカンのとちゃいますか？↵人の住めるところなんて、↵どんどんなくなってます…。
+EN: Isn't it hopeless already?↵Places where people can live↵keep disappearing...
+[IM0054-0343] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: もうアカンのとちゃう？↵人の住めるところなんて、↵どんどんのうなっとるし…。
+EN: Isn't it hopeless already?↵Places where people can live↵keep disappearing...
+[IM0054-0344] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: パパが言ってました…。↵この街はもう、駄目だろうって…。
+EN: Papa said...↵this city's done for...
+[IM0054-0345] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: パパが言ってたよ…。↵もう、この街は駄目だろうって。
+EN: Papa said...↵this city's done for.
+[IM0054-0346] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 覚悟しておいた方が↵いいんじゃないですか？↵…何もかも…ね。
+EN: Hadn't you better brace yourself?↵...For everything...you know.
+[IM0054-0347] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 覚悟しておいた方がいいかもね。↵今度ばかりは、助からないと思うよ。
+EN: You'd better brace yourself.↵This time, I don't think↵we'll make it.
+[IM0054-0348] Pen Pen -> anyone
+JP: クゥ～ゥ、クュ。$m↵ペンペンは、力なく鳴いた。
+EN: Kuuu-uu, kyu.$m↵Pen-Pen let out a feeble cry.

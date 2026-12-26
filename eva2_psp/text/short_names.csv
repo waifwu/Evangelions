@@ -1,0 +1,222 @@
+﻿jp,en
+使徒襲来,Angel Raid
+女の戦い,Women's War
+ネルフ食堂,NERV Diner
+心の迷宮,Mind Maze
+いい感じ,Feels good
+不満だった,Unhappy
+碇シンジ,S. Ikari
+洞木ヒカリ,H. Horaki
+鈴原トウジ,T. Suzuhara
+渚カヲル,K. Nagisa
+ハンカチ,Hankie
+冷却バンド,Cool Band
+高級財布,Fine Wallet
+安眠マクラ,Pillow
+極秘報告書,Top Secret
+機密報告書,Secret Rpt
+四角い使徒,Cube Angel
+水中の使徒,Sea Angel
+影の使徒,Shade Angel
+ひもの使徒,Cord Angel
+葛城三佐,Maj. Misato
+葛城一尉,Capt Misato
+被害は甚大,Heavy Dmg
+被害は軽微,Light Dmg
+話題をふる,New Topic
+黙って無視,Ignore
+肩を叩く,Pat Back
+椅子に座る,Sit Down
+寝言を言う,Sleep Talk
+照明を消す,Lights Off
+意見を言う,Give View
+逆ギレする,Snap Back
+司令業務,Cmdr Work
+副司令業務,Sub-Cmdr
+心理描写,Thoughts
+使徒出現,Angel Shows
+意見書作成,Make Report
+意見書受理,Take Report
+機密情報,Secret Info
+各種情報,Misc Info
+入らない,Stay Out
+ネルフ施設,NERV Site
+該当なし,None
+戦闘技能,Combat
+学校出現,School On
+ネルフ出現,NERV On
+使徒全滅,Angels Dead
+初回挨拶,1st Greet
+挨拶と再開,Greet/Meet
+家出５９８,Runaway 598
+学園全開,School Open
+学校登場,School In
+カヲル登場,Kaworu In
+アスカ来日,Asuka Here
+レイ登場,Rei In
+小笠原出張,Ogasawara
+人物操作,Char Ctrl
+ＡＴ操作,A.T. Ctrl
+フラグ操作,Flag Ctrl
+技能選択,Pick Skill
+学校全開,School Open
+碇の目的,Ikari's Aim
+碇総司令,Cmdr Ikari
+冬月副司令,Fuyutsuki
+つめ切り,Nail Clip
+眠り続ける,Sleep On
+○出撃:%s,○Sortie:%s
+"
+国連軍:%d","
+UN:%d"
+○入院:%s,○Hosp.:%s
+装備なし,Unequipped
+eva:パンチA,eva:Punch A
+eva:パンチB,eva:Punch B
+量産機登場,MP Evas in
+卑怯だよ,Unfair.
+近接(短),Melee (S)
+初号機凍結,Freeze 01
+ふ角の変更,Tilt Angle
+ロスト勝利,Lost Win
+EVA起動不可,No startup
+「数日後」,"""Later"""
+梯子を登る,CLIMB UP
+関係ないや,Who cares
+辞職中,Quit
+○背景タイプ:%s,○BG:%s
+敵に止めを刺した,Finished the foe
+初号機が暴走した,Unit-01 berserk
+使徒に心を汚された,Mind defiled
+眠気が吹き飛びます,Wakes you right up
+第２支部視察計画書,2nd Branch Plan
+"変身できません %d
+","Can't transform %d
+"
+機密情報を教える,Tell Secret Info
+キャラ掘り起こし,Character Dig-up
+自販機の新台入替,Vending Restock
+専用カメラを使う,Use Special Camera
+中央病院に入院中,In Central Hosp.
+葛城三佐の執務室,Misato's Office
+葛城一尉の執務室,Misato's Office
+"%sは、
+%sを渡した。","%s
+gave %s."
+●戦闘プレイ開始,●Start Battle Play
+●結果画面テスト,●Result Scrn Test
+●「○日後」画面,●Days-Later Screen
+●自動配置テスト,●Auto Place Test
+バルディエル(松代),Bardiel(Matsushiro)
+サキエル戦(ミサト),Sachiel (Misato)
+Bardiel:飛び蹴り,Bardiel:Flying Kick
+Shamshel:ムチ貫き,Shamshel:Whip Stab
+こんなの嘘だよね,"It's a lie, right?"
+通路に沿って進む,FOLLOW THE CORRIDOR
+扉を無視して進む,IGNORE THE DOOR
+"耐久度が追加される
+防御兵器","Shield that adds
+durability"
+サキエルのつかむ頭－光の槍,Sachiel head grab-spear
+抱き付き放題になりました。,Unlimited hugs unlocked.
+"使徒の耐久力の計算方法
+　%s","Angel durability calc
+　%s"
+あれ、こんなとこに出た。,"Huh, I ended up here..."
+"近接／射撃／
+Νミサイルの３種類
+の攻撃方法がある","Melee, gunfire or
+Ν missiles: three
+ways to attack"
+　　　碇シンジ,  Shinji Ikari
+"惣流・アスカ
+　・ラングレー",Asuka L. Soryu
+　　　綾波レイ,   Rei Ayanami
+　　葛城ミサト,  M. Katsuragi
+　　碇ゲンドウ,   Gendo Ikari
+　冬月コウゾウ,Kozo Fuyutsuki
+　　赤木リツコ, Ritsuko Akagi
+　　　伊吹マヤ,    Maya Ibuki
+　　日向マコト,  Makoto Hyuga
+　　青葉シゲル,  Shigeru Aoba
+　加持リョウジ,    Ryoji Kaji
+　　洞木ヒカリ, Hikari Horaki
+　　鈴原トウジ, Toji Suzuhara
+　相田ケンスケ,  Kensuke Aida
+　　　渚カヲル, Kaworu Nagisa
+　　　ペンペン,       Pen Pen
+　男性スタッフ,    Male Staff
+　女性スタッフ,  Female Staff
+　　　　　店員,         Clerk
+"キール
+　・ローレンツ",   Keel Lorenz
+　　時田シロウ,  Shiro Tokita
+　　　　碇ユイ,     Yui Ikari
+　　　女子アナ,  TV Announcer
+テレビタレント,  TV Celebrity
+　ケンスケの父, Kensuke's Dad
+　　トウジの妹, Toji's Sister
+　介護スタッフ,    Care Staff
+　　　精神科医,  Psychiatrist
+　　　幼子の母,Child's Mother
+　　赤木ナオコ,   Naoko Akagi
+　クラスの女子, Girl in Class
+　　アナウンス,  Announcement
+　　加藤テルオ,    Teruo Kato
+　　　委員会Ａ,   Committee A
+　　　委員会Ｂ,   Committee B
+　　　委員会Ｃ,   Committee C
+　　　委員会Ｄ,   Committee D
+　　　戦自隊員, JSSDF Soldier
+　　　無線音声,   Radio Voice
+来客の対応に向かっている,Going To Meet The Visitor
+%1iエヴァ配置確認へ,%1i Check Eva setup
+惣流・アスカ・ラングレー,Asuka Langley Soryu
+葛城ミサト,Katsuragi
+冬月コウゾウ,Kozo Fuyutsuki
+赤木リツコ,R. Akagi
+伊吹マヤ,Maya Ibuki
+日向マコト,M. Hyuga
+青葉シゲル,S. Aoba
+加持リョウジ,Ryoji Kaji
+男性スタッフ,Male Staff
+女性スタッフ,Female Staff
+範囲の設定,Range Set
+所持していると、事務技能が＋１されます。,"While held, Desk skill +1."
+所持していると、情報技能が＋１されます。,"While held, Intel skill +1."
+受動者に近づく,Approach Them
+つれなさを嘆く,Lament Snub
+了解する,Understood
+相手をする,Play Along
+呆れて受け取る,"Sigh, Accept"
+ダミープラグの研究,Dummy Plug Study
+皮肉を言う,Be Snide
+わからない,Not Sure
+話をせがむ,Beg To Tell
+泣き崩れる,Fall Apart
+前途多難である,Rough Road
+むげに断る,Flatly Deny
+普通に応答する,Reply Normally
+内職を行う,Own Work
+交換を断る,Deny Swap
+弁当を作る,Fix Lunch
+いやだ,Nope
+邪険な反応,Curt Reply
+心の迷宮に入る,Enter The Maze
+総司令公務室を出る,Exit Cmdr's Office
+泣きそうな顔をする,Look Ready To Cry
+断る,Reject
+しぶしぶ従う,Obey Sullenly
+意見書を拒む,Deny Proposal
+作戦を強行する,Push Operation
+０６：特務機関ネルフ,06:Special Agency NERV
+カヲルの死を口にする,Mention Kaworu's Death
+絶句する,Go Silent
+身の危険をつぶやく,Murmur Of Danger
+プリントを託す,Give Handout
+普通に受ける,Just Attend
+ネルフに誘う,To NERV?
+青葉をデートに誘う,Ask Aoba Out
+冬月を心配する,Fuyutsuki OK?
+ネルフ対人防衛施設の増強,Raise NERV Intruder Defense
+プリント確認,Check Handout

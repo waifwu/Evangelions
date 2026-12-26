@@ -1,0 +1,1096 @@
+### IM0816  深入りするなと警告する   [Conversation]
+[IM0816-0001] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: もうやめましょうよ。↵何の為に、そんな危険な事↵しなくちゃいけないんですか…。
+EN: Let's stop already.↵Why do we have to do such↵dangerous things...
+[IM0816-0002] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: もうやめようよ。↵何の為に、そんな危険な事↵しなきゃいけないんだよ！！
+EN: Let's stop already.↵What do we have to do such↵dangerous things for!!
+[IM0816-0003] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そんな事もう充分ですよ！↵死ぬかもしれないのに、↵殺されるかもしれないのに。
+EN: That's enough of that!↵When you might die,↵when you might be killed.
+[IM0816-0004] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そんな事もう充分よ！↵死ぬかもしれないのに、↵殺されるかもしれないのに。
+EN: That's enough of that!↵When you might die, when you↵might get killed.
+[IM0816-0005] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: これ以上謎を追い続けたら、↵いつか…消されますよ。
+EN: If you keep chasing the mystery,↵someday...you'll be erased.
+[IM0816-0006] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: これ以上機密に触れようとするなら↵…あなた死ぬわ。
+EN: If you try to touch classified↵info any further...you'll die.
+[IM0816-0007] Misato -> Gendo / Fuyutsuki
+JP: …そろそろ、警告の一つでも↵受けたんじゃないですか？↵今は動かない方がいいですよ。
+EN: ...Isn't it about time you got↵a warning or two?↵You'd better not move now.
+[IM0816-0008] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 忠告しておくわね。↵あなた、このままなら死ぬわよ。↵機密を追うのはやめなさい。
+EN: I'll warn you.↵At this rate, you'll die.↵Stop chasing after secrets.
+[IM0816-0009] Gendo -> anyone
+JP: 謎解きゴッコはそこまでにしておけ。↵お前の命取りになるぞ…。
+EN: Enough playing detective.↵It'll cost you your life…
+[IM0816-0010] Fuyutsuki -> anyone
+JP: いろいろ嗅ぎまわっているようだが、↵命が惜しければ、もうやめておいた↵方がいいぞ…。
+EN: You've been snooping↵around; if you value your↵life, better stop…
+[IM0816-0011] Ritsuko -> Gendo / Fuyutsuki
+JP: 最近また、いろいろお調べになって↵いるようですからね…。↵気を付けた方がよさそうですよ。
+EN: Lately you seem to be looking into↵various things again, huh...↵You'd better be careful.
+[IM0816-0012] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: いえ、最近またいろいろ調べている↵みたいだからね…。↵気を付けた方がよさそうよ。
+EN: No, you seem to be looking into↵various things again lately...↵You'd best be careful.
+[IM0816-0013] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: …危険な事をしているんでしょう？↵命を狙われますよ、↵もうやめて下さい…！
+EN: ...You're doing something↵dangerous, right? Your life will↵be targeted, please stop now...!
+[IM0816-0014] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: …危険な事をしてるのよね。↵命を狙われる…、↵もうやめてちょうだい…。
+EN: ...You're doing something↵dangerous. Your life will be↵targeted... please stop now...
+[IM0816-0015] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: …嫌な予感がするんです。↵今、機密情報に近づくのは↵危険ですよ。
+EN: ...I have a bad feeling.↵Getting close to classified info↵now is dangerous.
+[IM0816-0016] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 嫌な予感がするんだよ。↵もう、機密情報に近づこうと↵するのはやめておいた方がいい…。
+EN: I've got a bad feeling.↵You'd better stop trying to get↵close to classified info...
+[IM0816-0017] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: ちょっと警告を…ですね。↵もう、情報を探るのは危険です。↵目を付けられますよ…。
+EN: A bit of a warning...↵Searching for info is dangerous↵now. You'll get marked...
+[IM0816-0018] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ちょっと警告しとくよ。↵これ以上、情報を探るのは危険だ。↵目を付けられるよ…。
+EN: Let me give you a warning.↵Digging for more info is↵dangerous. You'll get marked...
+[IM0816-0019] Kaji -> Gendo / Fuyutsuki
+JP: 最近、ゼーレの方も穏やかじゃ↵ありませんからね。↵…動きを見せない方がいいですよ。
+EN: Lately, SEELE isn't calm either,↵huh.↵...You'd better not make a move.
+[IM0816-0020] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: …これ以上、嗅ぎまわるのはやめろ。↵そのうち消される事になるぞ。
+EN: ...Stop snooping around↵any further. You'll↵end up being erased.
+[IM0816-0021] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: …今までそうやって秘密を知ろうと↵した人が、誰かに…殺されてきたん↵でしょう？$n↵もう、やめた方がいいですよ…。
+EN: ...People who tried to↵learn secrets like this have↵been...killed by someone, right?$n↵You'd better stop now...
+[IM0816-0022] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: …今までそうやって秘密を知ろうと↵した人が、誰かに殺されてきたん↵でしょう？$n↵もう、やめた方がいいわよ…。↵…ね？
+EN: ...People who tried to learn↵secrets like this have been↵killed by someone, right?$n↵You'd better stop now...↵...Okay?
+[IM0816-0023] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: もう、やめましょうや。↵そんなん情報ばっか集めても↵殺されたら意味ないですやん…。
+EN: Come on, let's stop. Collecting↵nothing but info like that, it's↵meaningless if you get killed...
+[IM0816-0024] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: も、やめろや。↵そんな情報ばっか集めても、↵殺されたら意味ないやんか…。
+EN: Come on, stop. Collecting↵nothing but info like that, it's↵meaningless if you get killed...
+[IM0816-0025] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 気を付けた方がいいんじゃ↵ないんですか？$n↵あまりこんな事をしていると、↵命を狙われたりするんじゃ↵ないんですか？
+EN: Shouldn't you be↵careful?$n↵If you keep doing this too much,↵won't your life get↵targeted?
+[IM0816-0026] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 気を付けた方がいいんじゃないの？$n↵あまりこんな事をしていると、↵命を狙われたりするんでしょ？↵俺も…恐いんだよ。
+EN: Shouldn't you be careful?$n↵If you keep doing this too much,↵your life gets targeted, right?↵I'm...scared too.
+[IM0816-0027] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そんなにいろいろ知りたい事が↵あるんですか？$n↵秘密の代償は死を以って。↵…そうならない為にも、↵もうやめた方がいいですよ。
+EN: Do you have that many things↵you want to know?$n↵The price of secrets is death.↵...So you don't end up that way,↵you'd better stop now.
+[IM0816-0028] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そんなにいろいろ知りたい事が↵あるのかい？$n↵秘密の代償は死を以って。↵…そうならない為にも、↵もうやめた方がいいと思うよ。
+EN: Do you have that many things↵you want to know?$n↵The price of secrets is death.↵...So you don't end up that way,↵I think you'd better stop now.
+
+### IM0848  受動者を怒りの目で見る   [Conversation]
+[IM0848-0001] Narration
+JP: $aは、$bを↵怒りの目で見ている。
+EN: $a is looking at $b↵with angry eyes.
+
+### IM0849  にらみ返す   [Conversation]
+[IM0849-0001] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 何ですか…。$m↵$aは、にらみ返した。
+EN: What is it...$m↵$a glared back.
+[IM0849-0002] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 何だよっ！$m↵$aは、にらみ返した。
+EN: What!$m↵$a glared back.
+[IM0849-0003] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 何ですか、その目…。$m↵$aは、にらみ返した。
+EN: What's with that look...$m↵$a glared back.
+[IM0849-0004] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: その目は何よ！$m↵$aは、にらみ返した。
+EN: What's with that look!$m↵$a glared back.
+[IM0849-0005] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: その目は何ですか…。$m↵$aは、にらみ返した。
+EN: What's with that look...$m↵$a glared back.
+[IM0849-0006] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 何、その目…。$m↵$aは、にらみ返した。
+EN: What's with that look...$m↵$a glared back.
+[IM0849-0007] Misato -> Gendo / Fuyutsuki
+JP: 今の目は、何なんですか？$m↵$aは、にらみ返した。
+EN: What's with that look just now?$m↵$a glared back.
+[IM0849-0008] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 何よ、その目は…。$m↵$aは、にらみ返した。
+EN: What's with that look...$m↵$a glared back.
+[IM0849-0009] Gendo -> anyone
+JP: その目は何だ。$m↵$aは、にらみ返した。
+EN: What's that look.$m↵$a glared back.
+[IM0849-0010] Fuyutsuki -> anyone
+JP: 何だね、その目は。$m↵$aは、にらみ返した。
+EN: What's with that look.$m↵$a glared back.
+[IM0849-0011] Ritsuko -> Gendo / Fuyutsuki
+JP: その目は、何でしょうか？$m↵$aは、にらみ返した。
+EN: What is that look?$m↵$a glared back.
+[IM0849-0012] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ふうん、↵何なの、その目は？$m↵$aは、にらみ返した。
+EN: Hmm,↵what's with that look?$m↵$a glared back.
+[IM0849-0013] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: どうして、↵そんな目をするんですか？$m↵$aは、にらみ返した。
+EN: Why do you↵make such a face?$m↵$a glared back.
+[IM0849-0014] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: どうして、↵そんな目をするのかしら？$m↵$aは、にらみ返した。
+EN: Why do you↵make such a face?$m↵$a glared back.
+[IM0849-0015] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: どうしたんですか、その目は？$m↵$aは、にらみ返した。
+EN: What's with that look?$m↵$a glared back.
+[IM0849-0016] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 何だよ、その目。$m↵$aは、にらみ返した。
+EN: What's with that look.$m↵$a glared back.
+[IM0849-0017] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: なんでそんなに、↵にらむんですか？$m↵$aは、にらみ返した。
+EN: Why do you glare↵like that?$m↵$a glared back.
+[IM0849-0018] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 何、にらんでるんだよ…。$m↵$aは、にらみ返した。
+EN: What are you glaring at...$m↵$a glared back.
+[IM0849-0019] Kaji -> Gendo / Fuyutsuki
+JP: なぜ、そんな目をされるんですか？$m↵$aは、にらみ返した。
+EN: Why do you give such a look?$m↵$a glared back.
+[IM0849-0020] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 何をそんなににらんでるんだ。$m↵$aは、にらみ返した。
+EN: What are you glaring at?$m↵$a glared back.
+[IM0849-0021] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あの、↵その目は何なんですか？$m↵$aは、にらみ返した。
+EN: Um,↵what's with that look?$m↵$a glared back.
+[IM0849-0022] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: その目は一体何なのよ！$m↵$aは、にらみ返した。
+EN: What on earth is that look!$m↵$a glared back.
+[IM0849-0023] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 何ですか、その目。$m↵$aは、にらみ返した。
+EN: What's with that look.$m↵$a glared back.
+[IM0849-0024] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 何、にらみきかせとるんじゃ！$m↵$aは、にらみ返した。
+EN: What are you glaring for!$m↵$a glared back.
+[IM0849-0025] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 何を、にらんでるんですか！！$m↵$aは、にらみ返した。
+EN: What are you glaring at!!$m↵$a glared back.
+[IM0849-0026] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 何をにらんでいるんだよ！！$m↵$aは、にらみ返した。
+EN: What are you glaring at!!$m↵$a glared back.
+[IM0849-0027] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: なぜ、僕にそんな顔を↵するんですか…？$m↵$aは、にらみ返した。
+EN: Why do you make such a↵face at me...?$m↵$a glared back.
+[IM0849-0028] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: なぜ、僕にそんな顔をするんだい？$m↵$aは、にらみ返した。
+EN: Why do you make such a face at me?$m↵$a glared back.
+[IM0849-0029] Pen Pen -> anyone
+JP: …グヮァ～～～。$m↵$aは、にらみ返した。
+EN: …Gwaa~~~.$m↵$a glared back.
+
+### IM0850  目をそらす   [Conversation]
+[IM0850-0001] Narration
+JP: $aは、目をそらした。
+EN: $a looked away.
+
+### IM0851  受動者の悪口を言う   [Conversation]
+[IM0851-0001] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そばにいると不快なんですよ。↵周りもみんな、不愉快だと↵思ってるんですからね！
+EN: Having you near me is unpleasant.↵Everyone around thinks it's↵unpleasant too, you know!
+[IM0851-0002] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 鏡を見た事ある？↵性格の悪さってのは、↵顔に出るらしいからね！
+EN: Have you ever looked in a mirror?↵Apparently a bad personality↵shows on your face!
+[IM0851-0003] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あ～ぁ、またこんなところにいる。↵アンタいると、気分悪いわ！！
+EN: Ahh, here in a place↵like this again. With↵you around, I feel sick!!
+[IM0851-0004] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: アンタのせいで気分最悪よ！！↵とっとと消えて！！
+EN: Thanks to you my mood's↵the worst!! Get lost, now!!
+[IM0851-0005] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あなたは必要な人なんですか？
+EN: Are you a necessary person?
+[IM0851-0006] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あなたは、必要な人なの？
+EN: Are you a necessary person?
+[IM0851-0007] Misato -> Gendo / Fuyutsuki
+JP: まーったく、地球は自分のために↵回ってると思ってません？
+EN: Honestly, don't you think the↵earth revolves around you?
+[IM0851-0008] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あんた、地球は自分のために↵回ってると思ってるでしょ！↵いい加減にしてよね！！
+EN: You think the earth revolves↵around you, don't you!↵Give it a rest!!
+[IM0851-0009] Gendo -> anyone
+JP: 人を不快にさせるのが、↵お前の才能だな…。
+EN: Making people uncomfortable...↵that is your talent, isn't it...
+[IM0851-0010] Fuyutsuki -> anyone
+JP: 君のような奴が、歪んだプライドの↵持ち主と言うんだ。↵…まったく、私が恥ずかしいよ。
+EN: People like you are the ones with↵warped pride.↵...Honestly, I'm ashamed.
+[IM0851-0011] Ritsuko -> Gendo / Fuyutsuki
+JP: 人の都合も知らずに、↵仕事ばかり押し付けないで下さい！↵何様のつもりかしら！
+EN: Don't just keep pushing work on me↵without knowing my circumstances!↵Who do you think you are!
+[IM0851-0012] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あなたって、言う事が二転三転…。↵イライラするのよね。↵人を馬鹿にしているの！？
+EN: You keep flip-flopping on what↵you say... It's irritating.↵Are you making fun of me!?
+[IM0851-0013] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: ちょっと、威張り過ぎじゃ↵ないんですか？↵いちいち、鼻につくんですよね。
+EN: Hey, aren't you throwing your↵weight around too much? Every↵little thing about you grates.
+[IM0851-0014] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 自分の事ばっかり話すし、↵人の話はあんまり聞かないし、↵あなたって、イヤな人！！
+EN: All you do is talk about yourself↵and barely listen to anyone. What↵a horrid person you are!!
+[IM0851-0015] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: あなたがネルフ内のレベルを↵下げてるんですよ。↵本当にあつかましいですよね。
+EN: You're the one dragging down the↵level within NERV.↵You really are shameless, huh.
+[IM0851-0016] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 君って本当にふてぶてしいよね。
+EN: You're really shameless, you know.
+[IM0851-0017] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: プライドだけ高くて、その実力は↵結局他人まかせのものでしょう？↵本当、恥ずかしくないんですか？
+EN: Only your pride is high, and↵in the end your actual ability$n↵relies on others, right? Are↵you really not embarrassed?
+[IM0851-0018] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: お前なんか、自分一人じゃ↵何にも出来ないじゃないか！
+EN: Someone like you can't↵do anything on your own!
+[IM0851-0019] Kaji -> Gendo / Fuyutsuki
+JP: あなたみたいなのが上司だなんて、↵このネルフもオシマイですね。
+EN: For someone like you to be my↵boss, this NERV is finished, huh.
+[IM0851-0020] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: もう少し地味でいた方が、↵いろいろアラを気付かれずに↵済むんじゃないか？
+EN: Wouldn't you be better off staying↵a bit more low-key, so people↵don't notice all your flaws?
+[IM0851-0021] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あなたって本当に無能で↵見栄っ張りなんですってね。↵みんながあなたをそう言ってるわ！
+EN: You're really incompetent↵and vain, I hear. Everyone↵says so about you!
+[IM0851-0022] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あなたって自己陶酔が激しくて↵わがままで、自己中心的で、↵本っ当に嫌になるわ！！
+EN: You're so full of yourself,↵selfish and self-centered.↵It's truly sickening!!
+[IM0851-0023] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: いつ会うても、何を考えとんのか↵さっぱりわかりませんわ。$n↵実は、何も考えてへんのと↵違いますか？
+EN: Whenever we meet I can't↵tell what they're thinking.$n↵Maybe they're not↵thinking at all?
+[IM0851-0024] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: いつ会うても何を考えとんのか、↵さっぱりわからん…。$n↵実は、何も考えてへんのと↵ちゃうか？
+EN: Whenever we meet I can't↵tell what they're thinking…$n↵Maybe they're not↵thinking at all?
+[IM0851-0025] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 冷酷、非情、薄情者…！！↵あなたみたいな人がネルフを↵動かしているなんて！！
+EN: Cold, heartless, uncaring...!!↵To think someone like you↵runs NERV!!
+[IM0851-0026] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: お前見てるとイライラすることが↵多すぎるんだよ！↵俺の前に現れるなよ！
+EN: There's just too much about you↵that irritates me!↵Don't appear before me!
+[IM0851-0027] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 今から、性格変える気ないですか？$n↵正直、美しくないのが↵わかってないのかなぁ…？
+EN: Feel like changing your↵personality starting now?$n↵Honestly, do you not even realize↵you're not beautiful...?
+[IM0851-0028] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 今から性格変える気ないかい？$n↵正直、美しくないのも↵わかってないのかなぁ…？
+EN: Feel like changing your↵personality starting now?$n↵Honestly, do you not even realize↵you're not beautiful...?
+[IM0851-0029] Pen Pen -> anyone
+JP: グワァァァ！↵グァッグァッグァ！！$m↵ペンペンは、激しく罵ってるようだ。
+EN: Gwaaa!!↵Gwag-gwag-gwag!!$m↵Pen-Pen seems to be↵violently cursing at you.
+
+### IM0852  言い返す   [Conversation]
+[IM0852-0001] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: …どうぞ、勝手に言って下さい。↵僕そんな事言われたって、↵何とも思いませんよ。
+EN: ...Go ahead, say whatever you↵want. Even if you say that↵to me, I don't feel a thing.
+[IM0852-0002] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: …何とでも言いなよ。↵僕そんな事言われたって、↵何とも思わないし。
+EN: ...Say whatever you want.↵Even if you say that to me,↵I don't feel a thing.
+[IM0852-0003] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: アンタもう、うっとーしーわねぇ。↵まるでハエみたい。↵ブンブンブンブン、うるさいわ！
+EN: You're such a pain.↵Just like a fly.↵Buzz buzz buzz buzz, so noisy!
+[IM0852-9232] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: アンタもう、うっとーしーわねぇ。↵まるでハエみたい。↵ブンブンブンブン、うるさいわ！
+EN: Eva pilot spotted. Over↵here, eliminate them!!
+[IM0852-0004] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: アンタも、うっとーしーわねぇ。↵まるでハエよ、ハエ！↵ブンブンブンブン、うるさいわ！
+EN: You're annoying too.↵Just like a fly, a fly!↵Buzz buzz buzz, so noisy!
+[IM0852-0005] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 必要じゃない人…。↵…あなたの事を言ってるのよ…。
+EN: An unnecessary person...↵...I'm talking about you...
+[IM0852-0006] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あら、そう言うあなたは↵不必要な人ね。
+EN: Oh? And you, saying that, are↵quite unnecessary.
+[IM0852-0007] Misato -> Gendo / Fuyutsuki
+JP: …口を開くとロクな事言わない↵みたいですね。
+EN: ...When you open your mouth,↵nothing good comes out, it seems.
+[IM0852-0008] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: あんた、地球は自分のために↵回ってるって思ってるでしょ！↵いい加減にしてよね！！
+EN: You think the earth revolves↵around you, don't you!↵Give it a rest!!
+[IM0852-0011] Ritsuko -> Gendo / Fuyutsuki
+JP: あんまりレベルの低い話は↵理解出来ませんわ。
+EN: I can't understand talk on↵such a low level.
+[IM0852-0012] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 何を言ってるのかしらね？↵あんまりレベルの低い話は↵理解出来ないわ。
+EN: What are you even talking about?↵I can't understand talk↵this low-level.
+[IM0852-0013] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 何を言ってるのかしら。↵ちょっと聞き捨てならないわ。↵…まあ、どうでもいいですけど。
+EN: What are you saying.↵That's a bit much to let slide.↵...Well, whatever.
+[IM0852-0014] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 何を言ってるのかしら。↵ちょっと聞き捨てならないわ。↵…まあ、どうでもいいけど。
+EN: What are you saying.↵That's a bit much to let slide.↵...Well, whatever.
+[IM0852-0015] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: そう言うあなたがネルフ内の↵レベルを下げてるんですよ。↵こんな上司がいて、僕は不幸だよ。
+EN: You're the one dragging NERV's↵level down. Unlucky me,↵having a boss like this.
+[IM0852-0016] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 君こそ本当にふてぶてしいよね。
+EN: You're the shameless↵one, you know.
+[IM0852-0017] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: そういうあなたは、↵プライドだけ高くて、その実力は↵結局、他人まかせのものでしょう？
+EN: And you, all that pride, but↵in the end your ability rests↵on other people, doesn't it?
+[IM0852-0019] Kaji -> Gendo / Fuyutsuki
+JP: フン、あなたみたいなのが↵上司だなんて、このネルフも↵オシマイですね。
+EN: Hmph, for someone like↵you to be my boss, this↵NERV is finished, huh.
+[IM0852-0020] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: これ以上イラつかせるなよ。↵手が出る前に、さっさと消えな。
+EN: Don't irritate me any further.↵Get lost before I raise a hand.
+[IM0852-0021] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あなたって、本当に無能で↵見栄っ張りなんですってね。↵みんながあなたをそう言ってるわ！
+EN: You're really incompetent↵and vain, I hear. Everyone↵says so about you!
+[IM0852-0022] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そう言うあなたも、自己陶酔が↵激しくてわがままで、自己中心的で↵本当に嫌になるわ！！
+EN: And you're just as bad. So↵full of yourself, selfish,↵self-centered. It's sickening!!
+[IM0852-0025] Kensuke -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: くっ、冷酷で非情で薄情者で…！！↵あなたみたいな人がネルフを↵動かしているなんて！！
+EN: Ngh, cold, heartless, and↵uncaring...!! To think↵someone like you runs NERV!!
+[IM0852-0026] Kensuke -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: うるさいな！！↵お前見てると、イライラすることが↵多すぎるんだよ！$n↵ほら、今のうちにどっか↵いっちまえよ！
+EN: You're noisy!!↵There's just too much about you↵that irritates me!$n↵Come on, go somewhere↵while you still can!
+[IM0852-0027] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 今から性格変える気ないですか？$n↵正直、美しくないのが↵わかってないのかな…？
+EN: Feel like changing your↵personality starting now?$n↵Honestly, do you not even realize↵you're not beautiful...?
+[IM0852-0028] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 今から性格変える気ないかい？$n↵正直、美しくないのも↵わかってないのかな…？
+EN: Feel like changing your↵personality starting now?$n↵Honestly, do you not even realize↵you're not beautiful...?
+
+### IM0866  気持ちよさそう   [Conversation]
+[IM0866-0001] Pen Pen -> anyone
+JP: クワ～ゥ～…クァッア。$m↵ペンペンは、気持ちよさそうだ。
+EN: Kwaa~u… kwaa.$m↵Pen Pen looks content.
+[IM0866-0002] Pen Pen -> anyone
+JP: クワァ～ゥ、クァックァ。$m↵ペンペンは、気持ちよさそうだ。
+EN: Kwaa~u, kwack kwa.$m↵Pen Pen looks content.
+[IM0866-0003] Pen Pen -> anyone
+JP: クェエ～、クックァァ、クァ。$m↵ペンペンは、気持ちよさそうだ。
+EN: Kweee~, kukwaa, kwa.$m↵Pen Pen looks content.
+
+### IM0870  意見書の作成   [Conversation]
+[IM0870-0001] Narration
+JP: どんな意見書を作成しますか？
+EN: What kind of opinion↵paper should I create?
+[IM0870-0002] Ritsuko
+JP: 出来たわ。↵今回何としてでも↵こいつを認めてもらわなくっちゃね。
+EN: It's done.↵This time I have to get this↵approved no matter what.
+[IM0870-0003] Maya
+JP: 出来たわ！！↵私がやらなきゃ、↵誰がやるって言うの？
+EN: It's done!!↵If I don't do it,↵who will?
+[IM0870-0004] Hyuga
+JP: よし、こんなものかな。↵これが通れば、作業は↵よりスムーズになるはずだ。
+EN: Alright, about like this.↵If this passes, the work↵should go more smoothly.
+[IM0870-0005] Aoba
+JP: 出来た！！　…っと。↵これは早く解決すべき問題だからな。
+EN: Done!! …There.↵This is a problem that should be↵solved quickly.
+[IM0870-0006] Ritsuko
+JP: …ちょっとメリットに欠けるわね。↵これじゃ駄目か…。
+EN: …A bit lacking in merit.↵This won't do, huh…
+[IM0870-0007] Maya
+JP: 資金の資料の方が出来ないのよね。↵今度にしようかな…。↵これじゃ、却下されるわ。
+EN: It's the funding documents I can't↵do. Maybe I'll do it next time…↵With this, it'll get rejected.
+[IM0870-0008] Hyuga
+JP: 長くて、まとまり悪いな…。↵読み返すのもおっくうだし、↵これじゃ駄目か…。
+EN: Long and poorly organized…↵Rereading it is a hassle too,↵this won't do, huh…
+[IM0870-0009] Aoba
+JP: あれ、同じ事二回も書いてる？↵あぁ！？　ここの文も変だ…。↵チクショウ、書き直しだよ！
+EN: Huh, did I write the same thing↵twice? Huh!? This sentence is↵weird too… Dammit, rewrite it!
+[IM0870-0010] Ritsuko
+JP: はい、出来た。$n↵資金繰りが大変なのはわかるけど、↵支援施設の修復には、もっと力を↵入れてもらわないとね…。
+EN: There, done.$n↵I know funding is tough, but↵they need to put more effort into↵repairing the support facilities…
+[IM0870-0011] Maya
+JP: これで大丈夫だわ。↵早速、審査してもらいましょう！
+EN: This should be fine.↵Let's get it reviewed right away!
+[IM0870-0012] Hyuga
+JP: これでよし…と！↵これで、納得してもらえるかな？
+EN: This is good… there!↵With this, will they be convinced?
+[IM0870-0013] Aoba
+JP: 出来た！！↵これで意見書が通らなかったら↵俺、泣くよ…。
+EN: Done!!↵If this proposal doesn't pass,↵I'll cry…
+[IM0870-0014] Ritsuko
+JP: やっぱりこんな資料じゃ、↵意味ないかしら…。↵書き直しね…。
+EN: After all, documents like this↵are meaningless, huh…↵Rewrite, huh…
+[IM0870-0015] Maya
+JP: どうしよう…、やっぱり駄目かな？↵…自信がないなら、↵書き直した方がいいわね。
+EN: What do I do… no good after all?↵…If I'm not confident,↵I'd better rewrite it.
+[IM0870-0016] Hyuga
+JP: これじゃあ厳しいな…。↵もう一度、考えてみるか…。
+EN: This is going to be a tough sell…↵Shall I think it over once more…
+[IM0870-0017] Aoba
+JP: あー、駄目だ…。↵現状報告しか書けない…。↵対策案が思いうかばねェよ。
+EN: Ah, no good… I can only write↵a status report… I can't↵think of any countermeasures.
+[IM0870-0018] Ritsuko
+JP: さあ、出来たわ。↵今までおろそかにしていたけれど、↵これはぜひ考えてもらわないとね。
+EN: There, it's done. I've been↵neglecting this until now, but↵this really needs consideration.
+[IM0870-0019] Maya
+JP: 出来たわ…。↵もっと、イザという時の事を↵考えておくべきなのよ。
+EN: It's done…↵We should think more about↵what to do in an emergency.
+[IM0870-0020] Hyuga
+JP: さあ、出来たぞ。↵後は持っていくだけ。↵審査が通ればいいけど…。
+EN: There, it's done.↵All that's left is to take it in.↵I hope it passes review…
+[IM0870-0021] Aoba
+JP: 出来たぞ…っと！↵対人防衛施設の増強…、↵備えあればナントカってヤツだな。
+EN: Done…! There. Reinforcing↵anti-personnel defense$n↵facilities… better safe↵than sorry, as they say.
+[IM0870-0022] Ritsuko
+JP: 書けないわ…。↵こういう事はミサトの方が得意だし、↵私の専門じゃないしね…。
+EN: I can't write this… This kind↵of thing is more Misato's forte,↵and it's not my specialty…
+[IM0870-0023] Maya
+JP: これじゃあ審査に通るわけないわ…。↵何が足りないんだろう…？
+EN: There's no way this passes↵review… What's it missing…?
+[IM0870-0024] Hyuga
+JP: 駄目だ、書けない…。↵資料がなぁ…、どんな前例を↵上げておけばいいか、難しいよ。
+EN: No good, I can't write it…↵The references… which↵precedents do I cite…
+[IM0870-0025] Aoba
+JP: あぁ、書けねぇ…。↵普段、いかにマギに頼ってるか↵痛感するなー。
+EN: Ahh, I can't write it…↵It really drives home how much↵I rely on the Magi normally.
+[IM0870-0026] Ritsuko
+JP: 出来たわ。↵今までの品揃えは、↵私には充分なんだけど。
+EN: It's done.↵The current lineup is↵enough for me, though.
+[IM0870-0027] Maya
+JP: これでいいわ。
+EN: This is fine.
+[IM0870-0028] Hyuga
+JP: ま、こんなもんかな。
+EN: Well, about like this.
+[IM0870-0029] Aoba
+JP: へへ、出来た！↵これもそろそろ飽きてきたしな。
+EN: Heh, done! I'm getting↵tired of this too, though.
+[IM0870-0030] Ritsuko
+JP: 駄目ね…かえってこういうのが↵難しいのよね…。↵どうすればいいのかしら…。
+EN: No good… this kind of thing is↵actually harder…↵What should I do…
+[IM0870-0031] Maya
+JP: これじゃ駄目か…。↵…経費についても↵絡めて書かないと駄目よね。
+EN: This won't do, huh…↵…I have to tie in the↵expenses too, or it won't work.
+[IM0870-0032] Hyuga
+JP: ああ、これじゃ審査は難しいな。↵うまい口実は、↵見付からないものかな…。
+EN: Ah, review will be tough with↵this. I wonder if there's a↵good pretext to be found…
+[IM0870-0033] Aoba
+JP: 書き直し…だな。↵何か俺の好みばっかりを↵羅列してもしょうがないし…。
+EN: Rewrite… huh.↵Just listing my own preferences↵won't get me anywhere…
+[IM0870-0034] Narration
+JP: 自販機のメーカー変更の↵意見書を作成します。
+EN: I'll create an opinion↵paper for changing the↵vending machine maker.
+
+### IM0875  意見書を審査する   [Conversation]
+[IM0875-0001] Ritsuko
+JP: この意見書は…と。↵エヴァ修理効率の見直し…。↵どれ、見せてもらいましょうか。
+EN: This proposal is… let's see.↵Reviewing Eva repair efficiency…↵Now, let me take a look.
+[IM0875-0002] Ritsuko
+JP: ええと、これは…？↵エヴァ支援施設の↵修復効率の見直し…。
+EN: Um, this is…?↵Reviewing the repair efficiency↵of Eva support facilities…
+[IM0875-0003] Ritsuko
+JP: これは何かしらね…。↵ネルフ対人防衛施設の↵増強について…。
+EN: What is this, I wonder… About↵reinforcing NERV's anti-personnel↵defense facilities…
+[IM0875-0004] Ritsuko
+JP: 何の意見書かしら？↵ええと…。
+EN: What proposal is this, I wonder?↵Um…
+[IM0875-0009] Ritsuko
+JP: ああ、私も考えていたのよね。↵じゃ、この通りに↵作業を頼みましょう。
+EN: Ah, I was thinking about this too.↵Well, let's have the work done↵just as it says.
+[IM0875-0012] Narration
+JP: 今後、↵支援施設の修理速度が向上します。
+EN: From now on, the support facility↵repair speed will improve.
+[IM0875-0015] Ritsuko
+JP: 思ったよりコストがかかるのよ。↵そこを見落としているわね。↵じゃ、これはボツね。
+EN: It costs more than expected.↵You're overlooking that.↵Well, this one's scrapped.
+[IM0875-0016] Ritsuko
+JP: …これについては無理ね。↵悪いけど、またの機会に↵してもらうわ。
+EN: …This one's impossible.↵Sorry, but I'll have you save it↵for another time.
+[IM0875-0017] Ritsuko
+JP: これは今急ぐ事でもないわ。↵必要になったら、考えるけど。↵今回はパスね。
+EN: This isn't urgent right now.↵I'll think about it if it becomes↵necessary. Pass this time.
+
+### IM0878  マギ端末にハッキングする   [Conversation]
+[IM0878-0001] Narration
+JP: ＭＡＧＩの端末に↵ハッキングします。
+EN: Hacking into the MAGI terminal.
+[IM0878-0002] Shinji
+JP: …あった…！！↵探してたのはこれだ…。
+EN: …Found it…!!↵This is what I was looking for…
+[IM0878-0003] Asuka
+JP: これだわ…。↵とうとう手に入れたのね…。
+EN: This is it…↵I finally got my hands on it…
+[IM0878-0004] Rei
+JP: これがその情報ね…。
+EN: This is that information…
+[IM0878-0005] Misato
+JP: さあ、ガードを解いたわ。↵観念して見せてもらいますからね！
+EN: There, I broke the guard.↵Give it up, I'm taking a look!
+[IM0878-0006] Gendo
+JP: …こいつか。
+EN: …This, huh.
+[IM0878-0007] Fuyutsuki
+JP: …さて、↵この情報はいただくよ。
+EN: …Now,↵I'll take this information.
+[IM0878-0008] Ritsuko
+JP: 私の勝ちよ…。↵さあ、触らせてもらうわ。
+EN: My win…↵Now, let me get my hands on it.
+[IM0878-0009] Maya
+JP: 間に合った…！！↵早く証拠を消しておかないと…。
+EN: Made it in time…!! I've got↵to erase the evidence quickly…
+[IM0878-0010] Hyuga
+JP: ふぅ…、成功だ。↵この時のために、腕を磨いて↵おいたからな。
+EN: Whew… success.↵I honed my skills for this moment,↵after all.
+[IM0878-0011] Aoba
+JP: おっ、おぉ…！！↵やったね、探したぜハニー！
+EN: Oh, ohh…!!↵I did it, I found you, honey!
+[IM0878-0012] Kaji
+JP: さあ、俺を受け入れてくれよ。↵素直になれるようにするから…。
+EN: Now, accept me. I'll make↵it so you can be honest…
+[IM0878-0013] Toji
+JP: …うっそ、成功してるやん。↵ほな、いただいて行こ！
+EN: …No way, it worked.↵Well then, let me take it!
+[IM0878-0014] Kaworu
+JP: こんなところに隠してあったか…。↵後でゆっくり見せてもらうよ。
+EN: So it was hidden in a↵place like this… I'll↵take my time looking later.
+[IM0878-0015] Shinji
+JP: もう、時間がない…。↵これ以上は危険だ…。
+EN: There's no time left…↵Any more than this is dangerous…
+[IM0878-0016] Asuka
+JP: 拒まれたわ…。↵手を変えて出直すしかないわね…。
+EN: Rejected… No choice but to↵change tactics and try again…
+[IM0878-9234] Asuka
+JP: 拒まれたわ…。↵手を変えて出直すしかないわね…。
+EN: Welcome back...↵welcome back home...
+[IM0878-0017] Rei
+JP: これ以上は無理だわ。↵一時中断ね。
+EN: Any more than this is impossible.↵Suspending for now.
+[IM0878-0018] Misato
+JP: ふん、失敗ね…。↵次にやる時は、同じ手は使えない↵でしょうね…。
+EN: Hmph, failure…↵Next time, I won't be able to↵use the same trick…
+[IM0878-0019] Gendo
+JP: …くそ、拒まれる。↵何故だ…。
+EN: …Damn, rejected.↵Why…
+[IM0878-0020] Fuyutsuki
+JP: これでは無理だな…。↵さすが、向こうが一枚上手のようだ。
+EN: This is impossible… As↵expected, the other side↵seems one step ahead.
+[IM0878-0021] Ritsuko
+JP: さすが母さんだわ…。↵私の入る隙も作らない。↵でも、この次は入らせてもらうわよ。
+EN: That's my mother for you… She↵leaves no opening for me to get↵in. But, next time I'll get in.
+[IM0878-0022] Maya
+JP: やっぱり、先輩ほどの腕がないと↵無理なのかしら…。
+EN: After all, I guess it's impossible↵without skill like Senpai's…
+[IM0878-0023] Hyuga
+JP: くそ！…後少しなんだよ。↵こんなところで↵拒絶されるなんて…！！
+EN: Damn! …I'm so close.↵To be rejected↵at a place like this…!!
+[IM0878-0024] Aoba
+JP: …失敗か。↵おい、入れてくれよぉ。↵マギは俺には冷たいんだなぁ。
+EN: …Failure, huh.↵Hey, let me in.↵The Magi is cold to me, huh.
+[IM0878-0025] Kaji
+JP: おいおい、↵フラれちまったみたいだな。↵…しょうがないか。
+EN: Hey hey,↵seems I've been turned down.↵…Can't be helped, I guess.
+[IM0878-0026] Toji
+JP: エラー出してもうた…。↵あぁ、アカン。↵一時撤退や！
+EN: I threw an error…↵Ah, no good.↵Temporary retreat!
+[IM0878-0027] Kaworu
+JP: …これ以上は先に進めない。↵どうする？↵ここで賭けるのは危険だな…。
+EN: …I can't proceed any further.↵What do I do?↵Gambling here is dangerous…
+
+### IM0883  情報技能の訓練   [Conversation]
+[IM0883-0001] Narration
+JP: 情報技能の訓練を行ないます。
+EN: Conducting information↵skill training.
+[IM0883-0002] Shinji
+JP: ああ、だんだんわかってきた。↵こういう事だったんだ…。
+EN: Ah, I'm gradually getting it.↵So this is how it was…
+[IM0883-0003] Asuka
+JP: こんなのカンタンよ。
+EN: This kind of thing is easy.
+[IM0883-0005] Misato
+JP: 目が疲れるのよねぇ、コレ。
+EN: This tires the eyes, you know.
+[IM0883-0006] Gendo
+JP: まあ、こんなものかな。
+EN: Well, about like this.
+[IM0883-0007] Fuyutsuki
+JP: まあ、この位の能力は必要だな。
+EN: Well, at least this much↵ability is necessary.
+[IM0883-0008] Ritsuko
+JP: さて、一通り終了ね。↵肩がこったわ…。
+EN: Now, that's one round done.↵My shoulders are stiff…
+[IM0883-0009] Maya
+JP: 少しは、腕が上がったかしら？
+EN: Have I improved a↵little, I wonder?
+[IM0883-0010] Hyuga
+JP: よし、出来た！↵ま、得意分野だからね。
+EN: Alright, done!↵Well, it's my area of expertise.
+[IM0883-0011] Aoba
+JP: よしよし、俺にしちゃあ↵なかなかいい成績だ。
+EN: Good, good, for me↵that's a pretty good result.
+[IM0883-0012] Kaji
+JP: チョロイもんさ。
+EN: Easy stuff.
+[IM0883-0013] Toji
+JP: あっ、あっ、うわ～、↵ちゃんと出来たでコレぇ。↵おもろ。
+EN: Ah, ah, whoa~,↵I did it right, this.↵Fun.
+[IM0883-0014] Kaworu
+JP: そうそう、↵ちゃんと出来るじゃないか…。
+EN: That's right,↵you can do it just fine…
+[IM0883-0015] Shinji
+JP: あれ…、やっぱり独学じゃ↵だめかなぁ…。
+EN: Huh… maybe self-study↵really isn't enough…
+[IM0883-0016] Asuka
+JP: んもう、間違えた！↵私のキーボードと使い勝手が↵違うんだもの…。
+EN: Geez, I made a mistake!↵The usability's different from↵my keyboard…
+[IM0883-0017] Rei
+JP: まだ、要領がわからない。↵…もっと勉強が必要だわ。
+EN: I still don't get the hang of it.↵…I need more study.
+[IM0883-0018] Misato
+JP: 私に足りないのはスピードよね…。↵まだまだ特訓が必要だわ。
+EN: What I lack is speed… I still↵need a lot of special training.
+[IM0883-0019] Gendo
+JP: …他人の機械ではうまく行かんな。
+EN: …It doesn't go well on↵someone else's machine.
+[IM0883-0020] Fuyutsuki
+JP: …ああ、私の知っているものとは↵だいぶ扱いが違うな。↵これではかなわんよ。
+EN: …Ah, the handling is quite↵different from what I know.↵I can't compete with this.
+[IM0883-0021] Ritsuko
+JP: 調子が悪いわね…。↵ま、仕事じゃないから↵いいんだけど…。
+EN: I'm off my game…↵Well, it's not work,↵so it's fine, but…
+[IM0883-0022] Maya
+JP: …？↵うまく行かないと思ったら、↵誰かが扱ったんだわ！
+EN: …? When I thought it↵wasn't going well, turns out↵someone had messed with it!
+[IM0883-0023] Hyuga
+JP: …あれ、エラーだ。↵どこかに見落としがあったかな？
+EN: …Huh, an error. Did I↵overlook something somewhere?
+[IM0883-0024] Aoba
+JP: あぁー、せっかく書いたのにぃ。↵信じてたのにぃ…。↵使えないなら意味ねえじゃん！
+EN: Ahh, and I went to all the↵trouble of writing it. I$n↵believed in it… If I can't↵use it, it's meaningless!
+[IM0883-0025] Kaji
+JP: やっぱりマギ相手じゃ、↵一筋縄ではいかないな…。
+EN: After all, against the Magi,↵it's not straightforward…
+[IM0883-0026] Toji
+JP: あぁ～、アカン…。↵本とかあまり参考にならんやん。
+EN: Ahh, no good… Books and↵such aren't much reference.
+[IM0883-0027] Kaworu
+JP: …ここは面倒な仕掛けになってるね。↵別の手を考えるか…。
+EN: …This is set up as a↵troublesome trap. Shall I↵think of another approach…
+[IM0883-0028] Narration
+JP: パソコン操作の練習を↵行ないました。
+EN: Practiced computer operation.
+[IM0883-0029] Narration
+JP: プログラム技術の習得を↵行ないました。
+EN: Studied programming techniques.
+[IM0883-0030] Narration
+JP: 基本アルゴリズムの解析を↵行ないました。
+EN: Analyzed basic algorithms.
+[IM0883-0031] Narration
+JP: 暗号コードの解析を↵行ないました。
+EN: Analyzed cipher codes.
+[IM0883-0032] Narration
+JP: マギへの外部接続を↵行ないました。
+EN: Made an external↵connection to the Magi.
+[IM0883-0033] Narration
+JP: マギへのハッキングの訓練を↵行ないました。
+EN: Conducted training↵on hacking the Magi.
+[IM0883-0034] Narration
+JP: 誰かが来た！！
+EN: Someone came!!
+[IM0883-0035] Narration
+JP: 情報技能が$o上がった！
+EN: Information skill went up by $o!
+
+### IM0884  戦闘技能の訓練   [Conversation]
+[IM0884-0001] Narration
+JP: 戦闘技能の訓練を↵行ないます。
+EN: Conducting combat skill training.
+[IM0884-0002] Shinji
+JP: ち、ちょっとはちゃんとできる↵ようになったかな…？
+EN: H-have I gotten a little better↵at this…?
+[IM0884-0003] Asuka
+JP: ま、覚えといて損はないしね。↵私に群がるバカな男を↵これで蹴散らしてやるわよ。
+EN: Well, it doesn't hurt to know↵it. I'll use this to scatter the↵stupid men who swarm around me.
+[IM0884-0004] Rei
+JP: 前よりは上達したはずだわ。
+EN: I should have↵improved from before.
+[IM0884-0005] Misato
+JP: フ～、汗かいた！↵誰もいないところでのこの緊張感、↵たまんないわね～。
+EN: Whew, I worked up a sweat! This↵tension in a place with no one↵around, it's irresistible~.
+[IM0884-0006] Gendo
+JP: まあいい、訓練はここまでにしよう。
+EN: Well, fine, let's↵leave training at this.
+[IM0884-0007] Fuyutsuki
+JP: …自分の身を守る技術くらいは、↵身につけておかんとな…。
+EN: …I'd better acquire at least↵the skills to protect myself…
+[IM0884-0008] Ritsuko
+JP: …この位にしておきましょう。↵相手が人間なら、抵抗しないのが↵一番賢いのだけれどもね…。
+EN: …Let's leave it at about this.↵If the opponent is human, not↵resisting is the wisest, though…
+[IM0884-0009] Maya
+JP: …今日は、この位でいいか！↵なるべくなら、こんな事、↵役に立たせないようにしたいわね。
+EN: …Today, this much is fine!↵If possible, I'd rather never have↵to put this kind of thing to use.
+[IM0884-0010] Hyuga
+JP: …ひょっとして、こういうの↵僕に向いてる…のかな？
+EN: …Could it be that this↵kind of thing suits me…?
+[IM0884-0011] Aoba
+JP: 自分の身は自分で守らないとナ。↵でも、なかなか上達してるね。↵俺、カッコイイ～！！
+EN: You've got to protect yourself.↵But, I'm improving pretty well.↵I'm so cool~!!
+[IM0884-0012] Kaji
+JP: これから物騒になるだろうしな。↵たまには腕を磨いておかないと、↵俺も危ないな。
+EN: Things are going to get↵dangerous from now on. If I$n↵don't hone my skills once in a↵while, I'll be in danger too.
+[IM0884-0013] Toji
+JP: やられる前にやらなアカンしな。↵せやけど、まさか人相手に↵こんな事したりするんかなぁ。
+EN: You've got to strike before↵you're struck. But, would I$n↵really do this kind of thing↵against a person, I wonder.
+[IM0884-0014] Kaworu
+JP: …こんな武器の扱いも、↵なかなかおもしろいものだね。
+EN: …Handling a weapon like this↵is pretty interesting too.
+[IM0884-0015] Shinji
+JP: …エヴァを動かすのとは↵ワケが違うよ。↵こんなに体も頭も使うなんて…。
+EN: …It's a different matter↵from piloting the Eva. To use↵my body and head this much…
+[IM0884-0016] Asuka
+JP: …あ～ぁ、やる気なくした…。↵こんな事しなくっても、↵私にはエヴァがあるんだから！
+EN: …Ahh, I've lost my motivation…↵Even without doing this,↵I've got the Eva!
+[IM0884-0017] Rei
+JP: 駄目…、これ以上は↵…身体がついていかない。
+EN: No good… any more than this↵…my body won't keep up.
+[IM0884-0018] Misato
+JP: あてててて…、↵たまに、こんなドジも↵踏んじゃう事があるのよね…。
+EN: Ow ow ow…↵sometimes I do slip up↵like this…
+[IM0884-0019] Gendo
+JP: さすがに無理か…。
+EN: Impossible, as expected…
+[IM0884-0020] Fuyutsuki
+JP: …やはりこんな事は、私には無理だ。↵若い頃はずっと机にかじりついて↵いたからな…。
+EN: …This kind of thing really↵is impossible for me.$n↵When I was young I was↵always glued to a desk…
+[IM0884-0021] Ritsuko
+JP: …やっぱり無理だわ。↵こんな事するくらいなら、↵実験でもしていればよかったわ。
+EN: …It really is impossible. Rather↵than do this, I'd have been↵better off doing experiments.
+[IM0884-0022] Maya
+JP: …駄目だわ。↵実戦じゃ、きっと私↵死んでしまうかも…。
+EN: …No good.↵In a real fight, I'd surely↵end up dead…
+[IM0884-0023] Hyuga
+JP: …駄目だ、↵やっぱ、僕には向いてないよ。
+EN: …No good,↵after all, this isn't for me.
+[IM0884-0024] Aoba
+JP: ひ～…、疲れる。↵これじゃ、自分の身なんか↵守れねぇよ…。
+EN: Ah… exhausting.↵With this, I can't protect↵myself…
+[IM0884-0025] Kaji
+JP: …腕が鈍ったかな？↵前はもう１セットぐらい↵こなせていたんだが…。
+EN: …Have my skills dulled? Before,↵I could do about one more set…
+[IM0884-0026] Toji
+JP: …慣れん事するもんやないのぉ。↵ワケわからへんわ。
+EN: …You shouldn't do things↵you're not used to.↵I don't get it at all.
+[IM0884-0027] Kaworu
+JP: …こんな事、↵僕がする事じゃないよ…。
+EN: …This kind of thing↵isn't something I should do…
+[IM0884-0028] Narration
+JP: 格闘の基本動作の練習を↵行いました。
+EN: Practiced basic combat movements.
+[IM0884-0029] Narration
+JP: 武器操作の練習を↵行ないました。
+EN: Practiced weapon handling.
+[IM0884-0030] Narration
+JP: 戦闘基本動作の習得を↵行ないました。
+EN: Learned basic combat movements.
+[IM0884-0031] Narration
+JP: 戦術との連携動作を↵行ないました。
+EN: Practiced coordinated↵movements with tactics.
+[IM0884-0032] Narration
+JP: 敵部隊の撹乱訓練を↵行ないました。
+EN: Conducted training to↵disrupt enemy units.
+[IM0884-0033] Narration
+JP: 罠の設置と陽動行動の訓練を↵行ないました。
+EN: Conducted training on trap↵setting and diversionary tactics.
+[IM0884-0034] Narration
+JP: 白兵技能が$o上がった！
+EN: Close combat skill↵went up by $o!
+
+### IM0885  どう、仕事の調子は？   [Conversation]
+[IM0885-0001] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 仕事の調子はどうですか？
+EN: How's work going?
+[IM0885-0002] Shinji -> Gendo
+JP: ねぇ、↵仕事はうまくいってるの？
+EN: Hey,↵is work going well?
+[IM0885-0003] Asuka -> Misato
+JP: どぉ、仕事の方は。↵タイヘン？
+EN: How's work going?↵Is it tough?
+[IM0885-0004] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: お仕事、大変ですか？
+EN: Is work hard?
+[IM0885-0005] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: どうですか、仕事の方は？
+EN: How's work going?
+[IM0885-0006] Misato -> Gendo / Fuyutsuki
+JP: 仕事の方はいかがですか？
+EN: How's your work?
+[IM0885-0007] Misato -> Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 仕事の方は、どうかしら？
+EN: How's work going?
+[IM0885-0008] Gendo -> anyone
+JP: 作業は順調か？
+EN: Is the work going well?
+[IM0885-0009] Fuyutsuki -> anyone
+JP: …君の仕事の方はどうだね？
+EN: …How's your work going?
+[IM0885-0010] Ritsuko -> Gendo / Fuyutsuki
+JP: お仕事は順調ですか？
+EN: Is your work going well?
+[IM0885-0011] Ritsuko -> Misato / Maya / Hyuga / Aoba / Kaji
+JP: どう？↵あなたの仕事は。
+EN: How's it?↵Your work.
+[IM0885-0013] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: 仕事の方は、どうですか？
+EN: How's work going?
+[IM0885-0014] Hyuga -> Maya / Hyuga / Aoba
+JP: 仕事、調子どうだい？
+EN: How's work going?
+[IM0885-0015] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: 仕事の方はいかがです？
+EN: How's your work?
+[IM0885-0016] Aoba -> Maya / Hyuga / Aoba
+JP: 仕事はどう？↵うまく行ってる？
+EN: How's work?↵Going well?
+[IM0885-0017] Kaji -> Gendo / Fuyutsuki
+JP: 仕事の運びは順調ですか？
+EN: Is the work progressing well?
+[IM0885-0018] Kaji -> Misato / Ritsuko / Maya / Hyuga / Aoba
+JP: 仕事はどうだ、↵ちゃんとやってるかい？
+EN: How's work, are you↵doing it properly?
+[IM0885-0019] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 仕事の方は、どうでっか？
+EN: How's work going?
+[IM0885-0020] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: お仕事の方はいかがです？
+EN: How's work?
+
+### IM0886  順調ですよ   [Conversation]
+[IM0886-0001] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: …順調です。
+EN: ...It's going well.
+[IM0886-0002] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu
+JP: なんとか、順調だよ。
+EN: It's going okay, somehow.
+[IM0886-0003] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 私はいつでも順調ですよ。
+EN: I'm always doing well.
+[IM0886-0004] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu
+JP: 順調よ。↵見てわからない？
+EN: It's going well.↵Can't you tell by looking?
+[IM0886-0005] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 順調です。
+EN: It's going well.
+[IM0886-0006] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu
+JP: 今は順調に出来てるわ。
+EN: Right now it's going well.
+[IM0886-0007] Misato -> Gendo / Fuyutsuki
+JP: ええ、順調ですよ。
+EN: Yes, it's going well.
+[IM0886-0008] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu
+JP: 今は絶好調。↵このペースで行きたいわね！
+EN: I'm in top form right now.↵I'd love to keep this pace up!
+[IM0886-0009] Gendo -> anyone
+JP: …問題ない。順調だ。
+EN: …No problem. Going well.
+[IM0886-0010] Fuyutsuki -> anyone
+JP: ああ、スムーズに進んでるよ。
+EN: Ah, it's going smoothly.
+[IM0886-0011] Ritsuko -> Gendo / Fuyutsuki
+JP: ええ、↵はかどっていますよ。
+EN: Yes,↵it's progressing.
+[IM0886-0012] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu
+JP: 今日は調子がいいの。↵たくさん仕事が片づくわ。
+EN: I'm on a roll today.↵Lots of work is getting done.
+[IM0886-0013] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: ええ、この通り順調ですよ。
+EN: Yes, going well, as you see.
+[IM0886-0014] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu
+JP: 今は、順調よ。
+EN: Right now, it's going well.
+[IM0886-0015] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: はい、順調ですよ。
+EN: Yes, it's going well.
+[IM0886-0016] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu
+JP: 僕は、順調に進んでるよ。
+EN: I'm coming along smoothly.
+[IM0886-0017] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: 順調です！↵何が起きてもバッチリですよ！
+EN: It's going well!↵Whatever happens, I'm all set!
+[IM0886-0018] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu
+JP: 順調、順調！↵いい調子だよ。
+EN: Smooth, smooth!↵Going great.
+[IM0886-0019] Kaji -> Gendo / Fuyutsuki
+JP: …ええ、進んでますよ。
+EN: ...Yes, it's progressing.
+[IM0886-0020] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu
+JP: 順調だよ。↵ちょっと今から、↵他のもやらないとな…。
+EN: Going smoothly.↵I've got to start on some↵other stuff now, though...
+[IM0886-0021] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: ワシですか？↵めっちゃ、調子いいですよ。
+EN: Me?↵My condition's super good.
+[IM0886-0022] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu
+JP: ワシ？↵めっちゃ、調子ええよ。
+EN: Me?↵Super good.
+[IM0886-0023] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 僕は、まあ順調です。
+EN: For me, well, it's going well.
+[IM0886-0024] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu
+JP: 僕は、まあ順調かな。
+EN: Me, well, going well, I guess.
+
+### IM0887  はかどってないな   [Conversation]
+[IM0887-0001] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 成果はあんまり…。↵うまく行かなくて…。
+EN: Not much in the way of results...↵It's not going well...
+[IM0887-0002] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu
+JP: それが、あんまり…、↵調子よくないんだよ。
+EN: That's the thing, not so...↵good, actually.
+[IM0887-0003] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 今日はちょっと、↵調子悪いみたいです…。
+EN: Today seems to be a bit↵of a bad day...
+[IM0887-0004] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu
+JP: ん～、↵今日は調子悪いみたい。
+EN: Hmm,↵seems like a bad day today.
+[IM0887-0005] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: …あまり、思わしくありません。
+EN: ...Not looking great.
+[IM0887-0006] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu
+JP: あまり、いい成果は出ないわ。
+EN: I'm not getting very good results.
+[IM0887-0007] Misato -> Gendo / Fuyutsuki
+JP: ちょっと行き詰まって…。↵なかなか進まないんです…。
+EN: I'm a bit stuck...↵It won't progress easily...
+[IM0887-0008] Misato -> Gendo / Fuyutsuki
+JP: 猫の手も借りたいほどですよ。↵なかなか進まないし…。
+EN: I could use even a cat's paw.↵And it won't progress easily...
+[IM0887-0009] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu
+JP: …ダメ。↵全然進まないのよ。
+EN: ...No good.↵It's not moving at all.
+[IM0887-0010] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu
+JP: 全然ダメ。↵この際誰でもいいから↵手伝って欲しい…。
+EN: Total failure.↵At this point I'd take help↵from anyone...
+[IM0887-0011] Gendo -> anyone
+JP: いや、今日は↵あまり仕事が進まないようだ…。
+EN: No, work doesn't seem to↵progress much today…
+[IM0887-0012] Fuyutsuki -> anyone
+JP: それがな…、↵今日は、はかどらないんだよ。
+EN: The thing is…↵it's not going well today.
+[IM0887-0013] Ritsuko -> Gendo / Fuyutsuki
+JP: 雑用が多く入って来て…、↵なかなか進まないんです。
+EN: A lot of odd jobs keep↵coming in... so it↵won't progress easily.
+[IM0887-0014] Ritsuko -> Gendo / Fuyutsuki
+JP: 一つ資料が欠けていたもんですから、↵あまりはかどらなくて…。
+EN: One piece of material was missing,↵so it didn't progress much...
+[IM0887-0015] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu
+JP: 今日は駄目ね。↵あれこれする事が多くて↵気が散るのよ。
+EN: No good today.↵There's so much to do↵I keep getting distracted.
+[IM0887-0016] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu
+JP: あまりよくないわ。↵この分だと、↵家に持ち帰らないと駄目ね。
+EN: Not so great.↵At this rate, I'll have to↵take it home with me.
+[IM0887-0017] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: それが…、↵入力したデータを消しちゃって。↵今、やり直しているんです。
+EN: That's the thing...↵I deleted the data I input.↵Now I'm redoing it.
+[IM0887-0018] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu
+JP: 全然ダメ。↵ま、そういう時もあるわ。
+EN: Total failure.↵Well, there are times like that.
+[IM0887-0019] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 複数の作業を↵並行しているもんですから、↵なかなか進まないんです。
+EN: I'm running several tasks in↵parallel, so it's↵not moving along easily.
+[IM0887-0020] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu
+JP: そうね、あまりはかどらないわ。↵データ解析に時間がかかって、↵先に進めないのよ。
+EN: Right, it's not going along well.↵Data analysis is taking time,↵so I can't move forward.
+[IM0887-0021] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: それが、今日に限って↵なかなか進まないんですよね。
+EN: That's the thing, today of all↵days it's not progressing well.
+[IM0887-0022] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: 今日は、仕事の量が多くて↵把握するだけで精一杯ですよ。
+EN: Today there's so much work I can↵barely keep track of it all.
+[IM0887-0023] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu
+JP: いや…、↵なかなかはかどらなくて…。
+EN: No... it's not going↵very smoothly...
+[IM0887-0024] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu
+JP: はかどって、ないなぁ…。↵量が多くて、それだけでウンザリさ。
+EN: It's not moving along...↵There's so much of it,↵that alone is exhausting.
+[IM0887-0025] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: いえ、↵ちょっと考えるところがあって…。↵なかなかそこから進みません。
+EN: No, there's something I'm↵thinking over...↵I can't get past it easily.
+[IM0887-0026] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu
+JP: ちょっと、考えないといけない↵ところがあって…、↵今、そこで止まってるんだよ。
+EN: There's a spot I have to↵think about...↵and I'm stuck there right now.
+[IM0887-0027] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu
+JP: いや、本当に忙しいんだ。↵なかなかはかどらなくて↵困ってるんだよ。
+EN: No, I'm really busy.↵It's not going smoothly and↵it's got me troubled.
+[IM0887-0028] Kaji -> Gendo / Fuyutsuki
+JP: いえ、あまり進んでません…。
+EN: No, it's not progressing much...
+[IM0887-0029] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu
+JP: 今日はどうにも…。↵はかどってないんだ…。
+EN: Today's just...↵not getting anywhere...
+[IM0887-0030] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 何か今日は、調子悪いっすわー。
+EN: Somehow I'm not↵doing great today~.
+[IM0887-0031] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu
+JP: 今日はアカン…。
+EN: Today's no good...
+[IM0887-0032] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: あんまり、調子が良くなくて…。
+EN: It's not going great...
+[IM0887-0033] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu
+JP: ああ、何だか調子が悪いんだ。
+EN: Ah, somehow I'm not doing great.
+[IM0887-9233] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu
+JP: ああ、何だか調子が悪いんだ。
+EN: ...I felt sorry for them. 
+
+### IM0889  がんばってるみたいね   [Conversation]
+[IM0889-0001] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: ふうん、↵頑張ってるんですね。
+EN: Hmm,↵you're working hard, huh.
+[IM0889-0002] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: よかったね。↵僕も、頑張らないとね。
+EN: Good for you.↵I've got to work hard too.
+[IM0889-0003] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: へぇ、↵よくわからないけど、↵頑張ってますね。
+EN: Huh,↵I don't really get it, but↵you're working hard, huh.
+[IM0889-0004] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ふぅん、↵頑張ってるじゃん！
+EN: Huh,↵you're working hard!
+[IM0889-0005] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 頑張っているんですね。
+EN: You're working hard, huh.
+[IM0889-0006] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 頑張っているのね。
+EN: You're working hard, huh.
+[IM0889-0007] Misato -> Gendo / Fuyutsuki
+JP: そうですか、↵今日も頑張っておられるようですね。
+EN: I see, you're working↵hard today too, huh.
+[IM0889-0008] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: うんうん、いいわね～、↵頑張ってるじゃな～い！
+EN: Yep yep, nice~,↵you're working hard, aren't you~!
+[IM0889-0009] Gendo -> anyone
+JP: …頑張ってくれているようだな。
+EN: …You seem to be working↵hard.
+[IM0889-0010] Fuyutsuki -> anyone
+JP: …頑張っているようだね。
+EN: …You seem to be working↵hard.
+[IM0889-0011] Ritsuko -> Gendo / Fuyutsuki
+JP: フフ、↵頑張っておられるようですね。
+EN: Fufu,↵you seem to be working hard, huh.
+[IM0889-0012] Ritsuko -> Shinji / Asuka / Rei / Misato / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 頑張ってるみたいね。
+EN: Looks like you're working hard.
+[IM0889-0013] Maya -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 頑張っておられるようですね。↵お互い頑張りましょう！
+EN: You seem to be working hard.↵Let's both do our best!
+[IM0889-0014] Maya -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: 頑張ってるみたいね！
+EN: You seem to be working hard!
+[IM0889-0015] Hyuga -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: いつも、みんなのために↵頑張っていらっしゃるのですね。
+EN: You're always working hard↵for everyone's sake, huh.
+[IM0889-0016] Hyuga -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ああ、↵頑張ってるみたいだね。
+EN: Ah,↵looks like you're working hard.
+[IM0889-0017] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji
+JP: 頑張っておられるようで…。
+EN: You seem to be working hard...
+[IM0889-0018] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: へぇ、↵頑張ってるみたいだね。
+EN: Huh,↵looks like you're working hard.
+[IM0889-0019] Kaji -> Gendo / Fuyutsuki
+JP: 頑張ってますね。↵ここ最近、大変ですからね。
+EN: You're working hard, huh.↵It's been rough lately, after all.
+[IM0889-0020] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: おお、↵いろいろと頑張ってるみたいだな。
+EN: Oh, looks like you're working↵hard at all sorts of things.
+[IM0889-0021] Toji -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: 精がでますなぁ。
+EN: You're hard at work.
+[IM0889-0022] Toji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: ええこっちゃ、↵このまま頑張りや。
+EN: That's good,↵keep it up.
+[IM0889-0023] Kaworu -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji
+JP: そうですか。↵頑張っているんですね。
+EN: I see.↵You're working hard, huh.
+[IM0889-0024] Kaworu -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+JP: そうか、君も頑張ってるみたいだね。
+EN: I see, you seem to↵be working hard too.

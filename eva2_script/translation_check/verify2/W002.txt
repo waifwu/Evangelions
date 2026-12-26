@@ -1,0 +1,450 @@
+=== FINDING 1 ===
+id: F049-0010    kind: Free mode event    scene: F049 冬月    speaker: Fuyutsuki
+rows before it:
+    [F049-0007] Narration | JP: 激しい子供の泣き声が、聞こえる。↵母親であろう女性が↵幼児を抱いてオロオロしている。▽↵病院には休診の札がかっていた。↵あの母親は、↵この病院を目指していたのだろう。 | EN: A child is crying loudly. A woman,↵likely the mother, is frantic.▽↵The hospital is closed. She↵must have been headed here.
+    [F049-0008] Fuyutsuki | JP: どうか、しましたか？ | EN: Is something wrong?
+    [F049-0009] Mother | JP: 子供が今までになく↵激しく泣いて…。▽↵何分かおきに泣き止むんですけど、↵また、激しく泣いて…。 | EN: The child's crying↵is worse than ever...▽↵It stops every few minutes,↵then starts again...
+THE ROW:
+    JP: 何分おきかね…？
+    EN: Every few minutes...?
+rows after it:
+    [F049-0011] Mother | JP: ２０分…でしょうか。↵泣き止むと、ケロッと↵何事もなかったみたいなのに…。 | EN: About 20 minutes... When he stops,↵he's fine, as if nothing happened.
+    [F049-0012] Fuyutsuki | JP: いかん、それは腸重積だ。 | EN: This is bad. It's intussusception.
+    [F049-0013] Mother | JP: どうすれば、↵どうすれば治るんですか…。 | EN: What should I do? How↵can it be cured...?
+first reviewer says (wrong_meaning, confidence medium): 何分おきかね asks how many minutes apart the crying fits are; the mother answers '20 minutes'. The English 'Every few minutes...?' just echoes her and drops the question.
+first reviewer's suggested English: Every how many minutes...?
+
+=== FINDING 2 ===
+id: F057-0014    kind: Free mode event    scene: F057 ケンスケ    speaker: Kensuke's father
+rows before it:
+    [F057-0011] Kensuke (flashback) | JP: うん、トモダチなんだ。↵俺も、パイロットになりたいって↵頼んでるけど…、駄目みたい。 | EN: Yeah, they're my friends. I asked↵to be one, too, but it's no good.
+    [F057-0012] Kensuke's father | JP: パパはな…、ケンスケにはあんな↵モノには乗らずに大人になって↵欲しいと思っている…。 | EN: I want you to grow up↵without ever having to↵ride anything like that...
+    [F057-0013] Kensuke (flashback) | JP: …え？ | EN: ...Eh?
+THE ROW:
+    JP: それじゃ、パパは行くよ。↵あさっての朝は、↵フレンチトーストを食べに行こう。
+    EN: Well, I'm off. Let's go↵for French toast on Sunday.
+rows after it:
+    [F057-0015] Kensuke (flashback) | JP: えっ、ホント？↵バナナブレッドもつけてね！↵約束だよ、パパ。 | EN: Really? With banana bread↵too! It's a promise, Dad!
+    [F057-0017] Kensuke | JP: っても…、エヴァに乗ったって、↵乗らなくったって、↵大人になれるよ…。▽↵パパ、↵何を言いたかったんだろう…。 | EN: I'll grow up whether↵I ride an Eva or not.▽↵What was Dad trying to say...?
+    [F057-0023] Narration | JP: ふと、ケンスケの姿が頭によぎった。 | EN: Suddenly, Kensuke's↵image crossed my mind.
+first reviewer says (wrong_meaning, confidence medium): あさっての朝 is 'the morning of the day after tomorrow'. The English says 'on Sunday', a specific day the Japanese does not give.
+first reviewer's suggested English: Well, I'm off. Let's go for French↵toast the morning after next.
+
+=== FINDING 3 ===
+id: F061-0012    kind: Free mode event    scene: F061 心理描写シリーズ、レイ    speaker: Narration
+rows before it:
+    [F061-0004] Rei | JP: 私、↵どうしてここへ↵帰るのかしら。▽↵ここが私の家だから。↵あの人に与えられた場所だから。 | EN: Why do I return here?▽↵Because this is my home.↵The place he gave me.
+    [F061-0006] Rei | JP: 与えられた場所、↵エヴァ零号機。↵そこも帰る場所。▽↵用意されていた場所。↵用意されていた私。▽↵本当の私は何？▽↵知らない私。▽↵私の中にもう一人の私がいる。▽↵私が本当に帰る場所がある。▽↵それは、どこに…？ | EN: A given place. Unit-00.↵A place to return to.▽↵A place prepared for me.↵The me that was prepared.▽↵What is the real me?▽↵The me I don't know.▽↵Another me inside me.▽↵A place I truly belong.▽↵Where... is that?
+THE ROW:
+    JP: 振り向けば、↵そこにレイが立っているような、↵そんな気がした…。
+    EN: Looking back, I felt as if↵Rei were standing there...
+first reviewer says (wrong_meaning, confidence low): 振り向けば means 'if I turned around'. 'Looking back' reads in English as 'in retrospect', not a physical turn to see Rei standing there.
+first reviewer's suggested English: I felt as if Rei would be↵standing there if I turned around...
+
+=== FINDING 4 ===
+id: F064-0072    kind: Free mode event    scene: F064 ペナルティー暗殺２    speaker: Kaworu
+rows before it:
+    [F064-0069] Aoba | JP: 複数の男がお前の後をつけている。↵気をつけろ。 | EN: Several men are following↵you. Be careful.
+    [F064-0070] Kaji | JP: どうやら君は狙われているようだ。↵誰かの代わりに…ね。 | EN: It seems you are being↵targeted. In someone's place...
+    [F064-0071] Toji | JP: うさんくさいカッコした男が、↵つけ狙っとるみたいやぞ。↵せやから、教えに来たんじゃ。 | EN: A man with a shady look↵seems to be targeting you.↵That's why I came to tell you.
+THE ROW:
+    JP: 君を狙っている男がいる。↵身に覚えはないかもしれないけど、↵気をつけていてくれ。
+    EN: There is a man targeting↵you. You might not remember↵it, but please be careful.
+rows after it:
+    [F064-0075] Shinji | JP: だって、↵あなたを狙っている奴が↵いるみたいなんですよ。 | EN: Because it looks like↵someone is targeting you.
+    [F064-0076] Asuka | JP: あなたを狙って、付け回している↵男がいるんですよ！！ | EN: There is a man targeting↵and stalking you!!
+    [F064-0077] Rei | JP: あなたをつけ回している男が↵いるみたいです…。 | EN: There seems to be a↵man stalking you...
+first reviewer says (wrong_meaning, confidence medium): 身に覚えはないかもしれない means 'you may not know of anything you did to deserve it', not 'you might not remember it'.
+first reviewer's suggested English: There is a man targeting↵you. You may not know why,↵but please be careful.
+
+=== FINDING 5 ===
+id: F064-0087    kind: Free mode event    scene: F064 ペナルティー暗殺２    speaker: Kaworu
+rows before it:
+    [F064-0084] Aoba | JP: 複数の男が後をつけているようです。↵気をつけて下さい。 | EN: Several men seem to be following↵you. Please be careful.
+    [F064-0085] Kaji | JP: どうやらあなたは狙われている↵ようですよ。↵誰かの代わりに…ね。 | EN: It seems you are being↵targeted. In someone's place...
+    [F064-0086] Toji | JP: うさんくさいカッコした男が、↵つけ狙っとりましたよ。↵せやから、教えに来たんです。 | EN: A man with a shady look↵seemed to be targeting you.↵That's why I came to tell you.
+THE ROW:
+    JP: あなたを狙っている男がいる。↵身に覚えはないかもしれませんが、↵気をつけていて下さい。
+    EN: There is a man targeting↵you. You might not remember↵it, but please be careful.
+rows after it:
+    [F064-0089] Shinji | JP: …！？ | EN: ...!?
+    [F064-0090] Asuka | JP: …！？ | EN: ...!?
+    [F064-0091] Rei | JP: …！？ | EN: ...!?
+first reviewer says (wrong_meaning, confidence medium): Same as F064-0072: 身に覚えはないかもしれませんが means 'you may have done nothing to warrant it', not 'you might not remember it'.
+first reviewer's suggested English: There is a man targeting↵you. You may not know why,↵but please be careful.
+
+=== FINDING 6 ===
+id: F065-0063    kind: Free mode event    scene: F065 ペナルティー暗殺３    speaker: Misato
+rows before it:
+    [F065-0060] Shinji | JP: その…どうしても話さないと↵いけないと思って。▽↵君の命を狙っている男がいるんだよ。 | EN: I... I had to tell you.▽↵Someone is after your life.
+    [F065-0061] Asuka | JP: その前に話を聞いて！↵アンタの命を狙ってる男がいるわ。↵今も側に。…気を付けなさいよ！ | EN: Listen to me! Someone↵is after your life.↵Even now. ...Be careful!
+    [F065-0062] Rei | JP: 命を狙われてるのよ、あなた。↵きっと、今も覗ってるわ。↵気をつけて…。 | EN: Your life is being targeted.↵He's watching. Be careful...
+THE ROW:
+    JP: 急いでるところを悪かったわね。↵その前に、アンタの事、↵何者かが狙っているのよ。▽↵気を付けなさいよ。
+    EN: Sorry to rush you.↵Someone is after you.▽↵Be careful.
+rows after it:
+    [F065-0064] Gendo | JP: それは悪かったな。↵だが、何者かが↵お前の命を狙っている。 | EN: Sorry. But someone is↵targeting your life.
+    [F065-0065] Fuyutsuki | JP: そうか、では、気づいていたのかな。↵君の命が狙われている事を…。 | EN: I see. Did you know? That↵your life is being targeted.
+    [F065-0066] Ritsuko | JP: あまり出歩かない方がいいわよ。↵あなたを狙ってる人間がいるのよ。 | EN: Don't go out much.↵Someone is after you.
+first reviewer says (wrong_meaning, confidence medium): 急いでるところを悪かったわね apologizes for stopping the listener while they are in a hurry. 'Sorry to rush you' says the speaker is hurrying them.
+first reviewer's suggested English: Sorry to stop you in a hurry.↵Someone is after you.▽↵Be careful.
+
+=== FINDING 7 ===
+id: F065-0078    kind: Free mode event    scene: F065 ペナルティー暗殺３    speaker: Misato
+rows before it:
+    [F065-0075] Shinji | JP: その…どうしても話さないと↵いけないと思って。▽↵あなたの命を狙っている男が↵いるみたいなんです。 | EN: I... I had to tell you.▽↵Someone seems to↵be after your life.
+    [F065-0076] Asuka | JP: その前に話を聞いて！↵あなたの命を狙ってる男がいるわ。↵今も、きっと側に。▽↵…気をつけて下さいよ！ | EN: Listen to me! Someone is↵after your life. Even now.▽↵...Please be careful!
+    [F065-0077] Rei | JP: 命を狙われています。↵きっと、今も覗ってるでしょう。↵気をつけて下さい…。 | EN: Your life is being targeted.↵He's likely watching.▽↵Be careful...
+THE ROW:
+    JP: 急いでるところ申し訳ありませんが、↵その前にあなたの命を↵狙っている者がいます。▽↵お気をつけて下さい。
+    EN: Sorry for the rush, but↵someone is after your life.▽↵Please be careful.
+rows after it:
+    [F065-0079] Gendo | JP: それは悪かったな。↵だが、何者かがお前の命を↵狙っている。 | EN: Sorry. But someone is↵targeting your life.
+    [F065-0080] Fuyutsuki | JP: そうか、↵では、気づいていたのかな。↵君の命が狙われている事を…。 | EN: I see. Did you know? That↵your life is being targeted.
+    [F065-0081] Ritsuko | JP: あまり出歩かない方が↵よろしいですよ。▽↵あなたを狙ってる人間が↵いるようですから。 | EN: It's best not to go out.▽↵Someone seems to be after you.
+first reviewer says (wrong_meaning, confidence low): 急いでるところ申し訳ありませんが apologizes for stopping someone who is in a hurry. 'Sorry for the rush' blurs this into an apology for rushing.
+first reviewer's suggested English: Sorry to stop you, but↵someone is after your life.▽↵Please be careful.
+
+=== FINDING 8 ===
+id: F066-0051    kind: Free mode event    scene: F066 ペナルティー暗殺４    speaker: Aoba
+rows before it:
+    [F066-0048] Ritsuko | JP: いつになく、険しい顔ですね。↵どうしたんですか？ | EN: A stern face, unlike↵you. What happened?
+    [F066-0049] Maya | JP: あの、何かありました？↵いえ、あまりにも険しい表情を↵されているものですから…。 | EN: Um, did something happen? Your↵expression is just so grim...
+    [F066-0050] Hyuga | JP: あの…、僕、何かしましたか？↵いえ、怖い顔をなさっている↵ものですから…。 | EN: Um... did I do something?↵You look quite scary...
+THE ROW:
+    JP: あの、俺が何か…？↵え、怒ってらっしゃるんじゃ、↵ないんですか？
+    EN: Um, did I...? Oh, you're↵not angry, are you?
+rows after it:
+    [F066-0052] Kaji | JP: おや？↵険しい顔して、どうされました？ | EN: Oh? A stern face, what's happened?
+    [F066-0053] Hikari | JP: ど、どうしたんですか？↵そんなに怖い顔して…。 | EN: Wh-what's wrong? You↵have such a scary face...
+    [F066-0054] Toji | JP: 何か、怒ってるんですか？↵そないなコワい顔して…。 | EN: Are you angry about something?↵With such a scary face...
+first reviewer says (wrong_meaning, confidence medium): 怒ってらっしゃるんじゃないんですか？ is a negative question that means 'Aren't you angry (at me)?', which suggests Aoba thinks the listener is angry. 'You're not angry, are you?' turns it into a hopeful denial.
+first reviewer's suggested English: Um, did I...? Aren't you↵angry with me?
+
+=== FINDING 9 ===
+id: F071-0021    kind: Free mode event    scene: F071 出張ドイツ アスカについて    speaker: Narration
+rows before it:
+    [F071-0007] Narration | JP: しかし、有効な情報を↵得ることはできなかった。 | EN: However, I could not obtain↵any useful information.
+    [F071-0013] Narration | JP: 出張計画書の内容に従い、↵アスカが所属していたネルフ、↵ドイツ支部の視察を行った。 | EN: Following the plan, I inspected↵NERV Germany, Asuka's old branch.
+    [F071-0016] Narration | JP: アスカをよく知る職員から、↵彼女に関する情報を色々聞き出した。 | EN: I gathered various info from↵staff who knew Asuka well.
+THE ROW:
+    JP: 出張計画書の内容に従い、↵セカンド・チルドレンが所属する↵ネルフ、ドイツ支部の視察を行った。
+    EN: Following the plan, I inspected↵NERV Germany, where the Second is.
+rows after it:
+    [F071-0024] Narration | JP: セカンド・チルドレンをよく知る↵職員から、彼女に関する情報を↵色々聞き出した。 | EN: I gathered various info from↵staff who knew the Second Child.
+    [F071-0027] Narration | JP: セカンド・チルドレンに↵関する情報が、↵最深度情報にあがりました。 | EN: Info on the Second Child is↵now at the deepest level.
+    [F071-0031] Narration | JP: しかし、有効な情報を↵得ることはできなかった。 | EN: However, I could not obtain↵any useful information.
+first reviewer says (wrong_meaning, confidence medium): セカンド・チルドレンが所属する means the branch the Second Child belongs to (her home branch). 'where the Second is' says she is there now, but she is in Tokyo-3.
+first reviewer's suggested English: Following the plan, I inspected↵NERV Germany, the Second's branch.
+
+=== FINDING 10 ===
+id: F077-0033    kind: Free mode event    scene: F077 イロウル戦その一    speaker: Maya
+rows before it:
+    [F077-0024] Kaji | JP: ………。 | EN: ......
+    [F077-0031] Hyuga | JP: 自滅プログラム、↵バルタザールに展開！！▽↵やった！！↵人工知能により↵自律爆破が解除されました。 | EN: Self-destruct program↵deployed to Balthasar!!▽↵We did it!! Auto-detonation↵has been canceled by AI.
+    [F077-0032] Aoba | JP: 自滅プログラム、↵バルタザールに展開！！▽↵おっし、やった！！↵人工知能により↵自律爆破が解除されました。 | EN: Self-destruct program↵deployed to Balthasar!!▽↵Yes! We did it!!↵Auto-detonation canceled by AI.
+THE ROW:
+    JP: 自滅プログラム、↵バルタザールに展開！！▽↵やったわ！！↵人工知能により↵自律爆破が解除されました。
+    EN: Self-destruct program↵deployed to Balthasar!!▽↵I did it!! Auto-detonation↵has been canceled by AI.
+rows after it:
+    [F077-0034] Misato | JP: 自滅プログラム、↵バルタザールに展開！！▽↵お見事！！！！↵人工知能により↵自律爆破が解除されたわ。 | EN: Self-destruct program↵deployed to Balthasar!!▽↵Brilliant!! Auto-detonation↵has been canceled by AI.
+    [F077-0035] Staff (female) | JP: 自滅プログラム、↵バルタザールに展開！！▽↵やりました。↵人工知能により↵自律爆破が解除されました。 | EN: Self-destruct program↵deployed to Balthasar!!▽↵Success. Auto-detonation↵has been canceled by AI.
+    [F077-0038] Gendo | JP: こちらの勝利か…。 | EN: Our victory, then...
+first reviewer says (wrong_meaning, confidence medium): Maya's やったわ！！ is a cry of 'It worked!/We did it!' over Ritsuko's program. 'I did it!!' claims the success for Maya herself.
+first reviewer's suggested English: Self-destruct program↵deployed to Balthasar!!▽↵It worked!! Auto-detonation↵has been canceled by AI.
+
+=== FINDING 11 ===
+id: F078-0033    kind: Free mode event    scene: F078 イロウル戦その二    speaker: Maya
+rows before it:
+    [F078-0024] Kaji | JP: ………。 | EN: ......
+    [F078-0031] Hyuga | JP: 自滅プログラム、↵バルタザールに展開！！▽↵やった！！↵人工知能により↵自律爆破が解除されました。 | EN: Self-destruct program↵deployed to Balthasar!!▽↵We did it!! Auto-detonation↵has been canceled by AI.
+    [F078-0032] Aoba | JP: 自滅プログラム、↵バルタザールに展開！！▽↵おっし、やった！！↵人工知能により↵自律爆破が解除されました。 | EN: Self-destruct program↵deployed to Balthasar!!▽↵Yes! We did it!!↵Auto-detonation canceled by AI.
+THE ROW:
+    JP: 自滅プログラム、↵バルタザールに展開！！▽↵やったわ！！↵人工知能により↵自律爆破が解除されました。
+    EN: Self-destruct program↵deployed to Balthasar!!▽↵I did it!! Auto-detonation↵has been canceled by AI.
+rows after it:
+    [F078-0034] Misato | JP: 自滅プログラム、↵バルタザールに展開！！▽↵お見事！！！！↵人工知能により↵自律爆破が解除されたわ。 | EN: Self-destruct program↵deployed to Balthasar!!▽↵Brilliant!! Auto-detonation↵has been canceled by AI.
+    [F078-0035] Staff (female) | JP: 自滅プログラム、↵バルタザールに展開！！▽↵やりました。↵人工知能により↵自律爆破が解除されました。 | EN: Self-destruct program↵deployed to Balthasar!!▽↵Success. Auto-detonation↵has been canceled by AI.
+    [F078-0038] Gendo | JP: こちらの勝利か…。 | EN: Our victory, then...
+first reviewer says (wrong_meaning, confidence medium): Maya's やったわ！！ is a cry of 'It worked!/We did it!' over Ritsuko's program. 'I did it!!' claims the success for Maya herself.
+first reviewer's suggested English: Self-destruct program↵deployed to Balthasar!!▽↵It worked!! Auto-detonation↵has been canceled by AI.
+
+=== FINDING 12 ===
+id: F079-0033    kind: Free mode event    scene: F079 イロウル戦その三    speaker: Maya
+rows before it:
+    [F079-0024] Kaji | JP: ………。 | EN: ......
+    [F079-0031] Hyuga | JP: 自滅プログラム、↵バルタザールに展開！！▽↵やった！！↵人工知能により↵自律爆破が解除されました。 | EN: Self-destruct program↵deployed to Balthasar!!▽↵We did it!! Auto-detonation↵has been canceled by AI.
+    [F079-0032] Aoba | JP: 自滅プログラム、↵バルタザールに展開！！▽↵おっし、やった！！↵人工知能により↵自律爆破が解除されました。 | EN: Self-destruct program↵deployed to Balthasar!!▽↵Yes! We did it!!↵Auto-detonation canceled by AI.
+THE ROW:
+    JP: 自滅プログラム、↵バルタザールに展開！！▽↵やったわ！！↵人工知能により↵自律爆破が解除されました。
+    EN: Self-destruct program↵deployed to Balthasar!!▽↵I did it!! Auto-detonation↵has been canceled by AI.
+rows after it:
+    [F079-0034] Misato | JP: 自滅プログラム、↵バルタザールに展開！！▽↵お見事！！！！↵人工知能により↵自律爆破が解除されたわ。 | EN: Self-destruct program↵deployed to Balthasar!!▽↵Brilliant!! Auto-detonation↵has been canceled by AI.
+    [F079-0035] Staff (female) | JP: 自滅プログラム、↵バルタザールに展開！！▽↵やりました。↵人工知能により↵自律爆破が解除されました。 | EN: Self-destruct program↵deployed to Balthasar!!▽↵Success. Auto-detonation↵has been canceled by AI.
+    [F079-0038] Gendo | JP: こちらの勝利か…。 | EN: Our victory, then...
+first reviewer says (wrong_meaning, confidence medium): Maya's やったわ！！ is a cheer ('It worked!' / 'We did it!'), and Ritsuko wrote the program. 'I did it!!' wrongly has Maya claim the credit.
+first reviewer's suggested English: Self-destruct program↵deployed to Balthasar!!▽↵We did it!! Auto-detonation↵has been canceled by AI.
+
+=== FINDING 13 ===
+id: F080-0033    kind: Free mode event    scene: F080 イロウル戦その四    speaker: Maya
+rows before it:
+    [F080-0024] Kaji | JP: ………。 | EN: ......
+    [F080-0031] Hyuga | JP: 自滅プログラム、↵バルタザールに展開！！▽↵やった！！↵人工知能により↵自律爆破が解除されました。 | EN: Self-destruct program↵deployed to Balthasar!!▽↵We did it!! Auto-detonation↵has been canceled by AI.
+    [F080-0032] Aoba | JP: 自滅プログラム、↵バルタザールに展開！！▽↵おっし、やった！！↵人工知能により↵自律爆破が解除されました。 | EN: Self-destruct program↵deployed to Balthasar!!▽↵Yes! We did it!!↵Auto-detonation canceled by AI.
+THE ROW:
+    JP: 自滅プログラム、↵バルタザールに展開！！▽↵やったわ！！↵人工知能により↵自律爆破が解除されました。
+    EN: Self-destruct program↵deployed to Balthasar!!▽↵I did it!! Auto-detonation↵has been canceled by AI.
+rows after it:
+    [F080-0034] Misato | JP: 自滅プログラム、↵バルタザールに展開！！▽↵お見事！！！！↵人工知能により↵自律爆破が解除されたわ。 | EN: Self-destruct program↵deployed to Balthasar!!▽↵Brilliant!! Auto-detonation↵has been canceled by AI.
+    [F080-0035] Staff (female) | JP: 自滅プログラム、↵バルタザールに展開！！▽↵やりました。↵人工知能により↵自律爆破が解除されました。 | EN: Self-destruct program↵deployed to Balthasar!!▽↵Success. Auto-detonation↵has been canceled by AI.
+    [F080-0038] Gendo | JP: こちらの勝利か…。 | EN: Our victory, then...
+first reviewer says (wrong_meaning, confidence medium): Same as F079-0033: やったわ is a cheer, not Maya claiming she did it herself. 'I did it!!' gives her the credit.
+first reviewer's suggested English: Self-destruct program↵deployed to Balthasar!!▽↵We did it!! Auto-detonation↵has been canceled by AI.
+
+=== FINDING 14 ===
+id: F081-0047    kind: Free mode event    scene: F081 イロウル戦その五    speaker: Maya
+rows before it:
+    [F081-0037] Kaji | JP: ………！！ | EN: ......!!
+    [F081-0045] Hyuga | JP: 自滅プログラム、↵バルタザールに展開！！▽↵やった！！↵人工知能により↵自律爆破が解除されました。 | EN: Self-destruct program↵deployed to Balthasar!!▽↵We did it!! Auto-detonation↵has been canceled by AI.
+    [F081-0046] Aoba | JP: 自滅プログラム、↵バルタザールに展開！！▽↵おっし、やった！！↵人工知能により↵自律爆破が解除されました。 | EN: Self-destruct program↵deployed to Balthasar!!▽↵Yes! We did it!!↵Auto-detonation canceled by AI.
+THE ROW:
+    JP: 自滅プログラム、↵バルタザールに展開！！▽↵やったわ！！↵人工知能により↵自律爆破が解除されました。
+    EN: Self-destruct program↵deployed to Balthasar!!▽↵I did it!! Auto-detonation↵has been canceled by AI.
+rows after it:
+    [F081-0048] Misato | JP: 自滅プログラム、↵バルタザールに展開！！▽↵お見事！！！！↵人工知能により↵自律爆破が解除されたわ。 | EN: Self-destruct program↵deployed to Balthasar!!▽↵Brilliant!! Auto-detonation↵has been canceled by AI.
+    [F081-0049] Staff (female) | JP: 自滅プログラム、↵バルタザールに展開！！▽↵やりました。↵人工知能により↵自律爆破が解除されました。 | EN: Self-destruct program↵deployed to Balthasar!!▽↵Success. Auto-detonation↵has been canceled by AI.
+    [F081-0052] Gendo | JP: こちらの勝利か…。 | EN: Our victory, then...
+first reviewer says (wrong_meaning, confidence medium): Same as F079-0033: やったわ is a cheer, not Maya claiming she did it herself. 'I did it!!' gives her the credit.
+first reviewer's suggested English: Self-destruct program↵deployed to Balthasar!!▽↵We did it!! Auto-detonation↵has been canceled by AI.
+
+=== FINDING 15 ===
+id: F083-0064    kind: Free mode event    scene: F083 ペナルティー暗殺６    speaker: Fuyutsuki
+rows before it:
+    [F083-0061] Rei | JP: あなたをつけ回している男が↵いるわ…。 | EN: There is a man stalking you...
+    [F083-0062] Misato | JP: あなたの事を狙っている↵男がいるわ。 | EN: There is a man targeting you.
+    [F083-0063] Gendo | JP: お前の命を狙っている男がいる。 | EN: There is a man↵targeting your life.
+THE ROW:
+    JP: やれやれ、↵気がついていないとはな…。↵君を狙う男がいるようだぞ。
+    EN: Nothing happened? It seems↵there is a man targeting↵your life. Please be careful.
+rows after it:
+    [F083-0065] Ritsuko | JP: あなたを狙っている男がいたわ。↵そいつを追って、↵あなたのところへ来たのよ。 | EN: There was a man targeting you...↵I chased him and came to you.
+    [F083-0066] Maya | JP: 怪しい男が、つけてきているわ。↵あなたを狙って…。 | EN: A suspicious man is following↵you. Targeting you...
+    [F083-0067] Hyuga | JP: ずっと、君をつけている男が↵いるようなんだ。↵気をつけた方がいい。 | EN: It seems there is a man↵who has been following you.↵You should be careful.
+first reviewer says (wrong_meaning, confidence high): The Japanese says 'Good grief, you hadn't even noticed... it seems there's a man after you.' The English instead opens with 'Nothing happened?' and adds 'Please be careful', copied from a different Fuyutsuki line.
+first reviewer's suggested English: Good grief, you hadn't even↵noticed... It seems there's↵a man targeting you.
+
+=== FINDING 16 ===
+id: F083-0071    kind: Free mode event    scene: F083 ペナルティー暗殺６    speaker: Kaworu
+rows before it:
+    [F083-0068] Aoba | JP: 複数の男がお前の後をつけている。↵気をつけろ。 | EN: Several men are following↵you. Be careful.
+    [F083-0069] Kaji | JP: どうやら君は狙われているようだ。↵誰かの代わりに…ね。 | EN: It seems you are being↵targeted. In someone's place...
+    [F083-0070] Toji | JP: うさんくさいカッコした男が、↵つけ狙っとるみたいやぞ。↵せやから、教えに来たんじゃ。 | EN: A man with a shady look↵seems to be targeting you.↵That's why I came to tell you.
+THE ROW:
+    JP: 君を狙っている男がいる。↵身に覚えはないかもしれないけど、↵気をつけていてくれ。
+    EN: There is a man targeting↵you. You might not remember↵it, but please be careful.
+rows after it:
+    [F083-0074] Shinji | JP: だって、あなたを狙っている奴が↵いるみたいなんですよ。 | EN: Because it looks like↵someone is targeting you.
+    [F083-0075] Asuka | JP: あなたを狙って、付け回している↵男がいるんですよ！！ | EN: There is a man targeting↵and stalking you!!
+    [F083-0076] Rei | JP: あなたをつけ回している男が↵いるみたいです…。 | EN: There seems to be a↵man stalking you...
+first reviewer says (wrong_meaning, confidence medium): 身に覚えはないかもしれない means 'you may have no idea why (you've done nothing to deserve it)', not 'you might not remember it'.
+first reviewer's suggested English: There is a man targeting↵you. You may not know why,↵but please be careful.
+
+=== FINDING 17 ===
+id: F083-0079    kind: Free mode event    scene: F083 ペナルティー暗殺６    speaker: Fuyutsuki
+rows before it:
+    [F083-0076] Rei | JP: あなたをつけ回している男が↵いるみたいです…。 | EN: There seems to be a↵man stalking you...
+    [F083-0077] Misato | JP: あなたの事を狙っている↵男がいるようですが。 | EN: There seems to be a↵man targeting you.
+    [F083-0078] Gendo | JP: お前の命を狙っている男がいる。 | EN: There is a man↵targeting your life.
+THE ROW:
+    JP: やれやれ、↵気がついていないとはな…。↵君を狙う男がいるようだぞ。
+    EN: Nothing happened? It seems↵there is a man targeting↵your life. Please be careful.
+rows after it:
+    [F083-0080] Ritsuko | JP: あなたを狙っている男がいます。↵今は、姿を消しているようですが↵くれぐれも注意なさって下さい。 | EN: There is a man targeting↵your life. Please be careful.
+    [F083-0081] Maya | JP: 怪しい男が、つけて来ています。↵あなたを狙って…。 | EN: A suspicious man is following↵you. Targeting you...
+    [F083-0082] Hyuga | JP: ずっと、あなたをつけている男が↵いるようです。↵気をつけた方がよろしいかと。 | EN: It seems there is a man↵who has been following you.↵I suggest you be careful.
+first reviewer says (wrong_meaning, confidence high): Same as F083-0064: the Japanese says 'Good grief, you hadn't even noticed... it seems there's a man after you', but the English says 'Nothing happened?' and adds 'Please be careful'.
+first reviewer's suggested English: Good grief, you hadn't even↵noticed... It seems there's↵a man targeting you.
+
+=== FINDING 18 ===
+id: F083-0086    kind: Free mode event    scene: F083 ペナルティー暗殺６    speaker: Kaworu
+rows before it:
+    [F083-0083] Aoba | JP: 複数の男が後をつけているようです。↵気をつけて下さい。 | EN: Several men seem to be following↵you. Please be careful.
+    [F083-0084] Kaji | JP: どうやらあなたは狙われている↵ようですよ。↵誰かの代わりに…ね。 | EN: It seems you are being↵targeted. In someone's place...
+    [F083-0085] Toji | JP: うさんくさいカッコした男が、↵つけ狙っとりましたよ。↵せやから、教えに来たんです。 | EN: A man with a shady look↵seemed to be targeting you.↵That's why I came to tell you.
+THE ROW:
+    JP: あなたを狙っている男がいる。↵身に覚えはないかもしれませんが、↵気をつけていて下さい。
+    EN: There is a man targeting↵you. You might not remember↵it, but please be careful.
+rows after it:
+    [F083-0088] Shinji | JP: …！？ | EN: ...!?
+    [F083-0089] Asuka | JP: …！？ | EN: ...!?
+    [F083-0090] Rei | JP: …！？ | EN: ...!?
+first reviewer says (wrong_meaning, confidence medium): Same as F083-0071: 身に覚えはないかもしれませんが means 'you may have no idea why', not 'you might not remember it'.
+first reviewer's suggested English: There is a man targeting↵you. You may not know why,↵but please be careful.
+
+=== FINDING 19 ===
+id: F085-0052    kind: Free mode event    scene: F085 ペナルティー暗殺８    speaker: Aoba
+rows before it:
+    [F085-0049] Ritsuko | JP: いつになく、険しい顔ですね。↵どうしたんですか？ | EN: Such a grim look.↵What's the matter?
+    [F085-0050] Maya | JP: あの、何かありました？↵いえ、あまりにも険しい表情を↵されているものですから…。 | EN: Um, did something happen? You↵have such a grim expression...
+    [F085-0051] Hyuga | JP: あの…、僕、何かしましたか？↵いえ、怖い顔をなさっている↵ものですから…。 | EN: Um... did I do something?↵You just have such a↵scary look on your face...
+THE ROW:
+    JP: あの、俺が何か…？↵え、怒ってらっしゃるんじゃ、↵ないんですか？
+    EN: Uh, did I...? Wait,↵you're not mad?
+rows after it:
+    [F085-0053] Kaji | JP: おや？↵険しい顔して、どうされました？ | EN: Oh? Why the grim↵face? What happened?
+    [F085-0054] Hikari | JP: ど、どうしたんですか？↵そんなに怖い顔して…。 | EN: Wh-what is it? Why↵such a scary look...?
+    [F085-0055] Toji | JP: 何か、怒ってるんですか？↵そないなコワい顔して…。 | EN: Are you angry? You have↵such a scary face...
+first reviewer says (wrong_meaning, confidence medium): 怒ってらっしゃるんじゃないんですか？ is a negative question meaning 'Aren't you angry (at me)?', i.e. Aoba thinks the listener is angry. 'Wait, you're not mad?' reads as surprise that they are not angry.
+first reviewer's suggested English: Uh, did I...? You're↵not angry with me, are you?
+
+=== FINDING 20 ===
+id: BB008-0023    kind: Battle briefing    scene: BB008 初号機凍結解除イベント    speaker: Fuyutsuki
+rows before it:
+    [BB008-0016] Narration | JP: 初号機の凍結が解除されました。↵初号機が出撃可能になります。 | EN: Unit-01's freeze has been↵lifted. Unit-01 is now↵available for deployment.
+    [BB008-0021] Fuyutsuki | JP: 初号機を出すんだ。 | EN: We're launching Unit-01.
+    [BB008-0022] Staff (male) | JP: しかし、初号機は委員会から↵凍結命令が…。 | EN: But Unit-01 has a freeze↵order from the committee...
+THE ROW:
+    JP: 何のためのエヴァだ…。↵負けてからでは意味が無い。↵委員会には私が言っておく。
+    EN: What's the point of the Eva↵if we don't use it... Losing↵first would be meaningless.▽↵I'll handle the committee.
+rows after it:
+    [BB008-0024] Narration | JP: 初号機の凍結が解除されました。↵初号機が出撃可能になります。 | EN: Unit-01's freeze has been↵lifted. Unit-01 is now↵available for deployment.
+    [BB008-0029] Staff (female) | JP: たった今、委員会の方から↵初号機の凍結解除命令が↵下りました。▽↵整備班が今、セットアップに↵取りかかっています。 | EN: The committee just issued a↵freeze-lift order for Unit-01.▽↵The maintenance team is↵currently working on the setup.
+    [BB008-0030] Staff (male) | JP: 了解…。↵委員会も出し惜しみは無しって↵ことか。 | EN: Understood... So the committee↵isn't holding back either.
+first reviewer says (wrong_meaning, confidence medium): 負けてからでは意味が無い means 'there's no point once we've lost' (deploying it after defeat is useless). The English 'Losing first would be meaningless' does not convey this.
+first reviewer's suggested English: What's the point of the Eva↵if we don't use it... It's no use↵once we've already lost.▽↵I'll handle the committee.
+
+=== FINDING 21 ===
+id: BS061-0000    kind: Battle event    scene: BS061 アンビリカルケーブルの説明２（切断）    speaker: Maya
+THE ROW:
+    JP: エヴァ初号機。↵アンビリカルケーブル、↵残りわずかです。
+    EN: Eva Unit-01. Umbilical↵cable power is running low.
+rows after it:
+    [BS061-0001] Misato | JP: シンジ君、エヴァは基本的に↵ケーブルの範囲内でしか↵活動出来ないけど、▽↵予備電源を使えば、ケーブル無しで↵活動することが出来るわ。 | EN: Shinji-kun, normally↵the Eva can only operate↵within the reach of the▽↵cable, but if you use↵the backup power, you can↵operate without the cable.
+    [BS061-0002] Shinji | JP: そ、そうなんですか。 | EN: O-oh, really?
+    [BS061-0003] Misato | JP: ただし、予備電源で活動出来る↵時間はわずかなうえ、電源が↵切れたら、活動停止になるのよ。 | EN: However, the time you can↵operate on backup power↵is very short, and once▽↵the power runs out, it↵shuts down completely.
+first reviewer says (wrong_meaning, confidence medium): 残りわずか refers to the umbilical cable's remaining length (the scene is about reaching the end of the cable's range), not its power. The English says the cable's power is running low.
+first reviewer's suggested English: Eva Unit-01. Umbilical↵cable is almost at its limit.
+
+=== FINDING 22 ===
+id: BS078-0019    kind: Battle event    scene: BS078 他の兵装ビルの説明    speaker: Fuyutsuki
+rows before it:
+    [BS078-0014] Fuyutsuki | JP: 使徒が近づいた時に、↵自動迎撃する施設だ。 | EN: These are facilities that↵automatically intercept↵when an Angel gets close.
+    [BS078-0015] Staff (female) | JP: 使徒が接近した時に、↵自動迎撃する施設です。 | EN: These are facilities that↵automatically intercept↵when an Angel gets close.
+    [BS078-0018] Misato | JP: 攻撃力はエヴァに比べれば↵大した事ないけどね。▽↵で、その辺に出張ってきてる…、 | EN: Their attack power isn't much↵compared to an Eva, though.▽↵And as for the stuff↵deployed around here...
+THE ROW:
+    JP: だが、エヴァに比べれば↵大した事はない。↵時間稼ぎ程度だな。▽↵それから、↵その辺に出しゃばってきている…、
+    EN: But compared to an↵Eva, it's not much.▽↵It's just a time-waster. And↵as for the stuff that's been↵stepping in around here...
+rows after it:
+    [BS078-0020] Staff (female) | JP: 攻撃力はエヴァに比べ劣りますが、↵このビルが迎撃している間は、↵使徒を全域マップで確認出来ます。▽↵そして、その辺に配置されている…、 | EN: Their attack power is inferior↵to an Eva's, but while this↵building is intercepting,▽↵you can track the Angel on↵the Global Map. And as for the↵units deployed around there...
+    [BS078-0021] Misato | JP:  | EN: 
+    [BS078-0024] Misato | JP: 国連軍も、似たようなもんね。↵わかった？ | EN: The UN Forces are about↵the same. You got it?
+first reviewer says (wrong_meaning, confidence medium): 時間稼ぎ程度だな means the buildings are only good for buying time. 'a time-waster' suggests something that wastes time.
+first reviewer's suggested English: But compared to an↵Eva, it's not much.▽↵It only buys time. And↵as for the stuff that's been↵stepping in around here...
+
+=== FINDING 23 ===
+id: BS078-0033    kind: Battle event    scene: BS078 他の兵装ビルの説明    speaker: Misato
+rows before it:
+    [BS078-0028] Shinji | JP: 青色は兵装ビルで、↵国連軍も同じ役割…ですね。 | EN: Blue is the Armament Building,↵and the UN Forces have↵the same role... right.
+    [BS078-0029] Misato | JP:  | EN: 
+    [BS078-0030] Shinji | JP:  | EN: 
+THE ROW:
+    JP: あともう一つは、防御施設。▽↵エヴァがこの上にいる時は、↵シールドで使徒からの攻撃を↵防ぐことができるわ。▽↵使徒を待ち構えて攻撃を仕掛ける時、↵有利に攻める事が出来るわ。▽↵以上、これらの支援施設を有効に↵活用して、使徒を迎撃してね。
+    EN: The last one is the↵defensive facility.▽↵When an Eva is on top of↵one, it can use a shield to↵block the Angel's attacks.▽↵It gives you an advantage↵when you're waiting for↵the Angel to ambush it.▽↵Use these support facilities↵well to intercept the Angel.
+rows after it:
+    [BS078-0034] Fuyutsuki | JP: あともう一つ、この緑色の建物が↵防御施設だ。▽↵エヴァがこの上にいる時は、↵シールドで使徒からの攻撃を↵防ぐことができる。▽↵使徒を待ち構えて攻撃を仕掛ける時、↵有利に攻める事が出来るだろう。▽↵以上、これらの兵装ビルを有効に↵活用して、使徒を迎撃してくれ。 | EN: And one more thing, this green↵building is a defense facility.▽↵When an Eva is on top of one,↵it can block attacks from↵the Angel with a shield.▽↵It gives you an advantage when↵waiting to ambush the Angel.▽↵Use these facilities effectively↵to intercept the Angel.
+    [BS078-0035] Staff (female) | JP: あともう一つ、この緑色の建物が↵防御施設です。▽↵エヴァがこの上にいる時は、↵シールドが使徒からの攻撃を↵防いでくれます。▽↵使徒を待ち構えて攻撃を仕掛ける時、↵有利に攻める事が出来ます。▽↵以上、これらの支援施設を有効に↵活用して、使徒を迎撃して下さい。 | EN: And one more thing, this green↵building is a defense facility.▽↵When an Eva is on top of↵one, the shield will block↵attacks from the Angel.▽↵It gives you an advantage when↵waiting to ambush the Angel.▽↵Use these support facilities↵effectively to intercept it.
+    [BS078-0037] Misato | JP:  | EN: 
+first reviewer says (wrong_meaning, confidence medium): 使徒を待ち構えて攻撃を仕掛ける時 means when you lie in wait for the Angel and attack it. 'when you're waiting for the Angel to ambush it' makes the Angel the one ambushing.
+first reviewer's suggested English: It gives you an advantage↵when you lie in wait to↵ambush the Angel.▽
+
+=== FINDING 24 ===
+id: BK009-0001    kind: Kaworu battle dialogue    scene: BK009 君も父さんと同じだ    speaker: Kaworu
+rows before it:
+    [BK009-0000] Shinji | JP: カヲル君も、父さんと同じだ。↵僕を捨てて、利用して！ | EN: Kaworu-kun, you're just↵like my father. Using↵me and abandoning me!
+THE ROW:
+    JP: いくつもの現実の断片に↵自分を見る事が出来なければ↵変わらない真実だよ。
+    EN: It's an unchanging truth↵that you can't see yourself↵in the fragments of reality.
+rows after it:
+    [BK009-0002] Shinji | JP: 捨てた、捨てたんだ！↵みんな僕を！！↵君も！！ | EN: You abandoned me! Everyone↵abandons me! You too!!
+    [BK009-0003] Kaworu | JP: ………。▽↵君は、しょうがなく↵エヴァに乗っていたんだね。▽↵捨てられるのが怖くて。▽↵そんな事はないのに。 | EN: ...You rode the Eva out of↵obligation, didn't you? Out↵of fear of being abandoned.▽↵Even though that's not the case.
+first reviewer says (wrong_meaning, confidence medium): The Japanese is conditional: unless you can see yourself in the many fragments of reality, it remains an unchanging truth. The English states as fact that you can't see yourself in the fragments of reality.
+first reviewer's suggested English: Unless you can see yourself in↵the many fragments of reality,↵it's a truth that won't change.
+
+=== FINDING 25 ===
+id: E001-0023    kind: Ending    scene: E001 使徒のリリス接触    speaker: Staff (female)
+rows before it:
+    [E001-0021] Misato | JP: 状況は？ | EN: Status?
+    [E001-0022] Fuyutsuki | JP: どうした、パイロットからの↵信号が消えたぞ！！ | EN: What's wrong? The signal↵from the pilot is gone!!
+THE ROW:
+    JP: パイロットとの↵通信が途絶えました。↵こちらからの信号も受付けません！
+    EN: Communication with the↵pilot was lost. We can't↵even pick up their signal!
+rows after it:
+    [E001-0025] Aoba | JP: エヴァ…、活動停止。↵パイロット、………死亡確認。 | EN: Eva... stopped. The pilot...↵....... death confirmed.
+    [E001-0026] Staff (male) | JP: エヴァ…、活動停止。↵パイロット、………死亡確認。 | EN: Eva... stopped. The pilot...↵....... death confirmed.
+    [E001-0037] Hyuga | JP: 使徒、ジオフロントに進入！↵依然、侵攻中！ | EN: Angel entered the↵Geofront! Still advancing!
+first reviewer says (wrong_meaning, confidence medium): こちらからの信号も受付けません means the Eva/pilot does not accept the signals sent from our side either. The English says we can't pick up their signal, which is the wrong direction.
+first reviewer's suggested English: Communication with the↵pilot was lost. It won't even↵accept our signals!
+
+=== FINDING 26 ===
+id: E001-0205    kind: Ending    scene: E001 使徒のリリス接触    speaker: Ritsuko
+rows before it:
+    [E001-0197] Ritsuko | JP: …あ。 | EN: ...Ah.
+    [E001-0201] Maya | JP: …あれ、何でこんなところに？ | EN: ...Huh, why am I here?
+    [E001-0204] Maya | JP: …えっ？↵そ、そんなはず…。 | EN: ...Eh? T-that shouldn't↵be possible...
+THE ROW:
+    JP: 期待してるわよ、↵あなたの卒業論文を見て↵採用させてもらったの。
+    EN: I'm counting on you. I↵adopted you after looking↵at your graduation thesis.
+rows after it:
+    [E001-0206] Maya | JP: ハイ、頑張ります！！ | EN: Yes, I'll do my best!!
+    [E001-0207] Maya | JP: センパイ…って、↵呼んでもいいですか？ | EN: Senpai... may I call you that?
+    [E001-0208] Maya | JP: あれは、私だわ…。↵ココに入ったばかりの私…。▽↵夢？↵何が、何が起こってるの…？ | EN: That's me... The me↵who just joined...▽↵A dream? What, what↵is happening...?
+first reviewer says (wrong_meaning, confidence high): 採用させてもらった means Ritsuko hired/recruited Maya after reading her graduation thesis. "Adopted you" reads as adopting a child.
+first reviewer's suggested English: I'm counting on you. I↵hired you after reading↵your graduation thesis.
+
+=== FINDING 27 ===
+id: E002-0035    kind: Ending    scene: E002 劇場版エンディング    speaker: Gendo
+rows before it:
+    [E002-0032] Gendo | JP: 欠けた心の補完。↵不要な身体を捨て、↵全ての魂を今、ひとつに。 | EN: Complementing the missing heart.↵Discarding the unnecessary↵body, now making all souls one.
+    [E002-0033] Gendo | JP: そして、ユイのもとへ行こう。 | EN: And, I'll go to Yui's side.
+    [E002-0034] Rei | JP: ………。 | EN: ......
+THE ROW:
+    JP: 始めよう、レイ。↵ΑΤフィールドを、↵心の壁を解き放つのだ…。
+    EN: Let's begin, Rei. I will↵release the A.T. Field,↵the walls of the heart...
+rows after it:
+    [E002-0039] Gendo | JP: …レイ。 | EN: ...Rei.
+    [E002-0046] Rei | JP: …来る。↵白い月が…。▽↵全ての刻を戻すために。▽↵…私を…、…呼んでいる…。 | EN: ...It's coming. The↵white moon is...▽↵To return all time.▽↵...It is... calling me...
+    [E002-0049] Base announcement | JP: ネルフ直上に、未確認飛行物体↵計９機を確認。▽↵ネルフ直上に、未確認飛行物体↵計９機を確認。 | EN: Total of 9 unidentified flying↵objects confirmed above NERV.▽↵Total of 9 unidentified flying↵objects confirmed above NERV.
+first reviewer says (wrong_meaning, confidence medium): 解き放つのだ is Gendo instructing Rei to release the A.T. Field. The English "I will release" makes Gendo the one doing it.
+first reviewer's suggested English: Let's begin, Rei. Release↵the A.T. Field, the↵walls of the heart...
+
+=== FINDING 28 ===
+id: E002-0106    kind: Ending    scene: E002 劇場版エンディング    speaker: Narration
+rows before it:
+    [E002-0100] Misato | JP: ありがとう…。 | EN: Thank you...
+    [E002-0101] Misato | JP: 自爆作動プログラム、↵決行！！ | EN: Self-destruct program, execute!!
+    [E002-0105] Announcement (female voice) | JP: 自爆装置、発動しました。↵爆破予定まで、あと６０秒…。 | EN: Self-destruct device, activated.↵60 seconds until detonation...
+THE ROW:
+    JP: 側にいた職員と、↵一人一人握手を交わした。▽↵誰一人うつむくものはおらず、↵凛とした表情でミサトへ敬礼をした。
+    EN: I shook hands with the staff↵who were by my side one by one.▽↵Not a single person hung their↵head, and they saluted Misato↵with dignified expressions.
+rows after it:
+    [E002-0107] Announcement (female voice) | JP: 爆発まで１０秒、↵８、７、６、５、４、３、２、１ | EN: 10 seconds until explosion,↵8, 7, 6, 5, 4, 3, 2, 1...
+    [E002-0117] Maya | JP: エヴァシリーズ、沈黙…！！ | EN: Eva series, silent...!!
+    [E002-0118] Hyuga | JP: エヴァシリーズ、沈黙…！！ | EN: Eva series, silent...!!
+first reviewer says (wrong_meaning, confidence high): This is third-person narration; the omitted subject is Misato, who shook hands with the staff. The English "I shook hands" makes it first person, clashing with "saluted Misato" in the same line.
+first reviewer's suggested English: Misato shook hands with the↵staff by her side one by one.▽↵Not a single person hung their↵head, and they saluted Misato↵with dignified expressions.
+
+=== FINDING 29 ===
+id: E002-0250    kind: Ending    scene: E002 劇場版エンディング    speaker: Maya
+rows before it:
+    [E002-0242] Hyuga | JP: エヴァシリーズ、↵Σ機関を解放しはじめました。▽↵１５年前と同じです。↵セカンドインパクトの初期現象と↵同じ現象が起きています。▽↵アンチΑΤフィールド、物質化！！ | EN: Eva series, starting to↵release Σ Engine. It's↵the same as 15 years ago.▽↵The same phenomenon as the initial↵Second Impact is occurring.↵Anti-A.T. Field, materializing!!
+    [E002-0243] Aoba | JP: エヴァシリーズ、↵Σ機関を解放しはじめました。▽↵１５年前と同じです。↵セカンドインパクトの初期現象と↵同じ現象が起きています。▽↵アンチΑΤフィールド、↵物質化します。 | EN: Eva series, starting to↵release Σ Engine. It's↵the same as 15 years ago.▽↵The same phenomenon as the initial↵Second Impact is occurring.↵Anti-A.T. Field, materializing.
+    [E002-0244] Staff (female) | JP: エヴァシリーズ、↵Σ機関を解放しはじめました。▽↵１５年前と同じです。↵セカンドインパクトの初期現象と↵同じ現象が起きています。▽↵アンチΑΤフィールド、↵物質化します。 | EN: Eva series, starting to↵release Σ Engine. It's↵the same as 15 years ago.▽↵The same phenomenon as the initial↵Second Impact is occurring.↵Anti-A.T. Field, materializing.
+THE ROW:
+    JP: …！？▽↵そんな、倒したはずの↵エヴァシリーズが…。▽↵エヴァシリーズ、Σ機関を解放。↵これは、セカンドインパクトの↵初期現象と同じだわ！！▽↵アンチΑΤフィールド、↵物質化します。
+    EN: ...!?▽↵Impossible, the Eva series↵I should have defeated...▽↵Eva series, Σ Engine released.↵This is the same as the initial↵Second Impact phenomena!!▽↵Anti-A.T. Field, materializing.
+rows after it:
+    [E002-0251] Hyuga | JP: …！？▽↵倒したはずのエヴァシリーズが…。▽↵エヴァシリーズ、Σ機関を解放。↵これは、セカンドインパクトの↵初期現象と同じだ！！▽↵アンチΑΤフィールド、↵物質化します。 | EN: ...!?▽↵The Eva series I↵should have defeated...▽↵Eva series, Σ Engine released.↵This is the same as the initial↵Second Impact phenomena!!▽↵Anti-A.T. Field, materializing.
+    [E002-0252] Aoba | JP: …！？▽↵まさか、倒したはずの↵エヴァシリーズが…。▽↵エヴァシリーズ、Σ機関を解放。↵セカンドインパクトの初期現象と↵同じ現象が起こっています！！▽↵アンチΑΤフィールド、物質化！ | EN: ...!? No way, the Eva series↵I should have defeated... Eva↵series, Σ Engine released.▽↵The same phenomenon as the initial↵Second Impact is occurring!!↵Anti-A.T. Field, materializing!
+    [E002-0253] Staff (female) | JP: …！？▽↵そんな、倒したはずの↵エヴァシリーズが…。▽↵エヴァシリーズ、↵Σ機関を解放します！▽↵これは、セカンドインパクトの初期↵現象と同じ事が起きています！！▽↵エヴァシリーズ、Σ機関を解放。↵アンチΑΤフィールド、↵物質化します。 | EN: ...!?▽↵Impossible, the Eva series↵I should have defeated...▽↵Eva series, releasing↵the Σ Engine!▽↵The same thing as the↵Second Impact's initial↵phenomena is happening!!▽↵Eva series, S2 Engine released.↵Anti-A.T. Field, materializing.
+first reviewer says (wrong_meaning, confidence medium): 倒したはずのエヴァシリーズ means "the Eva series that should have been defeated". The English adds "I should have defeated", making the operator the one who fought them.
+first reviewer's suggested English: ...!?▽↵Impossible, the Eva series↵should have been defeated...▽↵(rest unchanged)

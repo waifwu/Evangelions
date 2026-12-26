@@ -1,0 +1,54 @@
+﻿jp,was,en,id,src,note
+意見書の作成,Write Report,Write Proposal,,,"意見書 is ""proposal"" in the script and the other labels"
+意見書を１枚、作成しました。,Created 1 Report.,Created 1 proposal.,,,"意見書 is ""proposal"" in the script and the other labels"
+意見書を１枚、受理しました。,Accepted 1 Report.,Accepted 1 proposal.,,,"意見書 is ""proposal"" in the script and the other labels"
+意見書作成,Make Report,Proposal +1,,,"意見書 is ""proposal"" in the script and the other labels"
+意見書受理,Take Report,Proposal OK,,,"意見書 is ""proposal"" in the script and the other labels"
+意見書,Report,Propose,,,"意見書 is ""proposal"" in the script and the other labels"
+意見書を受け取りました,Received report.,Received proposal.,,,"意見書 is ""proposal"" in the script and the other labels"
+意見書作成、エヴァ修理効率,Report: Eva Repair Rate,Proposal: Eva Repair Rate,,,"意見書 is ""proposal"" in the script and the other labels"
+意見書作成、支援施設の修復効率,Report: Support Repair Rate,Proposal: Support Repair Rate,,,"意見書 is ""proposal"" in the script and the other labels"
+意見書作成、ネルフ対人防衛施設,Report: NERV Intruder Def.,Proposal: NERV Intruder Def.,,,"意見書 is ""proposal"" in the script and the other labels"
+意見書作成、自販機業者の変更,Report: Change Vending Co.,Proposal: Change Vending Co.,,,"意見書 is ""proposal"" in the script and the other labels"
+意見書作成、援施設の修復効率,Report: Support Repair Rate,Proposal: Support Repair Rate,,,"意見書 is ""proposal"" in the script and the other labels"
+からの意見書を,'s report:,'s proposal:,,,"意見書 is ""proposal"" in the script and the other labels"
+の意見書を,'s report:,": proposal,",,,"意見書 is ""proposal"" in the script and the other labels"
+に、意見書を渡したこと,: handed a report,: handed a proposal,,,"意見書 is ""proposal"" in the script and the other labels"
+に意見書受理を,: report denied,: plan rejected,,,"意見書 is ""proposal"" in the script and the other labels"
+意見書を審査したこと,reviewed the report,reviewed the proposal,,,"意見書 is ""proposal"" in the script and the other labels"
+意見書を作成したこと,wrote a report,wrote a proposal,,,"意見書 is ""proposal"" in the script and the other labels"
+意見書作成を行ったこと,report written,proposal written,,,"意見書 is ""proposal"" in the script and the other labels"
+"近接／射撃／
+Νミサイルの３種類
+の攻撃方法がある","Melee, gunfire or
+Ν missiles: three
+ways to attack","Melee, gunfire or
+N2 missiles: three
+ways to attack",,,"Ν is written ""N2"" everywhere else"
+"$aは%s、
+%sの出来事を%s。$n%s%s%s
+%s%sを。","$a %s,
+%s's events %s.$n%s%s%s
+%s%s.","$a%s:
+something from %s
+%s:$n%s %s%s
+%s%s.",,,piece of the recall sentence the game joins; reworded after the joined line was seen in game
+$aは、昔の出来事を%s。,$a tried to %s.,$a: the past %s.,,,piece of the recall sentence the game joins; reworded after the joined line was seen in game
+$bに,to $b, to $b,,,piece of the recall sentence the game joins; reworded after the joined line was seen in game
+思い出した,Remembered,came back,,,piece of the recall sentence the game joins; reworded after the joined line was seen in game
+話した,Talked,came up,,,piece of the recall sentence the game joins; reworded after the joined line was seen in game
+愚痴った,Complained,was vented,,,piece of the recall sentence the game joins; reworded after the joined line was seen in game
+自分,Self,me,,,piece of the recall sentence the game joins; reworded after the joined line was seen in game
+たった今,Just now,just now,,,piece of the recall sentence the game joins; reworded after the joined line was seen in game
+ちょっと前,A bit ago,a bit ago,,,piece of the recall sentence the game joins; reworded after the joined line was seen in game
+１時間前,An hour ago,an hour ago,,,piece of the recall sentence the game joins; reworded after the joined line was seen in game
+１週間程前,A week ago,a week ago,,,piece of the recall sentence the game joins; reworded after the joined line was seen in game
+ひと月程前,A month ago,a month ago,,,piece of the recall sentence the game joins; reworded after the joined line was seen in game
+ずいぶん昔,Long ago,long ago,,,piece of the recall sentence the game joins; reworded after the joined line was seen in game
+夜中,Night,night,,,piece of the recall sentence the game joins; reworded after the joined line was seen in game
+早朝,Dawn,dawn,,,piece of the recall sentence the game joins; reworded after the joined line was seen in game
+今朝,Morning,morning,,,piece of the recall sentence the game joins; reworded after the joined line was seen in game
+昼間,Daytime,daytime,,,piece of the recall sentence the game joins; reworded after the joined line was seen in game
+夕方,Evening,evening,,,piece of the recall sentence the game joins; reworded after the joined line was seen in game
+今夜,Tonight,tonight,,,piece of the recall sentence the game joins; reworded after the joined line was seen in game
+以前,Before,before,,,piece of the recall sentence the game joins; reworded after the joined line was seen in game

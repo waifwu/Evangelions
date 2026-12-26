@@ -1,0 +1,419 @@
+=== FINDING 1 ===
+id: IM0002-0086    kind: Conversation    scene: IM0002 話題をふる    speaker: Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+rows before it:
+    [IM0002-0085a] Aoba -> Misato | JP: ああ、そうそう！↵マンションの下の住人が引っ越して↵家でギター弾き放題なんですよ。$n↵もう、生音出せるもんで、↵嬉しくて嬉しくて…。 | EN: Have you been sleeping↵in your own room lately?$n↵When I was cooped up at work for↵a whole week, I definitely↵started missing home.$n↵I wonder if humans have a homing↵instinct too?
+    [IM0002-0085b] Aoba -> Gendo / Fuyutsuki / Ritsuko / Kaji | JP: ああ、そうそう！↵マンションの下の住人が引っ越して↵家でギター弾き放題なんですよ。$n↵もう、生音出せるもんで、↵嬉しくて嬉しくて…。 | EN: Ah, it's a bit awkward to talk↵about this, but...$n↵I used to be in a band and thought↵about making a living with music.$n↵But you can't grow up through↵music... I realized that...
+THE ROW:
+    JP: ああ、そうそう！↵マンションの下の住人が引っ越して↵家でギター弾き放題なんだよ。$n↵もう、生音出せるから、↵嬉しくて嬉しくてさ…。
+    EN: Ah, it's a bit awkward to talk↵about this, but...$n↵I used to be in a band and thought↵about making a living with music.$n↵But you can't grow up through↵music... I realized that...
+rows after it:
+    [IM0002-0087] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji | JP: テレビとか見てますか？↵俺は今月から、↵ビデオの録画が忙しくって。$n↵プロレスでしょう、↵ドラマもあるし…。 | EN: Do you watch TV much? As↵for me, I'm busy recording↵videos this month.$n↵There's pro wrestling,↵and dramas too...
+    [IM0002-0088a] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Kensuke / Kaworu / Pen Pen | JP: テレビとか見てる？↵俺は今月から、↵ビデオの録画が忙しくってねー。$n↵プロレスだろ、↵ドラマもあるし…。 | EN: Oh, right. Are you sleeping↵properly in your own room?$n↵When I was cooped up at work for↵a whole week, I definitely↵started missing home.$n↵I guess humans have a homing↵instinct too...
+first reviewer says (misaligned, confidence high): JP: (casual) downstairs neighbour moved out, I can play guitar freely at home. EN is the 'used to be in a band' line.
+first reviewer's suggested English: Oh, right! The guy below my↵apartment moved out, so I can↵play guitar at home all I want.$n↵I can finally play it for real,↵I'm so happy...
+
+=== FINDING 2 ===
+id: IM0002-0088a    kind: Conversation    scene: IM0002 話題をふる    speaker: Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Kensuke / Kaworu / Pen Pen
+rows before it:
+    [IM0002-0086] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: ああ、そうそう！↵マンションの下の住人が引っ越して↵家でギター弾き放題なんだよ。$n↵もう、生音出せるから、↵嬉しくて嬉しくてさ…。 | EN: Ah, it's a bit awkward to talk↵about this, but...$n↵I used to be in a band and thought↵about making a living with music.$n↵But you can't grow up through↵music... I realized that...
+    [IM0002-0087] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji | JP: テレビとか見てますか？↵俺は今月から、↵ビデオの録画が忙しくって。$n↵プロレスでしょう、↵ドラマもあるし…。 | EN: Do you watch TV much? As↵for me, I'm busy recording↵videos this month.$n↵There's pro wrestling,↵and dramas too...
+THE ROW:
+    JP: テレビとか見てる？↵俺は今月から、↵ビデオの録画が忙しくってねー。$n↵プロレスだろ、↵ドラマもあるし…。
+    EN: Oh, right. Are you sleeping↵properly in your own room?$n↵When I was cooped up at work for↵a whole week, I definitely↵started missing home.$n↵I guess humans have a homing↵instinct too...
+rows after it:
+    [IM0002-0088b] Aoba -> Toji | JP: テレビとか見てる？↵俺は今月から、↵ビデオの録画が忙しくってねー。$n↵プロレスだろ、↵ドラマもあるし…。 | EN: Ah, it's a bit awkward to talk↵about this, but...$n↵I used to be in a band and thought↵about making a living with music.$n↵But you can't grow up through↵music... I realized that...
+    [IM0002-0089] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji | JP: ああ、こんな話するのも↵ナンですけど…。$n↵昔はバンドやってて、↵音楽で食っていこうなんて↵考えてましたよ。$n↵でも、音楽じゃ大人になれない…、↵そう気づきましてね…。 | EN: Ah, it's a bit awkward to talk↵about this, but...$n↵I used to be in a band and thought↵about making a living with music.$n↵But you can't grow up through↵music... I realized that...
+first reviewer says (misaligned, confidence high): JP: do you watch TV? I'm busy recording videos this month: pro wrestling, dramas. EN is the sleeping-in-your-room line.
+first reviewer's suggested English: Do you watch TV much? Me, I'm↵busy recording videos this month.$n↵There's pro wrestling,↵and dramas too...
+
+=== FINDING 3 ===
+id: IM0002-0088b    kind: Conversation    scene: IM0002 話題をふる    speaker: Aoba -> Toji
+rows before it:
+    [IM0002-0087] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji | JP: テレビとか見てますか？↵俺は今月から、↵ビデオの録画が忙しくって。$n↵プロレスでしょう、↵ドラマもあるし…。 | EN: Do you watch TV much? As↵for me, I'm busy recording↵videos this month.$n↵There's pro wrestling,↵and dramas too...
+    [IM0002-0088a] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Kensuke / Kaworu / Pen Pen | JP: テレビとか見てる？↵俺は今月から、↵ビデオの録画が忙しくってねー。$n↵プロレスだろ、↵ドラマもあるし…。 | EN: Oh, right. Are you sleeping↵properly in your own room?$n↵When I was cooped up at work for↵a whole week, I definitely↵started missing home.$n↵I guess humans have a homing↵instinct too...
+THE ROW:
+    JP: テレビとか見てる？↵俺は今月から、↵ビデオの録画が忙しくってねー。$n↵プロレスだろ、↵ドラマもあるし…。
+    EN: Ah, it's a bit awkward to talk↵about this, but...$n↵I used to be in a band and thought↵about making a living with music.$n↵But you can't grow up through↵music... I realized that...
+rows after it:
+    [IM0002-0089] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji | JP: ああ、こんな話するのも↵ナンですけど…。$n↵昔はバンドやってて、↵音楽で食っていこうなんて↵考えてましたよ。$n↵でも、音楽じゃ大人になれない…、↵そう気づきましてね…。 | EN: Ah, it's a bit awkward to talk↵about this, but...$n↵I used to be in a band and thought↵about making a living with music.$n↵But you can't grow up through↵music... I realized that...
+    [IM0002-0090] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: ああ、こんな話するのも↵ナンだけど…。$n↵昔はバンドやってて、↵音楽で食っていこうなんて↵考えてたよ。$n↵でも、音楽じゃ大人になれない…、↵そう気づいたんだ…。 | EN: Ah, it's a bit awkward to talk↵about this, but...$n↵I used to be in a band and thought↵about making a living with music.$n↵But you can't grow up through↵music... I realized that...
+first reviewer says (misaligned, confidence high): JP: do you watch TV? I'm busy recording videos this month. EN is the 'used to be in a band' line.
+first reviewer's suggested English: Do you watch TV much? Me, I'm↵busy recording videos this month.$n↵There's pro wrestling,↵and dramas too...
+
+=== FINDING 4 ===
+id: IM0002-0092    kind: Conversation    scene: IM0002 話題をふる    speaker: Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+rows before it:
+    [IM0002-0090] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: ああ、こんな話するのも↵ナンだけど…。$n↵昔はバンドやってて、↵音楽で食っていこうなんて↵考えてたよ。$n↵でも、音楽じゃ大人になれない…、↵そう気づいたんだ…。 | EN: Ah, it's a bit awkward to talk↵about this, but...$n↵I used to be in a band and thought↵about making a living with music.$n↵But you can't grow up through↵music... I realized that...
+    [IM0002-0091] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji | JP: そうそう、昔の友達が↵牧場を経営してるんですよ。$n↵ピースなライフですよね。↵何かこう、うらやましいですね。 | EN: Oh right, an old friend of mine↵runs a ranch.$n↵It's such a peaceful life.↵I'm kind of envious, you know?
+THE ROW:
+    JP: そうそう、昔の友達が↵牧場を経営してるんだ。$n↵ピースなライフだぜ。↵何かこう、うらやましいな…。
+    EN: Ah, it's a bit awkward to talk↵about this, but...$n↵I used to be in a band and thought↵about making a living with music.$n↵But you can't grow up through↵music... I realized that...
+rows after it:
+    [IM0002-0093] Aoba -> Misato / Gendo / Fuyutsuki / Ritsuko / Kaji | JP: そうそう、ギターで↵オルタナティブピッキングっていう↵テクニックがあるんですけど、$n↵慣れるまでは、指をつったりして↵大変なんですよね…。 | EN: Oh right, there's a↵guitar technique called↵alternative picking,$n↵but until you get used to↵it, your fingers cramp up↵and it's really tough...
+    [IM0002-0094] Aoba -> Shinji / Asuka / Rei / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: そうそう、ギターで↵オルタナティブピッキングっていう↵テクニックがあるんだけど、$n↵慣れるまでは指をつったりして↵大変なんだよね…。 | EN: Oh right, there's a↵guitar technique called↵alternative picking,$n↵but until you get used to it,↵your fingers cramp up and↵it's really tough...
+first reviewer says (misaligned, confidence high): JP: an old friend runs a ranch; a peaceful life, I'm envious. EN is the 'used to be in a band' line.
+first reviewer's suggested English: Oh right, an old friend of mine↵runs a ranch.$n↵Such a peaceful life.↵I'm kind of envious...
+
+=== FINDING 5 ===
+id: IM0002-0111    kind: Conversation    scene: IM0002 話題をふる    speaker: Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+rows before it:
+    [IM0002-0109] Kaji -> Shinji / Asuka / Rei / Misato / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: ああ俺はね、↵答の出ないものに頭を悩ますのは↵好きじゃない方なんだ。$n↵だからとにかく行動に出る。↵…今の仕事に合う性格とは↵思わんがね。 | EN: Ah, as for me, I'm not the↵type who likes to fret over↵things with no answers.$n↵So I just take action anyway. ...I↵don't think it's a personality↵that suits my current job, though.
+    [IM0002-0110] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: ああ、そうだ、↵私、語学か栄養学の方に進路を↵決めたいと思ってるんです。$n↵やっぱり語学はこれから、↵必須ですよね。 | EN: Oh, that's right. I'm trying↵to decide between linguistics↵or nutrition for my career.$n↵I think languages will be↵essential from now on.
+THE ROW:
+    JP: 私ね、語学か栄養学の方に↵進路を決めたいな。↵進路は公立から短大のコースでね。
+    EN: Come to think of it, the radio↵reception has been bad lately.$n↵Whenever it happens, I hear↵these unfamiliar foreign voices↵shouting, and it's a bit scary.
+rows after it:
+    [IM0002-0112] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: あの冷蔵庫の霜取りって↵面倒ですよね。$n↵家の冷蔵庫、↵霜でスペースが狭くなってきて↵モノが入らないんです。 | EN: Defrosting the refrigerator is↵such a pain, isn't it?$n↵The fridge at home is getting so↵cramped with frost that I can't↵fit anything inside.
+    [IM0002-0113] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: あの冷蔵庫の↵霜取りって面倒よね。$n↵家の冷蔵庫、↵霜でスペースが狭くなってきて↵モノが入らないのよ。 | EN: Defrosting the fridge↵is such a chore.$nMine is losing space to the frost↵and things will not fit.
+first reviewer says (misaligned, confidence high): JP: I want to go into languages or nutrition, via public school then a junior college course. EN is the radio-reception line.
+first reviewer's suggested English: I want to go into languages or↵nutrition. Public high school,↵then a junior college course.
+
+=== FINDING 6 ===
+id: IM0002-0115    kind: Conversation    scene: IM0002 話題をふる    speaker: Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+rows before it:
+    [IM0002-0113] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: あの冷蔵庫の↵霜取りって面倒よね。$n↵家の冷蔵庫、↵霜でスペースが狭くなってきて↵モノが入らないのよ。 | EN: Defrosting the fridge↵is such a chore.$nMine is losing space to the frost↵and things will not fit.
+    [IM0002-0114] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: フフ、聞いて下さい。$n↵私のお父さんは、仕事で帰りが↵遅い時、おみやげを買ってきて↵くれるんです。$n↵それが、葡萄とか梨とか…。↵ちょっとかわいいでしょ？ | EN: Hehe, listen to this.$n↵When my dad comes home late↵from work, he buys me treats.$n↵Things like grapes and pears...↵It's kind of cute, isn't it?
+THE ROW:
+    JP: フフ、聞いて聞いて。$n↵私のお父さんは、仕事で帰りが↵遅い時、おみやげを買ってきて↵くれるのよ。$n↵それが、葡萄とか梨とか…。↵ちょっとかわいいでしょ？
+    EN: Come to think of it, the radio↵reception has been bad lately.$n↵Whenever it happens, I hear↵these unfamiliar foreign voices↵shouting, and it's a bit scary.
+rows after it:
+    [IM0002-0116] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: あの…、私のお姉ちゃん、↵髪染めてるんです。$n↵赤い色でね、綺麗なんですよ。↵私には似合わないけど、憧れるな…。 | EN: Um... my older↵sister dyes her hair.$n↵It's red, and it looks really↵pretty. It wouldn't suit me,↵but I still admire it...
+    [IM0002-0117] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: あの…、私のお姉ちゃん、↵髪染めてるの。$n↵赤い色でね、綺麗なのよ。↵私には似合わないけど、憧れるな…。 | EN: Come to think of it, the radio↵reception has been bad lately.$n↵Whenever it happens, I hear↵these unfamiliar foreign voices↵shouting, and it's a bit scary.
+first reviewer says (misaligned, confidence high): JP: when my dad comes home late he brings back gifts like grapes or pears; cute, right? EN is the radio-reception line.
+first reviewer's suggested English: Hehe, listen, listen.$n↵When my dad comes home late↵from work, he brings me treats.$n↵Things like grapes and pears...↵It's kind of cute, isn't it?
+
+=== FINDING 7 ===
+id: IM0002-0117    kind: Conversation    scene: IM0002 話題をふる    speaker: Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+rows before it:
+    [IM0002-0115] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: フフ、聞いて聞いて。$n↵私のお父さんは、仕事で帰りが↵遅い時、おみやげを買ってきて↵くれるのよ。$n↵それが、葡萄とか梨とか…。↵ちょっとかわいいでしょ？ | EN: Come to think of it, the radio↵reception has been bad lately.$n↵Whenever it happens, I hear↵these unfamiliar foreign voices↵shouting, and it's a bit scary.
+    [IM0002-0116] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: あの…、私のお姉ちゃん、↵髪染めてるんです。$n↵赤い色でね、綺麗なんですよ。↵私には似合わないけど、憧れるな…。 | EN: Um... my older↵sister dyes her hair.$n↵It's red, and it looks really↵pretty. It wouldn't suit me,↵but I still admire it...
+THE ROW:
+    JP: あの…、私のお姉ちゃん、↵髪染めてるの。$n↵赤い色でね、綺麗なのよ。↵私には似合わないけど、憧れるな…。
+    EN: Come to think of it, the radio↵reception has been bad lately.$n↵Whenever it happens, I hear↵these unfamiliar foreign voices↵shouting, and it's a bit scary.
+rows after it:
+    [IM0002-0118] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 私、顔の肌荒れが気になるんです。↵保健室の先生は、大人になったら↵消えるからって。…本当かなあ。 | EN: I'm worried about the breakouts↵on my face. The school nurse said↵they'll go away when I grow up.$n...I wonder if that's true.
+    [IM0002-0119] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 私、顔の肌荒れが気になるの。↵保健室の先生は、大人になったら↵消えるからって。…本当かなあ。 | EN: Come to think of it, the radio↵reception has been bad lately.$n↵Whenever it happens, I hear↵these unfamiliar foreign voices↵shouting, and it's a bit scary.
+first reviewer says (misaligned, confidence high): JP: my older sister dyes her hair red; it's pretty and I admire it though it wouldn't suit me. EN is the radio-reception line.
+first reviewer's suggested English: Um... my older↵sister dyes her hair.$n↵It's red, and it's really pretty.↵It wouldn't suit me,↵but I still admire it...
+
+=== FINDING 8 ===
+id: IM0002-0119    kind: Conversation    scene: IM0002 話題をふる    speaker: Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+rows before it:
+    [IM0002-0117] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: あの…、私のお姉ちゃん、↵髪染めてるの。$n↵赤い色でね、綺麗なのよ。↵私には似合わないけど、憧れるな…。 | EN: Come to think of it, the radio↵reception has been bad lately.$n↵Whenever it happens, I hear↵these unfamiliar foreign voices↵shouting, and it's a bit scary.
+    [IM0002-0118] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 私、顔の肌荒れが気になるんです。↵保健室の先生は、大人になったら↵消えるからって。…本当かなあ。 | EN: I'm worried about the breakouts↵on my face. The school nurse said↵they'll go away when I grow up.$n...I wonder if that's true.
+THE ROW:
+    JP: 私、顔の肌荒れが気になるの。↵保健室の先生は、大人になったら↵消えるからって。…本当かなあ。
+    EN: Come to think of it, the radio↵reception has been bad lately.$n↵Whenever it happens, I hear↵these unfamiliar foreign voices↵shouting, and it's a bit scary.
+rows after it:
+    [IM0002-0120] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 聞いて下さいよ…、↵学校で、未だにスカートめくりを↵する男子がいるんです。$n↵男はいくつになっても、↵そんな事するんですか？ | EN: Listen to this...↵There are still boys at school↵who flip up girls' skirts.$n↵Do men ever stop doing things like↵that, no matter how old they get?
+    [IM0002-0121] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: ちょっと聞いてよ…、↵学校で、未だにスカートめくりを↵する男子がいるのよ。$n↵男はいくつになっても、そんな↵バカみたいな事するのかしら？ | EN: Come to think of it, the radio↵reception has been bad lately.$n↵Whenever it happens, I hear↵these unfamiliar foreign voices↵shouting, and it's a bit scary.
+first reviewer says (misaligned, confidence high): JP: I'm worried about my skin breakouts; the school nurse says they'll go away when I grow up. EN is the radio-reception line.
+first reviewer's suggested English: I'm worried about the breakouts↵on my face. The school nurse says↵they'll go away when I grow up.$n...I wonder if that's true.
+
+=== FINDING 9 ===
+id: IM0002-0121    kind: Conversation    scene: IM0002 話題をふる    speaker: Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+rows before it:
+    [IM0002-0119] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 私、顔の肌荒れが気になるの。↵保健室の先生は、大人になったら↵消えるからって。…本当かなあ。 | EN: Come to think of it, the radio↵reception has been bad lately.$n↵Whenever it happens, I hear↵these unfamiliar foreign voices↵shouting, and it's a bit scary.
+    [IM0002-0120] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 聞いて下さいよ…、↵学校で、未だにスカートめくりを↵する男子がいるんです。$n↵男はいくつになっても、↵そんな事するんですか？ | EN: Listen to this...↵There are still boys at school↵who flip up girls' skirts.$n↵Do men ever stop doing things like↵that, no matter how old they get?
+THE ROW:
+    JP: ちょっと聞いてよ…、↵学校で、未だにスカートめくりを↵する男子がいるのよ。$n↵男はいくつになっても、そんな↵バカみたいな事するのかしら？
+    EN: Come to think of it, the radio↵reception has been bad lately.$n↵Whenever it happens, I hear↵these unfamiliar foreign voices↵shouting, and it's a bit scary.
+rows after it:
+    [IM0002-0122] Hikari -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: そういえば、最近ラジオの入りが↵悪いんです。$n↵そういう時決まって、耳慣れない↵外国語でけたたましい声が聞こえて、↵何だか怖いんですよ。 | EN: Come to think of it, the radio↵reception has been poor lately.$n↵Whenever that happens, I↵always hear shrill voices$n↵in some unfamiliar foreign↵language, and it's scary.
+    [IM0002-0123] Hikari -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: そういえば最近ラジオの入りが↵悪いの。$n↵そういう時決まって耳慣れない↵外国語でけたたましい声が聞こえて、↵何だか怖いのよ。 | EN: Come to think of it, the radio↵reception has been poor lately.$n↵Whenever that happens, I↵always hear shrill voices$n↵in some unfamiliar foreign↵language, and it's scary.
+first reviewer says (misaligned, confidence high): JP: there are still boys at school who flip skirts; do men keep doing such stupid things at any age? EN is the radio-reception line.
+first reviewer's suggested English: Listen to this... There are still↵boys at school who flip up↵girls' skirts.$n↵Do guys keep doing stupid stuff↵like that no matter how old↵they get?
+
+=== FINDING 10 ===
+id: IM0002-0164b    kind: Conversation    scene: IM0002 話題をふる    speaker: Shinji -> Maya
+rows before it:
+    [IM0002-0163] Pen Pen -> anyone | JP: グワッ。$m↵ペンペンは、何かを伝えたいようだ。 | EN: Quack.$m↵Pen-Pen seems to want to tell↵you something.
+    [IM0002-0164a] Shinji -> Misato / Fuyutsuki / Ritsuko / Hyuga / Aoba / Kaji | JP: そういえば…、↵この間、冷凍庫に納豆が↵入ってるの見たんですけど…。$n↵ミサトさんのペンギンが凍らせて↵食べてるみたいなんです。↵なんかすごいですよね…？ | EN: Um...↵there's something I'd like to ask.
+THE ROW:
+    JP: そういえば…、↵この間、冷凍庫に納豆が↵入ってるの見たんですけど…。$n↵ミサトさんのペンギンが凍らせて↵食べてるみたいなんです。↵なんかすごいですよね…？
+    EN: Yesterday,↵what were you doing?
+rows after it:
+    [IM0002-0165a] Shinji -> Misato / Fuyutsuki / Maya / Hyuga | JP: 全然関係ないんですけど、↵風邪の治療は内科よりも↵耳鼻科の方がいいらしいですね。 | EN: Um...↵there's something I'd like to ask.
+    [IM0002-0165b] Shinji -> Ritsuko / Aoba / Kaji | JP: 全然関係ないんですけど、↵風邪の治療は内科よりも↵耳鼻科の方がいいらしいですね。 | EN: Yesterday,↵what were you doing?
+first reviewer says (misaligned, confidence high): JP: natto in the freezer, Misato's penguin freezes and eats it. EN asks what the listener did yesterday.
+first reviewer's suggested English: By the way... I saw natto in↵the freezer the other day...$n↵Misato's penguin seems to↵freeze it and eat it.↵Pretty amazing, huh...?
+
+=== FINDING 11 ===
+id: IM0002-0165b    kind: Conversation    scene: IM0002 話題をふる    speaker: Shinji -> Ritsuko / Aoba / Kaji
+rows before it:
+    [IM0002-0164b] Shinji -> Maya | JP: そういえば…、↵この間、冷凍庫に納豆が↵入ってるの見たんですけど…。$n↵ミサトさんのペンギンが凍らせて↵食べてるみたいなんです。↵なんかすごいですよね…？ | EN: Yesterday,↵what were you doing?
+    [IM0002-0165a] Shinji -> Misato / Fuyutsuki / Maya / Hyuga | JP: 全然関係ないんですけど、↵風邪の治療は内科よりも↵耳鼻科の方がいいらしいですね。 | EN: Um...↵there's something I'd like to ask.
+THE ROW:
+    JP: 全然関係ないんですけど、↵風邪の治療は内科よりも↵耳鼻科の方がいいらしいですね。
+    EN: Yesterday,↵what were you doing?
+rows after it:
+    [IM0002-0166a] Shinji -> Shinji / Asuka / Hikari | JP: 全然関係ないけど、↵風邪の治療は内科よりも↵耳鼻科の方がいいらしいね…。 | EN: Yesterday... I was wondering↵what you were doing...
+    [IM0002-0166b] Shinji -> Rei / Gendo / Toji / Kensuke / Kaworu / Pen Pen | JP: 全然関係ないけど、↵風邪の治療は内科よりも↵耳鼻科の方がいいらしいね…。 | EN: Hey,↵there's something I want to ask.
+first reviewer says (misaligned, confidence high): JP: an ENT doctor is apparently better than internal medicine for colds. EN asks what the listener did yesterday.
+first reviewer's suggested English: Totally unrelated, but apparently↵an ENT doctor is better than↵a GP for treating colds.
+
+=== FINDING 12 ===
+id: IM0002-0166a    kind: Conversation    scene: IM0002 話題をふる    speaker: Shinji -> Shinji / Asuka / Hikari
+rows before it:
+    [IM0002-0165a] Shinji -> Misato / Fuyutsuki / Maya / Hyuga | JP: 全然関係ないんですけど、↵風邪の治療は内科よりも↵耳鼻科の方がいいらしいですね。 | EN: Um...↵there's something I'd like to ask.
+    [IM0002-0165b] Shinji -> Ritsuko / Aoba / Kaji | JP: 全然関係ないんですけど、↵風邪の治療は内科よりも↵耳鼻科の方がいいらしいですね。 | EN: Yesterday,↵what were you doing?
+THE ROW:
+    JP: 全然関係ないけど、↵風邪の治療は内科よりも↵耳鼻科の方がいいらしいね…。
+    EN: Yesterday... I was wondering↵what you were doing...
+rows after it:
+    [IM0002-0166b] Shinji -> Rei / Gendo / Toji / Kensuke / Kaworu / Pen Pen | JP: 全然関係ないけど、↵風邪の治療は内科よりも↵耳鼻科の方がいいらしいね…。 | EN: Hey,↵there's something I want to ask.
+    [IM0002-0167a] Shinji -> Misato / Fuyutsuki / Hyuga | JP: そういえば、↵カレーを作りすぎたときって、↵どうします？$n↵カレーパン、カレーうどん、↵カレーチャーハンって↵しばらくカレー味が続きますよね。 | EN: Yesterday,↵what were you doing?
+first reviewer says (misaligned, confidence high): JP: (casual) an ENT is apparently better for colds. EN asks what the listener did yesterday.
+first reviewer's suggested English: Totally unrelated, but↵an ENT is better than a GP↵for colds, apparently...
+
+=== FINDING 13 ===
+id: IM0002-0167a    kind: Conversation    scene: IM0002 話題をふる    speaker: Shinji -> Misato / Fuyutsuki / Hyuga
+rows before it:
+    [IM0002-0166a] Shinji -> Shinji / Asuka / Hikari | JP: 全然関係ないけど、↵風邪の治療は内科よりも↵耳鼻科の方がいいらしいね…。 | EN: Yesterday... I was wondering↵what you were doing...
+    [IM0002-0166b] Shinji -> Rei / Gendo / Toji / Kensuke / Kaworu / Pen Pen | JP: 全然関係ないけど、↵風邪の治療は内科よりも↵耳鼻科の方がいいらしいね…。 | EN: Hey,↵there's something I want to ask.
+THE ROW:
+    JP: そういえば、↵カレーを作りすぎたときって、↵どうします？$n↵カレーパン、カレーうどん、↵カレーチャーハンって↵しばらくカレー味が続きますよね。
+    EN: Yesterday,↵what were you doing?
+rows after it:
+    [IM0002-0167b] Shinji -> Ritsuko / Maya / Aoba / Kaji | JP: そういえば、↵カレーを作りすぎたときって、↵どうします？$n↵カレーパン、カレーうどん、↵カレーチャーハンって↵しばらくカレー味が続きますよね。 | EN: Um...↵there's something I'd like to ask.
+    [IM0002-0168a] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Pen Pen | JP: ねえ、カレーを↵作りすぎたときってどうする？$n↵とりあえず、うどんにしたりパンに↵つけたりして何とか食べるんだけど↵もっといいアレンジ法ないかな？ | EN: Hey,↵there's something I want to ask.
+first reviewer says (misaligned, confidence high): JP: what do you do when you make too much curry. EN asks what the listener did yesterday.
+first reviewer's suggested English: By the way, what do you do when↵you make too much curry?$n↵Curry bread, curry udon,↵curry fried rice... it's curry↵flavor for days, isn't it?
+
+=== FINDING 14 ===
+id: IM0002-0168b    kind: Conversation    scene: IM0002 話題をふる    speaker: Shinji -> Kensuke / Kaworu
+rows before it:
+    [IM0002-0167b] Shinji -> Ritsuko / Maya / Aoba / Kaji | JP: そういえば、↵カレーを作りすぎたときって、↵どうします？$n↵カレーパン、カレーうどん、↵カレーチャーハンって↵しばらくカレー味が続きますよね。 | EN: Um...↵there's something I'd like to ask.
+    [IM0002-0168a] Shinji -> Shinji / Asuka / Rei / Gendo / Hikari / Toji / Pen Pen | JP: ねえ、カレーを↵作りすぎたときってどうする？$n↵とりあえず、うどんにしたりパンに↵つけたりして何とか食べるんだけど↵もっといいアレンジ法ないかな？ | EN: Hey,↵there's something I want to ask.
+THE ROW:
+    JP: ねえ、カレーを↵作りすぎたときってどうする？$n↵とりあえず、うどんにしたりパンに↵つけたりして何とか食べるんだけど↵もっといいアレンジ法ないかな？
+    EN: Yesterday... I was wondering↵what you were doing...
+rows after it:
+    [IM0002-0169] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 近所でネルフのビルの新築が↵始まって、昼も夜も工事の音が↵うるさくてしかたないですよ。 | EN: They've started building↵a new NERV facility in my$n↵neighborhood, and the construction↵noise is unbearable...
+    [IM0002-0170a] Shinji -> Shinji / Asuka / Gendo / Hikari / Kensuke / Kaworu | JP: 近所でネルフのビルの新築が↵始まって、昼も夜も工事の音が↵うるさくてさ…。 | EN: Hey,↵there's something I want to ask.
+first reviewer says (misaligned, confidence high): JP: what do you do with too much curry; is there a better way? EN asks what the listener did yesterday.
+first reviewer's suggested English: Hey, what do you do when you↵make too much curry?$n↵I get through it with udon or↵bread, but is there a better↵way to use it up?
+
+=== FINDING 15 ===
+id: IM0002-0170b    kind: Conversation    scene: IM0002 話題をふる    speaker: Shinji -> Rei / Toji / Pen Pen
+rows before it:
+    [IM0002-0169] Shinji -> Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 近所でネルフのビルの新築が↵始まって、昼も夜も工事の音が↵うるさくてしかたないですよ。 | EN: They've started building↵a new NERV facility in my$n↵neighborhood, and the construction↵noise is unbearable...
+    [IM0002-0170a] Shinji -> Shinji / Asuka / Gendo / Hikari / Kensuke / Kaworu | JP: 近所でネルフのビルの新築が↵始まって、昼も夜も工事の音が↵うるさくてさ…。 | EN: Hey,↵there's something I want to ask.
+THE ROW:
+    JP: 近所でネルフのビルの新築が↵始まって、昼も夜も工事の音が↵うるさくてさ…。
+    EN: Yesterday... I was wondering↵what you were doing...
+rows after it:
+    [IM0002-0171a] Shinji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: そういえば…、↵この間冷凍庫に納豆が↵入ってるの見たんだ。$n↵どうやら、↵ペンペンが凍らせてから↵食べてるみたいでさ。 | EN: Hey,↵there's something I want to ask.
+    [IM0002-0171b] Shinji -> Gendo | JP: そういえば…、↵この間冷凍庫に納豆が↵入ってるの見たんだ。$n↵どうやら、↵ペンペンが凍らせてから↵食べてるみたいでさ。 | EN: Yesterday... I was wondering↵what you were doing...
+first reviewer says (misaligned, confidence high): JP: new NERV building nearby, construction noisy day and night. EN asks what the listener did yesterday.
+first reviewer's suggested English: They've started building a new↵NERV facility near me, and the↵construction's noisy day and night...
+
+=== FINDING 16 ===
+id: IM0002-0171b    kind: Conversation    scene: IM0002 話題をふる    speaker: Shinji -> Gendo
+rows before it:
+    [IM0002-0170b] Shinji -> Rei / Toji / Pen Pen | JP: 近所でネルフのビルの新築が↵始まって、昼も夜も工事の音が↵うるさくてさ…。 | EN: Yesterday... I was wondering↵what you were doing...
+    [IM0002-0171a] Shinji -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: そういえば…、↵この間冷凍庫に納豆が↵入ってるの見たんだ。$n↵どうやら、↵ペンペンが凍らせてから↵食べてるみたいでさ。 | EN: Hey,↵there's something I want to ask.
+THE ROW:
+    JP: そういえば…、↵この間冷凍庫に納豆が↵入ってるの見たんだ。$n↵どうやら、↵ペンペンが凍らせてから↵食べてるみたいでさ。
+    EN: Yesterday... I was wondering↵what you were doing...
+rows after it:
+    [IM0002-0172a] Asuka -> Gendo / Fuyutsuki / Hyuga / Aoba | JP: ゴミの分類なんて、↵面倒でやんなっちゃう！$n↵…こっち来るまで、↵そんな事した事なかったし…。 | EN: Excuse me, but there is↵something I'd like to ask...
+    [IM0002-0172b] Asuka -> Ritsuko / Maya / Kaji | JP: ゴミの分類なんて、↵面倒でやんなっちゃう！$n↵…こっち来るまで、↵そんな事した事なかったし…。 | EN: What were you doing yesterday?
+first reviewer says (misaligned, confidence high): JP: natto in the freezer, Pen Pen seems to freeze it before eating. EN asks what the listener did yesterday.
+first reviewer's suggested English: By the way... I saw natto↵in the freezer the other day.$n↵Looks like Pen Pen↵freezes it before↵eating it.
+
+=== FINDING 17 ===
+id: IM0002-0172b    kind: Conversation    scene: IM0002 話題をふる    speaker: Asuka -> Ritsuko / Maya / Kaji
+rows before it:
+    [IM0002-0171b] Shinji -> Gendo | JP: そういえば…、↵この間冷凍庫に納豆が↵入ってるの見たんだ。$n↵どうやら、↵ペンペンが凍らせてから↵食べてるみたいでさ。 | EN: Yesterday... I was wondering↵what you were doing...
+    [IM0002-0172a] Asuka -> Gendo / Fuyutsuki / Hyuga / Aoba | JP: ゴミの分類なんて、↵面倒でやんなっちゃう！$n↵…こっち来るまで、↵そんな事した事なかったし…。 | EN: Excuse me, but there is↵something I'd like to ask...
+THE ROW:
+    JP: ゴミの分類なんて、↵面倒でやんなっちゃう！$n↵…こっち来るまで、↵そんな事した事なかったし…。
+    EN: What were you doing yesterday?
+rows after it:
+    [IM0002-0173] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: ゴミの分別って、面倒！！↵今までそんなのやった事↵ないし～。 | EN: Sorting garbage is such a pain!!↵I've never had to do↵anything like that before~
+    [IM0002-0174a] Asuka -> Gendo / Aoba | JP: こないだ服に、↵ココアこぼしちゃって…。$n↵そのまま洗濯機に入れて↵放っておいたら、↵カビが生えていたんですよ。 | EN: What were you doing yesterday?
+first reviewer says (misaligned, confidence high): JP: sorting garbage is a pain; never did it before coming here. EN asks what the listener did yesterday.
+first reviewer's suggested English: Sorting garbage is such a pain!$n↵...I'd never had to do that↵before I came here...
+
+=== FINDING 18 ===
+id: IM0002-0174a    kind: Conversation    scene: IM0002 話題をふる    speaker: Asuka -> Gendo / Aoba
+rows before it:
+    [IM0002-0172b] Asuka -> Ritsuko / Maya / Kaji | JP: ゴミの分類なんて、↵面倒でやんなっちゃう！$n↵…こっち来るまで、↵そんな事した事なかったし…。 | EN: What were you doing yesterday?
+    [IM0002-0173] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: ゴミの分別って、面倒！！↵今までそんなのやった事↵ないし～。 | EN: Sorting garbage is such a pain!!↵I've never had to do↵anything like that before~
+THE ROW:
+    JP: こないだ服に、↵ココアこぼしちゃって…。$n↵そのまま洗濯機に入れて↵放っておいたら、↵カビが生えていたんですよ。
+    EN: What were you doing yesterday?
+rows after it:
+    [IM0002-0174b] Asuka -> Fuyutsuki / Ritsuko / Maya / Hyuga / Kaji | JP: こないだ服に、↵ココアこぼしちゃって…。$n↵そのまま洗濯機に入れて↵放っておいたら、↵カビが生えていたんですよ。 | EN: Excuse me, but there is↵something I'd like to ask...
+    [IM0002-0175a] Asuka -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu | JP: こないだ服にココアこぼしちゃって、↵そのまんま洗濯機に入れて放って↵おいたら、カビが生えてたのよ。$n↵信じらんないっ！ | EN: Say, there's something↵I want to ask.
+first reviewer says (misaligned, confidence high): JP: cocoa spilled on clothes left in the washer went moldy. EN asks what the listener did yesterday.
+first reviewer's suggested English: I spilled cocoa on my clothes↵the other day...$n↵I left them in the washing↵machine, and they grew mold.
+
+=== FINDING 19 ===
+id: IM0002-0175b    kind: Conversation    scene: IM0002 話題をふる    speaker: Asuka -> Misato / Pen Pen
+rows before it:
+    [IM0002-0174b] Asuka -> Fuyutsuki / Ritsuko / Maya / Hyuga / Kaji | JP: こないだ服に、↵ココアこぼしちゃって…。$n↵そのまま洗濯機に入れて↵放っておいたら、↵カビが生えていたんですよ。 | EN: Excuse me, but there is↵something I'd like to ask...
+    [IM0002-0175a] Asuka -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu | JP: こないだ服にココアこぼしちゃって、↵そのまんま洗濯機に入れて放って↵おいたら、カビが生えてたのよ。$n↵信じらんないっ！ | EN: Say, there's something↵I want to ask.
+THE ROW:
+    JP: こないだ服にココアこぼしちゃって、↵そのまんま洗濯機に入れて放って↵おいたら、カビが生えてたのよ。$n↵信じらんないっ！
+    EN: What were you doing yesterday?
+rows after it:
+    [IM0002-0176a] Asuka -> Gendo / Ritsuko / Maya / Aoba / Kaji | JP: ゆうべは蚊が多くて、↵もう最悪だったんですよ。$n↵おかげで一晩中格闘して…。↵ほら、ここも、こんなところにまで↵跡が残ってるでしょう？ | EN: Excuse me, but there is↵something I'd like to ask...
+    [IM0002-0176b] Asuka -> Fuyutsuki / Hyuga | JP: ゆうべは蚊が多くて、↵もう最悪だったんですよ。$n↵おかげで一晩中格闘して…。↵ほら、ここも、こんなところにまで↵跡が残ってるでしょう？ | EN: What were you doing yesterday?
+first reviewer says (misaligned, confidence high): JP: cocoa spilled on clothes left in the washer went moldy; unbelievable. EN asks what the listener did yesterday.
+first reviewer's suggested English: I spilled cocoa on my clothes,↵left them in the washer, and↵they went moldy.$n↵Unbelievable!
+
+=== FINDING 20 ===
+id: IM0002-0176b    kind: Conversation    scene: IM0002 話題をふる    speaker: Asuka -> Fuyutsuki / Hyuga
+rows before it:
+    [IM0002-0175b] Asuka -> Misato / Pen Pen | JP: こないだ服にココアこぼしちゃって、↵そのまんま洗濯機に入れて放って↵おいたら、カビが生えてたのよ。$n↵信じらんないっ！ | EN: What were you doing yesterday?
+    [IM0002-0176a] Asuka -> Gendo / Ritsuko / Maya / Aoba / Kaji | JP: ゆうべは蚊が多くて、↵もう最悪だったんですよ。$n↵おかげで一晩中格闘して…。↵ほら、ここも、こんなところにまで↵跡が残ってるでしょう？ | EN: Excuse me, but there is↵something I'd like to ask...
+THE ROW:
+    JP: ゆうべは蚊が多くて、↵もう最悪だったんですよ。$n↵おかげで一晩中格闘して…。↵ほら、ここも、こんなところにまで↵跡が残ってるでしょう？
+    EN: What were you doing yesterday?
+rows after it:
+    [IM0002-0177] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: ゆうべは蚊が多くてもう最悪。↵刺された跡、ひどいでしょー。 | EN: Last night was awful, so many↵mosquitoes! Look at these↵bites. Aren't they awful?!
+    [IM0002-0178] Asuka -> Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: ネルフの空調寒すぎません？↵風邪引きそうだし、↵何より乾燥してお肌に悪いですよ。 | EN: Isn't NERVs air conditioning↵way too cold? It feels like↵I'm going to catch a cold.$n↵On top of that, the dryness is↵really terrible for your skin...
+first reviewer says (misaligned, confidence high): JP: lots of mosquitoes last night, fought them all night, look at the bites. EN asks what the listener did yesterday.
+first reviewer's suggested English: There were so many mosquitoes↵last night, it was awful.$n↵I fought them all night...↵Look, I've got bites even↵in places like this, see?
+
+=== FINDING 21 ===
+id: IM0002-0181    kind: Conversation    scene: IM0002 話題をふる    speaker: Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen
+rows before it:
+    [IM0002-0179] Asuka -> Shinji / Asuka / Rei / Misato / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: ネルフの空調寒すぎ。↵風邪引いちゃうわ。↵乾燥してて、肌にも最悪…。 | EN: The AC at NERV is freezing! I'm↵going to end up sick. And it's so↵dry, it's going to ruin my skin!
+    [IM0002-0180] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 先週の夕立の後に出来た虹、↵とても綺麗だった…。 | EN: I had my palm read at school.$n↵Apparently, I'm destined to↵have a life of ups and downs.
+THE ROW:
+    JP: 先週の夕立の後に出来た虹、↵とても綺麗だったわ…。
+    EN: Yesterday,↵what were you doing?
+rows after it:
+    [IM0002-0182] Rei -> Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji | JP: 家の壁に、ヤモリがいつも↵いるんです。$n↵照明に寄ってくる虫を、↵捕食しているんです。 | EN: There is always a gecko on↵the wall of my house.$n↵It's preying on the insects↵that are drawn to the lights.
+    [IM0002-0183] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 家の壁に、ヤモリがいつもいるわ。$n↵照明に寄ってくる虫を、↵捕食しているのね。 | EN: There is always a gecko↵on my wall.$nEating the bugs that↵gather at the light.
+first reviewer says (misaligned, confidence high): JP: the rainbow after last week's evening shower was very beautiful. EN asks what the listener did yesterday.
+first reviewer's suggested English: The rainbow after last week's↵evening shower was very↵beautiful...
+
+=== FINDING 22 ===
+id: IM0002-0185a    kind: Conversation    scene: IM0002 話題をふる    speaker: Misato -> Shinji / Hikari / Kensuke
+rows before it:
+    [IM0002-0183] Rei -> Shinji / Asuka / Rei / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 家の壁に、ヤモリがいつもいるわ。$n↵照明に寄ってくる虫を、↵捕食しているのね。 | EN: There is always a gecko↵on my wall.$nEating the bugs that↵gather at the light.
+    [IM0002-0184] Misato -> Gendo / Fuyutsuki | JP: ああそういえば、↵また風邪が流行しそうですよ、↵お気を付け下さい。 | EN: Oh, by the way,↵it looks like colds are going↵ around again,$n↵so please be careful.
+THE ROW:
+    JP: ねえ知ってるかしら？↵また風邪が流行しそうよ、↵あなたも気を付けなさい。
+    EN: I always pass this couple on my↵way to work, and it's kind of↵annoying. Showing off like that!
+rows after it:
+    [IM0002-0185b] Misato -> Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Toji / Kaworu / Pen Pen | JP: ねえ知ってるかしら？↵また風邪が流行しそうよ、↵あなたも気を付けなさい。 | EN: There's a couple I always↵pass on my way to work,$n↵and it's so annoying.↵They're always flaunting it!
+    [IM0002-0186] Misato -> Gendo / Fuyutsuki | JP: そういえば、↵割とお金の事にはきっちりして↵いらっしゃるんですよね…。$n↵毎月のローンの返済、↵誰かかわってくれないかしら…。 | EN: Come to think of it,↵you're pretty meticulous↵about money, aren't ya...?$n↵Man, I wish someone would pay↵off my monthly loans for me...
+first reviewer says (misaligned, confidence high): JP: colds are going around again, you be careful too. EN is the annoying-couple line.
+first reviewer's suggested English: Hey, did you know? Looks like↵colds are going around again.↵You be careful too.
+
+=== FINDING 23 ===
+id: IM0002-0187b    kind: Conversation    scene: IM0002 話題をふる    speaker: Misato -> Rei / Maya / Hyuga / Pen Pen
+rows before it:
+    [IM0002-0186] Misato -> Gendo / Fuyutsuki | JP: そういえば、↵割とお金の事にはきっちりして↵いらっしゃるんですよね…。$n↵毎月のローンの返済、↵誰かかわってくれないかしら…。 | EN: Come to think of it,↵you're pretty meticulous↵about money, aren't ya...?$n↵Man, I wish someone would pay↵off my monthly loans for me...
+    [IM0002-0187a] Misato -> Shinji / Asuka / Ritsuko / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu | JP: あーぁ…。↵毎月のローンの返済、↵誰かかわってくれないかしら…。 | EN: There's a couple I always↵pass on my way to work,$n↵and it's so annoying.↵They're always flaunting it!
+THE ROW:
+    JP: あーぁ…。↵毎月のローンの返済、↵誰かかわってくれないかしら…。
+    EN: I always pass this couple on my↵way to work, and it's kind of↵annoying. Showing off like that!
+rows after it:
+    [IM0002-0188a] Misato -> Gendo | JP: 通勤途中で、いつもすれ違う↵カップルがいるんですよ。$n↵見ていて、ああ平和だなーって↵思うんですけど…。↵こんな話はお好きじゃないですか？ | EN: I always pass this couple on↵my way to work.$n↵Looking at them, I think, 'Ah,↵how peaceful,' but...↵do you not like this kind of talk?
+    [IM0002-0188b] Misato -> Fuyutsuki | JP: 通勤途中で、いつもすれ違う↵カップルがいるんですよ。$n↵見ていて、ああ平和だなーって↵思うんですけど…。↵こんな話はお好きじゃないですか？ | EN: There's a couple I always pass↵on my way to work.$n↵Watching them makes me feel so↵at peace...↵Are you not fond of such stories?
+first reviewer says (misaligned, confidence high): JP: I wish someone would take over my monthly loan payments. EN is the annoying-couple line.
+first reviewer's suggested English: Ugh... I wish someone would↵take over my monthly↵loan payments...
+
+=== FINDING 24 ===
+id: IM0002-0191b    kind: Conversation    scene: IM0002 話題をふる    speaker: Misato -> Aoba / Kaji / Toji
+rows before it:
+    [IM0002-0190b] Misato -> Fuyutsuki | JP: 部屋のあちこちから、↵カサコソ音が聞こえるんですけど。↵やっぱり、ゴキブリですかねぇ？ | EN: I can hear rustling noises coming↵from all over the room.↵I wonder if it's cockroaches$nafter all?
+    [IM0002-0191a] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Hikari / Kensuke / Kaworu / Pen Pen | JP: 部屋のあちこちから↵カサコソ音が聞こえるのよね…。↵多分ゴキブリだと思うけど…。 | EN: There's a couple I always↵pass on my way to work,$n↵and it's so annoying.↵They're always flaunting it!
+THE ROW:
+    JP: 部屋のあちこちから↵カサコソ音が聞こえるのよね…。↵多分ゴキブリだと思うけど…。
+    EN: I always pass this couple on my↵way to work, and it's kind of↵annoying. Showing off like that!
+rows after it:
+    [IM0002-0192] Misato -> Gendo / Fuyutsuki | JP: またダイエット失敗しちゃって…。↵やっぱりビール党は↵サウナに入るべきですかね…？ | EN: I failed my diet again...↵I guess a beer lover like me↵needs to hit the sauna...?
+    [IM0002-0193] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: またダイエット失敗だわ…。↵やっぱ、サウナに↵入るべきだったかしら…？ | EN: Another failed diet...↵Maybe I should have gone↵to the sauna after all...?
+first reviewer says (misaligned, confidence high): JP: rustling all over my room, probably cockroaches. EN is the annoying-couple line.
+first reviewer's suggested English: I keep hearing rustling all over↵my room... I bet it's↵cockroaches...
+
+=== FINDING 25 ===
+id: IM0002-0194a    kind: Conversation    scene: IM0002 話題をふる    speaker: Gendo -> Shinji / Kaji / Kensuke
+rows before it:
+    [IM0002-0192] Misato -> Gendo / Fuyutsuki | JP: またダイエット失敗しちゃって…。↵やっぱりビール党は↵サウナに入るべきですかね…？ | EN: I failed my diet again...↵I guess a beer lover like me↵needs to hit the sauna...?
+    [IM0002-0193] Misato -> Shinji / Asuka / Rei / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: またダイエット失敗だわ…。↵やっぱ、サウナに↵入るべきだったかしら…？ | EN: Another failed diet...↵Maybe I should have gone↵to the sauna after all...?
+THE ROW:
+    JP: 自宅に戻るペースが、↵どんどん落ちてきている。↵…別にかまわんが。
+    EN: What were you doing yesterday?
+rows after it:
+    [IM0002-0194b] Gendo -> Asuka / Rei / Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kaworu / Pen Pen | JP: 自宅に戻るペースが、↵どんどん落ちてきている。↵…別にかまわんが。 | EN: ...There is something↵I wish to confirm.
+    [IM0002-0195a] Gendo -> Shinji / Rei / Misato / Gendo / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 水没地区の財産に関する↵法整備が急がれているようだ…。$n↵最近横行している、↵違法サルベージのせいだな…。 | EN: ...There is something↵I wish to confirm.
+first reviewer says (misaligned, confidence high): JP: I go home less and less often; not that it matters. EN asks what the listener did yesterday.
+first reviewer's suggested English: I return home less and less↵often. ...Not that it matters.
+
+=== FINDING 26 ===
+id: IM0002-0195b    kind: Conversation    scene: IM0002 話題をふる    speaker: Gendo -> Asuka / Fuyutsuki
+rows before it:
+    [IM0002-0194b] Gendo -> Asuka / Rei / Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kaworu / Pen Pen | JP: 自宅に戻るペースが、↵どんどん落ちてきている。↵…別にかまわんが。 | EN: ...There is something↵I wish to confirm.
+    [IM0002-0195a] Gendo -> Shinji / Rei / Misato / Gendo / Ritsuko / Maya / Hyuga / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu / Pen Pen | JP: 水没地区の財産に関する↵法整備が急がれているようだ…。$n↵最近横行している、↵違法サルベージのせいだな…。 | EN: ...There is something↵I wish to confirm.
+THE ROW:
+    JP: 水没地区の財産に関する↵法整備が急がれているようだ…。$n↵最近横行している、↵違法サルベージのせいだな…。
+    EN: What were you doing yesterday?
+rows after it:
+    [IM0002-0196a] Gendo -> Shinji / Asuka / Gendo / Fuyutsuki / Ritsuko / Hyuga / Aoba / Kaji / Kensuke / Kaworu / Pen Pen | JP: 湿気たホコリの匂いだ。↵…今夜は蒸すな。 | EN: ...There is something↵I wish to confirm.
+    [IM0002-0196b] Gendo -> Rei / Misato / Maya / Hikari / Toji | JP: 湿気たホコリの匂いだ。↵…今夜は蒸すな。 | EN: What were you doing yesterday?
+first reviewer says (misaligned, confidence high): JP: property laws for submerged districts rushed because of illegal salvage. EN asks what the listener did yesterday.
+first reviewer's suggested English: Laws on property in the submerged↵districts are being rushed...$n↵Because of the illegal salvage↵that has been rampant lately...
+
+=== FINDING 27 ===
+id: IM0002-0196b    kind: Conversation    scene: IM0002 話題をふる    speaker: Gendo -> Rei / Misato / Maya / Hikari / Toji
+rows before it:
+    [IM0002-0195b] Gendo -> Asuka / Fuyutsuki | JP: 水没地区の財産に関する↵法整備が急がれているようだ…。$n↵最近横行している、↵違法サルベージのせいだな…。 | EN: What were you doing yesterday?
+    [IM0002-0196a] Gendo -> Shinji / Asuka / Gendo / Fuyutsuki / Ritsuko / Hyuga / Aoba / Kaji / Kensuke / Kaworu / Pen Pen | JP: 湿気たホコリの匂いだ。↵…今夜は蒸すな。 | EN: ...There is something↵I wish to confirm.
+THE ROW:
+    JP: 湿気たホコリの匂いだ。↵…今夜は蒸すな。
+    EN: What were you doing yesterday?
+rows after it:
+    [IM0002-0197a] Gendo -> Shinji / Asuka / Rei / Misato / Gendo / Fuyutsuki / Maya / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu | JP: 似たような内容の意見書ばかり↵手元に来る…。↵思う事は、皆同じだな。 | EN: ...There is something↵I wish to confirm.
+    [IM0002-0197b] Gendo -> Ritsuko / Hyuga / Pen Pen | JP: 似たような内容の意見書ばかり↵手元に来る…。↵思う事は、皆同じだな。 | EN: What were you doing yesterday?
+first reviewer says (misaligned, confidence high): JP: the smell of damp dust; it will be humid tonight. EN asks what the listener did yesterday.
+first reviewer's suggested English: The smell of damp dust.↵...It will be humid tonight.
+
+=== FINDING 28 ===
+id: IM0002-0197b    kind: Conversation    scene: IM0002 話題をふる    speaker: Gendo -> Ritsuko / Hyuga / Pen Pen
+rows before it:
+    [IM0002-0196b] Gendo -> Rei / Misato / Maya / Hikari / Toji | JP: 湿気たホコリの匂いだ。↵…今夜は蒸すな。 | EN: What were you doing yesterday?
+    [IM0002-0197a] Gendo -> Shinji / Asuka / Rei / Misato / Gendo / Fuyutsuki / Maya / Aoba / Kaji / Hikari / Toji / Kensuke / Kaworu | JP: 似たような内容の意見書ばかり↵手元に来る…。↵思う事は、皆同じだな。 | EN: ...There is something↵I wish to confirm.
+THE ROW:
+    JP: 似たような内容の意見書ばかり↵手元に来る…。↵思う事は、皆同じだな。
+    EN: What were you doing yesterday?
+rows after it:
+    [IM0002-0198a] Gendo -> Shinji / Asuka / Rei / Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Kaji / Hikari / Toji / Kensuke / Pen Pen | JP: 最初の設計見通しが悪かったせいで、↵ネルフ施設内は、まるで迷路だ。↵無計画に増築が重ねられた結果だな。 | EN: ...There is something↵I wish to confirm.
+    [IM0002-0198b] Gendo -> Gendo / Aoba / Kaworu | JP: 最初の設計見通しが悪かったせいで、↵ネルフ施設内は、まるで迷路だ。↵無計画に増築が重ねられた結果だな。 | EN: What were you doing yesterday?
+first reviewer says (misaligned, confidence high): JP: I keep receiving similar written opinions; everyone thinks alike. EN asks what the listener did yesterday.
+first reviewer's suggested English: I keep receiving petitions that↵all say much the same thing...↵Everyone thinks alike.
+
+=== FINDING 29 ===
+id: IM0002-0198b    kind: Conversation    scene: IM0002 話題をふる    speaker: Gendo -> Gendo / Aoba / Kaworu
+rows before it:
+    [IM0002-0197b] Gendo -> Ritsuko / Hyuga / Pen Pen | JP: 似たような内容の意見書ばかり↵手元に来る…。↵思う事は、皆同じだな。 | EN: What were you doing yesterday?
+    [IM0002-0198a] Gendo -> Shinji / Asuka / Rei / Misato / Fuyutsuki / Ritsuko / Maya / Hyuga / Kaji / Hikari / Toji / Kensuke / Pen Pen | JP: 最初の設計見通しが悪かったせいで、↵ネルフ施設内は、まるで迷路だ。↵無計画に増築が重ねられた結果だな。 | EN: ...There is something↵I wish to confirm.
+THE ROW:
+    JP: 最初の設計見通しが悪かったせいで、↵ネルフ施設内は、まるで迷路だ。↵無計画に増築が重ねられた結果だな。
+    EN: What were you doing yesterday?
+rows after it:
+    [IM0002-0199] Gendo -> anyone | JP: 国連の調停能力は、もう機能して↵いないと考えるべきだな。↵まさに、形骸化した組織だ。 | EN: We should assume the U.N. can no↵longer mediate anything.↵A hollow organization indeed.
+    [IM0002-0200a] Fuyutsuki -> Shinji / Asuka / Rei / Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kaworu / Pen Pen | JP: …そういえば、友人の命日が↵近いんだ。$n↵…暇を取って会いに行きたいんだが。↵…今年は無理そうだな。 | EN: By the way, do you think it is↵absurd to try and find life in↵things other than organisms?$n↵Giving new life to objects↵is something that has$n↵been done continuously↵since ancient times...
+first reviewer says (misaligned, confidence high): JP: poor initial planning made NERV a maze of unplanned extensions. EN asks what the listener did yesterday.
+first reviewer's suggested English: Thanks to poor initial planning,↵NERV's facilities are a maze.↵The result of haphazard expansion.
+
+=== FINDING 30 ===
+id: IM0002-0200b    kind: Conversation    scene: IM0002 話題をふる    speaker: Fuyutsuki -> Kaji
+rows before it:
+    [IM0002-0199] Gendo -> anyone | JP: 国連の調停能力は、もう機能して↵いないと考えるべきだな。↵まさに、形骸化した組織だ。 | EN: We should assume the U.N. can no↵longer mediate anything.↵A hollow organization indeed.
+    [IM0002-0200a] Fuyutsuki -> Shinji / Asuka / Rei / Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Hikari / Toji / Kaworu / Pen Pen | JP: …そういえば、友人の命日が↵近いんだ。$n↵…暇を取って会いに行きたいんだが。↵…今年は無理そうだな。 | EN: By the way, do you think it is↵absurd to try and find life in↵things other than organisms?$n↵Giving new life to objects↵is something that has$n↵been done continuously↵since ancient times...
+THE ROW:
+    JP: …そういえば、友人の命日が↵近いんだ。$n↵…暇を取って会いに行きたいんだが。↵…今年は無理そうだな。
+    EN: I'd like you to listen to me for↵a moment. You see, I often↵think to myself...$n↵I don't believe that organisms↵destined for extinction live↵empty lives for nothing.$n↵I think their failures become↵widely known and serve as a↵legacy for the natural order.
+rows after it:
+    [IM0002-0200c] Fuyutsuki -> Kensuke | JP: …そういえば、友人の命日が↵近いんだ。$n↵…暇を取って会いに行きたいんだが。↵…今年は無理そうだな。 | EN: This might be a bit boring, but↵I wonder if you're interested↵in this kind of talk...$n↵In order to seek out the correct↵possibilities, organisms can learn$nabout possibilities and move↵forward toward them,$n↵and that is something↵that cannot be avoided...
+    [IM0002-0201] Fuyutsuki -> anyone | JP: ところで君は、生物以外のものに↵生命を見ようとするのは、↵荒唐無稽な事と思うかね。$n↵新しい生命をモノに与える事は、↵だいたい昔から連綿と↵続いている事でね…。 | EN: By the way, do you think it is↵absurd to try and find life in↵things other than organisms?$n↵Giving new life to objects↵is something that has$n↵been done continuously↵since ancient times...
+first reviewer says (misaligned, confidence high): JP: a friend's death anniversary is near; I'd like to visit but can't this year. EN is the creatures-destined-for-extinction line.
+first reviewer's suggested English: ...By the way, the anniversary of↵a friend's death is near.$n↵...I'd like to take time off to↵visit. ...Not this year, it seems.

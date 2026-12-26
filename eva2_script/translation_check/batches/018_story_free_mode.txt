@@ -1,0 +1,1041 @@
+### F065  ペナルティー暗殺３   [Free mode event]
+[F065-0004] Narration
+JP: 怪しげな黒服の男が、↵まるで誰かを探しているようだ…。
+EN: A suspicious man in black...↵He seems to be searching.
+[F065-0006] Shinji
+JP: …？▽↵あいつは…、確か前にも。
+EN: ...? He's... the same as before.
+[F065-0007] Asuka
+JP: …？▽↵今のは…、アイツだわ…。
+EN: ...? It's... him again...
+[F065-0008] Rei
+JP: …？▽↵あの男…、この間も…。
+EN: ...? That man...↵from the other day...
+[F065-0009] Misato
+JP: …？▽↵ひょっとして、この間の…。
+EN: ...? Could it be the↵one from before...?
+[F065-0010] Gendo
+JP: …？▽↵あいつか。↵性懲りもなく…。
+EN: ...? That guy. Still at it...
+[F065-0011] Fuyutsuki
+JP: …？▽↵奴は…、ゼーレの刺客だな。
+EN: ...? He's... a SEELE assassin.
+[F065-0012] Ritsuko
+JP: …？▽↵あの男…、今度は誰を…。
+EN: ...? That man...↵who's he after now...?
+[F065-0013] Maya
+JP: …？▽↵あの男が持っていたのは、↵偽造ＩＤ？↵だとしたら…。
+EN: ...? Was that man carrying↵a fake ID? If so...
+[F065-0014] Hyuga
+JP: …？▽↵待てよ、確かこの間の…。
+EN: ...? Wait, that's↵from the other day...
+[F065-0015] Aoba
+JP: …？▽↵あいつ！↵…あの男がいるという事は…。
+EN: ...? Him! If he's here, then...
+[F065-0016] Kaji
+JP: …？▽↵ゼーレの差し金か。↵もし、そうならば…。
+EN: ...? SEELE's work? If so...
+[F065-0017] Toji
+JP: …？▽↵アンニャロ…、↵また誰か狙ってるんか？
+EN: ...? That guy... is he↵targeting someone again?
+[F065-0018] Kaworu
+JP: …？▽↵あの男…、↵ゼーレが向けた人間だな…。
+EN: ...? That man...↵he's from SEELE...
+[F065-0021] Narration
+JP: 不吉な予感を感じ、$aの↵もとへ走った。
+EN: Feeling uneasy, I ran to $a.
+[F065-0025] Shinji
+JP: 一体何だよ、↵急いでるのに…。
+EN: What is it? I'm in a hurry.
+[F065-9056] Shinji
+JP: 一体何だよ、↵急いでるのに…。
+EN: And so it motivated me. 
+[F065-0026] Asuka
+JP: ちょっと、私、↵急いでるんだけど…。
+EN: Wait, I'm in a hurry.
+[F065-0027] Rei
+JP: 何かしら…？↵私、急いでるんだけど…。
+EN: What...? I'm in a hurry.
+[F065-0028] Misato
+JP: ねー、急いでるんだけど。↵何か用？
+EN: Hey, I'm in a hurry.↵Need something?
+[F065-0029] Gendo
+JP: 私は今忙しい。↵用なら、早く言え。
+EN: I'm busy now. If you↵need something, hurry.
+[F065-9055] Gendo
+JP: 私は今忙しい。↵用なら、早く言え。
+EN: It just looked that way for a↵moment. It's not actually the↵case. You've got no eye for it...
+[F065-0030] Fuyutsuki
+JP: 私は用事があるんだよ。↵話があるなら手短に頼むよ。
+EN: I have errands. Keep it short.
+[F065-0031] Ritsuko
+JP: なあに？↵私、急いでるのよ。
+EN: What? I'm in a hurry.
+[F065-0032] Maya
+JP: 私、急いでるんだけど…。↵用事なの？
+EN: I'm in a hurry. Need something?
+[F065-0033] Hyuga
+JP: まいったな、急いでるんだけど。↵何か用かな…。
+EN: Darn, I'm in a hurry.↵Something you need?
+[F065-0034] Aoba
+JP: 俺、急いでるんだけど…。↵何か話があるの？
+EN: I'm in a hurry. Got↵something to say?
+[F065-0035] Kaji
+JP: 何か用か？↵ちょっと急いでるんだが…。
+EN: Need something? I'm↵in a bit of a rush.
+[F065-0036] Hikari
+JP: 急いでるんだけど…、↵何か用なの？
+EN: I'm in a hurry. Need something?
+[F065-0037] Toji
+JP: ワシ、急いどんのや。↵何か用かいな？
+EN: I'm in a hurry. Need something?
+[F065-0038] Kensuke
+JP: 何だ、何か用？↵俺、急いでるんだけど。
+EN: What, you need something?↵I'm in a hurry.
+[F065-0039] Kaworu
+JP: ちょっと急いでるんだけど…。↵僕に何か用だったのかい？
+EN: I'm in a rush. Did you need me?
+[F065-0043] Shinji
+JP: 一体何ですか、↵僕、急いでるんですけど…。
+EN: What is it? I'm in a hurry.
+[F065-0044] Asuka
+JP: ちょっと、私、↵急いでるんですけど…。
+EN: Wait, I'm in a hurry.
+[F065-0045] Rei
+JP: 何ですか…？↵私、急いでるんですけど…。
+EN: What is it? I'm in a hurry.
+[F065-0046] Misato
+JP: あのー、私、ちょっと↵急いでるんですけど。↵何か用ですか？
+EN: Um, I'm in a hurry.↵Do you need something?
+[F065-0047] Gendo
+JP: 私は今忙しい。↵用なら、早く言え。
+EN: I'm busy now. If you↵need something, hurry.
+[F065-0048] Fuyutsuki
+JP: 私は用事があるんだよ。↵話があるなら手短に頼むよ。
+EN: I have errands. Keep it short.
+[F065-0049] Ritsuko
+JP: 何でしょうか？↵私、急いでいるんですが。
+EN: What is it? I'm in a hurry.
+[F065-9057] Ritsuko
+JP: 何でしょうか？↵私、急いでいるんですが。
+EN: R-right, I've got a lot↵of documents to take↵to the PR department...
+[F065-0050] Maya
+JP: 私、急ぐんですけど…。↵用事でしょうか？
+EN: I'm in a rush. Do↵you need something?
+[F065-0051] Hyuga
+JP: あの、急いでるんですけど。↵何か用ですかね…。
+EN: Um, I'm in a hurry.↵Need something?
+[F065-0052] Aoba
+JP: ちょっと、急いでるんですけど…。↵何か話でも…？
+EN: Wait, I'm in a hurry.↵Something to say?
+[F065-0053] Kaji
+JP: 何か用でしょうか？↵今、ちょっと急いでるんですが…。
+EN: Need something? I'm↵in a bit of a rush.
+[F065-0054] Hikari
+JP: 私、急いでるんですけど…、↵何か用ですか？
+EN: I'm in a hurry. Need something?
+[F065-0055] Toji
+JP: ワシ、急ぐんですけど…。↵何か用ですか？
+EN: I'm in a rush. Need something?
+[F065-0056] Kensuke
+JP: 何か用ですか？↵俺、急いでるんですけど。
+EN: Need something? I'm in a hurry.
+[F065-0057] Kaworu
+JP: ちょっと急いでるんですけど…。↵僕に何か用だったんですか？
+EN: I'm in a rush. Did you need me?
+[F065-0060] Shinji
+JP: その…どうしても話さないと↵いけないと思って。▽↵君の命を狙っている男がいるんだよ。
+EN: I... I had to tell you.▽↵Someone is after your life.
+[F065-0061] Asuka
+JP: その前に話を聞いて！↵アンタの命を狙ってる男がいるわ。↵今も側に。…気を付けなさいよ！
+EN: Listen to me! Someone↵is after your life.↵Even now. ...Be careful!
+[F065-0062] Rei
+JP: 命を狙われてるのよ、あなた。↵きっと、今も覗ってるわ。↵気をつけて…。
+EN: Your life is being targeted.↵He's watching. Be careful...
+[F065-0063] Misato
+JP: 急いでるところを悪かったわね。↵その前に、アンタの事、↵何者かが狙っているのよ。▽↵気を付けなさいよ。
+EN: Sorry to rush you.↵Someone is after you.▽↵Be careful.
+[F065-0064] Gendo
+JP: それは悪かったな。↵だが、何者かが↵お前の命を狙っている。
+EN: Sorry. But someone is↵targeting your life.
+[F065-0065] Fuyutsuki
+JP: そうか、では、気づいていたのかな。↵君の命が狙われている事を…。
+EN: I see. Did you know? That↵your life is being targeted.
+[F065-0066] Ritsuko
+JP: あまり出歩かない方がいいわよ。↵あなたを狙ってる人間がいるのよ。
+EN: Don't go out much.↵Someone is after you.
+[F065-0067] Maya
+JP: でも、これだけは聞いて。↵あなたを殺そうと、↵狙っている男がいるわ。
+EN: But listen. There's a↵man trying to kill you.
+[F065-0068] Hyuga
+JP: こっちも君に急用なんだよ。↵いいかい、↵君を狙っている男がいるようだ。▽↵よく、注意して行動するんだ。↵いいな。
+EN: This is urgent too. Listen,↵someone is after you.▽↵Be careful. Got it?
+[F065-0069] Aoba
+JP: そんな事より、いいか、聞け！↵お前、命を狙われてるぞ！！
+EN: Never mind that, listen!↵Someone's trying to kill you!!
+[F065-0070] Kaji
+JP: そりゃ悪かったな。↵だが、お前は命を狙われているんだ。▽↵きっと、今もつけてきているはずだ。↵気をつけろよ。
+EN: Sorry about that. But↵your life is in danger.▽↵He's following you. Watch out.
+[F065-0071] Toji
+JP: せやけどお前、狙われとるんやで。↵悠長にしとる場合やないぞ。↵ええか、気ぃつけとけよ…。
+EN: But you're being targeted.↵Don't be so relaxed.▽↵Be careful...
+[F065-0072] Kaworu
+JP: 僕も急ぎだったんだ。↵君が無事か心配だったからね。▽↵君は、命を狙われているんだ。↵ある男にね…。
+EN: I was in a hurry too.↵Worried for you.▽↵Someone is after↵your life. A man...
+[F065-0075] Shinji
+JP: その…どうしても話さないと↵いけないと思って。▽↵あなたの命を狙っている男が↵いるみたいなんです。
+EN: I... I had to tell you.▽↵Someone seems to↵be after your life.
+[F065-0076] Asuka
+JP: その前に話を聞いて！↵あなたの命を狙ってる男がいるわ。↵今も、きっと側に。▽↵…気をつけて下さいよ！
+EN: Listen to me! Someone is↵after your life. Even now.▽↵...Please be careful!
+[F065-0077] Rei
+JP: 命を狙われています。↵きっと、今も覗ってるでしょう。↵気をつけて下さい…。
+EN: Your life is being targeted.↵He's likely watching.▽↵Be careful...
+[F065-0078] Misato
+JP: 急いでるところ申し訳ありませんが、↵その前にあなたの命を↵狙っている者がいます。▽↵お気をつけて下さい。
+EN: Sorry for the rush, but↵someone is after your life.▽↵Please be careful.
+[F065-0079] Gendo
+JP: それは悪かったな。↵だが、何者かがお前の命を↵狙っている。
+EN: Sorry. But someone is↵targeting your life.
+[F065-0080] Fuyutsuki
+JP: そうか、↵では、気づいていたのかな。↵君の命が狙われている事を…。
+EN: I see. Did you know? That↵your life is being targeted.
+[F065-0081] Ritsuko
+JP: あまり出歩かない方が↵よろしいですよ。▽↵あなたを狙ってる人間が↵いるようですから。
+EN: It's best not to go out.▽↵Someone seems to be after you.
+[F065-0082] Maya
+JP: これだけはお伝えしなければと↵思いまして…。▽↵あなたを殺そうと、狙っている↵男がいるみたいなんです。
+EN: I had to tell you...▽↵There is a man trying to kill you.
+[F065-0083] Hyuga
+JP: こっちも急用なんですよ。↵いいですか、あなたを↵狙っている男がいるようですよ。▽↵よく、注意して行動して下さい。↵いいですね。
+EN: This is urgent too. Listen,↵someone is after you.▽↵Please be careful.
+[F065-0084] Aoba
+JP: そんな事より、聞いて下さい！↵命を狙われています、外出は↵控えてもらえないでしょうか。
+EN: Never mind that, listen!↵Your life is in danger,↵so please don't go out.
+[F065-0085] Kaji
+JP: そりゃ悪かったですな。↵ですが、↵命を狙われているようですよ。▽↵きっと、↵今もつけてきているはずです。↵どうか、お気をつけ下さい。
+EN: Sorry about that. But↵your life is in danger.▽↵He's following you.↵Please be careful.
+[F065-0086] Toji
+JP: せやけど、狙われとるんですよ。↵悠長にしとる場合やないですよ。↵ホンマ、気ぃつけといて下さい…。
+EN: But you're being targeted.↵Don't be so relaxed.▽↵Really, please be careful...
+[F065-0087] Kaworu
+JP: 僕もあなたに急ぎの用ですよ。↵無事か心配でしたからね。▽↵命を狙われているようです。↵ある男に…。
+EN: I'm in a hurry too.↵Worried for you.▽↵Someone is after↵your life. A man...
+[F065-0089] Shinji
+JP: …！？
+EN: ...!?
+[F065-0090] Asuka
+JP: …！？
+EN: ...!?
+[F065-0091] Rei
+JP: …！？
+EN: ...!?
+[F065-0092] Misato
+JP: …！？
+EN: ...!?
+[F065-0093] Gendo
+JP: …！？
+EN: ...!?
+[F065-0094] Fuyutsuki
+JP: …！？
+EN: ...!?
+[F065-0095] Ritsuko
+JP: …！？
+EN: ...!?
+[F065-0096] Maya
+JP: …！？
+EN: ...!?
+[F065-0097] Hyuga
+JP: …！？
+EN: ...!?
+[F065-0098] Aoba
+JP: …！？
+EN: ...!?
+[F065-0099] Kaji
+JP: …！？
+EN: ...!?
+[F065-0100] Hikari
+JP: …！？
+EN: ...!?
+[F065-0101] Toji
+JP: …！？
+EN: ...!?
+[F065-0102] Kensuke
+JP: …！？
+EN: ...!?
+[F065-0103] Kaworu
+JP: …！？
+EN: ...!?
+[F065-0104] Narration
+JP: $aに危険を知らせました。
+EN: Warned $a of the danger.
+[F065-0112] Narration
+JP: 突然、$aは、黒服の男達に↵囲まれた！！
+EN: Suddenly, $a was↵surrounded by men in black!!
+[F065-0120] Shinji
+JP: …！？
+EN: ...!?
+[F065-0121] Asuka
+JP: …！？
+EN: ...!?
+[F065-0122] Rei
+JP: …！？
+EN: ...!?
+[F065-0123] Misato
+JP: …！？
+EN: ...!?
+[F065-0124] Gendo
+JP: …！？
+EN: ...!?
+[F065-0125] Fuyutsuki
+JP: …！？
+EN: ...!?
+[F065-0126] Ritsuko
+JP: …！？
+EN: ...!?
+[F065-0127] Maya
+JP: …！？
+EN: ...!?
+[F065-0128] Hyuga
+JP: …！？
+EN: ...!?
+[F065-0129] Aoba
+JP: …！？
+EN: ...!?
+[F065-0130] Kaji
+JP: …！？
+EN: ...!?
+[F065-0131] Hikari
+JP: …！？
+EN: ...!?
+[F065-0132] Toji
+JP: …！？
+EN: ...!?
+[F065-0133] Kensuke
+JP: …！？
+EN: ...!?
+[F065-0134] Kaworu
+JP: …！？
+EN: ...!?
+
+### F066  ペナルティー暗殺４   [Free mode event]
+[F066-0004] Narration
+JP: 怪しげな黒服の男が、↵まるで誰かを探しているようだ…。
+EN: A suspicious man in black... He↵seems to be searching for someone.
+[F066-0006] Shinji
+JP: あの男…。↵誰を探しているんだ？
+EN: That man... Who is he looking for?
+[F066-0007] Asuka
+JP: あの男…。↵殺し屋だわ…。
+EN: That man... He's a hitman...
+[F066-0008] Rei
+JP: あの男…。↵あとをつけた方がいいわね。
+EN: That man... I should follow him.
+[F066-0009] Misato
+JP: あの男…、↵ネルフの人間じゃないわ。↵私の目は誤魔化せないわよ。
+EN: That man... He's not from↵NERV. My eyes won't be fooled.
+[F066-0010] Gendo
+JP: あの男…。↵そうか、あの老人達の仕業か。
+EN: That man... I see, it's↵the work of those old men.
+[F066-0011] Fuyutsuki
+JP: あの男…、↵フン、老人達の雑用係だな。
+EN: That man... Hmph, a↵gopher for those old men.
+[F066-0012] Ritsuko
+JP: あの男…。↵もしかして…。
+EN: That man... Could it be...?
+[F066-0013] Maya
+JP: あの男…。↵そういえば、↵キナ臭い話になってたわね…。
+EN: That man... Come to think of↵it, things have been fishy...
+[F066-0014] Hyuga
+JP: あの黒服の男は…。
+EN: That man in black...
+[F066-0015] Aoba
+JP: あの男…。↵何かを狙っているようだな。
+EN: That man... He seems↵to be after something.
+[F066-0016] Kaji
+JP: あの男…。↵ゼーレめ、しつこい奴等だ。
+EN: That man... SEELE, they're↵persistent bastards.
+[F066-0017] Toji
+JP: あの男…。↵きっと殺し屋やわ。↵絶対、そうやわ…。
+EN: That man... He's definitely↵a hitman. I'm sure of it...
+[F066-0018] Kaworu
+JP: あの男は…。↵ゼーレが動くとは、厄介だな…。
+EN: That man... SEELE is moving,↵this is troublesome...
+[F066-0020] Narration
+JP: 不吉な予感を感じ、$aの↵もとへ走った。
+EN: Feeling uneasy, I ran to $a.
+[F066-0024] Shinji
+JP: あれ、どうしたの？↵怖い顔しちゃって…。
+EN: Oh, what's wrong? You↵have a scary look...
+[F066-0025] Asuka
+JP: キビシー顔して、どーかしたの？
+EN: Such a stern look,↵did something happen?
+[F066-0026] Rei
+JP: 何…？
+EN: What...?
+[F066-0027] Misato
+JP: どーしたの、真剣な顔↵しちゃって。
+EN: What is it? You look so serious.
+[F066-0028] Gendo
+JP: どうした…。
+EN: What's happened...
+[F066-0029] Fuyutsuki
+JP: やあ、君か。↵気配がすると思ったら↵君だったんだな。
+EN: Hey, it's you. I felt a presence↵and it was you after all.
+[F066-0030] Ritsuko
+JP: いつになく、険しい顔ね。↵どうしたのかしら？
+EN: A stern face, unlike↵you. What's the matter?
+[F066-0031] Maya
+JP: フフフ、どうしたの？↵そんなに怖い顔しちゃって。
+EN: Heh heh, what's wrong? You↵have such a scary face.
+[F066-0032] Hyuga
+JP: お、そんなに険しい表情して↵どうしたんだ？
+EN: Oh, such a grim↵expression. What happened?
+[F066-0033] Aoba
+JP: 俺、何かした？↵そんなに怖い顔して↵どーしたんだよ。
+EN: Did I do something? Why the↵scary face? What's wrong?
+[F066-0034] Kaji
+JP: 険しい顔して、どうした？↵俺、何もしてないぞ。
+EN: A stern face, what's wrong?↵I haven't done anything.
+[F066-0035] Hikari
+JP: ど、どうしたの？↵そんなに怖い顔して…。
+EN: Wh-what's wrong? You↵have such a scary face...
+[F066-0036] Toji
+JP: 何か、怒ってるんか？↵そないな顔して…。
+EN: Are you angry about↵something? With that face...
+[F066-0037] Kensuke
+JP: ど、どうしたんだよ…。↵俺に何か怒ってるとか…。
+EN: Wh-what is it...? Are you↵mad at me for something?
+[F066-0038] Kaworu
+JP: その顔、↵何か真剣な話のようだね。
+EN: That face... Looks like↵it's something serious.
+[F066-0042] Shinji
+JP: どうしたんですか？↵そんなに、怖い顔して…。
+EN: What's wrong? You have↵such a scary face...
+[F066-0043] Asuka
+JP: キビシー顔して、↵どーかしたんですか？
+EN: Such a stern look,↵did something happen?
+[F066-0044] Rei
+JP: 何か…？
+EN: Something...?
+[F066-0045] Misato
+JP: どうしたんですか、↵真剣な顔して…。↵何か深刻な事でも…。
+EN: What's wrong? You look so↵serious... Something grave...?
+[F066-0046] Gendo
+JP: どうした…。
+EN: What happened...
+[F066-0047] Fuyutsuki
+JP: やあ、君か。↵気配がすると思ったら↵君だったんだな。
+EN: Hey, it's you. I felt a presence↵and it was you after all.
+[F066-0048] Ritsuko
+JP: いつになく、険しい顔ですね。↵どうしたんですか？
+EN: A stern face, unlike↵you. What happened?
+[F066-0049] Maya
+JP: あの、何かありました？↵いえ、あまりにも険しい表情を↵されているものですから…。
+EN: Um, did something happen? Your↵expression is just so grim...
+[F066-0050] Hyuga
+JP: あの…、僕、何かしましたか？↵いえ、怖い顔をなさっている↵ものですから…。
+EN: Um... did I do something?↵You look quite scary...
+[F066-0051] Aoba
+JP: あの、俺が何か…？↵え、怒ってらっしゃるんじゃ、↵ないんですか？
+EN: Um, did I...? Oh, you're↵not angry, are you?
+[F066-0052] Kaji
+JP: おや？↵険しい顔して、どうされました？
+EN: Oh? A stern face, what's happened?
+[F066-0053] Hikari
+JP: ど、どうしたんですか？↵そんなに怖い顔して…。
+EN: Wh-what's wrong? You↵have such a scary face...
+[F066-0054] Toji
+JP: 何か、怒ってるんですか？↵そないなコワい顔して…。
+EN: Are you angry about something?↵With such a scary face...
+[F066-0055] Kensuke
+JP: ど、どうしたんですか…。↵俺に何か怒ってるとか…。
+EN: Wh-what is it...? Are you↵mad at me for something?
+[F066-0056] Kaworu
+JP: その顔は、↵何か真剣な話のようですね。
+EN: That face... Looks like↵it's something serious.
+[F066-0059] Shinji
+JP: 黒服の男を見た？↵そいつが君を狙ってるんだ！
+EN: See the man in black?↵He's targeting you!
+[F066-0060] Asuka
+JP: 黒服の男は？↵そいつ、ずっとアンタを↵つけ狙っているのよ。
+EN: Where's the man in black? He's↵been stalking you this whole time.
+[F066-0061] Rei
+JP: 黒い服の男が、↵あなたをつけているわ。↵気をつけた方がいいわ。
+EN: A man in black is following↵you. You should be careful.
+[F066-0062] Misato
+JP: 気をつけるのよ。↵黒い服の男が↵あなたを狙っているわ。
+EN: Be careful. A man in black↵is targeting your life.
+[F066-0063] Gendo
+JP: 黒服の男が、↵お前の命を狙っている。↵気をつけた方がいい。
+EN: A man in black is after↵your life. Be careful.
+[F066-0064] Fuyutsuki
+JP: 黒服の男が、ずっと尾行している。▽↵君は今、↵命を狙われているようだぞ。
+EN: A man in black is tailing you.▽↵It seems your life↵is in danger now.
+[F066-0065] Ritsuko
+JP: 黒服の男を見なかった？↵そいつが、↵あなたの命を狙っているのよ！
+EN: Didn't you see the man in↵black? He's after your life!
+[F066-0066] Maya
+JP: ここから逃げて。↵黒服の男があなたの命を↵狙っているわ！！
+EN: Get away from here. A man in↵black is after your life!!
+[F066-0067] Hyuga
+JP: 黒い服の男が、君をつけている。↵とにかくここを離れよう。
+EN: A man in black is following↵you. Let's leave for now.
+[F066-0068] Aoba
+JP: 黒服の男が、君を尾行している。↵恐らく、この先でも↵待ち構えているだろう。▽↵一緒にまくから、ついてくるんだ。↵いいな。
+EN: A man in black is tailing you.↵He's likely waiting ahead too.▽↵I'll help you lose him.↵Follow me. Got it?
+[F066-0069] Kaji
+JP: 黒服の男が君を狙っている。↵気をつけろ、奴はすぐ側にいる。
+EN: A man in black is targeting↵you. Watch out, he's nearby.
+[F066-0070] Toji
+JP: 黒服の男がお前を狙ってる。↵ずっとワイがつけて来たんや。↵よう、周り見て行動せえよ。
+EN: A man in black is after↵you. I've been tailing him.↵Watch your surroundings.
+[F066-0071] Kaworu
+JP: 黒服の男が、君を狙っている。↵彼等は、ネルフの人間じゃない。↵ゼーレの人間だ…。
+EN: A man in black is targeting you.↵They aren't NERV. They're SEELE...
+[F066-0074] Shinji
+JP: 黒服の男を見ました？↵そいつがあなたを↵狙ってるみたいなんです！
+EN: Did you see the man in black?↵It seems he's targeting you!
+[F066-0075] Asuka
+JP: 黒服の男は？↵そいつ、ずっとあなたを↵つけ狙っているのよ。
+EN: Where's the man in black? He's↵been stalking you this whole time.
+[F066-0076] Rei
+JP: 黒い服の男が、↵あなたをつけています。↵気をつけて下さい。
+EN: A man in black is following↵you. Please be careful.
+[F066-0077] Misato
+JP: お気をつけて下さい。↵黒い服の男があなたを狙っています。
+EN: Please be careful. A man in↵black is after your life.
+[F066-0078] Gendo
+JP: 黒服の男が、↵お前の命を狙っている。↵気をつけた方がいい。
+EN: A man in black is after↵your life. Be careful.
+[F066-0079] Fuyutsuki
+JP: 黒服の男が、ずっと尾行している。▽↵君は今、↵命を狙われているようだぞ。
+EN: A man in black is tailing you.▽↵It seems your life↵is in danger now.
+[F066-0080] Ritsuko
+JP: 黒服の男を見ました？↵そいつが、↵あなたの命を狙っているようです。
+EN: Did you see the man in black? It↵seems he's targeting your life.
+[F066-0081] Maya
+JP: ここから逃げて下さい。↵黒服の男があなたの命を↵狙っているようなんです！！
+EN: Please flee from here.↵A man in black seems↵to be after your life!!
+[F066-0082] Hyuga
+JP: 黒い服の男が、↵あなたをつけているようです。↵とにかくここを離れましょう。
+EN: It seems a man in black↵is following you. Anyway,↵let's leave this place.
+[F066-0083] Aoba
+JP: 黒服の男が、↵あなたを尾行している。▽↵恐らく、この先でも↵待ち構えているでしょう。▽↵一緒にまくから、ついて来て下さい。↵いいですね。
+EN: A man in black is tailing you.▽↵He's likely waiting ahead too.▽↵I'll help you lose↵him. Please follow me.
+[F066-0084] Kaji
+JP: 黒服の男が↵あなたを狙っているようです。▽↵相手は、↵恐らくゼーレのものと思われます。
+EN: A man in black seems↵to be after you.▽↵They likely belong to SEELE.
+[F066-0085] Toji
+JP: 黒服の男が狙ってるみたいですよ。↵ずっとワイがつけてきました。↵よう、周り見て注意して下さい。
+EN: A man in black is after you.↵I've been tailing him. Please↵watch your surroundings.
+[F066-0086] Kaworu
+JP: 黒服の男が、あなたを狙っています。▽↵奴等は、ネルフの人間じゃない。↵ゼーレの人間ですよ…
+EN: A man in black is targeting you.▽↵They aren't NERV. They're SEELE...
+[F066-0088] Shinji
+JP: …！？
+EN: ...!?
+[F066-0089] Asuka
+JP: …！？
+EN: ...!?
+[F066-0090] Rei
+JP: …！？
+EN: ...!?
+[F066-0091] Misato
+JP: …！？
+EN: ...!?
+[F066-0092] Gendo
+JP: …！？
+EN: ...!?
+[F066-0093] Fuyutsuki
+JP: …！？
+EN: ...!?
+[F066-0094] Ritsuko
+JP: …！？
+EN: ...!?
+[F066-0095] Maya
+JP: …！？
+EN: ...!?
+[F066-0096] Hyuga
+JP: …！？
+EN: ...!?
+[F066-0097] Aoba
+JP: …！？
+EN: ...!?
+[F066-0098] Kaji
+JP: …！？
+EN: ...!?
+[F066-0099] Hikari
+JP: …！？
+EN: ...!?
+[F066-0100] Toji
+JP: …！？
+EN: ...!?
+[F066-0101] Kensuke
+JP: …！？
+EN: ...!?
+[F066-0102] Kaworu
+JP: …！？
+EN: ...!?
+[F066-0103] Narration
+JP: $aに危険を知らせました。
+EN: Warned $a of the danger.
+[F066-0111] Narration
+JP: 突然、$aは、黒服の男達に↵囲まれた！！
+EN: Suddenly, $a was↵surrounded by men in black!!
+[F066-0119] Shinji
+JP: …！？
+EN: ...!?
+[F066-0120] Asuka
+JP: …！？
+EN: ...!?
+[F066-0121] Rei
+JP: …！？
+EN: ...!?
+[F066-0122] Misato
+JP: …！？
+EN: ...!?
+[F066-0123] Gendo
+JP: …！？
+EN: ...!?
+[F066-0124] Fuyutsuki
+JP: …！？
+EN: ...!?
+[F066-0125] Ritsuko
+JP: …！？
+EN: ...!?
+[F066-0126] Maya
+JP: …！？
+EN: ...!?
+[F066-0127] Hyuga
+JP: …！？
+EN: ...!?
+[F066-0128] Aoba
+JP: …！？
+EN: ...!?
+[F066-0129] Kaji
+JP: …！？
+EN: ...!?
+[F066-0130] Hikari
+JP: …！？
+EN: ...!?
+[F066-0131] Toji
+JP: …！？
+EN: ...!?
+[F066-0132] Kensuke
+JP: …！？
+EN: ...!?
+[F066-0133] Kaworu
+JP: …！？
+EN: ...!?
+
+### F067  出張京都 マルドック機関   [Free mode event]
+[F067-0002] Narration
+JP: 出張計画書の内容に従い、↵京都へ出張した。
+EN: I traveled to Kyoto on↵business as planned.
+[F067-0005] Narration
+JP: 京都で指定された場所で待って↵いると、協力者と名乗る女が現われ、↵密かに封筒を手渡した。▽↵受け取った封筒には、↵マルドゥック機関に関係する↵情報が入っていた。
+EN: Waiting in Kyoto, a woman↵calling herself an ally↵gave me an envelope.▽↵Inside, I found info regarding↵the Marduk Institute.
+[F067-0007] Narration
+JP: マルドゥック機関に関する情報が、↵最深度情報にあがりました。
+EN: Information on the Marduk↵Institute was raised to the↵deepest level of access.
+[F067-0011] Narration
+JP: しかし、有効な情報を↵得ることはできなかった。
+EN: However, I could not↵obtain any useful info.
+
+### F068  出張第２支部 Ｓ２機関   [Free mode event]
+[F068-0003] Narration
+JP: 出張計画書の内容に従い、↵アメリカへ出張した。
+EN: I went to America on↵business as planned.
+[F068-0006] Narration
+JP: 現地の技術者の話を↵色々と聴いてまわった。▽↵話によると、↵Σ機関の研究は実験段階にまで↵こぎつけているらしい。▽↵Σ機関の安定性が保証できれば、↵いつでも実験に入れるとの事だった。
+EN: I spoke to various engineers.▽↵According to them, the↵Sigma research has reached↵the experimental stage.▽↵If stability is guaranteed, they↵can start experiments anytime.
+[F068-0010] Narration
+JP: 出張計画書の内容に従い、↵アメリカ支部跡を視察した。
+EN: I visited the former U.S.↵branch site as planned.
+[F068-0013] Narration
+JP: かつてネルフ、アメリカ支部で↵あったその場所には巨大な↵クレーターだけが残されていた…。
+EN: At the site where NERV's U.S.↵branch once stood, nothing↵but a giant crater remained...
+[F068-0015] Narration
+JP: ネルフ本部で入手した↵Σ機関に関する資料を風にまいた。▽↵その書類はバラバラに、↵空高く舞い上がっていった。
+EN: I scattered the Sigma docs↵from HQ into the wind.▽↵The papers broke apart,↵flying high into the sky.
+[F068-0017] Narration
+JP: Σ機関に関する情報が、↵非公開情報にあがりました。
+EN: Information on the Sigma Project↵was raised to confidential status.
+[F068-0022] Narration
+JP: しかし、有効な情報を↵得ることはできなかった。
+EN: However, I could not↵obtain any useful info.
+
+### F069  出張南極 ロンギヌスの槍   [Free mode event]
+[F069-0002] Narration
+JP: 出張計画書の内容に従い、↵南極への視察を行った。
+EN: I went on an inspection↵of Antarctica as planned.
+[F069-0005] Narration
+JP: そこにはロンギヌスの槍を↵発掘した跡が残っていた。▽↵その跡はまるで、↵祭器を飾る祭壇のようだった。▽↵ロンギヌスの槍はどのような役割を↵人類補完計画で担うのか…。
+EN: The site where the Spear of↵Longinus was excavated remained.▽↵It looked like an↵altar for ritual items.▽↵What role does the Spear↵play in Instrumentality?
+[F069-0007] Narration
+JP: ロンギヌスの槍に関する情報が、↵非公開情報にあがりました。
+EN: Information on the Spear↵of Longinus was raised↵to confidential status.
+[F069-0011] Narration
+JP: しかし、有効な情報を↵得ることはできなかった。
+EN: However, I could not↵obtain any useful info.
+
+### F070  出張小笠原 第１始祖民族   [Free mode event]
+[F070-0002] Narration
+JP: 出張計画書の内容に従い、↵小笠原沖の視察を行った。
+EN: I inspected the Ogasawara↵waters as planned.
+[F070-0005] Narration
+JP: そこでは潜水艦らしき船の↵引き上げが行われていた。▽↵水中モニターで伺うその形状は↵今まで見た事が無く、↵青く、美しい船であった…。▽↵これが先住民族の技術で作られた↵兵器なのか。↵そしてエヴァは…。
+EN: A submarine-like ship↵was being salvaged.▽↵Its shape on the monitor↵was new to me. It was↵a beautiful blue ship.▽↵Is this a weapon of the↵Ancestral Race? And Eva...
+[F070-0007] Narration
+JP: 第１始祖民族に関する情報が、↵非公開情報にあがりました。
+EN: Information on the First↵Ancestral Race was raised↵to confidential status.
+[F070-0011] Narration
+JP: しかし、有効な情報を↵得ることはできなかった。
+EN: However, I could not↵obtain any useful info.
+
+### F071  出張ドイツ アスカについて   [Free mode event]
+[F071-0003] Narration
+JP: 出張計画書の内容に従い、↵ネルフ、ドイツ支部を訪問した。
+EN: Following the plan, I visited↵the NERV Germany branch.
+[F071-0006] Narration
+JP: 過去のデータより↵セカンド・チルドレンに↵関する情報を閲覧した。
+EN: I viewed data on the Second↵Child from past records.
+[F071-0007] Narration
+JP: しかし、有効な情報を↵得ることはできなかった。
+EN: However, I could not obtain↵any useful information.
+[F071-0013] Narration
+JP: 出張計画書の内容に従い、↵アスカが所属していたネルフ、↵ドイツ支部の視察を行った。
+EN: Following the plan, I inspected↵NERV Germany, Asuka's old branch.
+[F071-0016] Narration
+JP: アスカをよく知る職員から、↵彼女に関する情報を色々聞き出した。
+EN: I gathered various info from↵staff who knew Asuka well.
+[F071-0021] Narration
+JP: 出張計画書の内容に従い、↵セカンド・チルドレンが所属する↵ネルフ、ドイツ支部の視察を行った。
+EN: Following the plan, I inspected↵NERV Germany, where the Second is.
+[F071-0024] Narration
+JP: セカンド・チルドレンをよく知る↵職員から、彼女に関する情報を↵色々聞き出した。
+EN: I gathered various info from↵staff who knew the Second Child.
+[F071-0027] Narration
+JP: セカンド・チルドレンに↵関する情報が、↵最深度情報にあがりました。
+EN: Info on the Second Child is↵now at the deepest level.
+[F071-0031] Narration
+JP: しかし、有効な情報を↵得ることはできなかった。
+EN: However, I could not obtain↵any useful information.
+
+### F072  ＥＶＡ素体廃棄所 ＥＶＡの構造   [Free mode event]
+[F072-0005] Narration
+JP: 何か、よく分からない巨大な↵構造物がある…脊椎のようだが？▽↵ここは一旦引き返した方が↵よさそうだ。
+EN: There's a massive structure I↵don't recognize... Like a spine?▽↵I'd better go back.
+[F072-0014] Narration
+JP: 通路の先には巨大な骨が↵たくさん横たわっている…。▽↵どうやらここはエヴァの部品、↵いや、廃棄された素体のようだ…。
+EN: Giant bones lie ahead↵in the passage...▽↵Seems like Eva parts,↵or failed bodies...
+[F072-0015] Narration
+JP: エヴァの構造に関する情報が、↵一般情報から非公開情報に↵あがりました。
+EN: Info on Eva structure was moved↵from general to classified status.
+[F072-0025] Narration
+JP: ここは知っている、↵エヴァ素体の廃棄場所だ…。▽↵一旦引き返そう…。
+EN: I know this place. It's↵the Eva graveyard...▽↵I'll head back for now...
+
+### F073  セントラルドグマ レイについて   [Free mode event]
+[F073-0005] Narration
+JP: 何だろう、この部屋は？↵周囲が水槽のようだが…。▽↵ここは一旦引き返した方が↵よさそうだ。
+EN: What's this room?↵Surrounded by tanks?▽↵I should head back for now.
+[F073-0014] Narration
+JP: 扉を開くと、そこには↵巨大な水槽らしきものがあった。▽↵水槽に近づくと、↵中に人影が見える…。▽↵そこには何人もの↵綾波レイの姿があった…。▽↵レイ達が一斉にこちらを見た。▽↵恐怖に震えながら、↵周囲にある資料を↵片っ端から読み漁った…。
+EN: I opened the door↵to see giant tanks.▽↵Approaching, I saw figures...▽↵There were many Rei Ayanamis...▽↵They all looked at me.▽↵Trembling, I scoured↵the nearby files.
+[F073-0015] Narration
+JP: 第２使徒に関する情報が、↵非公開情報から最深度情報に↵あがりました。
+EN: Info on the Second Angel was moved↵from classified to deepest level.
+[F073-0025] Narration
+JP: ここは知っている、↵セントラルドグマ、綾波レイの↵クローン体がある部屋だ…。▽↵一旦引き返そう…。
+EN: I know this place. Central↵Dogma, the Rei clone room...▽↵I'll head back for now.
+
+### F074  ヘブンズドア？ アダムについて   [Free mode event]
+[F074-0005] Narration
+JP: これは何なんだろう？↵巨大な十字架のようだが…。↵上部は暗くてよくわからない。▽↵一旦引き返した方がよさそうだ。
+EN: What is this? A giant cross?↵It's too dark to see clearly.▽↵I'd better turn back for now.
+[F074-0014] Narration
+JP: そこには、巨大な十字架に↵巨人の上半身…が磔られている。▽↵これがあの…、アダム？
+EN: A giant's torso is crucified↵on a massive cross...▽↵Is this... Adam?
+[F074-0015] Narration
+JP: アダムに関する情報が、↵一般情報から非公開情報に↵あがりました。
+EN: Info on Adam moved from↵general to classified status.
+[F074-0025] Narration
+JP: ここは知っている、↵アダムが磔にされている場所だ…。↵一旦引き返そう。
+EN: I know this place. It's↵where Adam is crucified...↵I'll turn back for now.
+
+### F075  研究室横ダクト ダミープラグ   [Free mode event]
+[F075-0005] Narration
+JP: 通路の先には、↵ダクトごしに研究室と↵エントリープラグが見える…。▽↵研究室に侵入し、↵資料を読み漁った…。
+EN: Through a duct at the hall end,↵I see a lab and entry plugs...▽↵I broke in and searched the files.
+[F075-0006] Narration
+JP: ダミープラグに関する情報が、↵広報公開情報から一般情報に↵あがりました。
+EN: Info on Dummy Plugs moved from↵public access to general status.
+[F075-0016] Narration
+JP: ここは知っている、↵ダミープラグに関する研究開発が↵行われている部屋だ…。▽↵一旦引き返そう。
+EN: I know this room. Dummy↵plug R&D happens here...▽↵I'll turn back for now.
+
+### F076  ターミナルドグマ ジオフロント   [Free mode event]
+[F076-0005] Narration
+JP: 巨大な空間が広がっている…。↵地底湖だろうか？↵たくさんとがった島もある。▽↵一旦引き返した方がよさそうだ。
+EN: A vast space opens up...↵An underground lake?↵I see pointy islands.▽↵I'll head back.
+[F076-0014] Narration
+JP: 長い通路の先に、↵巨大な空間が目の前に広がった。▽↵そこは、巨大な塩の柱が乱立する、↵巨大な地底湖だった。
+EN: At the end of the long↵hall, a vast space opens.▽↵It's a dead sea with salt pillars.
+[F076-0015] Narration
+JP: ジオフロントに関する情報が、↵一般情報から非公開情報に↵あがりました。
+EN: Info on the Geofront was moved↵from general to classified status.
+[F076-0025] Narration
+JP: ここは知っている、↵生物を全く寄せ付けない空間。▽↵ジオフロントの↵最下層を形成する死海だ…。▽↵一旦引き返そう。
+EN: I know this place. A↵void devoid of life.▽↵The Dead Sea beneath the Geofront.▽↵Go back.
+
+### F077  イロウル戦その一   [Free mode event]
+[F077-0004] Ritsuko
+JP: プログラムが出来たわ。
+EN: The program is ready.
+[F077-0009] Ritsuko
+JP: これでどう！？
+EN: How about this!?
+[F077-0015] Shinji
+JP: ………。
+EN: ......
+[F077-0016] Asuka
+JP: ………。
+EN: ......
+[F077-0017] Rei
+JP: ………。
+EN: ......
+[F077-0018] Misato
+JP: ………。
+EN: ......
+[F077-0019] Gendo
+JP: ………。
+EN: ......
+[F077-0020] Ritsuko
+JP: ………。
+EN: ......
+[F077-0021] Maya
+JP: ………。
+EN: ......
+[F077-0022] Hyuga
+JP: ………。
+EN: ......
+[F077-0023] Aoba
+JP: ………。
+EN: ......
+[F077-0024] Kaji
+JP: ………。
+EN: ......
+[F077-0031] Hyuga
+JP: 自滅プログラム、↵バルタザールに展開！！▽↵やった！！↵人工知能により↵自律爆破が解除されました。
+EN: Self-destruct program↵deployed to Balthasar!!▽↵We did it!! Auto-detonation↵has been canceled by AI.
+[F077-0032] Aoba
+JP: 自滅プログラム、↵バルタザールに展開！！▽↵おっし、やった！！↵人工知能により↵自律爆破が解除されました。
+EN: Self-destruct program↵deployed to Balthasar!!▽↵Yes! We did it!!↵Auto-detonation canceled by AI.
+[F077-0033] Maya
+JP: 自滅プログラム、↵バルタザールに展開！！▽↵やったわ！！↵人工知能により↵自律爆破が解除されました。
+EN: Self-destruct program↵deployed to Balthasar!!▽↵I did it!! Auto-detonation↵has been canceled by AI.
+[F077-0034] Misato
+JP: 自滅プログラム、↵バルタザールに展開！！▽↵お見事！！！！↵人工知能により↵自律爆破が解除されたわ。
+EN: Self-destruct program↵deployed to Balthasar!!▽↵Brilliant!! Auto-detonation↵has been canceled by AI.
+[F077-0035] Staff (female)
+JP: 自滅プログラム、↵バルタザールに展開！！▽↵やりました。↵人工知能により↵自律爆破が解除されました。
+EN: Self-destruct program↵deployed to Balthasar!!▽↵Success. Auto-detonation↵has been canceled by AI.
+[F077-0038] Gendo
+JP: こちらの勝利か…。
+EN: Our victory, then...
+[F077-0039] Fuyutsuki
+JP: 赤木博士、ご苦労だった。
+EN: Dr. Akagi, good work.
+[F077-0040] Maya
+JP: さすがセンパイ。↵信じてました！！
+EN: As expected, Sempai.↵I believed in you!!
+[F077-0041] Hyuga
+JP: ふう…、↵生きた心地がしなかったよ。
+EN: Phew... I thought we were goners.
+[F077-0042] Aoba
+JP: ハハハ…、↵やった、助かった…。↵助かったんだ…。
+EN: Hahaha... we did it,↵we're saved... Saved...
+[F077-0043] Kaji
+JP: やっぱり君は大した奴だよ。↵リッちゃん。
+EN: You really are something, Ritsuko.
+[F077-0044] Shinji
+JP: 助かった…。↵みんな死なずに済んだんだ…。
+EN: We're saved... No one↵had to die after all...
+[F077-0045] Asuka
+JP: 私達…、助かったんだ…。
+EN: We... we're safe...
+[F077-0046] Rei
+JP: 爆発は免れたわ。↵もう安心ね。
+EN: The blast was avoided.↵We're safe now.
+[F077-0047] Misato
+JP: たす…かった…。↵あぁ～、何かこう、↵疲れがドッと出てきたわ…。
+EN: Sa...ved... Aah, fatigue is↵hitting me all at once...
+[F077-0048] Ritsuko
+JP: さすがに疲れたわ。↵今日はゆっくり休ませて↵もらいましょう。
+EN: I'm exhausted. Let's take↵it easy and rest well today.
+[F077-0051] Toji
+JP: ウォー！↵やったぁ！！↵さっすがリツコさんやわ！！▽↵へへ…ん、ふっ、↵もう、ウチ帰れへんと思ったわ…。
+EN: Whoa! We did it!!↵Amazing, Ritsuko-san!!▽↵Hehe... I thought I'd↵never get to go home...
+[F077-0052] Kaworu
+JP: ト、トウジくん…？↵抱きしめるならもっと優しく。↵苦しいよ…。
+EN: T-Toji-kun...? Hug me more↵gently. I can't breathe...
+[F077-0064] Ritsuko
+JP: くっ、相手もなかなかのものね。↵計算速度を減速させるので↵精一杯だわ。
+EN: Damn, they're good. Slowing their↵calculation speed is all I can do.
+[F077-0066] Shinji
+JP: そ、そんな…。
+EN: N-no way...
+[F077-0067] Asuka
+JP: えぇ～、駄目だったのぉ？
+EN: What? It failed?
+[F077-0068] Rei
+JP: 爆発まで、↵あとどのくらいかしら…。
+EN: How long until the↵explosion, I wonder...
+[F077-0069] Misato
+JP: 手強いわね…。
+EN: They're tough...
+[F077-0070] Gendo
+JP: まあいい、まだ時間はある。
+EN: Fine, we still have some time.
+[F077-0071] Ritsuko
+JP: 一からやり直しね。↵いいわ、見てらっしゃい。
+EN: Starting over. Just you watch.
+[F077-0072] Maya
+JP: センパイ…。
+EN: Sempai...
+[F077-0073] Hyuga
+JP: 駄目か…。↵でも、残り時間も赤木博士に↵賭けるしかないんだ。
+EN: Failed...? We've no choice↵but to bet on Dr. Akagi.
+[F077-0074] Aoba
+JP: あぁ～、↵マジ大丈夫なのかなぁ。
+EN: Aah, is this really gonna be okay?
+[F077-0075] Kaji
+JP: まだ時間はある…。↵リッちゃんなら、↵何とかしてくれるさ。
+EN: Still time left... Ritsuko↵will manage somehow.
+
+### F078  イロウル戦その二   [Free mode event]
+[F078-0004] Ritsuko
+JP: プログラムが出来たわ！
+EN: The program is done!
+[F078-0009] Ritsuko
+JP: 今度こそッ！！
+EN: This time for sure!!
+[F078-0015] Shinji
+JP: ………。
+EN: ......
+[F078-0016] Asuka
+JP: ………。
+EN: ......
+[F078-0017] Rei
+JP: ………。
+EN: ......
+[F078-0018] Misato
+JP: ………。
+EN: ......
+[F078-0019] Gendo
+JP: ………。
+EN: ......
+[F078-0020] Ritsuko
+JP: ………。
+EN: ......
+[F078-0021] Maya
+JP: ………。
+EN: ......
+[F078-0022] Hyuga
+JP: ………。
+EN: ......
+[F078-0023] Aoba
+JP: ………。
+EN: ......
+[F078-0024] Kaji
+JP: ………。
+EN: ......
+[F078-0031] Hyuga
+JP: 自滅プログラム、↵バルタザールに展開！！▽↵やった！！↵人工知能により↵自律爆破が解除されました。
+EN: Self-destruct program↵deployed to Balthasar!!▽↵We did it!! Auto-detonation↵has been canceled by AI.
+[F078-0032] Aoba
+JP: 自滅プログラム、↵バルタザールに展開！！▽↵おっし、やった！！↵人工知能により↵自律爆破が解除されました。
+EN: Self-destruct program↵deployed to Balthasar!!▽↵Yes! We did it!!↵Auto-detonation canceled by AI.
+[F078-0033] Maya
+JP: 自滅プログラム、↵バルタザールに展開！！▽↵やったわ！！↵人工知能により↵自律爆破が解除されました。
+EN: Self-destruct program↵deployed to Balthasar!!▽↵I did it!! Auto-detonation↵has been canceled by AI.
+[F078-0034] Misato
+JP: 自滅プログラム、↵バルタザールに展開！！▽↵お見事！！！！↵人工知能により↵自律爆破が解除されたわ。
+EN: Self-destruct program↵deployed to Balthasar!!▽↵Brilliant!! Auto-detonation↵has been canceled by AI.
+[F078-0035] Staff (female)
+JP: 自滅プログラム、↵バルタザールに展開！！▽↵やりました。↵人工知能により↵自律爆破が解除されました。
+EN: Self-destruct program↵deployed to Balthasar!!▽↵Success. Auto-detonation↵has been canceled by AI.
+[F078-0038] Gendo
+JP: こちらの勝利か…。
+EN: Our victory, then...
+[F078-0039] Fuyutsuki
+JP: 赤木博士、ご苦労だった。
+EN: Dr. Akagi, good work.
+[F078-0040] Maya
+JP: さすがセンパイ。↵信じてました！！
+EN: As expected, Sempai.↵I believed in you!!
+[F078-0041] Hyuga
+JP: ふう…、↵生きた心地がしなかったよ。
+EN: Phew... I thought we were goners.
+[F078-0042] Aoba
+JP: ハハハ…、↵やった、助かった…。↵助かったんだ…。
+EN: Hahaha... we did it,↵we're saved... Saved...
+[F078-0043] Kaji
+JP: やっぱり君は大した奴だよ。↵リッちゃん。
+EN: You really are something, Ritsuko.
+[F078-0044] Shinji
+JP: 助かった…。↵みんな死なずに済んだんだ…。
+EN: We're saved... No one↵had to die after all...
+[F078-0045] Asuka
+JP: 私達…、助かったんだ…。
+EN: We... we're safe...
+[F078-0046] Rei
+JP: 爆発は免れたわ。↵もう安心ね。
+EN: The blast was avoided.↵We're safe now.
+[F078-0047] Misato
+JP: たす…かった…。↵あぁ～、何かこう、↵疲れがドッと出てきたわ…。
+EN: Sa...ved... Aah, fatigue is↵hitting me all at once...
+[F078-0048] Ritsuko
+JP: さすがに疲れたわ。↵今日はゆっくり休ませて↵もらいましょう。
+EN: I'm exhausted. Let's take↵it easy and rest well today.
+[F078-0051] Toji
+JP: ウォー！↵やったぁ！！↵さっすがリツコさんやわ！！▽↵へへ…ん、ふっ、↵もう、ウチ帰れへんと思ったわ…。
+EN: Whoa! We did it!!↵Amazing, Ritsuko-san!!▽↵Hehe... I thought I'd↵never get to go home...
+[F078-0052] Kaworu
+JP: ト、トウジくん…？↵抱きしめるならもっと優しく。↵苦しいよ…。
+EN: T-Toji-kun...? Hug me more↵gently. I can't breathe...
+[F078-0064] Ritsuko
+JP: くっ、相手もなかなかのものね。↵計算速度を減速させるので↵精一杯だわ。
+EN: Damn, they're good. Slowing their↵calculation speed is all I can do.
+[F078-0066] Shinji
+JP: ま、また失敗…。
+EN: A-another failure...
+[F078-0067] Asuka
+JP: えぇ～、↵ちょっとマジ大丈夫？
+EN: Wait, are you really↵going to be okay?
+[F078-0068] Rei
+JP: あと１時間３０分…。
+EN: One hour and thirty↵minutes left...
+[F078-0069] Misato
+JP: 失敗か……。
+EN: A failure...
+[F078-0070] Gendo
+JP: まあいい、まだ時間はある。
+EN: Fine, we still have some time.
+[F078-0071] Ritsuko
+JP: 相当ナメられてるわね。↵いいわ、勝ってみせるわよ。
+EN: They're underestimating me.↵Fine, I'll show them I can win.
+[F078-0072] Maya
+JP: センパイ…。
+EN: Sempai...
+[F078-0073] Hyuga
+JP: やっぱり駄目か…。
+EN: Failed after all...?
+[F078-0074] Aoba
+JP: ΑΤ！！↵赤木博士のΑΤを誰か↵下げたんじゃないのか！？
+EN: AT!! Did someone lower↵Dr. Akagi's AT status!?
+[F078-0075] Kaji
+JP: まだだ、まだ時間はある…。↵頑張れ。
+EN: Not yet, there's still↵time... Hang in there.

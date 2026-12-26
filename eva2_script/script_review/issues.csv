@@ -1,0 +1,1121 @@
+﻿id,category,finding,speaker,japanese,current,english,section,file
+SYS-4556,Gameplay,以上 includes the target value. “Above” excludes it.,,ΑΤを%D以上に上げてください。,Raise AT above %D.,Raise AT to at least %D.,System text,PROG/FREE.BIN
+IM1008-0014,Gameplay,Fuyutsuki recommends 60 or higher. Exactly 60 meets his recommendation.,Fuyutsuki,"普段から、ΑΤは６０以上あって
+ほしいものだな。$n
+君の今のΑΤは、どのくらいかね？","I'd like AT to be over 60
+normally.$n
+What's your AT right now?","I'd like you to keep your AT
+at 60 or higher.$n
+What's your AT right now?",Conversation,GAME/IMTEXT.BIN
+SYS-0737,Gameplay,以下 includes exactly 30%.,,初号機の耐久力が30%以下,Unit-01 HP under 30%,Unit-01 HP 30% or less,System text,SLPS_252.99
+SYS-4906,Gameplay,以下 includes exactly 30%.,,初号機の耐久度が30%以下,Unit-01 HP under 30%,Unit-01 HP 30% or less,System text,PROG/BATTLE.BIN
+SYS-0738,Gameplay,以下 includes exactly 30%.,,シンジのATが30%以下,Shinji's AT under 30%,Shinji AT 30% or less,System text,SLPS_252.99
+IM0221-0083,Gameplay,The Tokyo-3 map labels this command “Save Game” in picture 2516. The tutorial also breaks a sentence across pages.,Narration,"＝セーブについて＝
+　第３新東京市マップ画面にある一番下の
+選択肢「データセーブ」でセーブが行えます。
+　また、戦闘終了後にもセーブが行えます。$n
+　複数セーブファイルを作成すれば、ΑΤを
+上げるのに失敗した場合でもやり直しができ
+るので便利です。
+　特に戦闘終了後のセーブデータは保存して
+おくことをお勧めします。","=About Saving= You can save with
+the bottom-most choice, ""Data
+Save,"" on the Tokyo-3 map screen.$nYou can also save
+after combat ends.$n
+Creating multiple save files is
+convenient because even if you
+fail to raise your AT, you can$nredo it. In particular, we
+recommend keeping the save
+data from after combat ends.","=About Saving=
+Select ""Save Game"" at the bottom
+of the Tokyo-3 map screen.$n
+You can also save after a battle.$n
+Keep several saves so you can
+try again if you fail to raise
+your AT.$n
+We recommend keeping a save
+from just after a battle.",Conversation,GAME/IMTEXT.BIN
+IM0221-0085,Gameplay,“Status is Skills” is hard to follow. Use the abbreviations on the status screens in pictures 2340 and 3032.,Narration,"＝技能について＝
+　ステータスで確認できるパラメータに技能
+があり、技能には「情報」「事務」「白兵」
+の３種類があります。$n
+「情報技能」はネルフでのハッキング行為に
+影響を与えます。
+「事務技能」はネルフでの事務作業に影響を
+与えます。
+「白兵技能」は暗殺イベントの阻止に効果を
+発揮します。（使徒との戦闘には無関係）$n
+　このシナリオでは、これらの技能はあまり
+必要とされませんが、このシナリオをクリア
+した後にプレイが可能となる他のキャラでの
+プレイ目的によって、技能は重要な役割を
+果たします。","=About Skills= Among the
+parameters you can check in$n
+Status is Skills, and there
+are three types of skills:$n""Information,"" ""Clerical,""
+and ""Close Combat.""$n
+""Information Skill"" affects
+hacking activities at NERV.$n""Clerical Skill"" affects clerical
+work at NERV. ""Close Combat
+Skill"" is effective at thwarting$nassassination events. (Unrelated
+to combat with Angels.)$n
+In this scenario, these skills
+aren't needed much, but depending
+on your play goals with other$ncharacters, who become playable
+after clearing this scenario,
+skills play an important role.","=About Skills=
+The Status screen shows three
+skills: INFO, DESK and CQC.$n
+INFO helps you hack into
+NERV's systems. DESK helps you
+with office work at NERV.$n
+CQC (close combat) helps you
+prevent assassinations. It has
+no effect on battles with Angels.$n
+You won't need these skills much
+in this scenario. Clearing it
+unlocks other characters.$n
+Depending on your goals when
+playing as those characters,
+these skills can be crucial.",Conversation,GAME/IMTEXT.BIN
+F091-0008,Gameplay,Repeated actions can lower the other person’s interest in the player. “Bored” loses this relationship effect.,Misato,"そうね、いろんな人と話したと
+思うけど、中には相手の事を
+怒らせた事もあるんじゃない？▽
+人によっては、その時の機嫌が
+悪かったり、アナタの事を良く
+思っていなかった場合があるわ。▽
+そんな時は時間をおいて、
+別な場所で話し掛けるといいのよ。▽
+もう一つアドバイス。▽
+同じ行動を繰り返すと
+相手を不快にさせたり、
+あなたへの関心は低くなっていくわ。
+","Right. You might have annoyed some
+people. Some might be in a bad
+mood or dislike you. If so, try▽
+speaking elsewhere later. Also,
+repeating the same action makes
+people bored or uncomfortable.
+","You must have talked to lots of
+people by now. Have you upset
+any of them?▽
+Maybe they were in a bad mood
+or didn't like you. Try talking
+to them somewhere else later.▽
+One more tip. Repeating an action
+can make people uncomfortable or
+less interested in you.
+",Free mode event,EVENT/F091.HAR
+F046-0005,Meaning,The narrator does not recognize the sender and is guessing who lived here.,Narration,"知らない差出人、以前ここに
+住んでいた人であろう宛名。
+封を切って、手紙を開く。
+","It's for a previous
+tenant. I open the seal.
+","I don't recognize the sender.
+It's probably for a former tenant.
+I open the letter.
+",Free mode event,EVENT/F046.HAR
+F046-0043,Meaning,Rei specifies that the address is right but the name is wrong.,Rei,"知らない人。
+住所はここだけど、宛名が違うの。▽
+きっと、私の前に
+ここに住んでた人だわ。
+","An unknown sender.
+The name is different.▽
+It must be for a previous tenant.
+","Someone I don't know. This is
+the right address, but the name
+is different.▽
+It must be for whoever lived
+here before me.
+",Free mode event,EVENT/F046.HAR
+F046-0091,Meaning,Rei specifies that the address is right but the name is wrong.,Rei,"知らない人。
+住所はここだけど、宛名が違う。▽
+きっと、私の前に
+ここに住んでいた人だわ。
+","An unknown sender.
+The name is different.▽
+It must be for a previous tenant.
+","Someone I don't know. This is
+the right address, but the name
+is different.▽
+It must be for whoever lived
+here before me.
+",Free mode event,EVENT/F046.HAR
+F046-0007,Meaning,最後に gives the farewell its finality. The corresponding picture 1358 includes “one last time.” Keep the apology in the script.,Narration,"何もかも嫌になりました。
+おとうさん、最後に会いたかった。▽
+今まで、ありがとう。
+さようなら、
+ごめんなさい。
+","I'm tired of everything.
+Father, I wanted to see you.▽
+Thank you. Goodbye. Sorry.
+","I'm sick of everything.
+Dad, I wanted to see you
+one last time.▽
+Thank you for everything.
+Goodbye.
+I'm sorry.
+",Free mode event,EVENT/F046.HAR
+F046-0046,Meaning,最後に gives the farewell its finality. The corresponding picture 1358 includes “one last time.” Keep the apology in the script.,Narration,"何もかも嫌になりました。
+おとうさん、最後に会いたかった。▽
+今まで、ありがとう。
+さようなら、
+ごめんなさい。
+","I'm tired of everything.
+Father, I wanted to see you.▽
+Thank you. Goodbye. Sorry.
+","I'm sick of everything.
+Dad, I wanted to see you
+one last time.▽
+Thank you for everything.
+Goodbye.
+I'm sorry.
+",Free mode event,EVENT/F046.HAR
+F046-0094,Meaning,最後に gives the farewell its finality. The corresponding picture 1358 includes “one last time.” Keep the apology in the script.,Narration,"何もかも嫌になりました。
+おとうさん、最後に会いたかった。▽
+今まで、ありがとう。
+さようなら、
+ごめんなさい。
+","I'm tired of everything.
+Father, I wanted to see you.▽
+Thank you. Goodbye. Sorry.
+","I'm sick of everything.
+Dad, I wanted to see you
+one last time.▽
+Thank you for everything.
+Goodbye.
+I'm sorry.
+",Free mode event,EVENT/F046.HAR
+F046-0015,Meaning,"Restore the steps in sending the reply, especially copying the address from the letter.",Narration,"書いたページを破り、封筒に入れた。
+手紙から宛先を写し、封をする。
+急いで、靴を履いて外へ走った。▽
+切手を貼って、
+封筒をポストに投函する。▽
+生きているなら…、
+まだ生きていてくれるのなら…。
+","I tore out the page and put
+it in the envelope. I ran out.▽
+I posted it.▽
+If you're alive... if
+you're still alive...
+","I tore out the page, put it in
+an envelope, copied the address
+from the letter and sealed it.▽
+I slipped on my shoes and ran
+outside. I put a stamp on the
+envelope and mailed it.▽
+If you're alive... if
+you're still alive...
+",Free mode event,EVENT/F046.HAR
+F046-0060,Meaning,The other perspective on the reply also omits copying the address.,Narration,"書いたページを破り、封筒に入れ、
+宛先を写して封をする。
+","She tore out the page and
+sealed it in the envelope.
+","She tore out the page, put it
+in an envelope, copied the
+address and sealed it.
+",Free mode event,EVENT/F046.HAR
+F053-0042,Meaning,"The song came out today, yet the narrator had known it for a long time. The timing explains the surprise.",Narration,"ここへ来る途中に、
+素敵な歌を聴いた。▽
+今日発売の「コバルトスカイ」と
+いうユニットの新曲だ。▽
+けれども、ずいぶん前から
+その曲を知っていた。▽
+青葉シゲルがいつも
+この曲を弾いていたからだ。
+","I heard a nice song on my way.
+It's ""Cobalt Sky's"" new single.▽
+But I knew that song.▽
+Aoba was always playing it.
+","I heard a lovely song on the way
+here. It was Cobalt Sky's new
+single, released today.▽
+But I'd known that song for ages.▽
+Shigeru Aoba used to play it
+all the time.
+",Free mode event,EVENT/F053.HAR
+A010-0010,Meaning,The Angel is in orbit above the Indian Ocean. “Indian Ocean orbit” misplaces the modifier.,Hyuga,"使徒、インド洋上空、
+衛星軌道上に突如出現！
+","Angel appeared suddenly
+in Indian Ocean orbit!
+","An Angel just appeared in orbit
+above the Indian Ocean!
+",Angel appearance,EVENT/A010.HAR
+A010-0011,Meaning,The Angel is in orbit above the Indian Ocean. “Indian Ocean orbit” misplaces the modifier.,Staff (male),"使徒、インド洋上空、
+衛星軌道上に突如出現！
+","Angel appeared suddenly
+in Indian Ocean orbit!
+","An Angel just appeared in orbit
+above the Indian Ocean!
+",Angel appearance,EVENT/A010.HAR
+F006-0017,Meaning,静止衛星 specifies a geostationary satellite.,Hyuga,"これは、現在のアメリカ支部の
+状態です。
+静止衛星から確認しました。▽
+エヴァンゲリオン四号機ならびに
+半径８９キロ以内の関連研究施設は
+全て消滅しました。▽
+数千の人間も同じく…。
+","This is the current state
+of the American Branch. I
+confirmed it from a satellite.▽
+Eva Unit-04 and all research
+facilities within an 89-km
+radius have vanished.▽
+Thousands of people too...
+","This is the American Branch now.
+I confirmed it using a
+geostationary satellite.▽
+Eva Unit-04 and all research
+facilities within an 89-km
+radius have vanished.▽
+Thousands of people too...
+",Free mode event,EVENT/F006.HAR
+F006-0049,Meaning,静止衛星 specifies a geostationary satellite.,Misato,"見て…、静止衛星からの映像。
+これが、現在のアメリカ支部の
+状態よ。▽
+エヴァンゲリオン四号機ならびに
+半径８９キロ以内の関連研究施設は
+全て消滅。▽
+数千の人間も同じくね…。
+","Look... footage from a stationary
+satellite. This is the current
+state of the American Branch.▽
+Eva Unit-04 and all research
+facilities within an 89-km
+radius have vanished.▽
+Thousands of people too...
+","Look... This is footage from a
+geostationary satellite. Here's
+how the American Branch looks now.▽
+Eva Unit-04 and all research
+facilities within an 89-km
+radius have vanished.▽
+Thousands of people too...
+",Free mode event,EVENT/F006.HAR
+F006-0050,Meaning,静止衛星 specifies a geostationary satellite.,Ritsuko,"静止衛星からの映像よ。
+これが現在のアメリカ支部。▽
+エヴァンゲリオン四号機ならびに
+半径８９キロ以内の関連研究施設は
+全て消滅。▽
+数千の人間も同じくね…。
+","Footage from a stationary
+satellite. This is the
+current American Branch.▽
+Eva Unit-04 and all research
+facilities within an 89-km
+radius have vanished.▽
+Thousands of people too...
+","This is footage from a
+geostationary satellite. Here's
+the American Branch as it is now.▽
+Eva Unit-04 and all research
+facilities within an 89-km
+radius have vanished.▽
+Thousands of people too...
+",Free mode event,EVENT/F006.HAR
+N010-0101,English,"The report repeats “loss, losing” in a single breath. The preceding sentence ends in “but”.",Misato,"パイロットを失うという
+致命的な損害を受けてしまいました。
+","we suffered a fatal loss, losing a pilot.
+","we paid a terrible price. We lost a pilot.
+",Battle the player watches,EVENT/N010.HAR
+N010-0102,English,"The report repeats “loss, losing” in a single breath. The preceding sentence ends in “but”.",Staff (female),"パイロットを失うという
+致命的な損害を受けてしまいました。
+","we suffered a fatal loss, losing a pilot.
+","we paid a terrible price. We lost a pilot.
+",Battle the player watches,EVENT/N010.HAR
+BS094-0041,Meaning,Tokita names the consortium he represented. Compare IM0313-0006 and N013-0009.,Tokita,"元日本重化学工業共同体代表、
+時田シロウだ。▽
+配備計画は廃案されたが、
+このジェットアローン改は
+私の意地と執念の賜物だ。▽
+君達の役に立てれば幸いだ、
+使ってくれ…、パスワードは
+あの言葉だ！！
+","I am Shiro Tokita, former head
+of Japan Heavy Chemical Industry.▽
+The plan was scrapped, but this
+JA Kai is my pride and obsession.▽
+Use it if it helps... The
+password is that word!!
+","I'm Shiro Tokita, former head of
+the Japan Heavy Chemical
+Industries Consortium.▽
+The deployment plan was scrapped,
+but my pride and determination
+gave us this ΘΑ Kai.▽
+I hope it helps. Go ahead and
+use it... The password is
+that word!!
+",Battle event,EVENT/BS094.HAR
+F042-0606,English,The opening fragment and the passive voice leave the actor unclear. The player enters the password after the other person leaves.,Narration,"素早くフロアに設置された
+爆破装置に手をかけた。▽
+$pがひとたび遠くに行ったのを
+確認して、パスワードを入力する。
+","Quickly reaching for the explosive
+device installed on the floor.▽
+After confirming $p had
+moved a safe distance away,
+the password was entered.
+","I quickly reached for the bomb
+on the floor.▽
+Once $p was safely away,
+I entered the password.
+",Free mode event,EVENT/F042.HAR
+F042-0898,English,"In the reverse perspective, the named character waits for the player to get clear and then enters the password.",Narration,"ミサトがフロアに設置された
+爆破装置に手をかけた。▽
+自分が遠くに行ったのを確認して、
+パスワードを入力する。
+","Misato reached for the explosive
+device installed on the floor.▽
+After confirming they
+were a safe distance away,
+the password was entered.
+","Misato reached for the bomb
+on the floor.▽
+Once I was safely away,
+she entered the password.
+",Free mode event,EVENT/F042.HAR
+F042-0900,English,"In the reverse perspective, the named character waits for the player to get clear and then enters the password.",Narration,"リツコがフロアに設置された
+爆破装置に手をかけた。▽
+自分が遠くに行ったのを確認して、
+パスワードを入力する。
+","Ritsuko reached for the explosive
+device installed on the floor.▽
+After confirming they
+were a safe distance away,
+the password was entered.
+","Ritsuko reached for the bomb
+on the floor.▽
+Once I was safely away,
+she entered the password.
+",Free mode event,EVENT/F042.HAR
+F042-0902,English,"In the reverse perspective, the named character waits for the player to get clear and then enters the password.",Narration,"マヤがフロアに設置された
+爆破装置に手をかけた。▽
+自分が遠くに行ったのを確認して、
+パスワードを入力する。
+","Maya reached for the explosive
+device installed on the floor.▽
+After confirming they
+were a safe distance away,
+the password was entered.
+","Maya reached for the bomb
+on the floor.▽
+Once I was safely away,
+she entered the password.
+",Free mode event,EVENT/F042.HAR
+F042-0904,English,"In the reverse perspective, the named character waits for the player to get clear and then enters the password.",Narration,"日向がフロアに設置された
+爆破装置に手をかけた。▽
+自分が遠くに行ったのを確認して、
+パスワードを入力する。
+","Hyuga reached for the explosive
+device installed on the floor.▽
+After confirming they
+were a safe distance away,
+the password was entered.
+","Hyuga reached for the bomb
+on the floor.▽
+Once I was safely away,
+he entered the password.
+",Free mode event,EVENT/F042.HAR
+F042-0906,English,"In the reverse perspective, the named character waits for the player to get clear and then enters the password.",Narration,"青葉がフロアに設置された
+爆破装置に手をかけた。▽
+自分が遠くに行ったのを確認して、
+パスワードを入力する。
+","Aoba reached for the explosive
+device installed on the floor.▽
+After confirming they
+were a safe distance away,
+the password was entered.
+","Aoba reached for the bomb
+on the floor.▽
+Once I was safely away,
+he entered the password.
+",Free mode event,EVENT/F042.HAR
+IM0912-0115,English,Ritsuko says the other person was the only one acting. The literal “done to one-sidedly” obscures who acted.,Ritsuko,"…ち、違います！
+私は一方的にやられただけ
+なんです！","...N-no! I was just being
+done to one-sidedly!","...N-no! I didn't do anything!
+I was on the receiving end!",Conversation,GAME/IMTEXT.BIN
+IM0912-0116,English,Ritsuko says the other person was the only one acting. The literal “done to one-sidedly” obscures who acted.,Ritsuko,"…ち、違うわ！
+私は一方的にやられていただけよ！","...N-no! I was just on the
+receiving end, one-sidedly!","...N-no! I didn't do anything!
+I was on the receiving end!",Conversation,GAME/IMTEXT.BIN
+IM0130-0005,English,“Being done this way” is an unnatural description of the gesture.,Rei,こうされるの、好きなんですね。,"You like being done this way, huh.","You like it when I do that,
+don't you?",Conversation,GAME/IMTEXT.BIN
+IM0130-0006,English,Retain the pause and the speaker’s role in the gesture.,Rei,私にこうされるのが、好き…？,"Do you like...being
+done this way by me?",Do you like it... when I do that?,Conversation,GAME/IMTEXT.BIN
+IM0913-0125,English,"The speaker reacts to an interruption. A literal “What are you?” or “What is it, you” sounds unnatural here.",Misato,"………。$n
+…何よ、アンタ。","..........$n
+...What is it, you.","..........$n
+...What do you want?",Conversation,GAME/IMTEXT.BIN
+IM0913-0126,English,"The speaker reacts to an interruption. A literal “What are you?” or “What is it, you” sounds unnatural here.",Gendo,"………。$n
+…何だ、お前は。","……$n
+…What is it, you.","……$n
+…What do you want?",Conversation,GAME/IMTEXT.BIN
+IM0913-0129,English,"The speaker reacts to an interruption. A literal “What are you?” or “What is it, you” sounds unnatural here.",Ritsuko,"………。$n
+何なの、あなたは？","..........$n
+What are you?","..........$n
+What's your problem?",Conversation,GAME/IMTEXT.BIN
+IM0913-0145,English,"The speaker reacts to an interruption. A literal “What are you?” or “What is it, you” sounds unnatural here.",Kaworu,"………。$n
+…君、何なんだい？",".........$n
+...What are you?",".........$n
+...What are you doing here?",Conversation,GAME/IMTEXT.BIN
+F017-0043,English,Supply the missing article before “Eva Series”.,Misato,"エヴァシリーズの量産が
+始まったって、本当？
+","Is it true mass production
+of Eva series has started?
+","Is it true they've started
+mass-producing the Eva Series?
+",Free mode event,EVENT/F017.HAR
+F017-0044,English,Supply the missing article before “Eva Series”.,Kaji,"エヴァシリーズの量産が
+始まったそうだな。
+","Mass production of Eva series
+has reportedly started.
+","I hear they've started
+mass-producing the Eva Series.
+",Free mode event,EVENT/F017.HAR
+F017-0051,English,Replace “Feels like Committee impatience” with a natural expression of suspicion.,Misato,"委員会の焦りらしきものを
+感じるわね。▽
+しかも、非公式に…。
+一体何をするつもりなの…。
+","Feels like Committee impatience.▽
+And unofficially, too... What
+on earth are they planning...
+","The Committee seems impatient.▽
+And off the record, too...
+What are they planning?
+",Free mode event,EVENT/F017.HAR
+MW-04-00399,Consistency,Match the spelling in SYS-1942 (Toji) or SYS-0228 (Ireul).,all,トウジの家,Touji's,Toji's,Diary phrase,GAME/MW001.DAT
+MW-05-00506,Consistency,Match the spelling in SYS-1942 (Toji) or SYS-0228 (Ireul).,all,トウジの家,Touji's,Toji's,Diary phrase,GAME/MW001.DAT
+MW-06-00624,Consistency,Match the spelling in SYS-1942 (Toji) or SYS-0228 (Ireul).,Rei / Misato / Gendo / Fuyutsuki / Ritsuko / Maya / Hyuga / Aoba / Kaji / Kaworu,イロウル,Iruel,Ireul,Diary phrase,GAME/MW003.DAT
+SYS-1802,Consistency,Match the spelling in SYS-1942 (Toji) or SYS-0228 (Ireul).,,イロウル戦中,Iruel Battle,Ireul Battle,System text,PROG/FREE.BIN
+SYS-3133,Consistency,Match the spelling in SYS-1942 (Toji) or SYS-0228 (Ireul).,,event11: イロウル戦フラグ,event11: Iruel Battle Flag,event11: Ireul Battle Flag,System text,PROG/FREE.BIN
+F016-0006,Consistency,The database and other scenes call this the Lance of Longinus. Both translations of 槍 are possible. Use one name throughout.,Staff (female),"ロンギヌスの槍、松代より到着。
+ジオフロント内へ移送します。
+","Spear of Longinus arrived
+from Matsushiro. Transferring
+inside the Geofront.
+","The Lance of Longinus has arrived
+from Matsushiro. Moving it into
+the Geofront now.
+",Free mode event,EVENT/F016.HAR
+F016-0010,Consistency,The database and other scenes call this the Lance of Longinus. Both translations of 槍 are possible. Use one name throughout.,Staff (male),"ロンギヌスの槍、
+ケイジへの移送終了しました。
+","Spear of Longinus, transfer
+to cage is completed.
+","The Lance of Longinus has been
+transferred to the cage.
+",Free mode event,EVENT/F016.HAR
+F016-0020,Consistency,The database and other scenes call this the Lance of Longinus. Both translations of 槍 are possible. Use one name throughout.,Fuyutsuki,"常に血で濡らされた
+ロンギヌスの槍…。
+","The Spear of Longinus...
+always stained with blood.
+","The Lance of Longinus...
+always stained with blood.
+",Free mode event,EVENT/F016.HAR
+F016-0034,Consistency,The database and other scenes call this the Lance of Longinus. Both translations of 槍 are possible. Use one name throughout.,Staff (female),"ロンギヌスの槍、松代より到着。
+ジオフロント内へ移送します。
+","Spear of Longinus arrived
+from Matsushiro. Transferring
+inside the Geofront.
+","The Lance of Longinus has arrived
+from Matsushiro. Moving it into
+the Geofront now.
+",Free mode event,EVENT/F016.HAR
+F016-0037,Consistency,The database and other scenes call this the Lance of Longinus. Both translations of 槍 are possible. Use one name throughout.,Staff (male),"ロンギヌスの槍、
+ケイジへの移送終了しました。
+","Spear of Longinus, transfer
+to cage is completed.
+","The Lance of Longinus has been
+transferred to the cage.
+",Free mode event,EVENT/F016.HAR
+F016-0049,Consistency,The database and other scenes call this the Lance of Longinus. Both translations of 槍 are possible. Use one name throughout.,Gendo,"神を殺し、
+また神を生む力を持った
+ロンギヌスの槍…か。
+","A spear with power to kill
+God and create God... The
+Spear of Longinus, huh.
+","The power to kill a god and
+give birth to another...
+The Lance of Longinus, hm?
+",Free mode event,EVENT/F016.HAR
+F016-0061,Consistency,The database and other scenes call this the Lance of Longinus. Both translations of 槍 are possible. Use one name throughout.,Staff (female),"ロンギヌスの槍、松代より到着。
+ジオフロント内へ移送します。
+","Spear of Longinus arrived
+from Matsushiro. Transferring
+inside the Geofront.
+","The Lance of Longinus has arrived
+from Matsushiro. Moving it into
+the Geofront now.
+",Free mode event,EVENT/F016.HAR
+F016-0062,Consistency,The database and other scenes call this the Lance of Longinus. Both translations of 槍 are possible. Use one name throughout.,Fuyutsuki,"とうとうきたな。
+ロンギヌスの槍…。
+","It's finally here. The
+Spear of Longinus...
+","It's finally here. The
+Lance of Longinus...
+",Free mode event,EVENT/F016.HAR
+F016-0064,Consistency,The database and other scenes call this the Lance of Longinus. Both translations of 槍 are possible. Use one name throughout.,Staff (male),"ロンギヌスの槍、
+ケイジへの移送終了しました。
+","Spear of Longinus, transfer
+to cage is completed.
+","The Lance of Longinus has been
+transferred to the cage.
+",Free mode event,EVENT/F016.HAR
+F016-0088,Consistency,The database and other scenes call this the Lance of Longinus. Both translations of 槍 are possible. Use one name throughout.,Staff (female),"ロンギヌスの槍、松代より到着。
+ジオフロント内へ移送します。
+","Spear of Longinus arrived
+from Matsushiro. Transferring
+inside the Geofront.
+","The Lance of Longinus has arrived
+from Matsushiro. Moving it into
+the Geofront now.
+",Free mode event,EVENT/F016.HAR
+F016-0091,Consistency,The database and other scenes call this the Lance of Longinus. Both translations of 槍 are possible. Use one name throughout.,Staff (male),"ロンギヌスの槍、
+ケイジへの移送終了しました。
+","Spear of Longinus, transfer
+to cage is completed.
+","The Lance of Longinus has been
+transferred to the cage.
+",Free mode event,EVENT/F016.HAR
+F016-0092,Consistency,The database and other scenes call this the Lance of Longinus. Both translations of 槍 are possible. Use one name throughout.,Staff (female),"零号機パイロットは、
+ロンギヌスの槍の最終移送を
+お願いします。
+","Unit-00 pilot, please carry out
+final transfer of the Spear.
+","Unit-00 pilot, please complete
+the final transfer of the
+Lance of Longinus.
+",Free mode event,EVENT/F016.HAR
+F016-0102,Consistency,The database and other scenes call this the Lance of Longinus. Both translations of 槍 are possible. Use one name throughout.,Staff (male),"ロンギヌスの槍の移送作業、
+完了しました。
+","Transfer of Spear of
+Longinus is complete.
+","Transfer of the Lance of Longinus
+is complete.
+",Free mode event,EVENT/F016.HAR
+F021-0003,Consistency,The database and other scenes call this the Lance of Longinus. Both translations of 槍 are possible. Use one name throughout.,SEELE 05,"ロンギヌスの槍、
+回収は我らの手では不可能だよ。
+","Retrieving the Spear of Longinus
+is impossible by our hands.
+","We have no way to recover
+the Lance of Longinus.
+",Free mode event,EVENT/F021.HAR
+F021-0005,Consistency,The database and other scenes call this the Lance of Longinus. Both translations of 槍 are possible. Use one name throughout.,SEELE 04,"ロンギヌスの槍、何故使用した。
+","Why did you use the
+Spear of Longinus?
+","Why did you use the
+Lance of Longinus?
+",Free mode event,EVENT/F021.HAR
+F021-0021,Consistency,The database and other scenes call this the Lance of Longinus. Both translations of 槍 are possible. Use one name throughout.,Staff (female),"槍を使用する以外、
+勝つ手段はありませんでした。▽
+あのままでは、人類補完計画の前に、
+サードインパクトが
+起きていたでしょう。
+","There was no other way to
+win besides using the Spear.▽
+At that rate, Third Impact
+would've happened before
+Human Instrumentality Plan.
+","There was no other way to
+win besides using the Lance.▽
+At that rate, Third Impact
+would've happened before
+Human Instrumentality Plan.
+",Free mode event,EVENT/F021.HAR
+F069-0005,Consistency,The database and other scenes call this the Lance of Longinus. Both translations of 槍 are possible. Use one name throughout.,Narration,"そこにはロンギヌスの槍を
+発掘した跡が残っていた。▽
+その跡はまるで、
+祭器を飾る祭壇のようだった。▽
+ロンギヌスの槍はどのような役割を
+人類補完計画で担うのか…。
+","The site where the Spear of
+Longinus was excavated remained.▽
+It looked like an
+altar for ritual items.▽
+What role does the Spear
+play in Instrumentality?
+","There were still traces of the
+excavation where the Lance of
+Longinus had been found.▽
+It looked like an altar for
+displaying sacred objects.▽
+What role does the Lance play
+in the Human Instrumentality
+Project...?
+",Free mode event,EVENT/F069.HAR
+F069-0007,Consistency,The database and other scenes call this the Lance of Longinus. Both translations of 槍 are possible. Use one name throughout.,Narration,"ロンギヌスの槍に関する情報が、
+非公開情報にあがりました。
+","Information on the Spear
+of Longinus was raised
+to confidential status.
+","Information on the Lance
+of Longinus was raised
+to confidential status.
+",Free mode event,EVENT/F069.HAR
+N012-0069,Consistency,The database and other scenes call this the Lance of Longinus. Both translations of 槍 are possible. Use one name throughout.,Misato,"「ロンギヌスの槍」の使用が決断されます。
+","the decision was made to use the ""Spear of Longinus"".
+","the decision was made to use the ""Lance of Longinus"".
+",Battle the player watches,EVENT/N012.HAR
+N012-0070,Consistency,The database and other scenes call this the Lance of Longinus. Both translations of 槍 are possible. Use one name throughout.,Staff (female),"「ロンギヌスの槍」の使用が決断されます。
+","the decision was made to use the ""Spear of Longinus"".
+","the decision was made to use the ""Lance of Longinus"".
+",Battle the player watches,EVENT/N012.HAR
+N012-0077,Consistency,The database and other scenes call this the Lance of Longinus. Both translations of 槍 are possible. Use one name throughout.,Misato,"結果、ロンギヌスの槍により、使徒殲滅に成功しますが、
+","As a result, we succeeded in annihilating
+the Angel with the Spear of Longinus, but
+","As a result, we succeeded in annihilating
+the Angel with the Lance of Longinus, but
+",Battle the player watches,EVENT/N012.HAR
+N012-0078,Consistency,The database and other scenes call this the Lance of Longinus. Both translations of 槍 are possible. Use one name throughout.,Staff (female),"結果、ロンギヌスの槍により、使徒殲滅に成功しますが、
+","As a result, we succeeded in annihilating
+the Angel with the Spear of Longinus, but
+","As a result, we succeeded in annihilating
+the Angel with the Lance of Longinus, but
+",Battle the player watches,EVENT/N012.HAR
+N012-0085,Consistency,The database and other scenes call this the Lance of Longinus. Both translations of 槍 are possible. Use one name throughout.,Misato,"槍は第一宇宙速度を突破、月軌道に移行。
+","the Spear exceeded orbital velocity and entered lunar orbit.
+","the Lance exceeded orbital velocity and entered lunar orbit.
+",Battle the player watches,EVENT/N012.HAR
+N012-0086,Consistency,The database and other scenes call this the Lance of Longinus. Both translations of 槍 are possible. Use one name throughout.,Staff (female),"槍は第一宇宙速度を突破、月軌道に移行。
+","the Spear exceeded orbital velocity and entered lunar orbit.
+","the Lance exceeded orbital velocity and entered lunar orbit.
+",Battle the player watches,EVENT/N012.HAR
+N012-0091,Consistency,The database and other scenes call this the Lance of Longinus. Both translations of 槍 are possible. Use one name throughout.,Misato,"ロンギヌスの槍は回収不能になりました。
+","The Spear of Longinus became unrecoverable.
+","The Lance of Longinus became unrecoverable.
+",Battle the player watches,EVENT/N012.HAR
+N012-0092,Consistency,The database and other scenes call this the Lance of Longinus. Both translations of 槍 are possible. Use one name throughout.,Staff (female),"ロンギヌスの槍は回収不能になりました。
+","The Spear of Longinus became unrecoverable.
+","The Lance of Longinus became unrecoverable.
+",Battle the player watches,EVENT/N012.HAR
+BS091-0001,Consistency,The database and other scenes call this the Lance of Longinus. Both translations of 槍 are possible. Use one name throughout.,Gendo,"レイ、ドグマを降りて槍を使え。
+","Rei, descend to
+Dogma and use the Spear.
+","Rei, descend to
+Dogma and use the Lance.
+",Battle event,EVENT/BS091.HAR
+BS091-0003,Consistency,The database and other scenes call this the Lance of Longinus. Both translations of 槍 are possible. Use one name throughout.,Fuyutsuki,"碇、ロンギヌスの槍か？
+確かに使徒は仕留められるかも
+しれん。▽
+だが、ゼーレの許可なしに
+使うのはめんどうだぞ！
+それでも使うのか？
+","Ikari, the Spear of Longinus?
+True, it might kill the Angel.▽
+But using it without SEELE's
+permission is going to be trouble!
+Are you still going to use it?
+","Ikari, the Lance of Longinus?
+True, it might kill the Angel.▽
+But using it without SEELE's
+permission is going to be trouble!
+Are you still going to use it?
+",Battle event,EVENT/BS091.HAR
+BS091-0004,Consistency,The database and other scenes call this the Lance of Longinus. Both translations of 槍 are possible. Use one name throughout.,Staff (male),"司令、委員会の許可なしに
+槍を使う事は出来ません。▽
+それに、アダムとエヴァの接触は
+サードインパクトを引き起こす
+可能性があります。
+","Commander, we cannot use the
+Spear without Committee approval.▽
+Also, contact between Adam
+and Eva could potentially
+trigger Third Impact.
+","Commander, we cannot use the
+Lance without Committee approval.▽
+Also, contact between Adam
+and Eva could potentially
+trigger Third Impact.
+",Battle event,EVENT/BS091.HAR
+BA007-0002,English,“Stand by on position” is unidiomatic. “Hold position” conveys その場で待機.,Misato,"シンジ君はその場で待機！
+","Shinji-kun, stand by on position!
+","Shinji-kun, hold position!
+",Battle callout,BTL/BEVENT.HAR
+BA007-0003,English,“Stand by on position” is unidiomatic. “Hold position” conveys その場で待機.,Fuyutsuki,"初号機パイロットは
+その場で待機だ！
+","Unit-01 pilot, stand
+by on position!
+","Unit-01 pilot, hold position!
+",Battle callout,BTL/BEVENT.HAR
+BA007-0004,English,“Stand by on position” is unidiomatic. “Hold position” conveys その場で待機.,Staff (female),"初号機パイロットは
+その場で待機して下さい！
+","Unit-01 pilot, please
+stand by on position!
+","Unit-01 pilot, please
+hold position!
+",Battle callout,BTL/BEVENT.HAR
+BA007-0008,English,“Stand by on position” is unidiomatic. “Hold position” conveys その場で待機.,Misato,"アスカはその場で待機！
+","Asuka, stand by on position!
+","Asuka, hold position!
+",Battle callout,BTL/BEVENT.HAR
+BA007-0009,English,“Stand by on position” is unidiomatic. “Hold position” conveys その場で待機.,Fuyutsuki,"弐号機パイロットは
+その場で待機だ！
+","Unit-02 pilot, stand
+by on position!
+","Unit-02 pilot, hold position!
+",Battle callout,BTL/BEVENT.HAR
+BA007-0010,English,“Stand by on position” is unidiomatic. “Hold position” conveys その場で待機.,Staff (female),"弐号機パイロットは
+その場で待機して下さい！
+","Unit-02 pilot, please
+stand by on position!
+","Unit-02 pilot, please
+hold position!
+",Battle callout,BTL/BEVENT.HAR
+BA007-0014,English,“Stand by on position” is unidiomatic. “Hold position” conveys その場で待機.,Misato,"レイはその場で待機！
+","Rei, stand by on position!
+","Rei, hold position!
+",Battle callout,BTL/BEVENT.HAR
+BA007-0015,English,“Stand by on position” is unidiomatic. “Hold position” conveys その場で待機.,Fuyutsuki,"零号機パイロットは
+その場で待機だ！
+","Unit-00 pilot, stand
+by on position!
+","Unit-00 pilot, hold position!
+",Battle callout,BTL/BEVENT.HAR
+BA007-0016,English,“Stand by on position” is unidiomatic. “Hold position” conveys その場で待機.,Staff (female),"零号機パイロットは
+その場で待機して下さい！
+","Unit-00 pilot, please
+stand by on position!
+","Unit-00 pilot, please
+hold position!
+",Battle callout,BTL/BEVENT.HAR
+BA007-0020,English,“Stand by on position” is unidiomatic. “Hold position” conveys その場で待機.,Misato,"トウジ君はその場で待機！
+","Toji-kun, stand by on position!
+","Toji-kun, hold position!
+",Battle callout,BTL/BEVENT.HAR
+BA007-0021,English,“Stand by on position” is unidiomatic. “Hold position” conveys その場で待機.,Fuyutsuki,"参号機パイロットは
+その場で待機だ！
+","Unit-03 pilot, stand
+by on position!
+","Unit-03 pilot, hold position!
+",Battle callout,BTL/BEVENT.HAR
+BA007-0022,English,“Stand by on position” is unidiomatic. “Hold position” conveys その場で待機.,Staff (female),"参号機パイロットは
+その場で待機して下さい！
+","Unit-03 pilot, please
+stand by on position!
+","Unit-03 pilot, please
+hold position!
+",Battle callout,BTL/BEVENT.HAR
+BA007-0026,English,“Stand by on position” is unidiomatic. “Hold position” conveys その場で待機.,Misato,"カヲル君はその場で待機！
+","Kaworu-kun, stand by on position!
+","Kaworu-kun, hold position!
+",Battle callout,BTL/BEVENT.HAR
+BA007-0027,English,“Stand by on position” is unidiomatic. “Hold position” conveys その場で待機.,Fuyutsuki,"四号機パイロットは
+その場で待機だ！
+","Unit-04 pilot, stand
+by on position!
+","Unit-04 pilot, hold position!
+",Battle callout,BTL/BEVENT.HAR
+BA007-0028,English,“Stand by on position” is unidiomatic. “Hold position” conveys その場で待機.,Staff (female),"四号機パイロットは
+その場で待機して下さい！
+","Unit-04 pilot, please
+stand by on position!
+","Unit-04 pilot, please
+hold position!
+",Battle callout,BTL/BEVENT.HAR
+BA007-0032,English,“Stand by on position” is unidiomatic. “Hold position” conveys その場で待機.,Misato,"エヴァ両機はその場で待機！
+","Both Evas, stand by on position!
+","Both Evas, hold position!
+",Battle callout,BTL/BEVENT.HAR
+BA007-0033,English,“Stand by on position” is unidiomatic. “Hold position” conveys その場で待機.,Fuyutsuki,"エヴァ両機パイロットは
+その場で待機だ！
+","Both Eva pilots,
+stand by on position!
+","Both Eva pilots, hold position!
+",Battle callout,BTL/BEVENT.HAR
+BA007-0034,English,“Stand by on position” is unidiomatic. “Hold position” conveys その場で待機.,Staff (female),"エヴァ両機パイロットは
+その場で待機して下さい！
+","Both Eva pilots, please
+stand by on position!
+","Both Eva pilots, please
+hold position!
+",Battle callout,BTL/BEVENT.HAR
+DB-03-22,Meaning,"“To temporarily halt, to its final stage” obscures when the suspension ends. Preserve the information code.",,"ロンギヌスの槍：最深度情報
+情報コード：６ＣＹＢＢＧＱＨ
+
+　ゲンドウやゼーレが、神への道を開く
+ためにそれまでやってきたリリスの増殖を
+最終段階まで一時的に止めるために、ネルフ
+はアダムとセットになっていたロンギヌスの
+槍を、輸送する事になる。","Lance of Longinus: Top Secret
+Info Code: ６ＣＹＢＢＧＱＨ
+$n　To temporarily halt, to its final stage,
+the proliferation of Lilith that Gendo and$nSEELE had pursued to open the
+path to godhood, NERV comes to
+transport the Lance of Longinus$nthat had been paired with Adam.","Lance of Longinus: Top Secret
+Info Code: ６ＣＹＢＢＧＱＨ
+$n　Gendo and SEELE had been encouraging
+Lilith's growth to open the path to
+godhood.$nTo suspend that growth until the final
+stage, NERV was to transport the Lance
+of Longinus that had been paired with
+Adam.",NERV database,FREE/F2INFO.BIN
+BA001-0001,Width risk,Exceeds the observed 32-column battle callout width. Actual clipping is unverified.,Aoba,"目標のΑΤフィールド、
+消滅しました！
+","Target's A.T. Field, neutralized!
+","The target's A.T. Field is gone!
+",Battle callout,BTL/BEVENT.HAR
+BA001-0002,Width risk,Exceeds the observed 32-column battle callout width. Actual clipping is unverified.,Staff (male),"目標のΑΤフィールド、
+消滅しました！
+","Target's A.T. Field, neutralized!
+","The target's A.T. Field is gone!
+",Battle callout,BTL/BEVENT.HAR
+BA004-0032,Width risk,Exceeds the observed 32-column battle callout width. Actual clipping is unverified.,Misato,"エヴァ両機は接近戦に移って！
+","Both Evas, switch to close combat!
+","Both Evas, move in for
+close combat!
+",Battle callout,BTL/BEVENT.HAR
+BA004-0033,Width risk,Exceeds the observed 32-column battle callout width. Actual clipping is unverified.,Fuyutsuki,"エヴァ両機、
+接近戦に移行しろ！
+","Both Evas, shift to close combat!
+","Both Evas, move in for
+close combat!
+",Battle callout,BTL/BEVENT.HAR
+BA005-0014,Width risk,Exceeds the observed 32-column battle callout width. Actual clipping is unverified.,Misato,"レイは距離をとって射撃して！
+","Rei, keep your distance and fire!
+","Rei, fire from a distance!
+",Battle callout,BTL/BEVENT.HAR
+BA005-0033,Width risk,Exceeds the observed 32-column battle callout width. Actual clipping is unverified.,Fuyutsuki,"エヴァ両機は距離をとって射撃！
+","Both Evas, keep distance and fire!
+","Both Evas, fire from a distance!
+",Battle callout,BTL/BEVENT.HAR
+BA006-0033,Width risk,Exceeds the observed 32-column battle callout width. Actual clipping is unverified.,Fuyutsuki,"エヴァ両機パイロット、
+射撃開始！
+","Both Eva pilots, commence firing!
+","Both Eva pilots, open fire!
+",Battle callout,BTL/BEVENT.HAR
+BA008-0029,Width risk,Exceeds the observed 32-column battle callout width. Actual clipping is unverified.,Staff (female),"エヴァ両機、$fエリアに
+移動して下さい！
+","Both Evas, please move to area $f!
+","Both Evas, move to area $f!
+",Battle callout,BTL/BEVENT.HAR
+BA019-0009,Width risk,Exceeds the observed 32-column battle callout width. Actual clipping is unverified.,Kaworu,"そんな、動かない…。
+僕に動かせないなんて…。
+なぜだ…！！
+","This can't be, it won't move... To
+think I can't move it... Why...!!
+","No... It won't move...
+Even I can't move it...
+Why...?!
+",Battle callout,BTL/BEVENT.HAR
+BA020-0022,Width risk,Exceeds the observed 32-column battle callout width. Actual clipping is unverified.,Toji,"…んのォ、
+ちっくしょおぉ！！
+","...You bastard... DAMN IT ALLLL!!
+","...You bastard... DAMN IT!!
+",Battle callout,BTL/BEVENT.HAR
+BA020-0032,Width risk,Exceeds the observed 32-column battle callout width. Actual clipping is unverified.,Maya,"エヴァ両機の予備電源終了。
+","Both Evas, backup power depleted.
+","Both Evas lost backup power!
+",Battle callout,BTL/BEVENT.HAR
+BA020-0033,Width risk,Exceeds the observed 32-column battle callout width. Actual clipping is unverified.,Staff (female),"エヴァ両機の予備電源終了。
+","Both Evas, backup power depleted.
+","Both Evas lost backup power!
+",Battle callout,BTL/BEVENT.HAR
+BA044-0015,Width risk,Exceeds the observed 32-column battle callout width. Actual clipping is unverified.,Asuka,"お断りよ。
+黙って見てりゃいいのよ！
+","I refuse. Just sit back and watch!
+","No! Just sit back and watch!
+",Battle callout,BTL/BEVENT.HAR
+BA044-0043,Width risk,Exceeds the observed 32-column battle callout width. Actual clipping is unverified.,Kaworu,"嫌です、
+それは僕が判断します。
+","No way, I'll make my own judgment.
+","No. I'll decide that myself.
+",Battle callout,BTL/BEVENT.HAR
+IM0313-0006,Consistency,The consortium has several names across the same conversation topic. Use the full name from the Jet Alone briefing.,Fuyutsuki,"日本重化学工業共同体が
+懲りない計画を打ち出すようだ。
+こちらは、どう出るつもりだ？","It seems the Japan Heavy
+Chemical Industry Consortium
+is putting forth another$nreckless plan. How do
+you intend to respond?","It seems the Japan Heavy Chemical
+Industries Consortium is planning
+another reckless venture.$n
+How do you intend to respond?",Conversation,GAME/IMTEXT.BIN
+IM1013-0006,Consistency,The consortium has several names across the same conversation topic. Use the full name from the Jet Alone briefing.,Misato,"日本重化学工業共同体から
+パーティのお誘いがありました。
+ま、出るだけ出ますけど…。","There was an invitation to
+a party from the Japan Heavy
+Chemical Industry Consortium.$nWell, I'll show up just
+to make an appearance….","The Japan Heavy Chemical
+Industries Consortium invited me
+to a party.$n
+Well, I suppose I can put in
+an appearance...",Conversation,GAME/IMTEXT.BIN
+IM1013-0009,Consistency,The consortium has several names across the same conversation topic. Use the full name from the Jet Alone briefing.,Fuyutsuki,"日本重化学工業共同体が、
+例の奴を完成させたそうだ。","The Japan Heavy Chem
+Consortium has finished
+that thing, they say.","I hear the Japan Heavy Chemical
+Industries Consortium has finally
+finished that thing.",Conversation,GAME/IMTEXT.BIN
+IM1013-0010,Consistency,The consortium has several names across the same conversation topic. Use the full name from the Jet Alone briefing.,Ritsuko,"そういえば、日本重化学工業共同体
+から、ΘΑの完成披露パーティの
+招待状が届きました。","Come to think of it, from the
+Japan Heavy Chemical Industry
+Consortium, an invitation to$nthe ΘA completion
+celebration party has arrived.","Oh, the Japan Heavy Chemical
+Industries Consortium sent an
+invitation.$n
+It's for a party to celebrate
+the unveiling of ΘΑ.",Conversation,GAME/IMTEXT.BIN
+IM1013-0011,Consistency,The consortium has several names across the same conversation topic. Use the full name from the Jet Alone briefing.,Ritsuko,"日本重化学工業共同体か…。
+何したって、ネルフの主力兵器に
+かなうわけがないわ…。","The Japan Heavy-Chemical
+Industries Consortium, huh... No
+matter what they do, it's no match$nfor NERV's main armaments...","The Japan Heavy Chemical
+Industries Consortium, huh...$n
+Whatever they come up with, it'll
+be no match for NERV's main
+weapons...",Conversation,GAME/IMTEXT.BIN
+IM1013-0012,Consistency,The consortium has several names across the same conversation topic. Use the full name from the Jet Alone briefing.,Maya,"そういえば、
+日本重化学工業共同体が開発した
+使徒迎撃ロボット、$n
+旧東京市で、お披露目が
+あるそうですね。","The anti-Angel robot built by
+the Japan Heavy-Chemical
+Industries Consortium$n
+is apparently being unveiled
+in old Tokyo City.","I hear the Japan Heavy Chemical
+Industries Consortium built a
+robot to fight Angels.$n
+Apparently they're unveiling it
+in old Tokyo City.",Conversation,GAME/IMTEXT.BIN
+IM1013-0016,Consistency,The consortium has several names across the same conversation topic. Use the full name from the Jet Alone briefing.,Aoba,"そういえば、
+もうすぐ日本重化学工業共同体が、
+新兵器のお披露目をするそうですね。","The Japan Heavy-Chemical
+Industries Consortium is
+unveiling a new weapon soon.","I hear the Japan Heavy Chemical
+Industries Consortium is unveiling
+a new weapon soon.",Conversation,GAME/IMTEXT.BIN
+IM1013-0017,Consistency,The consortium has several names across the same conversation topic. Use the full name from the Jet Alone briefing.,Aoba,"そういえば、もうすぐ
+日本重化学工業共同体が、新兵器の
+お披露目をするそうじゃないか。","Come to think of it, the Japan
+Heavy-Chemical Industries$n
+Consortium is apparently about
+to unveil a new weapon soon.","By the way, I hear the Japan
+Heavy Chemical Industries
+Consortium has a new weapon.$n
+They're unveiling it soon,
+aren't they?",Conversation,GAME/IMTEXT.BIN
+IM1013-0020,Consistency,The consortium has several names across the same conversation topic. Use the full name from the Jet Alone briefing.,Hikari,"社会授業、ビデオで
+日本重化学工業共同体の
+ビデオを見ました。$n
+責任者の長々した説明ばかりで、
+どんなものを作っているとか、
+映像はほとんどなかったんですよ。","In social studies we watched a
+video about the Japan Heavy
+Chemical Industry Consortium.$n
+It was all long-winded talk from
+the person in charge. Hardly any
+footage of what they make.","In social studies we watched
+a video about the Japan Heavy
+Chemical Industries Consortium.$n
+The speaker went on and on.
+They barely showed us anything
+they actually make.",Conversation,GAME/IMTEXT.BIN
+IM1013-0021,Consistency,The consortium has several names across the same conversation topic. Use the full name from the Jet Alone briefing.,Hikari,"社会の授業の宿題、日本重化学工業
+共同体のビデオのレポートなんだけ
+ど、何書いていいかわからないわ。","For social studies homework,
+I have to write a report on a
+Japan Heavy-Chemical Industries$nvideo, but I don't
+know what to write.","We saw a video about the Japan
+Heavy Chemical Industries
+Consortium in social studies.$n
+I have to write a report on it,
+but I don't know what to say.",Conversation,GAME/IMTEXT.BIN
+F013-0054,English,Tokita is introducing the robot at an unveiling. The English runs three clauses together.,Tokita,"お待たせしました。
+皆さん御覧下さい、これがΘΑ
+ジェットアローンです。
+","Thank you for waiting.
+Everyone, please look,
+this is ΘΑ, Jet Alone.
+","Thank you for waiting.
+Ladies and gentlemen, I give you
+ΘΑ, Jet Alone!
+",Free mode event,EVENT/F013.HAR
+F013-0127,English,“The control of ΘΑ isn’t working” sounds mechanical for a panicked reaction.,Tokita,"た、大変だ…。
+ΘΑの制御が利かない…。
+","I-it's terrible... The control
+of ΘΑ isn't working...
+","Th-this is terrible...
+We've lost control of ΘΑ...
+",Free mode event,EVENT/F013.HAR
+F013-0180,English,“Huge dust flew up” needs a natural expression for a billowing cloud of dust.,Narration,"あまりに突然の出来事だった。
+美しい弧を描いてΘΑは転倒し、
+巨大な砂埃が舞い上がった。▽
+会場は大慌て、
+式典はめちゃくちゃになった。
+","It happened so suddenly. ΘΑ
+fell, drawing a beautiful
+arc, and huge dust flew up.▽
+The venue was in a panic,
+and the ceremony was ruined.
+","It happened in an instant. ΘΑ
+toppled in a graceful arc,
+kicking up a huge cloud of dust.▽
+Everyone panicked. The ceremony
+was ruined.
+",Free mode event,EVENT/F013.HAR
+N013-0009,English,"Introduce the abbreviation once, then let the next line complete the sentence.",Misato,"日本重科学工業共同体が開発した
+使徒迎撃用ロボット、ジェット・アローン、ΘΑは
+","The Angel interception robot, Jet Alone, namely ΘΑ,
+developed by the Japan Heavy Chemical Industries Consortium,
+","Jet Alone (ΘΑ), an anti-Angel robot developed by the
+Japan Heavy Chemical Industries Consortium,
+",Battle the player watches,EVENT/N013.HAR
+N013-0074,English,"Introduce the abbreviation once, then let the next line complete the sentence.",Misato,"日本重科学工業共同体が開発した
+使徒迎撃用ロボット、ジェット・アローン、ΘΑは
+","The Angel interception robot, Jet Alone, namely ΘΑ,
+developed by the Japan Heavy Chemical Industries Consortium,
+","Jet Alone (ΘΑ), an anti-Angel robot developed by the
+Japan Heavy Chemical Industries Consortium,
+",Battle the player watches,EVENT/N013.HAR
+N013-0010,English,“Fell out of control and went berserk” repeats the same point.,Misato,"披露会場にて、起動テスト中、
+機体が突如制御不能になり、暴走。
+","suddenly fell out of control and went berserk
+during a startup test at the demonstration venue.
+","suddenly ran out of control during a startup test
+at the demonstration.
+",Battle the player watches,EVENT/N013.HAR
+N013-0075,English,“Fell out of control and went berserk” repeats the same point.,Misato,"披露会場にて、起動テスト中、
+機体が突如制御不能になり、暴走。
+","suddenly fell out of control and went berserk
+during a startup test at the demonstration venue.
+","suddenly ran out of control during a startup test
+at the demonstration.
+",Battle the player watches,EVENT/N013.HAR
+N013-0029,Meaning,独断 conveys Misato acting on her own authority. “Enter the interior directly” is redundant.,Misato,"以上の事から、私の独断でΘΑを停止させるべく内部に直接進入し、
+","Due to the above, I took the initiative to enter
+the interior directly to stop the ΘΑ, and
+","Given the risks, I decided on my own authority to board ΘΑ
+",Battle the player watches,EVENT/N013.HAR
+N013-0033,English,Complete the previous line with the purpose of boarding the robot.,Misato,"全プログラムを消去する作戦を実行します。
+","executed an operation to delete the entire program.
+","and shut it down by erasing its entire program.
+",Battle the player watches,EVENT/N013.HAR
+N013-0051,English,“Changed the operation” refers to switching tactics during the emergency.,Misato,"作戦を変更し、強制的に制御棒を動かしますが、
+","We changed the operation and
+forcibly moved the control rods, but
+","We changed tactics and forced the control rods to move, but
+",Battle the player watches,EVENT/N013.HAR
+N013-0055,Meaning,The shutdown was independent of the attempt to move the control rods.,Misato,"それとは無関係にΘΑは活動を停止しました
+","regardless of that, the ΘΑ stopped its activity.
+","ΘΑ shut down for reasons unrelated to our intervention.
+",Battle the player watches,EVENT/N013.HAR
+N013-0061,English,“Staged by someone’s hands” is a literal rendering of a Japanese idiom.,Misato,"今回の事件は、何者かの手により
+仕組まれた可能性が高いと思われます。
+","There is a high possibility that this
+incident was staged by someone's hands.
+","It seems likely that someone deliberately staged the incident.
+",Battle the player watches,EVENT/N013.HAR
+N013-0088,English,“Staged by someone’s hands” is a literal rendering of a Japanese idiom.,Misato,"今回の事件は、何者かの手により
+仕組まれた可能性が高いと思われます。
+","There is a high possibility that this
+incident was staged by someone's hands.
+","It seems likely that someone deliberately staged the incident.
+",Battle the player watches,EVENT/N013.HAR
+SYS-5389,Gameplay,"The arrow points to the target. The closer the target is to straight ahead, the sooner the player catches it.",,"ΘΑは矢印の方向にいます。
+暴走するΘΑを正面にとらえるほど
+早く追いつくことができます。","ΘA is toward the arrow.
+Face the berserk ΘA head-on
+to catch it faster.","The arrow points to ΘΑ.
+Keep ΘΑ straight ahead
+to catch up faster.",System text,PROG/MINIGAME.BIN
