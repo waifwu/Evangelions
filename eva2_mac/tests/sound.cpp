@@ -43,5 +43,28 @@ int main() {
         wrong += !good;
         std::printf("%s the game at %.1f %%: loudest %.3f of 0.366, sharpest bend %.5f of %.5f allowed, %u gaps, %.0f ms waiting\n", good ? "ok  " : "FAIL", ahead * 100, peak, bend, allowed, g_underruns.load(), (g_written - g_read) / 44.1);
     }
+    // Nobody takes the sound for ten seconds (a pause, or no device that opens); then it is started again. All that is heard has
+    // to be new, and it has to begin at once.
+    {
+        g_written = g_read = g_underruns = 0; g_target = kFirst;
+        std::vector<std::int16_t> before(kPspFrame * 2, 9000), after(kPspFrame * 2, -9000);
+        for (int i = 0; i < 600; ++i) push(before.data(), kPspFrame);
+        g_target = kLeast; g_at = 0.7; g_drift = 0.008; g_primed = true; g_volume = 1;
+        const auto waited = g_written - g_read;
+        forget();
+        std::vector<float> part(470 * 2);
+        double loudest_old = 0, loudest_new = 0;
+        int silent = 0;
+        for (int i = 0, made = 0; i < 100; ++i) {
+            for (; made <= i * 470.0 / kPspFrame; ++made) push(after.data(), kPspFrame);
+            AudioBufferList list{1, {{2, static_cast<UInt32>(part.size() * 4), part.data()}}};
+            fill(nullptr, nullptr, nullptr, 0, 470, &list);
+            for (const float one : part) loudest_old = std::max(loudest_old, static_cast<double>(one)), loudest_new = std::max(loudest_new, -static_cast<double>(one));
+            silent += loudest_new == 0;
+        }
+        const bool good = loudest_old == 0 && std::abs(loudest_new - 9000.0 / 32768) < 0.001 && silent <= 6 && g_target == kFirst && g_underruns == 0;
+        wrong += !good;
+        std::printf("%s started again with %.0f ms of old sound waiting: old %.3f, new %.3f, new after %.0f ms, %u gaps\n", good ? "ok  " : "FAIL", waited / 44.1, loudest_old, loudest_new, silent * 470 / 44.1, g_underruns.load());
+    }
     return wrong;
 }

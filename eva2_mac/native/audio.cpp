@@ -92,12 +92,23 @@ void close_locked() {
     g_unit = nullptr;
 }
 
+// What still waits is from before the pause, or from long before if nobody took any: the queue is full then and takes nothing
+// new. Only while no unit is open, since the callback uses all of this.
+void forget() {
+    g_read.store(g_written.load(std::memory_order_acquire), std::memory_order_release);
+    g_at = g_drift = g_steady = 0.0;
+    g_primed = false;
+    g_volume = 0.0f;
+    g_target.store(std::max(g_target.load(std::memory_order_relaxed), kFirst), std::memory_order_relaxed); // the first pictures come unevenly
+}
+
 } // namespace
 
 // The unit for the default output goes along when another device is chosen or a headset comes or goes.
 void start() {
     std::lock_guard lock(g_mutex);
     close_locked();
+    forget();
     const AudioComponentDescription wanted{kAudioUnitType_Output, kAudioUnitSubType_DefaultOutput, kAudioUnitManufacturer_Apple, 0, 0};
     const AudioComponent component = AudioComponentFindNext(nullptr, &wanted);
     AudioStreamBasicDescription format{};
@@ -109,8 +120,6 @@ void start() {
     format.mFramesPerPacket = 1;
     format.mBytesPerFrame = format.mBytesPerPacket = 8;
     const AURenderCallbackStruct callback{fill, nullptr};
-    g_primed = false;
-    g_volume = 0.0f;
     if (component == nullptr || AudioComponentInstanceNew(component, &g_unit) != noErr ||
         AudioUnitSetProperty(g_unit, kAudioUnitProperty_StreamFormat, kAudioUnitScope_Input, 0, &format, sizeof format) != noErr ||
         AudioUnitSetProperty(g_unit, kAudioUnitProperty_SetRenderCallback, kAudioUnitScope_Input, 0, &callback, sizeof callback) != noErr ||

@@ -58,7 +58,8 @@ The app does not put a new version in its own place for the same reason. `update
       cmake --build build/native --target compare
       build/native/compare "$PWD/build/game" "$PWD/../eva2_psp/web" <empty folder> <frames> <seed> [0 first keys | 1 other keys]
 
-- `tests/sound.cpp`: the sound's queue without a loudspeaker.
+- `tests/sound.cpp`: the sound's queue without a loudspeaker, and that nothing old is heard when the sound starts again. Until 26 December 2026, 14:00, the Mac
+  kept what waited: 33 ms after a pause, which only went on where it had stopped, but up to 0.37 s of old sound if no device had opened for a while (`forget()` in `native/audio.cpp`).
 - `tests/Script.swift`: `tools/build_app.sh test` makes a second app with settings of its own that plays a file of commands
   with real window events: `tools/try.sh <commands> <folder for saves>`. It stays behind all windows. `room` and `town` walk
   to Shinji's room and to the map where the game can be saved. `window <file>` takes a picture.
