@@ -11,6 +11,9 @@ const skip = byId('skip');
 // A phone or tablet: it is held sideways, and the page speaks of taps instead of keys.
 const byTouch = matchMedia('(pointer:coarse)').matches || /[?&]touch\b/.test(location.search);
 document.body.classList.toggle('touch', byTouch);
+// Start Game on a phone fills the screen and turns it sideways. A tablet is large enough as it is.
+const phone = byTouch && Math.min(screen.width, screen.height) < 600;
+document.body.classList.toggle('phone', phone);
 
 let selected = 0;
 function select(button) {
@@ -115,8 +118,9 @@ document.addEventListener('fullscreenchange', () => {
     clearTimeout(hintTimer);
     hintTimer = setTimeout(() => hint.classList.remove('on'), 5000);
   } else hint.classList.remove('on');
-  // A browser without the keyboard lock keeps Esc for itself, so leaving fullscreen is how Esc skips the opening.
-  if (!full) enterGame();
+  // A browser without the keyboard lock keeps Esc for itself, so leaving fullscreen is how Esc skips the opening. Fingers
+  // have the button for that, and leave fullscreen with a swipe.
+  if (!full && !byTouch) enterGame();
 });
 
 // Choose the video only on Play. Its error handler cannot bypass an idle menu.
@@ -327,6 +331,7 @@ function startGame() {
   hint.classList.remove('on');
   opening = new AbortController();
   const there = bringOpening(opening.signal);
+  if (phone) fillPhone();
   // Safari lets a movie with sound start later only if it was started once in the press itself, be it without a source.
   movie.play().catch(() => {});
   movie.pause();
@@ -335,9 +340,14 @@ function startGame() {
   // the title and the second before the first line is sung.
   setTimeout(prepareGame, 450);
 }
-// Android turns a page that fills the screen; an iPhone leaves it to the player, and the game asks for it (touch.css).
+// Android turns a page that fills the screen. An iPhone lets a page do neither: there the picture is turned (start.css).
 function turnSideways() {
   if (byTouch) screen.orientation?.lock?.('landscape').catch(() => {});
+}
+// Browsers allow this only in the press itself, so it cannot wait for the opening.
+function fillPhone() {
+  if (document.fullscreenElement) turnSideways();
+  else if (document.fullscreenEnabled) document.documentElement.requestFullscreen({navigationUI:'hide'}).then(turnSideways).catch(() => {});
 }
 async function showOpening(there) {
   stage = 'opening';
@@ -346,7 +356,7 @@ async function showOpening(there) {
   loading.textContent = t('Starting opening…');
   skip.focus({preventScroll:true});
   wake();
-  // The opening and the game stay in the window, or in fullscreen if it was turned on at the title.
+  // The opening and the game stay in the window, or in fullscreen if it was turned on at the title or by a phone's Start Game.
   if (document.fullscreenElement) turnSideways();
   // Esc skips the opening and is a key of the game. Where the browser allows it, holding Esc leaves fullscreen instead.
   navigator.keyboard?.lock?.(['Escape']).catch(() => {});

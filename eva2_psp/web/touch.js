@@ -198,7 +198,8 @@
     // The camera's cut-out, in the middle of one short side. An iPhone gives the same inset for both sides, so the way
     // it is turned tells which one it is. Opened from the Home Screen it says it is upright until it is turned for the
     // first time: then either side may be the one. The cut-out is about 9 less deep than the inset, and as long as
-    // Apple makes it: the island 126, the older notch 210. Its ends are round.
+    // Apple makes it: the island 126, the older notch 210. Its ends are round. (On a phone held upright the page around
+    // turns this one and keeps it off the camera itself: start.css.)
     var ROUND = 19;
     function cutout() {
       var style = page.outer.getComputedStyle(probe), left = parseFloat(style.paddingLeft) || 0, right = parseFloat(style.paddingRight) || 0;

@@ -21,11 +21,6 @@ EBOOT*
 /eva2_android/build/
 /eva2_mac/build/
 /eva2_windows/build/
-/eva2_browser/disc/
-/eva2_browser/emulator/
-/eva2_recomp/ps2-web-recomp/games/
-/eva2_recomp/ps2-web-recomp/generated/
-/eva2_recomp/ps2-web-recomp/build/
 
 .DS_Store
 .wrangler/

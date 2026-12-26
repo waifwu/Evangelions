@@ -333,7 +333,8 @@ Open `http://localhost:8613/` or `http://localhost:8613/start.html` for the titl
 game's: any key, click or tap on the first screen opens the menu. There, use the arrow keys (or W and S) and
 Enter, or click a menu item. **Start Game** runs the opening, and the game gets ready behind it (see "Shorter waits"). The movie fills
 the window without the browser's player; **Skip opening** shows when the mouse moves, and it, Enter, Space, X or
-Esc goes straight to the game. Neither goes to fullscreen by itself (since 25 December 2026): F and the buttons on the title and in the game do. Back leads to the menu again, and a reload starts the game
+Esc goes straight to the game. On a computer or tablet neither goes to fullscreen by itself (since 25 December 2026): F and the buttons on the title and in the game do. On a phone
+**Start Game** does (since 26 December 2026), and turns the game sideways: see "Touch controls". Back leads to the menu again, and a reload starts the game
 again. In a window, a row of buttons above the picture holds the picture size, sound, fullscreen, copies of the saves as a
 ZIP file and the list of controls. **M** opens the same as a panel, with the frame rate, and is the way to it in fullscreen,
 which shows the picture alone.
@@ -2540,7 +2541,13 @@ that is not American, Safari and Firefox.
 ### Touch controls: in the browser port
 
 The whole game can be played with the fingers, on a phone or tablet held sideways. Asked for on 2026-12-22, for landscape
-only: held upright, the page asks for the device to be turned.
+only: a tablet held upright is asked to be turned.
+
+On a phone (`phone` in `web/start.js`: a touch screen less than 600 wide) **Start Game** goes to fullscreen and to landscape by itself, on Android even if
+the phone does not turn its screen (`fillPhone`). No browser on an iPhone lets a page do either. There, and on Android out of fullscreen, a phone held
+upright gets the opening and the game turned by the page (`web/start.css`): only the frame around the game is turned, so the game sees a wide screen and
+its touches need nothing. The browser's bars stay on an iPhone, unless the game was opened from the Home Screen; upright, it then begins below the clock, because
+iOS keeps every touch up there for itself. Leaving fullscreen by touch no longer skips the opening.
 
 The picture itself takes most touches. What lies over it is only what the screen at hand has a use for: a stick where
 somebody can walk, and one or two buttons with words on them ("Act", "Menu", "Back"). On a long phone they stand in the
