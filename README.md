@@ -18,12 +18,12 @@ need your own discs. There are no finished downloads yet.
 
 ## The versions
 
-| Version | Needs | Tried so far |
-|---|---|---|
-| [Browser](eva2_psp/README.md) | A current browser | Chrome on a Mac and on an Android emulator, Safari on an iPhone simulator |
-| [Mac](eva2_mac/README.md) | Apple silicon, macOS 14 or later | On a Mac |
-| [Windows](eva2_windows/README.md) | Windows 10 (1607) or later, 64 bit, OpenGL 3.3 | Only under Wine, not on a real PC |
-| [Android](eva2_android/README.md) | Android 10 or later, arm64, OpenGL ES 3.0 | Not on a real phone |
+| Version | Needs |
+|---|---|
+| [Browser](eva2_psp/README.md) | A current browser |
+| [Mac](eva2_mac/README.md) | Apple silicon, macOS 14 or later |
+| [Windows](eva2_windows/README.md) | Windows 10 (1607) or later, 64 bit, OpenGL 3.3 |
+| [Android](eva2_android/README.md) | Android 10 or later, arm64, OpenGL ES 3.0 |
 
 Each app holds the whole game and takes 1.6 to 1.7 GB.
 
