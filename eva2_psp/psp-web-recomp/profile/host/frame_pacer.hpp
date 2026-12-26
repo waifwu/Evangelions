@@ -24,6 +24,12 @@
 // Other rates (144 Hz, 75 Hz) get the nearest even pattern.  Calls that come
 // from a timer instead are counted by time alone.
 //
+// The rate can change while the game runs: ProMotion and Android displays speed
+// up and slow down by themselves, and a window can go to another monitor.  The
+// refreshes are counted with the length of one, so that count alone would
+// confirm an old length for good.  The time between calls is therefore also
+// looked at by itself (seen), and if it speaks for another rate, that counts.
+//
 // scripts/test_pacer.cpp replays displays of several rates against it.
 
 #include <algorithm>
@@ -38,6 +44,7 @@ public:
     static constexpr double kFrameMs = 16.683; // 59.94 Hz
     static constexpr double kSnap = 0.015;     // how far a display may be from a rate that is taken as exact
     static constexpr double kSlack = 0.015;    // part of a frame that may be borrowed
+    static constexpr double kOther = 0.03;     // how far the time between calls is from a rate that is not the display's any more
     static constexpr int kMaxFrames = 2;       // most frames run in one call
     static constexpr double kMaxBehind = 6.0;  // frames owed beyond which the rest is dropped
 
@@ -53,16 +60,19 @@ public:
             // The first call, or the page was held up or hidden: start afresh.
             owed_ = 0.0;
             beat_ms_ = now_ms;
-            calls_ = 0;
+            calls_ = gaps_known_ = 0;
             return 1;
         }
         double credit = passed / kFrameMs;
-        if (display && measure(now_ms, passed)) {
+        if (display) watch(now_ms, passed);
+        if (display && measure()) {
             const double whole = std::max(std::round((now_ms - beat_ms_) / refresh_ms_), 0.0);
             // The beat moves on by those refreshes, then a tenth of the way to this call.
             beat_ms_ += whole * refresh_ms_;
             beat_ms_ += (now_ms - beat_ms_) * 0.1;
             refreshes_ += whole;
+            times_[calls_ % times_.size()] = now_ms;
+            counts_[calls_++ % times_.size()] = refreshes_;
             credit = whole / per_frame_;
         } else {
             beat_ms_ = now_ms;
@@ -81,28 +91,69 @@ public:
     // Length of one refresh of the display as measured, 0 while unknown.
     [[nodiscard]] double refresh_ms() const noexcept { return refresh_ms_; }
 
+    // The time of the call that will run the next frame, if the calls go on as they have.
+    [[nodiscard]] double next_ms() const {
+        if (refresh_ms_ == 0.0) return last_ms_ + kFrameMs;
+        return last_ms_ + std::max(std::ceil((1.0 - kSlack - owed_) * per_frame_), 1.0) * refresh_ms_;
+    }
+
 private:
-    // Works out the length of a refresh; true once it is known.  The first
-    // measure is the median time between calls; after that it is the time the
-    // last calls took divided by the refreshes counted in it, which lateness of
-    // single calls barely moves.
-    bool measure(double now_ms, double passed) {
-        const std::size_t size = times_.size(), at = calls_ % size;
-        if (calls_ >= size && refreshes_ - counts_[at] >= 16.0) {
-            refresh_ms_ = (now_ms - times_[at]) / (refreshes_ - counts_[at]);
-        } else if (passed >= 2.0 && passed <= 60.0) {
-            recent_[early_++ % recent_.size()] = passed;
-            const std::size_t count = std::min(early_, recent_.size());
-            if (count >= 8u && (calls_ < size || refresh_ms_ == 0.0)) {
-                auto sorted = recent_;
-                const auto middle = sorted.begin() + static_cast<std::ptrdiff_t>(count / 2u);
-                std::nth_element(sorted.begin(), middle, sorted.begin() + static_cast<std::ptrdiff_t>(count));
-                refresh_ms_ = *middle;
-            }
+    // The length of a refresh by nothing but the time between calls: the last `count` of them but for the `newer` after
+    // those.  A call that was left out makes one time as long as two or more, and it counts as that many.  0: too few yet.
+    [[nodiscard]] double seen(std::size_t count, std::size_t newer = 0) const {
+        if (count == 0u || count + newer > gaps_known_) return 0.0;
+        std::array<double, kGaps> gaps{};
+        for (std::size_t i = 0; i < count; ++i) gaps[i] = gaps_[(next_gap_ + kGaps - 1u - newer - i) % kGaps];
+        const auto end = gaps.begin() + static_cast<std::ptrdiff_t>(count), middle = gaps.begin() + static_cast<std::ptrdiff_t>(count / 2u);
+        std::nth_element(gaps.begin(), middle, end);
+        const double usual = *middle;
+        double time = 0.0, refreshes = 0.0;
+        for (auto gap = gaps.begin(); gap != end; ++gap) {
+            time += *gap;
+            refreshes += std::max(std::round(*gap / usual), 1.0);
         }
-        times_[at] = now_ms;
-        counts_[at] = refreshes_;
-        ++calls_;
+        return time / refreshes;
+    }
+
+    // Keeps the times between calls, and begins to measure anew once they show that the display has another rate.
+    void watch(double now_ms, double passed) {
+        if (passed < 2.0 || passed > 60.0) return;
+        gaps_[next_gap_] = passed;
+        next_gap_ = (next_gap_ + 1u) % kGaps;
+        gaps_known_ = std::min(gaps_known_ + 1u, kGaps);
+        sooner_ = passed < 0.8 * refresh_ms_ ? sooner_ + 1u : 0u;
+        if (!settled_) return; // the first measure goes by these times anyway
+        double other = 0.0;
+        if (sooner_ >= 8u) { // calls never come more often than the display refreshes, so a few are enough
+            other = seen(8u);
+            gaps_known_ = 8u;
+        } else {
+            other = seen(kGaps);
+            if (std::abs(other - refresh_ms_) <= kOther * refresh_ms_) return;
+            if (std::abs(seen(kGaps / 2u) - seen(kGaps / 2u, kGaps / 2u)) > 1.5 * kOther * other) return; // still changing
+            // Rarer ones can also mean that the game is too slow and misses refreshes.  Now and then one is in time then.
+            if (*std::min_element(gaps_.begin(), gaps_.end()) < 0.75 * other) return;
+        }
+        if (other == 0.0) return;
+        refresh_ms_ = other;
+        snapped_ = 0.0;
+        beat_ms_ = now_ms - passed;
+        calls_ = 0;
+        settled_ = false;
+    }
+
+    // Works out the length of a refresh; true once it is known.  At first it
+    // is what the times between calls say; after that it is the time the last
+    // calls took divided by the refreshes counted in it, which lateness of
+    // single calls barely moves.
+    bool measure() {
+        const std::size_t size = times_.size(), oldest = calls_ % size, newest = (calls_ + size - 1u) % size;
+        if (calls_ >= size && counts_[newest] - counts_[oldest] >= 16.0) {
+            refresh_ms_ = (times_[newest] - times_[oldest]) / (counts_[newest] - counts_[oldest]);
+            settled_ = true;
+        } else if (!settled_ && gaps_known_ >= 8u) {
+            refresh_ms_ = seen(std::min<std::size_t>(gaps_known_, 16u));
+        }
         if (refresh_ms_ == 0.0) return false;
         // Refreshes of the display in one frame, on the half if close to one.  A
         // rate once taken as exact stays so until the measure is twice as far off.
@@ -121,10 +172,13 @@ private:
     double per_frame_ = 1.0; // refreshes of the display in one frame
     double snapped_ = 0.0;   // the same when taken as exact, else 0
     double refreshes_ = 0.0; // refreshes counted so far
-    std::size_t calls_ = 0;  // calls since the last fresh start
+    std::size_t calls_ = 0;  // calls counted since the last fresh start
+    bool settled_ = false;   // the length of a refresh comes from the count, not only from the times between calls
     std::array<double, 64> times_{}, counts_{}; // time and refreshes counted at each of the last calls
-    std::array<double, 15> recent_{};           // times between the first calls
-    std::size_t early_ = 0;
+    static constexpr std::size_t kGaps = 32;
+    std::array<double, kGaps> gaps_{};          // times between the last calls
+    std::size_t next_gap_ = 0, gaps_known_ = 0;
+    std::size_t sooner_ = 0;                    // calls in a row that came much sooner than a refresh takes
 };
 
 } // namespace pspweb

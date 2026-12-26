@@ -56,6 +56,7 @@ public:
                           const std::uint32_t *palette, std::uint32_t colours);
     // Queue a miss or, with `take`, hand over the decoded pixels. Never wait for I/O on the GE.
     std::vector<std::uint8_t> request(const HdTexture &texture, bool take);
+    void drop_unclaimed(); // the pictures that wait decoded; the GE asks again for those it still needs
     void set_page_picture(PagePicture picture); // on the page's thread
     // Copies the page's picture if it is another than the one numbered `seen`. Never waits.
     bool take_page_picture(std::uint32_t &seen, PagePicture &picture);

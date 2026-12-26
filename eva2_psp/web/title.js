@@ -4,28 +4,30 @@
 const titleScreen = (() => {
   const FRAME = 1000 / 60;
   const FADE = 48;         // frames from black to the picture, and back
-  const PROMPT = 49;       // the first frame of PUSH ANY BUTTON, which then shows for 24 of every 32
+  const PROMPT = 49;       // the first frame of PUSH ANY BUTTON
+  const SHOWN = 72, BLINK = 96; // it shows for 72 of every 96: a third of the PS2's speed, which is 24 of 32
   const HOP = 10;          // a pressed word stands 8 to the right and 8 lower for this long
   const SHRINK = 24;       // the logo moves to its corner and the first screen's words go
   const COMMANDS = 54;     // the commands begin to slide in
-  const OPENED = 84;       // the last one has arrived
+  const OPENED = 94;       // the last one has arrived
   const DRIFT = 128 / 1200; // texels the smoke moves in a frame
 
-  // Where things stand: the PS2's places, and places of our own for a window taller than it is wide.
+  // Where things stand: the PS2's places, and places of our own for a window taller than it is wide. The commands are
+  // ours in both: the PS2 has three of them, 60 apart from 200 on.
   const WIDE = {
     width:512, height:448, size:1, logo:[[16,100,1], [10,62,.625]],
-    any:[160,300], credits:[116,370], x:312, rows:[200,260,320]
+    any:[160,300], x:312, rows:[158,213,268,323,378]
   };
   const TALL = {
     width:320, height:560, size:1.4, logo:[[6,150,.64], [8,90,.5]],
-    any:[47,310], credits:[6,470], x:102, rows:[260,342,424]
+    any:[47,310], x:102, rows:[206,276,346,416,486]
   };
   const upright = matchMedia('(max-aspect-ratio:4/5)');
   const still = matchMedia('(prefers-reduced-motion:reduce)');
 
   const find = id => document.getElementById(id);
   const gate = find('gate'), stage = find('stage'), curtain = find('curtain');
-  const any = find('any'), credits = find('credits'), logo = find('logo');
+  const any = find('any'), logo = find('logo');
   const commands = Array.from(gate.querySelectorAll('.option'));
   // Four fainter copies follow the logo as it shrinks, 4 frames apart.
   const trail = [1,2,3,4].map(() => {
@@ -73,12 +75,11 @@ const titleScreen = (() => {
     });
 
     const words = first ? 1 : opening ? clamp(1 - step / SHRINK, 0, 1) : 0;
-    any.style.opacity = credits.style.opacity = words;
-    any.hidden = credits.hidden = !words;
-    if (first && !still.matches && !paused && (n < PROMPT || (n - PROMPT) % 32 >= 24)) any.style.opacity = 0;
+    any.style.opacity = words;
+    any.hidden = !words;
+    if (first && !still.matches && !paused && (n < PROMPT || (n - PROMPT) % BLINK >= SHOWN)) any.style.opacity = 0;
     const pressed = n < HOP ? 8 : 0;
     place(any, layout.any[0] + (opening ? pressed : 0), layout.any[1] + (opening ? pressed : 0));
-    place(credits, ...layout.credits);
 
     commands.forEach((command, i) => {
       const slide = scene === 'menu' || scene === 'confirm' ? 1 :
@@ -249,7 +250,6 @@ const titleScreen = (() => {
   function resize() {
     if (gate.hidden) return;     // a hidden page has no size; menu() measures it
     layout = upright.matches ? TALL : WIDE;
-    gate.classList.toggle('tall', upright.matches);
     const box = stage.getBoundingClientRect();
     const ratio = Math.min(devicePixelRatio || 1, 2);
     // The page's own size: Safari changes innerHeight by itself while its bars move, and the smoke did not reach the top.
@@ -291,7 +291,19 @@ const titleScreen = (() => {
     files[name] = fetch('title/' + name + '.m4a', name === 'music' ? {priority:'low'} : {})
       .then(answer => answer.ok ? answer.arrayBuffer() : Promise.reject()).catch(() => null);
   }
-  const buffers = {};
+  const buffers = {}, sources = new Set(); // what can still be heard
+  function play(source, into) {
+    sources.add(source);
+    source.onended = () => sources.delete(source);
+    source.connect(into);
+    source.start();
+  }
+  // What the game or the opening cuts short must not go on beside the music that starts when the title is back.
+  function rest() {
+    for (const source of sources) source.disconnect();
+    sources.clear();
+    context?.suspend();
+  }
   function load(name) {
     return buffers[name] ??= files[name].then(data => data && context.decodeAudioData(data)).catch(() => null);
   }
@@ -315,8 +327,7 @@ const titleScreen = (() => {
       source.buffer = buffer;
       source.loop = true;
       [source.loopStart, source.loopEnd] = LOOP;
-      source.connect(musicLevel);
-      source.start();
+      play(source, musicLevel);
     });
   }
   function sound(name) {
@@ -325,8 +336,7 @@ const titleScreen = (() => {
       if (!buffer) return;
       const source = context.createBufferSource();
       source.buffer = buffer;
-      source.connect(output);
-      source.start();
+      play(source, output);
     });
   }
   function endMusic() {
@@ -373,7 +383,7 @@ const titleScreen = (() => {
       leaving = leave;
       if (leave) endMusic();
       enter('confirm', leave ? HOP + FADE : HOP, () => {
-        if (leave) context?.suspend();
+        if (leave) rest();
         else enter('menu');
         next();
       });

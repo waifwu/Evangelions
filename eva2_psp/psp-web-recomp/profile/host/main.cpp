@@ -23,6 +23,7 @@
 #include <iostream>
 #include <memory>
 #include <string>
+#include <utility>
 #include <vector>
 
 #if defined(__EMSCRIPTEN__)
@@ -132,12 +133,14 @@ bool enable_gl() {
 
 // Looks at the next pictures for the page: how many in a row, up to the newest, were black from edge to edge.
 struct BlackWatch {
-    int left = 0;            // pictures still to look at (main thread)
+    int left = 0;            // pictures still to come that are looked at (main thread)
+    bool due = false;        // the last one is still to be looked at (main thread)
     std::uint32_t turn = 0;  // counts the requests (main thread)
     std::atomic<std::uint32_t> found{0}; // the request it belongs to in the upper bits, the number in the lower 8
 
     void start(int pictures) {
         left = std::clamp(pictures, 0, 200);
+        due = false;
         found.store(++turn << 8u);
     }
     void add(std::uint32_t of, bool black) { // on the GE thread; nothing if the page has asked anew meanwhile
@@ -150,17 +153,19 @@ struct BlackWatch {
 bool step(double budget_ms) {
     auto &s = g_session;
     if (!s.running) return false;
+    // A picture is looked at when the next frame begins: right after its own, reading it back would wait for the GPU to draw it.
+    if (std::exchange(g_black.due, false)) {
+        const auto &d = s.kernel->display();
+        s.kernel->ge_worker().post([turn = g_black.turn, fb = d.framebuffer, stride = d.stride, format = d.format] {
+            if (auto *gl = g_session.gl.get()) g_black.add(turn, gl->black_picture(fb, stride, format));
+        });
+    }
     s.running = s.kernel->frame(budget_ms);
     if (s.use_gl) {
         s.kernel->ge_worker().post([] {
             if (auto *gl = g_session.gl.get()) gl->next_frame();
         });
-        if (g_black.left > 0) {
-            const auto &d = s.kernel->display();
-            s.kernel->ge_worker().post([turn = g_black.turn, fb = d.framebuffer, stride = d.stride, format = d.format] {
-                if (auto *gl = g_session.gl.get()) g_black.add(turn, gl->black_picture(fb, stride, format));
-            });
-        }
+        g_black.due = g_black.left > 0;
     } else {
         s.kernel->read_framebuffer(s.rgba.data());
         if (g_black.left > 0) g_black.add(g_black.turn, pspweb::GeGl::is_black(s.rgba.data(), s.rgba.size() / 4u));
@@ -170,10 +175,10 @@ bool step(double budget_ms) {
     return s.running;
 }
 
-// How long after the browser's frame began its picture was drawn (web, for ?profile).
+// How long after the browser's frame began its picture was drawn (web, for ?profile); on the GE thread only.
 struct ShownStats {
-    std::atomic<double> total_ms{0.0}, worst_ms{0.0};
-    std::atomic<int> count{0};
+    double total_ms = 0.0, worst_ms = 0.0;
+    int count = 0;
 } g_shown;
 
 // Pictures between the game's frames (ge.cpp, "Pictures between frames").
@@ -183,24 +188,29 @@ struct BetweenShown {
     // lists in the game's memory.
     std::atomic<std::uint32_t> state{0};
     std::uint32_t requests{0};          // main thread
-    std::atomic<double> worst_ms{0.0};  // the longest one took (the game waits that long at most), for ?profile
+    double worst_ms = 0.0;              // the longest one took (the game waits that long at most), for ?profile; GE thread
     std::atomic<std::uint32_t> made{0}; // shown so far
 } g_between;
 
 #if defined(__EMSCRIPTEN__)
 // Finished pictures on their way to the display (outbox.hpp); on the GE thread, but for its counts.
 pspweb::Outbox g_outbox;
+// In menus a picture goes on the canvas as soon as it is finished: a cursor that answers a frame sooner counts for more
+// there than even steps from picture to picture.
+std::atomic<bool> g_at_once{false};
 static_assert(pspweb::Outbox::kPlaces == pspweb::GeGl::kWaitingPlaces);
 #endif
 
 // Queues drawing the displayed framebuffer with GL into `fbo` (0 = the canvas),
 // after the GE work queued so far.  `since_ms` (web): when the browser's frame began.
-// `asked_ms`, `refresh_ms` (web): the time of the display's refresh this is called in, and how long one is.
+// `asked_ms`, `refresh_ms`, `next_ms` (web): the time of the display's refresh this is called in, how long one is, and
+// the time of the one in which the game goes on.
 // `between`: no new picture of the game's is due.  Above 0: how far the frame it has
 // drawn since is from the one shown to that frame; the picture between the two is
 // shown, drawn in the buffer the frame is in (`back`), which gets its own picture back.
 // 0: whatever was shown stays.
-void present_gl(GLuint fbo, double since_ms = 0.0, float between = -1.0f, double asked_ms = 0.0, double refresh_ms = 0.0) {
+void present_gl(GLuint fbo, double since_ms = 0.0, float between = -1.0f, double asked_ms = 0.0, double refresh_ms = 0.0,
+                double next_ms = 0.0) {
     auto &s = g_session;
     const auto &d = s.kernel->display();
     auto &worker = s.kernel->ge_worker();
@@ -210,6 +220,9 @@ void present_gl(GLuint fbo, double since_ms = 0.0, float between = -1.0f, double
         if (request == 0u) request = ++g_between.requests * 2u;
         g_between.state.store(request);
     }
+#if defined(__EMSCRIPTEN__)
+    if (g_at_once.load()) asked_ms = 0.0;
+#endif
     worker.post([&worker, fb = d.framebuffer, back = d.previous, stride = d.stride, format = d.format, fbo, since_ms, between, request,
                  asked_ms, refresh_ms] {
         auto *gl = g_session.gl.get();
@@ -223,16 +236,16 @@ void present_gl(GLuint fbo, double since_ms = 0.0, float between = -1.0f, double
         const int scale = gl->render_scale();
         const int width = static_cast<int>(kWidth) * scale, height = static_cast<int>(kHeight) * scale;
         auto &ge = g_session.kernel->ge();
-        // Where the picture goes: a place in the outbox, or the canvas itself while no refreshes come in.
+        // Where the picture goes: a place in the outbox, or the canvas itself in menus and while no refreshes come in.
         const auto out = [&]() -> GLuint {
 #if defined(__EMSCRIPTEN__)
             if (asked_ms != 0.0 && worker.refreshes()) {
                 const GLuint waiting = gl->waiting_picture(g_outbox.add(asked_ms, refresh_ms), width, height);
-                worker.set_waiting(true);
+                worker.set_waiting(g_outbox.next_due());
                 return waiting;
             }
             g_outbox.clear();
-            worker.set_waiting(false);
+            worker.set_waiting(0.0);
 #else
             (void)asked_ms;
             (void)refresh_ms;
@@ -257,7 +270,7 @@ void present_gl(GLuint fbo, double since_ms = 0.0, float between = -1.0f, double
             }
             gl->restore_picture();
             const double took = std::chrono::duration<double, std::milli>(std::chrono::steady_clock::now() - began).count();
-            if (took > g_between.worst_ms.load()) g_between.worst_ms.store(took);
+            g_between.worst_ms = std::max(g_between.worst_ms, took);
             g_between.state.store(0);
         }
         // A picture between frames stays until the game shows its next one: the frame before would be a step back.
@@ -266,14 +279,14 @@ void present_gl(GLuint fbo, double since_ms = 0.0, float between = -1.0f, double
 #if defined(__EMSCRIPTEN__)
         if (since_ms != 0.0) {
             const double took = emscripten_get_now() - since_ms;
-            g_shown.total_ms.store(g_shown.total_ms.load() + took);
-            if (took > g_shown.worst_ms.load()) g_shown.worst_ms.store(took);
-            g_shown.count.fetch_add(1);
+            g_shown.total_ms += took;
+            g_shown.worst_ms = std::max(g_shown.worst_ms, took);
+            ++g_shown.count;
         }
 #else
         (void)since_ms;
 #endif
-    });
+    }, request != 0u ? next_ms : 0.0);
 }
 
 // Runs on the thread with the GL context: sets up the GL renderer.
@@ -334,46 +347,53 @@ void report_web_profile() {
     const double steps = std::max(p.steps, 1);
     const double ge_ms = (worker.busy_ms() - p.ge_busy_from) / steps;
     const double wait_ms = (s.kernel->ge_wait_ms() - p.ge_wait_from) / steps;
-    const bool ready = s.gl_ready.load();
-    const double gl_ms = ready ? s.gl->flush_ms() / steps : 0.0;
     // With a GE thread the guest's own time excludes waiting for it; without
     // one the GE runs inside the guest's time.
     const double game_ms = p.step_ms / steps - (worker.threaded() ? wait_ms : ge_ms);
-    auto &ge = s.kernel->ge();
-    // Pacing: pictures the game showed, how many calls ran 0, 1 and 2 frames, the
-    // display's measured rate, how long after the browser's frame began the picture
-    // was drawn (mean and longest), and what became of the pictures (Outbox).
-    const int shown = g_shown.count.exchange(0);
-    const double shown_ms = g_shown.total_ms.exchange(0.0) / std::max(shown, 1), shown_worst = g_shown.worst_ms.exchange(0.0);
     const std::uint64_t flips = s.kernel->display().flips;
     const double refresh = g_pacer.refresh_ms();
-    // Pictures between frames in these 60 frames: drawn, not needed (nothing moved), left out
-    // (a cut, another buffer or a block transfer, lists that changed), of the 3D draws in them
-    // how many moved and how many were too far from their place before to move, and of the 2D
-    // draws how many moved.
-    static pspweb::Ge::BetweenStats between_from;
-    const pspweb::Ge::BetweenStats between = ge.between_stats();
-    char text[700];
-    std::snprintf(text, sizeof text,
-                  "game %.1f | GE %.1f%s (GL %.1f) | waiting for GE %.1f | draws %.0f | tris %.0fk | readbacks %.1f"
-                  " | pictures %d in %d frames | calls with 0/1/2 frames %d/%d/%d | display %.2f Hz | drawn after %.1f ms (%.1f at most)"
-                  " | on the display %d, %d late, %d skipped"
-                  " | between %d drawn, %d still, %d cut, %d elsewhere, %d changed; moved %d of %d draws, %d held; 2D moved %d of %d; %.1f ms at most",
-                  game_ms, ge_ms, worker.threaded() ? " on its own thread" : "", gl_ms, wait_ms,
-                  ready ? s.gl->draw_calls() / steps : 0.0, static_cast<double>(ge.stats().triangles) / steps / 1000.0,
-                  ready ? s.gl->downloads() / steps : 0.0, static_cast<int>(flips - p.flips_from), p.steps, p.calls[0],
-                  p.calls[1], p.calls[2], refresh > 0.0 ? 1000.0 / refresh : 0.0, shown_ms, shown_worst,
-                  g_outbox.shown.exchange(0), g_outbox.late.exchange(0), g_outbox.skipped.exchange(0),
-                  static_cast<int>(between.pictures - between_from.pictures), static_cast<int>(between.still - between_from.still),
-                  static_cast<int>(between.cuts - between_from.cuts), static_cast<int>(between.elsewhere - between_from.elsewhere),
-                  static_cast<int>(between.changed - between_from.changed), static_cast<int>(between.moved - between_from.moved),
-                  static_cast<int>(between.draws - between_from.draws), static_cast<int>(between.held - between_from.held),
-                  static_cast<int>(between.flat_moved - between_from.flat_moved), static_cast<int>(between.flat - between_from.flat),
-                  g_between.worst_ms.exchange(0.0));
-    between_from = between;
-    EM_ASM({ if (Module.pspProfile) Module.pspProfile(UTF8ToString($0)); }, text);
-    ge.reset_stats();
-    if (ready) s.gl->reset_counters();
+    // The rest is counted on the GE thread, which reads it, starts it over and has the line shown.
+    worker.post([p = WebProfile(p), steps, ge_ms, wait_ms, game_ms, refresh, pictures = static_cast<int>(flips - p.flips_from), own = worker.threaded()] {
+        auto *gl = g_session.gl.get();
+        auto &ge = g_session.kernel->ge();
+        // Pacing: pictures the game showed, how many calls ran 0, 1 and 2 frames, the
+        // display's measured rate, how long after the browser's frame began the picture
+        // was drawn (mean and longest), and what became of the pictures (Outbox).
+        // Pictures between frames in these 60 frames: drawn, not needed (nothing moved), left out
+        // (a cut, another buffer or a block transfer, lists that changed), of the 3D draws in them
+        // how many moved and how many were too far from their place before to move, and of the 2D
+        // draws how many moved.
+        static pspweb::Ge::BetweenStats between_from;
+        const pspweb::Ge::BetweenStats between = ge.between_stats();
+        constexpr std::size_t kLength = 700;
+        auto *text = static_cast<char *>(std::malloc(kLength)); // freed once shown
+        if (text == nullptr) return;
+        std::snprintf(text, kLength,
+                      "game %.1f | GE %.1f%s (GL %.1f) | waiting for GE %.1f | draws %.0f | tris %.0fk | readbacks %.1f"
+                      " | pictures %d in %d frames | calls with 0/1/2 frames %d/%d/%d | display %.2f Hz | drawn after %.1f ms (%.1f at most)"
+                      " | on the display %d, %d late, %d skipped"
+                      " | between %d drawn, %d still, %d cut, %d elsewhere, %d changed; moved %d of %d draws, %d held; 2D moved %d of %d; %.1f ms at most",
+                      game_ms, ge_ms, own ? " on its own thread" : "", gl != nullptr ? gl->flush_ms() / steps : 0.0, wait_ms,
+                      gl != nullptr ? gl->draw_calls() / steps : 0.0, static_cast<double>(ge.stats().triangles) / steps / 1000.0,
+                      gl != nullptr ? gl->downloads() / steps : 0.0, pictures, p.steps, p.calls[0],
+                      p.calls[1], p.calls[2], refresh > 0.0 ? 1000.0 / refresh : 0.0, g_shown.total_ms / std::max(g_shown.count, 1),
+                      g_shown.worst_ms, g_outbox.shown.exchange(0), g_outbox.late.exchange(0), g_outbox.skipped.exchange(0),
+                      static_cast<int>(between.pictures - between_from.pictures), static_cast<int>(between.still - between_from.still),
+                      static_cast<int>(between.cuts - between_from.cuts), static_cast<int>(between.elsewhere - between_from.elsewhere),
+                      static_cast<int>(between.changed - between_from.changed), static_cast<int>(between.moved - between_from.moved),
+                      static_cast<int>(between.draws - between_from.draws), static_cast<int>(between.held - between_from.held),
+                      static_cast<int>(between.flat_moved - between_from.flat_moved), static_cast<int>(between.flat - between_from.flat),
+                      g_between.worst_ms);
+        between_from = between;
+        g_shown = {};
+        g_between.worst_ms = 0.0;
+        ge.reset_stats();
+        if (gl != nullptr) gl->reset_counters();
+        MAIN_THREAD_ASYNC_EM_ASM({
+            if (Module.pspProfile) Module.pspProfile(UTF8ToString($0));
+            _free($0);
+        }, text);
+    });
     p = WebProfile{};
     p.ge_busy_from = worker.busy_ms();
     p.ge_wait_from = s.kernel->ge_wait_ms();
@@ -446,7 +466,8 @@ void web_frame() {
     flips_last = flips;
     submissions_last = submissions;
     if (s.use_gl) {
-        present_gl(0, g_web_profile.enabled ? now : 0.0, between, refresh_time != 0.0 ? refresh_time : now, g_pacer.refresh_ms());
+        present_gl(0, g_web_profile.enabled ? now : 0.0, between, refresh_time != 0.0 ? refresh_time : now, g_pacer.refresh_ms(),
+                   g_pacer.next_ms());
         report_web_profile();
         // The frame's cost is whichever thread was busier: the guest (not
         // counting time spent waiting for the GE) or the GE.
@@ -499,6 +520,9 @@ extern "C" EMSCRIPTEN_KEEPALIVE int pspweb_black_pictures() { return static_cast
 void web_audio_sink(const std::int16_t *samples, std::uint32_t frames) {
     EM_ASM({ if (Module.pspAudio) Module.pspAudio(HEAP16.subarray($0 >> 1, ($0 >> 1) + $1 * 2)); }, samples, frames);
 }
+
+// Whether a menu is open (see g_at_once); the page says so before each frame of the game.
+extern "C" EMSCRIPTEN_KEEPALIVE void pspweb_show_at_once(int on) { g_at_once.store(on != 0); }
 
 extern "C" EMSCRIPTEN_KEEPALIVE void pspweb_set_pad(std::uint32_t buttons, std::uint32_t lx, std::uint32_t ly) {
     if (g_session.kernel) g_session.kernel->set_pad(buttons, static_cast<std::uint8_t>(lx), static_cast<std::uint8_t>(ly));
@@ -597,8 +621,10 @@ void init_web_gl(bool threaded) {
 
 int main() {
     const bool streamed = std::ifstream("/game/disc.manifest").good();
-    if (!start_session("/game/EBOOT.BIN", "/game/disc", "/game/ms0", PSPWEB_GUEST_PATH,
-                       streamed ? "/game/disc.manifest" : "", "disc"))
+    // The page puts these two there for who plays in Japanese (loadJapanese in web/options.js).
+    const bool japanese = std::ifstream("/game/EBOOT.JA.BIN").good();
+    if (!start_session(japanese ? "/game/EBOOT.JA.BIN" : "/game/EBOOT.BIN", "/game/disc", "/game/ms0", PSPWEB_GUEST_PATH,
+                       japanese ? "/game/japanese.manifest" : streamed ? "/game/disc.manifest" : "", "disc"))
         return 1;
     // The GE gets a thread of its own (with the canvas) unless ?threads=0 or the
     // browser cannot draw WebGL2 on an OffscreenCanvas.
@@ -626,7 +652,7 @@ int main() {
             if (gl == nullptr) return;
             if (const std::size_t place = g_outbox.refresh(at_ms); place != pspweb::Outbox::kNone)
                 gl->show_waiting(place, static_cast<int>(kWidth) * gl->render_scale(), static_cast<int>(kHeight) * gl->render_scale());
-            g_session.kernel->ge_worker().set_waiting(!g_outbox.empty());
+            g_session.kernel->ge_worker().set_waiting(g_outbox.next_due());
         });
         g_session.kernel->ge_worker().start([] { init_web_gl(true); }, "#canvas");
     } else {

@@ -1,5 +1,5 @@
 // Reads the game's files from the APK as the app does and compares each with the original:
-//   check_apk <apk> <folder with disc/, flash0/ and the program> <folder with the HD packs>
+//   check_apk <apk> <folder with disc/, flash0/ and the program> <folder with the HD packs> [ja: the game in Japanese]
 // Built in this folder, after tools/build_native.sh:
 //   clang++ -std=c++20 -O2 -include algorithm -include cstdlib -I../../build/native/host -I.. -I../shim check_apk.cpp ../platform_files.cpp ../disc_files.cpp -lz -o /tmp/check_apk
 #include "platform_files.hpp"
@@ -25,8 +25,11 @@ static std::vector<std::uint8_t> original(const fs::path &path) {
 }
 
 int main(int argc, char **argv) {
-    if (argc != 4) return 2;
+    if (argc < 4) return 2;
     const fs::path root = argv[2], packs = argv[3];
+    const bool japanese = argc > 4; // its own files come from "japanese", all others from "disc"
+    int own = 0;
+    eva2::set_japanese(japanese);
     if (!eva2::set_data(argv[1])) { std::puts("the APK cannot be read"); return 1; }
     pspweb::WebFs disc;
     if (!disc.load_manifest("disc.manifest", "disc")) { std::puts("no list of the disc's files"); return 1; }
@@ -46,7 +49,9 @@ int main(int argc, char **argv) {
             if (disc.list(name).size() != there) wrong("other contents", name);
             continue;
         }
-        const auto want = original(entry.path());
+        const bool changed = japanese && fs::exists(root / "japanese" / name);
+        const auto want = original(changed ? root / "japanese" / name : entry.path());
+        own += changed;
         std::vector<std::uint8_t> got(want.size());
         if (file->size != want.size() || !disc.read_cached(*file, 0, static_cast<std::uint32_t>(want.size()), got.data()) || got != want) wrong("different", name);
         for (int i = 0; i < 4 && !want.empty(); ++i, ++reads) { // pieces, up to the very end
@@ -65,10 +70,11 @@ int main(int argc, char **argv) {
         bytes += want.size();
         ++files;
     };
-    whole("EBOOT.BIN", root / "EBOOT.BIN");
+    whole("EBOOT.BIN", root / (japanese ? "EBOOT.JA.BIN" : "EBOOT.BIN"));
     for (const auto &font : fs::directory_iterator(root / "flash0/font")) whole("flash0/font/" + font.path().filename().string(), font.path());
-    for (const char *pack : {"index.bin", "pictures.pak", "font.bin"}) whole(std::string("hd/") + pack, packs / pack);
+    for (const char *pack : {"index.bin", "pictures.pak", "font.bin", "font.japanese.bin"}) whole(std::string("hd/") + pack, packs / pack);
     if (eva2::find_file("disc/nothing").file >= 0 || disc.find("/nothing") != nullptr) wrong("found", "a file that does not exist");
+    if (japanese) std::printf("%d of the disc's files are the Japanese game's own\n", own);
     std::printf("%d files, %.0f MB, %d pieces: %d wrong\n", files, static_cast<double>(bytes) / 1e6, reads, g_wrong);
     return g_wrong != 0;
 }

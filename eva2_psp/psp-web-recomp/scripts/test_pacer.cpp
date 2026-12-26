@@ -10,6 +10,8 @@
 
 #include "frame_pacer.hpp"
 
+#include <algorithm>
+#include <cmath>
 #include <cstdio>
 #include <map>
 #include <random>
@@ -109,6 +111,70 @@ int main() {
                 }
             }
         }
+    }
+    // The display goes to another rate after ten seconds.  Two seconds later its rate has to be known, and from then on
+    // pictures have to be as even as on a display that always had it.
+    {
+        int wrong = 0, tried = 0;
+        const std::vector<double> rates = {48.0, 50.0, 59.94, 60.0, 72.0, 75.0, 80.0, 90.0, 96.0, 100.0, 119.88, 120.0, 144.0, 165.0, 240.0};
+        double slowest = 0.0;
+        for (const double from : rates)
+            for (const double to : rates)
+                for (const bool exact : {true, false}) {
+                    if (std::abs(from - to) < 1.0) continue;
+                    ++tried;
+                    pspweb::FramePacer pacer;
+                    std::mt19937 random(11u);
+                    std::uniform_real_distribution<double> late(0.0, exact ? 0.0 : 1.0);
+                    double at = 1000.0, known = 0.0, off = 0.0;
+                    for (; at < 11000.0; at += 1000.0 / from) (void)pacer.frames(at + late(random), true);
+                    std::map<int, int> held;
+                    long frame = 0, shown = 0;
+                    int stays = 0;
+                    const double since = at;
+                    for (; at < since + 20000.0; at += 1000.0 / to) {
+                        frame += pacer.frames(at + late(random), true);
+                        const double error = std::abs(pacer.refresh_ms() * to / 1000.0 - 1.0);
+                        if (error > 0.02) known = at - since;
+                        if (at < since + 2000.0) {
+                            shown = -1;
+                            continue;
+                        }
+                        off = std::max(off, error);
+                        if (const long picture = frame / 2; picture != shown) {
+                            if (shown >= 0 && stays > 0) ++held[stays];
+                            stays = shown >= 0 ? 1 : 0;
+                            shown = picture;
+                        } else if (stays > 0) ++stays;
+                    }
+                    slowest = std::max(slowest, known);
+                    const double each = 2.0 * to / 59.94, whole = std::round(each);
+                    const bool even = std::abs(each - whole) < 0.01 * whole;
+                    const int most = held.empty() ? 0 : held.rbegin()->first, least = held.empty() ? 0 : held.begin()->first;
+                    if (off > 0.02 || (even ? most != least || most != static_cast<int>(whole) : most - least > 1)) {
+                        std::printf("  FAILED: from %.2f to %.2f Hz%s: %.1f Hz measured, pictures held %s\n", from, to, exact ? "" : ", calls late",
+                                    1000.0 / pacer.refresh_ms(), text(held).c_str());
+                        ++wrong;
+                    }
+                }
+        std::printf("rate changes: %d of %d wrong, the new rate known after %.2f s at most\n", wrong, tried, slowest / 1000.0);
+        failed = failed || wrong != 0;
+    }
+    // A game too slow for a 60 Hz display, which misses a refresh or two at random, does not make it a 30 Hz one.
+    for (const double missed : {0.1, 0.5, 0.7}) {
+        pspweb::FramePacer pacer;
+        std::mt19937 random(5u);
+        std::uniform_real_distribution<double> chance(0.0, 1.0);
+        double at = 1000.0, worst = 0.0;
+        long frames = 0;
+        for (int i = 0; i < 7200; ++i) {
+            at += 1000.0 / 60.0;
+            if (i > 300 && chance(random) < missed) continue;
+            frames += pacer.frames(at, true);
+            if (i > 300) worst = std::max(worst, std::abs(pacer.refresh_ms() * 0.06 - 1.0));
+        }
+        std::printf("%.0f%% of the refreshes missed: %.2f frames/s, the rate off by %.1f%% at most\n", missed * 100.0, static_cast<double>(frames) / 120.0, worst * 100.0);
+        if (worst > 0.02) failed = true, std::printf("  FAILED\n");
     }
     // Calls from a timer (the page's ?timer): about every millisecond, by the clock alone.
     {

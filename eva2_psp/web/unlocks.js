@@ -29,9 +29,9 @@
   var SAVE = 'ULJS00061_SYS', ROOT = '/game/ms0/PSP/SAVEDATA/';
 
   function text(address) {
-    var out = '';
-    for (var c; out.length < 128 && (c = I.byte(address + out.length)); ) out += String.fromCharCode(c);
-    return out;
+    var out = [];
+    for (var c; out.length < 128 && (c = I.byte(address + out.length)); ) out.push(c);
+    return new TextDecoder().decode(new Uint8Array(out));
   }
   // What one character feels for another: interest and affection, 0 to 999.
   function feeling(from, to) {
@@ -60,16 +60,16 @@
   function join() {
     var file;
     try { file = FS.readFile(ROOT + SAVE + '/SECURE.BIN'); } catch (e) { return; } // there is none
-    var saved = new DataView(file.buffer, file.byteOffset, file.length), more = false;
+    var saved = new DataView(file.buffer, file.byteOffset, file.length);
     if (file.length !== SIZE || saved.getUint32(0, true) !== MAGIC || !I.attach() || !I.int(PHASE)) return;
     if (I.word(SYSTEM) !== MAGIC) for (var i = 0; i < SIZE; i += 4) set(SYSTEM + i, saved.getUint32(i, true));
     [OPEN, CLEARED].forEach(function (offset) {
       var there = saved.getUint32(offset, true), here = I.word(SYSTEM + offset), all = there | here;
+      if (offset === OPEN && (all & ALL) === ALL) all |= LAST;
       if (all !== here) set(SYSTEM + offset, all);
       if (all & ~I.word(HEADER + offset)) set(HEADER + offset, all | I.word(HEADER + offset));
-      if (all !== there) more = true;
+      if (all !== there) unsaved = true;
     });
-    if (more) store(I.word(SYSTEM + OPEN), I.word(SYSTEM + CLEARED));
   }
 
   function set(address, value) { new DataView(HEAPU8.buffer).setUint32(Module._pspweb_ram() + (address & 0x1ffffff), value, true); }
@@ -97,24 +97,33 @@
     });
     return out;
   }
-  function store(open, cleared) {
+  function store() {
     var data = new Uint8Array(SIZE);
     for (var i = 0; i < SIZE; i++) data[i] = I.byte(SYSTEM + i);
     var words = function (offset) { return text(I.word(SAVE_WORDS + offset)); };
     var line = function (label, bits) { return label + ' ' + String(count(bits)).padStart(2) + '/18\n'; };
-    FS.mkdirTree(ROOT + SAVE);
-    FS.writeFile(ROOT + SAVE + '/SECURE.BIN', data);
-    FS.writeFile(ROOT + SAVE + '/PARAM.SFO', sfo({
+    var about = sfo({
       CATEGORY: ['MS', 4], PARENTAL_LEVEL: [1, 4], SAVEDATA_DIRECTORY: [SAVE, 64], TITLE: [text(GAME_TITLE), 128],
-      SAVEDATA_TITLE: [words(0x44), 128], SAVEDATA_DETAIL: [line(words(0x48), open) + line(words(0x4c), cleared), 1024]
-    }));
+      SAVEDATA_TITLE: [words(0x44), 128],
+      SAVEDATA_DETAIL: [line(words(0x48), I.word(SYSTEM + OPEN)) + line(words(0x4c), I.word(SYSTEM + CLEARED)), 1024]
+    });
+    // Both are there in full before one of them takes the place of the old one.
+    var place = ROOT + SAVE + '/';
+    FS.mkdirTree(ROOT + SAVE);
+    FS.writeFile(place + 'SECURE.BIN.new', data);
+    FS.writeFile(place + 'PARAM.SFO.new', about);
+    FS.rename(place + 'SECURE.BIN.new', place + 'SECURE.BIN');
+    FS.rename(place + 'PARAM.SFO.new', place + 'PARAM.SFO');
     if (Module.pspSavesChanged) Module.pspSavesChanged(); // keeps it in the browser's storage
   }
 
   var box = null, hide = 0;
   function announce(bits) {
     var lines = [];
-    for (var n = 1; n <= 18; n++) if (bits >> n & 1) lines.push('Scenario ' + n + ' is open: ' + text(I.word(TITLES + n * 4)));
+    for (var n = 1; n <= 18; n++) if (bits >> n & 1) lines.push(gameWords.t('Scenario {0} is open: {1}', n, text(I.word(TITLES + n * 4))));
+    show(lines.join('\n'));
+  }
+  function show(words) {
     if (!box) {
       box = document.createElement('div');
       box.id = 'unlocked';
@@ -127,7 +136,7 @@
       if (getComputedStyle(screen).position === 'static') screen.style.position = 'relative';
       screen.append(box);
     }
-    box.textContent = lines.join('\n');
+    box.textContent = words;
     box.hidden = false;
     clearTimeout(hide);
     hide = setTimeout(function () { box.hidden = true; }, 8000);
@@ -148,7 +157,7 @@
     set(SYSTEM + OPEN, now);
     set(SYSTEM + NEW, fresh);
     set(SYSTEM + 0x40, SAVE_SIZE);
-    store(now, cleared);
+    unsaved = true;
     announce(fresh);
     return fresh;
   }
@@ -160,7 +169,23 @@
     join();
     var bits = reached(), sure = bits & last;
     last = bits;
-    return sure ? open(sure) : 0;
+    var fresh = sure ? open(sure) : 0;
+    if (wait) wait--; else if (unsaved) save();
+    return fresh;
+  }
+  // If it does not work it is tried again, but the player hears of it only the first time.
+  var unsaved = false, told = false, wait = 0; // looks until it is stored again
+  function save() {
+    try {
+      store();
+      unsaved = told = false;
+    } catch (e) {
+      wait = 20;
+      if (told) return;
+      told = true;
+      console.warn('unlocks:', e);
+      show(gameWords.t('The browser could not store your saves: {0}. They will be gone when you leave the game. Export them to keep them.', e.message || e));
+    }
   }
   setInterval(function () {
     try { look(); } catch (e) { console.warn('unlocks:', e); }

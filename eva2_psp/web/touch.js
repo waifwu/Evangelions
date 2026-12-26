@@ -9,7 +9,7 @@
 
   // ---- What the player has set ----
 
-  var STORE = 'eva2-touch';
+  var STORE = 'eva2-touch', t = gameWords.t;
   var CHOICES = {
     buttons: ['Buttons', [['smart', 'As needed'], ['all', 'Whole pad'], ['none', 'None']]],
     size: ['Size', [['0.85', 'Small'], ['1', 'Medium'], ['1.2', 'Large']]],
@@ -57,27 +57,27 @@
   ];
   // The panel is a dialog like the one for the keys (bindings.js). more is an extra button for it, if there is one.
   function panel(parent, more) {
-    var dialog = make('dialog', 'panel'), title = make('h1', 'panel-title'), name = make('span', '', 'Touch');
+    var dialog = make('dialog', 'panel'), title = make('h1', 'panel-title'), name = make('span', '', t('Touch'));
     dialog.id = 'touch-panel';
     name.id = 'touch-title';
     dialog.setAttribute('aria-labelledby', name.id);
     dialog.setAttribute('closedby', 'any');
     title.append(name);
-    var body = make('div', 'keys'), foot = make('form', 'panel-actions'), close = make('button', 'primary close', 'Close');
+    var body = make('div', 'keys'), foot = make('form', 'panel-actions'), close = make('button', 'primary close', t('Close'));
     foot.method = 'dialog';
     close.autofocus = true;
 
     function group(heading) {
       var side = make('div', 'side'), frame = make('section', 'group');
-      frame.append(make('h3', '', heading));
+      frame.append(make('h3', '', t(heading)));
       side.append(frame);
       body.append(side);
       return frame;
     }
     var how = group('How to play'), choices = group('On the screen'), walk;
     HOW.forEach(function (row) {
-      var line = make('div', 'line'), does = make('span', 'does', row[1]);
-      line.append(make('span', 'name', row[0]), does);
+      var line = make('div', 'line'), does = make('span', 'does', t(row[1]));
+      line.append(make('span', 'name', t(row[0])), does);
       how.append(line);
       if (row[0] === 'Walk') walk = does;
     });
@@ -85,9 +85,9 @@
     Object.keys(CHOICES).forEach(function (id) {
       if (id === 'buzz' && !navigator.vibrate) return; // iPhones have no vibration for pages
       var line = make('label', 'line'), list = lists[id] = make('select');
-      CHOICES[id][1].forEach(function (one) { list.append(new Option(one[1], one[0])); });
+      CHOICES[id][1].forEach(function (one) { list.append(new Option(t(one[1]), one[0])); });
       list.addEventListener('change', function () { set[id] = list.value; keep(); });
-      line.append(make('span', 'name', CHOICES[id][0]), list);
+      line.append(make('span', 'name', t(CHOICES[id][0])), list);
       choices.append(line);
     });
     if (more) {
@@ -99,7 +99,7 @@
     parent.append(dialog);
     function show() {
       for (var id in lists) lists[id].value = set[id];
-      walk.textContent = 'Drag on the ' + set.side + ', or tap the floor';
+      walk.textContent = t('Drag on the ' + set.side + ', or tap the floor');
     }
     listeners.push(show);
     show();
@@ -165,7 +165,7 @@
     var cross = pad.appendChild(make('div', 'cross')), buttons = {};
     pad.id = 'pad';
     pad.setAttribute('aria-hidden', 'true');
-    stick.append(make('span', '', 'Move'));
+    stick.append(make('span', '', t('Move')));
     ARROWS.forEach(function (way) { cross.append(make('i', way)); });
     Object.keys(SIGNS).concat(Object.keys(WORDS)).forEach(function (id) {
       var el = make('div', 'button ' + id);
@@ -176,11 +176,18 @@
     });
     var turn = make('div', 'turn');
     turn.innerHTML = '<svg viewBox="0 0 48 48" aria-hidden="true"><rect x="5" y="22" width="38" height="21" rx="3.5"/><path d="M9 15A17 17 0 0 1 36 12M36.5 4V12.5H28"/></svg>';
-    turn.append(make('p', '', 'Turn your device sideways to play.'));
+    turn.append(make('p', '', t('Turn your device sideways to play.')));
     document.body.append(pad, turn);
     var gear = document.querySelector('.settings-open');
     gear.innerHTML = '<svg viewBox="0 0 22 22" aria-hidden="true"><path d="M2 5H20M2 11H20M2 17H20"/></svg>';
-    gear.setAttribute('aria-label', 'Settings');
+    gear.setAttribute('aria-label', t('Settings'));
+    // The page around the frame stays when the game is closed. What was put there goes with the game, or it would keep all of it.
+    var left = new AbortController();
+    window.addEventListener('pagehide', function (e) {
+      if (e.persisted) return;
+      left.abort();
+      probe.remove();
+    });
     // Browsers tell a frame nothing about the notch, so the page around it is asked.
     var probe = page.outer.document.body.appendChild(page.outer.document.createElement('div'));
     probe.style.cssText = 'position:fixed;visibility:hidden;pointer-events:none;' +
@@ -321,7 +328,7 @@
       for (var id in buttons) {
         var word = use[id];
         buttons[id].el.hidden = set.buttons === 'none' || !(all ? id !== 'skip' || word : word);
-        if (SIGNS[id]) buttons[id].word.textContent = all && id !== 'skip' ? '' : word || '';
+        if (SIGNS[id]) buttons[id].word.textContent = all && id !== 'skip' ? '' : word ? gameWords.button(word) : '';
       }
       measure();
     }
@@ -523,7 +530,7 @@
 
     window.addEventListener('resize', place);
     // Turned right round, the page keeps its size, but the cut-out has changed sides.
-    if (page.outer.screen.orientation) page.outer.screen.orientation.addEventListener('change', function () { place(); setTimeout(place, 300); });
+    if (page.outer.screen.orientation) page.outer.screen.orientation.addEventListener('change', function () { place(); setTimeout(place, 300); }, { signal: left.signal });
     var shapes = new ResizeObserver(place); // Safari's resize can come before the page has its new shape
     shapes.observe(canvas);
     shapes.observe(document.documentElement);

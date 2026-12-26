@@ -31,27 +31,54 @@ CHANGES = {
             savedata_choose(forced != nullptr ? std::atoi(forced) : focus);
 #endif''', '''            if (!eva2::ask_saves(json)) savedata_choose(focus);'''),
         ('#include "kernel.hpp"\n', '#include "kernel.hpp"\n#include "app.hpp"\n#include "save_files.hpp"\n'),
-        # A phone can be full: a save is replaced only once the new one is on the disk, and the player hears when it is not.
-        ('''bool write_all(const fs::path &path, const std::uint8_t *data, std::size_t size) {
-    std::ofstream out(path, std::ios::binary | std::ios::trunc);
-    if (!out) return false;
-    if (size != 0u) out.write(reinterpret_cast<const char *>(data), static_cast<std::streamsize>(size));
-    return static_cast<bool>(out);
+        # A phone can be full or go off while it saves: save_files.hpp says how it is written there. The game waits for that as
+        # it does on the console, whose memory stick is slow too, and the player hears when it could not be done.
+        ('''// Puts the files of a save in place, all of them or none: the folder is made anew beside the old one, which goes only then.
+bool put_files(const fs::path &folder, const Files &files) {
+    const fs::path fresh = folder.parent_path() / ".new", old = folder.parent_path() / ".old";
+    std::error_code ec, ignored;
+    fs::remove_all(fresh, ignored);
+    fs::create_directories(fresh, ec);
+    const bool replaces = !ec && fs::exists(folder, ec);
+    if (replaces) fs::copy(folder, fresh, fs::copy_options::recursive, ec);
+    bool done = !ec;
+    for (const auto &[name, data] : files) {
+        std::ofstream out(fresh / name, std::ios::binary | std::ios::trunc);
+        out.write(data.data(), static_cast<std::streamsize>(data.size()));
+        out.close();
+        done = done && out;
+    }
+    if (done && replaces) {
+        fs::remove_all(old, ignored);
+        fs::rename(folder, old, ec);
+    }
+    if (done && !ec) {
+        fs::rename(fresh, folder, ec);
+        if (ec && replaces) fs::rename(old, folder, ignored);
+    }
+    done = done && !ec;
+    fs::remove_all(done ? old : fresh, ignored);
+    return done;
 }
 
 ''', ''),
-        ('''        fs::create_directories(d, ec);
-        if (ec) return kSaveAccessError;
-''', '''        eva2::SaveFiles files(d);
-'''),
-        ('''            if ((data == nullptr && size != 0u) || !write_all(d / file, data, size)) return kSaveAccessError;
-''', '''            if (data == nullptr && size != 0u) return kSaveAccessError;
-            files.write(file, data, size);
-'''),
-        ('            if (!write_all(d / "PARAM.SFO", bytes.data(), bytes.size())) return kSaveAccessError;\n',
-         '            files.write("PARAM.SFO", bytes.data(), bytes.size());\n'),
-        ('write_all(d / kSystemFiles[i], bytes, length);\n        }\n        return 0u;\n',
-         'files.write(kSystemFiles[i], bytes, length);\n        }\n        return files.finish() ? 0u : kSaveAccessError;\n'),
+        ('return put_files(d, files) ? 0u : kSaveAccessError;', 'saving_ = eva2::start_save(d, std::move(files));\n        return 0u;'),
+        ('    fs::path root() const {', '''    bool saving(std::uint32_t p) {
+        if (!saving_.valid()) return false;
+        if (saving_.wait_for(std::chrono::seconds(0)) == std::future_status::timeout) return true;
+        if (const std::error_code error = saving_.get()) {
+            m_.store32(p + kResult, kSaveAccessError);
+            eva2::save_failed(eva2::no_room(error));
+        }
+        return false;
+    }
+
+    fs::path root() const {'''),
+        ('    const fs::path &memstick_;\n', '    const fs::path &memstick_;\n    std::future<std::error_code> saving_;\n'),
+        ('sd.status == 2u && !sd.waiting)', 'sd.status == 2u && !sd.waiting && !sd.store->saving(sd.params))'),
+        # Both read the saves, or write them.
+        ('        Store &s = *sd.store;\n        auto &m', '        Store &s = *sd.store;\n        const auto held = eva2::hold_saves(s.root());\n        auto &m'),
+        ('    Store &s = *sd.store;\n    const std::uint32_t p', '    Store &s = *sd.store;\n    const auto held = eva2::hold_saves(s.root());\n    const std::uint32_t p'),
     ],
     # The console's own letters come with the game's other files (platform_files.hpp).
     'font.cpp': [
@@ -65,8 +92,8 @@ CHANGES = {
         ('    files_[fd] = OpenFile{file, nullptr, 0u, psp_path};\n    finish(ctx, static_cast<std::uint32_t>(fd));\n',
          '    files_[fd] = OpenFile{file, nullptr, 0u, psp_path};\n    if (open_watch_ != nullptr) open_watch_(psp_path);\n'
          '    finish(ctx, static_cast<std::uint32_t>(fd));\n'),
-        ('        open.file = std::fopen(host_path(psp_path).string().c_str(), fopen_mode(ctx.gpr[5]));\n    }\n    const bool ok',
-         '        open.file = std::fopen(host_path(psp_path).string().c_str(), fopen_mode(ctx.gpr[5]));\n'
+        ('        open.file = open_host_file(host_path(psp_path), fopen_mode(ctx.gpr[5]));\n    }\n    const bool ok',
+         '        open.file = open_host_file(host_path(psp_path), fopen_mode(ctx.gpr[5]));\n'
          '        if (open.file != nullptr && open_watch_ != nullptr) open_watch_(psp_path);\n    }\n    const bool ok'),
     ],
     # The two threads wake each other instead of looking again and again.
@@ -119,7 +146,7 @@ void GeWorker::wait_until(const std::function<bool()> &done) const {
         progress_.wait_for(lock, std::chrono::duration<double, std::milli>(max_ms), [&] { return completed_.load() != seen; });
     }
     waiters_.fetch_sub(1);'''),
-        ('    run_inline(work);\n    return true;\n', '    run_inline(work);\n    progress();\n    return true;\n'),
+        ('    run_inline(work);\n    if (is_long)', '    run_inline(work);\n    progress();\n    if (is_long)'),
     ],
     # Unpacking a picture never comes before the game's own two threads, from which the loader has its priority.
     'hd_textures.cpp': [

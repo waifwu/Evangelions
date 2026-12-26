@@ -10,7 +10,7 @@ EMSDK="$ROOT/tools/emsdk"
 compress_page() {
   local file packer=gzip
   if command -v pigz > /dev/null; then packer=pigz; fi
-  for file in "$1"/index.wasm "$1"/index.data "$1"/index.js "$1"/hd/index.bin; do
+  for file in "$1"/index.wasm "$1"/index.data "$1"/index.js "$1"/hd/index.bin "$1"/EBOOT.JA.BIN "$1"/japanese.manifest; do
     if [ -f "$file" ] && [ ! "$file.gz" -nt "$file" ]; then
       # Under another name first: a server may be sending the old copy, or find this one half written.
       "$packer" -c -6 "$file" > "$file.gz.new"

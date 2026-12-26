@@ -73,11 +73,18 @@ PATTERNS = {0x1c8314: ('\n\n' + '\u2501' * 10, '\0' * 4 + '{>36}%d'), 0x1c832c: 
             0x1c74b4: ('\u4e07\0\0' + ' ' * 16, '{>132}%d')}
 TITLES = {0x1c47f4: ('Tokyo-3', 12, 10), 0x1c480c: ('NERV Site', 10, 7)}    # the spaces before and after
 TRIANGLE, CODE = '\u25b3'.encode('cp932'), b'\x16\x04'
+GREEK = '\u0394'.encode('cp932')           # the Japanese titles have the Greek letter, which the game's font draws as the button
 
 
-def patch(b):
-    """Changes the program in place."""
+def patch(b, latin=True):
+    """Changes the program in place; latin: False for the Japanese one, whose store is as on the disc."""
     OFF = 0x80
+    if not latin:                                           # the two titles only: the letter for a triangle becomes the button
+        for a in TITLES:
+            end = b.index(b'\0', a + OFF)
+            assert b[end - 2:end] == GREEK, 'unexpected text at %#x' % a
+            b[end - 2:end] = CODE
+        return
     for a, piece in PLACES.items():
         assert struct.unpack_from('<I', b, a + OFF)[0] == 0x24060000 | OLD_X, 'unexpected code at %#x' % a
         struct.pack_into('<I', b, a + OFF, 0x24060000 | NEW_X)

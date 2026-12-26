@@ -23,9 +23,11 @@
 #include <fstream>
 #include <iostream>
 #include <map>
+#include <memory>
 #include <random>
 #include <set>
 #include <sstream>
+#include <utility>
 
 namespace psprecomp {
 void register_dynamic_code();
@@ -203,7 +205,7 @@ struct Player {
     };
     std::map<int, FingerDown> fingers;
     int next_id = 1, rest = 30, keys_left = 0, stick_left = 0, pad_left = 0;
-    std::uint32_t keys = 0, struck = 0, pad = 0;
+    std::uint32_t keys = 0, struck = 0, pad = 0, tapped = 0, again = 0; // the last: what a gamepad taps in the next frame
     double x = 0, y = 0, pad_x = 0, pad_y = 0;
     double in(double from, double to) { return std::uniform_real_distribution(from, to)(random); }
     bool chance(double of) { return in(0, 1) < of; }
@@ -215,6 +217,7 @@ struct Player {
     std::vector<Event> frame(const Screen &s) {
         std::vector<Event> events;
         struck = 0;
+        tapped = std::exchange(again, 0u);
         for (auto it = fingers.begin(); it != fingers.end();) {
             auto &f = it->second;
             const double done = 1.0 - static_cast<double>(f.left) / f.frames, px = f.x + (f.to_x - f.x) * done, py = f.y + (f.to_y - f.y) * done;
@@ -253,16 +256,17 @@ struct Player {
             const std::uint32_t all[] = {pad::kConfirm, pad::kConfirm, pad::kConfirm, pad::kCancel, pad::kMenu, pad::kSquare, pad::kUp, pad::kDown, pad::kLeft, pad::kRight, pad::kL, pad::kR, pad::kSkip, pad::kUp | pad::kRight};
             struck = keys = all[static_cast<std::size_t>(in(0, 13.99))];
             keys_left = static_cast<int>(in(1, 25));
-        } else if (what < 0.95) {
+        } else if (what < 0.92) {
             const double angle = in(0, 6.283), far = chance(0.7) ? 1.0 : 0.5;
             x = std::cos(angle) * far;
             y = std::sin(angle) * far;
             stick_left = static_cast<int>(in(5, 90));
         } else {
             const std::uint32_t all[] = {pad::kConfirm, pad::kConfirm, pad::kCancel, pad::kUp, pad::kDown, 0u};
-            pad = all[static_cast<std::size_t>(in(0, 5.99))];
-            if (pad == 0u) pad_x = in(-1, 1), pad_y = in(-1, 1);
-            pad_left = static_cast<int>(in(1, 20));
+            tapped = all[static_cast<std::size_t>(in(0, 5.99))];
+            if (tapped == 0u) pad_x = in(-1, 1), pad_y = in(-1, 1), pad_left = static_cast<int>(in(1, 20));
+            else if (chance(0.5)) pad = tapped, pad_left = static_cast<int>(in(1, 20));
+            else if (chance(0.6)) again = chance(0.5) ? tapped : all[static_cast<std::size_t>(in(0, 4.99))]; // up at once, and right after it one more
         }
         return events;
     }
@@ -346,9 +350,13 @@ int main(int argc, char **argv) {
             const Screen screen = controls.screen();
             const auto events = player.frame(screen);
             black = player.chance(0.02) ? 9 : 0;
+            if (player.chance(0.004)) { // something comes between, and what is down stays down
+                controls.let_go();
+                let_go = true;
+            }
             std::ostringstream ask;
             ask.precision(17);
-            ask << "{\"now\":" << now << ",\"black\":" << black << ",\"let_go\":" << (let_go ? "true" : "false") << ",\"pad\":" << player.pad << ",\"pad_x\":" << player.pad_x
+            ask << "{\"now\":" << now << ",\"black\":" << black << ",\"let_go\":" << (let_go ? "true" : "false") << ",\"pad\":" << player.pad << ",\"tapped\":" << player.tapped << ",\"pad_x\":" << player.pad_x
                 << ",\"pad_y\":" << player.pad_y << ",\"keys\":" << player.keys << ",\"struck\":" << player.struck << ",\"x\":" << player.x << ",\"y\":" << player.y << ",\"fingers\":[";
             let_go = false;
             bool first = true;
@@ -366,6 +374,7 @@ int main(int argc, char **argv) {
             for (const auto &e : events) controls.finger(e.id, static_cast<Controls::Touch>(e.what), e.x, e.y, now - 5);
             Controls::Input input;
             input.pad = player.pad;
+            input.tapped = player.tapped;
             input.pad_x = player.pad_x;
             input.pad_y = player.pad_y;
             input.keys = player.keys;
@@ -431,19 +440,21 @@ int main(int argc, char **argv) {
     const std::filesystem::path saves = std::filesystem::path(stick) / "unlocks";
     std::filesystem::remove_all(saves);
     std::string announced;
-    Unlocks unlocks(guest, saves);
-    unlocks.announce = [&](const std::string &lines) { announced = lines; };
+    auto unlocks = std::make_unique<Unlocks>(guest, saves);
+    unlocks->announce = [&](const std::string &lines) { announced = lines; };
     std::size_t at = 0;
     const Json theirs = parse(g_node.ask("{\"unlocks\":true,\"now\":0}"), at);
-    for (int i = 0; i < 61; ++i) unlocks.frame();
+    for (int i = 0; i < 61; ++i) unlocks->frame();
+    unlocks.reset(); // waits until they are stored
     for (const auto &w : theirs["writes"].list) {
         const auto value = static_cast<std::uint32_t>(w.list[2].number);
         std::memcpy(&before[static_cast<std::size_t>(w.list[0].number)], &value, static_cast<std::size_t>(w.list[1].number));
     }
     const bool memory = std::memcmp(before.data(), ram, kRam) == 0, words = announced == theirs["lines"].text;
-    bool files = !theirs["files"].object.empty();
+    const bool stored = !theirs["files"].object.empty();
+    bool files = stored == std::filesystem::exists(saves / "ULJS00061_SYS");
     for (const auto &[name, content] : theirs["files"].object) files &= hex(contents(saves / "ULJS00061_SYS" / name)) == content.text;
-    std::cout << "unlocks: memory " << (memory ? "same" : "DIFFERS") << ", save file " << (files ? "same" : "DIFFERS") << ", words " << (words ? "same" : "DIFFER") << "\n" << announced << "\n";
+    std::cout << "unlocks: memory " << (memory ? "same" : "DIFFERS") << ", save file " << (!files ? "DIFFERS" : stored ? "same" : "none in both") << ", words " << (words ? "same" : "DIFFER") << "\n" << announced << "\n";
 
     std::cout << "\n" << wrong << " frames differ. Buttons held in " << pressed << ", stick in " << moved << ", " << wrote << " writes, " << ends << " waits looked at.\n";
     for (const auto &[name, n] : seen) std::cout << "  " << name << ": " << n << "\n";

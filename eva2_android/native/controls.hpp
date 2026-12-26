@@ -39,6 +39,7 @@ struct Camera {
 struct Screen {
     enum class Id { Other, List, Title, Scenarios, Room, Battle, Map, Status, Items, Message, Text, Prompt, Timing, Strike, Unit, Pause, Attack, Page, Chart, Start, Pilots, Walking, Steering, Wait, Credits };
     enum class Kind { None, Orders, Large, Units, Eva, Shelf, Basket };
+    enum class One { None, Secrets, Options, Items }; // menus of several lists that belong together
     struct Row : Box {
         int index = 0;
         bool off = false;
@@ -61,6 +62,7 @@ struct Screen {
     Id id = Id::Other;
     std::uint32_t which = 0; // tells one open menu, or room, from the next
     Kind kind = Kind::None;
+    One one = One::None;
     bool has_rows = false;
     std::vector<Row> rows; // the topmost first, in units of the picture
     int cursor = 0, count = 0, first = 0;
@@ -89,7 +91,8 @@ public:
 
     struct Input {
         std::uint32_t pad = 0;          // what gamepads and keyboards hold
-        std::uint32_t typed = 0;        // the part of it that keyboards hold
+        std::uint32_t tapped = 0;       // what went down on them since the last frame, even if it is up again
+        std::uint32_t typed = 0;        // the part of both that comes from keyboards
         double pad_x = 0, pad_y = 0;
         std::uint32_t keys = 0, struck = 0; // of the buttons on the screen: held, and struck since the last frame
         double x = 0, y = 0;            // the stick on the screen
@@ -127,7 +130,7 @@ private:
     [[nodiscard]] std::optional<Screen> list_menu(const Task &task) const;
     [[nodiscard]] std::optional<Screen> plate_menu(std::uint32_t list) const;
     [[nodiscard]] std::optional<Screen> secrets() const;
-    [[nodiscard]] std::optional<Screen> options(const Task &task) const;
+    [[nodiscard]] std::optional<Screen> options() const;
     [[nodiscard]] Screen title_menu(const Task &task) const;
     [[nodiscard]] std::optional<Screen> scenario_menu() const;
     [[nodiscard]] std::optional<Screen> pilots(const Task &task) const;
@@ -142,8 +145,21 @@ private:
 
     // Pressing the pad
     void tap(std::uint32_t button) { if (queue_.size() < 8u) queue_.push_back(button); }
-    std::uint32_t step_presses(std::uint32_t pad_now);
-    std::uint32_t strikes(std::uint32_t struck, std::uint32_t pad_now, const Screen &screen);
+    std::uint32_t step_presses(std::uint32_t pad_now, const Screen &screen);
+    void given(std::uint32_t pad_now);
+    std::uint32_t strikes(const std::vector<std::uint32_t> &strokes, std::uint32_t pad_now, const Screen &screen);
+    // Presses that come too early for a menu
+    void follow_menu(const Screen &screen, std::uint32_t pad_now);
+    [[nodiscard]] bool takes(const Screen &screen, std::uint32_t button, std::uint32_t pad_now) const;
+    std::uint32_t early(std::uint32_t held, const std::vector<std::uint32_t> &strokes, std::uint32_t pad_now);
+    [[nodiscard]] std::uint32_t lean(double x, double y) const;
+    // What gamepads hold and have tapped, without what they have held since let_go()
+    std::uint32_t from_pads(std::uint32_t held, std::uint32_t tapped, double &x, double &y);
+    // What of the keys the game gets to see this frame. `hit`: those struck, `pads`: the part of `buttons` that comes from
+    // gamepads and can stand for directions, `tapped` as in Input. Takes out of `buttons`, x and y what goes with the keys,
+    // and adds to `hit`.
+    std::uint32_t hear(const Screen &screen, std::uint32_t held, std::uint32_t &hit, const std::vector<std::uint32_t> &strokes, std::uint32_t pads,
+                       std::uint32_t tapped, std::uint32_t &buttons, double &x, double &y, std::uint32_t pad_now);
     std::uint32_t insist(const Screen &screen, std::uint32_t pad_now, std::uint32_t buttons, bool moving);
     bool skip(bool held, const Screen &screen);
     std::uint32_t last(const Screen &screen, std::uint32_t struck);
@@ -175,6 +191,18 @@ private:
     std::optional<Pressing> pressing_;
     std::uint32_t owed_ = 0;
     int owed_frames_ = 0;
+    struct Menu {
+        Screen::One one = Screen::One::None;
+        Screen::Id id = Screen::Id::Other;
+        std::uint32_t which = 0;
+        bool operator==(const Menu &) const = default;
+    };
+    std::optional<Menu> menu_; // the one that is open or turning
+    int turned_ = 0, looking_ = 0, waited_ = 0; // frames it has been doing that or been back, and those the first press in the queue has waited
+    // Buttons that are down but whose press is still waiting or was overtaken by another one; what gamepads held; and where
+    // the stick is pushed
+    std::uint32_t passed_ = 0, pads_held_ = 0, leaning_ = 0;
+    std::uint32_t pads_down_ = 0, stale_ = 0; // all that gamepads hold, and what of it does not count until it was let go
     std::uint32_t heard_ = 0, spent_ = 0;
     int quiet_ = 0, again_ = 0;
     bool skipping_ = false;
@@ -196,6 +224,7 @@ private:
         int by = 0;
         double x = 0, y = 0, since = 0;
         bool done = false, steering = false, hurry = false;
+        bool there = false; // steering, and he stands where it points
     };
     std::optional<Left> left_;
     Point pointer_;

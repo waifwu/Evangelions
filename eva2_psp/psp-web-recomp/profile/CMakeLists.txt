@@ -73,6 +73,9 @@ if(EMSCRIPTEN)
         -O${PSPWEB_LINK_OPT}
         -sALLOW_MEMORY_GROWTH=1
         -sINITIAL_MEMORY=134217728
+        # Memory that threads share is set aside up to its ceiling at the start, and a phone may refuse a high one. The
+        # default is 2 GB. A battle takes 221 MB, and the largest cache (webfs.cpp) 256 MB.
+        -sMAXIMUM_MEMORY=1073741824
         -sSTACK_SIZE=8388608
         -fwasm-exceptions
         # The GE runs on a thread of its own with the canvas (OffscreenCanvas);

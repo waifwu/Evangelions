@@ -24,21 +24,22 @@ const element = () => ({
 });
 const window = {};
 Object.assign(window, {
-  window, console, Math, JSON, HEAPU8: heap, DataView: Watched, Uint8Array, TextEncoder, performance: { now: () => now },
-  document: { body: element(), createElement: element, addEventListener() {}, getElementById: element, querySelector: element, querySelectorAll: () => [] },
+  window, console, Math, JSON, HEAPU8: heap, DataView: Watched, Uint8Array, TextEncoder, TextDecoder, performance: { now: () => now },
+  document: { body: element(), documentElement: {}, createElement: element, addEventListener() {}, getElementById: element, querySelector: element, querySelectorAll: () => [] },
   addEventListener() {}, matchMedia: () => ({ matches: true, addEventListener() {} }), localStorage: { getItem: () => null, setItem() {}, removeItem() {} },
-  navigator: {}, getComputedStyle: () => ({ position: 'static' }), setTimeout: () => 0, clearTimeout() {}, setInterval: work => { every = work; },
+  navigator: { languages: ['en'] }, location: { search: '' }, getComputedStyle: () => ({ position: 'static' }), setTimeout: () => 0, clearTimeout() {}, setInterval: work => { every = work; },
   Module: {
     _pspweb_ram: () => BASE, _pspweb_look_for_black: n => { asked = n; }, _pspweb_black_pictures: () => black, canvas: element(),
     pspSavesChanged() {}
   },
   FS: {
     readFile: path => { if (!files[path]) throw new Error('none'); return files[path]; },
-    writeFile: (path, data) => { files[path] = Uint8Array.from(data); }, mkdirTree() {}
+    writeFile: (path, data) => { files[path] = Uint8Array.from(data); }, mkdirTree() {},
+    rename: (from, to) => { files[to] = files[from]; delete files[from]; }
   }
 });
 vm.createContext(window);
-for (const name of ['bindings.js', 'controls.js', 'unlocks.js', 'pauses.js']) vm.runInContext(fs.readFileSync(web + '/' + name, 'utf8'), window, { filename: name });
+for (const name of ['words.js', 'bindings.js', 'controls.js', 'unlocks.js', 'pauses.js']) vm.runInContext(fs.readFileSync(web + '/' + name, 'utf8'), window, { filename: name });
 const controls = window.gameControls;
 controls.start(element());
 
@@ -81,6 +82,6 @@ for await (const line of readline.createInterface({ input: process.stdin })) {
   now = m.now;
   controls.inspect.attach();
   const screen = plain(controls.inspect.screen());
-  const out = controls.frame({ keys: 0, struck: 0, buttons: m.pad, x: m.pad_x || m.x, y: m.pad_y || m.y, touch: { keys: m.keys, struck: m.struck, used: true } });
+  const out = controls.frame({ keys: 0, struck: 0, buttons: m.pad, tapped: m.tapped, x: m.pad_x || m.x, y: m.pad_y || m.y, touch: { keys: m.keys, struck: m.struck, used: true } });
   console.log(JSON.stringify({ screen, buttons: out.buttons >>> 0, x: out.x, y: out.y, writes, asked }));
 }

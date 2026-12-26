@@ -259,6 +259,13 @@ std::vector<std::uint8_t> HdTextures::request(const HdTexture &texture, bool tak
     return {};
 }
 
+void HdTextures::drop_unclaimed() {
+    std::lock_guard lock(mutex_);
+    for (const std::uint32_t id : completed_) pending_.erase(id);
+    completed_.clear();
+    completed_bytes_ = 0u;
+}
+
 void HdTextures::set_page_picture(PagePicture picture) {
     std::lock_guard lock(page_mutex_);
     page_picture_ = std::move(picture);

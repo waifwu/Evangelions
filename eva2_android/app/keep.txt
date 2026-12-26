@@ -1,0 +1,6 @@
+# For R8 (tools/build_apk.sh). The app stays as it is written: native/jni.cpp calls it by name. Only Kotlin's library loses what nothing uses.
+-keep class eva2.app.** { *; }
+-dontobfuscate
+-dontoptimize
+# Notes for the compiler, which are not needed to run
+-dontwarn org.jetbrains.annotations.**

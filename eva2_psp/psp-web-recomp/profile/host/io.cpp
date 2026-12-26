@@ -45,6 +45,15 @@ const char *fopen_mode(std::uint32_t flags) {
 }
 #endif
 
+// Before version 1903 of Windows 10 a narrow path cannot name a folder in every language there.
+std::FILE *open_host_file(const std::filesystem::path &path, const char *mode) {
+#ifdef _WIN32
+    return _wfopen(path.c_str(), std::filesystem::path(mode).c_str());
+#else
+    return std::fopen(path.c_str(), mode);
+#endif
+}
+
 std::uint64_t seek_target(std::uint64_t position, std::uint64_t size, std::int64_t offset, std::uint32_t whence) {
     std::int64_t base = 0;
     if (whence == 1u) base = static_cast<std::int64_t>(position);
@@ -184,7 +193,7 @@ void Kernel::sceIoOpen(Ctx &ctx) {
         finish(ctx, kErrorTooManyFiles);
         return;
     }
-    std::FILE *file = std::fopen(host_path(psp_path).string().c_str(), fopen_mode(ctx.gpr[5]));
+    std::FILE *file = open_host_file(host_path(psp_path), fopen_mode(ctx.gpr[5]));
     if (file == nullptr) {
         std::cerr << "[io] open failed: " << psp_path << "\n";
         finish(ctx, kErrorFileNotFound);
@@ -449,7 +458,7 @@ void Kernel::sceIoOpenAsync(Ctx &ctx) {
         open.web = file != nullptr && !file->directory ? file : nullptr;
         if (open.web != nullptr && open_watch_ != nullptr) open_watch_(psp_path);
     } else {
-        open.file = std::fopen(host_path(psp_path).string().c_str(), fopen_mode(ctx.gpr[5]));
+        open.file = open_host_file(host_path(psp_path), fopen_mode(ctx.gpr[5]));
     }
     const bool ok = open.web != nullptr || open.file != nullptr;
     if (!ok) std::cerr << "[io] async open failed: " << psp_path << "\n";

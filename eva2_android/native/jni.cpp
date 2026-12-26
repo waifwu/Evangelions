@@ -1,11 +1,15 @@
 // The Kotlin side of this is Engine.kt.
 #include "engine.hpp"
+#include "save_files.hpp"
 
 #include <android/bitmap.h>
 #include <android/native_window_jni.h>
+#include <fcntl.h>
 #include <jni.h>
+#include <unistd.h>
 
 #include <algorithm>
+#include <optional>
 
 namespace {
 using namespace eva2;
@@ -30,33 +34,67 @@ std::vector<std::uint8_t> pixels_of(JNIEnv *env, jobject bitmap, AndroidBitmapIn
 }
 
 class App : public engine::Host {
-    template <typename... Values>
-    static void tell(const char *name, const char *signature, Values... values) {
+    // Looked up once for each: one of them comes with every touch.
+    static jmethodID method(const char *name, const char *signature) {
         JNIEnv *env = here();
         const jclass type = env->GetObjectClass(g_engine);
-        env->CallVoidMethod(g_engine, env->GetMethodID(type, name, signature), values...);
-        if (env->ExceptionCheck()) env->ExceptionDescribe(), env->ExceptionClear();
+        const jmethodID found = env->GetMethodID(type, name, signature);
         env->DeleteLocalRef(type);
+        return found;
+    }
+    template <typename... Values>
+    static void tell(jmethodID method, Values... values) {
+        JNIEnv *env = here();
+        env->CallVoidMethod(g_engine, method, values...);
+        if (env->ExceptionCheck()) env->ExceptionDescribe(), env->ExceptionClear();
     }
     // The game's texts are UTF-8, which NewStringUTF only takes in Java's own variety.
-    static void tell_text(const char *name, const std::string &text, bool question = false, bool no = false, bool flags = false) {
+    template <typename... Values>
+    static void tell_text(jmethodID method, const std::string &text, Values... values) {
         JNIEnv *env = here();
         const jbyteArray bytes = env->NewByteArray(static_cast<jsize>(text.size()));
         env->SetByteArrayRegion(bytes, 0, static_cast<jsize>(text.size()), reinterpret_cast<const jbyte *>(text.data()));
-        if (flags) tell(name, "([BZZ)V", bytes, static_cast<jboolean>(question), static_cast<jboolean>(no));
-        else tell(name, "([B)V", bytes);
+        tell(method, bytes, values...);
         env->DeleteLocalRef(bytes);
     }
 
 public:
-    void message(const std::string &text, bool question, bool no) override { tell_text("onMessage", text, question, no, true); }
-    void saves(const std::string &json) override { tell_text("onSaves", json); }
-    void unlocked(const std::string &lines) override { tell_text("onUnlocked", lines); }
-    void stopped(const std::string &reason) override { tell_text("onStopped", reason); }
-    void settings() override { tell("onSettings", "()V"); }
-    void buzz() override { tell("onBuzz", "()V"); }
-    void scale(int now) override { tell("onScale", "(I)V", static_cast<jint>(now)); }
-    void save_failed(bool no_room) override { tell("onSaveFailed", "(Z)V", static_cast<jboolean>(no_room)); }
+    void message(const std::string &text, bool question, bool no) override {
+        static const jmethodID to = method("onMessage", "([BZZ)V");
+        tell_text(to, text, static_cast<jboolean>(question), static_cast<jboolean>(no));
+    }
+    void saves(const std::string &json) override {
+        static const jmethodID to = method("onSaves", "([B)V");
+        tell_text(to, json);
+    }
+    void unlocked(const std::string &lines) override {
+        static const jmethodID to = method("onUnlocked", "([B)V");
+        tell_text(to, lines);
+    }
+    void stopped(const std::string &reason) override {
+        static const jmethodID to = method("onStopped", "([B)V");
+        tell_text(to, reason);
+    }
+    void settings() override {
+        static const jmethodID to = method("onSettings", "()V");
+        tell(to);
+    }
+    void buzz() override {
+        static const jmethodID to = method("onBuzz", "()V");
+        tell(to);
+    }
+    void scale(int now) override {
+        static const jmethodID to = method("onScale", "(I)V");
+        tell(to, static_cast<jint>(now));
+    }
+    void save_failed(bool no_room) override {
+        static const jmethodID to = method("onSaveFailed", "(Z)V");
+        tell(to, static_cast<jboolean>(no_room));
+    }
+    void chosen(int row, int value) override {
+        static const jmethodID to = method("onChosen", "(II)V");
+        tell(to, static_cast<jint>(row), static_cast<jint>(value));
+    }
 } g_app;
 
 std::string text(JNIEnv *env, jstring from) {
@@ -82,6 +120,27 @@ engine::Settings settings_from(JNIEnv *env, jfloatArray given) {
     return s;
 }
 
+// Whether the save is gone. It is taken away as a whole and deleted then: should the app end in between, the next look at the
+// saves clears ".new" away (save_files.cpp), and the save neither comes back nor stays in half. A phone may be full, so
+// nothing is made for it.
+bool delete_save(const std::filesystem::path &root, const std::string &name) {
+    if (name.empty() || name.front() == '.' || name.find_first_of("/\\") != std::string::npos) return false; // it would lead elsewhere
+    const auto held = hold_saves(root);
+    std::error_code error;
+    if (!std::filesystem::exists(root / name, error)) return !error;
+    const std::filesystem::path out = root / ".new";
+    std::filesystem::rename(root / name, out, error);
+    if (error) return false;
+    if (const int folder = open(root.c_str(), O_RDONLY | O_CLOEXEC); folder >= 0) {
+        fsync(folder); // the names, before the files go
+        close(folder);
+    }
+    std::filesystem::remove_all(out, error);
+    return true;
+}
+
+thread_local std::optional<std::unique_lock<std::recursive_mutex>> g_held_saves;
+
 } // namespace
 
 extern "C" {
@@ -91,9 +150,9 @@ JNIEXPORT jint JNI_OnLoad(JavaVM *vm, void *) {
     return JNI_VERSION_1_6;
 }
 
-JNIEXPORT void JNICALL Java_eva2_app_Engine_start(JNIEnv *env, jobject self, jstring data, jstring memory_stick, jfloatArray settings) {
+JNIEXPORT void JNICALL Java_eva2_app_Engine_start(JNIEnv *env, jobject self, jstring data, jstring memory_stick, jboolean japanese, jfloatArray settings) {
     if (g_engine == nullptr) g_engine = env->NewGlobalRef(self);
-    engine::start(g_app, text(env, data), text(env, memory_stick), settings_from(env, settings));
+    engine::start(g_app, text(env, data), text(env, memory_stick), japanese != JNI_FALSE, settings_from(env, settings));
 }
 JNIEXPORT void JNICALL Java_eva2_app_Engine_window(JNIEnv *env, jobject, jobject surface) {
     engine::window(surface != nullptr ? ANativeWindow_fromSurface(env, surface) : nullptr);
@@ -110,6 +169,12 @@ JNIEXPORT void JNICALL Java_eva2_app_Engine_place(JNIEnv *env, jobject, jfloat d
 }
 JNIEXPORT void JNICALL Java_eva2_app_Engine_run(JNIEnv *, jobject, jboolean on) { engine::run(on); }
 JNIEXPORT void JNICALL Java_eva2_app_Engine_set(JNIEnv *env, jobject, jfloatArray settings) { engine::set(settings_from(env, settings)); }
+JNIEXPORT void JNICALL Java_eva2_app_Engine_options(JNIEnv *env, jobject, jint rows, jintArray given) {
+    std::array<int, Options::kRows> values{};
+    env->GetIntArrayRegion(given, 0, std::min(static_cast<jsize>(values.size()), env->GetArrayLength(given)), values.data());
+    engine::options(static_cast<std::uint32_t>(rows), values);
+}
+JNIEXPORT jboolean JNICALL Java_eva2_app_Engine_playing(JNIEnv *, jobject) { return engine::playing(); }
 JNIEXPORT void JNICALL Java_eva2_app_Engine_touch(JNIEnv *, jobject, jint id, jint what, jfloat x, jfloat y, jlong time) {
     engine::touch(id, static_cast<TouchPad::Touch>(what), x, y, static_cast<double>(time));
 }
@@ -118,6 +183,19 @@ JNIEXPORT void JNICALL Java_eva2_app_Engine_gamepad(JNIEnv *, jobject, jint butt
 }
 JNIEXPORT void JNICALL Java_eva2_app_Engine_answer(JNIEnv *, jobject, jint button) { engine::answer(button); }
 JNIEXPORT void JNICALL Java_eva2_app_Engine_choose(JNIEnv *, jobject, jint place) { engine::choose(place); }
+JNIEXPORT void JNICALL Java_eva2_app_Engine_trimMemory(JNIEnv *, jobject, jboolean all) { engine::trim_memory(all); }
+JNIEXPORT jboolean JNICALL Java_eva2_app_Engine_awaitSaves(JNIEnv *, jobject, jint millis) { return engine::await_saves(millis); }
+// true and false come from the same thread
+JNIEXPORT void JNICALL Java_eva2_app_Engine_holdSaves(JNIEnv *env, jobject, jstring root, jboolean hold) {
+    if (hold) g_held_saves.emplace(hold_saves(text(env, root)));
+    else g_held_saves.reset();
+}
+// 0: done, 1: the phone is full, 2: another reason
+JNIEXPORT jint JNICALL Java_eva2_app_Engine_takeSaves(JNIEnv *env, jobject, jstring root, jstring from) {
+    const std::error_code error = take_saves(text(env, root), text(env, from));
+    return !error ? 0 : no_room(error) ? 1 : 2;
+}
+JNIEXPORT jboolean JNICALL Java_eva2_app_Engine_deleteSave(JNIEnv *env, jobject, jstring root, jstring name) { return delete_save(text(env, root), text(env, name)); }
 JNIEXPORT jstring JNICALL Java_eva2_app_Engine_speed(JNIEnv *env, jobject) { return env->NewStringUTF(engine::speed().c_str()); }
 
 JNIEXPORT jobjectArray JNICALL Java_eva2_app_Engine_words(JNIEnv *env, jobject) {
@@ -136,7 +214,11 @@ JNIEXPORT void JNICALL Java_eva2_app_Engine_signs(JNIEnv *env, jobject, jobject 
     std::vector<std::uint8_t> rgba = pixels_of(env, bitmap, info);
     if (rgba.empty()) return;
     std::vector<std::string> all;
-    for (jsize i = 0; i < env->GetArrayLength(names); ++i) all.push_back(text(env, static_cast<jstring>(env->GetObjectArrayElement(names, i))));
+    for (jsize i = 0; i < env->GetArrayLength(names); ++i) {
+        const auto name = static_cast<jstring>(env->GetObjectArrayElement(names, i));
+        all.push_back(text(env, name));
+        env->DeleteLocalRef(name);
+    }
     std::vector<float> at(static_cast<std::size_t>(env->GetArrayLength(places)));
     env->GetFloatArrayRegion(places, 0, static_cast<jsize>(at.size()), at.data());
     engine::signs(std::move(rgba), static_cast<int>(info.width), static_cast<int>(info.height), std::move(all), std::move(at));

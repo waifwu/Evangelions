@@ -10,6 +10,10 @@
 namespace eva2 {
 // An APK or a folder. Set before anything is loaded; false if there is no such thing or a file in it is compressed.
 bool set_data(const std::string &path);
+// The game in Japanese: its own program, list of files and those of the disc's files that differ, which lie in "japanese".
+// Before anything is loaded as well.
+void set_japanese(bool on);
+bool japanese();
 
 struct Place {
     int file = -1; // to read from; it stays open

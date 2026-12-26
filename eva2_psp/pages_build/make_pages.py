@@ -11,12 +11,13 @@ over 25 MiB, at most 20,000 files, and does not promise to send parts of a file.
   the pictures   of build/hd/pictures.pak each have a file, named by their place in it: hd/<version>/<place>.bin
   the program    is packed, and the page unpacks it (54.8 MB is too much for one file, 7.5 is not)
   start.html     is index.html, which Pages shows first, and the page of the game is game.html
+  the Japanese   files lie among the others, as japanese/... in the list; its program and its list of the disc are packed
 
 and loader.js fetches ahead. What follows on what comes from the disc itself (which finer pictures belong to a file,
 which faces and voices to a scene, in the order of its lines) and from routes.json, recordings of the game's start.
 All names in app, disc and hd change with their content, so a browser keeps them for good and Pages takes only what is new.
 """
-import csv, gzip, hashlib, json, os, re, shutil, struct, sys
+import base64, csv, gzip, hashlib, json, os, re, shutil, struct, subprocess, sys
 from multiprocessing import Pool
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -32,25 +33,42 @@ PIECE = 256 * 1024
 MOST_FILES, LARGEST = 20000, 25 * 1024 * 1024
 USR = 'PSP_GAME/USRDIR/'
 LEFT_OUT = ('PSP_GAME/SYSDIR/UPDATE/',)                 # Sony's update of the PSP itself; the game never reads it
-COPIED = ['start.css', 'look.css', 'touch.css', 'bindings.js', 'controls.js', 'touch.js', 'guide.js', 'title.js', 'unlocks.js',
-          'pauses.js', 'opening.vtt', 'title.png', 'app.webmanifest', 'title', 'guide']
-REPLACED = {'index.html', 'index.js', 'index.wasm', 'index.wasm.gz', 'index.data', 'start.html', 'start.js', 'opening.mp4', 'hd'}
+COPIED = ['start.css', 'look.css', 'touch.css', 'bindings.js', 'controls.js', 'touch.js', 'words.js', 'guide.js', 'guide.ja.js',
+          'title.js', 'unlocks.js', 'pauses.js', 'opening.vtt', 'title.png', 'title.ja.png', 'app.webmanifest', 'title', 'guide']
+TOO_LARGE = {'downloads'}                              # the apps; without them the title says "Coming soon"
+REPLACED = TOO_LARGE | {'index.html', 'index.js', 'index.wasm', 'index.wasm.gz', 'index.data', 'start.html', 'start.js', 'opening.mp4', 'hd',
+                        'options.js', 'EBOOT.JA.BIN', 'japanese.manifest', 'japanese'}
+JAPANESE = 'japanese/'                                  # in front of the path of a file that has a Japanese version (tools/japanese.py)
 VOICES = 0x1daa00 + 0x2b24 + 0x80, 0x8a7e              # place in the program and length of the table of recordings
 OPENINGS = 0x1c3948 + 0x80                             # number of a scenario -> {kind, number} of its opening scene
 KINDS = {10: 'tev%04d', 11: 'cev%04d'}
 MARK = '# Made by pages_build/make_pages.py\n'
-HEADERS = MARK + """# The game's threads need the first two. The rest: no search engine, and names that change with their content are kept.
+HEADERS = MARK + """# The game's threads need the first two. The rest: no other site takes files from here, no search engine, and names that
+# change with their content are kept, by the browser and (public) by Cloudflare near the player.
 /*
   Cross-Origin-Opener-Policy: same-origin
   Cross-Origin-Embedder-Policy: require-corp
+  Cross-Origin-Resource-Policy: same-origin
   X-Robots-Tag: noindex
 /app/*
-  Cache-Control: private, max-age=31536000, immutable
+  Cache-Control: public, max-age=31536000, immutable
 /disc/*
-  Cache-Control: private, max-age=31536000, immutable
+  Cache-Control: public, max-age=31536000, immutable
 /hd/*
-  Cache-Control: private, max-age=31536000, immutable
+  Cache-Control: public, max-age=31536000, immutable
+# Cloudflare packs what it sends by the type, and never plain bytes. These two get half as large, and no reader asks for the type.
+/hd/{version}/index.bin
+  Content-Type: application/json
+/title/smoke.bin
+  Content-Type: application/json
+# What the two pages may load and run (policy in make_pages.py)
+/
+  Content-Security-Policy: {title}
+/game
+  Content-Security-Policy: {game}
 """
+# The minifier that comes with the compiler of the build. Linking stays at -O1 (../README.md), which leaves index.js as written.
+TERSER = '/opt/homebrew/opt/emscripten/libexec/node_modules/terser/bin/terser'
 # A name that is not there must be an error: without this page Pages answers with the title page instead.
 NOT_FOUND = '<!doctype html><html lang="en"><meta charset="utf-8"><title>Not found</title><p>Not found. <a href="/">To the game</a></p></html>\n'
 
@@ -58,6 +76,11 @@ NOT_FOUND = '<!doctype html><html lang="en"><meta charset="utf-8"><title>Not fou
 def read(*path):
     with open(os.path.join(*path), 'rb') as f:
         return f.read()
+
+
+def source(path):
+    """the folder a file of the list is in"""
+    return GAME if path.startswith(JAPANESE) else DISC
 
 
 def short(*data):
@@ -74,11 +97,48 @@ def swap(text, old, new):
     return text.replace(old, new)
 
 
-def swap_function(text, name, new):
+def swap_function(text, name, known, new):
+    """known: the sum of the function this copy's own was written from. What it learns later, the copy's has to learn too"""
     found = re.findall(r'^function %s\(.*?^}\n' % name, text, re.S | re.M)
     if len(found) != 1:
         sys.exit('make_pages: function %s found %d times' % (name, len(found)))
+    if short(found[0].encode()) != known:
+        sys.exit('make_pages: function %s has changed. Look whether the copy\'s own needs the same, then put %s here' % (name, short(found[0].encode())))
     return text.replace(found[0], new)
+
+
+def small(script):
+    """A script without comments and spaces and with short names inside its functions. What other scripts see keeps its name."""
+    if not os.path.isfile(TERSER) or not shutil.which('node'):
+        return script
+    done = subprocess.run(['node', TERSER, '--compress', '--mangle'], input=script.encode(), capture_output=True)
+    if done.returncode:
+        sys.exit('make_pages: terser: ' + done.stderr.decode()[:500])
+    return done.stdout.decode()
+
+
+def policy(page):
+    """What a page may load and run: what lies here, and the scripts written into it, by their sums. blob: is the sound's worklet,
+    the pictures of saves and the opening; the two addresses are Cloudflare's own count of visits, which it adds by itself."""
+    if found := re.search(r'<[^>]*\son[a-z]+=[^>]*>', re.sub(r'(<script[^>]*>).*?</script>', r'\1', page, flags=re.S)):
+        sys.exit('make_pages: this would not run under the rules in _headers, addEventListener does: ' + found[0][:150])
+    sums = ["'sha256-%s'" % base64.b64encode(hashlib.sha256(script.encode()).digest()).decode()
+            for script in re.findall(r'<script(?![^>]*\ssrc=)[^>]*>(.*?)</script>', page, re.S)]
+    rules = {'default-src': "'self'",
+             'script-src': ' '.join(["'self'", "'wasm-unsafe-eval'", 'blob:', *sums, 'https://static.cloudflareinsights.com']),
+             'style-src': "'self' 'unsafe-inline'", 'img-src': "'self' data: blob:", 'media-src': "'self' blob:",
+             'connect-src': "'self' https://cloudflareinsights.com", 'worker-src': "'self'", 'object-src': "'none'",
+             'base-uri': "'none'", 'form-action': "'self'", 'frame-ancestors': "'self'"}
+    return '; '.join(' '.join(x) for x in rules.items())
+
+
+def no_apps(page):
+    """The rows under Downloads say at once that an app is coming, instead of asking for a file that is not here."""
+    page = re.sub(r'<a data-file="downloads/[^"]+"(?: data-needs="[^"]*")?>(.*?)</a>',
+                  lambda m: '<a>%s</a>' % swap(m[1], 'Looking…', 'Coming soon'), page)
+    if 'data-file' in page:
+        sys.exit('make_pages: a row under Downloads is written in a way this script does not know')
+    return page
 
 
 class Folder:
@@ -122,7 +182,7 @@ class Folder:
 # ------------------------------------------------------------------ what belongs to a file
 def pictures_of(path):
     """(path, hashes of all pictures in a file of the disc)"""
-    raw, out = read(DISC, path), []
+    raw, out = read(source(path), path), []
     try:
         entries = [d for _, _, d in nge.har_read(raw)['entries']]
     except Exception:
@@ -253,6 +313,13 @@ def follow(items):
             group = USR + 'event/cev%02d' % (number // 100)
             sets[name] = [x for q in paths if q.startswith(group) for x in items.pieces(q)]
             then[p] = [name]
+    # A Japanese file has the same scenes, faces and voices after it, but its own lettering. What the English one names is
+    # turned into the Japanese one by loader.js.
+    other = [p for p in paths if JAPANESE + p in items.place]
+    lettering = {x for p in other for x in items.pictures(p)} - {x for p in paths if JAPANESE + p not in items.place for x in items.pictures(p)}
+    for p in other:
+        nexts[JAPANESE + p] = items.pictures(JAPANESE + p) + [x for x in nexts[p] if x not in lettering]
+
     aside = re.compile(r'(ps2)?s\d+\.dat|staff.*|dogma\.har|endbg\.har')
     rest = [p for p in under('sound', 'face', 'chara', 'game', 'map') if not aside.fullmatch(os.path.basename(p))]
     sets['rooms'] = route('out') + [x for p in rest for x in items.pieces(p)]
@@ -261,6 +328,9 @@ def follow(items):
         then[p] = ['rooms']
     for p in under('btl'):
         then[p] = ['battles']
+    for p in other:
+        if p in then:
+            then[JAPANESE + p] = then[p]
     sets['first'] = route('list') + first + route('story')[:40] + route('room')
     once = lambda numbers: list(dict.fromkeys(numbers))
     return ({items.place[p]: once(v) for p, v in nexts.items() if v}, {items.place[p]: v for p, v in then.items()},
@@ -294,14 +364,15 @@ def write_routes(recordings):
 
 # ------------------------------------------------------------------ the folder
 FETCH = """function pspweb_js_fetch(request, url, start, end) {
-  pages.piece(UTF8ToString(url), start).then(buffer => {
+  const target = Module.pspRemap ? Module.pspRemap(UTF8ToString(url)) : UTF8ToString(url);
+  pages.piece(target, start).then(buffer => {
     const bytes = new Uint8Array(buffer);
     const pointer = _malloc(bytes.length || 1);
     (growMemViews(), HEAPU8).set(bytes, pointer);
     _pspweb_chunk_done(request, pointer, bytes.length);
     _free(pointer);
   }, error => {
-    console.error("[webfs] " + UTF8ToString(url) + " " + start + ": " + error);
+    console.error("[webfs] " + target + " " + start + ": " + error);
     _pspweb_chunk_done(request, 0, 0);
   });
 }
@@ -340,25 +411,26 @@ def make(check):
 
     # disc
     files = []
-    for at, folders, names in os.walk(DISC):
-        folders.sort()
+    for at, folders, names in [x for top in (DISC, os.path.join(GAME, JAPANESE)) for x in os.walk(top)]:
         for n in sorted(names):
-            path = os.path.relpath(os.path.join(at, n), DISC)
+            path = os.path.relpath(os.path.join(at, n), GAME if at.startswith(os.path.join(GAME, JAPANESE)) else DISC)
             if n == '.DS_Store' or path.startswith(LEFT_OUT):
                 continue
-            data = read(DISC, path)
+            data = read(source(path), path)
             name = short(data)
             files.append((path, name, len(data)))
             for i in range(0, max(1, -(-len(data) // PIECE))):
                 out.write('disc/%s/%d.bin' % (name, i), memoryview(data)[i * PIECE:(i + 1) * PIECE], True)
             assert len(data) <= 2048 * PIECE, path
+    files.sort(key=lambda f: (f[0].startswith(JAPANESE), f[0].split('/')))
 
     # finer pictures
     records, pack = hd_pack.read(HD), read(HD, 'pictures.pak')
-    index, font = read(HD, 'index.bin'), read(HD, 'font.bin')
-    version = short(index, font, pack)
+    index, font, letters = read(HD, 'index.bin'), read(HD, 'font.bin'), read(HD, 'font.japanese.bin')
+    version = short(index, font, letters, pack)
     out.write('hd/%s/index.bin' % version, index, True)
     out.write('hd/%s/font.bin' % version, font, True)
+    out.write('hd/%s/font.japanese.bin' % version, letters, True)
     for r in records:
         out.write('hd/%s/%d.bin' % (version, r[4]), memoryview(pack)[r[4]:r[4] + r[5]], True)
 
@@ -369,37 +441,50 @@ def make(check):
     art = os.path.join(ROOT, 'build/report/hd_art.csv')
     if os.path.isfile(art):                             # it also knows the few the game draws only the upper part of
         for x in csv.DictReader(open(art, encoding='utf-8-sig')):
-            if (h := int(x['id'], 16)) not in items.within.get(USR + x['path'], [h]):
-                items.within[USR + x['path']].append(h)
+            for path in (USR + x['path'], JAPANESE + USR + x['path']):
+                if (h := int(x['id'], 16)) not in items.within.get(path, [h]):
+                    items.within[path].append(h)
     lost = set(items.picture) - {h for v in items.within.values() for h in v}
     nexts, then, sets, start = follow(items)
 
     # program and pages
-    script = swap_function(script, 'pspweb_js_fetch', FETCH)
-    script = swap_function(script, 'pspweb_hd_read', HD_READ.replace('VERSION', version))
+    script = swap_function(script, 'pspweb_js_fetch', 'd872548f47ba', FETCH)
+    script = swap_function(script, 'pspweb_hd_read', '2f70d218c39d', HD_READ.replace('VERSION', version))
     data = read(BUILD, 'index.data')
     data_at = out.app('index.data.gz.bin', gzip.compress(data, 9, mtime=0))
     script = swap(script, 'REMOTE_PACKAGE_BASE = "index.data"', 'REMOTE_PACKAGE_BASE = "%s"' % data_at)
     script = swap(script, 'var response = await fetch(packageName);', 'var response = await pages.unpack(packageName, "application/octet-stream");')
-    script_at = out.app('index.js', script.encode())
+    script = small(script).encode()
+    script_at = out.app('index.js', script)
     packed = read(BUILD, 'index.wasm.gz') if os.path.isfile(os.path.join(BUILD, 'index.wasm.gz')) else b''
     if not packed or gzip.decompress(packed) != wasm:
         packed = gzip.compress(wasm, 9, mtime=0)
     wasm_at = out.app('index.wasm.gz.bin', packed)
     movie = read(BUILD, 'opening.mp4')
     movie_at = out.app('opening.mp4', movie)
-    page_files = [[script_at, len(script.encode())], [wasm_at, len(packed)], [data_at, out.made[data_at[1:]]],
-                  ['/hd/%s/index.bin' % version, len(index)], ['/hd/%s/font.bin' % version, len(font)]]
+    page_files = [[script_at, len(script)], [wasm_at, len(packed)], [data_at, out.made[data_at[1:]]],
+                  ['/hd/%s/index.bin' % version, len(index)]]
+    # What only one of the languages needs, and the place of every file's Japanese version
+    language = {'en': [['/hd/%s/font.bin' % version, len(font)]], 'ja': [['/hd/%s/font.japanese.bin' % version, len(letters)]]}
+    options = read(BUILD, 'options.js').decode()
+    packs = {}
+    for name in ('EBOOT.JA.BIN', 'japanese.manifest'):
+        packs[name] = out.app(name + '.gz.bin', gzip.compress(read(BUILD, name), 9, mtime=0))
+        language['ja'].append([packs[name], out.made[packs[name][1:]]])
+    options = swap(options, "await fetch(name, { cache: 'no-cache' })", 'await pages.unpack(%s[name], "application/octet-stream")' % json.dumps(packs))
+    options_at = out.app('options.js', small(options).encode())
+    own = {items.place[f[0][len(JAPANESE):]]: i for i, f in enumerate(files) if f[0].startswith(JAPANESE)}
     listing = {'files': files, 'pictures': {'version': version, 'at': [r[4] for r in items.records], 'size': [r[5] for r in items.records]},
-               'start': page_files + start, 'next': nexts, 'then': then, 'sets': sets}
+               'start': page_files + start, 'language': language, 'japanese': own, 'next': nexts, 'then': then, 'sets': sets}
     list_at = out.app('list.json', json.dumps(listing, separators=(',', ':')).encode())
     loader = read(HERE, 'loader.js').decode()
     for name, value in (('list', list_at), ('opening', movie_at), ('opening size', str(len(movie)))):
         loader = swap(loader, "'/*%s*/'" % name, "'%s'" % value)
-    loader_at = out.app('loader.js', loader.encode())
+    loader_at = out.app('loader.js', small(loader).encode())
 
     page = swap(page, 'index.wasm?v=' + hashlib.sha256(wasm).hexdigest(), wasm_at)
     page = swap(page, 'src=index.js?v=' + hashlib.sha256(read(BUILD, 'index.js')).hexdigest(), 'src=' + script_at)
+    page = swap(page, '<script src=options.js>', '<script src=%s>' % options_at)
     page = swap(page, '<script src=bindings.js>', '<script src=%s></script><script src=bindings.js>' % loader_at)
     m = re.search(r'async function fetchWasm\((\w)\)\{.*?await fetch\(\1,\{cache:"no-store"\}\)', page)
     if not m or m[0].count('return fetch(%s)' % m[1]) != 1:
@@ -410,21 +495,25 @@ def make(check):
     page, n = re.subn(r'await fetch\((\w),\{cache:"reload"\}\)', lambda m: 'await ' + unpack % m[1], page)
     assert n == 1
     out.write('game.html', page.encode())
-    first = read(BUILD, 'start.html').decode()
+    first = no_apps(read(BUILD, 'start.html').decode())
     first = swap(first, '<script defer src="start.js">', '<script defer src="%s" data-title></script>\n<script defer src="start.js">' % loader_at)
     out.write('index.html', first.encode())
     title = read(BUILD, 'start.js').decode()
     title = swap(title, "frame.src = 'index.html' + location.search;", "frame.src = 'game' + location.search;")
-    title = swap(title, "movie.src = 'opening.mp4';", 'pages.opening(movie, loading);')
-    out.write('start.js', title.encode())
+    title = swap(title, "movie.src = 'opening.mp4';", 'await pages.opening(movie, loading, end);')
+    out.write('start.js', small(title).encode())
     for name in COPIED:
         whole = os.path.join(BUILD, name)
         for f in sorted(os.listdir(whole)) if os.path.isdir(whole) else ['']:
             if f != '.DS_Store':
-                out.write(os.path.join(name, f) if f else name, read(whole, f) if f else read(whole))
+                data = read(whole, f) if f else read(whole)
+                out.write(os.path.join(name, f) if f else name, small(data.decode()).encode() if name.endswith('.js') else data)
     out.write('404.html', NOT_FOUND.encode())
     out.write('robots.txt', b'User-agent: *\nDisallow: /\n')
-    out.write('_headers', HEADERS.encode())
+    rules = HEADERS.format(version=version, title=policy(first), game=policy(page))
+    if max(map(len, rules.splitlines())) > 2000:
+        sys.exit('make_pages: Pages takes no line over 2,000 characters in _headers')
+    out.write('_headers', rules.encode())
     gone = out.tidy()
 
     large = [n for n, size in out.made.items() if size > LARGEST]
@@ -434,12 +523,14 @@ def make(check):
     print('fetched ahead: %d things at the title, after that by %d files; finer pictures of no known file: %d' % (len(page_files + start), len(nexts), len(lost)))
     print('list: %d KB; sets in MB: %s' % (out.made[list_at[1:]] // 1024, {k: round(sum(
         records_size(items, x) for x in v) / 1e6, 1) for k, v in sets.items()}))
+    if not os.path.isfile(TERSER) or not shutil.which('node'):
+        print('scripts not minified: %s and node are not both here' % TERSER)
     if large or count > MOST_FILES:
         sys.exit('make_pages: too much for Cloudflare Pages: %s' % (large or count))
     if check:
         for path, name, size in files:
             whole = b''.join(read(OUT, 'disc', name, '%d.bin' % i) for i in range(max(1, -(-size // PIECE))))
-            assert whole == read(DISC, path), path
+            assert whole == read(source(path), path), path
         for r in records:
             assert read(OUT, 'hd', version, '%d.bin' % r[4]) == pack[r[4]:r[4] + r[5]], r[4]
         print('checked: every file of the disc and every finer picture is the same as in the project')

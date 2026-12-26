@@ -60,11 +60,34 @@ std::vector<std::uint8_t> read_all(const fs::path &path) {
     return {std::istreambuf_iterator<char>(in), std::istreambuf_iterator<char>()};
 }
 
-bool write_all(const fs::path &path, const std::uint8_t *data, std::size_t size) {
-    std::ofstream out(path, std::ios::binary | std::ios::trunc);
-    if (!out) return false;
-    if (size != 0u) out.write(reinterpret_cast<const char *>(data), static_cast<std::streamsize>(size));
-    return static_cast<bool>(out);
+using Files = std::map<std::string, std::string>;
+
+// Puts the files of a save in place, all of them or none: the folder is made anew beside the old one, which goes only then.
+bool put_files(const fs::path &folder, const Files &files) {
+    const fs::path fresh = folder.parent_path() / ".new", old = folder.parent_path() / ".old";
+    std::error_code ec, ignored;
+    fs::remove_all(fresh, ignored);
+    fs::create_directories(fresh, ec);
+    const bool replaces = !ec && fs::exists(folder, ec);
+    if (replaces) fs::copy(folder, fresh, fs::copy_options::recursive, ec);
+    bool done = !ec;
+    for (const auto &[name, data] : files) {
+        std::ofstream out(fresh / name, std::ios::binary | std::ios::trunc);
+        out.write(data.data(), static_cast<std::streamsize>(data.size()));
+        out.close();
+        done = done && out;
+    }
+    if (done && replaces) {
+        fs::remove_all(old, ignored);
+        fs::rename(folder, old, ec);
+    }
+    if (done && !ec) {
+        fs::rename(fresh, folder, ec);
+        if (ec && replaces) fs::rename(old, folder, ignored);
+    }
+    done = done && !ec;
+    fs::remove_all(done ? old : fresh, ignored);
+    return done;
 }
 
 std::time_t modified(const fs::path &path) {
@@ -278,14 +301,16 @@ public:
     std::uint32_t save(std::uint32_t p, const std::string &name, bool data_only) {
         const fs::path d = dir(p, name);
         std::error_code ec;
-        fs::create_directories(d, ec);
-        if (ec) return kSaveAccessError;
+        Files files;
+        const auto take = [&](const std::string &file, std::uint32_t address, std::uint32_t size) {
+            const std::uint8_t *data = m_.raw_pointer(address, size);
+            if (data == nullptr && size != 0u) return false;
+            files[file].assign(data, data + size);
+            return true;
+        };
         const std::string file = text(p + kFileName, 13);
         const std::uint32_t buf = m_.load32(p + kDataBuf), size = m_.load32(p + kDataSize);
-        if (!file.empty() && buf != 0u) {
-            const std::uint8_t *data = m_.raw_pointer(buf, size);
-            if ((data == nullptr && size != 0u) || !write_all(d / file, data, size)) return kSaveAccessError;
-        }
+        if (!file.empty() && buf != 0u && !take(file, buf, size)) return kSaveAccessError;
         if (!data_only || !fs::exists(d / "PARAM.SFO", ec)) {
             const std::vector<SfoEntry> sfo = {
                 {"CATEGORY", 0x0204u, "MS", 0u, 4u},
@@ -298,14 +323,14 @@ public:
                 {"TITLE", 0x0204u, text(p + kTitle, 0x80u), 0u, 0x80u},
             };
             const auto bytes = build_sfo(sfo);
-            if (!write_all(d / "PARAM.SFO", bytes.data(), bytes.size())) return kSaveAccessError;
+            files["PARAM.SFO"].assign(bytes.begin(), bytes.end());
         }
         for (std::uint32_t i = 0; i < 4u && !data_only; ++i) {
             const std::uint32_t data = p + kIcon0 + i * 16u, address = m_.load32(data), length = m_.load32(data + 8u);
             if (address == 0u || length == 0u) continue;
-            if (const std::uint8_t *bytes = m_.raw_pointer(address, length)) write_all(d / kSystemFiles[i], bytes, length);
+            if (!take(kSystemFiles[i], address, length)) return kSaveAccessError;
         }
-        return 0u;
+        return put_files(d, files) ? 0u : kSaveAccessError;
     }
 
     std::uint32_t remove(std::uint32_t p, const std::string &name) {

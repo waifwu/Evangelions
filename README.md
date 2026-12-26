@@ -1,7 +1,7 @@
 # Neon Genesis Evangelion 2, in English
 
-*Evangelion 2: Another Cases* (PSP) recompiled to run in a browser and as an Android app, in English, with finer
-pictures and with two scenarios and other material from the PS2 version. The PS2 version in the browser is here as well.
+*Evangelion 2: Another Cases* (PSP) recompiled to run in a browser and as an app for the Mac, Windows and
+Android, in English, with finer pictures and with two scenarios and other material from the PS2 version. The PS2 version in the browser is here as well.
 
 **The game is not in this repository.** It has the code, the translation and the tools. To build anything you need your
 own discs.
@@ -11,6 +11,8 @@ own discs.
 | [eva2_psp](eva2_psp/README.md) | The main version: the PSP game in the browser. Translation, tools, pages and the changed engine |
 | [eva2_psp/pages_build](eva2_psp/pages_build/README.md) | Makes the copy for Cloudflare Pages, which loads files ahead |
 | [eva2_android](eva2_android/README.md) | The same game as an Android app |
+| [eva2_mac](eva2_mac/README.md) | The same game as a Mac app |
+| [eva2_windows](eva2_windows/README.md) | The same game as a Windows app |
 | [eva2_recomp](eva2_recomp/README.md) | The PS2 version, recompiled for the browser (experimental) |
 | [eva2_browser](eva2_browser/README.md) | The PS2 version in an emulator in the browser |
 | [eva2_script](eva2_script/README.md) | The Japanese script of the PS2 version, and the checks and corrections of its translation |
@@ -29,7 +31,7 @@ own discs.
 | Opening movie | `eva2_psp/web/opening.mp4` | Converted from the PS2 disc, see `eva2_psp/README.md` |
 | The finer pictures, packed | `eva2_psp/build/hd` | The `build_hd_*.py` tools and `tools/hd_pack.py` |
 | The PS2 game's files and translated program | `eva2_recomp/ps2-web-recomp/games`, `generated` | Taken from the disc, see `eva2_recomp/README.md` |
-| Finished builds | `eva2_psp/pages`, `eva2_android/build` | `eva2_psp/pages_build/make_pages.py`, `eva2_android/tools` |
+| Finished builds | `eva2_psp/pages`, `build` in the folders of the apps | `eva2_psp/pages_build/make_pages.py`, `tools` in the same folders |
 | The emulators | `eva2_browser/emulator`, `eva2_psp/ppsspp-web` | TabStationToo and the PPSSPP page named in the READMEs |
 
 The notes were written along the way for one Mac, so some paths in them only exist there.

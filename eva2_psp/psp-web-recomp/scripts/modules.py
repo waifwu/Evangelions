@@ -14,7 +14,6 @@ import os, re, subprocess, sys
 
 recomp, disc, listing, generated = sys.argv[1:5]
 siblings = '--siblings' in sys.argv[5:]
-span = 0x4000
 
 
 def key(path):
@@ -39,13 +38,14 @@ if siblings:
                     continue  # encrypted firmware library, emulated
             modules.setdefault(key(folder + '/' + name), (folder + '/' + name, base))
 
-# The main executable's unit origin, from any of its generated units.
-origin = None
+# The main executable's unit origin and size, from any of its generated units.
+origin = span = None
 for name in sorted(os.listdir(generated)):
     if name.startswith('generated_unit_') and name.endswith('.cpp'):
         m = re.search(r'register_generated_unit\((\d+)u, (0x[0-9A-Fa-f]+)u, (\d+)u', open(os.path.join(generated, name)).read())
         if m:
-            origin = int(m.group(2), 16) - int(m.group(1)) * int(m.group(3))
+            span = int(m.group(3))
+            origin = int(m.group(2), 16) - int(m.group(1)) * span
             break
 if origin is None:
     sys.exit('no generated code for the main executable in ' + generated)

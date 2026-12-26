@@ -15,9 +15,9 @@
 <link rel="stylesheet" href="start.css">
 <link rel="stylesheet" href="look.css">
 <link rel="stylesheet" href="touch.css">
+<script defer src="words.js"></script>
 <script defer src="bindings.js"></script>
 <script defer src="touch.js"></script>
-<script defer src="guide.js"></script>
 <script defer src="title.js"></script>
 <script defer src="start.js"></script>
 </head>
@@ -31,37 +31,46 @@
   <symbol id="move" viewBox="0 0 24 24"><path d="M7 4 19 12 7 20Z"/></symbol>
   <symbol id="share" viewBox="0 0 24 24"><path d="M8 9H5V22H19V9H16M12 15V2M7.5 6.5 12 2 16.5 6.5"/></symbol>
   <symbol id="add" viewBox="0 0 24 24"><path d="M3 3H21V21H3ZM12 7.5V16.5M7.5 12H16.5"/></symbol>
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M7 2H17V22H7ZM10.5 19H13.5"/></symbol>
+  <symbol id="laptop" viewBox="0 0 24 24"><path d="M5 5H19V16H5ZM2 19H22"/></symbol>
+  <symbol id="desktop" viewBox="0 0 24 24"><path d="M3 4H21V16H3ZM12 16V20M8 20H16"/></symbol>
+  <symbol id="fetch" viewBox="0 0 24 24"><path d="M12 3V15M6.5 9.5 12 15 17.5 9.5M4 20H20"/></symbol>
+  <symbol id="onward" viewBox="0 0 24 24"><path d="M9 5 16 12 9 19"/></symbol>
   <symbol id="cross" viewBox="0 0 24 24"><path d="M4 4 20 20M20 4 4 20"/></symbol>
 </svg>
 <main id="gate">
   <canvas id="smoke" aria-hidden="true"></canvas>
   <div id="stage">
-    <p id="credits"><svg viewBox="0 0 280 60" preserveAspectRatio="none" role="img" aria-label="© GAINAX/Project Eva. · TV Tokyo, © 1997 GAINAX/EVA Production Committee, © BANDAI 2003">
-      <text x="4" y="16" textLength="271" lengthAdjust="spacingAndGlyphs">© GAINAX/Project Eva. ・ TV Tokyo</text>
-      <text x="4" y="35.5" textLength="271" lengthAdjust="spacingAndGlyphs">© 1997 GAINAX/EVA Production Committee</text>
-      <text x="4" y="55.5" textLength="129" lengthAdjust="spacingAndGlyphs">© BANDAI 2003</text>
-    </svg></p>
     <button id="any" aria-label="Push any button"><svg viewBox="0 0 174 20" preserveAspectRatio="none" aria-hidden="true">
       <text x="1" y="16.8" font-size="22.8" textLength="171" lengthAdjust="spacingAndGlyphs">PUSH ANY BUTTON</text>
     </svg></button>
     <nav aria-label="Main menu">
       <button class="option" id="play" aria-label="Start Game"><svg viewBox="0 0 150 40" preserveAspectRatio="none" aria-hidden="true">
-        <text x="3.5" y="25.2" font-size="24.5" textLength="123" lengthAdjust="spacingAndGlyphs">Start Game</text>
+        <text x="3.5" y="25.2" font-size="24.5" textLength="123" data-ja="21 140" lengthAdjust="spacingAndGlyphs">Start Game</text>
         <text x="64" y="37.8" font-size="13.3" textLength="83" lengthAdjust="spacingAndGlyphs">GAME START</text>
       </svg></button>
       <button class="option" id="guide-open" aria-label="How to Play" aria-haspopup="dialog"><svg viewBox="0 0 150 40" preserveAspectRatio="none" aria-hidden="true">
-        <text x="3.5" y="20.8" font-size="24.5" textLength="129" lengthAdjust="spacingAndGlyphs">How to Play</text>
+        <text x="3.5" y="20.8" font-size="24.5" textLength="129" data-ja="23.5 68" lengthAdjust="spacingAndGlyphs">How to Play</text>
         <text x="72" y="37.8" font-size="13.3" textLength="75" lengthAdjust="spacingAndGlyphs">PLAY GUIDE</text>
       </svg></button>
       <button class="option" id="controls-open" aria-label="Controls" aria-haspopup="dialog"><svg viewBox="0 0 150 40" preserveAspectRatio="none" aria-hidden="true">
-        <text x="3.5" y="20.8" font-size="24.5" textLength="92" lengthAdjust="spacingAndGlyphs">Controls</text>
+        <text x="3.5" y="20.8" font-size="24.5" textLength="92" data-ja="23.5 92" lengthAdjust="spacingAndGlyphs">Controls</text>
         <text x="86" y="37.8" font-size="13.3" textLength="61" lengthAdjust="spacingAndGlyphs">CONTROL</text>
+      </svg></button>
+      <button class="option" id="downloads-open" aria-label="Downloads" aria-haspopup="dialog"><svg viewBox="0 0 150 40" preserveAspectRatio="none" aria-hidden="true">
+        <text x="3.5" y="20.8" font-size="24.5" textLength="117" data-ja="21 121" lengthAdjust="spacingAndGlyphs">Downloads</text>
+        <text x="31" y="37.8" font-size="13.3" textLength="116" lengthAdjust="spacingAndGlyphs">DOWNLOAD GAME</text>
+      </svg></button>
+      <button class="option" id="games-open" aria-label="Other Games" aria-haspopup="dialog"><svg viewBox="0 0 150 40" preserveAspectRatio="none" aria-hidden="true">
+        <text x="3.5" y="20.8" font-size="24.5" textLength="142" data-ja="21 124" lengthAdjust="spacingAndGlyphs">Other Games</text>
+        <text x="24.5" y="37.8" font-size="13.3" textLength="122.5" lengthAdjust="spacingAndGlyphs">MORE EVANGELION</text>
       </svg></button>
     </nav>
     <canvas id="ring" aria-hidden="true"></canvas>
-    <h1><img id="logo" src="title.png" width="480" height="168" fetchpriority="high" alt="Neon Genesis Evangelion 2"><span class="sr">Another Cases</span></h1>
+    <h1><img id="logo" src="title.png" data-ja-src="title.ja.png" width="480" height="168" fetchpriority="high" alt="Neon Genesis Evangelion 2"><span class="sr">Another Cases</span></h1>
   </div>
   <div class="tools">
+    <button id="language" class="tool"></button>
     <button id="audio" class="tool" title="Mute sound" aria-label="Mute sound"><svg><use href="#sound"/></svg></button>
     <button id="motion" class="tool" title="Stop the background" aria-label="Stop the background"><svg><use href="#halt"/></svg></button>
     <button id="fullscreen" class="tool" title="Enter fullscreen" aria-label="Enter fullscreen"><svg><use href="#expand"/></svg></button>
@@ -108,6 +117,26 @@
   <h1 class="panel-title"><span id="controls-title">Controls</span></h1>
   <div class="keys"></div>
   <form method="dialog" class="panel-actions"><button class="close" autofocus>Close</button></form>
+</dialog>
+<dialog id="downloads" class="panel shelf" aria-labelledby="downloads-title">
+  <h1 class="panel-title"><span id="downloads-title">Downloads</span></h1>
+  <ul>
+    <li><a data-file="downloads/Evangelion2.apk" data-needs="Android 10 or later"><svg class="face" aria-hidden="true"><use href="#phone"/></svg><span><b>Android</b><span class="about">Looking…</span></span><svg class="go" aria-hidden="true"><use href="#fetch"/></svg></a></li>
+    <li><a data-file="downloads/Evangelion2.dmg" data-needs="Apple silicon, macOS 14 or later"><svg class="face" aria-hidden="true"><use href="#laptop"/></svg><span><b>Mac</b><span class="about">Looking…</span></span><svg class="go" aria-hidden="true"><use href="#fetch"/></svg></a></li>
+    <li><a data-file="downloads/Evangelion2-Setup.exe" data-needs="Windows 10 or later, 64-bit"><svg class="face" aria-hidden="true"><use href="#desktop"/></svg><span><b>Windows</b><span class="about">Looking…</span></span><svg class="go" aria-hidden="true"><use href="#fetch"/></svg></a></li>
+  </ul>
+  <p>The app has the whole game in it and needs no connection. Your saves stay here: Export saves, in the settings, makes a file that the app can import.</p>
+  <form method="dialog" class="panel-actions"><button class="close" autofocus>Close</button></form>
+</dialog>
+<dialog id="games" class="panel shelf" aria-labelledby="games-title">
+  <h1 class="panel-title"><span id="games-title">Other Games</span></h1>
+  <ul>
+    <li><a href="https://ayanami.date/" autofocus><img class="face" src="title/game-steel.png" width="56" height="56" loading="lazy" alt=""><span><b>Girlfriend of Steel</b><span class="about">Visual novel, the Special Edition of 2006</span><small>ayanami.date</small></span><svg class="go" aria-hidden="true"><use href="#onward"/></svg></a></li>
+    <li><a href="https://second.ayanami.date/"><img class="face" src="title/game-second.png" width="56" height="56" loading="lazy" alt=""><span><b>Girlfriend of Steel 2nd</b><span class="about">Visual novel from 2003</span><small>second.ayanami.date</small></span><svg class="go" aria-hidden="true"><use href="#onward"/></svg></a></li>
+    <li><a href="https://rei.ayanami.date/"><img class="face" src="title/game-rei.png" width="56" height="56" loading="lazy" alt=""><span><b>Ayanami Raising Project</b><span class="about">Raise Rei or Asuka, Master Edition</span><small>rei.ayanami.date</small></span><svg class="go" aria-hidden="true"><use href="#onward"/></svg></a></li>
+    <li><a href="https://secret.ayanami.date/"><img class="face" src="title/game-secret.png" width="56" height="56" loading="lazy" alt=""><span><b>Secret of Evangelion</b><span class="about">Visual novel from 2006</span><small>secret.ayanami.date</small></span><svg class="go" aria-hidden="true"><use href="#onward"/></svg></a></li>
+  </ul>
+  <form method="dialog" class="panel-actions"><button class="close">Close</button></form>
 </dialog>
 <dialog id="home" class="panel notice" aria-labelledby="home-title">
   <h1 class="panel-title"><span id="home-title">Full screen</span></h1>

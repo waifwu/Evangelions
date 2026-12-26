@@ -3,6 +3,8 @@
 #include "hd_textures.hpp"
 #include "hd_unpack.hpp"
 
+#include "psprecomp/runtime.hpp"
+
 #include <algorithm>
 #include <cmath>
 #include <cstring>
@@ -11,7 +13,7 @@
 namespace pspweb {
 namespace {
 
-constexpr const char *kFontUrl = "hd/font.bin";
+constexpr const char *kFontUrl = "hd/font.bin", *kJapaneseFontUrl = "hd/font.japanese.bin";
 constexpr std::uint32_t kHeaderBytes = 12u, kMaxPackBytes = 64u << 20u;
 constexpr std::uint32_t kRowBytes = FontSheet::kWidth / 2u, kCellRowBytes = FontSheet::kCell / 2u;
 constexpr std::uint32_t kCellBytes = kCellRowBytes * FontSheet::kCell;
@@ -57,7 +59,7 @@ HdFont &hd_font() {
 }
 
 void HdFont::load() {
-    auto file = hd_read_file(kFontUrl, kMaxPackBytes);
+    auto file = hd_read_file(psprecomp::g_alternate_program ? kJapaneseFontUrl : kFontUrl, kMaxPackBytes);
     const auto *header = file.data();
     const bool proportional = file.size() >= kHeaderBytes && std::memcmp(header, "EVH2", 4u) == 0;
     const std::uint32_t entry_bytes = proportional ? 36u : 32u;

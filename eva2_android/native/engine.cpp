@@ -5,6 +5,7 @@
 #include "controls.hpp"
 #include "overlay.hpp"
 #include "platform_files.hpp"
+#include "save_files.hpp"
 #include "story.hpp"
 #include "thread.hpp"
 
@@ -23,6 +24,7 @@
 #include <android/log.h>
 #include <android/looper.h>
 #include <dlfcn.h>
+#include <unistd.h>
 
 #include <algorithm>
 #include <atomic>
@@ -33,6 +35,7 @@
 #include <cstring>
 #include <deque>
 #include <functional>
+#include <future>
 #include <iostream>
 #include <mutex>
 #include <streambuf>
@@ -87,13 +90,19 @@ struct Session {
     std::unique_ptr<TouchPad> touchpad;
     std::unique_ptr<Unlocks> unlocks;
     std::unique_ptr<Pauses> pauses;
+    std::unique_ptr<Options> options;
+    std::atomic<bool> in_play{false};
     Overlay overlay;
 
     // The game's thread
     Stage stage = Stage::Starting;
     double began = 0;
     bool active = true, posted = false;
-    bool asked = false, quiet = false; // a message is open; and a button that closed it is still held
+    bool asked = false; // a message is open
+    // What gamepads and keyboards held before the game had them, in a message or a panel: it counts once it was let go,
+    // each button for itself, and the stick.
+    std::uint32_t quiet = 0;
+    bool stick_quiet = false;
     bool touched = true;               // with fingers, and not a gamepad or a keyboard
     Settings settings;
     double density = 1;
@@ -109,7 +118,7 @@ struct Session {
         double x, y, time;
     };
     std::vector<TouchEvent> touches;
-    std::uint32_t pad = 0, typed = 0;
+    std::uint32_t pad = 0, typed = 0, tapped = 0, typed_tapped = 0; // tapped: pressed since the last frame
     double pad_x = 0, pad_y = 0;
     pspweb::PagePicture taps;
     bool taps_new = false;
@@ -125,18 +134,45 @@ void post(std::function<void()> work) {
     if (ALooper *looper = g.looper.load()) ALooper_wake(looper);
 }
 
+bool leans() { return std::max(std::abs(g.pad_x), std::abs(g.pad_y)) >= 0.35; } // less than that chooses nothing and walks nowhere
+
+// Nothing of what is held or was pressed until now counts any more. On the game's thread.
+void let_go() {
+    {
+        std::lock_guard lock(g.mutex);
+        g.quiet = g.pad;
+        g.stick_quiet = leans();
+        g.tapped = g.typed_tapped = 0u;
+        g.touches.clear();
+    }
+    if (g.touchpad) g.touchpad->let_go();
+    if (g.controls) g.controls->let_go();
+}
+
 // ---- Measurements ----
 
 struct Speed {
-    std::atomic<double> refresh{0}, game{0}, game_worst{0}, graphics{0}, between{0}, between_worst{0}, waits{0};
+    std::atomic<double> game{0}, game_worst{0}, between{0}, between_worst{0}, waits{0};
     std::atomic<int> pictures{0}, asked{0}, frames{0}, behind{0}, scale{0};
-    std::atomic<double> since{0};
+    // The game's thread: when this piece of time began, what the graphics took in it, and the sums of the graphics thread
+    // and the kernel at the last refresh
+    double since = now_ms(), graphics = 0, busy_last = 0, wait_last = 0;
 } g_speed;
 std::mutex g_line_mutex;
 std::string g_line;
 
-void raise(std::atomic<double> &most, double value) {
-    if (value > most.load(std::memory_order_relaxed)) most.store(value, std::memory_order_relaxed);
+void raise(std::atomic<double> &most, double value) { // measure() takes it back to 0 meanwhile
+    for (double was = most.load(std::memory_order_relaxed); value > was && !most.compare_exchange_weak(was, value, std::memory_order_relaxed);) {}
+}
+
+// What is being measured begins anew: loading and pauses are no part of it.
+void measure_anew() {
+    for (auto *one : {&g_speed.game, &g_speed.game_worst, &g_speed.between, &g_speed.between_worst, &g_speed.waits}) one->store(0);
+    for (auto *one : {&g_speed.pictures, &g_speed.asked, &g_speed.frames, &g_speed.behind}) one->store(0);
+    g_speed.graphics = 0;
+    g_speed.busy_last = g.kernel->ge_worker().busy_ms();
+    g_speed.wait_last = g.kernel->ge_wait_ms();
+    g_speed.since = now_ms();
 }
 
 // ---- The graphics thread: the window ----
@@ -156,6 +192,17 @@ struct Screen {
 } g_screen;
 std::atomic<bool> g_gl_ready{false}, g_has_window{false}, g_lost{false};
 std::atomic<bool> g_automatic{true};
+std::atomic<pspweb::GeWorker *> g_graphics{nullptr}; // once its thread can draw
+
+// The window that the app has now, on its way to the graphics thread. It does not go by the game's thread, which may be
+// loading: Android's main thread has to wait here when a window goes.
+struct Given {
+    std::mutex mutex;
+    std::condition_variable wake;
+    ANativeWindow *window = nullptr;
+    bool fresh = false;  // the graphics thread has not taken it yet
+    bool in_use = false; // the graphics thread has one
+} g_given;
 
 // What is on the display, or on its way there
 struct Shown {
@@ -212,10 +259,19 @@ bool open_gl() {
         s.gl.reset();
         return false;
     }
+    // A sixteenth of the phone's memory for the finer pictures: with 3 GB still enough for the 160 MB of a long battle.
+    const std::uint64_t memory = static_cast<std::uint64_t>(sysconf(_SC_PHYS_PAGES)) * static_cast<std::uint64_t>(sysconf(_SC_PAGESIZE));
+    s.gl->set_hd_budget(std::min<std::uint64_t>(memory / 16u, 512u << 20u));
     g.kernel->ge().set_gl(s.gl.get());
     __android_log_print(ANDROID_LOG_INFO, "eva2", "graphics: %s, %s", glGetString(GL_RENDERER), glGetString(GL_VERSION));
     g_gl_ready = true;
     return true;
+}
+
+void stop_with(const std::string &reason) {
+    g.stage = Stage::Stopped;
+    audio::stop();
+    g.host->stopped(reason);
 }
 
 // Android can take the graphics away from every app, after a fault in their driver for instance. Everything that was
@@ -223,9 +279,7 @@ bool open_gl() {
 void check_lost(EGLint error) {
     if (error != EGL_CONTEXT_LOST || g_lost.exchange(true)) return;
     post([] {
-        if (g.stage == Stage::Stopped) return;
-        g.stage = Stage::Stopped;
-        g.host->stopped("The phone has reset its graphics, and the game’s picture is lost with them. What you have saved is still there.");
+        if (g.stage != Stage::Stopped) stop_with("The phone has reset its graphics, and the game’s picture is lost with them. What you have saved is still there.");
     });
 }
 
@@ -271,6 +325,24 @@ void open_window(ANativeWindow *window) {
     if (set_rate != nullptr) set_rate(window, 60.0f, 1 /* fixed source */);
     g_shown.again = true;
     g_has_window = true;
+}
+
+void take_window() {
+    ANativeWindow *window = nullptr;
+    {
+        std::lock_guard lock(g_given.mutex);
+        if (!std::exchange(g_given.fresh, false)) return;
+        window = std::exchange(g_given.window, nullptr);
+        if (window != nullptr) g_given.in_use = true;
+    }
+    if (window == nullptr) close_window();
+    else if (!g_lost) open_window(window);
+    else ANativeWindow_release(window);
+    {
+        std::lock_guard lock(g_given.mutex);
+        g_given.in_use = g_screen.surface != EGL_NO_SURFACE;
+    }
+    g_given.wake.notify_all();
 }
 
 // How many pictures the graphics chip is behind; and with the automatic size, less to do for it if that stays so.
@@ -322,11 +394,12 @@ bool same(const std::vector<Overlay::Instance> &a, const std::vector<Overlay::In
 }
 
 // `asked_ns`: the refresh of the display this is asked for in. `lead_ns`: how much later it is to be seen.
-void present(float between, std::int64_t asked_ns, std::int64_t lead_ns) {
+// `must`: whatever else is on its way, as perhaps none follows.
+void present(float between, std::int64_t asked_ns, std::int64_t lead_ns, bool must = false) {
     const auto &d = g.kernel->display();
     auto &worker = g.kernel->ge_worker();
     // The graphics are behind: another picture would only take their time from the game's next one.
-    if (g_shown.waiting.load() >= 2) return;
+    if (!must && g_shown.waiting.load() >= 2) return;
     const Box place = g.touchpad->picture();
     if (place.w <= 0) return; // the app has not said yet how large the display is
     g.quads.clear();
@@ -410,7 +483,7 @@ void present(float between, std::int64_t asked_ns, std::int64_t lead_ns) {
 void show_again() {
     g_shown.again = true;
     if (!g.touchpad || !g_gl_ready || g_lost || g.stage == Stage::Starting || (g.active && g.stage == Stage::Playing)) return;
-    present(-1.0f, 0, 0);
+    present(-1.0f, 0, 0, true);
 }
 
 // ---- The game's thread ----
@@ -427,10 +500,7 @@ bool step(double budget_ms) {
         }
     });
     if (look) --g_black.left;
-    if (!running) {
-        g.stage = Stage::Stopped;
-        g.host->stopped(kernel.halt_reason());
-    }
+    if (!running) stop_with(kernel.halt_reason());
     return running;
 }
 
@@ -438,6 +508,8 @@ bool step(double budget_ms) {
 void watch_open(const std::string &path) {
     if (g.stage != Stage::Starting || !path.ends_with("bgm02.bin")) return;
     g.stage = Stage::Playing;
+    let_go(); // of what was touched and pressed while it loaded
+    measure_anew();
     __android_log_print(ANDROID_LOG_INFO, "eva2", "ready after %.1f s and %u frames", (now_ms() - g.began) / 1000.0, g.kernel->display().vcount);
 }
 
@@ -450,28 +522,42 @@ void feed_controls() {
     Controls::Input input;
     {
         std::lock_guard lock(g.mutex);
+        const std::uint32_t tapped = std::exchange(g.tapped, 0u), typed_tapped = std::exchange(g.typed_tapped, 0u);
+        if (g.asked) {
+            g.quiet = g.pad;
+            g.stick_quiet = leans();
+        } else {
+            // Of the fingers nothing is left after let_go(). A button that was let go and pressed again between two frames counts.
+            g.quiet &= g.pad & ~tapped;
+            g.stick_quiet = g.stick_quiet && leans();
+            input.pad = g.pad & ~g.quiet;
+            input.tapped = tapped;
+            input.typed = (g.typed | typed_tapped) & ~g.quiet;
+            if (!g.stick_quiet) {
+                input.pad_x = g.pad_x;
+                input.pad_y = g.pad_y;
+            }
+        }
         // As in web/controls.js: a gamepad shows the PSP's symbols on the bars of the pulse check, and touch says "Tap".
-        const bool by_pad = g.pad != 0u || g.pad_x != 0 || g.pad_y != 0, touched = by_pad ? false : !g.touches.empty() || g.touched;
+        const bool by_pad = (input.pad | input.tapped) != 0u || input.pad_x != 0 || input.pad_y != 0, touched = by_pad ? false : !g.touches.empty() || g.touched;
         if (touched != g.touched || g.taps_new) {
             g.touched = touched;
             g.taps_new = false;
             pspweb::hd_textures().set_page_picture(touched ? g.taps : pspweb::PagePicture{});
         }
         touches.swap(g.touches);
-        input.pad = g.pad;
-        input.typed = g.typed;
-        input.pad_x = g.pad_x;
-        input.pad_y = g.pad_y;
     }
     g.unlocks->frame();
     g.pauses->frame();
+    g.options->frame();
+    const std::uint32_t phase = g.guest.word(kProgram + 0x2f9dfc); // see web/unlocks.js
+    g.in_play = phase == 2u || phase == 3u || phase == 5u;
     if (g.asked) {
-        g.quiet = true;
         g.kernel->set_pad(0u);
         return;
     }
     for (const auto &t : touches) g.touchpad->touch(t.id, t.what, t.x, t.y, t.time);
-    if (input.pad != 0u || input.pad_x != 0 || input.pad_y != 0) g.touchpad->wake(false);
+    if ((input.pad | input.tapped) != 0u || input.pad_x != 0 || input.pad_y != 0) g.touchpad->wake(false);
     const double now = now_ms();
     const eva2::Screen screen = g.controls->screen();
     g.touchpad->follow(screen, now);
@@ -481,10 +567,6 @@ void feed_controls() {
     input.x = held.x;
     input.y = held.y;
     auto out = g.controls->frame(input, screen, now);
-    if (g.quiet) {
-        if (out.buttons == 0u) g.quiet = false;
-        out.buttons = 0u;
-    }
     const auto axis = [](double v) { return static_cast<std::uint8_t>(std::clamp(static_cast<int>(std::lround(128 + v * 127)), 0, 255)); };
     g.kernel->set_pad(out.buttons, axis(out.x), axis(out.y));
 }
@@ -508,13 +590,12 @@ struct Hints {
 } g_hints;
 
 void measure(double game, double graphics, double waited, int frames) {
-    static double since = now_ms(), busy_sum = 0;
     g_speed.frames.fetch_add(frames);
     g_speed.game.store(g_speed.game.load() + game);
     raise(g_speed.game_worst, game);
     g_speed.waits.store(g_speed.waits.load() + waited);
-    busy_sum += graphics;
-    const double now = now_ms(), passed = now - since;
+    g_speed.graphics += graphics;
+    const double now = now_ms(), passed = now - g_speed.since;
     if (passed < 2000.0) return;
     const int ran = std::max(g_speed.frames.exchange(0), 1);
     const auto sound = audio::stats();
@@ -524,14 +605,14 @@ void measure(double game, double graphics, double waited, int frames) {
     std::snprintf(line, sizeof line,
                   "%.0f pictures/s, game %.0f%% | game %.1f ms (%.1f) | graphics %.1f ms | between (%.1f) | chip behind %d | %dx | display %.0f Hz | sound %u ms, %u gaps",
                   g_speed.pictures.exchange(0) * 1000.0 / passed, ran * pspweb::FramePacer::kFrameMs / passed * 100.0, g_speed.game.exchange(0) / ran,
-                  g_speed.game_worst.exchange(0), busy_sum / ran, g_speed.between_worst.exchange(0), g_speed.behind.exchange(0), g_speed.scale.load(),
+                  g_speed.game_worst.exchange(0), g_speed.graphics / ran, g_speed.between_worst.exchange(0), g_speed.behind.exchange(0), g_speed.scale.load(),
                   refresh > 0 ? 1000.0 / refresh : 0.0, sound.queued * 10u / 441u, sound.underruns - underruns);
     g_speed.between.store(0);
     g_speed.waits.store(0);
     g_speed.asked.store(0);
     underruns = sound.underruns;
-    busy_sum = 0;
-    since = now;
+    g_speed.graphics = 0;
+    g_speed.since = now;
     std::lock_guard lock(g_line_mutex);
     g_line = line;
     static int lines = 0;
@@ -563,7 +644,6 @@ void on_refresh(std::int64_t frame_ns) {
     ask_for_refresh(); // first: a frame that takes long must not miss the next one's turn
     auto &kernel = *g.kernel;
     auto &worker = kernel.ge_worker();
-    static double busy_last = 0, wait_last = 0;
     static std::uint64_t flips_last = 0, submissions_last = 0;
     const int due = g.pacer.frames(static_cast<double>(frame_ns) / 1e6, true);
     if (due == 0) return;
@@ -588,16 +668,17 @@ void on_refresh(std::int64_t frame_ns) {
     flips_last = flips;
     submissions_last = submissions;
     // Two refreshes of a 60 Hz display from now: one for the game and one for the graphics. Half a refresh less is said,
-    // so that a hair's difference between two clocks does not make it three.
+    // so that a hair's difference between two clocks does not make it three. The 23 ms are no whole number of refreshes
+    // at 60, 72, 75, 90, 120, 144 or 165 Hz: with 25, three at 120 Hz, the measured length decided between three and four.
     const double refresh = g.pacer.refresh_ms() > 0 ? g.pacer.refresh_ms() : pspweb::FramePacer::kFrameMs;
-    const double lead = (std::ceil(25.0 / refresh) - 0.5) * refresh;
+    const double lead = (std::ceil(23.0 / refresh) - 0.5) * refresh;
     if (g_has_window) present(between, frame_ns, static_cast<std::int64_t>(lead * 1e6));
     const double busy = worker.busy_ms(), waited = kernel.ge_wait_ms();
-    const double game = now_ms() - began - (waited - wait_last), graphics = busy - busy_last;
+    const double game = now_ms() - began - (waited - g_speed.wait_last), graphics = busy - g_speed.busy_last;
     g_hints.tell(std::max(game, graphics) / due);
-    measure(game, graphics, waited - wait_last, due);
-    busy_last = busy;
-    wait_last = waited;
+    measure(game, graphics, waited - g_speed.wait_last, due);
+    g_speed.busy_last = busy;
+    g_speed.wait_last = waited;
 }
 
 bool load(const std::string &memory_stick) {
@@ -644,11 +725,12 @@ void apply(const Settings &settings) {
     show_again(); // the picture may have made room for other buttons
 }
 
-void game_thread(const std::string &data, const std::string &memory_stick, const Settings &settings) {
+void game_thread(const std::string &data, const std::string &memory_stick, bool japanese, const Settings &settings) {
     g.looper = ALooper_prepare(0);
     g.began = now_ms();
     ALooper_acquire(g.looper);
     std::string wrong;
+    set_japanese(japanese);
     try {
         if (!set_data(data) || !load(memory_stick)) wrong = "The game’s files in the app are damaged. Install it again.";
     } catch (const std::exception &e) {
@@ -659,6 +741,7 @@ void game_thread(const std::string &data, const std::string &memory_stick, const
         g.touchpad = std::make_unique<TouchPad>(*g.controls);
         g.touchpad->on_buzz = [] { g.host->buzz(); };
         g.touchpad->on_settings = [] { g.host->settings(); };
+        g.options = std::make_unique<Options>(g.guest, [](int row, int value) { g.host->chosen(row, value); });
         g.unlocks = std::make_unique<Unlocks>(g.guest, memory_stick + "/PSP/SAVEDATA");
         g.unlocks->announce = [](const std::string &lines) { g.host->unlocked(lines); };
         g.pauses = std::make_unique<Pauses>(g.guest, [](int n) { g_black.start(n); }, [] { return static_cast<int>(g_black.found.load() & 0xFFu); });
@@ -667,18 +750,20 @@ void game_thread(const std::string &data, const std::string &memory_stick, const
             graphics_thread = gettid();
             if (open_gl()) g_screen.scale = g_screen.gl->set_render_scale(settings.scale);
         });
-        if (!g_gl_ready) wrong = "This phone has no OpenGL ES 3.0.";
-        pspweb::hd_textures().start();
-        g.kernel->set_audio_sink(&sound);
-        g.kernel->set_open_watch(&watch_open);
-        g_hints.start({gettid(), graphics_thread});
-        apply(settings);
-        audio::start();
+        if (g_gl_ready) {
+            g_graphics = &g.kernel->ge_worker();
+            g.kernel->ge_worker().post(&take_window); // it may have come before
+            pspweb::hd_textures().start();
+            g.kernel->set_audio_sink(&sound);
+            g.kernel->set_open_watch(&watch_open);
+            g_hints.start({gettid(), graphics_thread});
+            apply(settings);
+            audio::start();
+        } else {
+            wrong = "This phone has no OpenGL ES 3.0.";
+        }
     }
-    if (!wrong.empty()) {
-        g.stage = Stage::Stopped;
-        g.host->stopped(wrong);
-    }
+    if (!wrong.empty()) stop_with(wrong);
     for (;;) {
         std::deque<std::function<void()>> tasks;
         {
@@ -695,49 +780,34 @@ void game_thread(const std::string &data, const std::string &memory_stick, const
 
 // ---- From the app's main thread ----
 
-void start(Host &host, const std::string &data, const std::string &memory_stick, const Settings &settings) {
+void start(Host &host, const std::string &data, const std::string &memory_stick, bool japanese, const Settings &settings) {
     if (g.host != nullptr) return;
     static Log out(ANDROID_LOG_INFO), error(ANDROID_LOG_WARN);
     std::cout.rdbuf(&out);
     std::cerr.rdbuf(&error);
     g.host = &host;
-    static Thread thread("eva2 game", [=] { game_thread(data, memory_stick, settings); }, 32u << 20u);
+    static Thread thread("eva2 game", [=] { game_thread(data, memory_stick, japanese, settings); }, 32u << 20u);
 }
 
 void window(ANativeWindow *window) {
-    std::mutex mutex;
-    std::condition_variable wake;
-    bool done = window != nullptr || g.host == nullptr;
-    const bool wait = !done;
-    if (g.host == nullptr) return;
-    post([&, window, wait] {
-        const auto work = [window] {
-            if (!g_gl_ready || (g_lost && window != nullptr)) {
-                if (window != nullptr) ANativeWindow_release(window);
-            } else if (window != nullptr) {
-                open_window(window);
-            } else {
-                close_window();
-            }
-        };
-        if (g.kernel && wait) g.kernel->ge_worker().call(work);
-        else if (g.kernel) g.kernel->ge_worker().post(work);
-        if (!wait) {
-            show_again();
-            return;
-        }
-        std::lock_guard lock(mutex);
-        done = true;
-        wake.notify_one();
-    });
-    std::unique_lock lock(mutex);
-    wake.wait(lock, [&] { return done; });
+    std::unique_lock lock(g_given.mutex);
+    if (g_given.window != nullptr) ANativeWindow_release(g_given.window);
+    g_given.window = window;
+    g_given.fresh = true;
+    lock.unlock();
+    if (auto *graphics = g_graphics.load()) graphics->post(&take_window);
+    if (window != nullptr) {
+        post(&show_again);
+        return;
+    }
+    lock.lock();
+    g_given.wake.wait(lock, [] { return !g_given.in_use; });
 }
 
 void place(const Display &display, float density) {
     post([=] {
         g.density = density;
-        if (!g.kernel) return;
+        if (!g.touchpad) return;
         g.touchpad->place(display);
         g.kernel->ge_worker().post([density] { g_screen.density = density; });
         show_again();
@@ -749,20 +819,26 @@ void run(bool on) {
         if (g.active == on) return;
         g.active = on;
         g.pacer = {};
+        let_go();
+        if (g.stage == Stage::Stopped) return; // and silent for good
         if (on) audio::start();
         else audio::stop();
-        if (!on && g.touchpad) g.touchpad->let_go();
-        if (!on && g.controls) g.controls->let_go();
-        std::lock_guard lock(g.mutex);
-        g.touches.clear();
+        if (on) measure_anew();
     });
 }
 
 void set(const Settings &settings) {
     post([settings] {
-        if (g.kernel) apply(settings);
+        if (g.touchpad) apply(settings);
     });
 }
+
+void options(std::uint32_t rows, const std::array<int, Options::kRows> &values) {
+    post([rows, values] {
+        if (g.options) g.options->set(rows, values);
+    });
+}
+bool playing() { return g.in_play; }
 
 void signs(std::vector<std::uint8_t> rgba, int width, int height, std::vector<std::string> names, std::vector<float> places) {
     std::map<std::string, Overlay::Sign, std::less<>> all;
@@ -786,6 +862,8 @@ void touch(int id, TouchPad::Touch what, double x, double y, double time_ms) {
 
 void gamepad(std::uint32_t buttons, std::uint32_t typed, double x, double y) {
     std::lock_guard lock(g.mutex);
+    g.tapped |= buttons & ~g.pad;
+    g.typed_tapped |= typed & ~g.typed;
     g.pad = buttons;
     g.typed = typed;
     g.pad_x = x;
@@ -795,6 +873,7 @@ void gamepad(std::uint32_t buttons, std::uint32_t typed, double x, double y) {
 void answer(int button) {
     post([button] {
         g.asked = false;
+        let_go(); // the button that answered is still held
         g.kernel->message_choose(button);
     });
 }
@@ -802,8 +881,28 @@ void answer(int button) {
 void choose(int place) {
     post([place] {
         g.asked = false;
+        let_go();
         g.kernel->savedata_choose(place);
     });
+}
+
+void trim_memory(bool all) {
+    if (auto *graphics = g_graphics.load())
+        graphics->post([all] {
+            g_screen.gl->evict_hd(all);
+            g_screen.gl->trim_hd(); // no frame may come that would do it
+        });
+}
+
+bool await_saves(int most_ms) {
+    const auto until = std::chrono::steady_clock::now() + std::chrono::milliseconds(most_ms);
+    if (g.host != nullptr) { // a frame that still runs can begin one
+        const auto passed = std::make_shared<std::promise<void>>();
+        auto through = passed->get_future();
+        post([passed] { passed->set_value(); });
+        if (through.wait_until(until) != std::future_status::ready) return false;
+    }
+    return eva2::await_saves(std::max(std::chrono::milliseconds(0), std::chrono::duration_cast<std::chrono::milliseconds>(until - std::chrono::steady_clock::now())));
 }
 
 std::string speed() {
@@ -817,16 +916,14 @@ std::string speed() {
 
 bool ask_message(const std::string &text, bool question, bool no) {
     engine::g.asked = true;
-    engine::g.touchpad->let_go();
-    engine::g.controls->let_go();
+    engine::let_go();
     engine::g.host->message(text, question, no);
     return true;
 }
 
 bool ask_saves(const std::string &json) {
     engine::g.asked = true;
-    engine::g.touchpad->let_go();
-    engine::g.controls->let_go();
+    engine::let_go();
     engine::g.host->saves(json);
     return true;
 }

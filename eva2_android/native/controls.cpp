@@ -11,6 +11,8 @@ using namespace pad;
 namespace {
 
 constexpr std::uint32_t P = kProgram;
+constexpr std::uint32_t kChosen = P + 0x3c8cd4, kInUse = P + 0x301f58; // see dpad_choice()
+constexpr std::uint32_t kHalf = P + 0x2f78e0; // not 0: the game takes two frames for each of its own
 constexpr double kWidth = 480.0, kHeight = 272.0, kInfinity = std::numeric_limits<double>::infinity();
 constexpr double kWide = 10.0, kDrag = 9.0; // what a finger may miss by, and how far it goes before it drags
 
@@ -234,17 +236,21 @@ std::optional<Screen> Controls::secrets() const {
     auto &other = left ? levels : subjects;
     Screen s = left ? std::move(*subjects) : std::move(*levels);
     s.busy = waits;
+    s.one = Screen::One::Secrets;
     if (other) s.beside = std::make_shared<Screen>(std::move(*other));
     s.across = left ? kConfirm : kCancel;
     return s;
 }
 
-std::optional<Screen> Controls::options(const Task &task) const {
-    const std::uint32_t state = g_.follow(task.frame + 32);
+// The routine is ours (eva2_psp/tools/options_rows.c) and leaves word of itself.
+std::optional<Screen> Controls::options() const {
+    constexpr std::uint32_t kOpen = 0x0880110cu;
+    const std::uint32_t state = g_.follow(kOpen);
     auto settings = state != 0u ? plate_menu(g_.word(state + 0xc)) : std::nullopt;
     auto values = state != 0u ? plate_menu(g_.word(state + 0x10)) : std::nullopt;
     if (!settings || !values) return std::nullopt;
-    if (saved(task, 1) != 0u) { // a value stands for its setting
+    settings->one = values->one = Screen::One::Options;
+    if (g_.word(kOpen + 4u) != 0u) { // a value stands for its setting
         settings->rows.insert(settings->rows.end(), values->rows.begin(), values->rows.end());
         return settings;
     }
@@ -448,12 +454,13 @@ std::optional<Screen> Controls::describe(std::size_t which, const Task &task) co
     case Loop::Items: {
         auto list = plate_menu(g_.word(P + 0x32ac60));
         s = list ? std::move(*list) : plain(Id::Items);
+        if (list) s.one = Screen::One::Items; // the same for the next person
         s.look = s.turns = true;
         s.spots = pages();
         return s;
     }
     case Loop::Secrets: return secrets();
-    case Loop::Options: return options(task);
+    case Loop::Options: return options();
     case Loop::OwnedPlates: {
         const std::uint32_t owner = saved(task, 2);
         return Guest::is_pointer(owner) ? plate_menu(g_.word(owner + 0x18)) : std::nullopt;
@@ -551,7 +558,6 @@ void Controls::clear_names() {
 // go out on the D-pad too, and every menu would take "down" for cross. So the choice only counts while a gamepad's own
 // D-pad is in use. The game keeps it, and in its saves, at kChosen; kInUse is what the program asks.
 void Controls::dpad_choice(std::uint32_t from_pads, std::uint32_t sent) {
-    constexpr std::uint32_t kChosen = P + 0x3c8cd4, kInUse = P + 0x301f58;
     if ((sent & ~from_pads & kArrows) != 0u) pad_arrows_ = false;
     else if ((from_pads & kArrows) != 0u) pad_arrows_ = true;
     const std::uint32_t use = pad_arrows_ && g_.word(kChosen) == 1u ? 1u : 0u;
@@ -562,11 +568,19 @@ void Controls::dpad_choice(std::uint32_t from_pads, std::uint32_t sent) {
 // A press is held until the game has read it and the next one waits until the game has read the release, so none is
 // lost or repeated whatever speed the game runs at.
 
-std::uint32_t Controls::step_presses(std::uint32_t pad_now) {
+std::uint32_t Controls::step_presses(std::uint32_t pad_now, const Screen &screen) {
     if (!pressing_) {
-        if (queue_.empty() || (pad_now & queue_.front()) != 0u) return 0u;
+        if (queue_.empty()) return 0u;
+        if (menu_ ? !takes(screen, queue_.front(), pad_now) : ((pad_now | owed_) & queue_.front()) != 0u) {
+            if (menu_ && ++waited_ > 75) {
+                queue_.clear();
+                waited_ = 0;
+            }
+            return 0u;
+        }
         pressing_ = Pressing{queue_.front(), 0};
         queue_.pop_front();
+        waited_ = 0;
     }
     if ((pad_now & pressing_->button) != 0u || ++pressing_->frames > 30) {
         pressing_.reset();
@@ -575,18 +589,137 @@ std::uint32_t Controls::step_presses(std::uint32_t pad_now) {
     return pressing_->button;
 }
 
-// A button may be let go before the game has looked, so each strike is held until it has.
-std::uint32_t Controls::strikes(std::uint32_t struck, std::uint32_t pad_now, const Screen &screen) {
-    if (screen.stick) struck &= ~kArrows; // there they push the stick, which answers at once
-    const std::uint32_t again = struck & pad_now;
-    if (again != 0u) tap(again);
+// The game has the press. If the button is still down it stays so from here on, without a gap.
+void Controls::given(std::uint32_t pad_now) {
+    if (pressing_ && (pad_now & pressing_->button) != 0u && queue_.empty()) passed_ &= ~pressing_->button;
+}
+
+// A button may be let go before the game has looked, so each strike is held until it has. One more of the same button
+// before that waits, or the two would be one.
+std::uint32_t Controls::strikes(const std::vector<std::uint32_t> &strokes, std::uint32_t pad_now, const Screen &screen) {
     owed_ &= ~pad_now;
-    if ((struck & ~again) != 0u) {
-        owed_ |= struck & ~again;
-        owed_frames_ = 0;
+    std::uint32_t ahead = pad_now | owed_ | (pressing_ ? pressing_->button : 0u);
+    for (const std::uint32_t button : queue_) ahead |= button;
+    for (const std::uint32_t button : strokes) {
+        if (screen.stick && (button & kArrows) != 0u) continue; // there they push the stick, which answers at once
+        if ((button & ahead) != 0u) {
+            tap(button);
+            passed_ |= button;
+        } else {
+            owed_ |= button;
+            owed_frames_ = 0;
+        }
+        ahead |= button;
     }
     if (++owed_frames_ > 30) owed_ = 0u;
     return owed_;
+}
+
+// ---- Presses that come too early ----
+// A menu does not take every press: a list of plates none while it turns, some 12 frames, and no direction while another
+// button is still down; SECRET INFO no circle until the levels of a subject are there, some 22 frames. Here the presses in
+// a menu wait in the queue, in their order, until it takes them (see web/controls.js). Where the moment counts, on the move
+// and in talks they go to the game at once, as above.
+
+namespace {
+bool at_once(const Screen &s) {
+    using Id = Screen::Id;
+    return s.stick || s.text || s.id == Id::Start || s.id == Id::Timing || s.id == Id::Strike || s.id == Id::Steering || s.id == Id::Attack ||
+           s.id == Id::Credits || s.id == Id::Prompt || s.id == Id::Walking || s.id == Id::Pause;
+}
+// The buttons one by one, the directions first
+void one_by_one(std::uint32_t bits, std::vector<std::uint32_t> &list) {
+    for (const std::uint32_t some : {kArrows, kButtons & ~kArrows})
+        for (std::uint32_t bit = 1u; bit <= kButtons; bit <<= 1)
+            if ((bits & some & bit) != 0u) list.push_back(bit);
+}
+} // namespace
+
+void Controls::follow_menu(const Screen &screen, std::uint32_t pad_now) {
+    if (screen.id == Screen::Id::Other) { // turning, or gone
+        looking_ = 0;
+        if (menu_ && ++turned_ > (menu_->one != Screen::One::None ? 60 : 30)) { // from list to list takes 36 frames in OPTIONS
+            menu_.reset();
+            queue_.clear();
+        }
+        return;
+    }
+    const auto was = menu_;
+    turned_ = 0;
+    ++looking_;
+    if (at_once(screen)) menu_.reset();
+    else if (screen.one != Screen::One::None) menu_ = Menu{screen.one, Screen::Id::Other, 0u};
+    else menu_ = Menu{Screen::One::None, screen.id, screen.which};
+    // What was meant for one menu must not choose something in the next. A press that the game has read may have opened it.
+    if (was && menu_ != was) {
+        queue_.clear();
+        if (pressing_ && (pad_now & pressing_->button) == 0u) pressing_.reset();
+        waited_ = 0;
+        looking_ = 1;
+    }
+}
+
+// Of the directions a list reads which are down, and counts one again once it has looked and seen no button at all.
+bool Controls::takes(const Screen &screen, std::uint32_t button, std::uint32_t pad_now) const {
+    if (screen.id == Screen::Id::Other || ((button & kConfirm) != 0u && screen.busy)) return false;
+    if ((button & kArrows) == 0u) return (pad_now & button) == 0u;
+    return (pad_now & kButtons) == 0u && looking_ > (g_.word(kHalf) != 0u ? 2 : 1);
+}
+
+std::uint32_t Controls::early(std::uint32_t held, const std::vector<std::uint32_t> &strokes, std::uint32_t pad_now) {
+    passed_ &= held;
+    given(pad_now); // and a list runs on as ever
+    for (const std::uint32_t button : strokes) {
+        tap(button);
+        passed_ |= held;
+    }
+    return held & ~passed_;
+}
+
+std::uint32_t Controls::lean(double x, double y) const {
+    if (std::max(std::abs(x), std::abs(y)) < (leaning_ != 0u ? 0.35 : 0.5)) return 0u;
+    return std::abs(x) > std::abs(y) ? (x > 0 ? kRight : kLeft) : y > 0 ? kDown : kUp;
+}
+
+std::uint32_t Controls::from_pads(std::uint32_t held, std::uint32_t tapped, double &x, double &y) {
+    constexpr std::uint32_t kStick = 1u << 31u;
+    if (std::max(std::abs(x), std::abs(y)) >= 0.35) held |= kStick;
+    pads_down_ = held;
+    stale_ &= held;
+    if ((stale_ & kStick) != 0u) x = y = 0;
+    return (held & ~stale_ & ~kStick) | tapped;
+}
+
+std::uint32_t Controls::hear(const Screen &screen, std::uint32_t held, std::uint32_t &hit, const std::vector<std::uint32_t> &strokes, std::uint32_t pads,
+                             std::uint32_t tapped, std::uint32_t &buttons, double &x, double &y, std::uint32_t pad_now) {
+    std::uint32_t keys = 0u;
+    follow_menu(screen, pad_now);
+    leaning_ = lean(x, y);
+    std::vector<std::uint32_t> list;
+    std::uint32_t seen = 0u;
+    for (const std::uint32_t bits : strokes) {
+        one_by_one(bits & kButtons, list);
+        seen |= bits;
+    }
+    one_by_one(hit & ~seen, list);
+    tapped &= pads;
+    const std::uint32_t pushed = (menu_ ? pads | leaning_ : pads) & (~pads_held_ | tapped) & ~hit;
+    one_by_one(pushed, list);
+    if (menu_) {
+        owed_ = 0u;
+        keys = early((held & kButtons) | pads | leaning_, list, pad_now);
+        hit |= pushed;
+        buttons &= ~pads;
+        x = y = 0;
+    } else {
+        passed_ &= (held | pads) & ~kArrows; // whoever holds a direction walks on with it
+        given(pad_now);
+        keys = strikes(list, pad_now, screen);
+        keys |= held & kButtons & ~passed_;
+        buttons &= ~passed_;
+    }
+    pads_held_ = (pads & pads_down_) | leaning_; // one that is up again can be tapped anew in the next frame
+    return keys;
 }
 
 // For some nine frames after walking stops the game reads circle and triangle in a room but does nothing with them.
@@ -786,7 +919,10 @@ std::optional<Controls::Stick> Controls::steer(const Screen &screen) {
         const auto to = floor_point(way.camera, pointer_.x, pointer_.y, way.from.y);
         if (to) stick = bearing(*to);
         else if (feet) stick = Stick{dx / (length > 0 ? length : 1), dy / (length > 0 ? length : 1), kInfinity}; // above the horizon
-        if (!stick || stick->distance < way.near) return std::nullopt;
+        // Once there he sets out again only for a place twice as far off: the camera still comes after him, and with it the
+        // place under the finger moves on.
+        left_->there = !stick || stick->distance < way.near * (left_->there ? 2 : 1);
+        if (left_->there) return std::nullopt;
     } else {
         if (!walk_) return std::nullopt;
         if (!screen.same(walk_->id, walk_->which)) {
@@ -960,28 +1096,35 @@ void Controls::let_go() {
     pressing_.reset();
     goal_.reset();
     walk_.reset();
-    owed_ = 0u;
-    rolls_ = 0;
+    menu_.reset();
+    owed_ = passed_ = pads_held_ = leaning_ = heard_ = spent_ = 0u;
+    stale_ = pads_down_;
+    rolls_ = rolling_ = waited_ = quiet_ = again_ = lasting_ = 0;
+    skipping_ = false;
     fingers_.clear();
 }
 
 Controls::Output Controls::frame(const Input &input, const Screen &screen, double now) {
-    if (!g_.attached()) return {input.pad | (input.keys & kButtons), input.pad_x != 0 ? input.pad_x : input.x, input.pad_y != 0 ? input.pad_y : input.y};
+    if (!g_.attached()) return {input.pad | input.tapped | (input.keys & kButtons), input.pad_x != 0 ? input.pad_x : input.x, input.pad_y != 0 ? input.pad_y : input.y};
     if (!names_cleared_) clear_names();
     const std::uint32_t pad_now = g_.word(P + 0x353e10) & kButtons;
-    const std::uint32_t keys = (input.keys & kButtons) | strikes(input.struck & kButtons, pad_now, screen);
-    std::uint32_t buttons = input.pad;
     double x = input.pad_x != 0 ? input.pad_x : input.x, y = input.pad_y != 0 ? input.pad_y : input.y;
+    const std::uint32_t pad = from_pads(input.pad, input.tapped, x, y);
+    std::uint32_t buttons = pad, hit = input.struck & kButtons;
+    // The D-pad may stand for the other buttons (dpad_choice).
+    const std::uint32_t pads = buttons & kButtons & (g_.integer(kChosen) == 1 ? ~kArrows | input.typed : kButtons);
+    const std::uint32_t keys = hear(screen, input.keys, hit, {}, pads, input.tapped, buttons, x, y, pad_now);
 
-    if (keys != 0u || buttons != 0u || x != 0 || y != 0) { // the buttons take over from a walk
+    if (keys != 0u || hit != 0u || buttons != 0u || x != 0 || y != 0) { // the buttons take over from a walk
         goal_.reset();
         walk_.reset();
         rolls_ = 0;
     }
-    // The arrows push the stick, which runs where the D-pad only walks, and the D-pad in menus, some of which do not
-    // look at the stick.
+    // The arrows push the stick, which runs where the D-pad only walks. In a menu they are the
+    // D-pad alone: a press comes from the queue without the stick, and the title counted the stick, which followed while
+    // the button was still down, as a second press.
     const int push_x = ((keys & kRight) != 0u ? 1 : 0) - ((keys & kLeft) != 0u ? 1 : 0), push_y = ((keys & kDown) != 0u ? 1 : 0) - ((keys & kUp) != 0u ? 1 : 0);
-    if (push_x != 0 || push_y != 0) {
+    if (!menu_ && (push_x != 0 || push_y != 0)) {
         x = push_x;
         y = push_y;
     }
@@ -1015,8 +1158,8 @@ Controls::Output Controls::frame(const Input &input, const Screen &screen, doubl
         }
     }
     buttons = insist(screen, pad_now, buttons, x != 0 || y != 0);
-    buttons |= step_presses(pad_now);
-    dpad_choice(input.pad & ~input.typed, buttons);
+    buttons |= step_presses(pad_now, screen);
+    dpad_choice(pad & ~input.typed, buttons);
     return {buttons, x, y};
 }
 

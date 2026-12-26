@@ -153,9 +153,10 @@ def minutes_plain(b):
     return MINUTES[4] in b[text:b.index(b'\0', text)]
 
 
-def patch(b, table, count, code, number):
+def patch(b, table, count, code, number, latin=True):
     """Changes the program in place, after tools/captions.py; table, count: place and number of entries of its .rel.text;
-    code: the first routine; number: where the second one is."""
+    code: the first routine; number: where the second one is; latin: False for the Japanese program, which keeps its
+    full-width digits."""
     get = lambda a: struct.unpack_from('<I', b, a + 0x80)[0]
     put = lambda a, v: struct.pack_into('<I', b, a + 0x80, v)
     moved = {}
@@ -170,6 +171,8 @@ def patch(b, table, count, code, number):
     for k, word in enumerate((0x0c000000 | ROOM[0] >> 2, WAS[0], WAS[1] - 1, WAS[2])):
         put(SITE + 4 * k, word)
     assert is_number(b, number), 'no routine for numbers at %#x' % number
+    if not latin:
+        return
     for at in NUMBERS:                                      # a call is relocated; it stays a call
         assert get(at) == JAL | WIDE >> 2 and moved.get(at) == 4, 'unexpected code at %#x' % at
         put(at, JAL | number >> 2)

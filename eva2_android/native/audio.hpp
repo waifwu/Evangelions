@@ -6,8 +6,8 @@
 // small pieces at the device's own rate, which is the only one its low-latency path has.
 namespace eva2::audio {
 
-void start();                                                    // opens the stream; again after a headset has come or gone
-void stop();
+void start();                                                    // comes back at once; the stream opens a moment later
+void stop();                                                     // nothing plays any more when it comes back
 void push(const std::int16_t *stereo, std::uint32_t frames);     // the game's thread
 void mute(bool on);
 

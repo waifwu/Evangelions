@@ -140,7 +140,7 @@ bool WebFs::read_cached(const WebFile &file, std::uint64_t offset, std::uint32_t
         copied += take;
         position += take;
     }
-    return true;
+    return copied == length;
 }
 
 void WebFs::fetch(const WebFile &file, std::uint64_t offset, std::uint32_t length, std::function<void(bool)> done) {
@@ -185,7 +185,13 @@ void WebFs::chunk_arrived(std::uint32_t request, const std::uint8_t *data, std::
     const std::uint64_t k = it->second;
     requests_.erase(it);
     in_flight_.erase(k);
-    const bool ok = data != nullptr && length != 0u;
+    // A chunk of another length than the manifest promises would leave a gap in what the game reads.
+    const WebFile &file = files_[static_cast<std::size_t>(k >> 32u)];
+    const std::uint64_t start = (k & 0xFFFFFFFFu) * kChunkSize;
+    const std::uint64_t expected = std::min<std::uint64_t>(kChunkSize, file.size - start);
+    const bool ok = data != nullptr && length == expected;
+    if (data != nullptr && !ok)
+        std::cerr << "[webfs] " << file.path << " at " << start << ": " << length << " bytes instead of " << expected << "\n";
     if (ok) {
         chunks_[k] = std::vector<std::uint8_t>(data, data + length);
         chunk_order_.push_back(k);

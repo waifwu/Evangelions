@@ -14,7 +14,7 @@ import android.widget.TextView
 
 /** The colours and plates of web/look.css, for the panels the app shows over the game. */
 class Look(private val context: Context) {
-    val density = context.resources.displayMetrics.density
+    val density get() = context.resources.displayMetrics.density // another one on another display, or when the player changes it
     fun dp(v: Number) = (v.toFloat() * density + 0.5f).toInt()
 
     private fun plate(from: Int, to: Int, ground: Int = GROUND, radius: Float = 3f, edge: Float = 1.5f): Drawable {

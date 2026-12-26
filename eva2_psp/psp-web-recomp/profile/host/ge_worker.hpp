@@ -48,8 +48,9 @@ public:
     void wait_for_progress(double max_ms) const;
 
     // Any other work for the GE thread, in order with the lists; call() also
-    // waits for it to finish.
-    void post(std::function<void()> work);
+    // waits for it to finish.  `before_ms` (web) is for work that takes long and
+    // that nobody waits for until then: it may begin after the display's next refresh.
+    void post(std::function<void()> work, double before_ms = 0.0);
     void call(std::function<void()> work);
 
     // Total milliseconds the GE has spent working (callers keep their own baseline).
@@ -66,24 +67,29 @@ public:
     void on_refresh(std::function<void(double)> work) { on_refresh_ = std::move(work); }
     // GE side: refreshes are coming in (they stop on a hidden page, and not every browser has them on a thread).
     [[nodiscard]] bool refreshes() const noexcept;
-    // GE side: a picture waits for the next refresh, so the thread is to be free when it comes.
-    void set_waiting(bool waiting) noexcept { waiting_ = waiting; }
+    // GE side: a picture waits for a refresh, the first one from `due_ms` on, so the thread is to be free when it comes.
+    // 0: none waits.
+    void set_waiting(double due_ms) noexcept { waiting_due_ms_ = due_ms; }
 
 private:
     void run_inline(std::function<void()> &work);
     void loop();                   // native thread body
     bool work_once(double wait_ms); // runs one queued item; false if none arrived in time
+    void ended(bool complete, std::uint32_t id, std::uint32_t stall, std::int32_t callback); // the GE has come to the end of a list, or stopped
 #ifdef __EMSCRIPTEN__
     static void *thread_main(void *self);
     static void tick(void *self);
     static void refresh(void *self, double at_ms);
+    bool rather_after_refresh(); // the next work is a long one, and a waiting picture would be late for it
+    [[nodiscard]] bool refresh_near() const; // a waiting picture is due now
 #endif
 
     Ge &ge_;
     bool threaded_{};
     std::mutex mutex_;
     std::condition_variable wake_;
-    std::deque<std::function<void()>> queue_;
+    struct Work { std::function<void()> run; double before_ms{}; };
+    std::deque<Work> queue_;
     bool stopping_{};
 #ifndef __EMSCRIPTEN__
     std::thread thread_;
@@ -98,12 +104,14 @@ private:
     // GE side: a list waiting for its stall address to move.
     std::uint32_t stalled_id_{}, stalled_pc_{};
     std::int32_t stalled_callback_{-1};
+    bool paused_{}; // GE side: that list has stopped for a refresh of the display instead, and goes on before anything else
     bool presented_{}; // set by work that drew to the screen (ends a web tick)
     // GE side: refreshes of the display.
     std::function<void(double)> on_refresh_;
     double refreshed_ms_{}, refresh_at_ms_{}, refresh_ms_{}; // when the last one was handled, its own time, how long one is
     int longer_{};                                           // refreshes in a row that were longer than that
-    bool waiting_{};
+    double waiting_due_ms_{};
+    double long_ms_{}; // how long the work that takes long took of late
 
 public:
     // GE side: marks the end of a frame's work, so the web thread returns to

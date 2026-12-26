@@ -81,7 +81,14 @@ class Handler(http.server.SimpleHTTPRequestHandler):
         if compressed:
             self.send_header("Content-Encoding", "gzip")
         self.send_header("Content-Length", str(stat.st_size))
-        self.end_headers()
+        return self.with_body(f)
+
+    def with_body(self, f):
+        try:
+            self.end_headers()
+        except OSError:  # the browser is gone, and nobody else closes the file
+            f.close()
+            raise
         return f
 
     def end_headers(self):
@@ -120,8 +127,7 @@ class Handler(http.server.SimpleHTTPRequestHandler):
         self.send_header("Content-Type", self.guess_type(path))
         self.send_header("Content-Range", f"bytes {start}-{end}/{size}")
         self.send_header("Content-Length", str(end - start + 1))
-        self.end_headers()
-        return f
+        return self.with_body(f)
 
     def send_header(self, keyword, value, **options):
         if keyword == "Content-Length":

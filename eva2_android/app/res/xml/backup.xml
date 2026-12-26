@@ -2,4 +2,5 @@
 <full-backup-content>
     <include domain="file" path="ms0"/>
     <include domain="sharedpref" path="."/>
+    <exclude domain="sharedpref" path="phone.xml"/>
 </full-backup-content>

@@ -62,14 +62,15 @@ object Signs {
 
         val font = Paint(Paint.ANTI_ALIAS_FLAG or Paint.SUBPIXEL_TEXT_FLAG).apply { typeface = Typeface.create("sans-serif", Typeface.BOLD) }
         for (word in Engine.words()) {
+            val shown = Words.button(word)
             val size = if (word.length == 1) 15f else 11f
             font.textSize = size * density
-            room(word, font.measureText(word) / density + 3f, size + 5f) { left, top ->
+            room(word, font.measureText(shown) / density + 3f, size + 5f) { left, top ->
                 val base = top + (size + 5f) / 2 * density - (font.ascent() + font.descent()) / 2
                 font.color = Color.BLACK
-                canvas.drawText(word, left + 1.5f * density + density, base + density, font)
+                canvas.drawText(shown, left + 1.5f * density + density, base + density, font)
                 font.color = Color.WHITE
-                canvas.drawText(word, left + 1.5f * density, base, font)
+                canvas.drawText(shown, left + 1.5f * density, base, font)
             }
         }
         val across = bitmap.width.toFloat()
@@ -93,7 +94,7 @@ object Signs {
             typeface = Typeface.create("sans-serif", Typeface.BOLD); textSize = 9.5f; color = Color.GREEN; textAlign = Paint.Align.CENTER
         }
         val pen = Paint(Paint.ANTI_ALIAS_FLAG)
-        val word = "Tap"
+        val word = t("Tap")
         val w = maxOf(15f, font.measureText(word) + 6f)
         val h = 15f
         for (right in listOf(false, true)) for (k in 0 until 3) {

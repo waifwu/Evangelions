@@ -6,6 +6,9 @@
 // reverb (reverb.hpp), whose sound is mixed in as well.
 //
 // Envelope rates and curves follow the behaviour documented by PPSSPP and JPCSP.
+// A voice can also play noise.  PPSSPP leaves it silent and Sony's generator is
+// not documented, but its 64 clocks are those of the PlayStation's sound chip,
+// whose generator is (psx-spx, "SPU Noise Generator"): that one is built here.
 
 #include "kernel.hpp"
 #include "reverb.hpp"
@@ -23,6 +26,7 @@ constexpr int kVoices = 32;
 constexpr std::int64_t kEnvelopeMax = 0x40000000;
 constexpr std::int32_t kPitchBase = 0x1000;
 constexpr std::uint32_t kErrorInvalidVoice = 0x80420010u;
+constexpr std::uint32_t kErrorInvalidNoiseClock = 0x80420011u;
 
 enum Curve { kLinearIncrease, kLinearDecrease, kLinearBent, kExponentDecrease, kExponentIncrease, kDirect };
 enum class EnvState { Off, Attack, Decay, Sustain, Release };
@@ -157,10 +161,34 @@ struct VagDecoder {
     }
 };
 
+// A 16-bit shift register that takes in a new bit at a rate set by the clock: 0 (about 1 Hz) to 63 (every sample).
+struct NoiseSource {
+    std::int32_t step{4}, period{0x20000};
+    std::int32_t timer{};
+    std::uint16_t level{};
+
+    void set_clock(std::uint32_t clock) {
+        step = 4 + static_cast<std::int32_t>(clock & 3u);
+        period = 0x20000 >> (clock >> 2);
+    }
+    std::int16_t next() {
+        timer -= step;
+        if (timer < 0) {
+            const unsigned bit = ((level >> 15) ^ (level >> 12) ^ (level >> 11) ^ (level >> 10) ^ 1u) & 1u;
+            level = static_cast<std::uint16_t>((level << 1) | bit);
+            timer += period;
+            if (timer < 0) timer += period; // the shortest period is less than the longest step
+        }
+        return static_cast<std::int16_t>(level);
+    }
+};
+
 struct Voice {
     bool playing{}, on{}, paused{};
     std::uint32_t vag_address{}, vag_size{};
     bool loop{};
+    bool noise{}; // plays `source`, at no pitch, until its envelope ends it
+    NoiseSource source;
     std::int32_t pitch{kPitchBase};
     std::int32_t left{}, right{}, effect_left{}, effect_right{};
     Envelope envelope;
@@ -227,11 +255,13 @@ void Kernel::install_sas() {
         sas.grain = std::clamp(ctx.gpr[5], 64u, 2048u);
         return 0u;
     });
-    // Noise is not rendered: the voice turns silent and drops the sample it played before,
-    // which the next key-on would start again.
+    // The game calls this in place of __sceSasSetVoice: the voice drops the sample it played before.
     add(0xB7660A23u, "__sceSasSetNoise", [voice](Ctx &ctx) {
         Voice *v = voice(ctx);
         if (v == nullptr) return kErrorInvalidVoice;
+        if (ctx.gpr[6] > 63u) return kErrorInvalidNoiseClock;
+        v->noise = true;
+        v->source.set_clock(ctx.gpr[6]);
         v->vag_address = v->vag_size = 0u;
         v->loop = false;
         v->vag = VagDecoder{};
@@ -247,6 +277,7 @@ void Kernel::install_sas() {
     add(0x99944089u, "__sceSasSetVoice", [voice](Ctx &ctx) {
         Voice *v = voice(ctx);
         if (v == nullptr) return kErrorInvalidVoice;
+        v->noise = false;
         v->vag_address = ctx.gpr[6];
         v->vag_size = ctx.gpr[7];
         v->loop = ctx.gpr[8] != 0u;
@@ -381,14 +412,18 @@ void Kernel::install_sas() {
         for (Voice &v : sas.voices) {
             if (!v.playing || v.paused) continue;
             for (std::uint32_t i = 0; i < frames; ++i) {
-                // Linear interpolation between the two source samples around the read position.
-                const std::int32_t sample =
-                    v.current + (((v.following - v.current) * static_cast<std::int32_t>(v.frac)) >> 12);
-                v.frac += static_cast<std::uint32_t>(v.pitch);
-                while (v.frac >= static_cast<std::uint32_t>(kPitchBase)) {
-                    v.frac -= static_cast<std::uint32_t>(kPitchBase);
-                    v.current = v.following;
-                    v.following = v.vag.next(m);
+                std::int32_t sample;
+                if (v.noise) {
+                    sample = v.source.next();
+                } else {
+                    // Linear interpolation between the two source samples around the read position.
+                    sample = v.current + (((v.following - v.current) * static_cast<std::int32_t>(v.frac)) >> 12);
+                    v.frac += static_cast<std::uint32_t>(v.pitch);
+                    while (v.frac >= static_cast<std::uint32_t>(kPitchBase)) {
+                        v.frac -= static_cast<std::uint32_t>(kPitchBase);
+                        v.current = v.following;
+                        v.following = v.vag.next(m);
+                    }
                 }
                 const std::int64_t height = std::min<std::int64_t>(v.envelope.height, kEnvelopeMax);
                 v.envelope.step();
@@ -401,7 +436,7 @@ void Kernel::install_sas() {
                     sas.sent[i * 2u + 1u] += (shaped * v.effect_right) >> 12;
                 }
             }
-            if (v.vag.ended && v.current == 0 && v.following == 0) v.envelope.state = EnvState::Off;
+            if (!v.noise && v.vag.ended && v.current == 0 && v.following == 0) v.envelope.state = EnvState::Off;
             if (v.envelope.state == EnvState::Off) {
                 v.playing = false;
                 v.on = false;

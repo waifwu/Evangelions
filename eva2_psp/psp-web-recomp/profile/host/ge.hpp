@@ -26,6 +26,11 @@ public:
     // Executes a display list from `start` until END or the stall address.
     // Returns true when the list reached its end.
     bool run_list(std::uint32_t start, std::uint32_t stall);
+    // For a thread that has something else to do at a certain time: once `pause` says so a list stops after a draw, with
+    // paused() true, and go_on() takes it from there to its end or `stall`.
+    void set_pause(std::function<bool()> pause) { pause_ = std::move(pause); }
+    [[nodiscard]] bool paused() const noexcept { return paused_; }
+    bool go_on(std::uint32_t stall);
     void set_signal_sink(std::function<void(std::int32_t, bool, std::uint32_t)> sink) { signal_sink_ = std::move(sink); }
     void set_list_callback(std::int32_t callback) { list_callback_ = callback; }
 
@@ -274,6 +279,8 @@ private:
     std::uint32_t vertex_address_{};
     std::uint32_t index_address_{};
     std::vector<std::uint32_t> call_stack_;
+    std::function<bool()> pause_;
+    bool paused_{};
     Layout layout_{};
 
     std::array<float, 12> world_{};
@@ -354,11 +361,15 @@ private:
     std::uint32_t between_index_{};
     BetweenFrame between_cur_, between_prev_;
     std::vector<std::int32_t> between_pair_; // for each draw of the frame: its counterpart before, or -1
-    std::unordered_map<std::uint64_t, std::int32_t> between_first_; // key of a draw -> first unused one before
+    std::unordered_map<std::uint64_t, std::int32_t> between_first_; // key of a draw -> first one before that may be unused
     std::vector<std::int32_t> between_next_;                        // ...and the next with the same key
     std::unordered_map<std::uint64_t, std::int32_t> between_loose_; // the same for 2D draws, by their picture
     std::vector<std::int32_t> between_loose_next_;
     std::vector<std::int32_t> between_used_;                        // draws of the frame before: 1 + the draw they are the counterpart of, or 0
+    std::vector<std::pair<std::uint64_t, std::uint32_t>> between_alike_; // 3D draws that moved: key, draw
+    std::vector<std::int32_t> between_left_;                           // the draws before that are left for those of one key
+    struct BetweenNear { float apart; std::uint32_t now; std::int32_t before; };
+    std::vector<BetweenNear> between_nears_;
     std::unordered_map<std::uint32_t, std::uint32_t> between_crowds_;   // texture -> 2D draws from it in the frame
     std::unordered_map<std::uint64_t, std::uint32_t> between_pictures_; // picture -> 2D draws of it in the two frames
     std::unordered_map<std::uint64_t, std::uint32_t> between_votes_;    // texture and whole-pixel move -> pairs that make it

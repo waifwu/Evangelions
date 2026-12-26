@@ -21,6 +21,7 @@
 
 #include <algorithm>
 #include <array>
+#include <atomic>
 #include <cstdint>
 #include <deque>
 #include <functional>
@@ -132,7 +133,16 @@ public:
     void next_frame() {
         ++frame_;
         hd_uploads_ = 0u;
+        trim_hd();
     }
+    // How much graphics memory the finer pictures may take, 512 MiB until told otherwise.  What is on the screen stays
+    // even if it takes more.  Can be called on any thread, and counts from the next frame.
+    void set_hd_budget(std::uint64_t bytes) noexcept { hd_budget_.store(bytes, std::memory_order_relaxed); }
+    // For when memory is short: lets go of every finer picture that is not on the screen, or of all of them, which are
+    // then loaded again as the game draws them.  Can be called on any thread; done in the next frame, or by trim_hd().
+    void evict_hd(bool on_screen_too = false) noexcept;
+    // Carries both out.  On the thread that draws, with its context current; only needed while no frames are drawn.
+    void trim_hd();
     // For a picture between two frames (see ge.cpp): keeps a copy of the colours of the
     // surface at `fb_address` so that it can be drawn over, and puts them back.
     // Keeps what is in a buffer (colour, depth and stencil) so that it can be drawn over and put back.
@@ -140,6 +150,11 @@ public:
     bool keep_picture(std::uint32_t fb_address, std::uint32_t stride, std::uint32_t format, bool more = false);
     // Puts every kept buffer back as it was.
     void restore_picture();
+    // While one is drawn no finer picture is uploaded: it has less time than a frame of the game's, whose next one gets it.
+    void drawing_between(bool on) {
+        flush();
+        between_ = on;
+    }
     // Finished pictures that wait for their refresh of the display (see main.cpp): a buffer to present() into
     // in place of the canvas, and putting what is in one on the canvas.
     static constexpr std::size_t kWaitingPlaces = 4;
@@ -388,7 +403,10 @@ private:
     std::unordered_map<std::uint32_t, HdPicture> hd_textures_; // by HdTexture::id
     std::list<std::uint32_t> hd_usage_; // most recently drawn first
     std::uint64_t hd_texture_bytes_{};
-    void make_room_for_hd(std::uint64_t bytes);
+    std::atomic<std::uint64_t> hd_budget_{512u << 20u};
+    enum { kEvictNothing, kEvictUnseen, kEvictAll };
+    std::atomic<int> hd_evict_{kEvictNothing};
+    void make_room_for_hd(std::uint64_t bytes, std::uint64_t budget, bool on_screen_too = false);
     GLuint page_picture(); // what the page has drawn itself, 0 if nothing
     void lay_page_keys(HdPicture &picture, const HdTexture &texture); // the page's keys over the buttons of a sheet
     GLuint page_texture_{};
@@ -396,6 +414,7 @@ private:
     bool page_drawn_{};
     bool hd_bound_{}, hd_mipmapped_{}, hd_whole_{}, hd_cut_out_{};
     std::uint32_t hd_uploads_{}; // in this frame
+    bool between_{};             // a picture between two frames is being drawn
     std::vector<GlVertex> batch_;
     GlDrawState state_{};
     bool state_valid_{};

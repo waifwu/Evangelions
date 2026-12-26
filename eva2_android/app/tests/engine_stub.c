@@ -1,15 +1,24 @@
-// Stands for libeva2.so on the Mac: it only writes down what the app asks of the engine.
+// Stands for libeva2.so on the Mac: it only writes down what the app asks of the engine. The saves are in saves_stub.cpp.
 #include <jni.h>
 #include <stdio.h>
 #include <string.h>
 
 static char told[1 << 16];
-static void tell(const char *line) { if (strlen(told) + strlen(line) + 2 < sizeof told) strcat(strcat(told, line), "\n"); }
+void tell(const char *line) { if (strlen(told) + strlen(line) + 2 < sizeof told) strcat(strcat(told, line), "\n"); }
 #define NATIVE(type, name) JNIEXPORT type JNICALL Java_eva2_app_Engine_##name
 
-NATIVE(void, start)(JNIEnv *env, jobject self, jstring data, jstring stick, jfloatArray settings) { tell("start"); }
+NATIVE(void, start)(JNIEnv *env, jobject self, jstring data, jstring stick, jboolean japanese, jfloatArray settings) { tell(japanese ? "start in Japanese" : "start"); }
 NATIVE(void, window)(JNIEnv *env, jobject self, jobject surface) { tell("window"); }
-NATIVE(void, place)(JNIEnv *env, jobject self, jfloat density, jfloatArray screen) { tell("place"); }
+NATIVE(void, place)(JNIEnv *env, jobject self, jfloat density, jfloatArray screen) {
+    char line[256];
+    jfloat v[18];
+    const jsize count = (*env)->GetArrayLength(env, screen) < 18 ? (*env)->GetArrayLength(env, screen) : 18;
+    (*env)->GetFloatArrayRegion(env, screen, 0, count, v);
+    int at = snprintf(line, sizeof line, "place at %g:", density);
+    for (int i = 0; i < count; ++i) at += snprintf(line + at, sizeof line - at, " %.0f", v[i]);
+    tell(line);
+}
+NATIVE(void, trimMemory)(JNIEnv *env, jobject self, jboolean all) { tell(all ? "trim all" : "trim"); }
 NATIVE(void, set)(JNIEnv *env, jobject self, jfloatArray settings) {
     char line[64];
     jfloat v[9];
@@ -17,9 +26,23 @@ NATIVE(void, set)(JNIEnv *env, jobject self, jfloatArray settings) {
     snprintf(line, sizeof line, "set muted %d", (int)v[2]);
     tell(line);
 }
+static int playing;
+NATIVE(jboolean, playing)(JNIEnv *env, jobject self) { return playing; }
+NATIVE(void, options)(JNIEnv *env, jobject self, jint rows, jintArray values) {
+    char line[128];
+    jint v[13];
+    (*env)->GetIntArrayRegion(env, values, 0, 13, v);
+    int at = snprintf(line, sizeof line, "options");
+    for (int i = 0; i < 13; ++i) if (rows >> i & 1) at += snprintf(line + at, sizeof line - at, " %d:%d", i, (int)v[i]);
+    tell(line);
+}
+JNIEXPORT void JNICALL Java_ScreensKt_play(JNIEnv *env, jclass type, jboolean on) { playing = on; }
 NATIVE(void, touch)(JNIEnv *env, jobject self, jint id, jint what, jfloat x, jfloat y, jlong time) { tell("touch"); }
-NATIVE(jstring, speed)(JNIEnv *env, jobject self) { return (*env)->NewStringUTF(env, "speed"); }
+static int looks;
+NATIVE(jstring, speed)(JNIEnv *env, jobject self) { ++looks; return (*env)->NewStringUTF(env, "speed"); }
+JNIEXPORT jint JNICALL Java_ScreensKt_looks(JNIEnv *env, jclass type) { return looks; }
 NATIVE(void, signs)(JNIEnv *env, jobject self, jobject bitmap, jobjectArray names, jfloatArray places) { tell("signs"); }
+NATIVE(jobjectArray, words)(JNIEnv *env, jobject self) { return (*env)->NewObjectArray(env, 1, (*env)->FindClass(env, "java/lang/String"), (*env)->NewStringUTF(env, "L")); }
 NATIVE(void, taps)(JNIEnv *env, jobject self, jobject bitmap) { tell("taps"); }
 NATIVE(void, run)(JNIEnv *env, jobject self, jboolean on) { tell(on ? "run" : "stand"); }
 NATIVE(void, answer)(JNIEnv *env, jobject self, jint button) {

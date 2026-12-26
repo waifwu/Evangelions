@@ -1,5 +1,6 @@
 'use strict';
 const byId = id => document.getElementById(id);
+const {t} = gameWords; // a text in the player's language (words.js)
 const menu = Array.from(document.querySelectorAll('.option'));
 const gate = byId('gate');
 const guide = byId('guide');
@@ -20,11 +21,18 @@ for (const item of menu) {
   item.addEventListener('focus', () => select(item));
   item.addEventListener('pointerenter', () => select(item));
 }
+// A command can be clicked as soon as it is seen: the menu is there at once then, and the button does what it says.
+gate.addEventListener('click', event => {
+  if (titleScreen.scene === 'opening' && event.target.closest('.option')) titleScreen.open();
+}, true);
 // On the first screen every press counts, wherever it lands, as it does on the PS2.
 gate.addEventListener('click', event => {
   if (titleScreen.scene !== 'menu' && !event.target.closest('.tool')) titleScreen.open();
 });
+// The commands wait beside the picture. A browser that does not know overflow:clip can still scroll there, with the focus.
+if (!CSS.supports('overflow', 'clip')) gate.addEventListener('scroll', () => gate.scrollTo(0, 0));
 function tool(button, label, symbol) {
+  label = t(label);
   button.title = label;
   button.setAttribute('aria-label', label);
   button.querySelector('use').setAttribute('href', '#' + symbol);
@@ -49,6 +57,16 @@ movie.onvolumechange = () => {
   titleScreen.mute(movie.muted);
   tool(audio, movie.muted ? 'Turn sound on' : 'Mute sound', movie.muted ? 'mute' : 'sound');
 };
+// The other language, by its own name. Everything here is written once, so the page starts again for it.
+const language = byId('language'), other = gameWords.japanese ? ['en', 'English', 'Play in English'] : ['ja', '日本語', '日本語で遊ぶ'];
+language.lang = other[0];
+language.textContent = other[1];
+language.title = other[2];
+language.setAttribute('aria-label', other[2]);
+language.onclick = () => {
+  gameWords.keep(other[0]);
+  location.reload();
+};
 const motion = byId('motion');
 let stopped = false;
 motion.onclick = () => {
@@ -67,7 +85,7 @@ const inSafari = cannotFill && navigator.standalone === false &&
 const onlyFromHome = inSafari || inChrome;
 byId('from-safari').hidden = inChrome;
 byId('from-chrome').hidden = !inChrome;
-if (inChrome) byId('play-here').textContent = 'Play in Chrome';
+if (inChrome) byId('play-here').textContent = t('Play in Chrome');
 const PLAYS_HERE = 'eva2-in-safari'; // or in Chrome, which has a storage of its own
 const fullscreen = byId('fullscreen');
 fullscreen.hidden = !document.fullscreenEnabled && !onlyFromHome;
@@ -90,7 +108,7 @@ let hintTimer;
 document.addEventListener('fullscreenchange', () => {
   const full = !!document.fullscreenElement;
   tool(fullscreen, full ? 'Exit fullscreen' : 'Enter fullscreen', full ? 'shrink' : 'expand');
-  // The opening and the game are asked for in fullscreen too. There the page of the game shows this once it is there.
+  // In the game its own page shows this.
   if (full && stage === 'title' && !byTouch) {
     gameBindings.sayExit(hint);
     hint.classList.add('on');
@@ -108,7 +126,7 @@ let idle;
 function wake() {
   cinema.classList.remove('idle');
   clearTimeout(idle);
-  if (stage === 'opening') idle = setTimeout(() => cinema.classList.add('idle'), 2500);
+  if (stage === 'opening' && loading.hidden) idle = setTimeout(() => cinema.classList.add('idle'), 2500);
 }
 for (const event of ['pointerdown', 'keydown']) cinema.addEventListener(event, wake);
 // A new subtitle under a resting pointer also counts as a move to the browser, at the same place.
@@ -167,7 +185,7 @@ function clearWords() {
   words.replaceChildren();
   words.hidden = true;
 }
-captions.mode = 'hidden';
+captions.mode = gameWords.japanese ? 'disabled' : 'hidden'; // the lines are the song in English
 captions.oncuechange = () => {
   clearWords();
   // A cue change can still arrive after the opening was skipped.
@@ -188,11 +206,15 @@ function endOpening() {
   clearTimeout(idle);
   cinema.classList.remove('idle');
   movie.pause();
+  movie.removeAttribute('src'); // and out of the memory with it
+  movie.load();
+  opening?.abort();
   clearWords();
   cinema.hidden = true;
 }
 // The game runs in a frame on this page: a browser leaves fullscreen when it opens another page.
 let game;
+let closed = Promise.resolve(); // once the game before is gone
 function loadGame(wait) {
   const frame = game = document.createElement('iframe');
   frame.id = 'game';
@@ -201,9 +223,15 @@ function loadGame(wait) {
   if (wait) frame.dataset.wait = wait;
   frame.inert = !!wait;
   frame.onload = () => {
-    if (frame === game && stage === 'game') frame.contentWindow.focus();
+    if (frame === game && stage === 'game') focusGame();
   };
-  document.body.append(frame);
+  // It reads the saves as it starts, so the last one has to be stored by then.
+  closed.then(() => {
+    if (frame === game) document.body.append(frame);
+  });
+}
+function focusGame() {
+  if (!leave.open) game?.contentWindow?.focus();
 }
 // While the opening runs the game gets ready out of sight and stands still where it would start the title's music.
 function prepareGame() {
@@ -216,18 +244,25 @@ function openGame() {
   if (game?.dataset.wait) {
     delete game.dataset.wait;
     game.inert = false;
-    game.contentWindow.gameShown?.(); // not there yet if the page is still loading: then it starts as it does alone
-    game.contentWindow.focus();
+    game.contentWindow?.gameShown?.(); // not there yet if the page is still loading: then it starts as it does alone
+    focusGame();
     return;
   }
   closeGame();
   loadGame();
 }
-async function closeGame() {
-  const frame = game;
+function closeGame() {
+  if (!game) return;
+  const frame = game, before = closed;
   game = null;
-  await frame?.contentWindow.Module?.pspSavesStored; // a save of the last moment is still on its way to the storage
-  frame?.remove();
+  frame.hidden = true;
+  closed = (async () => {
+    await before;
+    // A save of the last moment is still on its way to the storage. One that gets stuck there does not keep the next game waiting.
+    const stored = frame.contentWindow?.Module?.pspSavesStored, late = new Promise(done => setTimeout(done, 5000));
+    await Promise.race([stored, late]).catch(() => {});
+    frame.remove();
+  })();
 }
 function showTitle() {
   stage = 'title';
@@ -249,11 +284,14 @@ window.addEventListener('popstate', event => {
     if (!leave.open) leave.showModal();
   } else showTitle();
 });
+// The game's own Options lead here too (shell.html).
+function leaveGame() {
+  history.replaceState(null, '');
+  showTitle();
+}
 leave.onclose = () => {
-  if (leave.returnValue === 'leave') {
-    history.replaceState(null, '');
-    showTitle();
-  } else game?.contentWindow.focus();
+  if (leave.returnValue === 'leave') leaveGame();
+  else focusGame();
   leave.returnValue = '';
 };
 byId('play').onclick = () => {
@@ -278,14 +316,21 @@ byId('play-here').onclick = () => {
   home.close();
   startGame();
 };
+// Resolves once the opening can be played. It is not wanted any more when `end` is aborted. (In the copy for Cloudflare
+// Pages all of it has to be there first: pages_build/loader.js.)
+let opening;
+async function bringOpening(end) {
+  movie.src = 'opening.mp4';
+}
 function startGame() {
   stage = 'leaving';
   hint.classList.remove('on');
-  movie.src = 'opening.mp4';
-  // Safari lets a movie with sound start later only if it was started once in the press itself.
+  opening = new AbortController();
+  const there = bringOpening(opening.signal);
+  // Safari lets a movie with sound start later only if it was started once in the press itself, be it without a source.
   movie.play().catch(() => {});
   movie.pause();
-  titleScreen.confirm(true, showOpening);
+  titleScreen.confirm(true, () => showOpening(there));
   // Getting ready holds this page up twice for a third of a second. Begun here, the first time falls on the black after
   // the title and the second before the first line is sung.
   setTimeout(prepareGame, 450);
@@ -294,27 +339,28 @@ function startGame() {
 function turnSideways() {
   if (byTouch) screen.orientation?.lock?.('landscape').catch(() => {});
 }
-async function showOpening() {
+async function showOpening(there) {
   stage = 'opening';
   gate.hidden = true;
   cinema.hidden = byId('screen').hidden = skip.hidden = loading.hidden = false;
-  loading.textContent = 'Starting opening…';
+  loading.textContent = t('Starting opening…');
   skip.focus({preventScroll:true});
   wake();
-  // A browser that refuses fullscreen still shows the movie over the whole page.
-  if (document.fullscreenEnabled && !document.fullscreenElement) {
-    document.documentElement.requestFullscreen({navigationUI:'hide'}).then(turnSideways).catch(() => {});
-  } else turnSideways();
+  // The opening and the game stay in the window, or in fullscreen if it was turned on at the title.
+  if (document.fullscreenElement) turnSideways();
   // Esc skips the opening and is a key of the game. Where the browser allows it, holding Esc leaves fullscreen instead.
   navigator.keyboard?.lock?.(['Escape']).catch(() => {});
   try {
-    await movie.play();
+    await there;
+    if (stage === 'opening') await movie.play();
   } catch {
     enterGame();
   }
 }
 movie.onplaying = () => {
-  if (stage === 'opening') loading.hidden = true;
+  if (stage !== 'opening') return;
+  loading.hidden = true;
+  wake();
 };
 movie.onended = movie.onerror = skip.onclick = enterGame;
 // A call or the lock screen stops the movie, and Safari may let it go on only in a press.
@@ -333,6 +379,30 @@ const markers = byId('markers');
 const copy = byId('copy');
 let reference = false;
 let matches = [];
+// What the guide says is long, and is there only when somebody opens it: guide.js, or guide.ja.js in Japanese.
+const guideEntries = [], walkthrough = [], forFingers = [];
+function topic(group, title, ...body) {
+  const number = String(guideEntries.length + 1).padStart(2, '0');
+  guideEntries.push({group, number, title, body});
+}
+function lesson(group, title, image, alt, ...steps) {
+  const number = String(walkthrough.length + 1).padStart(2, '0');
+  walkthrough.push({group, number, title, image, alt, steps});
+}
+let guideComes;
+function loadGuide() {
+  return guideComes ||= new Promise(done => {
+    const script = document.createElement('script');
+    script.src = gameWords.japanese ? 'guide.ja.js' : 'guide.js';
+    script.onload = done;
+    script.onerror = () => {
+      guideComes = undefined; // the next click tries again
+      script.remove();
+      done();
+    };
+    document.head.append(script);
+  });
+}
 // The guide was written for the first set of keys. Brackets mark a key in it, and what that key did then is
 // called by the key that does it now.
 const KEYS_IN_TEXT = {
@@ -374,7 +444,7 @@ function showTopic(i, read = false) {
     if (+button.value === i) button.setAttribute('aria-current', 'page');
     else button.removeAttribute('aria-current');
   }
-  byId('topic-title').textContent = page ? page.title : 'No matching topics';
+  byId('topic-title').textContent = page ? page.title : t(walkthrough.length ? 'No matching topics' : 'No connection');
   scene.hidden = !page?.image;
   markers.replaceChildren();
   copy.replaceChildren();
@@ -402,7 +472,7 @@ function showTopic(i, read = false) {
       copy.append(row);
     });
   } else {
-    for (const text of page ? page.body : ['Clear your search or try a different word.']) {
+    for (const text of page ? page.body : walkthrough.length ? [t('Clear your search or try a different word.')] : []) {
       if (text.rows) {
         copy.append(table(text));
         continue;
@@ -446,9 +516,9 @@ function findTopics() {
     button.onclick = () => showTopic(i,true);
     topics.append(button);
   });
-  if (!matches.length) {
+  if (!matches.length && walkthrough.length) {
     const p = document.createElement('p');
-    p.textContent = 'No results. Try another word or clear your search.';
+    p.textContent = t('No results. Try another word or clear your search.');
     topics.append(p);
   }
   topics.scrollTop = 0;
@@ -478,19 +548,62 @@ function setMode(useReference) {
 }
 byId('walkthrough').onclick = () => setMode(false);
 byId('reference').onclick = () => setMode(true);
-byId('guide-open').onclick = () => titleScreen.confirm(false, () => {
-  guide.showModal();
-  setMode(false);
-});
+byId('guide-open').onclick = () => {
+  const comes = loadGuide();
+  titleScreen.confirm(false, async () => {
+    await comes;
+    if (stage !== 'title' || document.querySelector('dialog[open]')) return;
+    guide.showModal();
+    setMode(false);
+  });
+};
 gameBindings.panel(byId('controls'));
 const toKeys = document.createElement('button');
-toKeys.textContent = 'Mouse and keys';
+toKeys.textContent = t('Mouse and keys');
 const touchPanel = gameTouch.panel(document.body, toKeys);
 toKeys.onclick = () => {
   touchPanel.close();
   byId('controls').showModal();
 };
 byId('controls-open').onclick = () => titleScreen.confirm(false, () => (byTouch ? touchPanel : byId('controls')).showModal());
+// The finished apps lie in downloads/ beside the page (rebuild.sh links them there). The page asks for each, so that it
+// offers only what there is. A row that has its address in start.html is left as it is.
+const downloads = byId('downloads'), games = byId('games');
+async function findApp(row) {
+  const about = row.querySelector('.about');
+  try {
+    const answer = await fetch(row.dataset.file, {method:'HEAD'});
+    if (!answer.ok) {
+      about.textContent = t('Coming soon');
+      return;
+    }
+    const size = answer.headers.get('content-length') / 1e6;
+    about.textContent = [row.dataset.needs, size && (size < 1000 ? Math.round(size) + '\u00a0MB' : (size / 1000).toFixed(2) + '\u00a0GB')]
+      .filter(Boolean).join(' · ');
+    row.href = row.dataset.file;
+    row.download = '';
+  } catch {
+    about.textContent = t('No connection');
+  }
+}
+byId('downloads-open').onclick = () => {
+  const found = Promise.all(Array.from(downloads.querySelectorAll('[data-file]:not([href])'), findApp));
+  titleScreen.confirm(false, async () => {
+    downloads.showModal();
+    await found;
+    if (document.activeElement === downloads.querySelector('.close')) stops(downloads)[0].focus();
+  });
+};
+byId('games-open').onclick = () => titleScreen.confirm(false, () => games.showModal());
+// In these two the arrows go from row to row, as in the menu. What the pointer is on is chosen too.
+function stops(shelf) {
+  return Array.from(shelf.querySelectorAll('a[href],.close'));
+}
+function moveStop(shelf, step) {
+  const all = stops(shelf);
+  all[(all.indexOf(document.activeElement) + step + all.length) % all.length].focus();
+}
+for (const row of document.querySelectorAll('.shelf a')) row.addEventListener('pointerenter', () => row.focus());
 for (const dialog of document.querySelectorAll('dialog')) {
   dialog.querySelector('.close').onclick = () => dialog.close();
   dialog.addEventListener('click', event => {
@@ -515,10 +628,20 @@ document.addEventListener('keydown', event => {
     else if (!event.repeat && (event.key === 'Enter' || event.key === 'Escape' || does('confirm') || does('cancel') || does('escape'))) enterGame();
     return;
   }
-  if (stage === 'game') game.contentWindow.focus();
+  if (stage === 'game') focusGame();
   if (stage !== 'title') return;
   const modal = document.querySelector('dialog[open]');
+  // The arrows and Enter always work here, whatever they do in the game.
+  const down = event.key === 'ArrowDown' || does('down'), up = event.key === 'ArrowUp' || does('up');
+  const confirm = event.key === 'Enter' || does('confirm');
   if (modal) {
+    if (modal.classList.contains('shelf') && (up || down || confirm)) {
+      // The Enter that opened the panel may still be held, and its repeats choose nothing.
+      event.preventDefault();
+      if (up || down) moveStop(modal, down ? 1 : -1);
+      else if (!event.repeat) document.activeElement.click();
+      return;
+    }
     if (modal === guide && event.target !== search && (!narrow.matches || guide.classList.contains('reading'))) {
       if (event.key === 'ArrowLeft') byId('prev').click();
       if (event.key === 'ArrowRight') byId('next').click();
@@ -534,13 +657,11 @@ document.addEventListener('keydown', event => {
     titleScreen.open();
     return;
   }
-  // The arrows and Enter always work here, whatever they do in the game.
-  const down = event.key === 'ArrowDown' || does('down'), up = event.key === 'ArrowUp' || does('up');
   if (up || down) {
     event.preventDefault();
     moveChoice(down ? 1 : -1);
   } else if (does('fullscreen') && !event.repeat && !fullscreen.hidden) fullscreen.click();
-  else if (!event.repeat && event.code !== 'Space' && (does('confirm') || event.key === 'Enter') && !(event.key === 'Enter' && event.target.closest('.tool'))) {
+  else if (!event.repeat && event.code !== 'Space' && confirm && !(event.key === 'Enter' && event.target.closest('.tool'))) {
     event.preventDefault();
     menu[selected].click();
   }
@@ -580,6 +701,10 @@ function pressPad(buttons) {
     if (modal === guide && buttons & LEFT) byId('prev').click();
     if (modal === guide && buttons & RIGHT) byId('next').click();
     if (modal === guide && buttons & (UP | DOWN)) article.scrollBy({top:buttons & UP ? -120 : 120, behavior:'smooth'});
+    if (modal.classList.contains('shelf')) {
+      if (buttons & (UP | DOWN)) moveStop(modal, buttons & DOWN ? 1 : -1);
+      else if (buttons & (CIRCLE | START)) return document.activeElement.click();
+    }
     if (buttons & CROSS) modal.close();
     return;
   }

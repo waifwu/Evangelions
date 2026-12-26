@@ -4,7 +4,7 @@
 // map: scenario 2's bedroom, the living room and out to the Tokyo-3 map.
 // Works on the ordinary server (parts of files) and on the pages folder (whole small files). On the pages folder the
 // address of the site itself (.../) goes the way a player goes, over the title and the opening, which is skipped after
-// SKIP milliseconds. The output then also has how long the game waited for every piece of the disc. BARE=1: nothing is
+// SKIP milliseconds. LANGUAGE=ja plays the Japanese game. The output then also has how long the game waited for every piece of the disc. BARE=1: nothing is
 // fetched ahead, to compare.
 import { chromium } from '/Users/h009/src/fateextra/node_modules/playwright-core/index.mjs';
 import fs from 'node:fs';
@@ -12,7 +12,7 @@ import os from 'node:os';
 import { fileURLToPath } from 'node:url';
 const [, , address, out, route = 'story'] = process.argv;
 const profile = process.env.PROFILE || fs.mkdtempSync(os.tmpdir() + '/eva2-trace-'); // PROFILE: a folder to keep, for a second visit
-const browser = await chromium.launchPersistentContext(profile, { channel: 'chrome', headless: true, viewport: { width: 1280, height: 760 },
+const browser = await chromium.launchPersistentContext(profile, { channel: 'chrome', headless: true, viewport: { width: 1280, height: 760 }, locale: process.env.LANGUAGE || 'en',
   args: ['--autoplay-policy=no-user-gesture-required', '--mute-audio'] });
 const page = browser.pages()[0] || await browser.newPage();
 const began = Date.now(), wrong = [], reads = [], marks = [], faults = [];

@@ -1,0 +1,107 @@
+# Evangelion 2 for the Mac
+
+The master edition (`../eva2_psp`) as an app of its own: the C++ of the port, compiled for Apple silicon, without a browser.
+It needs an Apple silicon Mac with macOS 14 or later. Everything is in the app (1.6 GB), and it opens straight into the game.
+
+- `build/Evangelion 2.app` is the finished app. It can be moved anywhere, for instance to Applications.
+- Saves: `~/Library/Application Support/Evangelion 2/PSP/SAVEDATA`, each a folder. Game > Export Saves and Import Saves use the
+  same ZIP files as the browser version and the apps for Android and Windows. An import is checked as a whole first; a damaged file changes nothing.
+- Settings: Command-comma or M. Fullscreen: F, or Control-Command-F. The game's own OPTIONS has all of them too, with the saves, the
+  updates and Back to Title (`../eva2_psp/README.md`, "The settings in the game's Options").
+- Language: the Mac's, English or Japanese; Settings, View > Language or OPTIONS choose another. The app starts itself again for it.
+- Updates: five seconds after the start and every six hours the app asks GitHub for the newest release, and says so when it is newer and has a file for the Mac. "Check for
+  Updates" in the app's menu and in OPTIONS asks at once. It then opens the download in the browser; the new app is dragged over the old one. Saves and settings stay.
+- It is signed for this Mac only ("ad hoc"). On another Mac, macOS warns at the first start.
+
+## How it is made
+
+| Part | What it does |
+|---|---|
+| `native/engine.mm` | Runs the game and draws it, after `../eva2_android/native/engine.cpp`. Two threads: the game's, which the display's refresh wakes, and the one for graphics. |
+| `native/desk.cpp` | Mouse, keys and gamepad, after `../eva2_psp/web/controls.js`. It builds on the Android app's reading of the screens. |
+| `native/audio.cpp` | Sound. The queue is that of the Android app. |
+| `native/picture_queue.hpp` | Finds out whether pictures are queued before the display. |
+| `native/eva2.h` | All that the Swift side can call, and what the engine calls back. |
+| `app/` | Swift: window, menus, settings, messages, list of saves, gamepads. |
+| `third_party/angle/` | OpenGL ES on Metal. The two libraries are copies of those in the Chrome that Playwright keeps in `~/Library/Caches/ms-playwright/chromium_headless_shell-1234`; nothing was downloaded. Its licence is in the app. |
+
+The app only reads `../eva2_psp` and `../eva2_android` and changes nothing there.
+
+## Building
+
+    cmake -S native -B build/native -G Ninja -DCMAKE_BUILD_TYPE=Release -DCMAKE_OSX_DEPLOYMENT_TARGET=14.0   # once
+    cmake --build build/native -j 4     # minutes the first time, seconds later
+    tools/build_app.sh                  # the app, with copies of the game's files that share their room on the disk
+    tools/make_dmg.sh                   # build/Evangelion2.dmg, for a release and for Downloads in the browser version
+
+After a change in `../eva2_psp` (texts, pictures, program) or in the Android app's sources, run the last two again. When a script
+of the browser version changes (`controls.js`, `bindings.js`, the saves in `shell.html`), its twin here has to change too:
+`desk.cpp`, `Bindings.swift`, `Panels.swift`. `tools/make_icon.swift` makes the icon.
+
+## A new version
+
+1. Raise `CFBundleShortVersionString` and `CFBundleVersion` in `app/Info.plist`, then `tools/build_app.sh` and `tools/make_dmg.sh`.
+2. For Android, `versionName` and `versionCode` in `../eva2_android/app/AndroidManifest.xml`, then its `tools/build_apk.sh`. Both apps get the same number.
+3. A release at github.com/waifwu/Evangelions with the tag `v1.2` (the number with a v) and the files `Evangelion2.dmg`, `Evangelion2.apk` and `Evangelion2-Setup.exe`, always all three, under these
+   names. GitHub takes files up to 2 GB; on 25 December 2026 they had 1.64 and 1.74 GB. A release without `Evangelion2.dmg` is not offered on the Mac, one without `Evangelion2.apk` not on Android, and one without `Evangelion2-Setup.exe` not on Windows. The apps only look at the latest release: one with a repair for a single system still needs all three files, or it hides the release before it from the others.
+
+The updaters see a release only if the repository is public: they ask `/releases/latest` as anybody would and hold no key. On 25 December 2026 it was private and had
+no release, so "Check for Updates" says that GitHub answered 404. The address is `Releases` in `Info.plist`, and `Updater.kt` on Android.
+macOS does not know the maker of this app (there is no Apple certificate). The first start of a downloaded copy has to be allowed in System Settings > Privacy & Security.
+The app does not put a new version in its own place for the same reason. `updater.log` beside the saves says what GitHub answered.
+
+## Tests
+
+- `tests/compare.cpp`: plays the browser's `controls.js` and `desk.cpp` side by side on the same game with made-up mouse, keys
+  and gamepad, and compares every frame.
+
+      cmake --build build/native --target compare
+      build/native/compare "$PWD/build/game" "$PWD/../eva2_psp/web" <empty folder> <frames> <seed> [0 first keys | 1 other keys]
+
+- `tests/sound.cpp`: the sound's queue without a loudspeaker.
+- `tests/Script.swift`: `tools/build_app.sh test` makes a second app with settings of its own that plays a file of commands
+  with real window events: `tools/try.sh <commands> <folder for saves>`. It stays behind all windows. `room` and `town` walk
+  to Shinji's room and to the map where the game can be saved. `window <file>` takes a picture.
+  `EVA2_LANGUAGE=ja` plays in Japanese, `EVA2_UPDATE_FEED=<address>` lets something else answer for GitHub: `<address>/latest` with `{"tag_name": "v9.9"}` and
+  `<address>/download/v9.9/Evangelion2.dmg` (the finished app does not look at this variable), and
+  `EVA2_THEN=<commands>` is for the app after it has started itself again. For that, `EVA2_GAME` has to be a folder outside the Desktop with real copies:
+  the test app only links to the files, and one that the Mac starts by itself waits for leave to read the Desktop. The finished app has its files inside.
+- `EVA2_SPEED=1` prints a line each second: pictures, times, sound.
+
+The test build lies in `build/test/Evangelion 2`, without `.app`: with it macOS listed it beside the finished app as a second
+"Evangelion 2". `tools/try.sh` runs a copy of it in a temporary folder and takes that out of the list again. Backups of the app
+need a name that does not end in `.app` for the same reason.
+
+**26 December 2026:** after a message was closed, the first presses could get lost, because the controls waited until nothing was held. Now only what a
+gamepad holds is waited for, each button and the stick by itself (`let_go` and `feed_controls` in `native/engine.mm`). Checked with the test build: a held gamepad
+button does not count until it was let go, and does not hold up the stick. That quick presses after a message count at once was checked before the buttons were told apart.
+
+## Worth knowing
+
+- Leaving: `eva2_end()` stops the threads, waits up to five seconds for a save that is still being written, and the app then leaves with `_exit`.
+  The usual way out clears the engine's memory under its running threads, which crashed in five of the first test runs.
+- The game's saves are written by a thread of their own (`../eva2_android/native/save_files.cpp`). Import, export and deleting hold it up
+  (`eva2_hold_saves`), and the app waits for it before it starts itself again.
+- A change to fullscreen can leave pictures queued before the display, which delays every key by up to 1/15 s. `native/picture_queue.hpp`
+  (the Windows app uses it, too) leaves out two pictures when it finds that, and two more if it helped. A Mac on which every picture waits for the display anyway loses two, once.
+- "Back to Title" starts the app anew, since the engine lives as long as its process. If the Mac cannot open it again, the running one says so and stays.
+- In the panels the arrow keys, Esc and Delete are fixed; the keys set for the game work too, and I, J, K, L only if nothing is set for them. A save is
+  deleted with the key for △ (V), since the "delete" key of a MacBook is Backspace and goes back.
+- The game stands still while the window is hidden or minimised, and behind the settings.
+- Left out, as on Android: the PS2 title screen, the opening movie and the guide.
+
+Checked on 25 December 2026, version 1.1: `compare.cpp` in two games of 1,500 frames without a difference; in the test app every row of OPTIONS but Full Screen, in both
+languages, at the title and during play; a newer, an equal and a missing release; the change of language; an English save loaded in Japanese. The finished
+app was started once, hidden and with an empty home folder, and opened the Japanese game from its own files.
+
+On 26 December 2026, with presses that wait until a menu takes them ("Presses that come too early" in `../eva2_psp/README.md`): `compare.cpp` in both
+languages without a difference, now also with several keys struck in one frame; in the test app quick and overlapping keys and a gamepad's tap of 24 ms, all counted.
+Built again at 8:11 because one press moved two rows on the title screen: `compare.cpp` 1,500 frames without a difference, one row for each press on the title.
+
+Later on 26 December 2026, after repairs to the saves, the restart, the updater and the gamepad (not yet in the finished app or the disk image): `compare.cpp` 1,500 frames
+in each language and with both sets of keys without a difference; 55 made-up ZIP files, good and damaged, with the same answers as the browser version; in the test app
+an import of 18 saves zipped as the Finder does it, deleting, quitting and going back to the title right after a save with a slow disk, an app that was moved while it ran, and
+the updater against releases with and without a file for the Mac.
+
+The app and disk image of 13:18 that day have all of this and the repairs for even pictures ("Even pictures" in `../eva2_psp/README.md`): `compare.cpp` 1,800 frames without a difference, and a walk
+through the room and the town in the test app at 60 pictures a second without a gap in the sound. A real change to fullscreen was not tried with it.

@@ -7,6 +7,7 @@
   'use strict';
 
   var STORE = 'eva2-controls', ROOM = 3; // inputs for one action
+  var t = gameWords.t, join = gameWords.join, names = function (all) { return gameWords.list(all.map(function (action) { return action.name; })); };
   var WHEEL = /^Wheel/; // cannot be held down, and does not count as a press where a browser asks for one
 
   // id, name, inputs to begin with, what it does, and the inputs that cannot do it. The actions of `pointer`
@@ -43,14 +44,14 @@
       ['settings', 'Settings', ['KeyM'], 'Opens picture size, sound and copies of your saves.', /^(Wheel|Control)/]
     ]]]
   ];
-  var HINT = 'Click a key to change it, or + to add one. Gamepads work too.';
+  var HINT = t('Click a key to change it, or + to add one. Gamepads work too.');
   var POINTER = ['choose', 'walk', 'talk', 'hurry'];
 
   var actions = [], byId = {}, bound = {}, listeners = [];
   COLUMNS.forEach(function (column) {
     column.forEach(function (group) {
       group[1] = group[1].map(function (row) {
-        var action = { id: row[0], name: row[1], first: row[2], what: row[3], not: row[4], pointer: POINTER.indexOf(row[0]) >= 0 };
+        var action = { id: row[0], name: t(row[1]), first: row[2], what: t(row[3]), not: row[4], pointer: POINTER.indexOf(row[0]) >= 0 };
         actions.push(action);
         return byId[action.id] = action;
       });
@@ -130,7 +131,7 @@
   }
   function label(code) {
     var printed = layout && layout.get(code);
-    return printed ? printed.toUpperCase() : named(code);
+    return printed ? printed.toUpperCase() : t(named(code));
   }
 
   // The same in plain letters, for the texts of the game: "O umlaut" for the key with Ö. A French 2 has É on it as well.
@@ -139,7 +140,7 @@
   var SIGNS = { '\u00b2': 'Squared', '\u00b4': 'Acute', '\u00a8': 'Umlaut', '\u00a7': 'Section', '\u00b0': 'Degree', '\u00c6': 'AE', '\u0152': 'OE', '\u00d8': 'O slash',
     '\\': 'Backslash', '~': 'Tilde' }; // the game's font has a yen sign and a line above in these two places
   function plainName(code) {
-    var name = label(code), parts = name.normalize('NFD');
+    var printed = layout && layout.get(code), name = printed ? printed.toUpperCase() : named(code), parts = name.normalize('NFD');
     if (/^[ -~]+$/.test(name)) return SIGNS[name] || name;
     if (/^Digit/.test(code)) return named(code);
     if (/^[A-Z].$/.test(parts) && MARKS[parts[1]]) return parts[0] + ' ' + MARKS[parts[1]];
@@ -171,21 +172,21 @@
     }
     var box = make('div', 'info'), about = box.appendChild(make('p')), said = box.appendChild(make('p'));
     said.setAttribute('role', 'status');
-    var reset = button('Defaults', function () {
-      if (undo) { bound = undo; undo = null; keep(); say('Your own controls are back.'); return; }
+    var reset = button(t('Defaults'), function () {
+      if (undo) { bound = undo; undo = null; keep(); say(t('Your own controls are back.')); return; }
       undo = bound; bound = {};
       setFirst();
       keep();
-      say('All controls are back to how they began.');
+      say(t('All controls are back to how they began.'));
     });
-    var remove = button('Remove', function () {
+    var remove = button(t('Remove'), function () {
       var gone = bound[waiting.id].splice(waiting.slot, 1)[0], action = byId[waiting.id];
       undo = null;
       stop();
       keep();
-      say(label(gone) + ' no longer works for ' + action.name + '.' + without([action]));
+      say(join([t('{0} no longer works for {1}.', label(gone), action.name), without([action])]));
     });
-    var leave = button('Cancel', function () { stop(); say(''); });
+    var leave = button(t('Cancel'), function () { stop(); say(''); });
     remove.classList.add('answer');
     leave.classList.add('answer');
     foot.prepend(box, reset, remove, leave);
@@ -203,13 +204,9 @@
       if (text && !waiting) timer = setTimeout(say, 6000, '');
       explain();
     }
-    function names(all) {
-      var words = all.map(function (action) { return action.name; }), last = words.pop();
-      return words.length ? words.join(', ') + ' and ' + last : last;
-    }
     function without(all) {
       var none = all.filter(function (action) { return !bound[action.id].length; });
-      return none.length ? ' Nothing is set for ' + names(none) + ' now.' : '';
+      return none.length ? t('Nothing is set for {0} now.', names(none)) : '';
     }
 
     function draw() {
@@ -219,7 +216,7 @@
         var side = make('div', 'side');
         column.forEach(function (group) {
           var frame = side.appendChild(make('section', 'group'));
-          frame.appendChild(make('h3', '', group[0]));
+          frame.appendChild(make('h3', '', t(group[0])));
           group[1].forEach(function (action) { frame.appendChild(line(action)); });
         });
         return side;
@@ -227,7 +224,7 @@
       list.scrollTop = scroll;
       var again = at.action && list.querySelector('[data-action=' + at.action + '][data-slot="' + at.slot + '"]');
       if (again) again.focus({ preventScroll: true });
-      reset.textContent = undo ? 'Undo' : 'Defaults';
+      reset.textContent = t(undo ? 'Undo' : 'Defaults');
       reset.disabled = !undo && !changed();
       reset.hidden = close.hidden = !!waiting;
       leave.hidden = !waiting;
@@ -246,7 +243,7 @@
       el.className = code ? 'key' : 'key add';
       el.dataset.action = action.id;
       el.dataset.slot = slot;
-      el.setAttribute('aria-label', code ? action.name + ': ' + (SPOKEN[code] || label(code)) + '. Change' : 'Add a key for ' + action.name);
+      el.setAttribute('aria-label', code ? t('{0}: {1}. Change', action.name, SPOKEN[code] ? t(SPOKEN[code]) : label(code)) : t('Add a key for {0}', action.name));
       if (waiting && waiting.id === action.id && waiting.slot === slot) el.classList.add('waiting');
       return el;
     }
@@ -259,7 +256,7 @@
       window.addEventListener('wheel', onWheel, { capture: true, passive: false });
       window.addEventListener('blur', leaveIt);
       draw();
-      say('Press the new key or mouse button for ' + action.name + '.');
+      say(t('Press the new key or mouse button for {0}.', action.name));
     }
     function stop() {
       waiting = null;
@@ -274,17 +271,17 @@
       var action = byId[waiting.id];
       code = plain(code);
       if (action.not && action.not.test(code)) {
-        say(label(code) + ' cannot do that. Press something else for ' + action.name + '.');
+        say(t('{0} cannot do that. Press something else for {1}.', label(code), action.name));
         return;
       }
-      var moved = assign(waiting.id, waiting.slot, code), text = action.name + ' is now ' + label(code) + '.';
+      var moved = assign(waiting.id, waiting.slot, code), text = [t('{0} is now {1}.', action.name, label(code))];
       undo = null;
       var swapped = moved.filter(function (one) { return one.now; }), lost = moved.filter(function (one) { return !one.now; });
       function who(all) { return names(all.map(function (one) { return one.action; })); }
-      if (swapped.length) text += ' ' + who(swapped) + (swapped.length > 1 ? ' have ' : ' has ') + label(swapped[0].now) + ' instead.';
-      if (lost.length) text += ' It no longer works for ' + who(lost) + '.' + without(lost.map(function (one) { return one.action; }));
+      if (swapped.length) text.push(t(swapped.length > 1 ? '{0} have {1} instead.' : '{0} has {1} instead.', who(swapped), label(swapped[0].now)));
+      if (lost.length) text.push(t('It no longer works for {0}.', who(lost)), without(lost.map(function (one) { return one.action; })));
       stop();
-      say(text);
+      say(join(text));
     }
 
     function eat(e) { e.preventDefault(); e.stopImmediatePropagation(); }
@@ -294,7 +291,7 @@
       if (e.repeat) { eat(e); return; } // the key that chose this line is still down
       if (KEPT.test(e.code) || !e.code) {
         eat(e);
-        say('That key belongs to the browser. Press another one for ' + byId[waiting.id].name + '.');
+        say(t('That key belongs to the browser. Press another one for {0}.', byId[waiting.id].name));
         return;
       }
       if ((e.ctrlKey && !/^Control/.test(e.code)) || e.metaKey || e.altKey) return; // a shortcut of the browser
@@ -367,12 +364,13 @@
     // The input that stands for an action in a text or picture: the one that was written for, or else the first it has
     // now; '' if it has none
     keyOf: keyOf,
-    nameFor: function (id, code) { return label(keyOf(id, code)) || 'no key'; },
+    nameFor: function (id, code) { return label(keyOf(id, code)) || t('no key'); },
     // The notice in fullscreen, on the title screen and in the game. Without a key of the page it is the browser's own.
     sayExit: function (el) {
       var code = keyOf('fullscreen', 'KeyF'), key = document.createElement('b');
       key.textContent = code ? label(code) : 'Esc';
-      el.replaceChildren(code ? 'Press ' : 'Hold ', key, ' to exit fullscreen');
+      if (gameWords.japanese) el.replaceChildren(key, code ? 'を押すとフルスクリーンを解除します' : 'を長押しするとフルスクリーンを解除します');
+      else el.replaceChildren(code ? 'Press ' : 'Hold ', key, ' to exit fullscreen');
     },
     // What an input is called in a text inside the game, which shows plain letters only. Twelve letters at most; the
     // longest name that fits in is WIDEST in tools/font_spacing.py.

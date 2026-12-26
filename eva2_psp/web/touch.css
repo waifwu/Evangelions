@@ -35,7 +35,7 @@ body.by-touch{user-select:none;-webkit-user-select:none;-webkit-touch-callout:no
 /* --aside…: how much further in it has to go, clear of the camera's cut-out, or of its neighbour where they stand in a row */
 #pad :is(.cancel,.menu,.skip){bottom:calc(var(--foot) + var(--step));--side:calc(var(--edge) + var(--aside1))}
 /* Few screens want more. Triangle goes above cross then, and square on top. */
-#pad .cancel:not([hidden])~.menu{bottom:calc(var(--foot) + var(--step)*2);--side:calc(var(--edge) + var(--aside2))}
+#pad :where(.cancel:not([hidden]))~.menu{bottom:calc(var(--foot) + var(--step)*2);--side:calc(var(--edge) + var(--aside2))}
 #pad .square{bottom:calc(var(--foot) + var(--step)*3);--side:calc(var(--edge) + var(--aside3))}
 
 #pad.row :is(.cancel,.menu,.skip,.square),#pad.row .cancel:not([hidden])~.menu{bottom:var(--foot)}
@@ -120,6 +120,10 @@ body:not(.by-touch) .touch-hint,body.by-touch .touch-hint+.saves-hint{display:no
 }
 body.touch .panel{max-width:calc(100vw - 2*max(12px,var(--inset,max(env(safe-area-inset-left,0px),env(safe-area-inset-right,0px)))))}
 body.touch .panel select{height:40px;min-height:0}
+/* An iPhone zooms the page to a list with smaller letters than 16px when it opens. */
+@supports (-webkit-touch-callout:none){
+  body.touch .panel select{min-width:7.8em;font-size:16px}
+}
 /* Sideways a phone is low and wide: a lower title, and two settings to a row. */
 @media(max-height:480px){
   .panel{max-height:calc(100dvh - 12px)}

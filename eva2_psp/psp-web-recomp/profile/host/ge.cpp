@@ -255,14 +255,6 @@ std::uint32_t Ge::relative_address(std::uint32_t data) const {
 }
 
 bool Ge::run_list(std::uint32_t start, std::uint32_t stall) {
-    const double started = g_list_timing ? now_ms() : 0.0;
-    struct Timer {
-        Stats &stats;
-        double start;
-        ~Timer() {
-            if (g_list_timing) stats.nanoseconds += static_cast<std::uint64_t>((now_ms() - start) * 1e6);
-        }
-    } timer{stats_, started};
     if (!between_replay_) {
         ++stats_.lists;
         if (between_on_) {
@@ -271,8 +263,22 @@ bool Ge::run_list(std::uint32_t start, std::uint32_t stall) {
         }
     }
     pc_ = start & 0x0FFFFFFFu;
-    stall &= 0x0FFFFFFFu;
     call_stack_.clear();
+    return go_on(stall);
+}
+
+bool Ge::go_on(std::uint32_t stall) {
+    const double started = g_list_timing ? now_ms() : 0.0;
+    struct Timer {
+        Stats &stats;
+        double start;
+        ~Timer() {
+            if (g_list_timing) stats.nanoseconds += static_cast<std::uint64_t>((now_ms() - start) * 1e6);
+        }
+    } timer{stats_, started};
+    stall &= 0x0FFFFFFFu;
+    paused_ = false;
+    std::uint32_t draws = 0;
     // Commands are read through a raw pointer to the current 4 KiB page.
     const std::uint8_t *page = nullptr;
     std::uint32_t page_start = 1u;
@@ -307,6 +313,11 @@ bool Ge::run_list(std::uint32_t start, std::uint32_t stall) {
         }
         execute(op);
         previous = op;
+        // Asking after every draw would cost more than it brings.
+        if ((op >> 24u) == kPrim && pause_ && !between_replay_ && ++draws % 16u == 0u && pause_()) {
+            paused_ = true;
+            return false;
+        }
     }
     return true;
 }
@@ -1039,7 +1050,9 @@ void Ge::draw_primitive(std::uint32_t type, std::uint32_t count) {
             }
             ++stats_.triangles;
             if (!flat) {
-                gl_->indexed_triangle(batch_index(a), batch_index(b), batch_index(c));
+                // One after the other, or the compiler may choose the order, and layout_letters finds no letter.
+                const std::uint32_t ia = batch_index(a), ib = batch_index(b), ic = batch_index(c);
+                gl_->indexed_triangle(ia, ib, ic);
                 return;
             }
             GlVertex va = scratch_screen_[a], vb = scratch_screen_[b];
@@ -2052,9 +2065,14 @@ void Ge::emit_sprite(const Vertex &a, const Vertex &b) {
 // the state before the first, and for every draw its place in memory and its matrices.
 // Drawing again (draw_between): the state is put back, the same calls run again from the
 // lists still in the game's memory, and each draw takes the matrices between its own and
-// its counterpart's.  A draw's counterpart is the first unused draw of the frame before
-// with the same vertex address, vertex type, primitive and count.  Finish and signal
-// callbacks and block transfers are left out the second time.
+// its counterpart's.  A draw's counterpart is a draw of the frame before with the same
+// vertex address, vertex type, primitive and count.  Several things can be drawn from the
+// same vertices, and one that comes into view or leaves it shifts all that are drawn after
+// it, so of several it is the one that stood in the same place, and of those that are left
+// the nearest.  Where as many are left as there were and all together went less far in the
+// order they were drawn in, it is that order: a row of things can go further in a frame
+// than it is from one to the next.  Finish and signal callbacks and block transfers are
+// left out the second time.
 //
 // 2D draws (through mode: text, windows, gauges, menus) have no matrices: their vertices
 // are screen positions.  Those are kept for each frame as decoded, and a 2D draw is drawn
@@ -2126,6 +2144,9 @@ constexpr float kBetweenBeside = 24.0f;
 // corners may differ for it still to have kept its shape.
 constexpr std::uint32_t kBetweenTries = 48u, kBetweenRounds = 64u, kBetweenAnyTexture = 0xFFFFFFFFu;
 constexpr float kBetweenRounding = 2.0f;
+// Of more pairs than this among the things drawn from the same vertices, the nearest are not looked for: they are taken
+// in the order they were drawn in.
+constexpr std::size_t kBetweenAlike = 4096u;
 // 2D draws with more vertices than this are not kept (none seen: a screen of text is 2 to 4 a letter).
 constexpr std::uint32_t kBetweenFlatMost = 8192u;
 
@@ -2230,6 +2251,14 @@ bool between_thing(Matrix43 &out, const Matrix43 &before, const Matrix43 &now, f
     }
     between_mix(out, before, now, t);
     return true;
+}
+
+// How far apart two places of a thing are (squared); a turn counts for little.
+float between_apart(const Matrix43 &a, const Matrix43 &b) {
+    float went = 0.0f, turned = 0.0f;
+    for (std::size_t i = 0; i < 9; ++i) turned += (a[i] - b[i]) * (a[i] - b[i]);
+    for (std::size_t i = 9; i < 12; ++i) went += (a[i] - b[i]) * (a[i] - b[i]);
+    return went + 0.01f * turned;
 }
 
 std::uint64_t between_key(std::uint32_t vaddr, std::uint32_t vtype, std::uint32_t prim, std::uint32_t count,
@@ -2379,6 +2408,16 @@ int Ge::between_plan(std::uint32_t target) {
             break;
         }
     }
+    const auto used = [this](std::int32_t j) { return between_used_[static_cast<std::size_t>(j)] != 0; };
+    const auto take = [this](std::uint32_t i, std::int32_t j) {
+        between_pair_[i] = j;
+        between_used_[static_cast<std::size_t>(j)] = static_cast<std::int32_t>(i) + 1;
+    };
+    const auto in_its_place = [&now, &before](const BetweenDraw &d, const BetweenDraw &p) {
+        return before.m43[p.world] == now.m43[d.world] &&
+               (d.bones < 0 || before.bones[static_cast<std::size_t>(p.bones)] == now.bones[static_cast<std::size_t>(d.bones)]);
+    };
+    between_alike_.clear();
     bool on_target = false, moved = false;
     std::vector<std::uint32_t> view_uses(now.m43.size(), 0u);
     for (std::size_t i = 0; i < now.draws.size(); ++i) {
@@ -2387,12 +2426,12 @@ int Ge::between_plan(std::uint32_t target) {
         if (!d.through) ++view_uses[d.view];
         else if (d.flat < 0) continue;
         if (between_pair_[i] >= 0) continue;
-        const auto found = between_first_.find(d.through ? d.flat_placed : between_key(d.vaddr, d.vtype, d.prim, d.count));
+        const std::uint64_t key = d.through ? d.flat_placed : between_key(d.vaddr, d.vtype, d.prim, d.count);
+        const auto found = between_first_.find(key);
         if (found == between_first_.end() || found->second < 0) continue;
-        std::int32_t pair = found->second;
+        std::int32_t pair = -1;
         if (d.through) { // in its place with other colours: the nearest
             float nearest = 0.0f;
-            pair = -1;
             for (std::int32_t j = found->second; j >= 0; j = between_next_[static_cast<std::size_t>(j)]) {
                 const BetweenDraw &p = before.draws[static_cast<std::size_t>(j)];
                 if (between_used_[static_cast<std::size_t>(j)] != 0 || !same_draw(p, d)) continue;
@@ -2403,12 +2442,56 @@ int Ge::between_plan(std::uint32_t target) {
             }
             if (pair < 0) continue;
         } else {
-            const BetweenDraw &p = before.draws[static_cast<std::size_t>(pair)];
-            if (!same_draw(p, d) || p.vaddr != d.vaddr) continue;
-            found->second = between_next_[static_cast<std::size_t>(pair)];
+            while (found->second >= 0 && used(found->second)) found->second = between_next_[static_cast<std::size_t>(found->second)];
+            for (std::int32_t j = found->second; j >= 0 && pair < 0; j = between_next_[static_cast<std::size_t>(j)]) {
+                const BetweenDraw &p = before.draws[static_cast<std::size_t>(j)];
+                if (!used(j) && same_draw(p, d) && p.vaddr == d.vaddr && in_its_place(d, p)) pair = j;
+            }
+            if (pair < 0) {
+                between_alike_.emplace_back(key, static_cast<std::uint32_t>(i));
+                continue;
+            }
         }
-        between_pair_[i] = pair;
-        between_used_[static_cast<std::size_t>(pair)] = static_cast<std::int32_t>(i) + 1;
+        take(static_cast<std::uint32_t>(i), pair);
+    }
+    // 3D draws that are not where they were: those from the same vertices, and the draws before that are left for them.
+    std::sort(between_alike_.begin(), between_alike_.end());
+    for (std::size_t from = 0, to = 0; from < between_alike_.size(); from = to) {
+        while (to < between_alike_.size() && between_alike_[to].first == between_alike_[from].first) ++to;
+        const BetweenDraw &like = now.draws[between_alike_[from].second];
+        between_left_.clear();
+        for (std::int32_t j = between_first_.find(between_alike_[from].first)->second; j >= 0; j = between_next_[static_cast<std::size_t>(j)]) {
+            const BetweenDraw &p = before.draws[static_cast<std::size_t>(j)];
+            if (!used(j) && same_draw(p, like) && p.vaddr == like.vaddr) between_left_.push_back(j);
+        }
+        const std::size_t things = to - from, places = between_left_.size();
+        float in_order = 0.0f, by_place = 0.0f;
+        bool ordered = things * places <= 1u || things * places > kBetweenAlike;
+        if (!ordered) {
+            between_nears_.clear();
+            for (std::size_t n = 0; n < things; ++n) {
+                const BetweenDraw &d = now.draws[between_alike_[from + n].second];
+                for (std::size_t k = 0; k < places; ++k) {
+                    const BetweenDraw &p = before.draws[static_cast<std::size_t>(between_left_[k])];
+                    float apart = between_apart(now.m43[d.world], before.m43[p.world]);
+                    if (d.bones >= 0) apart += between_apart(now.bones[static_cast<std::size_t>(d.bones)][0], before.bones[static_cast<std::size_t>(p.bones)][0]);
+                    if (n == k) in_order += apart;
+                    between_nears_.push_back({apart, between_alike_[from + n].second, between_left_[k]});
+                }
+            }
+            std::sort(between_nears_.begin(), between_nears_.end(), [](const BetweenNear &a, const BetweenNear &b) {
+                if (a.apart != b.apart) return a.apart < b.apart;
+                return a.now != b.now ? a.now < b.now : a.before < b.before;
+            });
+            for (const BetweenNear &near : between_nears_) {
+                if (between_pair_[near.now] >= 0 || used(near.before)) continue;
+                take(near.now, near.before);
+                by_place += near.apart;
+            }
+            ordered = things == places && in_order <= by_place;
+        }
+        if (ordered)
+            for (std::size_t n = 0; n < std::min(things, places); ++n) take(between_alike_[from + n].second, between_left_[n]);
     }
     // 2D draws that are not where they were.  Each may be any draw before with the same
     // picture that is left; every such pair is a vote for the move it would be.
@@ -2835,8 +2918,10 @@ int Ge::draw_between(float t, std::uint32_t target) {
     between_replay_ = true;
     between_lost_ = false;
     between_index_ = 0u;
+    if (gl_ != nullptr) gl_->drawing_between(true);
     // By index: a list that changed under us could make run_list note nothing, but never this loop grow.
     for (std::size_t i = 0; i < between_cur_.runs.size() && !between_lost_; ++i) run_list(between_cur_.runs[i].first, between_cur_.runs[i].second);
+    if (gl_ != nullptr) gl_->drawing_between(false);
     between_replay_ = false;
     between_apply(end);
     pc_ = pc;

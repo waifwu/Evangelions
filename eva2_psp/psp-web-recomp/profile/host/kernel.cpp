@@ -34,7 +34,7 @@ using Clock = std::chrono::steady_clock;
 #endif
 
 constexpr std::uint64_t kFrameUs = 16683u; // 59.94 Hz
-constexpr std::uint32_t kHeartbeatInterval = 1024u;
+constexpr std::uint64_t kSliceCheckInterval = 128u; // calls of recompiled code between two looks at the clock
 
 constexpr std::uint32_t kErrorNoMemory = 0x80020190u;
 constexpr std::uint32_t kErrorUnknownUid = 0x800200CBu;
@@ -65,7 +65,9 @@ Kernel *g_kernel = nullptr;
 psprecomp::Runtime *g_runtime = nullptr;
 Clock::time_point g_slice_deadline{};
 
-void slice_heartbeat(std::uint64_t, std::uint32_t) {
+// Also called between nested calls, which can go on for tens of milliseconds without coming back to Runtime::run.
+void check_slice(psprecomp::Runtime &, psprecomp::AllegrexContext &) {
+    if (g_runtime->stopped()) return;
     if (Clock::now() >= g_slice_deadline) g_runtime->stop("slice");
     else if (g_kernel->interrupt_pending()) g_runtime->stop("interrupt");
 }
@@ -226,7 +228,7 @@ void Kernel::install_fallback(const psprecomp::PspImport &import) {
 
 void Kernel::install(const std::vector<psprecomp::PspImport> &imports) {
     rt_.register_function(kThreadReturnAddress, &thread_return_trampoline, "pspweb_thread_return");
-    psprecomp::set_runtime_heartbeat_hook(&slice_heartbeat, kHeartbeatInterval);
+    psprecomp::set_runtime_starvation_hook(&check_slice, kSliceCheckInterval);
 
     const char *tm = "ThreadManForUser";
     hle(tm, 0x446D8DE6u, "sceKernelCreateThread", &Kernel::sceKernelCreateThread);
@@ -1517,8 +1519,7 @@ void Kernel::sceDisplaySetFrameBuf(Ctx &ctx) {
         // A new picture: what the GE draws from here on belongs to the next one (pictures between frames, ge.cpp).
         ++display_.changes;
         display_.previous = display_.framebuffer;
-        display_.change_period = display_.vcount - display_.change_vcount;
-        display_.change_vcount = display_.vcount;
+        display_.changed();
         ge_worker_->post([ge = ge_.get()] { ge->end_frame(); });
     }
     if (ctx.gpr[4] != 0u && ctx.gpr[4] != display_.framebuffer)

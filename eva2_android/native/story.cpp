@@ -1,11 +1,14 @@
 #include "story.hpp"
 
+#include "app.hpp"
+#include "platform_files.hpp"
 #include "save_files.hpp"
 
 #include <algorithm>
-#include <array>
 #include <bit>
+#include <chrono>
 #include <cstdio>
+#include <cstring>
 #include <fstream>
 #include <map>
 #include <system_error>
@@ -23,6 +26,7 @@ constexpr std::uint32_t kPlayer = P + 0x3be400, kScenario = P + 0x3be408, kOpens
 constexpr std::uint32_t kGameTitle = P + 0x1e6084, kSaveWords = P + 0x1e6034;
 constexpr std::uint32_t kFirst = 0x1e, kAll = 0x3fffe, kLast = 1u << 18;
 constexpr std::int32_t kWatching = 19;
+constexpr int kPatience = 20;
 constexpr char kSave[] = "ULJS00061_SYS";
 
 int count(std::uint32_t bits) { return std::popcount(bits & 0x7fffeu); }
@@ -89,31 +93,44 @@ std::uint32_t Unlocks::reached() const {
     return bits;
 }
 
+// The clear file is on a disk here, not in memory as in the browser, so it is only read when it has changed.
+void Unlocks::read() {
+    const std::filesystem::path path = saves_ / kSave / "SECURE.BIN";
+    std::error_code error;
+    const auto written = std::filesystem::last_write_time(path, error);
+    if (error) file_.clear();
+    if (error || (written == written_ && !file_.empty())) return;
+    std::ifstream in(path, std::ios::binary);
+    file_.assign(kSize + 1, '\0');
+    in.read(file_.data(), kSize + 1);
+    file_.resize(static_cast<std::size_t>(in.gcount()));
+    written_ = written;
+}
+
 // The clear file can change under the running game when saves are imported. What is open or cleared in one of the two
 // is then in both.
 void Unlocks::join() {
-    std::ifstream in(saves_ / kSave / "SECURE.BIN", std::ios::binary);
-    std::array<char, kSize + 1> file{};
-    if (!in.read(file.data(), kSize) || in.peek() != std::ifstream::traits_type::eof() || g_.integer(kPhase) == 0) return;
+    read();
+    if (file_.size() != kSize || g_.integer(kPhase) == 0) return;
     const auto there_at = [&](std::uint32_t offset) {
         std::uint32_t v;
-        std::memcpy(&v, file.data() + offset, 4);
+        std::memcpy(&v, file_.data() + offset, 4);
         return v;
     };
     if (there_at(0) != kMagic) return;
     if (g_.word(kSystem) != kMagic)
         for (std::uint32_t i = 0; i < kSize; i += 4) g_.set(kSystem + i, there_at(i));
-    bool more = false;
     for (const std::uint32_t offset : {kOpen, kCleared}) {
-        const std::uint32_t there = there_at(offset), here = g_.word(kSystem + offset), all = there | here;
+        const std::uint32_t there = there_at(offset), here = g_.word(kSystem + offset);
+        std::uint32_t all = there | here;
+        if (offset == kOpen && (all & kAll) == kAll) all |= kLast;
         if (all != here) g_.set(kSystem + offset, all);
         if ((all & ~g_.word(kHeader + offset)) != 0u) g_.set(kHeader + offset, all | g_.word(kHeader + offset));
-        more = more || all != there;
+        unsaved_ = unsaved_ || all != there;
     }
-    if (more) store(g_.word(kSystem + kOpen), g_.word(kSystem + kCleared));
 }
 
-void Unlocks::store(std::uint32_t open, std::uint32_t cleared) const {
+void Unlocks::store() {
     std::string data(kSize, '\0');
     for (std::uint32_t i = 0; i < kSize; ++i) data[i] = static_cast<char>(g_.byte(kSystem + i));
     const auto word = [&](std::uint32_t offset) { return text(g_.word(kSaveWords + offset)); };
@@ -124,11 +141,22 @@ void Unlocks::store(std::uint32_t open, std::uint32_t cleared) const {
     };
     const std::string about = sfo({{"CATEGORY", words("MS", 4)}, {"PARENTAL_LEVEL", number(1)}, {"SAVEDATA_DIRECTORY", words(kSave, 64)},
                                    {"TITLE", words(text(kGameTitle), 128)}, {"SAVEDATA_TITLE", words(word(0x44), 128)},
-                                   {"SAVEDATA_DETAIL", words(line(word(0x48), open) + line(word(0x4c), cleared), 1024)}});
-    SaveFiles files(saves_ / kSave);
-    files.write("SECURE.BIN", data.data(), data.size());
-    files.write("PARAM.SFO", about.data(), about.size());
-    files.finish();
+                                   {"SAVEDATA_DETAIL", words(line(word(0x48), g_.word(kSystem + kOpen)) + line(word(0x4c), g_.word(kSystem + kCleared)), 1024)}});
+    unsaved_ = false;
+    storing_ = start_save(saves_ / kSave, {{"SECURE.BIN", data}, {"PARAM.SFO", about}});
+}
+
+// What came of storing. If it did not work it is tried again, but the player hears of it only the first time.
+void Unlocks::hear() {
+    if (!storing_.valid() || storing_.wait_for(std::chrono::seconds(0)) == std::future_status::timeout) return;
+    const std::error_code error = storing_.get();
+    file_.clear();
+    if (error) {
+        unsaved_ = true;
+        wait_ = kPatience;
+        if (!told_) save_failed(no_room(error));
+    }
+    told_ = static_cast<bool>(error);
 }
 
 void Unlocks::open(std::uint32_t bits) {
@@ -148,11 +176,11 @@ void Unlocks::open(std::uint32_t bits) {
     g_.set(kSystem + kOpen, now);
     g_.set(kSystem + kNew, fresh);
     g_.set(kSystem + 0x40, kSaveSize);
-    store(now, cleared);
+    unsaved_ = true;
     std::string lines;
     for (std::uint32_t n = 1; n <= 18; ++n)
         if ((fresh >> n & 1u) != 0u)
-            lines += (lines.empty() ? "" : "\n") + std::string("Scenario ") + std::to_string(n) + " is open: " + text(g_.word(kTitles + n * 4));
+            lines += (lines.empty() ? "" : "\n") + (japanese() ? "シナリオ" + std::to_string(n) + "が解放されました：" : "Scenario " + std::to_string(n) + " is open: ") + text(g_.word(kTitles + n * 4));
     if (announce) announce(lines);
 }
 
@@ -161,10 +189,13 @@ void Unlocks::open(std::uint32_t bits) {
 void Unlocks::frame() {
     if (!g_.attached() || ++frames_ < 30) return;
     frames_ = 0;
-    join();
+    hear();
+    if (!storing_.valid()) join();
     const std::uint32_t bits = reached(), sure = bits & last_;
     last_ = bits;
     if (sure != 0u) open(sure);
+    if (wait_ > 0) --wait_;
+    else if (unsaved_ && !storing_.valid()) store();
 }
 
 // ---- Pauses: web/pauses.js ----

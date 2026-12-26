@@ -139,8 +139,10 @@ def room(text):
     return cols(BUTTON.sub(WIDEST, text))
 
 
-def build(at):
-    """-> (bytes to place at `at`, [(address, words before, words after)], [(address, relocation type)]).
+def build(at, latin=True):
+    """latin: False for the Japanese program, whose half-width letters stay as the game has them; the sharper small font is
+    in both, and so is every routine, at the same address.
+    -> (bytes to place at `at`, [(address, words before, words after)], [(address, relocation type)]).
     The bytes are the table and two routines; a relocation of type 4 is a jump, 5 and 6 the high
     and low half of an address."""
     V0, V1, A0, A1, A2, A3, T0, T1, T2, T3, T4, T5, T6, T7 = range(2, 16)
@@ -158,7 +160,7 @@ def build(at):
         i(0x0c, T0, T0, 4),                                 #  1 andi  t0,t0,4         a system font?
         i(0x04, T0, 0, OLD - 3),                            #  2 beq   t0,zero,old
         i(0x09, S2, T0, -FIRST),                            #  3 addiu t0,s2,-0x20
-        i(0x0b, T0, T1, LAST - FIRST + 1),                  #  4 sltiu t1,t0,95        0x20..0x7e?
+        i(0x0b, T0, T1, LAST - FIRST + 1 if latin else 0),  #  4 sltiu t1,t0,95        0x20..0x7e?  (Japanese: never)
         i(0x04, T1, 0, OLD - 6),                            #  5 beq   t1,zero,old
         i(0x0f, 0, T2, (table + 0x8000) >> 16),             #  6 lui   t2,high(table)
         r(T2, T0, T2, 0, 0x21),                             #  7 addu  t2,t2,t0
@@ -266,7 +268,7 @@ def build(at):
         (0x64de4, (0x311200ff,), (i(0x29, SP, T0, 0x0e),)),                 # sh   t0,0xe(sp)
         (0x64dec, (0x30f100ff,), (i(0x29, SP, A3, 0x0c),)),                 # sh   a3,0xc(sp)
         (0x64e24, (0xa7b1000c, 0xa7b2000e, 0xafb50014, 0xa7b40010), (       # t0 = the top of the picture, in 64ths of a row
-            i(0x0b, S3, V1, 0x80),                                          # sltiu v1,s3,0x80   a Latin letter?
+            i(0x0b, S3, V1, 0x80 if latin else 0),                          # sltiu v1,s3,0x80   a Latin letter?
             r(0, V1, V1, {1: 6, 2: 7}[RAISE], 0x00),                        # sll   v1,v1,7      two rows
             r(T0, V1, T0, 0, 0x23),                                         # subu  t0,t0,v1
             0)),

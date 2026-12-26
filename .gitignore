@@ -19,6 +19,8 @@ EBOOT*
 /eva2_psp/psp-web-recomp/profile/generated/
 /eva2_psp/psp-web-recomp/PSPRecomp/
 /eva2_android/build/
+/eva2_mac/build/
+/eva2_windows/build/
 /eva2_browser/disc/
 /eva2_browser/emulator/
 /eva2_recomp/ps2-web-recomp/games/

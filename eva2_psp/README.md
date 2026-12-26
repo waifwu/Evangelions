@@ -18,6 +18,7 @@ The PPSSPP fallback still uses the original Japanese disc.
 | `work/` | PPSSPP settings backup, the one-run settings file and logs from the dump and the builds |
 | `psp-web-recomp/` | Clone of `snuri00/psp-web-recomp` at `37826ab`, with its `PSPRecomp` dependency, the translated game (`profile/generated/eva2psp`), the extracted disc (`games/eva2psp/root/disc`) and the web build (`build/web-eva2psp`) |
 | `patches/psp-web-recomp-eva2psp.patch` | The changes made to that clone's runtime for this game (`git apply` it on a fresh clone) |
+| `patches/psprecomp-eva2psp.patch` | The same for `PSPRecomp` inside it: one translation for two programs (`--alternate`), see "In Japanese"; the clock that is looked at in nested calls; memory accesses at its edge |
 | `rebuild.sh` | Rebuilds the recompiled page with the Homebrew Emscripten |
 | `pages_build/` | Makes `pages/`, a private copy of the browser version for Cloudflare Pages, with files fetched ahead; see its README |
 | `ppsspp-web/site/` | The unofficial PPSSPP WebAssembly page, copied from `root-hunter.github.io/ppsspp-web` on 2026-12-18. `another_cases.iso` in it is a link to `disc/` |
@@ -106,7 +107,7 @@ tapped until the game has read it, and that key press registers there. The PPSSP
 
 ### Recompiled port (the target)
 
-The game's own code translated to C++ and compiled to WebAssembly: 119 code units, a 55 MB
+The game's own code translated to C++ and compiled to WebAssembly: 475 code units (119 until 25 December 2026, see "Memory"), a 56 MB
 `index.wasm`. Disc files are read on demand from `games/eva2psp/root/disc`.
 
 ```sh
@@ -144,7 +145,9 @@ What it took beyond the project's own `port.sh`:
   `sceUmdDeactivate` and the three `sceUtilityNetconf*` calls. Without the first the game stopped at
   start-up. `__sceSasSetNoise` takes the sample away from the voice, because the game calls it in
   place of `__sceSasSetVoice` and then starts the voice; until 19 December 2026 the voice's previous
-  sound was played again. The noise itself is not made: such a voice is silent.
+  sound was played again. The noise itself is made since 26 December 2026 (`NoiseSource` in `sas.cpp`); before, such a voice was
+  silent. Sony's generator is not documented, so it is built like the first PlayStation's, whose 64 clocks are the same in number.
+  Nobody has compared it with a real PSP by ear, and which sounds of the game use it is not known.
   The tenth, `sceUmdRegisterUMDCallBack`, still falls through to the runtime's "unimplemented,
   return 0" path and is logged once.
 - `sceIoDevctl` was a stub that wrote nothing, so the game reported that no Memory Stick was
@@ -154,6 +157,34 @@ What it took beyond the project's own `port.sh`:
 - Sound: the page's audio output received 4.08 million non-silent samples (peak 27,057 of 32,768)
   on the run into scenario 1, so music or effects are being produced. Whether they sound right is
   unchecked.
+
+#### Memory
+
+The game starts with 128 MB and may grow to 1 GB (`MAXIMUM_MEMORY` in `psp-web-recomp/profile/CMakeLists.txt`; 2 GB until 25 December
+2026), on phones and computers alike. The browser sets the whole ceiling aside at the start, and some iPhones are said to refuse a high
+one. Measured that day at a phone's size: 128 to 154 MB on the way to the map, 221 MB in scenario 1's first battle. With 450 MB more
+taken on top of a battle it ran on at full speed, and a request beyond the ceiling was refused without stopping the game. Up to
+256 MB of it are disc files kept for reuse (`kCacheLimit` in `webfs.cpp`). The finer pictures lie in graphics memory, up to 512 MB
+(`kMaxHdTextureBytes` in `ge_gl.cpp`). Not tried: a real iPhone.
+
+That is the game alone. The whole page process took up to 1.3 GB for some seconds: while the program loads, when a scenario starts
+and when a battle starts. That was Chrome's compiler. It compiles functions that get busy a second time for speed, several at once,
+and a code unit is one function, then of up to 390 KB. Since 25 December 2026 a unit holds 4 KB of the PSP's program instead of 16
+(the last number in `scripts/generate.sh`) and is at most 130 KB. The runtime has room for 512 units
+(`kGeneratedUnitFastCapacity`), so 2 KB would be too small. Measured from the title over the opening into scenario 1's first battle,
+with a window of a phone's size, in Chrome on an M2 (macOS's own record of the highest footprint):
+
+| | Before | After |
+|---|---|---|
+| Highest, version on port 8613 | 1208 to 1264 MB | 778 MB |
+| Highest, copy for Cloudflare | 1271 to 1297 MB | 801 to 824 MB |
+| At the end, in the battle | 667 to 748 MB | 714 to 734 MB |
+| A picture in battle, half of them under | 3.6 ms | 3.9 to 4.1 ms |
+| From the page's start to scenario 2's bedroom | 18.8 s | 16.4 s |
+
+The speed was 100% before and after, also with the page slowed four times. Browser tools that record what a page loads (Playwright
+does) add some hundred MB of their own; measure memory without them. Brought nothing: not keeping the unpacked program in Cache
+Storage. The state before is in `work/before_small_pieces`.
 
 #### Loading and audio
 
@@ -175,7 +206,7 @@ number of underruns. It does not measure the output device's own delay.
 
 Sound used to run out several times on the way into a scenario. Reading the disc was not the cause:
 a read of a second did not interrupt it. Chrome compiles a piece of WebAssembly when it is first
-called, and a new scene calls several of the 119 code units for the first time, 35 to 47 ms each in
+called, and a new scene called several of the then 119 code units for the first time, 35 to 47 ms each in
 the profile. `profile/host/warm_units.cpp` now calls every unit once on a thread of its own after the start,
 with an entry number none of them has, so no game code runs. On an M2 that takes 3 to 5 seconds (up
 to 13 with the machine busy), and is normally over before the title appears.
@@ -277,6 +308,11 @@ python3 -I tools/put_pictures.py in build/label_pictures \
         psp-web-recomp/games/eva2psp/root/disc/PSP_GAME/USRDIR
 python3 -I tools/put_pictures.py in build/more_signs \
         psp-web-recomp/games/eva2psp/root/disc/PSP_GAME/USRDIR
+# the game in Japanese beside it, always after the English one (see "In Japanese"); `program` writes both programs again
+$P -I tools/japanese.py titles build/scenarios/titles_japanese
+python3 -I tools/japanese.py program native/EBOOT.dec.bin build/program/EBOOT.english.bin psp-web-recomp/games/eva2psp/root
+python3 -I tools/japanese.py disc <pristine PSP disc> <Japanese PS2 disc> build/scenarios/titles_japanese \
+        psp-web-recomp/games/eva2psp/root
 ./rebuild.sh --generate   # the program changed: translate it again (3 minutes); plain ./rebuild.sh
                           # is enough after a change to disc files or to the runtime
 ```
@@ -289,24 +325,15 @@ before `./rebuild.sh`, or replace only its `.evs` entry. Texts and program belon
 the byte 0x01 in front of an added page (see "Voiced lines"), which only a program with `tools/voice_pages.py` takes off.
 
 After a change to the program's text alone (`text/psp_program.csv`, `text/short_names.csv`, `text/captions.csv`, `tools/build_program.py`)
-the archives can stay as they are and the two discs are not needed: run `tools/build_program.py` as above, this in
-place of `tools/add_scenarios.py`, and then `./rebuild.sh --generate`.
-
-```
-python3 -I - <<'Y'
-import sys
-sys.path.insert(0, 'tools')
-import add_scenarios
-program = add_scenarios.patch_program(open('build/program/EBOOT.english.bin', 'rb').read())
-open('psp-web-recomp/games/eva2psp/root/EBOOT.BIN', 'wb').write(program)
-Y
-```
+the archives can stay as they are and the two discs are not needed: run `tools/build_program.py` as above, then the line
+with `tools/japanese.py program`, which writes both programs, and then `./rebuild.sh --generate`. The same is enough after a change to
+`tools/options_rows.py`; after one to `tools/options_rows.c`, run `python3 -I tools/options_rows.py compile` first (it needs Homebrew's LLVM).
 
 Open `http://localhost:8613/` or `http://localhost:8613/start.html` for the title screen, a copy of the PS2
 game's: any key, click or tap on the first screen opens the menu. There, use the arrow keys (or W and S) and
-Enter, or click a menu item. **Start Game** runs the opening, and the game gets ready behind it (see "Shorter waits"). The movie plays
-fullscreen without the browser's player; **Skip opening** shows when the mouse moves, and it, Enter, Space, X or
-Esc goes straight to the game, which stays fullscreen. Back leads to the menu again, and a reload starts the game
+Enter, or click a menu item. **Start Game** runs the opening, and the game gets ready behind it (see "Shorter waits"). The movie fills
+the window without the browser's player; **Skip opening** shows when the mouse moves, and it, Enter, Space, X or
+Esc goes straight to the game. Neither goes to fullscreen by itself (since 25 December 2026): F and the buttons on the title and in the game do. Back leads to the menu again, and a reload starts the game
 again. In a window, a row of buttons above the picture holds the picture size, sound, fullscreen, copies of the saves as a
 ZIP file and the list of controls. **M** opens the same as a panel, with the frame rate, and is the way to it in fullscreen,
 which shows the picture alone.
@@ -315,6 +342,8 @@ daily life, and how to progress. Use the left and right arrows or Previous and N
 **Reference** searches 37 topics: seven on the scenarios (how they open, who opens which, a list of all twenty,
 endings, Watch Mode, Secret Info, saving), taken from the program and its data, and the 30 English adaptations
 of the PSP tutorials from `free/f2tuto.bin`. **Controls** lists the mouse buttons and the keys, and is where they are changed.
+The word at the top right, **日本語** or **English**, changes the language of the page and of the game (see "In Japanese"). The row's settings are in the
+game's own **OPTIONS** too (see "The settings in the game's Options").
 
 The opening shows its song as karaoke: slim serif letters (Hoefler Text), light blue until they are sung
 and then blue. `web/opening.vtt` holds the times of the 20
@@ -345,26 +374,33 @@ lists and the vertex trace of the native PS2 runner (`PS2_CAPTURE` and `PS2_TRAC
 - `cursor.m4a` and `confirm.m4a`, the difference between a recording with the press and one without it.
 
 A ring is drawn for a press and at no other time. What differs from the PS2: **How to Play** and **Controls**
-stand where **Load Data** and **Options** were, the lettering is drawn by the browser at the size of the window,
+stand where **Load Data** and **Options** were, **Downloads** and **Other Games** are new below them (so the five are 55 apart, not 60), the lettering is drawn by the browser at the size of the window,
+the three copyright lines at the foot are left out, PUSH ANY BUTTON blinks once in 1.6 seconds instead of 0.53,
 commands that are not chosen are at 60 % instead of 50 % so that they can be read over the brightest smoke, a
 window wider than 4:3 shows more of the smoke at the sides, and one taller than it is wide has its own places
-(`TALL`). The three small buttons mute the sound (of the game too), stop the background and turn fullscreen on. A browser allows
+(`TALL`). The word beside the small buttons is the other language. The three small buttons mute the sound (of the game too), stop the background and turn fullscreen on. A browser allows
 sound only after the first press, so the music starts with the menu. Reduced motion leaves out the drift, the
 blinking, the slides and the rings. It draws only while something on it moves and can be seen: not under the running game,
 behind a panel or with the background stopped. (Until 21 December 2026 it drew 60 pictures a second under the game too, and
 after every change of the window's size twice as many, three times as many and so on; `work/title/drawing.mjs` counts them.)
+**Downloads** offers the apps that lie in `downloads/` beside the page. Since 26 December 2026 the Windows installer is one of them (`eva2_windows/README.md`). The page asks for each file named in `start.html`
+(`Evangelion2.apk`, `Evangelion2.dmg`, `Evangelion2-Setup.exe`); one that is not there reads "Coming soon". `rebuild.sh` links the
+Android app, the Mac's disk image and the Windows installer there. An app that lies elsewhere gets its address as `href` in `start.html` instead of
+`data-file`. **Other Games** leads to four more Evangelion games, in the same tab; their pictures are `web/title/game-*.png`.
+
 The walkthrough uses captures from the English browser build (`web/guide/`, 966 x 547), with pin positions in `web/guide.js`.
 A topic's body in that file is a list of paragraphs; an entry `{columns, rows}` becomes a table. `guide.js`,
 `title.js` and `start.js` share one set of names on the page: a `const` declared twice stops the whole menu.
 The rebuild script copies these files from `web/` beside the game.
+Since 26 December 2026 `guide.js` or `guide.ja.js` is loaded only when How to Play is opened, and only the one of the language in
+use; `topic()`, `lesson()` and `forFingers` are in `start.js` (`loadGuide()`).
 
 The game page (`psp-web-recomp/profile/web/shell.html`) is the picture on black with a row of buttons
 above it. `start.js` opens it
 in a frame on the start page instead of going to it, because a browser leaves fullscreen when it opens another page.
-The game page then asks the outer page for fullscreen and for the keyboard lock, with which a short Esc belongs to the
+For fullscreen the game page asks the outer page, and for the keyboard lock, with which a short Esc belongs to the
 game and holding Esc leaves fullscreen (Chrome and Edge). Safari and Firefox have no such lock: there Esc ends
-fullscreen, and the first press in the game turns it on again. The same happens when `index.html` is opened or
-reloaded by itself, since a browser fills the screen only in answer to a press. What the game prints goes to the
+fullscreen. A browser also ends it to show its list of files (Import saves); then the next press in the game turns it on again. What the game prints goes to the
 browser's console; if it stops, the page shows why and the last 40 lines. On a touch screen a button
 with three lines at the top left opens the settings instead of the row.
 
@@ -1534,7 +1570,7 @@ The original game files and text embedded in pictures are unchanged.
 | Font sheet and pack reader | `psp-web-recomp/profile/host/hd_font.cpp` and `hd_font.hpp` |
 | Unpacking, for the finer pictures too | `hd_unpack.cpp` and `hd_unpack.hpp` |
 | Sheet selection and placement | `ge.cpp` (`refresh_texture`) and `ge_gl.cpp` (`layout_letters`) |
-| Pack | `build/hd/font.bin` (2.4 MB, 1,328 glyphs at 2×, 3× and 4×) |
+| Pack | `build/hd/font.bin` (2.5 MB, 1,334 glyphs at 2×, 3× and 4×) |
 | Builder | `tools/build_hd_font.py` with `tools/glyph_raster.swift` (macOS with NumPy) |
 
 The game stores 20 × 20 cells on a 256 × 512 sheet, with 4 bits per pixel. The renderer
@@ -1564,6 +1600,8 @@ of the status page: words came apart ("N orm al") and changed size from one to t
 
 To change the English font, edit `LATIN_FONT` in the builder. Regenerate the pack from
 `eva2_psp` and reload the page. The browser does not need the font installed.
+The game in Japanese has a pack of its own, `build/hd/font.japanese.bin` (2,712 letters, 5.7 MB): the same command with
+`--japanese` in front of the font and `EBOOT.JA.BIN` in place of `EBOOT.BIN`.
 
 ```bash
 /Applications/Blender.app/Contents/Resources/5.2/python/bin/python3.13 -I tools/build_hd_font.py psp-web-recomp/games/eva2psp/root/flash0/font/jpn0.pgf psp-web-recomp/games/eva2psp/root/EBOOT.BIN build/hd
@@ -1632,11 +1670,12 @@ A dedicated worker reads the picture index and the font as binary files at start
 it reads the requested range of `pictures.pak`, decompresses it and checks its size and sum. The game can
 show the original texture briefly until the replacement is ready. The worker queues up to 32 requests
 and keeps up to 48 MiB of decoded pictures waiting for upload. A failed picture can be retried after 30 seconds.
-Two pictures at most go to the graphics card in one frame (`kMaxHdUploads` in `ge_gl.cpp`). On the way into Shinji's
+Two pictures at most go to the graphics card in one frame (`kMaxHdUploads` in `ge_gl.cpp`), and none while a picture between two frames is drawn. On the way into Shinji's
 room and into the Eva hangar no more than 8 MB were ever waiting.
 
 The renderer keeps a 512 MiB budget for finer pictures on the graphics card, counting each mipmap level
-(256 until 2026-12-20, when the user asked for twice that).
+(256 until 2026-12-20, when the user asked for twice that). `set_hd_budget()` sets another one: the app for Android takes a
+sixteenth of the phone's memory, 512 MiB at most, and lets go of what is not on the screen when Android runs short, and of all while it is in the background (`evict_hd()`).
 It tracks draw order and removes the least recently drawn pictures individually until the next one fits
 (`make_room_for_hd` in `ge_gl.cpp`). A picture drawn within the last 30 frames stays even if that goes over the budget:
 if one view ever needed more than fits, its pictures would otherwise push each other out without end. Tried on
@@ -1917,8 +1956,8 @@ How it works (`host/ge.cpp`, "Pictures between frames"):
   frame being drawn and for the one before.
 - **The picture between.** The game finishes a frame, lets one refresh of the screen go by and shows the frame at the
   next. In the refresh it lets go by, the renderer runs the frame's display lists a second time out of the game's
-  memory. Each 3D draw finds its counterpart in the frame before (the first unused draw with the same vertex address,
-  type, primitive and count) and is drawn with every matrix halfway between the two. That picture is shown, and
+  memory. Each 3D draw finds its counterpart in the frame before (one with the same vertex address,
+  type, primitive and count; of several the one in the same place, else the nearest) and is drawn with every matrix halfway between the two. That picture is shown, and
   every buffer the frame drew into (the one it is in, and any it made a texture in or keeps for later frames) gets
   its own colours, depth and stencil back before the game goes on (`GeGl::keep_picture`, `restore_picture`; a
   frame that drew into more than 8 buffers gets no picture between).
@@ -2102,7 +2141,10 @@ things were wrong:
 | Arms and legs of somebody who runs | Over the limit of 0.5 at some steps, so a leg was a frame ahead of the body. | The limit is 1.2 (0.5 to 0.8 was seen while running). |
 
 **The price is one refresh of delay** (16.7 ms at 60 Hz): every picture is shown one refresh later than it could be
-at best. If the thread gets no refreshes from the browser (a hidden tab, `?threads=0`) pictures go on the canvas directly, as before.
+at best. Since 26 December 2026 menus do without it: `controls.js` says whether one is open (`menu` in what `frame()` returns), the page hands
+that on with `pspweb_show_at_once()`, and the picture goes on the canvas as soon as it is finished. From a key press to the picture that shows the
+cursor on its next row it took 64 ms on average before and 44 ms now (32 presses each, system menu in a room, headless Chrome at 60 Hz). Behind an open list 1 to 5 of 100
+pictures stay for two refreshes; walking is as even as before (0/659/0). The apps never had this delay. If the thread gets no refreshes from the browser (a hidden tab, `?threads=0`) pictures go on the canvas directly, as before.
 
 Measured on 21 December 2026 in headless Chrome on an M2 (60 Hz, 3x), the same route through the living room of
 scenario 2 for 11 seconds, old and new build in turn, twice each, and once on the installed page:
@@ -2282,6 +2324,13 @@ Since 2026-12-25 a save counts as stored only when it is on the disk (`durabilit
 What is left: a page that is not closed but killed, by a crash or a power cut, can still lose a save made in the 10 to
 30 ms before, which is how long Chrome needs to fetch the largest file (536,032 bytes) from it.
 
+Since 26 December 2026 reading, storing, deleting and importing run one after another (`inTurn()`), so a save that is deleted while it
+is being stored stays deleted, and `Module.pspSavesStored` is done only when nothing is left to store. A ZIP file is checked as a whole
+before anything of it is put in place (`readZip()`: both headers of every file, bounds, sizes, sums, names; at most 5,000 files and
+64 MB), and then all of it is stored or nothing. The three apps check by the same rules. There a save's folder is made anew in
+`.new` beside the others, flushed, and changed for the old one by renaming, on a thread of its own (`../eva2_android/native/save_files.cpp`);
+the game's window stays at "saving" until the disk has it, and an app waits for it before it ends or starts again (`await_saves()`).
+
 One save can be deleted: **Delete** in the list of saves, the Del key, or △ on a gamepad, with a question before it (`askDelete()` and
 `deleteSave()` in `profile/web/shell.html`). The game is told the number the place had when it asked for the list, so a deletion does not
 shift the ones after it.
@@ -2388,6 +2437,31 @@ on a 120 Hz display.
 
 Presses are handed over one at a time. Each is held until the pad globals (`0x353e10`) show that the game
 has read it, so none is lost or doubled at any frame rate.
+
+**Presses that come too early** (26 December 2026; "Presses that come too early" in `controls.js`, `hear()` and `early()` in the apps'
+`controls.cpp`). Until then only a mouse click waited for a menu; a key, a touch button or a gamepad's button went to the game at once, and what
+the game was not looking at was gone:
+
+| Where | What was lost | Why |
+|---|---|---|
+| Secret Info | Circle in the 22 frames after a direction (12 of 12 tries), a second direction 3 to 10 frames after the first (19 of 20) | The right list is taken away and made again for each subject, and circle does nothing without it. |
+| All lists of plates: system menu, status pages, items, maps, OPTIONS | Presses while the list turns, and a direction while another button is still down | The list reads which directions are *down*, with a timer that starts anew only after it has looked once and seen no button. In a room it looks every second frame. |
+| Everywhere | Two presses of a button before the game has read the first | They were kept as one bit. |
+
+Now a menu's presses go into the queue in the order in which they were made (`strokes` from `shell.html`, or from the app's window), whatever they come from, and
+each waits until the menu takes it (`takes()`). A list that stands still gets a press in the same frame as before. A button that is held goes on as held once
+its press was read, so lists run on as ever. When another menu opens, what is left in the queue is dropped: an Enter too many must not choose something there.
+That holds for the press on its way too, if the game has not read it yet. What a gamepad still holds when a panel closes counts again once it was let go.
+While walking, in battles, in talks and in the timed checks everything still goes to the game at once. While the game fades from one screen to
+the next it takes no presses, as on the PSP.
+
+In a menu the direction keys press the D-pad alone. Until about 8 o'clock that day they pushed the stick as well while the key was down; the queue's press came
+without it, so the stick followed a frame later, and the title screen, which looks at both, moved two rows for one press (30 to 300 ms: nearly every time). The plate
+lists were not affected, which is why the first tests missed it. Measured after the repair, S, W and Down at five lengths: always one row. The files before it
+are in `work/before_one_press/`.
+
+To measure it: note `0x353e10` and the list's timer (`s3` of the waiting task at 0x1755a4) in every frame, and play the same presses slowly and
+quickly. They have to end on the same row. The files as they were are in `work/before_early_presses/`, with a note on how to go back.
 
 The game goes by how far the stick is pushed, whatever the direction: on its scale, where straight on and all the way is
 127, it walks from 50 and runs from 115 (`0x353e2c`). Shift pushes it to 83 straight on and on a diagonal alike.
@@ -2801,7 +2875,8 @@ Repaired on 2026-12-25, in the browser port only: the fourteen faults of text bo
 | A training line loses its feet | `study06` in `tools/result_parts.py` |
 
 `build/hd/font.bin` was not built anew: only its ♪ was exchanged. A fresh build from the present program lacks six signs
-of the installed one (ы円救沈開降) and has four others (健烹砲鼻); why was not looked into.
+of the installed one (ы円救沈開降) and has four others (健烹砲鼻); why was not looked into. On 25 December 2026 these four were added, and 本 and 語
+for "日本語" in the Options, so it has 1,334 glyphs now; the others are as they were.
 
 **Checked.** Against the build before: of 46,687 lines 9 changed, of the program 7 strings, of the finer pictures the sheets with the tabs and `wk_st01`, of
 the letters ♪; all wanted, nothing else. In the running game: both choices of D-Pad Behavior, pages of Tutorial and Secret Info, the Status page and its
@@ -2927,7 +3002,8 @@ The files as they were are in `work/before_pictures/`, with a note on how to go 
 ### The small faults of the full check: the page, touch and sound
 
 Repaired on 2026-12-25: 17 more, which makes 111 of the 122 small faults. The ten that only the app for Android had followed the same day (next section).
-Left are the short dropouts of the sound while loading, whose cause is not known.
+Left were the short dropouts of the sound while loading, repaired on 26 December 2026: the game's own code could run past its 12 ms a frame,
+because the clock was only looked at between outer calls. It is looked at every 128 calls now, nested ones too (`check_slice` in `kernel.cpp`).
 
 | Fault | Repair |
 |---|---|
@@ -2936,7 +3012,7 @@ Left are the short dropouts of the sound while loading, whose cause is not known
 | Whole pad: the drawn stick in lists and conversations | `down()` and `point()` in `web/touch.js`: in a list the stick sends arrows |
 | Windows cut on an upright phone, an explanation over its box | `web/look.css`, the rows of the settings in `profile/web/shell.html` |
 | Enter opened the settings again | `leaveControl` in `profile/web/shell.html` lets go of the settings sign too |
-| Start screen and gamepad | `watchPads()` and `pressPad()` in `web/start.js`. A button still held when the game begins does not count there (`padQuiet`) |
+| Start screen and gamepad | `watchPads()` and `pressPad()` in `web/start.js`. A button still held when the game begins does not count there (`padQuiet`). Since 26 December 2026 `padQuiet` looks only at what a gamepad holds: it also counted the quick presses that `strikes()` in `web/controls.js` keeps until the game has read them, so fast presses from the first moment after the opening were ignored until a pause of half a second. Later that day it became a mask: each button counts again once it itself was let go, and the stick once it is back in the middle (`stickQuiet`). The three engines have the same rule (`quiet`, `stick_quiet`) |
 | Names on the large map | `hints()` in `web/controls.js` (see "Mouse and keyboard") |
 | "¥" for the backslash | `SIGNS` in `web/bindings.js` |
 | Guide and changed mouse buttons | `[Right click]` in `web/guide.js`, `KEYS_IN_TEXT` in `web/start.js`; `forFingers` holds the same words |
@@ -2967,12 +3043,59 @@ what only a phone can show, is in `../eva2_android/README.md`; each fault is in 
 When `controls.js`, `touch.js`, `unlocks.js` or `pauses.js` change here, change their twins in `../eva2_android/native` and run its tests. When a host file changes
 in a place that `../eva2_android/tools/carry_over.py` replaces, the app's build stops and names the place.
 
-`picture()` and `place()` were compared with the app at 1,152 sizes and settings. That showed one small fault of the page, still there: with the whole pad △ stands about
-33 pixels too high, because `#pad .cancel:not([hidden])~.menu` in `web/touch.css` is stronger than `#pad[data-buttons=all] .menu`.
+`picture()` and `place()` were compared with the app at 1,152 sizes and settings. That showed one small fault of the page: with the whole pad △ stands about
+33 pixels too high, because `#pad .cancel:not([hidden])~.menu` in `web/touch.css` is stronger than `#pad[data-buttons=all] .menu`. Repaired on 26 December 2026.
 
 Built once more later that day, with "Tap" in the pulse check and the store's buttons.
 
 The app's files as they were, the old APK among them, are in `work/before_android_repairs/` (README.md and report.md there are this file and the report).
+
+### Repairs after the audit of 26 December 2026
+
+An audit by another tool named about 90 faults and wishes in the browser version and the three apps. Each was looked for in the code first; what was real was
+repaired in all versions that had it. The files as they were, and the finished versions of that morning, are in `work/before_audit_repairs/`.
+
+| Area | What changed | Where |
+|---|---|---|
+| Saves | Written as a whole or not at all, imports checked before they replace anything, one thing after another | "Keeping the saves"; `save_files.cpp`, `readZip()` |
+| Scenarios | What could not be stored is tried again; importing two saves can open scenario 18 | `web/unlocks.js`, `story.cpp` |
+| Gamepad after a message or panel | Each button and the stick count again once they were let go | `padQuiet` in `shell.html`, `quiet` in the engines |
+| Sound | Dropouts while loading; noise | `kernel.cpp`, `sas.cpp` |
+| Start page | The opening is waited for before it is played (WebKit skipped it), clicks during the menu's slide count, nothing scrolls sideways, title music not twice | `web/start.js`, `start.css`, `title.js` |
+| Panels | I, J, K and L are arrows only if the player has set nothing for them | `SPARE_KEYS` in `shell.html`, `spare` in the apps |
+| Copy for Cloudflare Pages | Public caching, a policy for scripts, smaller scripts, a list that failed is asked for again | `pages_build/README.md` |
+| Apps | Their own README files | `../eva2_mac`, `../eva2_android`, `../eva2_windows` |
+
+**Not faults.** The console's language is never asked for by the game, so that it always says English changes nothing. A held B on a gamepad does not press again and
+again on Android. The graphics thread does not spin when idle, it sleeps 4 ms at a time.
+
+**Left.** The waiting in `GeWorker::call` spins in the browser, where the main thread may not sleep. Finer pictures are loaded one after another, on a thread that nothing
+waits for. The apps keep a second copy of the letters in memory (2.5 MB, 5.7 in Japanese). While the ordinary page loads it can show up to 157 %, because it counts
+unpacked bytes against the packed length (`Content-Length` in `index.js`); the copy for Cloudflare counts right. The apps are not signed by a known maker. Nothing is released on GitHub, so the updaters find nothing.
+
+### Even pictures: second repairs of 26 December 2026
+
+Nine findings about pictures that come unevenly, from a list the user brought. One was already repaired that morning; the others are in all versions that had them. The files and
+finished versions of before are in `work/before_even_pictures/`.
+
+| What | Before | Now |
+|---|---|---|
+| A display that changes its rate (ProMotion, Android's displays, a window that goes to another monitor) | `FramePacer` counted refreshes with the length it knew, so the count proved that length right for ever: of 412 changes between 48 and 240 Hz 383 ended at a wrong rate. A game that missed refreshes could begin at a wrong one, too. | The times between calls are also looked at by themselves (`watch`, `seen`). All 412 changes are right, after 1.4 seconds at most; so is the rate with 10, 50 or 70 % of the refreshes missed. |
+| One picture of the game's that takes three refreshes instead of two | The next one, in time again, got its picture between at a third of the way instead of half. | The period changes when two in a row are different (`DisplayState::changed` in `kernel.hpp`, for all versions). |
+| Android: when a picture is to be shown | 25 ms from now, rounded up to refreshes: at 120 Hz exactly three, so a hair decided between three and four. | 23 ms, which is no whole number at any usual rate. The nearest is 90 Hz with 2.07; a rate measured 1 % wrong changes nothing at any of them. |
+| Mac: pictures queued before the display | `drain()` left out three pictures every five seconds on a Mac where every picture waits for the display. | What the Windows app has (`eva2_mac/native/picture_queue.hpp`, one file for both): it tries once and sees that it was none. In ten made-up minutes 2 pictures instead of 360; a real queue is gone after half a second as before. |
+| Browser: the graphics thread is busy when a refresh comes that has a picture to show | It began whatever came next. | A picture between frames begins after that refresh if it would run into it and there is time enough behind it (`Outbox::rather_after`). The game's own lists, which were the larger part, stop at a draw shortly before the refresh and go on after it (`Ge::set_pause`, `go_on`). |
+| Several things drawn from the same vertices (`between_plan`) | Paired in the order of drawing. When one came into view or left it, all behind it were paired with their neighbour: on a walk through a room and the town (about 600 pictures) 9 pictures had 4 to 19 such draws, which stood still or were drawn at the wrong place for one refresh. | The one that stands where it stood, then the nearest. In the order of drawing only where that is the shorter way for all together, or for more than 4,096 pairs. On the same walk all of them have their own draw again; it takes 0.1 to 0.2 ms. |
+| Finer pictures that go to the graphics card | Two in every refresh, also while a picture between was drawn. | None while one is drawn (`GeGl::drawing_between`). |
+| Holding the button or a finger to steer | Shinji stopped at 0.12 from the place and set out again at the same 0.12, as the camera still came after him. | He sets out again at twice that. The same in `controls.js` and `controls.cpp`. |
+| The apps read `SECURE.BIN` twice a second | Since that morning only when the file has changed (`Unlocks::read`). | Nothing to do. |
+
+**Measured.** Browser, headless Chrome on an M2, a walk through the apartment, the page and the graphics thread both on a made-up display of 144 Hz, the change for the busy thread switched on and off every four
+seconds in one run of 40 seconds: of the refreshes that had a picture to show, 12.5 % reached the thread more than 2 ms late without it (139 of 1,110) and 4.8 % with it (56 of 1,175). Most of the late ones came while other programs kept the Mac
+busy; in the quiet last 16 seconds it was 12 of 480 without and none of 481 with it. On displays of 60, 75, 90, 100, 120 and 240 Hz `scripts/test_outbox.cpp` finds no such meeting of the two, with or without the change.
+
+Not tried: a phone, a Windows PC, a real display with 120 or 144 Hz or one that changes its rate, a real change to fullscreen on the Mac.
+
 
 ## Not done
 
@@ -2994,3 +3117,61 @@ The app's files as they were, the old APK among them, are in `work/before_androi
   pseudocode written). `tools/ghidra/decompile_at.sh` in the Fate project writes pseudocode for
   chosen addresses.
 - REA did not start in this session, so Ghidra was run directly.
+
+### The settings in the game's Options
+
+**What it does.** OPTIONS, on the title screen and in the system menu, has the settings of the page or app between "D-Pad Behavior" and "Exit Options". It is
+used like the rows above them: Enter opens the values, the arrows choose, Enter takes one. A row with one value does something at once.
+
+| Row | Browser | Mac | Android |
+|---|---|---|---|
+| Language | yes | yes | yes |
+| Picture Size | four sizes | four sizes | Automatic and four sizes |
+| Frame Rate: 60 FPS, Original | yes | yes | yes |
+| Full Screen | where the browser can | yes | no, it always is |
+| Sound | yes | yes | yes |
+| Show Speed | no | yes | yes |
+| Controls | the list of keys | Settings > Controls | the touch controls in Settings |
+| Export Saves, Import Saves | yes | yes | yes |
+| Saves Folder | no | shows it in the Finder | no |
+| Check for Updates | no | yes | yes |
+| Back to Title | when the game runs in the start page | yes | yes |
+
+The settings are the same ones as in the row of buttons, the menus and the panels: a change in one place shows in the others at once. "Undo Changes And
+Exit" puts them back too. During play, Language and Back to Title ask first, since the game starts again; the answer that keeps playing is the one Enter takes.
+
+**How it works.** The screen's loop and its choice of a value are written anew in C (`tools/options_rows.c`), with the same calls and movements; the texts of all rows, in
+both languages, are in `tools/options_rows.py`. The program and the page or app talk through 0x114 bytes at 0x08801000, below the program: which rows there
+are, what they stand at, and up to eight choices the page has not read yet. `web/options.js` is the page's side,
+`../eva2_android/native/options.hpp` that of both apps. Where nobody writes to that memory, the screen has only its own rows. `gameOptions` in `shell.html` says what each row does.
+
+A browser opens its list of files only after a real press, which a gamepad is not. Import then opens the settings with a note instead.
+
+### In Japanese
+
+**What it does.** The page and the apps open in the first language of the browser or the device that they know, English or Japanese; any other gives English.
+A choice made on the title screen, in the settings or in OPTIONS is stronger and is remembered (`language` in the page's settings). In Japanese the game is the
+PSP game as it was sold, with this port's repairs, finer textures and rows, and the two PS2 scenarios with their text from the PS2 disc. The page, the guide, the
+controls and all messages are Japanese as well. Saves are the same files: one made in English goes on in Japanese and the other way round. The name on a save
+stays in the language it was written in.
+
+**The program.** `tools/japanese.py program` sends the disc's own program through the same patches as the English one, so that every routine is at the
+same address, and leaves out what is about English words (see its head). The two programs differ in texts and in some instructions. They are translated to C++
+together: `generate.sh` gives the generator the second program with `--alternate`, and where an instruction differs the code asks `psprecomp::g_alternate_program`. Two
+whole translations would have doubled the 56 MB of code.
+
+**The files.** `root/EBOOT.JA.BIN`, `root/japanese.manifest` and `root/japanese/`, which holds only what is not the same in `root/disc` (655 files, 156 MB). `web/options.js` sends a request for one
+of them there. An English player loads none of it, a Japanese one gets the program before the start. If that fails, the page offers to try again or to play in English.
+**After any change in `root/disc`, run `tools/japanese.py disc` again**; `rebuild.sh` says so if it was forgotten.
+
+**The words.** The page is written in English and `web/words.js` has the Japanese, looked up by the English sentence: `t('…')` in scripts, the texts of the HTML by themselves.
+`gameWords.missing` in the console lists what has no translation. The guide is `web/guide.ja.js`, the logo `web/title.ja.png`. The apps have their own lists:
+`../eva2_mac/app/ja.lproj` and `../eva2_android/app/src/Words.kt`.
+
+**Not done.** The pictures of the guide show the English game. The hints on Status and in the store ("○ 所持アイテム") keep the PSP's button, while the
+English ones show the player's key: the Japanese pieces have no room for a key's name. The pulse check shows the keys in both.
+
+**Checked** on 25 December 2026, in Chrome without a window and in the Mac's test app: the languages a browser can ask for; the switch on the title screen, in the settings and in OPTIONS,
+at the title and during play; every row; scenarios 1, 2, 19 and 20 begun in Japanese, the first battle's map, a room, the city map, Status, Relations, the store and the pulse check; the page on a
+phone's size; an English save loaded in Japanese; every touch test of `work/touch` that this could change. Not checked: a whole scenario in Japanese, Safari,
+Firefox and a real phone. Full Screen in OPTIONS was tried with Playwright's `chrome-headless-shell`, since Chrome without a window refuses it; in the Mac app it was not tried, because it would have covered the screen in use. The files as they were: `work/before_japanese`.

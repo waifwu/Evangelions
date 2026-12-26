@@ -19,7 +19,6 @@ namespace {
 constexpr std::uint32_t kVramSize = 0x200000u;
 constexpr std::uint32_t kNotVram = std::numeric_limits<std::uint32_t>::max();
 constexpr std::size_t kMaxTextures = 4096u;
-constexpr std::uint64_t kMaxHdTextureBytes = 512u << 20u;
 // A finer picture drawn within this many frames stays even if that takes more: letting go of one that is still on
 // screen would show the original in its place until it is loaded again, over and over.
 constexpr std::uint32_t kKeepHdFrames = 30u;
@@ -1452,17 +1451,29 @@ GLuint GeGl::texture_for_font(const FontSheet &sheet) {
     return texture.id;
 }
 
-// Lets go of the finer pictures used longest ago until `bytes` more fit.
-void GeGl::make_room_for_hd(std::uint64_t bytes) {
-    while (!hd_usage_.empty() && hd_texture_bytes_ + bytes > kMaxHdTextureBytes) {
+// Lets go of the finer pictures used longest ago until `bytes` more fit into `budget`.
+void GeGl::make_room_for_hd(std::uint64_t bytes, std::uint64_t budget, bool on_screen_too) {
+    while (!hd_usage_.empty() && hd_texture_bytes_ + bytes > budget) {
         const auto oldest = hd_textures_.find(hd_usage_.back());
-        if (frame_ - oldest->second.frame < kKeepHdFrames) break;
+        if (!on_screen_too && frame_ - oldest->second.frame < kKeepHdFrames) break;
         hd_usage_.pop_back();
         if (cache_.texture == oldest->second.id) cache_.texture = ~0u;
         glDeleteTextures(1, &oldest->second.id);
         hd_texture_bytes_ -= oldest->second.bytes;
         hd_textures_.erase(oldest);
     }
+}
+
+void GeGl::evict_hd(bool on_screen_too) noexcept {
+    int asked = kEvictNothing;
+    if (on_screen_too) hd_evict_.store(kEvictAll, std::memory_order_relaxed);
+    else hd_evict_.compare_exchange_strong(asked, kEvictUnseen, std::memory_order_relaxed);
+}
+
+void GeGl::trim_hd() {
+    const int evict = hd_evict_.exchange(kEvictNothing, std::memory_order_relaxed);
+    if (evict != kEvictNothing) hd_textures().drop_unclaimed();
+    make_room_for_hd(0u, evict != kEvictNothing ? 0u : hd_budget_.load(std::memory_order_relaxed), evict == kEvictAll);
 }
 
 GLuint GeGl::page_picture() {
@@ -1573,7 +1584,7 @@ GLuint GeGl::texture_for_state(Surface *source, int ox, int oy) {
         auto found = finer != 0u ? hd_textures_.end() : hd_textures_.find(s.hd->id);
         if (finer == 0u && found == hd_textures_.end()) {
             // While the worker is reading or decoding, draw the original below.
-            auto pixels = hd_textures().request(*s.hd, hd_uploads_ < kMaxHdUploads);
+            auto pixels = hd_textures().request(*s.hd, !between_ && hd_uploads_ < kMaxHdUploads);
             if (!pixels.empty()) {
                 ++hd_uploads_;
                 HdPicture picture;
@@ -1581,7 +1592,7 @@ GLuint GeGl::texture_for_state(Surface *source, int ox, int oy) {
                     picture.bytes += w * h * 4u;
                     if (w == 1u && h == 1u) break;
                 }
-                make_room_for_hd(picture.bytes);
+                make_room_for_hd(picture.bytes, hd_budget_.load(std::memory_order_relaxed));
                 hd_texture_bytes_ += picture.bytes;
                 glGenTextures(1, &picture.id);
                 bind_texture0(picture.id);

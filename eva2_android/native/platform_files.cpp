@@ -21,7 +21,9 @@ struct Entry {
 };
 
 std::string g_folder; // empty: an APK
+bool g_japanese = false;
 int g_apk = -1;
+std::uint64_t g_apk_size = 0;
 std::unordered_map<std::string, Entry> g_entries; // not changed after set_data
 std::mutex g_mutex;                               // for the two below
 std::unordered_map<std::string, Place> g_found;
@@ -54,8 +56,9 @@ bool read_list(std::uint64_t length) {
         if (at-- == 0u) return false;
     const auto count = number<std::uint16_t>(end.data() + at + 10u);
     const auto size = number<std::uint32_t>(end.data() + at + 12u), start = number<std::uint32_t>(end.data() + at + 16u);
+    if (std::uint64_t{start} + size > length) return false;
     std::vector<std::uint8_t> list(size);
-    if (std::uint64_t{start} + size > length || !read_at(g_apk, start, size, list.data())) return false;
+    if (!read_at(g_apk, start, size, list.data())) return false;
     std::size_t p = 0;
     for (unsigned i = 0; i < count; ++i) {
         if (p + 46u > size || number<std::uint32_t>(list.data() + p) != 0x02014B50u) return false;
@@ -72,7 +75,7 @@ bool read_list(std::uint64_t length) {
     return !g_entries.empty();
 }
 
-Place look_up(const std::string &name) {
+Place look_up_here(const std::string &name) {
     if (!g_folder.empty()) {
         const int file = open((g_folder + "/" + name).c_str(), O_RDONLY | O_CLOEXEC);
         struct stat about {};
@@ -86,9 +89,23 @@ Place look_up(const std::string &name) {
     const auto it = g_entries.find(name);
     std::uint8_t header[30];
     if (it == g_entries.end() || !read_at(g_apk, it->second.header, sizeof header, header) || number<std::uint32_t>(header) != 0x04034B50u) return {};
-    return {g_apk, it->second.header + sizeof header + number<std::uint16_t>(header + 26) + number<std::uint16_t>(header + 28), it->second.size};
+    const std::uint64_t start = it->second.header + sizeof header + number<std::uint16_t>(header + 26) + number<std::uint16_t>(header + 28);
+    if (start + it->second.size > g_apk_size) return {}; // a mapping of it would end the app where the file ends
+    return {g_apk, start, it->second.size};
+}
+
+Place look_up(const std::string &name) {
+    if (!g_japanese) return look_up_here(name);
+    if (name == "EBOOT.BIN") return look_up_here("EBOOT.JA.BIN");
+    if (name == "disc.manifest") return look_up_here("japanese.manifest");
+    if (name.starts_with("disc/"))
+        if (const Place own = look_up_here("japanese/" + name.substr(5)); own.file >= 0) return own;
+    return look_up_here(name);
 }
 } // namespace
+
+void set_japanese(bool on) { g_japanese = on; }
+bool japanese() { return g_japanese; }
 
 bool set_data(const std::string &path) {
     struct stat about {};
@@ -98,7 +115,8 @@ bool set_data(const std::string &path) {
         return true;
     }
     g_apk = open(path.c_str(), O_RDONLY | O_CLOEXEC);
-    return g_apk >= 0 && read_list(static_cast<std::uint64_t>(about.st_size));
+    g_apk_size = static_cast<std::uint64_t>(about.st_size);
+    return g_apk >= 0 && read_list(g_apk_size);
 }
 
 Place find_file(const std::string &name) {

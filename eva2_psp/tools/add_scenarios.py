@@ -62,6 +62,7 @@ What it does (addresses are those of the program file's own layout, load address
     and tools/scene_sounds.py.
 17. Room for the names of keys beside the buttons of the store, and in the titles of the travel maps: tools/label_keys.py.
 18. The room camera turns after the player smoothly: tools/steady_camera.py.
+19. The Options screen has rows for the settings of the page or app: tools/options_rows.py.
 """
 import collections, csv, glob, os, re, struct, sys
 sys.dont_write_bytecode = True
@@ -69,9 +70,10 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 sys.path.insert(0, os.path.join(HERE, '..', '..', 'eva2_script', 'image_fix'))
 sys.path.insert(0, os.path.join(HERE, '..', '..', 'eva2_script', 'image_check'))
-import camera_cuts, captions, columns, convert_scenario, font_spacing, hgpt, hgput, key_names, label_keys, menu_cycle, nge, old_map, psp_hgpt, pulse_buttons, scene_sounds, short_waits, small_repairs, steady_camera, voice_pages, voice_text
+import camera_cuts, captions, columns, convert_scenario, font_spacing, hgpt, hgput, key_names, label_keys, menu_cycle, nge, old_map, options_rows, psp_hgpt, pulse_buttons, scene_sounds, short_waits, small_repairs, steady_camera, voice_pages, voice_text
 
 OFF = 0x80                      # file offset of address 0
+CAPTION_TEXTS = os.path.join(HERE, '..', 'text', 'captions.csv')
 SEG1 = 0x1daa00                 # address of the second segment (.data); code names data relative to it
 SELECT, SELECT_ROWS = 0x1e63c8, 19          # {player, plate, plate when cleared, number, description}
 FILES, FILE_ROWS = 0x1e6560, 20             # {file name, title}
@@ -104,8 +106,16 @@ NEW = [                                     # file name, title, scenario number,
     ('ps2s008', 'Toji Again', 21, 0x0d, 0x35,
      'Every Angel has been beaten.\nWhat now for Toji and NERV?\nA scenario from the PS2 game.'),
 ]
+NEW_JAPANESE = [                            # the same for the Japanese program; the titles are the PS2 game's own
+    ('ps2s006', 'アナザー・ワールド', 20, 0x01, 0x34,
+     '使徒のいない、もう一つの世界。\n平穏な日々が続いていく…。\nＰＳ２版のシナリオ。'),
+    ('ps2s008', 'トウジふたたび', 21, 0x0d, 0x35,
+     '全ての使徒は倒された。\nトウジとネルフのその後は…？\nＰＳ２版のシナリオ。'),
+]
 OPENING = {20: 6, 21: 8}                    # scenario number -> the n of event/s00n.har
 assert all(font_spacing.cols(l) <= 30 for row in NEW for l in row[5].split('\n'))     # the information box breaks a line after 30 columns
+assert all(len(l.encode('cp932')) <= 30 for row in NEW_JAPANESE for l in row[5].split('\n'))
+assert [(r[0], *r[2:5]) for r in NEW] == [(r[0], *r[2:5]) for r in NEW_JAPANESE]
 SOURCE = {'ps2s006': 'S006.DAT', 'ps2s008': 'S008.DAT'}
 TEXT = {'ps2s006': 'another_world.rgba', 'ps2s008': 'toji_again.rgba'}
 PITCH, PLATE_W, PLATE_H = 46, 264, 44
@@ -128,9 +138,15 @@ def sections(b):
     return out
 
 
-def patch_program(b):
-    """Returns the patched program. Refuses anything that is not the program it was written for."""
+def patch_program(b, japanese=0):
+    """Returns the patched program. Refuses anything that is not the program it was written for.
+
+    japanese: 0 for the English program (build_program.py's output).  For the Japanese one, which is the program of the disc,
+    the room its captions would take, captions_size() of the English one.  Both programs then have every routine and table at
+    the same address, which is what lets one translation to C++ serve both (--alternate in psp-web-recomp's code generator).
+    What is about English letters only is left out of the Japanese one: tools/japanese.py lists it."""
     b = bytearray(b)
+    added = NEW_JAPANESE if japanese else NEW
     for a, (old, new) in LOOP.items():
         assert u32(b, a) == old, 'the program is not the expected one (or is already patched) at %#x' % a
     assert bytes(b[PAIRS + 0x68 + OFF:PAIRS + 0x6c + OFF]) == bytes(4)
@@ -145,37 +161,36 @@ def patch_program(b):
     assert EH_CUT in starts
 
     area, words = bytearray(), []                           # words: offsets in the area that hold an address
-    def text(s):
-        at = AREA + len(area)
-        area.extend(s.encode('cp932') + b'\0')
-        area.extend(bytes(-len(area) % 4))
+    def text(row, k):                                       # as much room as the longer of the two languages needs
+        at, size = AREA + len(area), max(len(table[row][k].encode('cp932')) for table in (NEW, NEW_JAPANESE)) // 4 * 4 + 4
+        area.extend(added[row][k].encode('cp932').ljust(size, b'\0'))
         return at
     select = AREA
     area += b[SELECT + OFF:SELECT + SELECT_ROWS * 8 + OFF]
     words += [i * 8 + 4 for i in range(SELECT_ROWS)]
     rows = bytearray()
-    for i, (name, title, number, player, plate, about) in enumerate(NEW):
+    for i, (name, title, number, player, plate, about) in enumerate(added):
         rows += bytes((player, plate, plate, number)) + bytes(4)
         words.append(len(area) + i * 8 + 4)
     area += rows
     files = AREA + len(area)
-    area += b[FILES + OFF:FILES + FILE_ROWS * 8 + OFF] + bytes(8 * len(NEW))
-    words += [files - AREA + i * 4 for i in range((FILE_ROWS + len(NEW)) * 2)]
-    for i, (name, title, number, player, plate, about) in enumerate(NEW):
+    area += b[FILES + OFF:FILES + FILE_ROWS * 8 + OFF] + bytes(8 * len(added))
+    words += [files - AREA + i * 4 for i in range((FILE_ROWS + len(added)) * 2)]
+    for i, (name, title, number, player, plate, about) in enumerate(added):
         assert number == FILE_ROWS + i                      # a row's number is its place in the file table
-        struct.pack_into('<I', area, (SELECT_ROWS + i) * 8 + 4, text(about))
-        struct.pack_into('<II', area, files - AREA + number * 8, text(name), text(title))
+        struct.pack_into('<I', area, (SELECT_ROWS + i) * 8 + 4, text(i, 5))
+        struct.pack_into('<II', area, files - AREA + number * 8, text(i, 0), text(i, 1))
     openings = AREA + len(area)
     area += b[OPENINGS + OFF:OPENINGS + OPENING_ROWS * 4 + OFF]
     for number in sorted(OPENING):
         assert openings + number * 4 == AREA + len(area)
         area += struct.pack('<HH', 7, OPENING[number])
     letters = AREA + len(area)
-    blob, edits, fixes = font_spacing.build(letters)        # letter spacing: a table and two routines
+    blob, edits, fixes = font_spacing.build(letters, not japanese)      # letter spacing: a table and two routines
     area += blob
     assert AREA + len(area) <= AREA_END, 'the tables do not fit: %#x bytes' % len(area)
     b[EH_CUT + OFF:EH_CUT + OFF + 4] = bytes(4)             # end of the unwind table
-    blob, where_captions = captions.texts(b, os.path.join(HERE, '..', 'text', 'captions.csv'))
+    blob, where_captions = (bytes(japanese), {}) if japanese else captions.texts(b, CAPTION_TEXTS)
     blob += bytes(-len(blob) % 4)
     measure = CAPTIONS + len(blob)                          # the width of the command at hand: a routine behind the captions
     code, more = font_spacing.measure(letters)
@@ -215,7 +230,8 @@ def patch_program(b):
             put32(b, at + k * 4, new)
     at, old = font_spacing.MEASURE_SITE                     # a call is relocated; it stays a call
     assert u32(b, at) == 0x0c000000 | old >> 2 and code[where[at]][1] & 0xff == 4, 'unexpected code at %#x' % at
-    put32(b, at, 0x0c000000 | measure >> 2)
+    if not japanese:
+        put32(b, at, 0x0c000000 | measure >> 2)
     for name, base in (('select', select), ('files', files)):
         old = {'select': SELECT, 'files': FILES}[name]
         v = (base - SEG1) & 0xffffffff
@@ -240,7 +256,7 @@ def patch_program(b):
         assert u32(b, a) == old, 'unexpected code at %#x' % a
         assert a not in where or (code[where[a]][1] & 0xff == 4 and old >> 26 == new >> 26 == 3), 'a rewritten instruction is relocated'
         put32(b, a, new)
-    for i, (name, title, number, player, plate, about) in enumerate(NEW):
+    for i, (name, title, number, player, plate, about) in enumerate(added):
         b[PAIRS + plate * 2 + OFF:PAIRS + plate * 2 + OFF + 2] = bytes((1, 10 + i))      # sheet scn01, part 10 + i
     o, n = struct.unpack_from('<II', b, sec['.rel.text'] + 16)
     voice_text.patch(b, o, n // 8)
@@ -248,15 +264,25 @@ def patch_program(b):
     key_names.patch(b, o, n // 8)
     menu_cycle.patch(b, o, n // 8)
     captions.patch(b, o, n // 8, CAPTIONS, where_captions)
-    columns.patch(b, o, n // 8, stops, digits)              # behind the captions: it uses the room they leave
+    columns.patch(b, o, n // 8, stops, digits, not japanese)              # behind the captions: it uses the room they leave
     camera_cuts.patch(b, o, n // 8)
     steady_camera.patch(b, o, n // 8)
     pulse_buttons.patch(b)
-    label_keys.patch(b)
+    label_keys.patch(b, not japanese)
     short_waits.patch(b)
     old_map.patch(b, o, n // 8)                             # last of these: it uses entries the others left free
-    small_repairs.patch(b, o, n // 8)                       # brings its own entries, those of the routine it is written over
+    small_repairs.patch(b, o, n // 8, not japanese)                       # brings its own entries, those of the routine it is written over
+    options_rows.patch(b, o, n // 8, bool(japanese))        # its own entries as well
+    if japanese:
+        import japanese as own
+        own.save_titles(b, sec['.rel.data'], [row[1] for row in added])
     return bytes(b)
+
+
+def captions_size(b):
+    """bytes the captions take in the English program `b`; what patch_program() is told for the Japanese one"""
+    size = len(captions.texts(b, CAPTION_TEXTS)[0])
+    return size + -size % 4
 
 
 def plates(title_har, text_dir):

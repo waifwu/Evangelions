@@ -5,7 +5,7 @@ import os
 import tempfile
 import unittest
 from pathlib import Path
-from unittest.mock import Mock
+from unittest.mock import Mock, patch
 
 from serve import Handler
 
@@ -112,6 +112,13 @@ class AssetTest(unittest.TestCase):
             self.assertEqual(reply.split(b"\r\n\r\n")[1].removesuffix(b"HTTP/1.1 404 File not found").split(b"HTTP/1.1")[0], sent)
 
     def test_browser_hangs_up(self):
+        opened = []
+        def keep(*args, **options):
+            opened.append(open(*args, **options))
+            return opened[-1]
+        files = patch("serve.open", keep, create=True)
+        files.start()
+        self.addCleanup(files.stop)
         for error in (BrokenPipeError, ConnectionResetError):
             for headers in ("Range: bytes=0-", "Accept-Encoding: gzip"):
                 connection = Mock()
@@ -120,6 +127,7 @@ class AssetTest(unittest.TestCase):
                 connection.sendall.side_effect = error
                 Handler(connection, ("127.0.0.1", 1), Mock(), directory=str(self.file.parent))  # does not raise
                 connection.sendall.assert_called_once()
+                self.assertTrue(opened.pop().closed)
 
 
 if __name__ == "__main__":

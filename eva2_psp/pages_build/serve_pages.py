@@ -71,9 +71,11 @@ class Handler(http.server.BaseHTTPRequestHandler):
                 for name, value in pairs:
                     given[name] = given[name] + ', ' + value if name in given else value
         head.update(given)
+        if status == 404:
+            head['Cache-Control'] = 'no-store'
         if status == 200 and self.headers.get('If-None-Match') == head['ETag']:
             return self.answer(began, 304, b'', head)
-        if kind.startswith(TEXT) and 'gzip' in self.headers.get('Accept-Encoding', ''):
+        if head['Content-Type'].startswith(TEXT) and 'gzip' in self.headers.get('Accept-Encoding', ''):
             body = gzip.compress(body, 5)
             head['Content-Encoding'] = 'gzip'
         self.answer(began, status, body, head)

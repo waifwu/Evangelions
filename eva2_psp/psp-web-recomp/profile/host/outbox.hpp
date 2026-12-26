@@ -14,6 +14,8 @@
 // and there is a whole frame's time to draw one.  A picture that is not finished
 // by then is shown at the next refresh, or never if its follower is due as well.
 //
+// Menus do without it: there each picture goes on the canvas as it is finished (g_at_once in main.cpp).
+//
 // This only keeps the times; the buffers are GeGl's (waiting_picture).
 // scripts/test_outbox.cpp replays displays of several rates against it.
 
@@ -21,6 +23,7 @@
 
 #include <array>
 #include <atomic>
+#include <cmath>
 #include <cstddef>
 
 namespace pspweb {
@@ -57,8 +60,20 @@ public:
         if (place != kNone) ++shown;
         return place;
     }
-    [[nodiscard]] bool empty() const noexcept { return count_ == 0u; }
+    // When the picture that waits longest is due, 0 if none waits.
+    [[nodiscard]] double next_due() const noexcept { return count_ > 0u ? places_[first_].due : 0.0; }
     void clear() noexcept { count_ = 0u; }
+
+    // The refresh at which a picture that is `due_ms` is shown.  `last_ms` is any refresh before, and one is `refresh_ms` long.
+    static double refresh_for(double due_ms, double last_ms, double refresh_ms) {
+        return last_ms + std::ceil((due_ms - last_ms) / refresh_ms) * refresh_ms;
+    }
+    // Whether work that takes `takes_ms` should begin after the refresh at which a picture is `due_ms`, not now: it would
+    // still run at that refresh, and there is time enough for it between the refresh and `before_ms`.
+    static bool rather_after(double now_ms, double due_ms, double last_ms, double refresh_ms, double takes_ms, double before_ms) {
+        const double at = refresh_for(due_ms, last_ms, refresh_ms);
+        return now_ms < at && now_ms + takes_ms > at && at + takes_ms < before_ms;
+    }
 
     // For ?profile: pictures shown, those that came a refresh or more after they were due, and those a newer one overtook.
     std::atomic<int> shown{0}, late{0}, skipped{0};

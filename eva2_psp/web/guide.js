@@ -2,12 +2,8 @@
 // Reference: first the scenarios and what opens them (from the program and its data), then the PSP's own
 // tutorial pages (free/f2tuto.bin) in their order, adapted.
 // Key names in brackets are those of the browser port, and start.js shows the key that the player has set.
-// A part of a body is a paragraph, or a table as {columns, rows}.
-const guideEntries = [];
-function topic(group, title, ...body) {
-  const number = String(guideEntries.length + 1).padStart(2, '0');
-  guideEntries.push({group, number, title, body});
-}
+// A part of a body is a paragraph, or a table as {columns, rows}. start.js loads this file when the guide is opened, and has
+// what it is written with: topic(), lesson() and forFingers.
 
 const scenarios = 'Scenarios';
 topic(scenarios, 'How scenarios open',
@@ -176,12 +172,6 @@ topic(combat, 'Battle tactics',
   'Surround the Angel with several Evas to neutralize more of its A.T. Field. Watch the other pilots and time successive strikes before the Angel’s Hayflick recovers.');
 
 // Pin coordinates are percentages of the game screen. Captions name keys and clicks; forFingers below has the words for touch.
-const walkthrough = [];
-function lesson(group, title, image, alt, ...steps) {
-  const number = String(walkthrough.length + 1).padStart(2, '0');
-  walkthrough.push({group, number, title, image, alt, steps});
-}
-
 const contents = 'What’s in the game';
 lesson(contents, 'Twenty scenarios', 'scenarios', 'The scenario list with Scenario 06, Human Instrumentality Project, highlighted beside Gendo Ikari.',
   [42, 42, 'Each scenario is a story of its own with its own lead. Numbers 1 to 4, 19 and 20 are open from the start. Fourteen more open as you play.'],
@@ -263,7 +253,7 @@ lesson(progress, 'Save your game', 'saveop', 'The Save Data command is dimmed wh
 
 // What the guide says instead to somebody who plays by touch (touch.js): the first words are looked for in the
 // text above and the second put in their place, in this order.
-const forFingers = [
+forFingers.push(
   ['Press Triangle ([V]) or [Esc]', 'Tap △'],
   ['Press Circle ([Enter]) or [Right click] to see', 'Tap ○ to see'],
   ['press Circle ([Enter]) or [Right click] when', 'tap ○ when'],
@@ -286,4 +276,4 @@ const forFingers = [
   ['Click someone to walk up to them, or go there yourself and press [Enter]. Then click a topic.', 'Tap someone to walk up to them, or go there yourself and tap ○. Then tap a topic.'],
   ['click a slot or pick one with [↑] [↓]. In the save window, [Enter] confirms and [Esc] cancels.', 'tap a slot, and tap it again to save there.'],
   ['Press [Esc] and', 'Tap △ and'], ['Press [Esc],', 'Tap △,'], ['press [Esc] and', 'tap △ and']
-];
+);

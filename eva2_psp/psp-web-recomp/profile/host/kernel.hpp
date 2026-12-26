@@ -200,8 +200,19 @@ struct DisplayState {
     std::uint64_t changes{};      // ...that showed another buffer
     std::uint32_t previous{};     // the buffer shown before this one
     std::uint32_t change_vcount{}; // the vblank it was shown in
-    std::uint32_t change_period{}; // vblanks from the change before to that one
+    std::uint32_t change_period{}; // vblanks from one change to the next, as the game does it now
+    bool change_odd{};             // the last one took another number
     std::uint32_t flip_vcount{~0u}; // vblank the newest buffer change belongs to
+
+    // Another buffer is shown in this vblank.  A single picture that comes late or early does not change the period:
+    // the one after it is in time again, and the pictures between frames are placed by the period.
+    void changed() {
+        const std::uint32_t period = vcount - change_vcount;
+        change_vcount = vcount;
+        const bool steady = change_period >= 2u && change_period <= 4u;
+        change_odd = period != change_period && steady && !change_odd;
+        if (!change_odd) change_period = period;
+    }
 };
 
 class Kernel {

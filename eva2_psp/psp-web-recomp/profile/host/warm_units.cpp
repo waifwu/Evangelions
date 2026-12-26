@@ -1,9 +1,9 @@
 // Chrome compiles a WebAssembly function when it is first called, on the thread
-// that calls it.  A translated unit is one function of up to some hundred
-// kilobytes and takes 30 to 50 ms, so a new scene, which enters several units for
-// the first time, stopped the game long enough to run out of sound.  Compiled
-// code belongs to the module and all threads share it: calling every unit once
-// from another thread leaves nothing to compile on the main thread.
+// that calls it.  A translated unit is one function of up to 130 kilobytes and
+// takes a few ms, and a new scene enters many of them for the first time.  (With
+// units four times as large it stopped the game long enough to run out of sound.)
+// Compiled code belongs to the module and all threads share it: calling every
+// unit once from another thread leaves nothing to compile on the main thread.
 
 #include "warm_units.hpp"
 
@@ -37,8 +37,8 @@ constexpr std::uint16_t kNoEntry = 0xFFFFu;
 
 void *run(void *) {
     const double start = emscripten_get_now();
-    // A runtime and registers of their own: nothing here touches the running game.
-    const auto scratch = std::make_unique<psprecomp::Runtime>();
+    // A runtime and registers of their own: nothing here touches the running game, or needs its 32 MB.
+    const auto scratch = std::make_unique<psprecomp::Runtime>(4096u);
     const auto cpu = std::make_unique<psprecomp::AllegrexContext>();
     auto memory = scratch->memory().aot_fast_view();
     for (const auto unit : kUnits) unit(*scratch, *cpu, kNoEntry, memory);

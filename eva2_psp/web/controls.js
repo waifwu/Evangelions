@@ -80,7 +80,7 @@
   // By touch the bars themselves are the buttons, and their ends say so.
   var SIGN = { w: 40, h: 16, room: 30 }, FINE = 8, FONT = 'px "Helvetica Neue", Arial, sans-serif', signsNow = '\n\n';
   function putSigns() {
-    var keys = keysNow(), list = touched ? ['Tap', 'Tap', 'Tap'] : [keys[0], keys[1], keys[3]].map(gameBindings.label), all = list.join('\n');
+    var keys = keysNow(), list = touched ? Array(3).fill(gameWords.t('Tap')) : [keys[0], keys[1], keys[3]].map(gameBindings.label), all = list.join('\n');
     if (all === signsNow || !Module._pspweb_page_picture) return;
     signsNow = all;
     if (!list.some(Boolean)) { Module._pspweb_page_picture(0, 0); return; }
@@ -326,6 +326,7 @@
     var left = int(PROGRAM + 0x32aecc) !== 0, screen = left ? subjects : levels;
     if (!screen) return null;
     screen.busy = !levels;
+    screen.one = 'secrets';
     if (!left && subjects) // only the chosen subject is still drawn
       subjects.rows = subjects.rows.filter(function (row) { return row.index === subjects.cursor; });
     screen.beside = left ? levels : subjects;
@@ -334,12 +335,14 @@
   }
 
   // OPTIONS (FUN_0004a690): settings on the left and what each is set to on the right. Circle on a
-  // setting turns the right list into its choices.
-  function options(task) {
-    var state = follow(task.frame + 32);
+  // setting turns the right list into its choices. The routine is ours (tools/options_rows.c) and leaves word of itself.
+  var OPEN = 0x0880110c;
+  function options() {
+    var state = follow(OPEN);
     var settings = state && plateMenu(word(state + 0xc)), values = state && plateMenu(word(state + 0x10));
     if (!settings || !values) return null;
-    if (saved(task, 1)) { // a value stands for its setting
+    settings.one = values.one = 'options';
+    if (word(OPEN + 4)) { // a value stands for its setting
       settings.rows = settings.rows.concat(values.rows);
       return settings;
     }
@@ -523,6 +526,7 @@
     [0xd05c0, 0xd0898, function () {
       var list = plateMenu(word(PROGRAM + 0x32ac60)) || { id: 'items' };
       list.look = list.turns = true;
+      list.one = 'items'; // the same for the next person
       list.spots = PAGES;
       return list;
     }],
@@ -602,26 +606,110 @@
 
   var queue = [], pressing = null;
   function tap(button) { if (queue.length < 8) queue.push(button); }
-  function stepPresses(padNow) {
+  function stepPresses(padNow, screen) {
     if (!pressing) {
-      if (!queue.length || (padNow & queue[0])) return 0;
+      if (!queue.length) return 0;
+      if (menu ? !takes(screen, queue[0], padNow) : (padNow | owed) & queue[0]) {
+        if (menu && ++waited > 75) { queue = []; waited = 0; }
+        return 0;
+      }
       pressing = { button: queue.shift(), frames: 0 };
+      waited = 0;
     }
     if ((padNow & pressing.button) || ++pressing.frames > 30) { pressing = null; return 0; }
     return pressing.button;
   }
 
+  // passed holds the buttons that are down although the game must not see it yet, as their press still waits in the queue
+  // or was overtaken by another one.
+  var passed = 0;
+  // The game has the press. If the button is still down it stays so from here on, without a gap.
+  function given(padNow) {
+    if (pressing && padNow & pressing.button && !queue.length) passed &= ~pressing.button;
+  }
+
   // A key is read once a frame and may be let go before the game has looked, so each strike is held
-  // until it has.
+  // until it has. One more of the same button before that waits, or the two would be one.
   var owed = 0, owedFrames = 0;
-  function strikes(struck, padNow, screen) {
-    if (screen.stick) struck &= ~ARROWS; // there they push the stick, which answers at once
-    var again = struck & padNow;
-    if (again) tap(again);
+  function strikes(strokes, padNow, screen) {
     owed &= ~padNow;
-    if (struck & ~again) { owed |= struck & ~again; owedFrames = 0; }
+    var ahead = queue.reduce(function (all, button) { return all | button; }, padNow | owed | (pressing ? pressing.button : 0));
+    strokes.forEach(function (button) {
+      if (screen.stick && button & ARROWS) return; // there they push the stick, which answers at once
+      if (button & ahead) { tap(button); passed |= button; } else { owed |= button; owedFrames = 0; }
+      ahead |= button;
+    });
     if (++owedFrames > 30) owed = 0;
     return owed;
+  }
+
+  // ---- Presses that come too early ----
+  // A menu does not take every press: a list of plates (FUN_00175508) none while it turns, some 12 frames, and no
+  // direction while another button is still down; SECRET INFO no circle until the levels of a subject are there, some
+  // 22 frames. On the PSP such a press is gone. Here the presses in a menu wait in the queue, in their order, until it
+  // takes them. Where the moment counts, on the move and in talks they go to the game at once, as above.
+  var AT_ONCE = /^(start|timing|strike|steering|attack|credits|prompt|walking|pause)$/;
+  // menu is the one that is open or turning (one of several lists takes longer, 36 frames in OPTIONS), turned how many
+  // frames it has been doing that, looking how many it has been
+  // back, and waited those the first press in the queue has. leaning is where the stick is pushed.
+  var menu = null, turned = 0, looking = 0, waited = 0, padsHeld = 0, leaning = 0;
+  var HALF = PROGRAM + 0x2f78e0; // not 0: the game takes two frames for each of its own (FUN_00015b48)
+  function followMenu(screen, padNow) {
+    if (screen.id === 'other') { // turning, or gone
+      looking = 0;
+      if (menu && ++turned > (menu.lists ? 60 : 30)) { menu = null; queue = []; }
+      return;
+    }
+    var was = menu;
+    turned = 0;
+    looking++;
+    menu = screen.stick || screen.text || AT_ONCE.test(screen.id) ? null : { id: screen.one || screen.id, lists: !!screen.one };
+    // What was meant for one menu must not choose something in the next. A press that the game has read may have opened it.
+    if (was && !(menu && menu.id === was.id)) {
+      queue = []; waited = 0; looking = 1;
+      if (pressing && !(padNow & pressing.button)) pressing = null;
+    }
+  }
+  // Of the directions a list reads which are down, and counts one again once it has looked and seen no button at all.
+  function takes(screen, button, padNow) {
+    if (screen.id === 'other' || button & CONFIRM && screen.busy) return false;
+    return button & ARROWS ? !(padNow & PAD) && looking > (int(HALF) ? 2 : 1) : !(padNow & button);
+  }
+  // Returns which of the buttons that are down the game gets to see.
+  function early(held, strokes, padNow) {
+    passed &= held;
+    given(padNow); // and a list runs on as ever
+    strokes.forEach(function (button) { tap(button); passed |= held; });
+    return held & ~passed;
+  }
+  // The buttons struck since the last frame, one by one. Of those that came together without an order, the directions first.
+  function inOrder(strokes, all) {
+    var list = [], seen = 0;
+    function add(bits) {
+      [ARROWS, PAD & ~ARROWS].forEach(function (some) {
+        for (var bit = 1; bit <= PAD; bit <<= 1) if (bits & some & bit) list.push(bit);
+      });
+      seen |= bits;
+    }
+    (strokes || []).forEach(function (bits) { add(bits & ESCAPE ? bits & ~ESCAPE | escapes : bits); });
+    add(all & ~seen);
+    return list;
+  }
+  // The directions a stick stands for in a menu
+  function lean(x, y) {
+    var far = Math.max(Math.abs(x), Math.abs(y));
+    if (far < (leaning ? 0.35 : 0.5)) return 0;
+    return Math.abs(x) > Math.abs(y) ? (x > 0 ? RIGHT : LEFT) : y > 0 ? DOWN : UP;
+  }
+
+  // What gamepads hold and have tapped, without what they have held since letGo(): that is in stale, and padsDown is all
+  // they hold. A stick that is pushed is one more button there.
+  var LEANS = 1 << 30, padsDown = 0, stale = 0;
+  function fromPads(input) {
+    padsDown = input.buttons | (Math.max(Math.abs(input.x), Math.abs(input.y)) >= 0.35 ? LEANS : 0);
+    stale &= padsDown;
+    var still = stale & LEANS;
+    return { buttons: input.buttons & ~stale | input.tapped, x: still ? 0 : input.x, y: still ? 0 : input.y };
   }
 
   // A tap on Skip is over before the game has seen cross down for long enough.
@@ -817,7 +905,10 @@
         var ax = mouse.x - feet.x, ay = mouse.y - feet.y, far = Math.hypot(ax, ay) || 1;
         stick = { x: ax / far, y: ay / far, distance: Infinity };
       }
-      if (!stick || stick.distance < way.near) return null;
+      // Once there he sets out again only for a place twice as far off: the camera still comes after him, and with it
+      // the place under the pointer moves on.
+      mouse.left.there = !stick || stick.distance < way.near * (mouse.left.there ? 2 : 1);
+      if (mouse.left.there) return null;
     } else {
       if (!walk) return null;
       if (walk.id !== screen.id) { walk = null; return null; }
@@ -991,7 +1082,10 @@
 
   function letGo() {
     mouse.left = null; mouse.clicks = []; mouse.wheel = mouse.struck = 0; mouse.down = {};
-    queue = []; pressing = goal = walk = null; owed = rolls = 0;
+    queue = []; pressing = goal = walk = menu = null; owed = passed = padsHeld = leaning = heard = spent = 0;
+    stale = padsDown;
+    rolls = rolling = waited = quiet = again = lasting = 0;
+    skipping = false;
     fingers = {};
   }
   function start(element) {
@@ -1037,8 +1131,9 @@
   }
 
   // Called once a frame with what the keys that are down stand for and those struck since the last time
-  // (the bits of KEYS), what gamepads hold, and in touch the same as from the keys for the buttons and the stick
-  // of touch.js. Returns what the pad holds.
+  // (the bits of KEYS), what gamepads hold and, where the page hears of it, what went down on them since the last time even
+  // if it is up again, and in touch the same as from the keys for the buttons and the stick of touch.js. Returns what the
+  // pad holds.
   var NOTHING = { keys: 0, struck: 0 };
   function frame(input) {
     var down = input.keys, struck = input.struck, touch = input.touch || NOTHING;
@@ -1051,7 +1146,8 @@
     struck |= mouse.struck;
     mouse.struck = 0;
     for (var code in mouse.down) down |= mouse.down[code];
-    if (input.buttons || touch.used) { pad = true; touched = !input.buttons; } else if (down || struck) pad = touched = false;
+    var onPads = input.buttons | input.tapped;
+    if (onPads || touch.used) { pad = true; touched = !onPads; } else if (down || struck) pad = touched = false;
     down |= touch.keys;
     struck |= touch.struck;
 
@@ -1059,19 +1155,39 @@
     var typed = escape({ keys: down, struck: struck }, screen);
     if (window.gameTouch && gameTouch.follow) gameTouch.follow(screen);
     if (ready) { putNames(); putSigns(); putLabels(); }
-    if (!ready) return { buttons: input.buttons | (typed.keys | typed.struck) & PAD, x: input.x, y: input.y };
+    if (!ready) return { buttons: onPads | (typed.keys | typed.struck) & PAD, x: input.x, y: input.y };
     var padNow = word(PROGRAM + 0x353e10) & 0xffff, now = performance.now();
-    var keys = typed.keys & PAD | strikes(typed.struck & PAD, padNow, screen), buttons = input.buttons, x = input.x, y = input.y;
+    var sent = fromPads(input), keys, buttons = sent.buttons, x = sent.x, y = sent.y, hit = typed.struck & PAD;
+    followMenu(screen, padNow);
+    var pads = buttons & PAD & (int(CHOSEN) === 1 ? ~ARROWS : PAD); // the D-pad may stand for the other buttons (dpadChoice)
+    leaning = lean(x, y);
+    var strokes = inOrder(input.strokes, hit);
+    var pushed = (menu ? pads | leaning : pads) & (~padsHeld | input.tapped & pads) & ~hit;
+    strokes = strokes.concat(inOrder(null, pushed));
+    if (menu) {
+      owed = 0;
+      keys = early(typed.keys & PAD | pads | leaning, strokes, padNow);
+      hit |= pushed;
+      buttons &= ~pads;
+      x = y = 0;
+    } else {
+      passed &= (typed.keys | pads) & ~ARROWS; // whoever holds a direction walks on with it
+      given(padNow);
+      keys = strikes(strokes, padNow, screen) | typed.keys & PAD & ~passed;
+      buttons &= ~passed;
+    }
+    padsHeld = pads & padsDown | leaning; // one that is up again can be tapped anew in the next frame
 
-    if (keys || buttons || x || y) { // the keys take over from the mouse
+    if (keys || hit || buttons || x || y) { // the keys take over from the mouse
       goal = walk = null;
       rolls = 0;
       if (now - mouse.seen > 400) mouse.seen = -1e9;
     }
-    // The arrows and WASD push the stick, which runs where the D-pad only walks, and the D-pad in
-    // menus, some of which do not look at the stick.
+    // The arrows and WASD push the stick, which runs where the D-pad only walks. In a menu they are the
+    // D-pad alone: a press comes from the queue without the stick, and the title counted the stick, which
+    // followed while the key was still down, as a second press.
     var pushX = (keys & RIGHT ? 1 : 0) - (keys & LEFT ? 1 : 0), pushY = (keys & DOWN ? 1 : 0) - (keys & UP ? 1 : 0);
-    if (pushX || pushY) {
+    if (!menu && (pushX || pushY)) {
       // Slowly, the stick goes as far on a diagonal as straight on, or two keys together would run.
       var push = down & SLOW && screen.walk && screen.walk.run ? 0.65 / Math.hypot(pushX, pushY) : 1;
       x = pushX * push; y = pushY * push;
@@ -1120,9 +1236,9 @@
     buttons = insist(screen, padNow, buttons, x || y);
     var shape = pointerShape(screen, now);
     if (canvas.style.cursor !== shape) canvas.style.cursor = shape;
-    buttons |= stepPresses(padNow);
-    dpadChoice(input.buttons, buttons);
-    return { buttons: buttons, x: x, y: y };
+    buttons |= stepPresses(padNow, screen);
+    dpadChoice(sent.buttons, buttons);
+    return { buttons: buttons, x: x, y: y, menu: !!menu };
   }
 
   // The page (shell.html) calls these.
@@ -1130,7 +1246,7 @@
     keys: KEYS, bits: BITS, start: start, frame: frame, letGo: letGo, finger: finger,
     // Which bits answer the page's own list of saves
     confirm: CONFIRM, cancel: CANCEL | ESCAPE | BACK, up: UP | SCROLL_UP, down: DOWN | SCROLL_DOWN,
-    title: 'Neon Genesis Evangelion 2 · Another Cases',
+    title: gameWords.t('Neon Genesis Evangelion 2 · Another Cases'),
     panel: gameBindings.panel, // fills the Controls panel
     // What an input does on the page itself: 'fullscreen', 'settings' or nothing
     page: function (code) { return gameBindings.of(code).find(function (id) { return !BITS[id]; }); },

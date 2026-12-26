@@ -1,6 +1,11 @@
 """Build the finer letters for the browser port: hd/font.bin.
 
   <python with numpy> -I tools/build_hd_font.py <jpn0.pgf> <EBOOT.BIN> <output folder> [sample.png]
+  <python with numpy> -I tools/build_hd_font.py --japanese <jpn0.pgf> <EBOOT.JA.BIN> <output folder> [sample.png]
+
+The second makes hd/font.japanese.bin for the Japanese program (tools/japanese.py), with the characters of the original
+script from the tables in text/.  That program steps and places its letters as it always did, so there the Latin letters
+are fitted to the game's own pictures like all others.
 
 (No numpy is installed for the system Python here; Blender's bundled Python has it:
 /Applications/Blender.app/Contents/Resources/5.2/python/bin/python3.13.  Needs macOS: the outlines come
@@ -21,7 +26,7 @@ bytes, the left pixel in the low half, then offset and size for 2, 3 and 4 times
 original step and new advance as two uint16s in pixels and 1/64 pixels respectively, both
 zero for non-ASCII but the few of SIGNS). Pictures are raw DEFLATE of one byte per pixel.
 """
-import os, re, struct, subprocess, sys, tempfile, zlib
+import csv, os, re, struct, subprocess, sys, tempfile, zlib
 from concurrent.futures import ThreadPoolExecutor
 import numpy as np
 sys.dont_write_bytecode = True
@@ -34,6 +39,7 @@ CELL, SHOWN = 20, 19            # the game draws the first 19 rows and columns o
 SCALES = (2, 3, 4)
 LATIN_FONT = 'HelveticaNeue-Medium'
 EM, TRACKING = 17.5, 0.18
+JAPANESE = '--japanese' in sys.argv
 PADDING = 0.75                  # room for negative left bearings, removed by the renderer
 WORST = 0.60                    # share of a picture's ink that may differ before it is left to the game
 # Signs that stand right behind letters: the note after a sung word.  The letters end before the place the game gives it,
@@ -90,7 +96,7 @@ def game_picture(f, code):
 
 
 def foot_row(code):             # where the game puts the foot line in a cell (0x64da4 as changed by font_spacing)
-    return 17 - font_spacing.RAISE if code < 0x80 else 17
+    return 17 - font_spacing.RAISE if code < 0x80 and not JAPANESE else 17
 
 
 def in_cell(t, code):
@@ -161,6 +167,10 @@ def characters(program):
             found.update(ord(c) for c in m.group()[:-1].decode('cp932') if ord(c) > 0x7e)
         except UnicodeDecodeError:
             pass
+    if JAPANESE:                # the scripts on the disc, as they were taken out for the translation
+        for table in 'psp_program.csv', 'psp_translation.csv':
+            with open(os.path.join(HERE, '..', 'text', table), encoding='utf-8-sig', newline='') as rows:
+                found.update(ord(c) for row in csv.DictReader(rows) for c in row['jp'] if c > ' ')
     return sorted(c for c in found if c < 0x10000 and c != 0x3000)
 
 
@@ -173,6 +183,8 @@ def write_png(path, a):
 
 
 def main():
+    if JAPANESE:
+        sys.argv.remove('--japanese')
     if len(sys.argv) not in (4, 5):
         sys.exit(__doc__)
     f, program = pgf.PGF(sys.argv[1]), open(sys.argv[2], 'rb').read()
@@ -187,10 +199,11 @@ def main():
     pictures = {c: game_picture(f, c) for c in codes}
     no_game = [c for c in codes if pictures[c] is None]
     codes = [c for c in codes if pictures[c] is not None]
-    latin = [c for c in codes if c < 0x80]
+    letters = [c for c in codes if c < 0x80]
+    latin = [] if JAPANESE else letters
 
     # As heavy as the game's: the line drawn along the outline that gives the letters the same ink.
-    plain = [c for c in latin if chr(c).isalnum()]
+    plain = [c for c in letters if chr(c).isalnum()]
     ink = sum(pictures[c].sum() for c in plain)
     lo, hi = 0.0, 0.8
     fits = dict(spread(lambda r, c: fit(r, c, pictures[c]), plain))
@@ -201,7 +214,7 @@ def main():
     bold = lo if lo > 0.01 else 0.0
     print('outline %s, line along it %.3f pixels' % (FONT, bold))
 
-    other = [c for c in codes if c >= 0x80]
+    other = [c for c in codes if c not in latin]
     fits = dict(spread(lambda r, c: fit(r, c, pictures[c], bold), other))
     places, left_out = {}, []
     for c in other:
@@ -212,7 +225,7 @@ def main():
         places[c] = placing(q, b)
 
     metrics = {}
-    for c, (left, up) in SIGNS.items():
+    for c, (left, up) in ({} if JAPANESE else SIGNS).items():
         sx, sy, x, foot = places[c]
         places[c] = sx, sy, x - left, foot - up
         metrics[c] = CELL, CELL * 64
@@ -226,7 +239,7 @@ def main():
 
     def made(r, c):
         out = []
-        font, stroke = (LATIN_FONT, 0.0) if c < 0x80 else (FONT, bold)
+        font, stroke = (LATIN_FONT, 0.0) if c in metrics and c < 0x80 else (FONT, bold)
         for k in SCALES:
             # Drawn at four times the size wanted and averaged, with the game's cell cut out of the working square.
             n = r.draw(c, *places[c], stroke, BOX, k * 4, font).astype(float).reshape(BOX * k, 4, BOX * k, 4).mean((1, 3))
@@ -256,7 +269,7 @@ def main():
         entry.pack(h, *(v + start * (i % 2 == 0) for i, v in enumerate(s)),
                     *metrics.get(seen[h], (0, 0))) for h, s in entries) + body
     os.makedirs(sys.argv[3], exist_ok=True)
-    path = os.path.join(sys.argv[3], 'font.bin')
+    path = os.path.join(sys.argv[3], 'font.japanese.bin' if JAPANESE else 'font.bin')
     open(path + '.new', 'wb').write(blob)
 
     # Read back, and compare each letter, made coarse again, with the game's.
@@ -269,7 +282,7 @@ def main():
             assert (raw == drawn[seen[h]][SCALES.index(k)]).all()
         t = in_cell(pictures[seen[h]], seen[h])
         worst.append((float(((coarse(raw.astype(float), k) - t) ** 2).sum() / (t ** 2).sum()), chr(seen[h])))
-    assert metrics[ord('i')][1] < metrics[ord('n')][1] < metrics[ord('W')][1]
+    assert JAPANESE or metrics[ord('i')][1] < metrics[ord('n')][1] < metrics[ord('W')][1]
     os.replace(path + '.new', path)
     worst.sort(reverse=True)
     print('%s: %d letters, %d bytes; %d characters have no picture in the game\'s font; left to the game: %s' % (
@@ -281,7 +294,7 @@ def main():
 
     if len(sys.argv) == 5:                                      # the game's above, the finer below, at four times
         k, across, rows = 4, 24, []
-        doubtful = sorted((c for c in places if c >= 0x80), key=lambda c: -fits[c][1])[:72]
+        doubtful = sorted((c for c in places if c in fits), key=lambda c: -fits[c][1])[:72]
         show = latin + [0x20] * (-len(latin) % across) + doubtful + [c for c in places if 0x3041 <= c <= 0x30f6][:96]
         pictures[0x20], places = np.zeros((BOX, BOX)), dict(places)
         blank = np.zeros((CELL * k, CELL * k), np.uint8)

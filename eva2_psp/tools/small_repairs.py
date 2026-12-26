@@ -52,6 +52,7 @@ WORDS = {                                   # address: (word before, word after,
     0x118098: (0x24040000 | USUAL, 0x24040000 | CELLS, 'addiu a0,zero,30 -> 55: cells of the hint line of the battle maps, see 2'),
 }
 
+LATIN = (0x122714, 0x12271c, 0x0d08c4)       # of WORDS: what the Japanese program does not need
 CODE, CODE_END = 0x112c0c, 0x112dd0         # an unused routine
 MAKE, BAND = 0x16aac8, 0xf448               # make a box of so many cells and lines; box, width and height of what is behind the text
 FORMAT, TEXT, PUT = 0xf4c8, 0xfbb8, 0x1094c # a text into a box: "%s" and what is to stand there; the same as a list; the inner one
@@ -124,8 +125,8 @@ def routine():
     return code, places, fixes
 
 
-def patch(b, table, count):
-    """Changes the program in place; table, count: place and number of entries of its .rel.text."""
+def patch(b, table, count, latin=True):
+    """Changes the program in place; table, count: place and number of entries of its .rel.text; latin: False for the Japanese one."""
     get = lambda a: struct.unpack_from('<I', b, a + 0x80)[0]
     put = lambda a, v: struct.pack_into('<I', b, a + 0x80, v)
     code, places, fixes = routine()
@@ -143,7 +144,8 @@ def patch(b, table, count):
     assert len(spare) >= len(fixes)
     for at, (old, new, _) in WORDS.items():
         assert get(at) == old and at not in fixed, 'unexpected code at %#x' % at
-        put(at, new)
+        if latin or at not in LATIN:
+            put(at, new)
     for name, at, old in SITES:
         assert at in calls and get(at) == 0x0c000000 | old >> 2, 'unexpected code at %#x' % at
         put(at, 0x0c000000 | places[name] >> 2)

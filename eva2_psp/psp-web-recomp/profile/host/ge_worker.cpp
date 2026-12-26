@@ -1,7 +1,9 @@
 #include "ge_worker.hpp"
 
 #include "ge.hpp"
+#include "outbox.hpp"
 
+#include <algorithm>
 #include <chrono>
 #include <thread>
 
@@ -10,7 +12,6 @@
 #include <emscripten/html5.h>
 #include <emscripten/threading.h>
 #include <pthread.h>
-#include <algorithm>
 #endif
 
 namespace pspweb {
@@ -86,14 +87,14 @@ void GeWorker::run_inline(std::function<void()> &work) {
     busy_ns_.fetch_add(static_cast<std::uint64_t>((now_ms() - start) * 1e6));
 }
 
-void GeWorker::post(std::function<void()> work) {
+void GeWorker::post(std::function<void()> work, double before_ms) {
     if (!threaded_) {
         run_inline(work);
         return;
     }
     {
         std::lock_guard<std::mutex> lock(mutex_);
-        queue_.push_back(std::move(work));
+        queue_.push_back({std::move(work), before_ms});
     }
     wake_.notify_one();
 }
@@ -116,17 +117,22 @@ std::uint32_t GeWorker::enqueue(std::uint32_t list, std::uint32_t stall, std::in
     ++submissions_;
     post([this, id, list, stall, callback] {
         ge_.set_list_callback(callback);
-        if (ge_.run_list(list, stall)) {
-            stalled_pc_ = 0u;
-            completed_.store(id);
-        } else {
-            // Stopped at the stall address; resumes from there when it moves.
-            stalled_id_ = id;
-            stalled_callback_ = callback;
-            stalled_pc_ = stall & 0x0FFFFFFFu;
-        }
+        ended(ge_.run_list(list, stall), id, stall, callback);
     });
     return id;
+}
+
+void GeWorker::ended(bool complete, std::uint32_t id, std::uint32_t stall, std::int32_t callback) {
+    paused_ = !complete && ge_.paused();
+    if (complete) {
+        stalled_pc_ = 0u;
+        completed_.store(id);
+    } else {
+        // Stopped at the stall address; resumes from there when it moves.
+        stalled_id_ = id;
+        stalled_callback_ = callback;
+        stalled_pc_ = stall & 0x0FFFFFFFu;
+    }
 }
 
 void GeWorker::update_stall(std::uint32_t, std::uint32_t stall) {
@@ -134,12 +140,7 @@ void GeWorker::update_stall(std::uint32_t, std::uint32_t stall) {
     post([this, stall] {
         if (stalled_pc_ == 0u) return;
         ge_.set_list_callback(stalled_callback_);
-        if (ge_.run_list(stalled_pc_, stall)) {
-            stalled_pc_ = 0u;
-            completed_.store(stalled_id_);
-        } else {
-            stalled_pc_ = stall & 0x0FFFFFFFu;
-        }
+        ended(ge_.run_list(stalled_pc_, stall), stalled_id_, stall, stalled_callback_);
     });
 }
 
@@ -166,17 +167,23 @@ double GeWorker::busy_ms() const noexcept {
 
 bool GeWorker::work_once(double wait_ms) {
     std::function<void()> work;
-    {
+    bool is_long = false;
+    if (paused_) {
+        work = [this] { ended(ge_.go_on(stalled_pc_), stalled_id_, stalled_pc_, stalled_callback_); };
+    } else {
         std::unique_lock<std::mutex> lock(mutex_);
         if (queue_.empty()) {
             const auto timeout = std::chrono::microseconds(static_cast<std::int64_t>(wait_ms * 1000.0));
             if (!wake_.wait_for(lock, timeout, [this] { return !queue_.empty() || stopping_; }) || queue_.empty())
                 return false;
         }
-        work = std::move(queue_.front());
+        work = std::move(queue_.front().run);
+        is_long = queue_.front().before_ms > 0.0;
         queue_.pop_front();
     }
+    const double began = is_long ? now_ms() : 0.0;
     run_inline(work);
+    if (is_long) long_ms_ = std::max(now_ms() - began, long_ms_ * 0.95);
     return true;
 }
 
@@ -221,6 +228,7 @@ EM_JS(void, pspweb_ge_message_loop, (std::uint32_t tick, std::uint32_t refresh, 
 
 void *GeWorker::thread_main(void *self_pointer) {
     auto *self = static_cast<GeWorker *>(self_pointer);
+    self->ge_.set_pause([self] { return self->refresh_near(); });
     self->init_();
     self->started_.store(true);
     // A worker only shows WebGL frames after returning to its event loop, so
@@ -253,7 +261,7 @@ void GeWorker::tick(void *self_pointer) {
     const double start = now_ms();
     while (!self->presented_ && now_ms() - start < 50.0) {
         double wait_ms = idle_ms;
-        if (self->waiting_ && self->refresh_ms_ > 0.0) {
+        if (self->waiting_due_ms_ > 0.0 && self->refresh_ms_ > 0.0) {
             // A picture waits for the display's next refresh.  The browser can only say that it has come while this
             // thread is not in here, so: no wait goes on past it, and when it is due nothing is begun until it has
             // been handled (or is 2 ms late: then work goes on, a piece at a time).
@@ -267,9 +275,25 @@ void GeWorker::tick(void *self_pointer) {
                 break;
             }
             if (left > 0.0) wait_ms = std::min(idle_ms, left - 0.2);
+            if (self->rather_after_refresh()) {
+                std::this_thread::sleep_for(std::chrono::microseconds(200));
+                continue;
+            }
         }
         if (!self->work_once(wait_ms)) break;
     }
+}
+
+bool GeWorker::refresh_near() const {
+    if (waiting_due_ms_ <= 0.0 || refresh_ms_ <= 0.0) return false;
+    const double left = Outbox::refresh_for(waiting_due_ms_, refresh_at_ms_, refresh_ms_) - now_ms();
+    return left < 0.3 && left > -2.0;
+}
+
+bool GeWorker::rather_after_refresh() {
+    std::lock_guard<std::mutex> lock(mutex_);
+    if (paused_ || queue_.empty() || queue_.front().before_ms == 0.0) return false;
+    return Outbox::rather_after(now_ms(), waiting_due_ms_, refresh_at_ms_, refresh_ms_, long_ms_, queue_.front().before_ms);
 }
 
 bool GeWorker::refreshes() const noexcept { return refreshed_ms_ > 0.0 && now_ms() - refreshed_ms_ < 100.0; }

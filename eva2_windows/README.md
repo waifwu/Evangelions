@@ -1,0 +1,85 @@
+# Evangelion 2 for Windows
+
+The master edition of *Evangelion 2: Another Cases* as a Windows program: the same C++ engine as the Android and Mac apps, drawn
+with OpenGL 3.3, sound through WASAPI. Built on this Mac, without a Windows PC. It needs Windows 10 (version 1607) or later,
+64 bit, a processor with SSE4.2 and a graphics card with OpenGL 3.3.
+
+| | |
+|---|---|
+| `build/Evangelion2-Setup.exe` | the installer, 1.72 GB. For the user alone, no administrator needed; English and Japanese |
+| `build/Evangelion 2/` | the same program with `game.pak` and `pictures.pak`; runs from any folder |
+| Saves, settings, `log.txt` | `%APPDATA%\Evangelion 2`; the uninstaller leaves them. A log of 4 MB becomes `log.old.txt` |
+
+Nobody has signed the program, so Windows may warn before the first start ("More info", then "Run anyway").
+
+## How it is made
+
+| Folder | What |
+|---|---|
+| `native/` | the engine around the port: `engine.cpp` (threads, pictures, timing), `wgl.cpp` (OpenGL and the display's refresh), `audio.cpp`, `layers.cpp` (panels over the picture), `platform_files.cpp` (the packs), `shim/` (what the port expects of a browser or a phone). `CMakeLists.txt` takes the port's files through `eva2_android/tools/carry_over.py` and the controls, story and options from `eva2_android/native` and `eva2_mac/native/desk.cpp` |
+| `app/` | the window and its menu (`main.cpp`), messages, saves and settings painted in the game's style (`panels.cpp`, `paint.cpp`), keys (`bindings.cpp`), gamepads (XInput, and winmm for others), ZIP files of saves, the updater, key pictures (`keyart.cpp`) |
+| `app/ja.strings` | Japanese words that the Mac app does not have. `tools/make_words.py` joins both and stops the build if one is missing |
+| `installer/installer.nsi` | the installer |
+
+## Building
+
+`tools/build_app.sh` makes all of it (Homebrew's `mingw-w64`, `cmake`, `ninja`; `makensis` out of electron-builder's cache).
+The first build translates the 475 generated files and takes minutes, later ones seconds.
+A new version: raise the numbers in `app/version.h`, build, and put `Evangelion2-Setup.exe` under this name into the GitHub release.
+The app only offers a release that has this file, so one for the other systems alone does not reach Windows.
+The installer may not grow much more: with 2 GB `makensis` can make none, and it has 1.72 GB.
+
+## Tests
+
+`tools/build_app.sh test` builds `build/native/test.exe`, and `tools/try.sh <script> <saves folder>` plays a script with it under
+Wine, behind all windows and without sound. The commands are at the top of `tests/script.cpp`; `tests/png.py` turns its pictures
+into PNG files. In the test program `EVA2_UPDATE_FEED` names another address in place of the releases page, for the updater.
+`tools/try_parts.sh <folder>` tries the parts without a window: JSON, 75 good and bad ZIP files with saves, files that another
+program holds, the settings and the log. `native/tests/parts.cpp` does the same for the engine: threads, sound, the queue of pictures and the
+display's refresh, against made-up ones; how to build it is in its first lines. A new Wine folder needs `ShowCrashDialog`=0 in
+`HKCU\Software\Wine\WineDbg` first, or a crash in a test puts a window on the screen.
+
+Tested so on 26 December 2026, on this Mac under Wine 11 only: title, scenario 2 into Shinji's room and out to the map, saving, loading, deleting,
+export and import, a saves folder with umlauts and Japanese letters, messages and quick presses after them, key changes, both languages
+with the restart between them, fullscreen, quitting, the updater against a local server, a damaged and a missing pack, the installer (new,
+over an older one, uninstalling), display scaling of 150 %. 60 pictures a second, no gap in the sound (muted, through the real sound device).
+
+Built again later that day with presses that wait until a menu takes them ("Presses that come too early" in `../eva2_psp/README.md`). Its test
+program was run under Wine 11: nine rows of presses with keys and a gamepad's bits (`pad`), once slowly and once with taps of 16 to 24 ms, ended on the
+same rows of the same lists. Both packs were compared with the game's files: no difference.
+
+That build moved two rows for one press on the title screen, as all versions did; repaired, and built again at 8:11. Checked with it under Wine: one row for each press on the
+title, Secret Info slowly and quickly, held keys, OPTIONS, the map, walking with stick and key, the installer over an older version.
+
+Repaired the same day, and tried with the test program under Wine 11: panels under a moving mouse, AltGr, F10, keys while the window is moved,
+export and import through the menu, deleting, a restart, the updater against a local server with and without a file for Windows, Japanese. With small
+files in place of the game's: the installer over an older version, with a held file, a running app, too little room on the disk. The panels are
+painted about eight times as fast and look the same, dot for dot.
+
+Built again on 26 December 2026 at 13:20 with the repairs for even pictures ("Even pictures" in `../eva2_psp/README.md`); `picture_queue.hpp` lies in `../eva2_mac/native` now, for both apps. `parts.cpp`: all about
+displays, queues and panels right. Its normal sound device ran dry twice in 12 seconds, although `audio.cpp` is as it was. This was under the Wine 7.7 of Apple's Game Porting Toolkit, not Wine 11: there a
+refresh is told 8 to 37 ms after the last, so the display counts as 85 to 111 Hz, with the count of before as well. A walk through Shinji's room ran at full speed.
+
+**Not tried: a real Windows PC**, a real gamepad (`gamepads.cpp` ran with made-up ones), the sound by ear, the pages and questions of the installer
+(it ran silently), a processor without SSE4.2, displays with more than 60 Hz, battles.
+
+## Worth knowing
+
+- GCC evaluates the arguments of a call from right to left, clang from left to right. `f(next(), next(), next())` in the port came out
+  in the other order, and the letters of all texts stood on the game's own uneven steps, because `layout_letters` did not know them
+  any more. `ge.cpp` now does it in three lines. New code in the port must not rely on this order.
+- `long` has 32 bits on Windows.
+- An import checks the whole ZIP file first (sums, sizes, names, at most 64 MB) with the rules of the browser version, and then
+  puts all saves in place or none.
+- Steam and DS4Windows show a DualShock a second time as an Xbox controller. Beside one of those it counts by itself only after
+  it has done something alone (`gamepads.cpp`).
+- Windows does not tell a program with OpenGL that other windows cover all of it, so the game goes on drawing then. It rests
+  while it is minimised or on another virtual desktop.
+- An OpenGL 3.3 context is asked for "forward compatible"; Wine on macOS gives none otherwise.
+- `makensis` stops with "bad_alloc" unless `LC_ALL=en_US.UTF-8` is set.
+- A fresh Wine folder links its Desktop to the real one. Replace the link with a folder before running the installer in it.
+- The Mac's disk takes `A1.png` and `a1.png` for the same file.
+
+Built again on 26 December 2026 at 12:07 with the repairs after the audit (`../eva2_psp/README.md`). Its test program under Wine 11: a gamepad's button that answers a message
+and stays down does not press in the game, and does once it was let go; a save written over an old one, with the program ended 0, 0.2 and 1.5 seconds later, was
+whole each time. Five short gaps in the sound in a minute, four of them while loading. Still not on a real PC.

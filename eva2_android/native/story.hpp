@@ -5,7 +5,9 @@
 #include <cstdint>
 #include <filesystem>
 #include <functional>
+#include <future>
 #include <string>
+#include <system_error>
 
 namespace eva2 {
 
@@ -20,12 +22,19 @@ private:
     [[nodiscard]] std::string text(std::uint32_t address) const;
     [[nodiscard]] bool close(std::uint32_t a, std::uint32_t b) const;
     [[nodiscard]] std::uint32_t reached() const;
+    void read();
     void join();
     void open(std::uint32_t bits);
-    void store(std::uint32_t open, std::uint32_t cleared) const;
+    void store();
+    void hear();
 
     const Guest &g_;
     std::filesystem::path saves_;
+    std::string file_; // the clear file, and when it was written
+    std::filesystem::file_time_type written_;
+    std::future<std::error_code> storing_;
+    bool unsaved_ = false, told_ = false;
+    int wait_ = 0; // looks until it is stored again
     int frames_ = 0;
     std::uint32_t last_ = 0;
 };

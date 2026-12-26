@@ -7,6 +7,7 @@ import kotlin.math.ceil
 /** What the player has set. */
 class Settings(private val context: Context) {
     private val store = context.getSharedPreferences("settings", Context.MODE_PRIVATE)
+    private val phone = context.getSharedPreferences("phone", Context.MODE_PRIVATE) // not for another phone: res/xml leaves it out of the backup
 
     /** One line of the settings: its choices as (value, words), the first one it has being [first]. */
     class Choice(val name: String, val key: String, val first: String, vararg val all: Pair<String, String>)
@@ -38,16 +39,21 @@ class Settings(private val context: Context) {
         (context.getSystemService(Context.ACTIVITY_SERVICE) as ActivityManager).getMemoryInfo(memory)
         val gigabytes = memory.totalMem / 1e9
         val most = if (gigabytes < 3.0) 2 else if (gigabytes < 5.0) 3 else 4
-        return minOf(ceil(height / 272.0 - 0.2).toInt().coerceIn(1, most), store.getInt("automatic", 4))
+        return minOf(ceil(height / 272.0 - 0.2).toInt().coerceIn(1, most), phone.getInt("automatic", 4))
     }
-    fun cameDown(scale: Int) = store.edit().putInt("automatic", scale).apply()
-    fun tryAgain() = store.edit().remove("automatic").apply()
+    fun cameDown(scale: Int) = phone.edit().putInt("automatic", scale).apply()
+    fun tryAgain() = phone.edit().remove("automatic").apply()
 
     var showsSpeed: Boolean
         get() = store.getBoolean("speed", false)
         set(value) = store.edit().putBoolean("speed", value).apply()
 
     companion object {
+        /** What was set is on the disk after this. Android writes it a little later, and not at all for a process that is ended. */
+        fun keep(context: Context) {
+            for (name in listOf("settings", "phone", "updates")) context.getSharedPreferences(name, Context.MODE_PRIVATE).edit().commit()
+        }
+
         val SCALE = Choice("Picture size", "scale", "0", "0" to "Automatic", "1" to "480×272", "2" to "960×544", "3" to "1440×816", "4" to "1920×1088")
         val RATE = Choice("Frame rate", "rate", "60", "60" to "60 a second", "30" to "As the game draws it")
         val SOUND = Choice("Sound", "sound", "on", "on" to "On", "off" to "Off")
