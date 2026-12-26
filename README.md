@@ -1,38 +1,120 @@
-# Neon Genesis Evangelion 2, in English
+# Neon Genesis Evangelion 2: Another Cases, master edition
 
-*Evangelion 2: Another Cases* (PSP) recompiled to run in a browser and as an app for the Mac, Windows and
-Android, in English, with finer pictures and with two scenarios and other material from the PS2 version.
+The PSP game *Evangelion 2: Another Cases* in English, recompiled to run in a browser and as an app for the Mac, Windows
+and Android. Two scenarios and other material that only the PS2 version had are in it as well.
 
-**The game is not in this repository.** It has the code, the translation and the tools. To build anything you need your
-own discs.
+**The game itself is not in this repository.** Here are the code, the translation and the tools. To build anything you
+need your own discs. There are no finished downloads yet.
+
+## What this edition has
+
+- **English throughout:** story, menus, help and most lettering in pictures. Japanese can be chosen as well.
+- **20 scenarios:** the 18 of the PSP version, and "Another World" and "Toji Again" from the PS2 version.
+- **Finer pictures:** sharper letters, portraits, cards and drawings, and 3D rooms drawn at full size.
+- **60 pictures a second,** at the game's original speed. The original rate can be chosen in the settings.
+- **Any way to play:** mouse, keyboard, gamepad or touch. The controls can be changed.
+- **One kind of save:** export the saves as a ZIP file in one version and import them in another.
+- **Settings in the game:** language, picture size, frame rate, sound and saves are in its own OPTIONS menu.
+
+## The versions
+
+| Version | Needs | Tried so far |
+|---|---|---|
+| [Browser](eva2_psp/README.md) | A current browser | Chrome on a Mac and on an Android emulator, Safari on an iPhone simulator |
+| [Mac](eva2_mac/README.md) | Apple silicon, macOS 14 or later | On a Mac |
+| [Windows](eva2_windows/README.md) | Windows 10 (1607) or later, 64 bit, OpenGL 3.3 | Only under Wine, not on a real PC |
+| [Android](eva2_android/README.md) | Android 10 or later, arm64, OpenGL ES 3.0 | Not on a real phone |
+
+Each app holds the whole game and takes 1.6 to 1.7 GB.
+
+**On a phone's browser,** Start Game fills the screen and turns it sideways by itself. An iPhone allows neither, so the
+page turns the picture there. Open the game from the Home Screen to get rid of Safari's bars.
+
+## Playing in the browser
+
+After a build, double-click `eva2_psp/Play Another Cases.command` on a Mac and keep its window open, or run:
+
+```bash
+eva2_psp/psp-web-recomp/scripts/serve.sh eva2psp 8613
+```
+
+Then open <http://localhost:8613/start.html>.
+
+| Key | What it does |
+|---|---|
+| WASD or arrows | Move |
+| Enter, Space or X | Confirm |
+| Esc, Backspace or Z | Back |
+| V | Menu |
+| C | Square button |
+| Q and E | L and R |
+| Shift | Walk slowly |
+| F | Fullscreen |
+| M | Settings |
+
+The mouse can do everything too: click a row to choose it, click the floor to walk there, click a person to talk.
+
+## What is in the folders
 
 | Folder | What it is |
 |---|---|
-| [eva2_psp](eva2_psp/README.md) | The main version: the PSP game in the browser. Translation, tools, pages and the changed engine |
+| [eva2_psp](eva2_psp/README.md) | The browser version, and the base of all others: translation, tools, pages and the changed engine |
 | [eva2_psp/pages_build](eva2_psp/pages_build/README.md) | Makes the copy for Cloudflare Pages, which loads files ahead |
-| [eva2_android](eva2_android/README.md) | The same game as an Android app |
-| [eva2_mac](eva2_mac/README.md) | The same game as a Mac app |
-| [eva2_windows](eva2_windows/README.md) | The same game as a Windows app |
-| eva2_script | Five files that the tools of `eva2_psp` read: the corrected English of the PS2 version, and code for its pictures and lettering |
+| [eva2_mac](eva2_mac/README.md) | The Mac app |
+| [eva2_windows](eva2_windows/README.md) | The Windows app and its installer |
+| [eva2_android](eva2_android/README.md) | The Android app |
+| eva2_script | Five files that the tools in `eva2_psp` read: the corrected English of the PS2 version, and code for its pictures and lettering |
 
-## What is left out
+## Building
+
+It was all made on a Mac with Apple silicon, with Emscripten, CMake, Ninja and Bash from Homebrew. Only step 1 has been
+tried from a fresh copy of this repository.
+
+1. Get the recompiler's other half, and add this game's changes to it:
+
+   ```bash
+   eva2_psp/psp-web-recomp/scripts/setup.sh --no-emsdk
+   git -C eva2_psp/psp-web-recomp/PSPRecomp apply ../../patches/psprecomp-eva2psp.patch
+   eva2_psp/psp-web-recomp/scripts/build_tools.sh
+   ```
+
+2. Put in what is left out here (the table below).
+3. Write the English text and the pictures into the game's files:
+   [The master build](eva2_psp/README.md#the-master-build-english-and-ps2-material-in-the-port).
+4. Translate the program to C++ and build the page:
+
+   ```bash
+   eva2_psp/rebuild.sh --generate
+   ```
+
+5. For an app, go on with the README in its folder. The apps use the files of the browser version.
+
+### What is left out
 
 | Left out | Where it belongs | Where it comes from |
 |---|---|---|
 | Disc images | `eva2_psp/disc` | Your own discs: ULJS00061 (PSP), SLPS-25299 (PS2) |
-| The PSP game's files and program | `eva2_psp/psp-web-recomp/games/eva2psp`, `eva2_psp/native` | Taken from the disc, see `eva2_psp/README.md` |
-| The program translated to C++ | `eva2_psp/psp-web-recomp/profile/generated` | `eva2_psp/rebuild.sh --generate` |
-| `PSPRecomp` | `eva2_psp/psp-web-recomp/PSPRecomp` | `eva2_psp/psp-web-recomp/scripts/setup.sh` |
-| Opening movie | `eva2_psp/web/opening.mp4` | Converted from the PS2 disc, see `eva2_psp/README.md` |
-| The finer pictures, packed | `eva2_psp/build/hd` | The `build_hd_*.py` tools and `tools/hd_pack.py` |
-| Finished builds | `eva2_psp/pages`, `build` in the folders of the apps | `eva2_psp/pages_build/make_pages.py`, `tools` in the same folders |
-| The emulator | `eva2_psp/ppsspp-web` | The PPSSPP page named in `eva2_psp/README.md` |
+| The game's files and program | `eva2_psp/psp-web-recomp/games/eva2psp`, `eva2_psp/native` | Taken from the PSP disc, see [eva2_psp](eva2_psp/README.md) |
+| The program translated to C++ | `eva2_psp/psp-web-recomp/profile/generated` | Step 4 |
+| `PSPRecomp` | `eva2_psp/psp-web-recomp/PSPRecomp` | Step 1 |
+| The opening movie | `eva2_psp/web/opening.mp4` | Converted from the PS2 disc, see [eva2_psp](eva2_psp/README.md) |
+| The finer pictures, packed | `eva2_psp/build/hd` | `build_hd_*.py` and `hd_pack.py` in `eva2_psp/tools` |
+| Finished builds | `eva2_psp/pages`, and `build` in each app's folder | `eva2_psp/pages_build/make_pages.py`, and `tools` in each app's folder |
+| The PPSSPP page, a fallback | `eva2_psp/ppsspp-web` | Named in [eva2_psp](eva2_psp/README.md) |
 
-The notes were written along the way for one Mac, so some paths in them only exist there. That goes for `eva2_recomp`, `check_report` and
-`pictures_for_image_gen` too: they are not part of this edition.
+The other READMEs are working notes, written along the way for one Mac. Some paths in them exist only there. They also
+name `eva2_recomp`, `check_report` and `pictures_for_image_gen`, which are not part of this edition.
+
+## What is still open
+
+- No person has proofread the whole translation. The text that only the PSP version has was translated by AI.
+- 13 small pictures still show Japanese.
+- The apps wait for a test on a real Windows PC and a real Android phone.
 
 ## From others
 
 The recompiler is [psp-web-recomp](https://github.com/snuri00/psp-web-recomp) by Samir Nuri (MIT). It is here with the
-changes made for this game, its license beside it. *Evangelion 2* belongs to its owners;
-this is an unofficial fan project.
+changes made for this game, its license beside it. The Mac app draws through
+[ANGLE](https://chromium.googlesource.com/angle/angle).
+
+*Evangelion 2* belongs to its owners. This is an unofficial fan project.
