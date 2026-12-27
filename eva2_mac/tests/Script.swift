@@ -5,8 +5,11 @@ import AppKit
 //   wait 1.5 · key KeyX [ms] · down KeyW · up KeyW · again KeyW · move x y · click x y [button] · press b · release b · wheel n
 //   shot file.png (the game's picture) · window file.png (with the panels) · size w h · full · settings · menu Name
 //   pad bits x y (a gamepad that holds this) · tap bits [times] (each up again within the same frame) · print · panel (what it says) · quit
+//   pulse (at PRESS START: a pulse check) · buttons (what the game sees held)
 //   title · room · town · choose row · save place (from the town) · open 1 (waits for a panel) · open 0 (until it is gone)
 @_silgen_name("eva2_peek") private func eva2_peek(_ line: UnsafeMutablePointer<CChar>, _ room: Int32)
+@_silgen_name("eva2_pulse") private func eva2_pulse() -> Int32
+@_silgen_name("eva2_buttons") private func eva2_buttons() -> UInt32
 
 @MainActor final class Script {
     private let lines: [[String]]
@@ -29,6 +32,8 @@ import AppKit
                 case "open": print("[script] open", line[1], await until(10) { Panels.shared.isOpen == (line[1] == "1") })
                 case "tap": for _ in 0..<(line.count > 2 ? Int(line[2])! : 1) { Gamepads.shared.made = (UInt32(line[1])!, 0, 0); Gamepads.shared.made = (0, 0, 0); await sleep(1.0 / 60) }
                 case "peek": print("[script]", peek.words.joined(separator: " "))
+                case "pulse": print("[script] pulse", await until(30) { self.peek.name == "start" }, eva2_pulse())
+                case "buttons": print("[script] buttons", String(eva2_buttons(), radix: 16))
                 default: await sleep(run(line))
                 }
             }

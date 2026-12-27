@@ -4,6 +4,7 @@
 //   shot file.raw (what the window shows, as RGBA with the lowest row first) · size w h · full · command id · at x y (a click in pixels)
 //   pad bits x y · padpress bits · room · town · choose n · peek · bind id slot code · export file · import file · print · say words · quit
 //   message number first second · altgr (as Windows sends it) · notice x y (one opens under a mouse that moves, before it is painted)
+//   pulse (at PRESS START: a pulse check) · buttons (what the game sees held)
 //   repaint n (how long the open panel takes) · held (what the app takes for pressed) · file path (the next one that is chosen)
 #include "script.hpp"
 
@@ -23,6 +24,8 @@
 #include <thread>
 
 extern "C" void eva2_peek(char *line, int room);
+extern "C" int eva2_pulse();
+extern "C" unsigned eva2_buttons();
 
 namespace app {
 void test_command(UINT id);
@@ -248,6 +251,10 @@ void run(const std::vector<std::string> &line, const std::string &rest) {
     else if (what == "room") std::printf("[script] room %d\n", to_room());
     else if (what == "town") std::printf("[script] town %d\n", to_town());
     else if (what == "choose") std::printf("[script] choose %d\n", choose(static_cast<int>(number(1))));
+    else if (what == "pulse") {
+        until(30, [] { return peek().name() == "start"; });
+        std::printf("[script] pulse %d\n", eva2_pulse());
+    } else if (what == "buttons") std::printf("[script] buttons %x\n", eva2_buttons());
     else if (what == "peek") {
         std::string all;
         for (const std::string &word : peek().words) all += word + " ";

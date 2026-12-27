@@ -100,3 +100,8 @@ New in the installer of 27 December 2026, 1:49: the sound no longer has holes wh
 Tested with the test program under Wine 7.7: into Shinji's room without a gap in the sound, at 3x of 3 on this screen; with `EVA2_SLOW=2` down to 2x, one try with 3x, then 2x for good; the settings in both languages. The
 installer put in the same three files as in `build/Evangelion 2`. `tools/try_parts.sh`: 313 right, 2 wrong, both about the log file; the sources of the day before have the same two under Wine 7.7, so it
 is this Wine. Under it the user is called `crossover`, and its Desktop is a folder, not a link. Still not on a real PC.
+
+New in the installer of 27 December 2026, 3:28, version 1.2: B does the same as Esc from the beginning, and the bars of a pulse check ask for it ("Key names on the buttons of the pulse check" in `../eva2_psp/README.md`). Who has given B to something else keeps that, and sees Esc.
+Tested with the test program under Wine 7.7: `pulse` in a script starts a pulse check from PRESS START and `buttons` prints what the game sees held (`../eva2_android/native/tests/pulse.hpp`). V, Enter and B stood at the bars and each sent its button; with Confirm on J, and with B on □, as well; in Shinji's room
+B opened the menu and closed it. `tools/try_parts.sh`: 313 right, the same 2 wrong as before. All 2,071 files in the packs are the originals, and the installer put in the three files of `build/Evangelion 2`.
+The first build of that night still said 1.1 in the details of the program: the resources were not compiled again for a new `version.h`. The build knows now that they depend on it. Still not on a real PC.

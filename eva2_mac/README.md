@@ -44,11 +44,12 @@ of the browser version changes (`controls.js`, `bindings.js`, the saves in `shel
 ## A new version
 
 Version 1.1 is out since 27 December 2026, with the builds of 1:48 and 1:49 that day, at
-[github.com/waifwu/Evangelions/releases](https://github.com/waifwu/Evangelions/releases). The next one needs a higher number, 1.2: an app only offers a release whose number is above its own,
+[github.com/waifwu/Evangelions/releases](https://github.com/waifwu/Evangelions/releases). Version 1.2 was built that day at 3:25 (Windows 3:28) in all three apps
+and is not released yet. A release needs a higher number than the one before: an app only offers a release whose number is above its own,
 so another 1.1 would reach nobody who has one. (Builds before the release were called 1.1, too. Whoever has one of those has to download the release by hand.)
 
 1. Raise the number in all three apps, always to the same one: `CFBundleShortVersionString` and `CFBundleVersion` in `app/Info.plist`; `versionName` and `versionCode` in
-   `../eva2_android/app/AndroidManifest.xml`; all three lines of `../eva2_windows/app/version.h`.
+   `../eva2_android/app/AndroidManifest.xml`; all three lines of `../eva2_windows/app/version.h`, and the number in `app.manifest` beside it.
 2. Build all three: `tools/build_app.sh` and `tools/make_dmg.sh` here, `tools/build_native.sh` and `tools/build_apk.sh` for Android (with the same key as before, see its README), `tools/build_app.sh` for Windows.
 3. Make a release at github.com/waifwu/Evangelions with the tag `v1.2` (the number with a v) and the files `Evangelion2.dmg`, `Evangelion2.apk` and `Evangelion2-Setup.exe`, always all three, under these
    names. The APK is called `evangelion2.apk` when it is built and needs its capital letter. GitHub takes files up to 2 GB; those of 1.1 have 1.64, 1.74 and 1.72 GB.
@@ -128,3 +129,7 @@ New in the app and disk image of 27 December 2026, 1:49: the sound no longer has
 Tested: 43 seconds of play with `compare.cpp` and `EVA2_SOUND`, 344 holes with a hard edge without the repair and none with it, and no frame that differs from the browser's scripts; the test app into Shinji's room
 at 60 pictures a second and 4x without a gap; with `EVA2_SLOW=2`, which makes each picture take 2 ms times the square of its size, from 4x to 2x, one try with 3x, then 2x for good; the setting in OPTIONS and in
 the window. The finished app itself was not started.
+
+New in the app and disk image of 27 December 2026, 3:25, version 1.2: B does the same as Esc from the beginning, and the bars of a pulse check ask for it ("Key names on the buttons of the pulse check" in `../eva2_psp/README.md`). A table of keys from before gets B too, unless its player changed Esc
+or uses B for something else. Tested with the test build: `pulse` in a script starts a pulse check from PRESS START and `buttons` prints what the game sees held (`../eva2_android/native/tests/pulse.hpp`).
+V, Enter and B stood at the bars and each sent its button, also with tables from before; in Shinji's room B opened the menu and closed it. The app in the disk image is the one in `build`.

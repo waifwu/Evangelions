@@ -983,7 +983,7 @@ one of the keys to begin with. `putSigns()` shows it for as long as "Cancel, or 
 Keys that a player had changed before are kept in the browser as a whole table, without B. `load()` in `web/bindings.js` adds it
 there, unless that player changed the line of Esc or uses B for something else; `withB` in the table says that this is done, so a B
 that was taken away stays away. The game's other texts still say Esc. `work/b_key/pulse_keys.mjs` starts a pulse check and presses
-the keys; the files as they were are in `work/before_b_key/`. The Mac and Windows apps have the same in their sources and get it when they are built next.
+the keys; the files as they were are in `work/before_b_key/`. The Mac and Windows apps have it since version 1.2.
 
 ```bash
 $P -I tools/pulse_buttons.py $U build/button_pictures build/hd_parts/art build/hd_parts/your_keys

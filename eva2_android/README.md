@@ -128,6 +128,8 @@ refresh; the sound's reserve goes below 33 ms only if the phone has left enough 
 afternoon ("Smoother motion" there). `check_apk` in both languages without a fault. It had to learn that the disc is read by a thread of its own: it now
 waits for the next frame like the game, or it takes nearly every file for a wrong one. All 2,071 files in the APK were also compared byte by byte without the app's code. `sound.cpp`, `presses.cpp` and `disc.cpp` without a fault. Still never on a phone.
 
+The APK of 27 December 2026, 3:24, is version 1.2 like the other two apps. Only the number is new: every other file in it is the one of 1.1, and `check_apk` found no fault in either language. It has the same key.
+
 New in the APK of 27 December 2026, 1:48: the sound no longer has holes when the game's sound thread is late ("Phones: crackling sound and late pictures" in `../eva2_psp/README.md`), its reserve never goes below 33 ms, and
 *Picture size* begins with **Automatic** ("Automatic picture size" there).
 Tested on the Mac: `check_apk` in both languages, `check_hd`, `picture_size.cpp` and `app/tests/run.sh` (188 checks) without a fault.
