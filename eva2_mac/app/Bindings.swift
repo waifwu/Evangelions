@@ -38,7 +38,7 @@ final class Bindings: ObservableObject {
         [("Buttons", [
             Action(id: "confirm", name: "○ Confirm / act", first: ["Enter", "Space", "KeyX"], what: "Chooses, and shows the next line of a conversation. It opens the actions while you walk about.", bits: 0x2000),
             Action(id: "cancel", name: "✕ Cancel", first: ["Backspace", "KeyZ"], what: "Goes back.", bits: 0x4000),
-            Action(id: "escape", name: "✕ Cancel, or △", first: ["Escape"], what: "Goes back. Where nothing is open it opens the system menu instead.", bits: 0x10000),
+            Action(id: "escape", name: "✕ Cancel, or △", first: ["Escape", "KeyB"], what: "Goes back. Where nothing is open it opens the system menu instead.", bits: 0x10000),
             Action(id: "menu", name: "△ System menu", first: ["KeyV", "Mouse1"], what: "Opens Status, Relations and the rest of the menu. In battle it opens the large map.", bits: 0x1000),
             Action(id: "skip", name: "Skip text (hold)", first: ["ControlLeft"], what: "Runs through the text for as long as you hold it. It stops at a choice.", not: wheel, bits: 0x2000000),
             Action(id: "square", name: "□ Square", first: ["KeyC"], what: "The □ button of the PSP.", bits: 0x8000),
@@ -67,6 +67,8 @@ final class Bindings: ObservableObject {
             for code in codes where code.range(of: "^[A-Z][A-Za-z0-9]{0,30}$", options: .regularExpression) != nil && !good.contains(code) { good.append(code) }
             bound[action.id] = Array(good.prefix(Self.room))
         }
+        // B came to Esc later. A table from before gets it too, unless its player changed that line or uses B for something.
+        if !kept.isEmpty, kept["withB"] == nil, bound["escape"] == ["Escape"], !bound.values.contains(where: { $0.contains("KeyB") }) { bound["escape"] = ["Escape", "KeyB"] }
         // Another keyboard layout has other letters on the keys.
         DistributedNotificationCenter.default().addObserver(forName: NSNotification.Name(kTISNotifySelectedKeyboardInputSourceChanged as String), object: nil, queue: .main) { [weak self] _ in
             self?.objectWillChange.send()
@@ -93,7 +95,7 @@ final class Bindings: ObservableObject {
     func key(of id: String, _ code: String) -> String { codes(id).contains(code) ? code : codes(id).first ?? "" }
 
     private func keep() {
-        if isChanged { UserDefaults.standard.set(bound, forKey: Self.store) } else { UserDefaults.standard.removeObject(forKey: Self.store) }
+        if isChanged { UserDefaults.standard.set(bound.merging(["withB": []]) { mine, _ in mine }, forKey: Self.store) } else { UserDefaults.standard.removeObject(forKey: Self.store) }
         onChange()
     }
     func put(_ all: [String: [String]]) {

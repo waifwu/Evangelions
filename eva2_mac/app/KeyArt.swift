@@ -17,7 +17,8 @@ enum KeyArt {
 
     static func tellEngine() {
         let bindings = Bindings.shared, codes = bindings.onButtons, names = codes.map(bindings.label)
-        let three = [names[0], names[1], names[3]]
+        // In the seconds of a pulse check B is nearer to the hand than Esc.
+        let three = [names[0], bindings.codes("escape").contains("KeyB") ? bindings.label("KeyB") : names[1], names[3]]
         var signs: [UInt8] = [], width = 0, height = 0
         if three.contains(where: { !$0.isEmpty }) {
             (signs, width, height) = picture(sign.w * 3, sign.h * 2, 8) { pen in

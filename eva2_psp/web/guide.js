@@ -120,7 +120,7 @@ topic(daily, 'Skills and training',
   'For pilots, close combat makes support effects last longer. Better synchronization can increase movement speed, shorten charge times and speed up Hayflick recovery.',
   'Higher skill levels make some pulse checks easier, but the training checks for that skill become harder as you improve.');
 topic(daily, 'Pulse checks',
-  'These timing challenges appear during training, class, battles and certain events. Watch the three moving bars. Press the matching button as a bar’s tip touches the success zone: Triangle ([V]) for the top bar, Circle ([Enter]) for the middle one and Cross ([Esc]) for the bottom one. You can also click the bar.',
+  'These timing challenges appear during training, class, battles and certain events. Watch the three moving bars. Press the matching button as a bar’s tip touches the success zone: Triangle ([V]) for the top bar, Circle ([Enter]) for the middle one and Cross ([B]) for the bottom one. You can also click the bar.',
   'You get up to ten attempts. A wrong button, a missed input or a press outside the zone ends the sequence immediately.',
   'An effect pulse rewards each hit and speeds up more sharply. A result pulse requires all ten hits. High AT and favorable factors widen the success zone. Unfavorable ones narrow it.');
 topic(daily, 'Damage to the city',
@@ -257,7 +257,7 @@ forFingers.push(
   ['Press Triangle ([V]) or [Esc]', 'Tap △'],
   ['Press Circle ([Enter]) or [Right click] to see', 'Tap ○ to see'],
   ['press Circle ([Enter]) or [Right click] when', 'tap ○ when'],
-  ['Press the matching button as a bar’s tip touches the success zone: Triangle ([V]) for the top bar, Circle ([Enter]) for the middle one and Cross ([Esc]) for the bottom one. You can also click the bar.', 'Tap a bar as its tip touches the success zone. You can tap it anywhere along its length.'],
+  ['Press the matching button as a bar’s tip touches the success zone: Triangle ([V]) for the top bar, Circle ([Enter]) for the middle one and Cross ([B]) for the bottom one. You can also click the bar.', 'Tap a bar as its tip touches the success zone. You can tap it anywhere along its length.'],
   ['A wrong button, a missed input or a press outside', 'A wrong bar, a missed tap or a tap outside'],
   ['Export saves, in the settings ([M]), gives', 'Export saves, in the settings, gives'],
   ['After the opening, click the title or press [Enter]. Then click Select Scenario, or choose it with [↑] [↓] and [Enter].', 'After the opening, tap the title. Then tap Select Scenario.'],

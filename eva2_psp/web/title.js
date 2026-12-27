@@ -19,7 +19,7 @@ const titleScreen = (() => {
     any:[160,300], x:312, rows:[158,213,268,323,378]
   };
   const TALL = {
-    width:320, height:560, size:1.4, logo:[[6,150,.64], [8,90,.5]],
+    width:320, height:560, size:1.4, logo:[[6,150,.64], [8,56,.5]],
     any:[47,310], x:102, rows:[206,276,346,416,486]
   };
   const upright = matchMedia('(max-aspect-ratio:4/5)');
@@ -27,7 +27,7 @@ const titleScreen = (() => {
 
   const find = id => document.getElementById(id);
   const gate = find('gate'), stage = find('stage'), curtain = find('curtain');
-  const any = find('any'), about = find('about'), logo = find('logo');
+  const any = find('any'), about = find('about'), app = find('app'), logo = find('logo');
   const commands = Array.from(gate.querySelectorAll('.option'));
   // Four fainter copies follow the logo as it shrinks, 4 frames apart.
   const trail = [1,2,3,4].map(() => {
@@ -89,6 +89,10 @@ const titleScreen = (() => {
       place(command, mix(layout.width + 100 * i, layout.x, slide) + hop, layout.rows[i] + hop);
       command.classList.toggle('selected', i === chosen && (scene === 'menu' || scene === 'confirm'));
     });
+
+    const notice = scene === 'menu' || scene === 'confirm' ? 1 : opening ? clamp((n - COMMANDS) / 20, 0, 1) : 0;
+    app.style.opacity = notice;
+    app.hidden = !notice;
 
     let black = 0;
     if (first) black = 1 - n / FADE;

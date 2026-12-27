@@ -26,7 +26,7 @@ for (const item of menu) {
 }
 // A command can be clicked as soon as it is seen: the menu is there at once then, and the button does what it says.
 gate.addEventListener('click', event => {
-  if (titleScreen.scene === 'opening' && event.target.closest('.option')) titleScreen.open();
+  if (titleScreen.scene === 'opening' && event.target.closest('.option,#app')) titleScreen.open();
 }, true);
 // On the first screen every press counts, wherever it lands, as it does on the PS2.
 gate.addEventListener('click', event => {
@@ -425,7 +425,7 @@ function loadGuide() {
 // The guide was written for the first set of keys. Brackets mark a key in it, and what that key did then is
 // called by the key that does it now.
 const KEYS_IN_TEXT = {
-  Enter:['confirm','Enter'], Esc:['escape','Escape'], V:['menu','KeyV'], Shift:['slow','ShiftLeft'], Ctrl:['skip','ControlLeft'],
+  Enter:['confirm','Enter'], Esc:['escape','Escape'], B:['escape','KeyB'], V:['menu','KeyV'], Shift:['slow','ShiftLeft'], Ctrl:['skip','ControlLeft'],
   W:['up','KeyW'], A:['left','KeyA'], S:['down','KeyS'], D:['right','KeyD'], '↑':['up','ArrowUp'], '↓':['down','ArrowDown'],
   M:['settings','KeyM'], 'Right click':['back','Mouse2']
 };
@@ -613,6 +613,17 @@ byId('downloads-open').onclick = () => {
     if (document.activeElement === downloads.querySelector('.close')) stops(downloads)[0].focus();
   });
 };
+// The notice beside the menu names the app for this system and does what Downloads does. Without an app for it there is no notice:
+// none for an iPhone or iPad (which calls itself a Mac, but has fingers), and none for Linux.
+const agent = navigator.userAgent, app = byId('app');
+const system = /iPhone|iPad|iPod/.test(agent) ? '' : /Android/.test(agent) ? 'Android' : /Windows NT/.test(agent) ? 'Windows' :
+  /Macintosh/.test(agent) && navigator.maxTouchPoints < 2 ? 'Mac' : '';
+if (system) app.querySelector('b').textContent = t('Download the {0} app', system);
+else app.remove();
+app.onclick = () => {
+  select(byId('downloads-open'));
+  byId('downloads-open').click();
+};
 byId('games-open').onclick = () => titleScreen.confirm(false, () => games.showModal());
 // In these two the arrows go from row to row, as in the menu. What the pointer is on is chosen too.
 function stops(shelf) {
@@ -680,7 +691,7 @@ document.addEventListener('keydown', event => {
     event.preventDefault();
     moveChoice(down ? 1 : -1);
   } else if (does('fullscreen') && !event.repeat && !fullscreen.hidden) fullscreen.click();
-  else if (!event.repeat && event.code !== 'Space' && confirm && !(event.key === 'Enter' && event.target.closest('.tool'))) {
+  else if (!event.repeat && event.code !== 'Space' && confirm && !(event.key === 'Enter' && event.target.closest('.tool,#app'))) {
     event.preventDefault();
     menu[selected].click();
   }

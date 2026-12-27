@@ -31,7 +31,7 @@
     [['Buttons', [
       ['confirm', '○ Confirm / act', ['Enter', 'Space', 'KeyX'], 'Chooses, and shows the next line of a conversation. It opens the actions while you walk about.'],
       ['cancel', '✕ Cancel', ['Backspace', 'KeyZ'], 'Goes back.'],
-      ['escape', '✕ Cancel, or △', ['Escape'], 'Goes back. Where nothing is open it opens the system menu instead.'],
+      ['escape', '✕ Cancel, or △', ['Escape', 'KeyB'], 'Goes back. Where nothing is open it opens the system menu instead.'],
       ['menu', '△ System menu', ['KeyV', 'Mouse1'], 'Opens Status, Relations and the rest of the menu. In battle it opens the large map.'],
       ['skip', 'Skip text (hold)', ['ControlLeft'], 'Runs through the text for as long as you hold it. It stops at a choice.', WHEEL],
       ['square', '□ Square', ['KeyC'], 'The □ button of the PSP.'],
@@ -79,11 +79,14 @@
         return /^[A-Z][A-Za-z0-9]{0,30}$/.test(code) && all.indexOf(code) === n;
       }).slice(0, ROOM);
     });
+    // B came to Esc later. A table from before gets it too, unless its player changed that line or uses B for something.
+    if (kept && !kept.withB && bound.escape.join() === 'Escape' && !actions.some(function (action) { return has(action.id, 'KeyB'); }))
+      bound.escape.push('KeyB');
   }
   function tell() { listeners.forEach(function (work) { work(); }); }
   function keep() {
     try {
-      if (changed()) localStorage.setItem(STORE, JSON.stringify(bound));
+      if (changed()) localStorage.setItem(STORE, JSON.stringify(Object.assign({ withB: true }, bound)));
       else localStorage.removeItem(STORE);
     } catch (e) {}
     tell();

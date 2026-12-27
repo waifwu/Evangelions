@@ -63,6 +63,25 @@ button svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8
 h1{pointer-events:none}
 h1 img{width:calc(var(--u)*480);height:calc(var(--v)*168);max-width:none}
 h1 img[alt=""]{opacity:.25}
+/* The way to the app: under the logo at the left, in line with How to Play, and in a tall window right above Start Game and as
+   wide as the commands. In the letters and the white of the commands, on the blue of the smoke; the line around it is as
+   faint as a command that is not chosen, and lights up like one. */
+#app{
+  position:absolute;left:calc(50% - var(--u)*230);top:calc(50% - var(--v)*12);
+  display:flex;align-items:center;gap:.7em;min-height:44px;padding:.5em 1em;text-align:left;
+  font:bold clamp(.8125rem,var(--v)*10,1.375rem)/1.25 var(--serif);color:#fff;
+  background:#00113f99;border:1px solid #fff9
+}
+#app svg{flex:none;width:1.6em;height:1.6em}
+#app span{display:grid}
+#app b{font-size:1.25em;line-height:1.15}
+@media(hover:hover){#app:hover{background:#0036d899;border-color:#fff}}
+#app:focus-visible{outline:none;background:#0036d899;border-color:#fff}
+@media(max-aspect-ratio:4/5){
+  #app{left:auto;right:calc(50% - var(--u)*148);top:auto;bottom:calc(50% + var(--v)*80);min-width:calc(var(--u)*201);font-size:clamp(.8125rem,var(--v)*12,1.25rem)}
+}
+/* A phone held sideways: the plate is wider than the room under the logo, so it ends where the commands begin. */
+@media(min-aspect-ratio:4/5) and (max-height:420px){#app{left:auto;right:calc(50% - var(--u)*40)}}
 /* What the game is, at the foot of the first screen, where the PS2 has its copyright lines. It goes with PUSH ANY BUTTON.
    The words keep to the space under it: 111 of the picture's 224 lines below the middle are above them, 70 of 280 in a
    tall window. The dark behind them is for the brightest smoke, on which white alone is too faint. */
@@ -79,8 +98,8 @@ h1 img[alt=""]{opacity:.25}
 @media(max-aspect-ratio:4/5){
   #about{top:calc(50% + var(--v)*70);grid-template-columns:auto;gap:1.3em;text-align:center;font-size:clamp(.75rem,var(--v)*13,1.375rem);line-height:1.4}
 }
-/* No room for it under the button */
-@media(max-height:280px),(max-aspect-ratio:4/5) and (max-height:430px){#about{display:none}}
+/* No room for them */
+@media(max-height:280px),(max-aspect-ratio:4/5) and (max-height:430px),(min-aspect-ratio:4/5) and (max-width:480px){#about,#app{display:none}}
 .tools{position:absolute;right:max(1%,env(safe-area-inset-right));top:max(1%,env(safe-area-inset-top));display:flex}
 .tool{width:44px;height:44px;display:grid;place-items:center;color:#cee3ff}
 .tools .tool{color:#ffffffa6}

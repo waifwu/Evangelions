@@ -125,7 +125,9 @@ void tell_engine() {
         names[i] = bindings::label(codes[i]);
         spelled[i] = bindings::spell(codes[i]);
     }
-    const std::array<const std::wstring *, 3> three = {&names[0], &names[1], &names[3]};
+    // In the seconds of a pulse check B is nearer to the hand than Esc.
+    const std::wstring cross = bindings::key_of("escape", "KeyB") == "KeyB" ? bindings::label("KeyB") : names[1];
+    const std::array<const std::wstring *, 3> three = {&names[0], &cross, &names[3]};
     std::vector<std::uint8_t> signs;
     int wide = 0, high = 0;
     if (!names[0].empty() || !names[1].empty() || !names[3].empty()) {

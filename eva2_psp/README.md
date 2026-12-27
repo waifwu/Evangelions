@@ -119,7 +119,7 @@ The game's own code translated to C++ and compiled to WebAssembly: 475 code unit
 psp-web-recomp/scripts/serve.sh eva2psp 8613  # then open http://localhost:8613/
 ```
 
-Keys: WASD or arrows move, Enter, Space or X = circle (confirm), Esc, Backspace or Z = cross (Esc opens the menu when nothing is open),
+Keys: WASD or arrows move, Enter, Space or X = circle (confirm), Esc, B, Backspace or Z = cross (Esc and B open the menu when nothing is open),
 V = triangle (the menu), C = square, Q/E = L/R, P = Start, O = Select, Shift = walk slowly, F = fullscreen,
 M = settings. The mouse plays the whole game too; see "Mouse and keyboard: in the browser port", and so do fingers ("Touch controls"). These are the
 keys to begin with: each can be changed in the Controls panel ("Changing the controls").
@@ -399,6 +399,12 @@ Since 27 December 2026 the first screen also says what the game is, at the foot,
 from the PSP and the PS2, and what is new (`#about` in `web/index.html`, its Japanese in `web/words.js`). It goes with PUSH ANY
 BUTTON, so the menu has none of it. It does not say "everything from the PS2", because some of that is not in here: see "What exists
 only on the PS2 disc". Each line is short enough to stay one line on a phone 320 wide, and in a window too low for all of them they are left out.
+
+In the menu a plate names the app for the player's system ("Download the Android app", for better performance) and opens **Downloads**: `#app`
+in `web/index.html`, its place in `web/start.css`. It has the letters, the white and the blue of the menu; black with a yellow line, as the
+game's panels are, it looked out of place there. It stands right above Start Game in a tall window, for which the logo went 34 lines
+up in `TALL`, and under the logo at the left in any other. Whoever has a system without an app sees no plate: iPhone, iPad, Linux
+(`system` in `web/start.js`). The arrows do not stop at it, because Downloads is in the menu already; Tab does.
 
 The walkthrough uses captures from the English browser build (`web/guide/`, 966 x 547), with pin positions in `web/guide.js`.
 A topic's body in that file is a list of paragraphs; an entry `{columns, rows}` becomes a table. `guide.js`,
@@ -954,7 +960,7 @@ press brings the names back. Not checked: the other 60 or so script lines one by
 ### Key names on the buttons of the pulse check
 
 The pulse check (the screen with the SUCCESS ZONE) shows a button at both ends of its three bars. They were the PSP's
-△ ○ ✕; now they are the keys the player has for them, by default V, Enter and Esc. Asked for on 2026-12-21. They are
+△ ○ ✕; now they are the keys the player has for them, by default V, Enter and B. Asked for on 2026-12-21. They are
 a picture and not text, so the change above did not reach them.
 
 | Part | What |
@@ -969,8 +975,15 @@ larger, and a long one is set smaller. While a gamepad is in use the renderer sh
 without a key keeps its symbol beside the names of the others.
 
 By touch all six ends say "Tap" (asked for on 2026-12-25), since the bars themselves are the buttons there. On a phone they
-say so from the start; before, they showed V, Enter and Esc until the first touch. The app for Android does the same. The
+say so from the start; before, they showed the keys until the first touch. The app for Android does the same. The
 files as they were are in `work/before_tap_signs/`.
+
+The bottom bar says B, not Esc (asked for on 2026-12-27): B is nearer to the other two keys. It does the same as Esc everywhere and is
+one of the keys to begin with. `putSigns()` shows it for as long as "Cancel, or △" has it, and otherwise the key that has the action.
+Keys that a player had changed before are kept in the browser as a whole table, without B. `load()` in `web/bindings.js` adds it
+there, unless that player changed the line of Esc or uses B for something else; `withB` in the table says that this is done, so a B
+that was taken away stays away. The game's other texts still say Esc. `work/b_key/pulse_keys.mjs` starts a pulse check and presses
+the keys; the files as they were are in `work/before_b_key/`. The Mac and Windows apps have the same in their sources and get it when they are built next.
 
 ```bash
 $P -I tools/pulse_buttons.py $U build/button_pictures build/hd_parts/art build/hd_parts/your_keys
@@ -2481,7 +2494,7 @@ and where its cursor stands, and presses the pad buttons that take the cursor to
 | Pulse check | click a bar to press its button | cross | |
 | "△ button: Press it." in Misato's tutorial | click anywhere | cross | |
 
-These are the buttons to begin with; "Changing the controls" below says how they are changed. The middle button is triangle, the menu. Esc is cross, but where nothing is open (`menu` in a screen's
+These are the buttons to begin with; "Changing the controls" below says how they are changed. The middle button is triangle, the menu. Esc and B are cross, but where nothing is open (`menu` in a screen's
 description: walking about, and the Tokyo-3 and NERV maps) it is triangle and opens the menu. The game does nothing
 with cross in those places. What Esc stands for is settled when the key goes down, so holding it to close the menu does
 not open it again. Backspace and Z are always cross, and in a battle so is Esc: triangle is the large map there.

@@ -87,7 +87,7 @@ const std::array<std::vector<Group>, 2> &columns() {
             {"Buttons", {
                 {"confirm", "○ Confirm / act", {"Enter", "Space", "KeyX"}, "Chooses, and shows the next line of a conversation. It opens the actions while you walk about.", {}, 0x2000u},
                 {"cancel", "✕ Cancel", {"Backspace", "KeyZ"}, "Goes back.", {}, 0x4000u},
-                {"escape", "✕ Cancel, or △", {"Escape"}, "Goes back. Where nothing is open it opens the system menu instead.", {}, 0x10000u},
+                {"escape", "✕ Cancel, or △", {"Escape", "KeyB"}, "Goes back. Where nothing is open it opens the system menu instead.", {}, 0x10000u},
                 {"menu", "△ System menu", {"KeyV", "Mouse1"}, "Opens Status, Relations and the rest of the menu. In battle it opens the large map.", {}, 0x1000u},
                 {"skip", "Skip text (hold)", {"ControlLeft"}, "Runs through the text for as long as you hold it. It stops at a choice.", {"Wheel"}, 0x2000000u},
                 {"square", "□ Square", {"KeyC"}, "The □ button of the PSP.", {}, 0x8000u},
@@ -134,6 +134,12 @@ Table &table() {
                 at = end + 1;
             }
         }
+        // B came to Esc later. Who had given it to something else before keeps it there.
+        for (const auto &[id, codes] : out)
+            if (id != "escape" && has(codes, "KeyB")) {
+                std::erase(out.at("escape"), "KeyB");
+                break;
+            }
         return out;
     }();
     return all;

@@ -80,7 +80,9 @@
   // By touch the bars themselves are the buttons, and their ends say so.
   var SIGN = { w: 40, h: 16, room: 30 }, FINE = 8, FONT = 'px "Helvetica Neue", Arial, sans-serif', signsNow = '\n\n';
   function putSigns() {
-    var keys = keysNow(), list = touched ? Array(3).fill(gameWords.t('Tap')) : [keys[0], keys[1], keys[3]].map(gameBindings.label), all = list.join('\n');
+    var keys = keysNow();
+    if (keys[1] && gameBindings.has('escape', 'KeyB')) keys[1] = 'KeyB'; // in these seconds B is nearer to the hand than Esc
+    var list = touched ? Array(3).fill(gameWords.t('Tap')) : [keys[0], keys[1], keys[3]].map(gameBindings.label), all = list.join('\n');
     if (all === signsNow || !Module._pspweb_page_picture) return;
     signsNow = all;
     if (!list.some(Boolean)) { Module._pspweb_page_picture(0, 0); return; }
