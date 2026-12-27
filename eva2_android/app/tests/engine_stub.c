@@ -19,12 +19,15 @@ NATIVE(void, place)(JNIEnv *env, jobject self, jfloat density, jfloatArray scree
     tell(line);
 }
 NATIVE(void, trimMemory)(JNIEnv *env, jobject self, jboolean all) { tell(all ? "trim all" : "trim"); }
+static char last_size[64];
+JNIEXPORT jstring JNICALL Java_ScreensKt_size(JNIEnv *env, jclass type) { return (*env)->NewStringUTF(env, last_size); }
 NATIVE(void, set)(JNIEnv *env, jobject self, jfloatArray settings) {
     char line[64];
-    jfloat v[9];
-    (*env)->GetFloatArrayRegion(env, settings, 0, 9, v);
+    jfloat v[11];
+    (*env)->GetFloatArrayRegion(env, settings, 0, 11, v);
     snprintf(line, sizeof line, "set muted %d", (int)v[2]);
     tell(line);
+    snprintf(last_size, sizeof last_size, "%d automatic %d most %d not %d", (int)v[0], (int)v[8], (int)v[9], (int)v[10]);
 }
 static int playing;
 NATIVE(jboolean, playing)(JNIEnv *env, jobject self) { return playing; }

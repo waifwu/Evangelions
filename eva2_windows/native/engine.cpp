@@ -7,6 +7,7 @@
 #include "layers.hpp"
 #include "options.hpp"
 #include "picture_queue.hpp"
+#include "picture_size.hpp"
 #include "platform_files.hpp"
 #include "save_files.hpp"
 #include "story.hpp"
@@ -78,7 +79,7 @@ struct Session {
     // What a gamepad has held since a message closed, or since all was let go. It counts once it was up.
     std::uint32_t quiet = 0;
     bool stick_quiet = false;
-    Eva2Settings settings{4, true, false};
+    Eva2Settings settings{4, true, false, false, 4, 0};
     pspweb::FramePacer pacer;
     bool look_again = false; // at the display
     Desk::Shape shape = Desk::Shape::Arrow;
@@ -121,6 +122,7 @@ struct Speed {
     std::atomic<double> game{0}, game_worst{0}, between_worst{0}, late_worst{0};
     std::atomic<int> pictures{0}, frames{0}, scale{0};
 } g_speed;
+PictureSize g_size;
 std::mutex g_line_mutex;
 std::string g_line;
 
@@ -223,7 +225,10 @@ void present(float between, bool must = false, Wanted wanted = {}, double hand_o
     static bool gap = false; // the last one was left out
     if (!must) {
         // The graphics are behind: another picture would only take their time from the game's next one.
-        if (g_shown.waiting.load() >= 2) return;
+        if (g_shown.waiting.load() >= 2) {
+            if (between > 0.0f || d.flips != g_shown.flips) g_size.lost();
+            return;
+        }
         if (int left = g_leave_out.load(); left > 0) {
             if (g_shown.waiting.load() == 0) { // first those that this app still has, then the display's
                 g_leave_out.store(left - 1);
@@ -243,6 +248,7 @@ void present(float between, bool must = false, Wanted wanted = {}, double hand_o
         if (request == 0u) request = ++g_between.requests * 2u;
         g_between.state.store(request);
     }
+    if (!must) g_size.asked();
     worker.post([&worker, fb = d.framebuffer, back = d.previous, stride = d.stride, format = d.format, between, must, request, wanted, hand_over_at, after_gap = std::exchange(gap, false)] {
         g_shown.waiting.fetch_sub(1);
         if (must && wanted.rgba == nullptr) g_shown.will_be = false;
@@ -288,6 +294,9 @@ void present(float between, bool must = false, Wanted wanted = {}, double hand_o
             shown = true;
         }
         if (!shown) return;
+        // For tests: a graphics chip that takes this many ms for a picture of the PSP's size
+        static const double slow = std::atof(std::getenv("EVA2_SLOW") != nullptr ? std::getenv("EVA2_SLOW") : "0");
+        if (slow > 0) std::this_thread::sleep_for(std::chrono::duration<double, std::milli>(slow * s.scale * s.scale));
         glBindFramebuffer(GL_FRAMEBUFFER, 0);
         g.layers.draw(width, height);
         if (wanted.rgba != nullptr) {
@@ -448,9 +457,9 @@ void measure(double game, double graphics, int frames) {
     const auto sound = audio::stats();
     char line[320];
     const double refresh = g.pacer.refresh_ms();
-    std::snprintf(line, sizeof line, "%.0f pictures/s, game %.0f%% | game %.1f ms (%.1f) | graphics %.1f ms | between (%.1f) | wait (%.1f) | %dx | display %.0f Hz | sound %u ms, %u gaps",
+    std::snprintf(line, sizeof line, "%.0f pictures/s, game %.0f%% | game %.1f ms (%.1f) | graphics %.1f ms | between (%.1f) | wait (%.1f) | %dx%s | display %.0f Hz | sound %u ms, %u gaps",
                   g_speed.pictures.exchange(0) * 1000.0 / passed, ran * pspweb::FramePacer::kFrameMs / passed * 100.0, g_speed.game.exchange(0) / ran,
-                  g_speed.game_worst.exchange(0), m.busy / ran, g_speed.between_worst.exchange(0), g_speed.late_worst.exchange(0), g_speed.scale.load(),
+                  g_speed.game_worst.exchange(0), m.busy / ran, g_speed.between_worst.exchange(0), g_speed.late_worst.exchange(0), g_speed.scale.load(), g_size.words().c_str(),
                   refresh > 0 ? 1000.0 / refresh : 0.0, sound.queued * 10u / 441u, sound.underruns - m.underruns);
     m.underruns = sound.underruns;
     m.busy = 0;
@@ -460,6 +469,8 @@ void measure(double game, double graphics, int frames) {
     std::lock_guard lock(g_line_mutex);
     g_line = line;
 }
+
+void size_found();
 
 void on_refresh(double refresh_at_ms) {
     if (!g.active || g.stage == Stage::Stopped) return;
@@ -481,6 +492,7 @@ void on_refresh(double refresh_at_ms) {
     std::uint32_t asked = g_between.state.load();
     if (asked != 0u && ((asked & 1u) != 0u || !g_between.state.compare_exchange_strong(asked, 0u)))
         worker.wait_until([] { return g_between.state.load() == 0u; });
+    else if (asked != 0u) g_size.late();
     const double began = now_ms();
     for (int n = 0; n < due; ++n) {
         feed_controls();
@@ -494,6 +506,7 @@ void on_refresh(double refresh_at_ms) {
         if (since >= 1u && since < display.change_period) between = static_cast<float>(since) / static_cast<float>(display.change_period);
         else if (since >= display.change_period && since < 30u && submissions == submissions_last) between = 0.0f;
     }
+    const int pictures = g.settings.between ? due : static_cast<int>(flips - flips_last);
     flips_last = flips;
     submissions_last = submissions;
     const double after = handed_over_after(g.pacer.refresh_ms(), g.asked || g.controls->at_once());
@@ -502,6 +515,7 @@ void on_refresh(double refresh_at_ms) {
     measure(now_ms() - began - (waited - g_measured.wait_last), busy - g_measured.busy_last, due);
     g_measured.busy_last = busy;
     g_measured.wait_last = waited;
+    if (g_size.frame(now_ms(), due, pictures, g.pacer.refresh_ms(), display.vcount - display.change_vcount >= 20u)) size_found();
 }
 
 bool load(const std::string &memory_stick) {
@@ -534,11 +548,21 @@ bool load(const std::string &memory_stick) {
     return true;
 }
 
+// The automatic picture size has another one, or knows more about this one.
+void size_found() {
+    g.kernel->ge_worker().post([scale = g_size.size(0)] {
+        if (scale != g_window.scale) g_window.scale = g_window.gl->set_render_scale(scale);
+        g_speed.scale = g_window.scale;
+    });
+    g.host.scale(g_size.size(0), g_size.limit(), g_size.settled());
+}
+
 void apply(const Eva2Settings &settings) {
     g.settings = settings;
     audio::mute(settings.muted);
+    g_size.set(settings.automatic, settings.scale, settings.most, settings.limit);
     if (!g_gl_ready) return;
-    g.kernel->ge_worker().post([between = settings.between, scale = settings.scale] {
+    g.kernel->ge_worker().post([between = settings.between, scale = g_size.size(settings.scale)] {
         g.kernel->ge().set_between(between);
         if (scale != g_window.scale) g_window.scale = g_window.gl->set_render_scale(scale);
         g_speed.scale = g_window.scale;

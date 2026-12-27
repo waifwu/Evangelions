@@ -91,6 +91,7 @@ All run on the Mac, without a phone; the head of each file has its command.
 | `presses.cpp`, `presses.mjs` | presses while a menu changes, and letting everything go |
 | `disc.cpp` | the reader of the disc (`disc_files.cpp`, a thread of its own since 26 December 2026) with files that come at once, late, twice or not at all |
 | `sound.cpp` | `audio.cpp` with a stand-in for the phone's sound: devices that go away or refuse to open, 8 to 192 kHz (half a minute) |
+| `picture_size.cpp` | the automatic picture size on made-up displays of 30 to 144 Hz and weak graphics chips |
 | `damaged.cpp` | an APK whose list of files is damaged |
 | `check_apk.cpp`, `check_hd.cpp` | every file of the game in the APK against the original, once for each language; every finer picture unpacked with the phone's code |
 
@@ -123,6 +124,16 @@ The APK of 13:19 that day has the repairs for even pictures ("Even pictures" in 
 without a difference, `screens.cpp`, `fingers.cpp`, `presses.cpp` and `unlocks.cpp` without a fault. The time at which a picture is shown was only worked out, not seen on a phone.
 
 New in the APK of 26 December 2026, 16:54 ("Quicker answers" in `../eva2_psp/README.md`): in menus, messages and timing checks a picture is shown as soon as it is finished, not 25 ms after its
-refresh; the sound's reserve goes below 33 ms only if the phone has left enough over, and stays there once it ran out (in the source never below 33 since, **not in a built app yet**); circle and triangle count as soon as a walk ends. The same holds for the changes of that
+refresh; the sound's reserve goes below 33 ms only if the phone has left enough over, and stays there once it ran out (never below 33 since the APK of 27 December); circle and triangle count as soon as a walk ends. The same holds for the changes of that
 afternoon ("Smoother motion" there). `check_apk` in both languages without a fault. It had to learn that the disc is read by a thread of its own: it now
 waits for the next frame like the game, or it takes nearly every file for a wrong one. All 2,071 files in the APK were also compared byte by byte without the app's code. `sound.cpp`, `presses.cpp` and `disc.cpp` without a fault. Still never on a phone.
+
+New in the APK of 27 December 2026, 1:48: the sound no longer has holes when the game's sound thread is late ("Phones: crackling sound and late pictures" in `../eva2_psp/README.md`), its reserve never goes below 33 ms, and
+*Picture size* begins with **Automatic** ("Automatic picture size" there).
+Tested on the Mac: `check_apk` in both languages, `check_hd`, `picture_size.cpp` and `app/tests/run.sh` (188 checks) without a fault.
+
+**The app ran on Android for the first time that night**, in Android Studio's emulator (Android 17, 16 KB pages): title, messages, OPTIONS, the settings and scenario 1 up to Misato's car at 60 pictures a second, with gamepad
+buttons and touch. The size went from 2x to 3x by itself and was remembered after a restart. A few gaps in the sound came while loading, on a Mac that was busy. To do it again: start the emulator with
+`-read-only -no-window -no-snapshot`, so the virtual phone stays as it was, install with `--no-incremental`, and `adb shell wm density 480`, or it counts as a tablet and stays upright.
+Found there and not repaired: after a touch, the arrow keys of a keyboard light the whole panel instead of a button, and Enter then does nothing in a message; touch and a gamepad's buttons work
+(`shade` and `column` in `Panels.show` take the focus, because they can be clicked). Still never on a real phone.

@@ -2694,7 +2694,7 @@ the machine itself. `serve.sh` alone is therefore not enough for a real phone on
 python3 work/phone/serve_phone.py "$(ipconfig getifaddr en0)" 8643   # then open https://<that address>:8643/ on the phone
 ```
 
-Its certificate (`cert.pem` beside it) is its own, so the browser warns once; it is made for 192.168.0.26 and `Hasans-MacBook-Air.local` and
+Its certificate (`cert.pem` beside it) is its own, so the browser warns once; it is made for 192.168.0.26 and `<name of the Mac>.local` and
 ends on 2027-03-23. Everyone in the same network can open the page. Checked on 2026-12-22 in Chrome from that address: isolated,
 60 of 60 pictures in time.
 
@@ -3389,7 +3389,11 @@ also for a browser that gives the graphics thread no refreshes.
 
 **Tried** on this Mac: twelve made-up devices (`scripts/test_auto_size.cpp`); with `work/auto_size/sizes.mjs` Chrome as a fast phone (2 to 3 after 50 s), drawn in software (2 to 1 within 5 s, then 30 pictures a second), slowed 8 times (down, no help, back to 2),
 as a computer (3 to 4), Safari's engine as an iPhone (stays at 2), Firefox as a phone (stays at 2 for the 45 s); a size chosen by hand stays; the setting in the page and in OPTIONS in both languages (`setting.mjs`); the map and the first
-battle without faults or holes in the sound. **Not tried:** a real phone, a phone that gets hot. As it was before: `work/before_auto_size/`. Online since 27 December 2026; the apps do not have it yet.
+battle without faults or holes in the sound. **Not tried:** a real phone, a phone that gets hot. As it was before: `work/before_auto_size/`. Online since 27 December 2026.
+
+**In the apps** since their builds of 27 December 2026, 1:48: the same `AutoSize`, fed by `../eva2_android/native/picture_size.hpp` with what the apps' own way to the display loses. The Mac and
+Windows begin with four times the PSP's size and stop at what the largest screen can show; Android begins with twice, stops at three times (two with less than 3 GB of memory), and lost its older
+"Automatic", which could only go down. What was found is kept, and a size that was too much is left alone for a day. As it was before: `work/before_auto_apps/`.
 
 ### The settings in the game's Options
 
@@ -3399,7 +3403,7 @@ used like the rows above them: Enter opens the values, the arrows choose, Enter 
 | Row | Browser | Mac | Android |
 |---|---|---|---|
 | Language | yes | yes | yes |
-| Picture Size | Automatic and four sizes | four sizes | Automatic and four sizes |
+| Picture Size | Automatic and four sizes | Automatic and four sizes | Automatic and four sizes |
 | Frame Rate: 60 FPS, Original | yes | yes | yes |
 | Full Screen | where the browser can | yes | no, it always is |
 | Sound | yes | yes | yes |

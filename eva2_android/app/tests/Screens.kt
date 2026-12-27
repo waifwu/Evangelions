@@ -51,6 +51,7 @@ import kotlin.concurrent.thread
 
 external fun told(): String
 external fun play(on: Boolean)
+external fun size(): String // the last settings that the engine was given
 external fun looks(): Int // how often the speed was asked for
 
 private var wrong = 0
@@ -627,6 +628,21 @@ fun main(arguments: Array<String>) {
     app.on { app.activity.chosen(Engine.Row.SPEED, 0) }
     row(Engine.Row.SOUND, 1); row(Engine.Row.RATE, 0); row(Engine.Row.AUTOMATIC_SIZE, 0)
     check(told().endsWith(holds(0, 0, 1, 0)) && app.words().isEmpty(), "and all of it back")
+    same(size().replace(Regex("most \\d"), "most n"), "2 automatic 1 most n not 0", "the size begins with twice the PSP's")
+    app.engine("onScale", 1, 0, false)
+    row(Engine.Row.RATE, 0)
+    check(size().startsWith("1 automatic 1"), "the engine has found another one")
+    app.engine("onScale", 2, 3, true)
+    row(Engine.Row.RATE, 0)
+    check(size().startsWith("2 automatic 1") && size().endsWith("not 3"), "and what was too much is remembered")
+    app.engine("onSettings")
+    app.lay(); app.later()
+    check("Automatic (960×544)" in app.words(), "the settings say which one it is")
+    app.press("Keep playing")
+    row(Engine.Row.AUTOMATIC_SIZE, 3)
+    check(size().startsWith("3 automatic 0"), "one chosen by hand holds")
+    row(Engine.Row.AUTOMATIC_SIZE, 0)
+    told()
     row(Engine.Row.CONTROLS)
     app.lay(); app.later()
     app.picture("options_controls")

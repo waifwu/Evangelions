@@ -11,9 +11,12 @@ extern "C" {
 // eva2_window(NULL, NULL), eva2_settle, eva2_end, eva2_picture and what concerns the saves.
 
 typedef struct {
-    int scale;    // times the PSP's 480x272
+    int scale;    // times the PSP's 480x272; where to begin if it is automatic
     bool between; // pictures between the game's own
     bool muted;
+    bool automatic; // the size goes by how many pictures come late (native/picture_size.hpp of the Android app)
+    int most;       // then: the largest one that this screen can show
+    int limit;      // and one that was too much a short while ago, 0 if none
 } Eva2Settings;
 
 // The app's rows in the game's Options (native/options.hpp of the Android app, which has the values)
@@ -31,6 +34,7 @@ typedef struct {
     void (*save_failed)(bool no_room); // what was saved before is still there
     void (*pointer)(int shape);        // of the mouse over the picture: 0 none, 1 arrow, 2 hand
     void (*ready)(void);               // the title is there
+    void (*scale)(int size, int limit, bool settled); // the automatic size has changed; `settled`: it is worth remembering
     void (*chosen)(int row, int value); // in the game's Options: an Eva2Row
 } Eva2Host;
 

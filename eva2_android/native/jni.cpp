@@ -83,9 +83,9 @@ public:
         static const jmethodID to = method("onBuzz", "()V");
         tell(to);
     }
-    void scale(int now) override {
-        static const jmethodID to = method("onScale", "(I)V");
-        tell(to, static_cast<jint>(now));
+    void scale(int size, int limit, bool settled) override {
+        static const jmethodID to = method("onScale", "(IIZ)V");
+        tell(to, static_cast<jint>(size), static_cast<jint>(limit), static_cast<jboolean>(settled));
     }
     void save_failed(bool no_room) override {
         static const jmethodID to = method("onSaveFailed", "(Z)V");
@@ -105,8 +105,8 @@ std::string text(JNIEnv *env, jstring from) {
 }
 
 engine::Settings settings_from(JNIEnv *env, jfloatArray given) {
-    float v[9]{};
-    env->GetFloatArrayRegion(given, 0, 9, v);
+    float v[11]{};
+    env->GetFloatArrayRegion(given, 0, 11, v);
     engine::Settings s;
     s.scale = static_cast<int>(v[0]);
     s.between = v[1] != 0;
@@ -117,6 +117,8 @@ engine::Settings settings_from(JNIEnv *env, jfloatArray given) {
     s.touch.right_handed_stick = v[6] != 0;
     s.touch.buzz = v[7] != 0;
     s.automatic = v[8] != 0;
+    s.most = static_cast<int>(v[9]);
+    s.limit = static_cast<int>(v[10]);
     return s;
 }
 

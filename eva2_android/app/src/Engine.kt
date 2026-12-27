@@ -14,7 +14,7 @@ object Engine {
         fun unlocked(lines: String)
         fun stopped(reason: String)
         fun buzz()
-        fun scale(now: Int)
+        fun scale(size: Int, limit: Int, settled: Boolean)
         fun saveFailed(full: Boolean)
         fun chosen(row: Row, value: Int)
     }
@@ -86,7 +86,7 @@ object Engine {
     @Suppress("unused") private fun onStopped(reason: ByteArray) = ask { it.stopped(String(reason)) }
     @Suppress("unused") private fun onSettings() = tell { it.settings() }
     @Suppress("unused") private fun onBuzz() = tell { it.buzz() }
-    @Suppress("unused") private fun onScale(now: Int) = tell { it.scale(now) }
+    @Suppress("unused") private fun onScale(size: Int, limit: Int, settled: Boolean) = tell { it.scale(size, limit, settled) }
     @Suppress("unused") private fun onSaveFailed(full: Boolean) = tell { it.saveFailed(full) }
     @Suppress("unused") private fun onChosen(row: Int, value: Int) = tell { it.chosen(Row.entries[row], value) }
 

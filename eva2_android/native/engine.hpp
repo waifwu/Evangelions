@@ -16,8 +16,10 @@
 namespace eva2::engine {
 
 struct Settings {
-    int scale = 1;          // times the PSP's 480x272
-    bool automatic = true;  // and less if the phone cannot keep up
+    int scale = 1;          // times the PSP's 480x272; where to begin if it is automatic
+    bool automatic = true;  // it goes by how many pictures come late (picture_size.hpp)
+    int most = 4;           // then: the largest one that this display can show
+    int limit = 0;          // and one that was too much a short while ago, 0 if none
     bool between = true, muted = false;
     TouchSettings touch;
 };
@@ -31,7 +33,7 @@ struct Host {
     virtual void unlocked(const std::string &lines) = 0;
     virtual void stopped(const std::string &reason) = 0;
     virtual void buzz() = 0;
-    virtual void scale(int now) = 0;                // the automatic picture size has come down
+    virtual void scale(int size, int limit, bool settled) = 0; // the automatic picture size has changed; `settled`: it is worth remembering
     virtual void save_failed(bool no_room) = 0;     // what was saved before is still there
     virtual void chosen(int row, int value) = 0;    // in the game's Options: a row of Options::Row
 };

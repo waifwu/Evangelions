@@ -28,21 +28,34 @@ class Settings(private val context: Context) {
         value(STRENGTH).toFloat(),
         if (value(SIDE) == "right") 1f else 0f,
         if (value(BUZZ) == "on") 1f else 0f,
-        if (value(SCALE) == "0") 1f else 0f
+        if (value(SCALE) == "0") 1f else 0f,
+        most(displayHeight).toFloat(),
+        tooMuch().toFloat()
     )
 
-    /** The picture size: the chosen one, or the one the display can show, less what the phone could not keep up with before. */
+    /** The picture size: the chosen one, or the one that was found for this phone (native/picture_size.hpp). It begins with twice the PSP's. */
     private fun scale(height: Int): Int {
         val chosen = value(SCALE).toInt()
-        if (chosen > 0) return chosen
+        return if (chosen > 0) chosen else minOf(found, most(height))
+    }
+    var found = phone.getInt("automatic", 2).coerceIn(1, 4)
+        private set
+    /** The largest one of use here. Four times the PSP's would mostly make a phone warm. */
+    private fun most(height: Int): Int {
         val memory = ActivityManager.MemoryInfo()
         (context.getSystemService(Context.ACTIVITY_SERVICE) as ActivityManager).getMemoryInfo(memory)
         val gigabytes = memory.totalMem / 1e9
-        val most = if (gigabytes < 3.0) 2 else if (gigabytes < 5.0) 3 else 4
-        return minOf(ceil(height / 272.0 - 0.2).toInt().coerceIn(1, most), phone.getInt("automatic", 4))
+        return ceil(height / 272.0 - 0.2).toInt().coerceIn(1, if (gigabytes < 3.0) 2 else 3)
     }
-    fun cameDown(scale: Int) = phone.edit().putInt("automatic", scale).apply()
-    fun tryAgain() = phone.edit().remove("automatic").apply()
+    /** One that was too much within the last day, or 0 */
+    private fun tooMuch() = if (System.currentTimeMillis() - phone.getLong("too_much_at", 0) in 0..86_400_000L) phone.getInt("too_much", 0) else 0
+    fun found(size: Int, limit: Int, settled: Boolean) {
+        found = size
+        if (!settled) return
+        val put = phone.edit().putInt("automatic", size).putInt("too_much", limit)
+        if (limit != tooMuch()) put.putLong("too_much_at", System.currentTimeMillis())
+        put.apply()
+    }
 
     var showsSpeed: Boolean
         get() = store.getBoolean("speed", false)

@@ -125,6 +125,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSWindowDelegate, NSMe
                 Panels.shared.ask(.init(title: t("Not saved"), text: t(full ? "The Mac has no room left. Make some, then save again." : "The save could not be written. Try it again.") + "\n\n" + t("What was saved before is still there."), buttons: [t("OK")]) { _ in })
             }
         }
+        host.scale = { size, limit, settled in DispatchQueue.main.async { Settings.shared.foundOut(Int(size), limit: Int(limit), settled: settled) } }
         host.chosen = { row, value in DispatchQueue.main.async { theApp().chosen(Eva2Row(UInt32(row)), Int(value)) } }
         host.pointer = { shape in DispatchQueue.main.async { theApp().game.showPointer(Int(shape)) } }
         host.ready = {
@@ -275,9 +276,9 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSWindowDelegate, NSMe
     // ---- The app's rows in the game's Options ----
 
     private func tellOptions() {
-        let shown: [Eva2Row] = [EVA2_LANGUAGE, EVA2_SIZE, EVA2_RATE, EVA2_FULLSCREEN, EVA2_SOUND, EVA2_SPEED, EVA2_CONTROLS, EVA2_EXPORT, EVA2_IMPORT, EVA2_FOLDER, EVA2_UPDATE, EVA2_TITLE]
+        let shown: [Eva2Row] = [EVA2_LANGUAGE, EVA2_AUTOMATIC_SIZE, EVA2_RATE, EVA2_FULLSCREEN, EVA2_SOUND, EVA2_SPEED, EVA2_CONTROLS, EVA2_EXPORT, EVA2_IMPORT, EVA2_FOLDER, EVA2_UPDATE, EVA2_TITLE]
         var values = [Int32](repeating: 0, count: Int(EVA2_ROWS.rawValue))
-        let holds: [(Eva2Row, Int)] = [(EVA2_LANGUAGE, Language.now), (EVA2_SIZE, settings.scale - 1), (EVA2_RATE, settings.rate == 60 ? 0 : 1),
+        let holds: [(Eva2Row, Int)] = [(EVA2_LANGUAGE, Language.now), (EVA2_AUTOMATIC_SIZE, settings.scale), (EVA2_RATE, settings.rate == 60 ? 0 : 1),
                                        (EVA2_FULLSCREEN, window.styleMask.contains(.fullScreen) ? 1 : 0), (EVA2_SOUND, settings.sound ? 1 : 0), (EVA2_SPEED, settings.showsSpeed ? 1 : 0)]
         for (row, value) in holds { values[Int(row.rawValue)] = Int32(value) }
         eva2_options(shown.reduce(0) { $0 | 1 << $1.rawValue }, values)
@@ -285,7 +286,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSWindowDelegate, NSMe
     fileprivate func chosen(_ row: Eva2Row, _ value: Int) {
         switch row {
         case EVA2_LANGUAGE: speak(value)
-        case EVA2_SIZE: settings.scale = value + 1
+        case EVA2_AUTOMATIC_SIZE: settings.scale = value
         case EVA2_RATE: settings.rate = value == 0 ? 60 : 30
         #if TESTS
         case EVA2_FULLSCREEN where Self.quiet: print("[script] full screen:", value) // not on the screen of who works at this Mac
@@ -373,7 +374,9 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSWindowDelegate, NSMe
         switch item.action {
         case #selector(toggleSound(_:)): item.state = settings.sound ? .on : .off
         case #selector(toggleSpeed(_:)): item.state = settings.showsSpeed ? .on : .off
-        case #selector(chooseSize(_:)): item.state = item.tag == settings.scale ? .on : .off
+        case #selector(chooseSize(_:)):
+            item.state = item.tag == settings.scale ? .on : .off
+            item.title = settings.name(Settings.sizes[item.tag])
         case #selector(chooseRate(_:)): item.state = item.tag == settings.rate ? .on : .off
         case #selector(chooseLanguage(_:)):
             item.state = item.tag == Language.now ? .on : .off

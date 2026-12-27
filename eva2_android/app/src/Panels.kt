@@ -259,7 +259,10 @@ class Panels(private val activity: Activity, private val root: FrameLayout) {
         }
         // One press goes on to the next choice.
         fun choice(choice: Settings.Choice, after: () -> Unit = {}) {
-            fun words() = choice.all.first { it.first == settings.value(choice) }.second.let { t(it) }
+            fun words(): String {
+                val holds = t(choice.all.first { it.first == settings.value(choice) }.second)
+                return if (choice === Settings.SCALE && settings.value(choice) == "0") "$holds (${choice.all[settings.found].second})" else holds
+            }
             lateinit var plate: TextView
             plate = look.value(words()) {
                 val at = choice.all.indexOfFirst { it.first == settings.value(choice) }
@@ -273,7 +276,7 @@ class Panels(private val activity: Activity, private val root: FrameLayout) {
         }
         line(t("Language"), look.value(if (Words.japanese) "日本語" else "English") { does.language() }.apply { minimumWidth = look.dp(180) })
         group("PICTURE AND SOUND")
-        choice(Settings.SCALE) { settings.tryAgain() }
+        choice(Settings.SCALE)
         choice(Settings.RATE)
         choice(Settings.SOUND, does.sound)
         lateinit var speed: TextView

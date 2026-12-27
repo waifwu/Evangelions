@@ -291,9 +291,9 @@ void speak(int number) {
 void tell_options() {
     std::uint32_t shown = 0;
     int values[EVA2_ROWS] = {};
-    for (const int row : {EVA2_LANGUAGE, EVA2_SIZE, EVA2_RATE, EVA2_FULLSCREEN, EVA2_SOUND, EVA2_SPEED, EVA2_CONTROLS, EVA2_EXPORT, EVA2_IMPORT, EVA2_FOLDER, EVA2_UPDATE, EVA2_TITLE}) shown |= 1u << row;
+    for (const int row : {EVA2_LANGUAGE, EVA2_AUTOMATIC_SIZE, EVA2_RATE, EVA2_FULLSCREEN, EVA2_SOUND, EVA2_SPEED, EVA2_CONTROLS, EVA2_EXPORT, EVA2_IMPORT, EVA2_FOLDER, EVA2_UPDATE, EVA2_TITLE}) shown |= 1u << row;
     values[EVA2_LANGUAGE] = language::now();
-    values[EVA2_SIZE] = settings::scale() - 1;
+    values[EVA2_AUTOMATIC_SIZE] = settings::scale();
     values[EVA2_RATE] = settings::rate() == 60 ? 0 : 1;
     values[EVA2_FULLSCREEN] = w.full ? 1 : 0;
     values[EVA2_SOUND] = settings::sound() ? 1 : 0;
@@ -303,7 +303,7 @@ void tell_options() {
 void chosen(int row, int value) {
     switch (row) {
     case EVA2_LANGUAGE: return speak(value);
-    case EVA2_SIZE: return settings::set_scale(value + 1);
+    case EVA2_AUTOMATIC_SIZE: return settings::set_scale(value);
     case EVA2_RATE: return settings::set_rate(value == 0 ? 60 : 30);
     case EVA2_FULLSCREEN: return set_fullscreen(value == 1);
     case EVA2_SOUND: return settings::set_sound(value == 1);
@@ -337,6 +337,7 @@ Eva2Host host() {
                          .buttons = {t("OK")}});
         });
     };
+    out.scale = [](int size, int limit, bool settled) { on_main([=] { settings::found(size, limit, settled); }); };
     out.chosen = [](int row, int value) { on_main([=] { chosen(row, value); }); };
     out.pointer = [](int shape) {
         on_main([shape] {
@@ -404,7 +405,8 @@ void show_marks() { // just before a menu opens
     const auto can = [](UINT id, bool on) { EnableMenuItem(w.menu, id, on ? MF_ENABLED : MF_GRAYED); };
     mark(kSound, settings::sound());
     mark(kSpeed, settings::shows_speed());
-    for (UINT i = 1; i <= 4; ++i) mark(kScale + i, settings::scale() == static_cast<int>(i));
+    ModifyMenuW(w.menu, kScale, MF_BYCOMMAND | MF_STRING, kScale, settings::name(0).c_str());
+    for (UINT i = 0; i <= 4; ++i) mark(kScale + i, settings::scale() == static_cast<int>(i));
     mark(kRate + 60, settings::rate() == 60);
     mark(kRate + 30, settings::rate() == 30);
     for (UINT i = 0; i < 2; ++i) mark(kLanguage + i, language::now() == static_cast<int>(i)), can(kLanguage + i, !panels::is_open());

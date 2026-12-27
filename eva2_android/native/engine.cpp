@@ -4,6 +4,7 @@
 #include "audio.hpp"
 #include "controls.hpp"
 #include "overlay.hpp"
+#include "picture_size.hpp"
 #include "platform_files.hpp"
 #include "save_files.hpp"
 #include "story.hpp"
@@ -158,6 +159,7 @@ struct Speed {
     // and the kernel at the last refresh
     double since = now_ms(), graphics = 0, busy_last = 0, wait_last = 0;
 } g_speed;
+PictureSize g_size;
 std::mutex g_line_mutex;
 std::string g_line;
 
@@ -187,11 +189,10 @@ struct Screen {
     PFNEGLPRESENTATIONTIMEANDROIDPROC present_at = nullptr;
     std::unique_ptr<pspweb::GeGl> gl;
     std::deque<std::pair<GLsync, double>> on_the_way; // pictures the graphics chip has not finished
-    int scale = 1, late = 0, counted = 0;
+    int scale = 1;
     float density = 1;
 } g_screen;
 std::atomic<bool> g_gl_ready{false}, g_has_window{false}, g_lost{false};
-std::atomic<bool> g_automatic{true};
 std::atomic<pspweb::GeWorker *> g_graphics{nullptr}; // once its thread can draw
 
 // The window that the app has now, on its way to the graphics thread. It does not go by the game's thread, which may be
@@ -345,7 +346,7 @@ void take_window() {
     g_given.wake.notify_all();
 }
 
-// How many pictures the graphics chip is behind; and with the automatic size, less to do for it if that stays so.
+// How many pictures the graphics chip is behind
 void watch_graphics_chip() {
     Screen &s = g_screen;
     s.on_the_way.emplace_back(glFenceSync(GL_SYNC_GPU_COMMANDS_COMPLETE, 0), now_ms());
@@ -355,16 +356,9 @@ void watch_graphics_chip() {
         glDeleteSync(s.on_the_way.front().first);
         s.on_the_way.pop_front();
     }
-    const bool behind = s.on_the_way.size() >= 3u;
-    if (behind) g_speed.behind.fetch_add(1, std::memory_order_relaxed);
-    s.late += behind ? 1 : 0;
-    if (++s.counted < 240) return; // four seconds
-    const bool too_much = s.late > 60;
-    s.late = s.counted = 0;
-    if (!too_much || !g_automatic.load() || s.scale <= 1) return;
-    s.scale = s.gl->set_render_scale(s.scale - 1);
-    g_speed.scale = s.scale;
-    post([now = s.scale] { g.host->scale(now); });
+    if (s.on_the_way.size() < 3u) return;
+    g_speed.behind.fetch_add(1, std::memory_order_relaxed);
+    g_size.late();
 }
 
 // ---- Pictures (as present_gl in the browser version's host/main.cpp, where the reasons are given) ----
@@ -401,7 +395,10 @@ void present(float between, std::int64_t asked_ns, std::int64_t lead_ns, bool mu
     const auto &d = g.kernel->display();
     auto &worker = g.kernel->ge_worker();
     // The graphics are behind: another picture would only take their time from the game's next one.
-    if (!must && g_shown.waiting.load() >= 2) return;
+    if (!must && g_shown.waiting.load() >= 2) {
+        if (between > 0.0f || d.flips != g_shown.flips) g_size.lost();
+        return;
+    }
     const Box place = g.touchpad->picture();
     if (place.w <= 0) return; // the app has not said yet how large the display is
     g.quads.clear();
@@ -421,6 +418,7 @@ void present(float between, std::int64_t asked_ns, std::int64_t lead_ns, bool mu
         g_between.state.store(request);
     }
     g_speed.asked.fetch_add(1, std::memory_order_relaxed);
+    if (!must) g_size.asked();
     worker.post([&worker, fb = d.framebuffer, back = d.previous, stride = d.stride, format = d.format, between, request, asked_ns, lead_ns, place,
                  buttons = std::move(buttons)] {
         g_shown.waiting.fetch_sub(1);
@@ -610,9 +608,9 @@ void measure(double game, double graphics, double waited, int frames) {
     char line[320];
     const double refresh = g.pacer.refresh_ms();
     std::snprintf(line, sizeof line,
-                  "%.0f pictures/s, game %.0f%% | game %.1f ms (%.1f) | graphics %.1f ms | between (%.1f) | chip behind %d | %dx | display %.0f Hz | sound %u ms, %u gaps",
+                  "%.0f pictures/s, game %.0f%% | game %.1f ms (%.1f) | graphics %.1f ms | between (%.1f) | chip behind %d | %dx%s | display %.0f Hz | sound %u ms, %u gaps",
                   g_speed.pictures.exchange(0) * 1000.0 / passed, ran * pspweb::FramePacer::kFrameMs / passed * 100.0, g_speed.game.exchange(0) / ran,
-                  g_speed.game_worst.exchange(0), g_speed.graphics / ran, g_speed.between_worst.exchange(0), g_speed.behind.exchange(0), g_speed.scale.load(),
+                  g_speed.game_worst.exchange(0), g_speed.graphics / ran, g_speed.between_worst.exchange(0), g_speed.behind.exchange(0), g_speed.scale.load(), g_size.words().c_str(),
                   refresh > 0 ? 1000.0 / refresh : 0.0, sound.queued * 10u / 441u, sound.underruns - underruns);
     g_speed.between.store(0);
     g_speed.waits.store(0);
@@ -627,6 +625,7 @@ void measure(double game, double graphics, double waited, int frames) {
 }
 
 void on_refresh(std::int64_t frame_ns);
+void size_found();
 
 void ask_for_refresh() {
     if (g.posted || !g.active || g.stage == Stage::Stopped) return;
@@ -659,6 +658,7 @@ void on_refresh(std::int64_t frame_ns) {
     std::uint32_t asked = g_between.state.load();
     if (asked != 0u && ((asked & 1u) != 0u || !g_between.state.compare_exchange_strong(asked, 0u)))
         worker.wait_until([] { return g_between.state.load() == 0u; });
+    else if (asked != 0u) g_size.late();
     const double began = now_ms();
     for (int n = 0; n < due; ++n) {
         feed_controls();
@@ -672,6 +672,7 @@ void on_refresh(std::int64_t frame_ns) {
         if (since >= 1u && since < display.change_period) between = static_cast<float>(since) / static_cast<float>(display.change_period);
         else if (since >= display.change_period && since < 30u && submissions == submissions_last) between = 0.0f;
     }
+    const int pictures = g.settings.between ? due : static_cast<int>(flips - flips_last);
     flips_last = flips;
     submissions_last = submissions;
     // Two refreshes of a 60 Hz display from now: one for the game and one for the graphics. Half a refresh less is said,
@@ -688,6 +689,7 @@ void on_refresh(std::int64_t frame_ns) {
     measure(game, graphics, waited - g_speed.wait_last, due);
     g_speed.busy_last = busy;
     g_speed.wait_last = waited;
+    if (g_has_window && g_size.frame(now_ms(), due, pictures, g.pacer.refresh_ms(), display.vcount - display.change_vcount >= 20u)) size_found();
 }
 
 bool load(const std::string &memory_stick) {
@@ -720,13 +722,22 @@ bool load(const std::string &memory_stick) {
     return true;
 }
 
+// The automatic picture size has another one, or knows more about this one.
+void size_found() {
+    g.kernel->ge_worker().post([scale = g_size.size(0)] {
+        if (scale != g_screen.scale) g_screen.scale = g_screen.gl->set_render_scale(scale);
+        g_speed.scale = g_screen.scale;
+    });
+    g.host->scale(g_size.size(0), g_size.limit(), g_size.settled());
+}
+
 void apply(const Settings &settings) {
     g.settings = settings;
     audio::mute(settings.muted);
     g.touchpad->set(settings.touch);
-    g_automatic = settings.automatic;
+    g_size.set(settings.automatic, settings.scale, settings.most, settings.limit);
     if (!g_gl_ready) return;
-    g.kernel->ge_worker().post([between = settings.between, scale = settings.scale] {
+    g.kernel->ge_worker().post([between = settings.between, scale = g_size.size(settings.scale)] {
         g.kernel->ge().set_between(between);
         if (scale != g_screen.scale) g_screen.scale = g_screen.gl->set_render_scale(scale);
         g_speed.scale = g_screen.scale;

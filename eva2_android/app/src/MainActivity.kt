@@ -410,7 +410,7 @@ class MainActivity : Activity(), Engine.Listener, SurfaceHolder.Callback {
     override fun chosen(row: Engine.Row, value: Int) {
         when (row) {
             Engine.Row.LANGUAGE -> speak(value == 1)
-            Engine.Row.AUTOMATIC_SIZE -> { settings.choose(Settings.SCALE, value.toString()); settings.tryAgain() }
+            Engine.Row.AUTOMATIC_SIZE -> settings.choose(Settings.SCALE, value.toString())
             Engine.Row.RATE -> settings.choose(Settings.RATE, if (value == 0) "60" else "30")
             Engine.Row.SOUND -> { settings.choose(Settings.SOUND, if (value == 1) "on" else "off"); askForSound() }
             Engine.Row.SPEED -> settings.showsSpeed = value == 1
@@ -458,7 +458,7 @@ class MainActivity : Activity(), Engine.Listener, SurfaceHolder.Callback {
     override fun stopped(reason: String) {
         if (!asking && !waiting) ask(t(reason.ifEmpty { "It ended by itself." }), listOf(t("Back to title") to ::backToTitle), title = t("The game has stopped"), back = ::backToTitle)
     }
-    override fun scale(now: Int) = settings.cameDown(now)
+    override fun scale(size: Int, limit: Int, settled: Boolean) = settings.found(size, limit, settled)
     @Suppress("DEPRECATION")
     private val vibrator by lazy { (getSystemService(VIBRATOR_SERVICE) as? Vibrator)?.takeIf { it.hasVibrator() } }
     override fun buzz() {

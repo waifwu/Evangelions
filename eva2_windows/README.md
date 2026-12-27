@@ -91,3 +91,9 @@ gap every 15 to 20 seconds under this Wine, with the sound code of before as wel
 Built again on 26 December 2026 at 12:07 with the repairs after the audit (`../eva2_psp/README.md`). Its test program under Wine 11: a gamepad's button that answers a message
 and stays down does not press in the game, and does once it was let go; a save written over an old one, with the program ended 0, 0.2 and 1.5 seconds later, was
 whole each time. Five short gaps in the sound in a minute, four of them while loading. Still not on a real PC.
+
+New in the installer of 27 December 2026, 1:49: the sound no longer has holes when the game's sound thread is late ("Phones: crackling sound and late pictures" in `../eva2_psp/README.md`), its reserve never goes below 33 ms, and
+*Picture size* begins with **Automatic** ("Automatic picture size" there). A size that was chosen by hand stays.
+Tested with the test program under Wine 7.7: into Shinji's room without a gap in the sound, at 3x of 3 on this screen; with `EVA2_SLOW=2` down to 2x, one try with 3x, then 2x for good; the settings in both languages. The
+installer put in the same three files as in `build/Evangelion 2`. `tools/try_parts.sh`: 313 right, 2 wrong, both about the log file; the sources of the day before have the same two under Wine 7.7, so it
+is this Wine. Under it the user is called `crossover`, and its Desktop is a folder, not a link. Still not on a real PC.

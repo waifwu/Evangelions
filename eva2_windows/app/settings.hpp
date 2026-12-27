@@ -8,8 +8,10 @@
 // What the player has set, and what the rest of the app does when it is chosen.
 namespace app::settings {
 
-const std::vector<std::pair<int, std::wstring>> &sizes(); // times the PSP's 480x272
+const std::vector<std::pair<int, std::wstring>> &sizes(); // times the PSP's 480x272, and 0 for the automatic one
 int scale();
+std::wstring name(int size); // as the menu has it
+void found(int size, int limit, bool settled); // by the engine, for the automatic one
 int rate(); // 60, or 30 for only the pictures that the game draws
 bool sound();
 bool shows_speed();

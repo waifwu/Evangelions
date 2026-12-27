@@ -3,6 +3,7 @@
 // pad holds, on the shape of the pointer and on what they write into the game's memory. After the Android app's test.
 //
 //   compare <game folder> <web folder> <memory stick> <frames> <seed> [keys: 0 as they begin, 1 others]
+// EVA2_SOUND=<file> keeps the sound that the game made (44,100 Hz, 16 bits, stereo), for ../../eva2_psp/work/phone_sound/holes.py.
 #include "app.hpp"
 #include "desk.hpp"
 #include "platform_files.hpp"
@@ -36,6 +37,7 @@ using namespace eva2;
 
 namespace {
 int g_message = 0;                      // frames until the message on the screen is answered
+FILE *g_sound = nullptr;
 std::optional<int> g_saves;             // places in the list on the screen
 bool g_question = false;
 } // namespace
@@ -366,6 +368,8 @@ int main(int argc, char **argv) {
     kernel.set_roots(data + "/disc", stick);
     kernel.add_main_module(*module, base, end - base);
     kernel.install(imports);
+    if (const char *to = std::getenv("EVA2_SOUND"); to != nullptr && (g_sound = std::fopen(to, "wb")) != nullptr)
+        kernel.set_audio_sink([](const std::int16_t *samples, std::uint32_t frames) { std::fwrite(samples, 4, frames, g_sound); });
     kernel.boot(elf.runtime_entry(base), module->gp, "disc0:/PSP_GAME/SYSDIR/EBOOT.BIN");
 
     std::uint8_t *const ram = rt.memory().raw_pointer(psprecomp::GuestMemory::kPhysicalBase, rt.memory().size());

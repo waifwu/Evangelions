@@ -4,24 +4,43 @@ import SwiftUI
 /// What the player has set.
 final class Settings: ObservableObject {
     static let shared = Settings()
-    static let sizes = [(1, "480 × 272"), (2, "960 × 544"), (3, "1440 × 816"), (4, "1920 × 1088")]
+    static let sizes = [(0, t("Automatic")), (1, "480 × 272"), (2, "960 × 544"), (3, "1440 × 816"), (4, "1920 × 1088")]
     static let rates = [(60, t("60 a second")), (30, t("As the game draws it"))]
     private let store = UserDefaults.standard
 
-    @Published var scale: Int { didSet { store.set(scale, forKey: "scale"); changed() } }
+    @Published var scale: Int /* 0: automatic */ { didSet { store.set(scale, forKey: "scale"); changed() } }
     @Published var rate: Int { didSet { store.set(rate, forKey: "rate"); changed() } }
     @Published var sound: Bool { didSet { store.set(sound, forKey: "sound"); changed() } }
     @Published var showsSpeed: Bool { didSet { store.set(showsSpeed, forKey: "speed"); changed() } }
+    /// The size that the engine has found for this Mac (native/picture_size.hpp of the Android app)
+    @Published private(set) var found: Int
     var changed: () -> Void = {}
 
     init() {
-        store.register(defaults: ["scale": 4, "rate": 60, "sound": true, "speed": false])
-        scale = min(max(store.integer(forKey: "scale"), 1), 4)
+        store.register(defaults: ["scale": 0, "found": 4, "rate": 60, "sound": true, "speed": false])
+        scale = min(max(store.integer(forKey: "scale"), 0), 4)
+        found = min(max(store.integer(forKey: "found"), 1), 4)
         rate = store.integer(forKey: "rate") == 30 ? 30 : 60
         sound = store.bool(forKey: "sound")
         showsSpeed = store.bool(forKey: "speed")
     }
-    var forEngine: Eva2Settings { Eva2Settings(scale: Int32(scale), between: rate == 60, muted: !sound) }
+    var forEngine: Eva2Settings {
+        // The largest size of use: that of the largest screen
+        let high = NSScreen.screens.map { min($0.frame.width * $0.backingScaleFactor / 480, $0.frame.height * $0.backingScaleFactor / 272) }.max() ?? 4
+        let most = min(max(Int((high - 0.2).rounded(.up)), 1), 4)
+        return Eva2Settings(scale: Int32(scale > 0 ? scale : min(found, most)), between: rate == 60, muted: !sound, automatic: scale == 0, most: Int32(most), limit: Int32(tooMuch))
+    }
+    /// One that was too much within the last day, or 0
+    private var tooMuch: Int { (0...86400).contains(Date().timeIntervalSince1970 - store.double(forKey: "tooMuchAt")) ? store.integer(forKey: "tooMuch") : 0 }
+    func foundOut(_ size: Int, limit: Int, settled: Bool) {
+        found = size
+        guard settled else { return }
+        store.set(size, forKey: "found")
+        if limit != tooMuch { store.set(Date().timeIntervalSince1970, forKey: "tooMuchAt") }
+        store.set(limit, forKey: "tooMuch")
+    }
+    /// A size as the menu and the window name it
+    func name(_ size: (Int, String)) -> String { size.0 == 0 && scale == 0 ? "\(size.1) (\(Settings.sizes[found].1))" : size.1 }
 }
 
 /// The settings window. The keys that open it close it again.
@@ -66,7 +85,7 @@ private struct GameSettings: View {
                 Picker("Language", selection: Binding(get: { Language.now }, set: speak)) { ForEach(Language.all, id: \.0) { Text($0.1).tag($0.0) } }
             }
             Section("Picture and sound") {
-                Picker("Picture size", selection: $settings.scale) { ForEach(Settings.sizes, id: \.0) { Text($0.1).tag($0.0) } }
+                Picker("Picture size", selection: $settings.scale) { ForEach(Settings.sizes, id: \.0) { Text(settings.name($0)).tag($0.0) } }
                 Picker("Frame rate", selection: $settings.rate) { ForEach(Settings.rates, id: \.0) { Text($0.1).tag($0.0) } }
                 Toggle("Sound", isOn: $settings.sound)
                 Toggle("Show the speed", isOn: $settings.showsSpeed)
