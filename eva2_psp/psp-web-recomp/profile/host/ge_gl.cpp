@@ -1,5 +1,7 @@
 #include "ge_gl.hpp"
 
+#include "ge_worker.hpp"
+
 #ifdef __EMSCRIPTEN__
 #include <emscripten.h>
 #include <webgl/webgl2.h>
@@ -924,6 +926,7 @@ void GeGl::download(Surface &s) {
     const auto x0 = static_cast<std::uint32_t>(r.x0), y0 = static_cast<std::uint32_t>(r.y0);
     const auto w = static_cast<std::uint32_t>(r.x1 - r.x0 + 1), h = static_cast<std::uint32_t>(r.y1 - r.y0 + 1);
     pixels_.resize(static_cast<std::size_t>(w) * h * 4u);
+    const CopyingBack copying;
     if (scale_ == 1) {
         glBindFramebuffer(GL_FRAMEBUFFER, s.fbo);
         glReadPixels(static_cast<GLint>(x0), static_cast<GLint>(y0), static_cast<GLsizei>(w), static_cast<GLsizei>(h), GL_RGBA,
@@ -2354,6 +2357,7 @@ bool GeGl::looked_black() {
     glBindBuffer(GL_PIXEL_PACK_BUFFER, look_buffer_);
 #ifdef __EMSCRIPTEN__
     pixels_.resize(count * 4u);
+    const CopyingBack copying;
     glGetBufferSubData(GL_PIXEL_PACK_BUFFER, 0, static_cast<GLsizeiptr>(count * 4u), pixels_.data());
     const bool black = is_black(pixels_.data(), count);
 #else

@@ -80,6 +80,7 @@ gap every 15 to 20 seconds under this Wine, with the sound code of before as wel
   in the other order, and the letters of all texts stood on the game's own uneven steps, because `layout_letters` did not know them
   any more. `ge.cpp` now does it in three lines. New code in the port must not rely on this order.
 - `long` has 32 bits on Windows.
+- Wine takes the region from the Mac and not from its registry. `LC_ALL=de_DE.UTF-8 LANG=de_DE.UTF-8` before `tools/try.sh` plays as on a German PC; end that Wine first (`wineserver -k`).
 - An import checks the whole ZIP file first (sums, sizes, names, at most 64 MB) with the rules of the browser version, and then
   puts all saves in place or none.
 - Steam and DS4Windows show a DualShock a second time as an Xbox controller. Beside one of those it counts by itself only after
@@ -105,3 +106,12 @@ New in the installer of 27 December 2026, 3:28, version 1.2: B does the same as 
 Tested with the test program under Wine 7.7: `pulse` in a script starts a pulse check from PRESS START and `buttons` prints what the game sees held (`../eva2_android/native/tests/pulse.hpp`). V, Enter and B stood at the bars and each sent its button; with Confirm on J, and with B on □, as well; in Shinji's room
 B opened the menu and closed it. `tools/try_parts.sh`: 313 right, the same 2 wrong as before. All 2,071 files in the packs are the originals, and the installer put in the three files of `build/Evangelion 2`.
 The first build of that night still said 1.1 in the details of the program: the resources were not compiled again for a new `version.h`. The build knows now that they depend on it. Still not on a real PC.
+
+Repaired in the sources on 27 December 2026, after a player's report: where a comma stands in 1,5 (German, French, Spanish, Russian, Brazilian Windows and others) versions 1.1 and 1.2 answer "There is no saved data." to
+Save Data and to LOAD DATA, and "Check for Updates" fails with "GitHub answered 200.". `setlocale(LC_ALL, ".UTF8")` had brought in the region's numbers, and `strtod` in `json.cpp` then took the comma behind `"focus":0` for a part of it, so the
+whole list was unreadable. `json.cpp` reads numbers with `from_chars` now, and `main.cpp` takes only the letters (`LC_CTYPE`) from Windows. Saves that exist are untouched. Tested under Wine 11 with a German region: a first save, loading it, and the
+updater against GitHub; `tests/parts.cpp` goes through seven regions (336 right; with the old parser 8 wrong). The installer has it since the build of 27 December, 10:30.
+
+New in the installer of 27 December 2026, 10:30, version 1.3: that repair; a voice that is cut off by a press fades out without a click; the renderer keeps what did not change since the last picture (`../eva2_mac/README.md`, at the end).
+Tested with the test program of the same sources under Wine 11: with a German region into Shinji's room, out to the map, a first save, and loading it after a new start; the same in Japanese, at 60 pictures a second. All 2,071 files in the packs are the originals,
+and the program in the installer is the one in `build/Evangelion 2`. Still not on a real PC.

@@ -37,9 +37,9 @@ REG = {n: k for k, n in enumerate('zero at v0 v1 a0 a1 a2 a3 t0 t1 t2 t3 t4 t5 t
                                   't8 t9 k0 k1 gp sp fp ra'.split())}
 REG.update(('f%d' % k, k) for k in range(32))   # the registers for numbers with a fraction
 IMMEDIATE = {'addiu': 9, 'slti': 10, 'sltiu': 11, 'andi': 12, 'xori': 14}
-MEMORY = {'lw': 35, 'sw': 43, 'lhu': 37, 'sh': 41, 'lbu': 36, 'sb': 40, 'lwc1': 49, 'swc1': 57}
+MEMORY = {'lw': 35, 'sw': 43, 'lh': 33, 'lhu': 37, 'sh': 41, 'lbu': 36, 'sb': 40, 'lwc1': 49, 'swc1': 57}
 BRANCH = {'beq': 4, 'bne': 5}
-PLAIN = {'addu': 0x21, 'subu': 0x23, 'and': 0x24, 'slt': 0x2a, 'movz': 0x0a}
+PLAIN = {'addu': 0x21, 'subu': 0x23, 'and': 0x24, 'slt': 0x2a, 'movz': 0x0a, 'min': 0x2d}
 SHIFT = {'sll': 0, 'srl': 2, 'sra': 3}
 FLOAT = {'add.s': 0, 'sub.s': 1, 'abs.s': 5, 'c.lt.s': 0x3c}
 

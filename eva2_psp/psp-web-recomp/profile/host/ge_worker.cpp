@@ -37,6 +37,9 @@ void relax() {
 
 } // namespace
 
+std::atomic<double> g_copying_back_ms{0.0};
+CopyingBack::CopyingBack() { g_copying_back_ms.store(now_ms()); }
+
 GeWorker::~GeWorker() {
 #ifndef __EMSCRIPTEN__
     if (threaded_ && thread_.joinable()) {
@@ -110,6 +113,18 @@ void GeWorker::call(std::function<void()> work) {
         finished.store(true);
     });
     while (!finished.load()) relax();
+}
+
+bool GeWorker::wait_while(const std::atomic<std::uint32_t> &busy) const {
+    constexpr double kCopyMs = 2.0; // a copy that needs nobody else is done by then
+    constexpr double kLongMs = 100.0;
+    const double began = now_ms();
+    while (busy.load() != 0u) {
+        relax();
+        const double now = now_ms(), copying = g_copying_back_ms.load();
+        if ((copying != 0.0 && now - copying > kCopyMs) || now - began > kLongMs) return false;
+    }
+    return true;
 }
 
 std::uint32_t GeWorker::enqueue(std::uint32_t list, std::uint32_t stall, std::int32_t callback) {

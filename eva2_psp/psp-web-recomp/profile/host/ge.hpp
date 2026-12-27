@@ -266,7 +266,9 @@ private:
             std::uint32_t type{};
             bool specular_on{}, powered{};
             float pos[3]{}, att[3]{}, ambient[3]{}, diffuse[3]{}, specular[3]{};
+            bool operator==(const Light &) const = default;
         } lights[4];
+        bool operator==(const LightSetup &) const = default;
     } light_{};
     struct TexSetup {
         float su{1}, sv{1}, ou{}, ov{}, tw{1}, th{1};
@@ -285,6 +287,7 @@ private:
     std::function<bool()> pause_;
     bool paused_{};
     Layout layout_{};
+    std::uint32_t layout_type_{~0u}; // a GE register holds only 24 bits
 
     std::array<float, 12> world_{};
     std::array<float, 12> view_{};
@@ -334,12 +337,9 @@ private:
         std::uint32_t epoch{};                                      // ...and texture_epoch_ then
         struct Flat { float x, y, u, v, r, g, b, a; };              // a vertex of a 2D draw
         std::vector<Flat> flat;
-        struct Solid { float x, y, z, u, v, r, g, b, a, sr, sg, sb; }; // a vertex of a 3D draw in the world, the rest as in ClipVertex
-        std::vector<Solid> solid;                                      // the first solid_used of them; stays as large as it was
-        std::size_t solid_used{};
         bool copied{}; // a block transfer was part of the frame: lists alone do not draw it again
         std::vector<std::array<std::uint32_t, 3>> targets; // the buffers drawn into: offset in VRAM, stride, format
-        void clear() { draws.clear(); m43.clear(); m44.clear(); bones.clear(); runs.clear(); flat.clear(); targets.clear(); solid_used = 0; copied = false; }
+        void clear() { draws.clear(); m43.clear(); m44.clear(); bones.clear(); runs.clear(); flat.clear(); targets.clear(); copied = false; }
     };
     [[nodiscard]] BetweenState between_state() const;
     void between_apply(const BetweenState &state);
@@ -353,10 +353,28 @@ private:
     // 2D draws: keeps the vertices just decoded (recording), or moves them (drawing again).
     void between_record_flat(const ClipVertex *vertices, std::uint32_t count);
     void between_move_flat(ClipVertex *vertices, std::uint32_t count);
-    // 3D draws: room for the vertices about to be decoded (recording), or those kept when the frame was drawn, if this
-    // draw is still where it was then (drawing again).  Null: none.
-    [[nodiscard]] BetweenFrame::Solid *between_record_solid(std::uint32_t count);
-    [[nodiscard]] const BetweenFrame::Solid *between_known_solid(std::uint32_t count) const;
+    // World-space vertices, shared by the frame and its interpolated picture. The same storage is
+    // filled in order next frame, so an unchanged run can keep its lighting in place.
+    struct Solid { float x, y, z, u, v, r, g, b, a, sr, sg, sb; };
+    std::vector<Solid> solid_;
+    std::size_t solid_used_{};
+    [[nodiscard]] Solid *record_solid(std::uint32_t count);
+    [[nodiscard]] const Solid *between_known_solid(std::uint32_t count) const;
+    // The game's scenery uses 16-byte vertices. Bound the source copy to 1 MiB,
+    // with a separate cap on the number of different runs in one frame.
+    static constexpr std::size_t kLitStride = 16u;
+    struct LitRun {
+        std::size_t first{}, end{};
+        std::uint32_t type{};
+        std::array<float, 12> world{};
+        LightSetup light{};
+        TexSetup tex{};
+    };
+    std::vector<LitRun> lit_runs_;
+    std::vector<std::uint8_t> lit_source_;
+    std::size_t lit_used_{}, lit_match_end_{};
+    bool lit_dirty_{true}; // world, lights or texture coordinates changed since the last run
+    [[nodiscard]] bool reuse_lighting(std::uint32_t count);
     // How a 2D draw differs from its counterpart: not the same picture, the same in the same
     // place and colours, other colours only, moved as a whole by (dx, dy), or changed in shape
     // (`most`: the furthest a vertex went).

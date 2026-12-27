@@ -1,7 +1,7 @@
 #include "json.hpp"
 
+#include <charconv>
 #include <cstdint>
-#include <cstdlib>
 
 namespace app {
 namespace {
@@ -95,12 +95,12 @@ struct Reader {
                 out.object[std::move(name)] = value(deep + 1);
             }
         } else {
-            const std::string rest(from.substr(at, 40));
-            char *end = nullptr;
+            // Not strtod: in a region that writes 1,5 it takes the comma behind a number for a part of it.
+            const char *const first = from.data() + at;
             out.kind = Json::Kind::Number;
-            out.number = std::strtod(rest.c_str(), &end);
-            if (end == rest.c_str()) return fail();
-            at += static_cast<std::size_t>(end - rest.c_str());
+            const auto [end, error] = std::from_chars(first, from.data() + from.size(), out.number);
+            if (error != std::errc{}) return fail();
+            at += static_cast<std::size_t>(end - first);
         }
         return out;
     }

@@ -291,7 +291,7 @@ $P -I tools/end_titles.py build/drawn_pictures build/english_pictures build/scen
 # (see "Letter spacing"), the voiced lines (see "Voiced lines"), the key names (see "Key names in the
 # game's text"), the lists that go round (see "Lists that go round"), the captions (see "Captions: what
 # somebody is doing"), the columns (see "Cards with columns"), the shorter waits (see "Shorter waits"), the fight
-# against Tabris (`tools/old_map.py`), the smooth room camera (`tools/steady_camera.py`), buttons that count as soon as a walk ends (`tools/stop_walk.py`), pages without a recording of their own (`tools/voice_pages.py`), small
+# against Tabris (`tools/old_map.py`), the smooth room camera (`tools/steady_camera.py`), buttons that count as soon as a walk ends (`tools/stop_walk.py`), voices that are cut off without a click (`tools/voice_stop.py`), pages without a recording of their own (`tools/voice_pages.py`), small
 # faults (`tools/small_repairs.py`) and the start without company logos; writes root/EBOOT.BIN
 python3 -I tools/add_scenarios.py build/program/EBOOT.english.bin <PS2 disc> <pristine PSP disc> \
         psp-web-recomp/games/eva2psp/root build/scenarios/titles \
@@ -912,7 +912,7 @@ program. All voiced text goes through one routine, 0x2cb98, so it applies to sto
 |---|---|
 | Typing speed | `SPEED` in `tools/voice_text.py`, 45 letters a second since 2026-12-20. It can be 30, 45, 60, 72, 90, 180 or 360. Before that it was 180, which the user found too fast; this table called it 120 because the game's typing clock was taken for sixtieths of a second, and it runs at 90 a second in scenes drawn at 30 pictures a second (timed in the port); after a change put the program in as under "After a change to the program's text alone" above and run `./rebuild.sh --generate`. Lines without a voice appear at once, as before. |
 | Completing a line | Only the text is completed. The arrow comes up and the next press is taken while the voice is still speaking. |
-| Next line | The voice fades out (a hundredth of a second) and the game waits until it has stopped: it does not load the next voice while one is heard. |
+| Next line | The voice fades out (35 thousandths of a second since 27 December 2026, see "The click" below) and the game waits until it has stopped: it does not load the next voice while one is heard. |
 | Voice over, player still reading | The music comes back up and the speaker's mouth stops at that moment. |
 | Where it lives | Two routines nothing calls (0x5748 to 0x588f) make room for three new ones, and their relocation entries are used for the new instructions. "A voice still belongs to this page" is kept in the text window's first word, which the rest of the program only compares with zero. |
 
@@ -931,6 +931,16 @@ scenario 1 was complete after 0.45 seconds (at the 180 letters a second of that 
 voiced lines with clicks, Enter and Esc at random moments: every voice was still playing when its line was
 complete, going on stopped the 15 that had not ended by then, and the next one started each time. Holding the button from the start of scenario 1 to its first battle works, and
 so do the voiceless lines at the start of scenario 2. It was read from the game's memory, not listened to.
+
+**The click** (27 December 2026, reported by the user: the voice is cut abruptly, with a little sound). The game plays a voice in pieces of
+512 samples. A voice told to stop got one more piece with a fade over it, and by a mistake of the game itself that was the piece heard just
+before, not the next one: the sound jumped back by 12 ms in one step. Recorded in the browser port, the voice alone: in 7 of 7 cuts the last
+piece was exactly the one before it, faded; the jump is loud when it falls into a loud place (one went from 25,277 to -3,871, where 32,768 is as loud as it gets).
+`tools/voice_stop.py` lets the fade begin with the sample that is really next and go over the three pieces that are decoded by then, 35 ms
+in place of 12. After it, 7 cuts without a jump; the time from the press to the end of the voice, as the game sees it, stayed at 82 to 85 ms
+(before: 81 to 83). A voice that ends by itself is as it was: there the game hears one of the last pieces twice as well, at a loudness of a
+few hundred, and that was left. `work/voice_stop/` has the recorder. Both programs, English and Japanese, have the change; it was measured, not listened to.
+Online since 27 December 2026, about 10:08 (upload `3b1428ba`, the one before was `4c69c19e`); played there right after in both languages, five voices cut in each. The apps have it since version 1.3 (their builds of 27 December 2026, 10:15 to 10:30).
 
 Timed again on 2026-12-20 at the slower speed, in every frame: 12 lines of scenario 1's opening and 4 in a room
 of "Another World" typed at 39 to 45 letters a second (an 82-letter page in 1.83 seconds), and a press still
@@ -3211,6 +3221,70 @@ the bedroom and 2.3 instead of 2.8 in the battle, and the longest picture betwee
 runs of the old renderer do.
 
 Not tried: a phone, a Windows PC, Safari and Firefox.
+
+### Reusing scenery lighting across frames, 27 December 2026
+
+The rooms and the first battle draw thousands of short triangle strips with only a few dozen lighting setups.
+`Ge::reuse_lighting` in `psp-web-recomp/profile/host/ge.cpp` keeps the world positions, colours and texture coordinates
+of unchanged scenery. It checks the world matrix, lighting, texture setup and vertex format for each run of strips,
+then compares the source bytes of each strip. The game can rewrite vertices at the same address.
+The camera and projection still apply on every draw. Indexed, weighted and morphing vertices skip this cache.
+
+The cache shares the storage used for interpolation. It also works with interpolation off. A frame can keep up to
+65,536 world-space vertices (3 MiB), with up to 1 MiB of source bytes and 512 runs. Larger draws take the ordinary path.
+The renderer also reuses the last vertex layout, skips the index buffer for consecutive vertices and compares matrices
+in a way the compiler can vectorize.
+
+Mean CPU instructions per display refresh, in millions, for the renderer thread on an Apple M2. Each recording ran
+twice through each build with HD textures, 2× resolution and interpolation on (`COUNT=i` in `work/renderer_replay`,
+the `all` row). This measures the work of drawing, excluding the game logic and GPU time.
+
+| Recording | Before | After | Reduction |
+|---|---:|---:|---:|
+| Bedroom walk | 21.31 | 15.12 | 29% |
+| Living room walk | 21.39 | 15.19 | 29% |
+| First battle, moving | 20.54 | 14.19 | 31% |
+| Room menu | 17.10 | 12.33 | 28% |
+| Story scene | 1.69 | 1.67 | 1% |
+
+After the other tests finished, three more runs of each renderer in alternating order gave these median CPU times
+per refresh, taking the middle result of the three. The bedroom walk went from 1.63 to 1.12 ms, the living room
+from 1.62 to 1.20 ms and movement in battle from 1.31 to 0.97 ms. The times vary with the load on the Mac.
+
+In headless Chrome on the same Mac, at a phone's window size and 3× resolution, both builds ran at about 60 FPS.
+On one walk through the living room per build (`work/phone_sound/visit.mjs`, 12 seconds), the median of the
+one-second GE readings after the first two seconds fell from 3.0 to 2.4 ms. Both had one audio underrun at startup
+and none during the walk. No physical phone or Windows PC was tested.
+
+Nine recordings, 2,544 pictures. With standard textures the pixel hashes matched at 2× with interpolation and at 1×
+without it. With HD textures at 2× all recorded GPU input hashes matched. A repeat of the old build differed by up
+to 73 pixels in a picture, and the new build by up to 72, out of 522,240. The replay check now stops if a recording
+fails to play, and the room walk recording closes even when the walk ends early.
+
+### Firefox stood still for good, 27 December 2026
+
+A player in Firefox on a Steam Deck (desktop mode) said the game kept freezing in Misato's office. Firefox 162 on the Mac did the same: the page stopped for good with one
+processor core at 100 %, in every run, at the latest in the third list opened in the Eva cage. Chrome and the apps do not have this fault.
+
+**Cause.** Two threads waited for each other. Before the game goes on, the page's thread waits until the picture between has been drawn (`run_frames`). The graphics thread sometimes has to copy
+a picture back from the graphics card for it. Firefox asks the page's thread each time whether a page may read its canvas, and that thread only answers when it is back in the browser. It never was.
+Measured with `work/firefox_freeze/calls`, the page's thread held for a second: `readPixels` into memory and `getBufferSubData` wait for all of that second; `readPixels` into a buffer, `finish`,
+`clientWaitSync` and `getError` do not wait. So reading through a buffer is no way out.
+
+**Repair.** The graphics thread says when it is copying (`CopyingBack` in `ge_worker.hpp`). If a copy takes more than 2 ms, or the whole wait more than 100, `GeWorker::wait_while` gives up,
+the page's thread goes back to the browser, and the frames that were due run a moment later (`web_held`). `GeWorker::call` still waits without end. In the browser only `sceGeSaveContext` uses it now,
+which this game never calls; a game that does would need the same care.
+
+| Firefox 162 on the Mac, no window | Before | Now |
+|---|---|---|
+| Lists and walking in the Eva cage | stood still in every run, by the third list | 30 rounds in two runs, no standstill |
+| The same in Misato's office | not reached: it stood still on the way | 38 rounds, no standstill |
+| Times the page's thread stepped back in the last 20 of those rounds | | 66 |
+
+In Chrome with one game running it never stepped back in 14 rounds, and no picture was late. With pictures between off (Frame rate "As the game draws it" in the settings) the old version did not stand still either.
+Not tried: Linux, a Steam Deck, Firefox on a phone. The changed files compile with the settings of all three apps, which were not built again. Tools: `work/firefox_freeze/`.
+Online since 27 December 2026 (upload `4c69c19e`, the one before was `09115f24`), together with "Reusing scenery lighting across frames". Played there right after: Firefox 16 rounds in the
+cage without a standstill, Chrome in the living room at 60 pictures a second. Not on GitHub yet.
 
 ### Smoother motion: 26 December 2026
 

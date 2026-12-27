@@ -124,7 +124,7 @@ int main(int argc, char **argv) {
         choose(1); wait(60); say("chosen"); for (int i = 0; i < 400 && screen().id != Id::Room; ++i) { const Screen s = screen(); if (s.has_rows || s.text) tap(pad::kConfirm); else wait(8, pad::kCancel); wait(2); if (i % 50 == 0) say("on the way"); } if (screen().id != Id::Room) { say("no room"); _exit(1); }
         free_him(); say("room"); wait(60);
         start_trace(out + "/room_stand.trace", 120); wait(121);
-        start_trace(out + "/room_walk.trace", 400); go(-0.5, 2, 130); go(-2.25, 6, 130); wait(200);
+        start_trace(out + "/room_walk.trace", 400); go(-0.5, 2, 130); go(-2.25, 6, 130); wait(200); stop_trace();
         say("walked");
         start_trace(out + "/room_menu.trace", 300); tap(pad::kMenu); wait(50); say("menu"); tap(pad::kDown); wait(20); tap(pad::kDown); wait(20); tap(pad::kConfirm); wait(60); say("in it"); tap(pad::kCancel); wait(40); tap(pad::kCancel); wait(60);
         stop_trace(); free_him();

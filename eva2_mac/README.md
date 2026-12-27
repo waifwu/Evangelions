@@ -43,7 +43,7 @@ of the browser version changes (`controls.js`, `bindings.js`, the saves in `shel
 
 ## A new version
 
-Version 1.2 is out since 27 December 2026, with the builds of 3:24 (Android), 3:25 (Mac) and 3:28 (Windows) that day, at
+Version 1.3 is built since 27 December 2026: 10:15 (Android), 10:16 (Mac) and 10:30 (Windows; the installer of 10:16 that day lacks a repair). Version 1.2 is out since 27 December 2026, with the builds of 3:24 (Android), 3:25 (Mac) and 3:28 (Windows) that day, at
 [github.com/waifwu/Evangelions/releases](https://github.com/waifwu/Evangelions/releases). Version 1.1 came out earlier the same day,
 with the builds of 1:48 and 1:49. A release needs a higher number than the one before: an app only offers a release whose number is above its own,
 so another 1.2 would reach nobody who has one. (Builds from before the first release were called 1.1, too. They are offered 1.2 like any 1.1.)
@@ -51,8 +51,8 @@ so another 1.2 would reach nobody who has one. (Builds from before the first rel
 1. Raise the number in all three apps, always to the same one: `CFBundleShortVersionString` and `CFBundleVersion` in `app/Info.plist`; `versionName` and `versionCode` in
    `../eva2_android/app/AndroidManifest.xml`; all three lines of `../eva2_windows/app/version.h`, and the number in `app.manifest` beside it.
 2. Build all three: `tools/build_app.sh` and `tools/make_dmg.sh` here, `tools/build_native.sh` and `tools/build_apk.sh` for Android (with the same key as before, see its README), `tools/build_app.sh` for Windows.
-3. Make a release at github.com/waifwu/Evangelions with the tag `v1.3` (the next number with a v) and the files `Evangelion2.dmg`, `Evangelion2.apk` and `Evangelion2-Setup.exe`, always all three, under these
-   names. The APK is called `evangelion2.apk` when it is built and needs its capital letter. GitHub takes files up to 2 GB; those of 1.2 have 1.64, 1.74 and 1.72 GB.
+3. Make a release at github.com/waifwu/Evangelions with the number and a v as its tag (`v1.3`) and the files `Evangelion2.dmg`, `Evangelion2.apk` and `Evangelion2-Setup.exe`, always all three, under these
+   names. The APK is called `evangelion2.apk` when it is built and needs its capital letter. GitHub takes files up to 2 GB; those of 1.2 and 1.3 have 1.64, 1.74 and 1.72 GB.
 4. The links on the site and in the READMEs go to the latest release and stay as they are. Only the sizes beside them, in `../eva2_psp/web/index.html` and the READMEs, are written by hand.
 
 An app offers a release only if its own file is in it. The apps look at the latest release alone: one with a repair for a single system still needs all three files, or it hides the release before it from the others.
@@ -133,3 +133,9 @@ the window. The finished app itself was not started.
 New in the app and disk image of 27 December 2026, 3:25, version 1.2: B does the same as Esc from the beginning, and the bars of a pulse check ask for it ("Key names on the buttons of the pulse check" in `../eva2_psp/README.md`). A table of keys from before gets B too, unless its player changed Esc
 or uses B for something else. Tested with the test build: `pulse` in a script starts a pulse check from PRESS START and `buttons` prints what the game sees held (`../eva2_android/native/tests/pulse.hpp`).
 V, Enter and B stood at the bars and each sent its button, also with tables from before; in Shinji's room B opened the menu and closed it. The app in the disk image is the one in `build`.
+
+New in the app and disk image of 27 December 2026, 10:16, version 1.3: a voice that is cut off by a press fades out without a click ("The click" in `../eva2_psp/README.md`), and the renderer keeps what did not change since the last
+picture ("Reusing scenery lighting across frames" there).
+Tested: `compare.cpp` 1,500 frames with each set of keys without a difference; the test app from the title to Shinji's room and the map at 60 pictures a second without a gap in the sound; the voiced lines of scenario 1's opening in this
+engine, cut off by a press and once more whole, in English and Japanese: each cut voice is the whole one times the fade, to within 1 of 32,768. The app in the disk image is the one in `build`, and all its game files are the project's.
+Measured, not listened to; the finished app itself was not started.

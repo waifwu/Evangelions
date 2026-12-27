@@ -460,8 +460,16 @@ void report_web_profile() {
 // (the music of the title) and goes on when the page shows it.  The page answers for that file, or for none while
 // the game stands still.
 bool g_waiting = false;
+void run_frames(int due, double now, double refresh_time, double next_time, bool by_timer);
 void watch_open(const std::string &path) {
     if (EM_ASM_INT({ return Module.pspWaitsAt && Module.pspWaitsAt(UTF8ToString($0)) ? 1 : 0; }, path.c_str()) != 0) g_waiting = true;
+}
+
+// Frames of the game that were due while a picture between was still being drawn, and the timer that comes back for them.
+int g_held_frames = 0, g_held_timer = 0;
+void web_held(void *) {
+    g_held_timer = 0;
+    if (g_held_frames > 0) run_frames(0, emscripten_get_now(), g_pacer.beat_ms(), g_pacer.next_by_beat_ms(), true);
 }
 
 // Runs the `due` frames of the game that belong to the display's refresh at `refresh_time` (0: not known); `next_time`: the
@@ -476,10 +484,18 @@ void run_frames(int due, double now, double refresh_time, double next_time, bool
     // while one is being drawn.  One that the graphics thread has not come to yet is given up instead: waiting for
     // a thread that is behind would hold the game, and with it the sound.  Only when the game is about to go on:
     // a display faster than the PSP's calls here between the game's frames too, and those calls leave it be.
-    if (due > 0) {
+    // If the drawing needs the browser to go on, this thread goes back to it and the frames run a moment later.
+    const int owed = std::min(due + std::exchange(g_held_frames, 0), static_cast<int>(pspweb::FramePacer::kMaxBehind));
+    if (owed > 0) {
         std::uint32_t asked = g_between.state.load();
-        if (asked != 0u && ((asked & 1u) != 0u || !g_between.state.compare_exchange_strong(asked, 0u))) worker.call([] {});
+        if (asked != 0u && ((asked & 1u) != 0u || !g_between.state.compare_exchange_strong(asked, 0u)) && !worker.wait_while(g_between.state)) {
+            g_held_frames = owed;
+            if (g_held_timer == 0) g_held_timer = emscripten_set_timeout(&web_held, 0.0, nullptr);
+            return;
+        }
     }
+    due = std::min(owed, pspweb::FramePacer::kMaxFrames);
+    g_held_frames = owed - due;
     int frames = 0;
     while (frames < due) {
         // The page sets the pad right before each guest frame, so what it counts in frames keeps the

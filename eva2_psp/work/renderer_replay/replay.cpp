@@ -60,7 +60,7 @@ int main(int argc, char **argv) {
             std::vector<std::uint8_t> state(file.get<std::uint32_t>()); std::memcpy(state.data(), &file.bytes[file.at], state.size()); file.at += state.size();
             for (std::uint32_t n = 0; n < kPages; ++n) { std::memcpy(page(n), &file.bytes[file.at], kPage); file.at += kPage; }
             auto ge = std::make_unique<Ge>(memory); auto gl = std::make_unique<GeGl>(memory); if (!gl->init()) return 4;
-            gl->set_render_scale(scale); ge->set_gl(gl.get()); ge->trace_load(state); ge->set_between(true);
+            gl->set_render_scale(scale); ge->set_gl(gl.get()); ge->trace_load(state); ge->set_between(!getenv("NO_BETWEEN"));
             const int w = 480 * scale, h = 272 * scale; GLuint tex, fbo; glGenTextures(1, &tex); glGenFramebuffers(1, &fbo); glBindTexture(GL_TEXTURE_2D, tex); glTexImage2D(GL_TEXTURE_2D, 0, GL_RGBA8, w, h, 0, GL_RGBA, GL_UNSIGNED_BYTE, nullptr); glBindFramebuffer(GL_FRAMEBUFFER, fbo); glFramebufferTexture2D(GL_FRAMEBUFFER, GL_COLOR_ATTACHMENT0, GL_TEXTURE_2D, tex, 0);
             std::vector<std::uint8_t> pixels(std::size_t(w) * h * 4); std::array<GLsync, 2> fences{}; std::size_t fence = 0;
             double list_ms = 0, other_ms = 0; std::uint64_t lists = 0; int shown_count = 0;
@@ -79,7 +79,7 @@ int main(int argc, char **argv) {
                     if (lists) { gl->flush(); const double all = list_ms + cpu() - began; parts["frame"].add(all); ++frames; }
                     if (g_finish) glFinish(); // FINISH=1: how long the graphics card is at each part, waited for
                     const double w0 = wall(), c0 = cpu(); double wk = 0, wd = 0;
-                    if (r.kind == kBetween) {
+                    if (r.kind == kBetween && ge->between()) {
                         bool kept = between > ge->between_at && gl->keep_picture(r.b, stride, format);
                         for (const auto &target : ge->between_targets()) kept = kept && gl->keep_picture(0x04000000u + target[0], target[1], target[2], true);
                         if (g_finish) glFinish(); wk = wall() - w0;

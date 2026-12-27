@@ -26,6 +26,17 @@ class Ge;
 // the page now, so the GE thread has no frame to hand over (see GeWorker::tick).
 extern std::atomic<bool> g_page_hidden;
 
+// When the GE thread began to copy a picture back from the graphics card (ms, as emscripten_get_now counts; 0: it is not
+// doing so).  Firefox asks the page's main thread each time whether the page may read its canvas, and the copy
+// begins only when that thread has been back in the browser: one that waits for the GE thread without going back waits for ever.
+extern std::atomic<double> g_copying_back_ms;
+struct CopyingBack {
+    CopyingBack();
+    ~CopyingBack() { g_copying_back_ms.store(0.0); }
+    CopyingBack(const CopyingBack &) = delete;
+    CopyingBack &operator=(const CopyingBack &) = delete;
+};
+
 class GeWorker {
 public:
     explicit GeWorker(Ge &ge) : ge_(ge) {}
@@ -52,6 +63,9 @@ public:
     // that nobody waits for until then: it may begin after the display's next refresh.
     void post(std::function<void()> work, double before_ms = 0.0);
     void call(std::function<void()> work);
+    // Guest side: waits until `busy` is 0.  False if the GE thread may need the browser for that (g_copying_back_ms), or
+    // takes very long: then go back to the browser and ask again.  In a browser call() is no good for work that copies back.
+    [[nodiscard]] bool wait_while(const std::atomic<std::uint32_t> &busy) const;
 
     // Total milliseconds the GE has spent working (callers keep their own baseline).
     [[nodiscard]] double busy_ms() const noexcept;

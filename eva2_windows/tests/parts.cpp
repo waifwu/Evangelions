@@ -6,6 +6,7 @@
 #include "save_files.hpp"
 #include "saves.hpp"
 
+#include <clocale>
 #include <cstdio>
 #include <filesystem>
 #include <iostream>
@@ -51,6 +52,17 @@ void json() {
         for (int k = 0; k < 3; ++k) other[any() % other.size()] = "\\u\"{}[],:0dD8\xFF"[any() % 15];
         (void)Json::read(other);
     }
+    // Where a comma stands in 1,5 the one behind a number must stay: the list of saves was empty there, and no update was found.
+    const std::string before = std::setlocale(LC_ALL, nullptr);
+    for (const char *region : {"C", "en-US", "de-DE", "fr-FR", "ru-RU", "pt-BR", "ja-JP"}) {
+        const bool set = std::setlocale(LC_ALL, region) != nullptr;
+        check(set, std::string("json: no region ") + region);
+        const Json list = Json::read(R"({"mode":"save","focus":0,"root":"C:","slots":[{"name":"_USR0000","time":0},{"time":1798000000,"n":-2.5,"m":[1,2]}]})");
+        const Json &second = list["slots"].list.size() == 2 ? list["slots"].list[1] : list;
+        check(list["mode"].text == "save" && second["time"].number == 1798000000 && second["n"].number == -2.5 && second["m"].list.size() == 2, std::string("json: numbers in ") + region);
+        check(Json::read(R"({"id":499434157,"tag_name":"v1.2"})")["tag_name"].text == "v1.2", std::string("json: release in ") + region);
+    }
+    std::setlocale(LC_ALL, before.c_str());
 }
 
 std::string import(const std::wstring &zip) {

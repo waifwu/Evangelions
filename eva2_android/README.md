@@ -130,6 +130,10 @@ waits for the next frame like the game, or it takes nearly every file for a wron
 
 The APK of 27 December 2026, 3:24, is version 1.2 like the other two apps. Only the number is new: every other file in it is the one of 1.1, and `check_apk` found no fault in either language. It has the same key.
 
+New in the APK of 27 December 2026, 10:15, version 1.3: a voice that is cut off by a press fades out without a click, and the renderer keeps what did not change since the last picture (`../eva2_mac/README.md`, at the end). The same key.
+Tested: `check_apk` in both languages, `check_hd` and `app/tests/run.sh` (188 checks) without a fault. In the emulator it went over version 1.2 as an update, and from the title into scenario 1. The emulator drew without a graphics chip this time,
+9 to 15 pictures a second with 1.2 and 10 to 15 with 1.3, so it says nothing about a phone's speed. Still never on a real phone.
+
 New in the APK of 27 December 2026, 1:48: the sound no longer has holes when the game's sound thread is late ("Phones: crackling sound and late pictures" in `../eva2_psp/README.md`), its reserve never goes below 33 ms, and
 *Picture size* begins with **Automatic** ("Automatic picture size" there).
 Tested on the Mac: `check_apk` in both languages, `check_hd`, `picture_size.cpp` and `app/tests/run.sh` (188 checks) without a fault.

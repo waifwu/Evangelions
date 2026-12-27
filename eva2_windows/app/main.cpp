@@ -790,7 +790,8 @@ std::string test_held() {
 
 int WINAPI wWinMain(HINSTANCE self, HINSTANCE, wchar_t *, int) {
     using namespace app;
-    std::setlocale(LC_ALL, ".UTF8"); // paths in the port are UTF-8 (the manifest says so as well, from Windows 10 1903 on)
+    // Paths in the port are UTF-8 (the manifest says so as well, from Windows 10 1903 on). Only the letters: numbers keep their point in every region.
+    std::setlocale(LC_CTYPE, ".UTF8");
     int count = 0;
     wchar_t **const words = CommandLineToArgvW(GetCommandLineW(), &count);
     std::map<std::wstring, std::wstring> given; // -game <file or folder>, -saves <folder> and -script <file> are for the tests

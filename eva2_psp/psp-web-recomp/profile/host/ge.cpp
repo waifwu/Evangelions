@@ -206,6 +206,15 @@ const bool g_list_timing = g_profile_targets || std::getenv("PSPWEB_FRAME_PROFIL
 const bool g_list_timing = true;
 #endif
 
+// Most consecutive strips use identical matrices. Compare the entire matrix so the
+// compiler can test four floats at once, preserving the usual float equality rules.
+template <std::size_t N>
+bool same_matrix(const std::array<float, N> &a, const std::array<float, N> &b) {
+    bool same = true;
+    for (std::size_t i = 0; i < N; ++i) same &= (a[i] == b[i]);
+    return same;
+}
+
 void transform43(const std::array<float, 12> &m, const float in[3], float out[3]) {
     out[0] = in[0] * m[0] + in[1] * m[3] + in[2] * m[6] + m[9];
     out[1] = in[0] * m[1] + in[1] * m[4] + in[2] * m[7] + m[10];
@@ -374,7 +383,7 @@ void Ge::execute(std::uint32_t op) {
     case kWorldMatrixNumber: case kViewMatrixNumber: case kProjMatrixNumber: case kTgenMatrixNumber: case kTgenMatrixData:
         break;
     case kWorldMatrixData:
-        matrix_dirty_ = true;
+        matrix_dirty_ = lit_dirty_ = true;
         break;
     case kViewMatrixData:
         matrix_dirty_ = true;
@@ -439,6 +448,8 @@ void Ge::restore_context(const std::vector<std::uint32_t> &commands) {
 
 void Ge::compute_layout() {
     const std::uint32_t vt = regs_[kVertexType];
+    if (vt == layout_type_) return;
+    layout_type_ = vt;
     Layout l;
     l.tc = vt & 3u;
     l.col = (vt >> 2u) & 7u;
@@ -701,6 +712,7 @@ void Ge::decode_vertex(std::uint32_t address, ClipVertex &out, float *placed) co
 }
 
 void Ge::build_light_setup() {
+    lit_dirty_ = true;
     light_dirty_ = false;
     LightSetup &l = light_;
     l.update = regs_[kMaterialUpdate];
@@ -745,6 +757,7 @@ void Ge::build_light_setup() {
 }
 
 void Ge::build_tex_setup() {
+    lit_dirty_ = true;
     tex_dirty_ = false;
     const bool has_scale = regs_[kTexScaleU] != 0u || regs_[kTexScaleV] != 0u;
     tex_.su = has_scale ? cmd_float(regs_[kTexScaleU]) : 1.0f;
@@ -862,7 +875,7 @@ void Ge::draw_primitive(std::uint32_t type, std::uint32_t count) {
         }
         ~BetweenMatrices() {
             if (!placed) return;
-            if (ge.proj_ != proj) ge.state_dirty_ = true; // fog goes by the projection
+            if (!same_matrix(ge.proj_, proj)) ge.state_dirty_ = true; // fog goes by the projection
             ge.world_ = world; ge.view_ = view; ge.tgen_ = tgen; ge.proj_ = proj;
             if (ge.layout_.weight != 0u) ge.bones_ = bones;
             ge.matrix_dirty_ = ge.pv_dirty_ = true;
@@ -927,11 +940,11 @@ void Ge::draw_primitive(std::uint32_t type, std::uint32_t count) {
     const std::uint32_t index_size = l.idx == 1u ? 1u : (l.idx == 2u ? 2u : 0u);
     SectionTimer decode_timer{0};
     const std::uint32_t stride = l.size * l.morphs;
-    if (scratch_indices_.size() < count) scratch_indices_.resize(count);
     std::vector<std::uint32_t> &indices = scratch_indices_;
     const std::uint8_t *index_raw = index_size != 0u ? memory_.raw_pointer(index_address_, count * index_size) : nullptr;
     std::uint32_t max_index = count == 0u ? 0u : count - 1u, min_index = 0u;
     if (index_size != 0u) {
+        if (indices.size() < count) indices.resize(count);
         max_index = 0u;
         min_index = ~0u;
         for (std::uint32_t i = 0; i < count; ++i) {
@@ -948,39 +961,47 @@ void Ge::draw_primitive(std::uint32_t type, std::uint32_t count) {
             max_index = std::max(max_index, index);
             min_index = std::min(min_index, index);
         }
-    } else {
-        for (std::uint32_t i = 0; i < count; ++i) indices[i] = i;
     }
     // Indexed draws share vertices: decode each one in the used range once and
     // address it through `indices` (unless the range is much larger than the draw).
     const bool shared = index_size != 0u && count != 0u && max_index - min_index < count;
     const std::uint32_t first = shared ? min_index : 0u;
     const std::uint32_t decoded = shared ? max_index - min_index + 1u : count;
-    if (scratch_vertices_.size() < decoded) scratch_vertices_.resize(decoded);
     const std::uint32_t decode_base = vertex_address_ + first * stride;
     vertex_raw_base_ = decode_base;
     vertex_raw_ = count != 0u ? memory_.raw_pointer(decode_base, (max_index + 1u - first) * stride) : nullptr;
-    // A picture between two frames: what has not moved since the frame was drawn was placed and lit then, and only the
-    // camera is another.
-    const bool solid = between_on_ && !l.through && !use_wvp_;
-    const BetweenFrame::Solid *const known = solid && between_replay_ ? between_known_solid(decoded) : nullptr;
-    BetweenFrame::Solid *const kept = solid && !between_replay_ ? between_record_solid(decoded) : nullptr;
-    if (shared) for (std::uint32_t i = 0; i < count; ++i) indices[i] -= min_index;
+    // Keep lit vertices before applying the camera. Interpolation can reuse the current frame's,
+    // and the next frame can reuse those whose inputs match exactly.
+    Solid *kept = nullptr;
+    const Solid *known = nullptr;
+    if (!l.through && !use_wvp_) {
+        if (between_replay_) {
+            known = between_known_solid(decoded);
+        } else {
+            const bool cacheable = gl_ != nullptr && vertex_raw_ != nullptr && decoded != 0u && stride == kLitStride &&
+                                   l.idx == 0u && l.weight == 0u && l.morphs == 1u && (regs_[kTexMapMode] & 3u) == 0u &&
+                                   (regs_[kLightingEnable] & 1u) != 0u;
+            if (between_on_ || cacheable) kept = record_solid(decoded);
+            if (kept != nullptr && cacheable && reuse_lighting(decoded)) known = kept;
+        }
+    }
+    if (shared && min_index != 0u)
+        for (std::uint32_t i = 0; i < count; ++i) indices[i] -= min_index;
     if (known != nullptr) {
         for (std::uint32_t i = 0; i < decoded; ++i) {
-            const BetweenFrame::Solid &s = known[i];
+            const Solid &s = known[i];
             ClipVertex &out = vertices[i];
             out.cx = s.x * pv_[0] + s.y * pv_[4] + s.z * pv_[8] + pv_[12];
             out.cy = s.x * pv_[1] + s.y * pv_[5] + s.z * pv_[9] + pv_[13];
             out.cz = s.x * pv_[2] + s.y * pv_[6] + s.z * pv_[10] + pv_[14];
             out.cw = s.x * pv_[3] + s.y * pv_[7] + s.z * pv_[11] + pv_[15];
-            static_assert(sizeof(ClipVertex) - offsetof(ClipVertex, u) == sizeof(BetweenFrame::Solid) - offsetof(BetweenFrame::Solid, u));
+            static_assert(sizeof(ClipVertex) - offsetof(ClipVertex, u) == sizeof(Solid) - offsetof(Solid, u));
             std::memcpy(&out.u, &s.u, sizeof(ClipVertex) - offsetof(ClipVertex, u));
         }
     } else {
         // Indexed draws: each vertex of the range once.  Plain or sparsely indexed: one decode per position.
         for (std::uint32_t i = 0; i < decoded; ++i) {
-            const std::uint32_t address = decode_base + (shared ? i : indices[i]) * stride;
+            const std::uint32_t address = decode_base + (index_size != 0u && !shared ? indices[i] : i) * stride;
             if (kept == nullptr) {
                 decode_vertex(address, vertices[i]);
                 continue;
@@ -989,7 +1010,6 @@ void Ge::draw_primitive(std::uint32_t type, std::uint32_t count) {
             std::memcpy(&kept[i].u, &vertices[i].u, sizeof(ClipVertex) - offsetof(ClipVertex, u));
         }
     }
-    if (!shared) for (std::uint32_t i = 0; i < count; ++i) indices[i] = i;
     vertex_raw_ = nullptr;
     if (l.through && between_on_) {
         if (between_replay_) between_move_flat(vertices.data(), decoded);
@@ -1026,6 +1046,8 @@ void Ge::draw_primitive(std::uint32_t type, std::uint32_t count) {
         }
     } heavy{*this, pixels_before, type, count, vertices};
 
+    // Only shared vertices need indirection. Most strips have consecutive vertices.
+    const auto vertex_index = [&](std::uint32_t i) { return shared ? indices[i] : i; };
     if (gl_ != nullptr && type >= 3u && type <= 5u) {
         // Convert each vertex to drawing space once; triangles fully in front of
         // the near plane are appended directly, the rest go through clipping.
@@ -1060,11 +1082,12 @@ void Ge::draw_primitive(std::uint32_t type, std::uint32_t count) {
             if (slot == ~0u) slot = gl_->vertex(scratch_screen_[i]);
             return slot;
         };
-        const std::uint32_t *at = indices.data();
         auto triangle = [&](std::uint32_t pa, std::uint32_t pb, std::uint32_t pc) {
-            const std::uint32_t a = at[pa], b = at[pb], c = at[pc];
+            const std::uint32_t a = vertex_index(pa), b = vertex_index(pb), c = vertex_index(pc);
             if (scratch_inside_[a] == 0u || scratch_inside_[b] == 0u || scratch_inside_[c] == 0u) {
-                draw_triangle(vertices[a], vertices[b], vertices[c]);
+                // The clipper emits nothing if all three vertices are behind the near plane.
+                if (scratch_inside_[a] || scratch_inside_[b] || scratch_inside_[c])
+                    draw_triangle(vertices[a], vertices[b], vertices[c]);
                 return;
             }
             {
@@ -1106,7 +1129,7 @@ void Ge::draw_primitive(std::uint32_t type, std::uint32_t count) {
         return;
     }
 
-    auto vert = [&](std::uint32_t i) -> const ClipVertex & { return vertices[indices[i]]; };
+    auto vert = [&](std::uint32_t i) -> const ClipVertex & { return vertices[vertex_index(i)]; };
     switch (type) {
     case 3: // triangles
         for (std::uint32_t i = 0; i + 2u < count; i += 3u) draw_triangle(vert(i), vert(i + 1u), vert(i + 2u));
@@ -2318,6 +2341,8 @@ std::uint32_t between_bones(std::uint32_t vtype) { return ((vtype >> 9u) & 3u) !
 void Ge::set_between(bool on) {
     if (on == between_on_) return;
     between_on_ = on;
+    solid_used_ = lit_used_ = 0;
+    lit_runs_.clear();
     between_cur_.clear();
     between_prev_.clear();
     between_at = 0.0f;
@@ -2333,9 +2358,10 @@ void Ge::screen_buffer(std::uint32_t address, std::uint32_t stride) {
 
 void Ge::end_frame() {
     between_at = 0.0f;
+    lit_runs_.resize(lit_used_); // discard any runs left over from a longer frame
+    solid_used_ = lit_used_ = 0;
     if (!between_on_) return;
     std::swap(between_prev_, between_cur_);
-    between_cur_.solid.swap(between_prev_.solid); // of the frame before none are needed
     between_cur_.clear();
 }
 
@@ -2383,14 +2409,14 @@ void Ge::between_record(std::uint32_t type, std::uint32_t count) {
         for (auto it = f.draws.rbegin(); it != f.draws.rend(); ++it)
             if (!it->through) { last = &*it; break; }
         const auto keep43 = [&](const std::array<float, 12> &m, std::uint32_t BetweenDraw::*place) {
-            if (last != nullptr && f.m43[last->*place] == m) return last->*place;
+            if (last != nullptr && same_matrix(f.m43[last->*place], m)) return last->*place;
             f.m43.push_back(m);
             return static_cast<std::uint32_t>(f.m43.size() - 1u);
         };
         d.world = keep43(world_, &BetweenDraw::world);
         d.view = keep43(view_, &BetweenDraw::view);
         d.tgen = keep43(tgen_, &BetweenDraw::tgen);
-        if (last != nullptr && f.m44[last->proj] == proj_) d.proj = last->proj;
+        if (last != nullptr && same_matrix(f.m44[last->proj], proj_)) d.proj = last->proj;
         else { f.m44.push_back(proj_); d.proj = static_cast<std::uint32_t>(f.m44.size() - 1u); }
         if (layout_.weight != 0u) {
             if (!f.bones.empty() && f.bones.back() == bones_) d.bones = static_cast<std::int32_t>(f.bones.size() - 1u);
@@ -2452,7 +2478,7 @@ int Ge::between_plan(std::uint32_t target) {
         between_used_[static_cast<std::size_t>(j)] = static_cast<std::int32_t>(i) + 1;
     };
     const auto in_its_place = [&now, &before](const BetweenDraw &d, const BetweenDraw &p) {
-        return before.m43[p.world] == now.m43[d.world] &&
+        return same_matrix(before.m43[p.world], now.m43[d.world]) &&
                (d.bones < 0 || before.bones[static_cast<std::size_t>(p.bones)] == now.bones[static_cast<std::size_t>(d.bones)]);
     };
     between_alike_.clear();
@@ -2748,8 +2774,8 @@ int Ge::between_plan(std::uint32_t target) {
         if (between_pair_[i] < 0) continue;
         const BetweenDraw &d = now.draws[i], &p = before.draws[static_cast<std::size_t>(between_pair_[i])];
         if (!d.through)
-            moved = before.m43[p.world] != now.m43[d.world] || before.m43[p.view] != now.m43[d.view] ||
-                    before.m43[p.tgen] != now.m43[d.tgen] || before.m44[p.proj] != now.m44[d.proj] ||
+            moved = !same_matrix(before.m43[p.world], now.m43[d.world]) || !same_matrix(before.m43[p.view], now.m43[d.view]) ||
+                    !same_matrix(before.m43[p.tgen], now.m43[d.tgen]) || !same_matrix(before.m44[p.proj], now.m44[d.proj]) ||
                     (d.bones >= 0 && p.bones >= 0 &&
                      before.bones[static_cast<std::size_t>(p.bones)] != now.bones[static_cast<std::size_t>(d.bones)]);
     }
@@ -2815,7 +2841,7 @@ bool Ge::between_place(std::uint32_t type, std::uint32_t count) {
     between_current_ = static_cast<std::int32_t>(index);
     if (d.through) return false;
     // The camera between the two, for all that is seen by the frame's own.
-    const bool main_view = between_view_moved_ && view_ == between_view_now_;
+    const bool main_view = between_view_moved_ && same_matrix(view_, between_view_now_);
     ++between_stats_.draws;
     if (between_pair_[index] < 0) {
         if (!main_view) return false;
@@ -2831,22 +2857,27 @@ bool Ge::between_place(std::uint32_t type, std::uint32_t count) {
     const std::uint32_t bones = between_bones(d.vtype);
     const bool same_bones = bones == 0u || p.bones < 0 || d.bones < 0 ||
                             before.bones[static_cast<std::size_t>(p.bones)] == bones_;
-    if (world == world_ && view == view_ && tgen == tgen_ && proj == proj_ && same_bones) return false;
+    const bool same_world = same_matrix(world, world_);
+    const bool same_view = same_matrix(view, view_);
+    const bool same_tgen = same_matrix(tgen, tgen_);
+    const bool same_proj = same_matrix(proj, proj_);
+    if (same_world && same_view && same_tgen && same_proj && same_bones) return false;
     const float t = between_t_;
     Matrix43 placed = world_, seen = view_;
     if (main_view) seen = between_view_;
-    else if (view != view_ && !between_camera(seen, view, view_, t)) { // a camera of its own that jumped
+    else if (!same_view && !between_camera(seen, view, view_, t)) { // a camera of its own that jumped
         ++between_stats_.held;
         return false;
     }
-    bool held = (world != world_ && !between_thing(placed, world, world_, t)) || between_diff(tgen, tgen_, 0, 12) > kBetweenTgen ||
+    bool held = (!same_world && !between_thing(placed, world, world_, t)) ||
+                (!same_tgen && between_diff(tgen, tgen_, 0, 12) > kBetweenTgen) ||
                 bones != between_bones(p.vtype) || (bones != 0u && (p.bones < 0 || d.bones < 0));
     if (!held && !same_bones) {
         const auto &was = before.bones[static_cast<std::size_t>(p.bones)];
         for (std::uint32_t k = 0; k < bones && !held; ++k) held = between_diff(was[k], bones_[k], 0, 9) > kBetweenBoneR;
     }
     ++(held ? between_stats_.held : between_stats_.moved);
-    if (proj != proj_) {
+    if (!same_proj) {
         const auto now = proj_;
         between_mix(proj_, proj, now, t);
         state_dirty_ = true; // fog goes by the projection
@@ -2854,7 +2885,7 @@ bool Ge::between_place(std::uint32_t type, std::uint32_t count) {
     view_ = seen;
     if (!held) {
         world_ = placed;
-        if (tgen != tgen_) { const auto now = tgen_; between_mix(tgen_, tgen, now, t); }
+        if (!same_tgen) { const auto now = tgen_; between_mix(tgen_, tgen, now, t); }
         if (!same_bones) {
             const auto &was = before.bones[static_cast<std::size_t>(p.bones)];
             for (std::uint32_t k = 0; k < bones; ++k) { const auto now = bones_[k]; between_mix(bones_[k], was[k], now, t); }
@@ -2893,25 +2924,58 @@ void Ge::between_record_flat(const ClipVertex *vertices, std::uint32_t count) {
     d.flat_placed = picture ^ (placed * 0x9E3779B97F4A7C15ull);
 }
 
-Ge::BetweenFrame::Solid *Ge::between_record_solid(std::uint32_t count) {
-    BetweenFrame &f = between_cur_;
-    if (f.draws.empty() || f.solid_used + count > kBetweenSolidMost) return nullptr;
-    if (f.solid.size() < f.solid_used + count) f.solid.resize(std::max(f.solid.size() * 2u, f.solid_used + count));
-    BetweenDraw &d = f.draws.back(); // noted by between_record as this draw began
-    d.solid = static_cast<std::int32_t>(f.solid_used);
-    d.solid_count = count;
-    f.solid_used += count;
-    return f.solid.data() + d.solid;
+Ge::Solid *Ge::record_solid(std::uint32_t count) {
+    if (count == 0u || solid_used_ + count > kBetweenSolidMost) return nullptr;
+    if (solid_.size() < solid_used_ + count)
+        solid_.resize(std::min(kBetweenSolidMost, std::max(solid_.size() * 2u, solid_used_ + count)));
+    if (between_on_ && !between_cur_.draws.empty()) {
+        BetweenDraw &d = between_cur_.draws.back();
+        d.solid = static_cast<std::int32_t>(solid_used_);
+        d.solid_count = count;
+    }
+    solid_used_ += count;
+    return solid_.data() + (solid_used_ - count);
 }
 
-const Ge::BetweenFrame::Solid *Ge::between_known_solid(std::uint32_t count) const {
+// Thousands of short strips share a few dozen lighting setups. Check the state once per run,
+// and the source bytes once per strip. Neither a vertex address nor a matching draw order is
+// enough on its own: the game rewrites its vertex buffers. Only plain, unskinned, lit draws
+// with ordinary UVs enter here, so the camera is the only transform still to apply.
+bool Ge::reuse_lighting(std::uint32_t count) {
+    constexpr std::size_t kMaxRuns = 512;
+    const std::size_t first = solid_used_ - count;
+    const std::uint32_t type = regs_[kVertexType];
+    const LitRun *last = lit_used_ == 0u ? nullptr : &lit_runs_[lit_used_ - 1u];
+    if (lit_dirty_ || last == nullptr || last->end != first || last->type != type) {
+        if (lit_used_ == kMaxRuns) return false;
+        if (lit_used_ == lit_runs_.size()) lit_runs_.emplace_back();
+        LitRun &run = lit_runs_[lit_used_++];
+        const bool same = run.first == first && run.type == type &&
+                          std::memcmp(run.world.data(), world_.data(), sizeof world_) == 0 &&
+                          std::memcmp(&run.tex, &tex_, sizeof tex_) == 0 && run.light == light_;
+        lit_match_end_ = same ? run.end : 0u;
+        if (!same) run = {first, first, type, world_, light_, tex_};
+        lit_dirty_ = false;
+    }
+    // Finish the current run in place. The old end limits reuse even if the new run grows.
+    lit_runs_[lit_used_ - 1u].end = solid_used_;
+    if (lit_source_.size() < solid_used_ * kLitStride) lit_source_.resize(solid_.size() * kLitStride);
+    std::uint8_t *source = lit_source_.data() + first * kLitStride;
+    const std::size_t bytes = count * kLitStride;
+    if (solid_used_ <= lit_match_end_ && std::memcmp(source, vertex_raw_, bytes) == 0) return true;
+    std::memcpy(source, vertex_raw_, bytes);
+    vertex_raw_ = source; // decode the exact bytes that will be compared next time
+    return false;
+}
+
+const Ge::Solid *Ge::between_known_solid(std::uint32_t count) const {
     if (between_current_ < 0) return nullptr;
     const BetweenFrame &f = between_cur_;
     const BetweenDraw &d = f.draws[static_cast<std::size_t>(between_current_)];
-    if (d.solid < 0 || d.solid_count != count || world_ != f.m43[d.world]) return nullptr;
+    if (d.solid < 0 || d.solid_count != count || !same_matrix(world_, f.m43[d.world])) return nullptr;
     if (layout_.weight != 0u && (d.bones < 0 || bones_ != f.bones[static_cast<std::size_t>(d.bones)])) return nullptr;
-    if ((regs_[kTexMapMode] & 3u) == 1u && tgen_ != f.m43[d.tgen]) return nullptr; // its texture coordinates go by that matrix
-    return f.solid.data() + d.solid;
+    if ((regs_[kTexMapMode] & 3u) == 1u && !same_matrix(tgen_, f.m43[d.tgen])) return nullptr; // its texture coordinates go by that matrix
+    return solid_.data() + d.solid;
 }
 
 float Ge::between_flat_colours(const BetweenDraw &now, const BetweenDraw &before) const {
