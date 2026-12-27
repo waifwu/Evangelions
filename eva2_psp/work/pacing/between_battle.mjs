@@ -17,7 +17,7 @@ const browser = await chromium.launchPersistentContext(profile, { channel: 'chro
 const page = browser.pages()[0] || await browser.newPage();
 page.on('pageerror', e => console.log('pageerror', e.message));
 page.on('console', m => { if (/error|abort/i.test(m.text())) console.log('console:', m.text().slice(0, 200)); });
-await page.goto('http://127.0.0.1:8613/index.html?' + query);
+await page.goto('http://127.0.0.1:8613/index.html?direct&' + query);
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 await sleep(50000);
 await page.mouse.click(640, 380);

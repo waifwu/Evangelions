@@ -45,7 +45,7 @@ const ring = async what => {
   if (!seen) process.exitCode = 1;
   await page.waitForSelector('#controls[open]');
 };
-await page.goto('http://127.0.0.1:8613/start.html?timer&fps=60');
+await page.goto('http://127.0.0.1:8613/?timer&fps=60');
 await sleep(1500);
 await measure('title', true);
 for (const width of [1200, 1240, 1280]) {

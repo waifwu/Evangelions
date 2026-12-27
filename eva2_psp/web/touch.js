@@ -3,7 +3,7 @@
 // The picture itself takes most touches: controls.js knows what is on the screen and gets every finger that
 // lands on neither a button nor the stick. What lies over the picture is only what the screen at hand has a
 // use for: the stick where somebody can walk, and one or two buttons in the corner, which on a long phone is
-// the black beside the picture. The start page (start.html) loads this file for the panel alone.
+// the black beside the picture. The title screen (index.html) loads this file for the panel alone.
 (function () {
   'use strict';
 
@@ -55,16 +55,17 @@
     ['Next person in Status', 'Swipe left or right'],
     ['Pulse check', 'Tap the bar']
   ];
-  // The panel is a dialog like the one for the keys (bindings.js), or with a heading of its own a part of the page. more is an
-  // extra button for it, if there is one.
-  function panel(parent, more, heading) {
-    var dialog = make(heading ? 'section' : 'dialog', 'panel'), title = make(heading ? 'h2' : 'h1', 'panel-title');
-    var name = make('span', '', heading || t('Touch'));
+  // The panel is a dialog like the one for the keys (bindings.js). more is an extra button for it, if there is one.
+  function panel(parent, more) {
+    var dialog = make('dialog', 'panel'), title = make('h1', 'panel-title'), name = make('span', '', t('Touch'));
     dialog.id = 'touch-panel';
     name.id = 'touch-title';
     dialog.setAttribute('aria-labelledby', name.id);
+    dialog.setAttribute('closedby', 'any');
     title.append(name);
-    var body = make('div', 'keys'), foot = make(heading ? 'div' : 'form', 'panel-actions');
+    var body = make('div', 'keys'), foot = make('form', 'panel-actions'), close = make('button', 'primary close', t('Close'));
+    foot.method = 'dialog';
+    close.autofocus = true;
 
     function group(heading) {
       var side = make('div', 'side'), frame = make('section', 'group');
@@ -93,13 +94,7 @@
       more.type = 'button';
       foot.append(more);
     }
-    if (!heading) {
-      var close = make('button', 'primary close', t('Close'));
-      close.autofocus = true;
-      foot.method = 'dialog';
-      foot.append(close);
-      dialog.setAttribute('closedby', 'any');
-    }
+    foot.append(close);
     dialog.append(title, body, foot);
     parent.append(dialog);
     function show() {

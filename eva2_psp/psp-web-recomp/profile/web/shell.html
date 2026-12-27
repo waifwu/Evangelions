@@ -300,6 +300,16 @@
 <script src="options.js"></script>
 <script>
   var words = window.gameWords || null;
+  // This page can be a file of its own or a part of another one that opens it in a frame (web/index.html of the game). There it
+  // has no address, and the frame says what comes after the ? in data-query.
+  var query = window.frameElement && window.frameElement.dataset.query || location.search;
+  function startAgain(language) { // in another language if one is named
+    if (outer.restartGame) { outer.restartGame(language); return; }
+    if (!language) { location.reload(); return; }
+    var address = new URL(location.href);
+    address.searchParams.set('language', language);
+    location.replace(address);
+  }
   function t(text) { // a text of this page in the player's language; {0} and on are the arguments after it
     if (words) return words.t.apply(null, arguments);
     for (var n = 1; n < arguments.length; n++) text = text.replaceAll('{' + (n - 1) + '}', arguments[n]);
@@ -436,7 +446,7 @@
         title: t('Saves'),
         text: t('The browser could not read your saves: {0}.\n\nNothing was deleted, but new saves may not be stored either.', reason(e)),
         buttons: [t('Try again'), t('Play without them')],
-        answer: function (i) { if (i === 0) location.reload(); }
+        answer: function (i) { if (i === 0) startAgain(); }
       });
     }
   }); }
@@ -519,10 +529,7 @@
           text: t('The Japanese version could not be loaded: {0}.', String(e.message || e)),
           buttons: [t('Try again'), t('Play in English')],
           answer: function (i) {
-            if (i === 0) { location.reload(); return; }
-            var english = new URL(location.href);
-            english.searchParams.set('language', 'en');
-            location.replace(english);
+            startAgain(i === 0 ? '' : 'en');
           }
         });
       });
@@ -539,9 +546,10 @@
     } catch (e) {}
   })();
   var Module = {
+    pspQuery: query, // for host/main.cpp
     canvas: document.getElementById('canvas'),
     // ?profile: per-frame timing breakdown in a corner of the picture (see README).
-    preRun: [mountSaves, loadLanguage].concat(/[?&]profile\b/.test(location.search) ? [function () { ENV.PSPWEB_FRAME_PROFILE = '1'; }] : []),
+    preRun: [mountSaves, loadLanguage].concat(/[?&]profile\b/.test(query) ? [function () { ENV.PSPWEB_FRAME_PROFILE = '1'; }] : []),
     print: function (text) { console.log(text); appendLog(text); },
     printErr: function (text) { console.warn(text); appendLog(text); },
     setStatus: function (text) {
@@ -569,7 +577,7 @@
         title: t('Picture lost'),
         text: t('The graphics of this device were reset, and the picture of the game with them.\n\nReload the page and go on from your last save.'),
         buttons: [t('Reload'), t('Close')],
-        answer: function (i) { if (i === 0) location.reload(); }
+        answer: function (i) { if (i === 0) startAgain(); }
       });
     },
     pspNoGraphics: function () {
@@ -634,7 +642,7 @@
   }
   if (WebAssembly.instantiateStreaming) {
     Module.instantiateWasm = function (imports, receive) {
-      var url = new URL('index.wasm', location.href).href;
+      var url = new URL('index.wasm', document.baseURI).href;
       WebAssembly.instantiateStreaming(fetchWasm(url), imports)
         .catch(async function () {
           // Retry from the server if cached bytes or the Wasm MIME type were bad.
@@ -721,7 +729,7 @@
   var touchRoot = document.getElementById('touch'), knob = document.getElementById('knob');
   var touchPad = { buttons: 0, x: 0, y: 0, stick: false };
   var fingers = {}, touch = null; // touch is what gameTouch made
-  if (matchMedia('(pointer: coarse)').matches || /[?&]touch\b/.test(location.search)) document.body.classList.add('touch');
+  if (matchMedia('(pointer: coarse)').matches || /[?&]touch\b/.test(query)) document.body.classList.add('touch');
   function circleOf(el) {
     var r = el.getBoundingClientRect();
     return { x: r.left + r.width / 2, y: r.top + r.height / 2, r: r.width / 2 };
@@ -773,7 +781,7 @@
     touchRoot.addEventListener(type, onTouch, { passive: false });
   });
 
-  // start.html shows this page in a frame, so that the screen stays full from the opening into the game: a
+  // The title screen shows this page in a frame, so that the screen stays full from the opening into the game: a
   // browser leaves fullscreen when it opens another page. There the outer page is the one that fills the screen.
   var outer = window;
   try { if (parent.document) outer = parent; } catch (e) {}
@@ -945,7 +953,7 @@
   // Frame rate: the game draws its rooms and battles 30 times a second; at 60 the
   // renderer adds a picture between each two.  ?fps=30 or 60 in the address chooses
   // for one visit and leaves the saved choice alone.
-  var askedRate = /[?&]fps=(30|60)\b/.exec(location.search);
+  var askedRate = /[?&]fps=(30|60)\b/.exec(query);
   var wantedRate = askedRate ? Number(askedRate[1]) : (prefs.rate === 30 ? 30 : 60), appliedRate = 0;
   function showRate() { each('rate', function (el) { el.value = String(wantedRate); }); }
   showRate();
@@ -1074,7 +1082,7 @@
   onPress('sound', function () { mute(!sound.muted); });
   // In the frame, the press that chose Start Game counts for this page too.
   if (outer !== window) startSound();
-  // start.html opens this page while the opening movie still runs, with data-wait on the frame: the end of the name
+  // The title screen opens this page while the opening movie still runs, with data-wait on the frame: the end of the name
   // of the disc file at which the game stands still until the frame is shown (see g_waiting in host/main.cpp).
   Module.pspWaitsAt = function (path) {
     var at = window.frameElement && window.frameElement.dataset.wait;

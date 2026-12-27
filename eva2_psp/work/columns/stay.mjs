@@ -11,7 +11,7 @@ process.on('SIGTERM', end); process.on('SIGINT', end); setTimeout(end, 25 * 6000
 const page = browser.pages()[0] || await browser.newPage();
 page.on('pageerror', e => console.log('pageerror', e.message));
 page.on('console', m => { if (/abort|error|unknown|dispatch/i.test(m.text())) console.log('console', m.text().slice(0, 200)); });
-await page.goto(''+(process.argv[4]||'http://127.0.0.1:8613')+'/index.html?timer');
+await page.goto(''+(process.argv[4]||'http://127.0.0.1:8613')+'/index.html?direct&timer');
 await page.addScriptTag({ path: W + 'pacing/helpers.js' });
 const began = Date.now(), say = (...what) => console.log(((Date.now() - began) / 1000).toFixed(1), ...what);
 say('title', await page.evaluate(async () => { for (let i = 0; i < 200 && T.screen().id !== 'title'; ++i) { if (T.screen().id) await T.tap('KeyO'); await T.sleep(250); } return T.screen().id; }));

@@ -15,7 +15,7 @@ try {
     await page.route('**/' + name + '*', route => route.fulfill({ path: web + '/' + name, contentType: name.endsWith('css') ? 'text/css' : 'text/javascript',
       headers: { 'Cross-Origin-Embedder-Policy': 'require-corp', 'Cross-Origin-Resource-Policy': 'same-origin' } }));
   page.on('pageerror', e => console.log('pageerror', e.message));
-  await page.goto('http://127.0.0.1:8613/index.html?touch');
+  await page.goto('http://127.0.0.1:8613/index.html?direct&touch');
   await page.waitForFunction(() => window.gameTouch?.follow && gameControls.inspect.attach() && gameControls.inspect.tasks().some(t => t.pc === 0x18800), null, { timeout: 90000 });
   console.log(await page.evaluate(() => {
     const I = gameControls.inspect, P = I.program, view = new DataView(HEAPU8.buffer), at = a => Module._pspweb_ram() + (a & 0x1ffffff);

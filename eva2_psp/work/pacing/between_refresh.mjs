@@ -38,7 +38,7 @@ await browser.addInitScript(() => {
 });
 page.on('pageerror', e => console.log('pageerror', e.message));
 page.on('console', m => { if (/error|abort|GE |renderer/i.test(m.text())) console.log('console:', m.text().slice(0, 200)); });
-await page.goto('http://127.0.0.1:8613/index.html?' + query);
+await page.goto('http://127.0.0.1:8613/index.html?direct&' + query);
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 const read = async label => {
   const out = await page.evaluate(() => ({ fps: document.getElementById('fps').textContent, profile: document.getElementById('profile').textContent }));

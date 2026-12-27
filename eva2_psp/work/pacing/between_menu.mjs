@@ -18,7 +18,7 @@ const browser = await chromium.launchPersistentContext(profile, { channel: 'chro
 const page = browser.pages()[0] || await browser.newPage();
 page.on('pageerror', e => console.log('pageerror', e.message));
 page.on('console', m => { if (/error|abort/i.test(m.text())) console.log('console:', m.text().slice(0, 200)); });
-await page.goto('http://127.0.0.1:8613/index.html?profile&' + rate);
+await page.goto('http://127.0.0.1:8613/index.html?direct&profile&' + rate);
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 // Watches `count` refreshes while `act` runs; keeps `keep` pictures in a row from the first
 // that changed much, each with what changed since the one before (eight times as strong) beside it.

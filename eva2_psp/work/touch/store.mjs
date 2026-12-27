@@ -17,7 +17,7 @@ try {
     await page.route('**/' + name + '*', route => route.fulfill({ path: web + '/' + name, contentType: name.endsWith('css') ? 'text/css' : 'text/javascript',
       headers: { 'Cross-Origin-Embedder-Policy': 'require-corp', 'Cross-Origin-Resource-Policy': 'same-origin' } }));
   page.on('pageerror', e => { wrong++; console.log('pageerror', e.message); });
-  await page.goto('http://127.0.0.1:8613/index.html?touch&fps=60');
+  await page.goto('http://127.0.0.1:8613/index.html?direct&touch&fps=60');
   await page.waitForFunction(() => window.gameTouch?.follow && gameControls.inspect.attach(), null, { timeout: 90000 });
   const cdp = await page.context().newCDPSession(page);
   const touch = async (b, ms = 70) => {

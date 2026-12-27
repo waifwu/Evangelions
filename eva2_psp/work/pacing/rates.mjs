@@ -24,7 +24,7 @@ for (const arg of process.argv.slice(2)) {
     };
     channel.port2.postMessage(0);
   }, Number(arg));
-  await page.goto('http://127.0.0.1:8613/index.html?profile' + (arg === 'timer' ? '&timer' : ''));
+  await page.goto('http://127.0.0.1:8613/index.html?direct&profile' + (arg === 'timer' ? '&timer' : ''));
   await sleep(52000);
   for (let i = 0; i < 3; i++) {
     await sleep(2500);

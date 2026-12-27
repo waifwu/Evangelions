@@ -2,7 +2,7 @@
 
   python3 pages_build/serve_pages.py [folder] [--port 8650] [--delay 40] [--rate 50] [--log requests.tsv]
 
-Like Pages: headers from _headers, /game for game.html, 404.html for what is not there, no parts of files (the Range
+Like Pages: headers from _headers, /name for name.html, 404.html for what is not there, no parts of files (the Range
 header is not looked at). --delay adds milliseconds before every answer and --rate shares so many Mbit a second among
 all answers, for a line slower than the Mac's own. --log writes time, seconds taken, status, bytes and address.
 """

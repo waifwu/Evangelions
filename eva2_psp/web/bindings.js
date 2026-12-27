@@ -1,6 +1,6 @@
 // Which key or mouse button does what, and the Controls panel where that is changed.
 //
-// The title screen (start.html) and the game page (shell.html) both load this file. An input is the
+// The title screen (index.html) and the game page (shell.html) both load this file. An input is the
 // `code` of a key, Mouse0 to Mouse4 (left, middle, right and the two at the side), WheelUp or WheelDown.
 // What the player changes is kept in the browser, apart from the saves.
 (function () {
@@ -152,7 +152,7 @@
   // Keys that the browser or the system does not hand over.
   var KEPT = /^(CapsLock|Fn|FnLock|ContextMenu|F5|F11|F12|(Alt|Meta|OS)(Left|Right))$/;
 
-  // Fills .keys of a dialog, or of a part of the page, with the actions, and its row of buttons with what explains and answers.
+  // Fills .keys of a dialog with the actions, and its row of buttons with what explains and answers.
   function panel(dialog) {
     var list = dialog.querySelector('.keys'), foot = dialog.querySelector('.panel-actions'), close = foot.querySelector('button');
     var waiting = null; // { id, slot } while the next press is taken as the new input
@@ -226,8 +226,7 @@
       if (again) again.focus({ preventScroll: true });
       reset.textContent = t(undo ? 'Undo' : 'Defaults');
       reset.disabled = !undo && !changed();
-      reset.hidden = !!waiting;
-      if (close) close.hidden = !!waiting;
+      reset.hidden = close.hidden = !!waiting;
       leave.hidden = !waiting;
       remove.hidden = !waiting || waiting.slot >= bound[waiting.id].length;
     }

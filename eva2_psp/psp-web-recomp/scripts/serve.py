@@ -9,6 +9,7 @@ hundreds of small pieces. Directory listings are disabled, since the server may
 be reachable through a tunnel.
 """
 import http.server
+import io
 import os
 import re
 import sys
@@ -45,9 +46,6 @@ class Handler(http.server.SimpleHTTPRequestHandler):
 
     def translate_path(self, path):
         clean = path.split("?", 1)[0].split("#", 1)[0]
-        # A game can supply an opening menu while retaining index.html for direct boot.
-        if clean == "/" and os.path.isfile(os.path.join(self.directory, "start.html")):
-            return os.path.join(self.directory, "start.html")
         for prefix, target in self.mounts.items():
             if clean.startswith(prefix + "/"):
                 rel = clean[len(prefix) + 1:]
@@ -83,6 +81,16 @@ class Handler(http.server.SimpleHTTPRequestHandler):
         self.send_header("Content-Length", str(stat.st_size))
         return self.with_body(f)
 
+    def send_game(self, path):
+        """The game alone, as a page of its own: for the tests that drive it (eva2_psp/work)."""
+        with open(path, encoding="utf-8") as f:
+            part = re.search(r'<template id="game-page">(.*)</template>', f.read(), re.S)
+        body = ("<!doctype html>" + part[1]).encode()
+        self.send_response(200)
+        self.send_header("Content-Type", "text/html; charset=utf-8")
+        self.send_header("Content-Length", str(len(body)))
+        return self.with_body(io.BytesIO(body))
+
     def with_body(self, f):
         try:
             self.end_headers()
@@ -104,6 +112,15 @@ class Handler(http.server.SimpleHTTPRequestHandler):
     def send_head(self):
         match = RANGE.match(self.headers.get("Range", ""))
         path = self.translate_path(self.path)
+        clean, _, query = self.path.partition("?")
+        if clean == "/start.html" and not os.path.isfile(path):  # the title's address until 26 December 2026
+            self.send_response(301)
+            self.send_header("Location", "/" + ("?" + query if query else ""))
+            self.send_header("Content-Length", "0")
+            self.end_headers()
+            return None
+        if clean == "/index.html" and re.search(r"(^|&)direct\b", query):
+            return self.send_game(path)
         if not self.headers.get("Range") and os.path.isfile(path) and (
             os.path.basename(path) in ("index.wasm", "index.js", "index.data", "index.bin", "font.bin")
             or os.path.isfile(path + ".gz")

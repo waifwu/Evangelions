@@ -7,7 +7,7 @@ const page = await browser.newPage({ viewport: { width: 1280, height: 760 } });
 let label = 'boot', last = '';
 page.on('console', m => { const t = m.text(); if (t.startsWith('[probe]')) last = t; });
 const say = async (name, ms) => { label = name; last = ''; await sleep(ms); console.log(`== ${name}\n${last.replace(/ \| /g, '\n   ')}`); };
-await page.goto('http://127.0.0.1:8613/index.html');
+await page.goto('http://127.0.0.1:8613/index.html?direct');
 await sleep(48000);
 await say('title', 4000);
 await page.mouse.click(640, 380);

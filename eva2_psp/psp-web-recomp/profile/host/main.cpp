@@ -403,7 +403,7 @@ void report_web_profile() {
     p.flips_from = flips;
 }
 
-// start.html lets the game get ready behind the opening movie: it runs until it opens the file the page has named
+// The title screen lets the game get ready behind the opening movie: it runs until it opens the file the page has named
 // (the music of the title) and goes on when the page shows it.  The page answers for that file, or for none while
 // the game stands still.
 bool g_waiting = false;
@@ -632,7 +632,7 @@ int main() {
     // The GE gets a thread of its own (with the canvas) unless ?threads=0 or the
     // browser cannot draw WebGL2 on an OffscreenCanvas.
     const bool threaded = EM_ASM_INT({
-        if (/[?&]threads=0(&|$)/.test(location.search)) return 0;
+        if (/[?&]threads=0(&|$)/.test(Module.pspQuery || location.search)) return 0;
         try {
             return typeof OffscreenCanvas != 'undefined' && !!new OffscreenCanvas(1, 1).getContext('webgl2') ? 1 : 0;
         } catch (e) {
@@ -641,7 +641,7 @@ int main() {
     }) != 0;
     g_session.use_gl = true;
     pspweb::hd_textures().start();
-    const bool message_loop = EM_ASM_INT({ return location.search.indexOf('timer') >= 0 ? 1 : 0; }) != 0;
+    const bool message_loop = EM_ASM_INT({ return (Module.pspQuery || location.search).indexOf('timer') >= 0 ? 1 : 0; }) != 0;
     g_display_loop = !message_loop;
     pspweb::g_page_hidden.store(EM_ASM_INT({ return document.hidden ? 1 : 0; }) != 0);
     emscripten_set_visibilitychange_callback(nullptr, false,

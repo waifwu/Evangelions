@@ -2,14 +2,14 @@
 # Launch the English master build on the same origin used by the development server.
 cd "${0:A:h}/psp-web-recomp" || exit 1
 port=${EVA2_PORT:-8613}
-url="http://localhost:$port/start.html"
+url="http://localhost:$port/"
 
 menu_ready() {
   curl --noproxy localhost -fs --max-time 2 "$url" | grep -q 'id="guide-open"'
 }
 
 if ! menu_ready; then
-  if [[ ! -s build/web-eva2psp/profiles/web/index.wasm || ! -s build/web-eva2psp/profiles/web/start.html ]]; then
+  if [[ ! -s build/web-eva2psp/profiles/web/index.wasm || ! -s build/web-eva2psp/profiles/web/index.html ]]; then
     print "The web build is missing. Run rebuild.sh in eva2_psp first."
     exit 1
   fi

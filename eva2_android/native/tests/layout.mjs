@@ -10,7 +10,7 @@ const browser = await chromium.launchPersistentContext(profile, { channel: 'chro
   args: ['--autoplay-policy=no-user-gesture-required', '--mute-audio'] });
 const page = browser.pages()[0] || await browser.newPage();
 page.on('pageerror', e => console.log('pageerror', e.message));
-await page.goto('http://127.0.0.1:8613/index.html?touch');
+await page.goto('http://127.0.0.1:8613/index.html?direct&touch');
 await page.waitForFunction(() => window.gameTouch?.follow && gameControls.inspect.attach(), null, { timeout: 60000 });
 const lines = [];
 await page.evaluate(() => {

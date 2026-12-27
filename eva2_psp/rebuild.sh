@@ -43,8 +43,9 @@ emcmake cmake -S "$R/PSPRecomp" -B "$R/build/web-$name" -G Ninja -DCMAKE_BUILD_T
   -DPSPRECOMP_BUILD_TESTS=OFF -DPSPRECOMP_GENERATED_OPT_LEVEL="${GEN_OPT:-1}" \
   -DPSPWEB_PROFILING="${PROFILING:-OFF}"
 cmake --build "$R/build/web-$name" --target pspweb -j "${JOBS:-8}"
-# The start page and the PS2 opening movie sit beside the game page.
-cp -R "$HERE/web/"{start.html,start.css,look.css,start.js,title.js,words.js,bindings.js,controls.js,touch.js,touch.css,app.webmanifest,unlocks.js,pauses.js,options.js,guide.js,guide.ja.js,guide,title.png,title.ja.png,title,opening.mp4,opening.vtt} "$page/"
+# The page of the game goes into the page of the title: one HTML file. What it loads and the PS2 opening movie sit beside it.
+python3 -I "$HERE/tools/one_page.py" "$HERE/web/index.html" "$page/index.html"
+cp -R "$HERE/web/"{start.css,look.css,start.js,title.js,words.js,bindings.js,controls.js,touch.js,touch.css,app.webmanifest,unlocks.js,pauses.js,options.js,guide.js,guide.ja.js,guide,title.png,title.ja.png,title,opening.mp4,opening.vtt} "$page/"
 # The packs of finer pictures and letters (tools/build_hd_faces.py, tools/build_hd_font.py) are read by the page from hd/.
 [ -d "$HERE/build/hd" ] && ln -sfn "$HERE/build/hd" "$page/hd"
 if [ -d "$japanese" ]; then

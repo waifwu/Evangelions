@@ -17,7 +17,7 @@ if (old) for (const name of ['controls.js', 'touch.js', 'touch.css'])
   await page.route('**/' + name + '*', route => route.fulfill({ path: old + '/' + name, contentType: name.endsWith('css') ? 'text/css' : 'text/javascript',
     headers: { 'Cross-Origin-Embedder-Policy': 'require-corp', 'Cross-Origin-Resource-Policy': 'same-origin' } }));
 page.on('pageerror', e => console.log('pageerror', e.message));
-await page.goto('http://127.0.0.1:8613/index.html?timer&touch&fps=60');
+await page.goto('http://127.0.0.1:8613/index.html?direct&timer&touch&fps=60');
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 await page.waitForFunction(() => window.gameTouch && window.gameTouch.follow && window.gameControls.inspect.attach(), null, { timeout: 90000 });
 await page.evaluate(() => {

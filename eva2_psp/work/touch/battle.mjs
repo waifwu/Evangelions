@@ -11,7 +11,7 @@ const browser = await chromium.launchPersistentContext(profile, { channel: 'chro
   args: ['--autoplay-policy=no-user-gesture-required', '--mute-audio'] });
 const page = browser.pages()[0] || await browser.newPage(), sleep = ms => new Promise(r => setTimeout(r, ms));
 page.on('pageerror', e => console.log('pageerror', e.message));
-await page.goto('http://127.0.0.1:8613/index.html?touch&fps=60');
+await page.goto('http://127.0.0.1:8613/index.html?direct&touch&fps=60');
 await page.waitForFunction(() => window.gameTouch?.follow && gameControls.inspect.attach(), null, { timeout: 60000 });
 const cdp = await page.context().newCDPSession(page);
 const down = (x, y, id = 1) => cdp.send('Input.dispatchTouchEvent', { type: 'touchStart', touchPoints: [{ x, y, id }] });

@@ -41,7 +41,7 @@ Saves belong to an address. Those of the local version come along with "Export s
 | `loader.js` | Runs in the copy: hands the game its disc in small files and fetches ahead. |
 | `routes.json` | What the game read in three recordings: its start, the first scene, the way to the first room and to the map, the first battle. |
 | `wrangler.toml` | Name, folder and date for Cloudflare's upload tool. |
-| `serve_pages.py` | A local server with the rules of Pages: `_headers`, `/game` for `game.html`, no parts of files. `--delay` and `--rate` make the line slower. |
+| `serve_pages.py` | A local server with the rules of Pages: `_headers`, no parts of files. `--delay` and `--rate` make the line slower. |
 | `trace.mjs` | Plays a route in Chrome and writes down what was read and how long the game waited. Its recordings make `routes.json` (`make_pages.py --routes`). |
 
 ## In Japanese
@@ -58,7 +58,7 @@ changed: the first Japanese copy read the English disc, because the copy's own `
 
 An app is over 1 GB, and Pages takes no file over 25 MiB. So `downloads/` is left out, and `make_pages.py` writes "Coming soon"
 into the rows (the ordinary version asks for each file). To offer an app, put it somewhere that takes large files (a release on
-GitHub takes up to 2 GB a file) and give its row in `web/start.html` that address as `href` instead of `data-file`.
+GitHub takes up to 2 GB a file) and give its row in `web/index.html` that address as `href` instead of `data-file`.
 
 ## What is fetched ahead
 
@@ -84,8 +84,8 @@ The place of a recording comes from the program's own table (`Voices` in `make_p
 with their content. `hd/<version>/index.bin` and `title/smoke.bin` are called JSON there because Cloudflare packs by type and
 never packs plain bytes.
 
-The two pages have a Content-Security-Policy: scripts, workers, pictures and connections only from here, plus Cloudflare's own
-count of visits. The script inside `game.html` is let through by its sum, which is worked out anew each time, so an attribute
+The page, with the game in it (`tools/one_page.py`), has a Content-Security-Policy: scripts, workers, pictures and connections only from here, plus Cloudflare's own
+count of visits. The script inside it is let through by its sum, which is worked out anew each time, so an attribute
 like `onclick=` in a page would not run; `make_pages.py` stops when it finds one. Whoever adds something from another address
 (a font, a picture, a request) has to add that address in `policy()`. An ordinary link needs nothing.
 

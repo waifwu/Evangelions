@@ -38,7 +38,7 @@ After a build, double-click `eva2_psp/Play Another Cases.command` on a Mac and k
 eva2_psp/psp-web-recomp/scripts/serve.sh eva2psp 8613
 ```
 
-Then open <http://localhost:8613/start.html>.
+Then open <http://localhost:8613/>.
 
 | Key | What it does |
 |---|---|

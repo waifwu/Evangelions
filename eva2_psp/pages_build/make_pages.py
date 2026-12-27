@@ -10,7 +10,7 @@ over 25 MiB, at most 20,000 files, and does not promise to send parts of a file.
   the disc       lies in pieces of 256 KB, the size the game asks for: disc/<sum of the file>/<number>.bin
   the pictures   of build/hd/pictures.pak each have a file, named by their place in it: hd/<version>/<place>.bin
   the program    is packed, and the page unpacks it (54.8 MB is too much for one file, 7.5 is not)
-  start.html     is index.html, which Pages shows first, and the page of the game is game.html
+  the page       is one file, index.html, with the page of the game in it (tools/one_page.py)
   the Japanese   files lie among the others, as japanese/... in the list; its program and its list of the disc are packed
 
 and loader.js fetches ahead. What follows on what comes from the disc itself (which finer pictures belong to a file,
@@ -27,7 +27,7 @@ GAME = os.path.join(ROOT, 'psp-web-recomp/games/eva2psp/root')
 DISC, HD, OUT = os.path.join(GAME, 'disc'), os.path.join(ROOT, 'build/hd'), os.path.join(ROOT, 'pages')
 ROUTES = os.path.join(HERE, 'routes.json')
 sys.path.insert(0, os.path.join(ROOT, 'tools'))
-import hd_pack, nge
+import hd_pack, nge, one_page
 
 PIECE = 256 * 1024
 MOST_FILES, LARGEST = 20000, 25 * 1024 * 1024
@@ -36,7 +36,7 @@ LEFT_OUT = ('PSP_GAME/SYSDIR/UPDATE/',)                 # Sony's update of the P
 COPIED = ['start.css', 'look.css', 'touch.css', 'bindings.js', 'controls.js', 'touch.js', 'words.js', 'guide.js', 'guide.ja.js',
           'title.js', 'unlocks.js', 'pauses.js', 'opening.vtt', 'title.png', 'title.ja.png', 'app.webmanifest', 'title', 'guide']
 TOO_LARGE = {'downloads'}                              # the apps; without them the title says "Coming soon"
-REPLACED = TOO_LARGE | {'index.html', 'index.js', 'index.wasm', 'index.wasm.gz', 'index.data', 'start.html', 'start.js', 'opening.mp4', 'hd',
+REPLACED = TOO_LARGE | {'index.html', 'index.js', 'index.wasm', 'index.wasm.gz', 'index.data', 'start.js', 'opening.mp4', 'hd',
                         'options.js', 'EBOOT.JA.BIN', 'japanese.manifest', 'japanese'}
 JAPANESE = 'japanese/'                                  # in front of the path of a file that has a Japanese version (tools/japanese.py)
 VOICES = 0x1daa00 + 0x2b24 + 0x80, 0x8a7e              # place in the program and length of the table of recordings
@@ -61,11 +61,9 @@ HEADERS = MARK + """# The game's threads need the first two. The rest: no other 
   Content-Type: application/json
 /title/smoke.bin
   Content-Type: application/json
-# What the two pages may load and run (policy in make_pages.py)
+# What the page may load and run, the game in its frame too (policy in make_pages.py)
 /
-  Content-Security-Policy: {title}
-/game
-  Content-Security-Policy: {game}
+  Content-Security-Policy: {rules}
 """
 # The minifier that comes with the compiler of the build. Linking stays at -O1 (../README.md), which leaves index.js as written.
 TERSER = '/opt/homebrew/opt/emscripten/libexec/node_modules/terser/bin/terser'
@@ -401,7 +399,8 @@ HD_READ = """function pspweb_hd_read(url, start, length, limit) {
 def make(check):
     out = Folder(OUT)
     # The page names its program by its sum. If the two do not agree, somebody is building right now.
-    page, script, wasm = read(BUILD, 'index.html').decode(), read(BUILD, 'index.js').decode(), read(BUILD, 'index.wasm')
+    first, page = one_page.split(read(BUILD, 'index.html').decode())
+    script, wasm = read(BUILD, 'index.js').decode(), read(BUILD, 'index.wasm')
     for name, data in (('index.js', script.encode()), ('index.wasm', wasm)):
         if name + '?v=' + hashlib.sha256(data).hexdigest() not in page:
             sys.exit('make_pages: %s is not the one index.html was made for. Is a build running? Try again after it.' % name)
@@ -495,12 +494,11 @@ def make(check):
                         .replace('fetch(%s,{cache:"no-store"})' % m[1], unpack % m[1]))
     page, n = re.subn(r'await fetch\((\w),\{cache:"reload"\}\)', lambda m: 'await ' + unpack % m[1], page)
     assert n == 1
-    out.write('game.html', page.encode())
-    first = no_apps(read(BUILD, 'start.html').decode())
+    first = no_apps(first)
     first = swap(first, '<script defer src="start.js">', '<script defer src="%s" data-title></script>\n<script defer src="start.js">' % loader_at)
-    out.write('index.html', first.encode())
+    site = one_page.join(first, page)
+    out.write('index.html', site.encode())
     title = read(BUILD, 'start.js').decode()
-    title = swap(title, "frame.src = 'index.html' + location.search;", "frame.src = 'game' + location.search;")
     title = swap(title, "movie.src = 'opening.mp4';", 'await pages.opening(movie, loading, end);')
     out.write('start.js', small(title).encode())
     for name in COPIED:
@@ -511,7 +509,7 @@ def make(check):
                 out.write(os.path.join(name, f) if f else name, small(data.decode()).encode() if name.endswith('.js') else data)
     out.write('404.html', NOT_FOUND.encode())
     out.write('robots.txt', b'User-agent: *\nDisallow: /\n')
-    rules = HEADERS.format(version=version, title=policy(first), game=policy(page))
+    rules = HEADERS.format(version=version, rules=policy(site))
     if max(map(len, rules.splitlines())) > 2000:
         sys.exit('make_pages: Pages takes no line over 2,000 characters in _headers')
     out.write('_headers', rules.encode())

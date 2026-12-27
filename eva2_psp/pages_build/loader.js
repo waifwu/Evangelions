@@ -15,7 +15,7 @@ window.pages = (() => {
   // A packed file of the page itself. The page shows how much of it is there next to what else it counts.
   let coming; // in the frame: what the title page is loading right now, so that it is not loaded twice
   async function unpack(url, type, size) {
-    const there = await coming?.get(new URL(url, location.href).pathname)?.catch(() => {});
+    const there = await coming?.get(new URL(url, document.baseURI).pathname)?.catch(() => {});
     const packed = there ? new Response(there) : await fetch(url);
     if (!packed.ok) throw new Error(packed.status + ': ' + url);
     let body = packed.body.pipeThrough(new DecompressionStream('gzip'));

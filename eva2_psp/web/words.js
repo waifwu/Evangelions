@@ -1,6 +1,6 @@
 // The language of the game and its pages: English or Japanese.
 //
-// Both pages (start.html and shell.html) load this file before the others. It takes the first language of the browser
+// The title (index.html) and the game in its frame (shell.html) both load this file before the others. It takes the first language of the browser
 // that it knows, unless the player chose one: on the title screen, in the settings or in the game's own Options. The
 // pages are written in English; what they say in Japanese is all here. The game page starts the Japanese program for it
 // (options.js), and the words of the apps are the same (eva2_mac/app/ja.lproj, eva2_android/app/src/Words.kt).
@@ -11,9 +11,10 @@
   function kept() { try { return JSON.parse(localStorage.getItem(STORE)) || {}; } catch (e) { return {}; } }
   function known(name) { return /^ja\b/i.test(name) ? 'ja' : /^en\b/i.test(name) ? 'en' : ''; }
   var asked = (navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || '']).map(known);
-  // ?language=en in the address counts before all that, for this visit only: the game page opens itself so when the
-  // Japanese game could not be loaded.
-  var once = /[?&]language=(en|ja)\b/.exec(location.search);
+  // ?language=en in the address counts before all that, for this visit only: the game is opened so when the Japanese one
+  // could not be loaded. The game has no address of its own, its frame says what comes after the ? (start.js).
+  var query = window.frameElement && window.frameElement.dataset.query || location.search;
+  var once = /[?&]language=(en|ja)\b/.exec(query);
   var language = once ? once[1] : known(kept().language || '') || asked.find(Boolean) || 'en', japanese = language === 'ja';
 
   var JA = {
@@ -28,8 +29,6 @@
     'Controls': '操作設定',
     'Downloads': 'ダウンロード',
     'Other Games': 'ほかのゲーム',
-    'On this page': 'このページの内容',
-    'More on this page': 'このページの続き',
     'Mute sound': 'サウンドをオフ',
     'Turn sound on': 'サウンドをオン',
     'Stop the background': '背景の動きを止める',
@@ -43,6 +42,7 @@
     'Starting opening…': 'オープニングを読み込み中…',
     'Walkthrough': 'ガイド',
     'Reference': 'リファレンス',
+    'Close guide': 'ガイドを閉じる',
     'Search reference': 'リファレンスを検索',
     'Search topics…': '項目を検索…',
     '‹ Contents': '‹ 目次',

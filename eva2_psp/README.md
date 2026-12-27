@@ -330,16 +330,16 @@ the archives can stay as they are and the two discs are not needed: run `tools/b
 with `tools/japanese.py program`, which writes both programs, and then `./rebuild.sh --generate`. The same is enough after a change to
 `tools/options_rows.py`; after one to `tools/options_rows.c`, run `python3 -I tools/options_rows.py compile` first (it needs Homebrew's LLVM).
 
-Open `http://localhost:8613/` or `http://localhost:8613/start.html` for the title screen, a copy of the PS2
+Open `http://localhost:8613/` for the title screen, a copy of the PS2
 game's: any key, click or tap on the first screen opens the menu. There, use the arrow keys (or W and S) and
-Enter, or click a menu item. The rest of the page lies under the title: see "One page". **Start Game** runs the opening, and the game gets ready behind it (see "Shorter waits"). The movie fills
+Enter, or click a menu item. **Start Game** runs the opening, and the game gets ready behind it (see "Shorter waits"). The movie fills
 the window without the browser's player; **Skip opening** shows when the mouse moves, and it, Enter, Space, X or
 Esc goes straight to the game. On a computer or tablet neither goes to fullscreen by itself (since 25 December 2026): F and the buttons on the title and in the game do. On a phone
 **Start Game** does (since 26 December 2026), and turns the game sideways: see "Touch controls". Back leads to the menu again, and a reload starts the game
 again. In a window, a row of buttons above the picture holds the picture size, sound, fullscreen, copies of the saves as a
 ZIP file and the list of controls. **M** opens the same as a panel, with the frame rate, and is the way to it in fullscreen,
 which shows the picture alone.
-**How to Play** is a 23-screen walkthrough: what is in the game, the first scenario, the first battle,
+**How to Play** opens a 23-screen walkthrough: what is in the game, the first scenario, the first battle,
 daily life, and how to progress. Use the left and right arrows or Previous and Next to turn pages.
 **Reference** searches 37 topics: seven on the scenarios (how they open, who opens which, a list of all twenty,
 endings, Watch Mode, Secret Info, saving), taken from the program and its data, and the 30 English adaptations
@@ -383,45 +383,45 @@ window wider than 4:3 shows more of the smoke at the sides, and one taller than 
 (`TALL`). The word beside the small buttons is the other language. The three small buttons mute the sound (of the game too), stop the background and turn fullscreen on. A browser allows
 sound only after the first press, so the music starts with the menu. Reduced motion leaves out the drift, the
 blinking, the slides and the rings. It draws only while something on it moves and can be seen: not under the running game,
-behind a panel, scrolled out of sight or with the background stopped. (Until 21 December 2026 it drew 60 pictures a second under the game too, and
+behind a panel or with the background stopped. (Until 21 December 2026 it drew 60 pictures a second under the game too, and
 after every change of the window's size twice as many, three times as many and so on; `work/title/drawing.mjs` counts them.)
-**Downloads** offers the apps that lie in `downloads/` beside the page. Since 26 December 2026 the Windows installer is one of them (`eva2_windows/README.md`). The page asks for each file named in `start.html`
+**Downloads** offers the apps that lie in `downloads/` beside the page. Since 26 December 2026 the Windows installer is one of them (`eva2_windows/README.md`). The page asks for each file named in `index.html`
 (`Evangelion2.apk`, `Evangelion2.dmg`, `Evangelion2-Setup.exe`); one that is not there reads "Coming soon". `rebuild.sh` links the
-Android app, the Mac's disk image and the Windows installer there. An app that lies elsewhere gets its address as `href` in `start.html` instead of
+Android app, the Mac's disk image and the Windows installer there. An app that lies elsewhere gets its address as `href` in `web/index.html` instead of
 `data-file`. **Other Games** leads to four more Evangelion games, in the same tab; their pictures are `web/title/game-*.png`.
 
 The walkthrough uses captures from the English browser build (`web/guide/`, 966 x 547), with pin positions in `web/guide.js`.
 A topic's body in that file is a list of paragraphs; an entry `{columns, rows}` becomes a table. `guide.js`,
 `title.js` and `start.js` share one set of names on the page: a `const` declared twice stops the whole menu.
 The rebuild script copies these files from `web/` beside the game.
-Since 26 December 2026 `guide.js` or `guide.ja.js` is loaded after the rest of the page, and only the one of the language in
+Since 26 December 2026 `guide.js` or `guide.ja.js` is loaded only when How to Play is opened, and only the one of the language in
 use; `topic()`, `lesson()` and `forFingers` are in `start.js` (`loadGuide()`).
 
-#### One page
+#### One HTML file
 
-Since 26 December 2026 everything is on one page: the title fills the first screen (`100svh`, which stays the same while a phone's
-bars come and go), and under it follow How to Play, Controls, Downloads and Other Games, which were panels before. The commands of the
-menu and the small arrow at the foot scroll there; the bar stays at the top, marks where the page is and has Start Game too, which
-goes up to the title and starts as the command does. Esc, or cross on a gamepad, goes back up. `start.html#downloads` opens at the
-downloads. While the opening or the game runs, all of it is hidden with the title (`#gate[hidden]~*` in `start.css`).
+Since 26 December 2026 the site is one HTML file, `index.html`; before, the title was `start.html` and the game `index.html`. The
+sources stay apart: `web/index.html` is the title with an empty `<template id="game-page">` at its end, and
+`psp-web-recomp/profile/web/shell.html` is the game. `rebuild.sh` puts the second into the first (`tools/one_page.py`), and
+`make_pages.py` does the same for the copy online. After a change to either run `rebuild.sh`; copying `web/index.html` alone loses the game.
 
-- The parts are `main>*` in `start.html`; `goTo()` and `toTitle()` in `start.js` move between them. A press does not change the
-  address: Back must lead from the game to the menu, and nowhere else.
-- On a window up to 700 px wide or 540 px high (`narrow`) the guide is as long as its lesson; on a larger one it is a box of its own.
-- On a touch screen Controls shows the panel for fingers, and "Mouse and keys" changes it for the other (`gameTouch.panel` with a
-  heading makes a part of the page instead of a dialog). In the game both are still panels.
-- Chrome marks the place in the bar itself (`scroll-target-group`, `:target-current`); for Safari and Firefox an
-  `IntersectionObserver` does it.
-- Downloads and Other Games together are as high as the window, so that Downloads can come up to the bar.
-- A pointer that lies still chooses no command while the page scrolls under it (`pointermove` in `start.js`).
+- `loadGame()` in `start.js` opens what is in the template as a frame (`srcdoc`), so nothing more is loaded for it. The game stays in
+  a frame because the page has to outlive it: fullscreen holds from the opening on, Back can take the game away, and an iPhone gets
+  the picture turned.
+- The game has no address of its own there. What comes after the `?` is on the frame as `data-query`, which `shell.html`, `words.js` and
+  `main.cpp` (`Module.pspQuery`) read. It cannot load itself again either: `startAgain()` asks the title page (`restartGame()`).
+- The game alone, as the test scripts in `work/` need it: `http://localhost:8613/index.html?direct`, with more behind `&`. Only the
+  server on this Mac knows that (`scripts/serve.py`), not the site online. It also leads the old address `/start.html` to `/`.
 
-Checked in Chromium and WebKit without a window, 1280 x 800 and as a phone of 390 x 760: every command and link, the way back, the
-arrows, search, setting a key, Start Game from the bar, back from the game. Looked at from 320 to 1440 px, in both languages. Not on
-a real phone. The files as they were: `work/before_master_edition/web`.
+For some hours of that day How to Play, Controls, Downloads and Other Games lay under the title as parts of one long page to scroll.
+That was not what was meant, and they are panels again. That version: `work/before_one_file`.
+
+Checked in Chromium and WebKit without a window, on this Mac's server and on the copy for Cloudflare with its rules: the four panels,
+Start Game, a save that the next game finds, Back, a reload, the game starting itself again in the other language, the switches after
+the `?`; and Start Game as a phone does it.
 
 The game page (`psp-web-recomp/profile/web/shell.html`) is the picture on black with a row of buttons
 above it. `start.js` opens it
-in a frame on the start page instead of going to it, because a browser leaves fullscreen when it opens another page.
+in a frame on the title page instead of going to it, because a browser leaves fullscreen when it opens another page.
 For fullscreen the game page asks the outer page, and for the keyboard lock, with which a short Esc belongs to the
 game and holding Esc leaves fullscreen (Chrome and Edge). Safari and Firefox have no such lock: there Esc ends
 fullscreen. A browser also ends it to show its list of files (Import saves); then the next press in the game turns it on again. What the game prints goes to the
@@ -461,7 +461,7 @@ the list of saves, saves copied out and in, a stop, and a phone's size upright a
 missed frames out of 900 at 1920 x 1088 were 8, 7, 14 and 3 for the page by itself and 8, 9, 6 and 11 in the frame. Not
 checked: a hand on a real Esc key in fullscreen, Safari, Firefox and a real phone.
 
-For a direct boot, use `http://localhost:8613/index.html`. Both routes keep the same saves
+For a direct boot, use `http://localhost:8613/index.html?direct`. Both routes keep the same saves
 when served from the same browser origin.
 
 The four company logos the PSP game shows first (Bandai Namco Games, Bandai, Alfa System, Evangelion 10th
@@ -1057,7 +1057,7 @@ A new program needs `./rebuild.sh --generate`.
 
 | PS2 material | In the master build? |
 |---|---|
-| Opening movie (`MOVIE/OPENING.PSS`, 90 s) | Yes. Converted to `web/opening.mp4` (picture by ffmpeg, sound by `tools/pss_audio.py`) and played by `web/start.html` before the game page. The PSP game itself has no movie player. |
+| Opening movie (`MOVIE/OPENING.PSS`, 90 s) | Yes. Converted to `web/opening.mp4` (picture by ffmpeg, sound by `tools/pss_audio.py`) and played by `web/index.html` before the game page. The PSP game itself has no movie player. |
 | Script text | 10,312 of the 10,761 PS2 event lines are on the PSP disc already. Of the 449 that are not, 124 are reworded on the PSP and 177 are battle callouts in their PS2 wording (the PSP battle has its own callouts for the same events, and those that match show in English, e.g. "Area E-9 Weapon Building destroyed!"). Per scene: `build/report/ps2_scenes_on_psp.csv`. Nothing was added. Whether the PSP program would ever ask for one of them was not checked: it builds scene names from a prefix and a number (`bs`, `ba`, `bb`, `tev%04d`, `cev%04d`, ...). |
 | Scenarios "Another World" (S006), "Toji Again" (S008, トウジふたたび; earlier called "Tokita Returns" here by mistake) and 補完される心 (S012 to S027, one file per character) | The first two are in the scenario menu as numbers 19 and 20: see "PS2-only scenarios: in the menu". The sixteen 補完される心 starts are converted (`build/scenarios/ps2_s012.dat` to `ps2_s027.dat`) but not offered: twelve of them are the starts the PSP disc reworked into its own scenarios 2, 4, 7 to 11 and 13 to 17. |
 | Sound (`SOUND`, `STREAM/*.vb2`) | No, except the two effects in the opening of "Another World" (`tools/scene_sounds.py`). PS2 sound bank and stream formats; the PSP disc has its own sound files in its own format. Not converted, and the two were not compared (nor were the voices): the quality comparison covered pictures only. |
@@ -1769,7 +1769,7 @@ instead of 2.2 at 1920 x 1088.
 slides it over the bottom edge, hides it again and compares every refresh with the two before.
 
 ```sh
-node work/pacing/bottom_edge.mjs http://127.0.0.1:8613/index.html [folder for pictures]
+node work/pacing/bottom_edge.mjs http://127.0.0.1:8613/index.html?direct [folder for pictures]
 ```
 
 Refreshes in which the upper 11 of the 17 strips of 16 lines took turns, in 3 s after it (the lower 6 hardly ever did):
@@ -2200,7 +2200,7 @@ scenario 2 for 11 seconds, old and new build in turn, twice each, and once on th
   `?threads=0`, a page called at 120 and 144 Hz, saving and loading in two tabs, the start through `start.html`, and all
   four picture sizes changed while running. `between.mjs` ran too, but a line held Shinji and he did not walk in it.
 
-To measure again (`work/pacing`): `node stay.mjs 9351 "http://127.0.0.1:8613/index.html?profile&fps=60"` keeps a game open
+To measure again (`work/pacing`): `node stay.mjs 9351 "http://127.0.0.1:8613/index.html?direct&profile&fps=60"` keeps a game open
 in the living room (25 s to get there; stop it with Ctrl+C), `node trace.mjs 9351 /tmp/walk walk 11` walks and records, and
 `python3 trace_read.py /tmp/walk.json` counts.
 
@@ -2352,7 +2352,7 @@ played again with the waits ended: the same waits, 46 s of black down to 8. Scen
 the picture decides there as well.
 
 ```sh
-node work/pacing/pauses.mjs http://127.0.0.1:8613/index.html <folder> watch cev0113   # or cut; writes a list and a sheet of pictures
+node work/pacing/pauses.mjs http://127.0.0.1:8613/index.html?direct <folder> watch cev0113   # or cut; writes a list and a sheet of pictures
 ```
 
 `work/pacing/loads.mjs` plays through the waits (`map` or `battle`) and notes screens, sleeping tasks and sound, `start.mjs` times the
@@ -2571,7 +2571,7 @@ actions and the panel; `controls.js` and the title screen ask it what a key does
   let go and at a list of choices without choosing. Holding the mouse button takes 40, the same as before the change.
 - Left and right Shift count as one key, and so do the two Ctrl keys and the two Enter keys.
 - Keys are kept by their place on the keyboard and shown as they are printed, where the browser tells (Chrome, Edge).
-- On the title screen's menu the arrow keys and Enter always work, whatever is set. Esc always goes back up to it.
+- On the title screen's menu the arrow keys and Enter always work, whatever is set. Esc always closes a panel.
 - The walkthrough and the Reference name the keys as they are set now. In `web/guide.js` a key is written in brackets,
   `[Enter]`, by its first name; `KEYS_IN_TEXT` in `start.js` says which action that is. The right mouse button is `[Right click]`.
 

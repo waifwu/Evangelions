@@ -50,7 +50,7 @@ const game = async () => {
   const page = await browser.newPage();
   page.on('console', m => { if (/^(saves|unlocks):/.test(m.text())) console.log(m.text()); });
   page.on('pageerror', e => console.log(e.message));
-  await page.goto(SITE + 'index.html?timer&fps=60');
+  await page.goto(SITE + 'index.html?direct&timer&fps=60');
   await title(page);
   return page;
 };

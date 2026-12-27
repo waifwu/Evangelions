@@ -5,7 +5,7 @@ const sleep = ms => new Promise(r => setTimeout(r, ms));
 const browser = await chromium.launch({ channel: 'chrome', headless: true, args: ['--mute-audio'] });
 const page = await browser.newPage({ viewport: { width: 1280, height: 760 } });
 page.on('pageerror', e => console.log('pageerror', e.message));
-await page.goto('http://127.0.0.1:8613/index.html?profile');
+await page.goto('http://127.0.0.1:8613/index.html?direct&profile');
 await sleep(50000);
 await page.mouse.click(640, 380);
 for (let i = 0; i < 3; i++) { await page.keyboard.press('Enter'); await sleep(2500); }

@@ -44,7 +44,7 @@ const CROSS = 0, CIRCLE = 1, DOWN = 13, LEFT = 14, RIGHT = 15;
 const pad = (button, ms) => page.evaluate(([button, ms]) => T.press(button, ms), [button, ms]);
 
 try {
-  await page.goto(SITE + 'index.html?timer&fps=60');
+  await page.goto(SITE + 'index.html?direct&timer&fps=60');
   assert(await page.evaluate(async () => {
     // Select opens the title's menu and does nothing in it. Circle would choose there if it comes too late.
     for (let i = 0; i < 120 && T.screen().id !== 'title'; ++i) { if (T.screen().id) await T.press(8); await T.sleep(250); }

@@ -1,6 +1,6 @@
 /* The page's own buttons and panels, drawn like the OPTIONS screen of the game: yellow plates for what can be
    pressed, white plates with green words for what something is set to, the stepped line over the title, and
-   frames with a slanted tab as on STATUS. Loaded after the page's own styles, by start.html and by shell.html. */
+   frames with a slanted tab as on STATUS. Loaded after the page's own styles, by index.html and by shell.html. */
 .bar,.panel{
   --yellow:#ff0;--orange:#ffa200;--value:#1fd01f;--glow:#5ff;
   --accent:#8ff;--border:#6b5a1d;--muted:#b9b4bd;--text:#dcdcdc;--sel:#00000080;

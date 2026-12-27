@@ -22,11 +22,7 @@ function select(button) {
 }
 for (const item of menu) {
   item.addEventListener('focus', () => select(item));
-  // Only a pointer that moves chooses, not a command that the page scrolls under a resting one. A tap is no move.
-  item.addEventListener('pointermove', event => {
-    if ((event.movementX || event.movementY) && !item.classList.contains('selected')) select(item);
-  });
-  item.addEventListener('click', () => select(item), true);
+  item.addEventListener('pointerenter', () => select(item));
 }
 // A command can be clicked as soon as it is seen: the menu is there at once then, and the button does what it says.
 gate.addEventListener('click', event => {
@@ -223,11 +219,13 @@ function endOpening() {
 // The game runs in a frame on this page: a browser leaves fullscreen when it opens another page.
 let game;
 let closed = Promise.resolve(); // once the game before is gone
-function loadGame(wait) {
+function loadGame(wait, query = location.search) {
   const frame = game = document.createElement('iframe');
   frame.id = 'game';
   frame.title = document.title;
-  frame.src = 'index.html' + location.search;
+  // Its page is in this one, so there is no second file to load. It has no address of its own: the frame says what comes after the ?.
+  frame.dataset.query = query;
+  frame.srcdoc = '<!doctype html>' + byId('game-page').innerHTML;
   if (wait) frame.dataset.wait = wait;
   frame.inert = !!wait;
   frame.onload = () => {
@@ -272,13 +270,21 @@ function closeGame() {
     frame.remove();
   })();
 }
+// For the page of the game, which cannot load itself again. In another language if one is named.
+function restartGame(language) {
+  const {wait, query} = game.dataset, all = new URLSearchParams(query);
+  if (language) all.set('language', language);
+  closeGame();
+  loadGame(wait, language ? '?' + all : query);
+}
 function showTitle() {
   stage = 'title';
   endOpening();
   closeGame();
   movie.muted = !!settings().muted;
   gate.hidden = false;
-  toTitle();
+  titleScreen.menu();
+  byId('play').focus();
   padHeld = ~0;
   watchPads();
 }
@@ -286,7 +292,6 @@ function showTitle() {
 const leave = byId('leave');
 window.addEventListener('popstate', event => {
   if (event.state === 'game') openGame();
-  else if (stage === 'title') return; // only another place on the page
   else if (byTouch && stage === 'game') {
     history.pushState('game', '');
     if (!leave.open) leave.showModal();
@@ -317,11 +322,6 @@ function playsHere() {
     return false;
   }
 }
-// The same button in the bar: the title comes back for it and ends as ever.
-byId('bar-play').onclick = () => {
-  toTitle();
-  byId('play').click();
-};
 byId('play-here').onclick = () => {
   try {
     localStorage.setItem(PLAYS_HERE, '1');
@@ -392,7 +392,7 @@ cinema.addEventListener('click', goOn);
 const search = byId('search');
 const topics = byId('topics');
 const article = guide.querySelector('article');
-const narrow = matchMedia('(max-width:700px),(max-height:540px)'); // the guide has no box of its own there (start.css)
+const narrow = matchMedia('(max-width:700px)');
 const scene = byId('scene');
 const markers = byId('markers');
 const copy = byId('copy');
@@ -507,13 +507,7 @@ function showTopic(i, read = false) {
   article.scrollTop = 0;
   if (read) {
     guide.classList.add('reading');
-    const button = topics.querySelector('[aria-current]');
-    if (narrow.matches) guide.scrollIntoView();
-    else if (button) {
-      // scrollIntoView would move the whole page as well.
-      const box = topics.getBoundingClientRect(), line = button.getBoundingClientRect();
-      topics.scrollTop += Math.min(0, line.top - box.top) + Math.max(0, line.bottom - box.bottom);
-    }
+    if (!narrow.matches) topics.querySelector('[aria-current]')?.scrollIntoView({block:'nearest'});
     article.focus({preventScroll:true});
   }
 }
@@ -559,7 +553,7 @@ byId('contents').onclick = () => {
 };
 byId('prev').onclick = () => showTopic(current - 1,true);
 byId('next').onclick = () => showTopic(current + 1,true);
-function setMode(useReference, read = true) {
+function setMode(useReference) {
   reference = useReference;
   guide.classList.toggle('reading', !reference);
   guide.classList.toggle('reference', reference);
@@ -568,55 +562,32 @@ function setMode(useReference, read = true) {
   search.hidden = !reference;
   search.value = '';
   findTopics();
-  if (!read) return;
   if (reference) search.focus();
   else article.focus({preventScroll:true});
 }
 byId('walkthrough').onclick = () => setMode(false);
 byId('reference').onclick = () => setMode(true);
-// It is brought as soon as the title is there, before anybody can scroll down to it. No connection: the next look tries again.
-let guideShown = false;
-async function showGuide() {
-  if (guideShown) return;
-  await loadGuide();
-  if (guideShown) return;
-  guideShown = walkthrough.length > 0;
-  setMode(false, false);
-  // Opened at #downloads: the lesson that came in above has moved it.
-  if (location.hash && stage === 'title') below.find(part => '#' + part.id === location.hash)?.scrollIntoView({behavior:'instant'});
-}
-// Fingers have a panel of their own, with the keys behind a button.
-const keysPanel = byId('keys-panel');
-if (byTouch) {
-  const change = text => {
-    const button = document.createElement('button');
-    button.type = 'button';
-    button.textContent = t(text);
-    return button;
-  };
-  const toKeys = change('Mouse and keys'), toTouch = change('Touch');
-  const touchPanel = gameTouch.panel(byId('controls'), toKeys, t('Controls'));
-  const show = keys => {
-    keysPanel.hidden = !keys;
-    touchPanel.hidden = keys;
-  };
-  toKeys.onclick = () => {
-    show(true);
-    toTouch.focus({preventScroll:true});
-    byId('controls').scrollIntoView();
-  };
-  toTouch.onclick = () => {
-    show(false);
-    toKeys.focus({preventScroll:true});
-    byId('controls').scrollIntoView();
-  };
-  keysPanel.querySelector('.panel-actions').append(toTouch);
-  show(false);
-}
-gameBindings.panel(keysPanel);
+byId('guide-open').onclick = () => {
+  const comes = loadGuide();
+  titleScreen.confirm(false, async () => {
+    await comes;
+    if (stage !== 'title' || document.querySelector('dialog[open]')) return;
+    guide.showModal();
+    setMode(false);
+  });
+};
+gameBindings.panel(byId('controls'));
+const toKeys = document.createElement('button');
+toKeys.textContent = t('Mouse and keys');
+const touchPanel = gameTouch.panel(document.body, toKeys);
+toKeys.onclick = () => {
+  touchPanel.close();
+  byId('controls').showModal();
+};
+byId('controls-open').onclick = () => titleScreen.confirm(false, () => (byTouch ? touchPanel : byId('controls')).showModal());
 // The finished apps lie in downloads/ beside the page (rebuild.sh links them there). The page asks for each, so that it
-// offers only what there is. A row that has its address in start.html is left as it is.
-const downloads = byId('downloads');
+// offers only what there is. A row that has its address in index.html is left as it is.
+const downloads = byId('downloads'), games = byId('games');
 async function findApp(row) {
   const about = row.querySelector('.about');
   try {
@@ -634,82 +605,24 @@ async function findApp(row) {
     about.textContent = t('No connection');
   }
 }
-function findApps() {
-  for (const row of downloads.querySelectorAll('[data-file]:not([href])')) findApp(row);
-}
-// ---- One page: the title, and under it what its commands lead to ----
-// The address stays as it is, so that Back leaves the page or the game and nothing else.
-const bar = byId('bar'), below = Array.from(bar.querySelectorAll('a[href]'), link => document.querySelector(link.hash)).slice(1);
-const away = () => scrollY > gate.clientHeight / 2; // the title is out of sight
-const rows = shelf => Array.from(shelf.querySelectorAll('a[href]'));
-function goTo(section) {
-  section.scrollIntoView();
-  // The arrows and Enter go on from there.
-  const first = section === guide ? guideShown && article : section.matches('.shelf') ? rows(section)[0] : null;
-  (first || section).focus({preventScroll:true});
-}
-// Back up, with the menu there at once.
-function toTitle(behavior = 'instant') {
-  scrollTo({top:0, behavior});
-  if (behavior === 'instant' || titleScreen.scene === 'title') titleScreen.menu();
-  select(byId('play'));
-  byId('play').focus({preventScroll:true});
-}
-for (const link of document.querySelectorAll('.option[href],#down')) link.onclick = event => {
-  if (event.metaKey || event.ctrlKey || event.shiftKey) return; // a tab of its own
-  event.preventDefault();
-  const section = document.querySelector(link.hash);
-  if (link.matches('.option')) titleScreen.confirm(false, () => goTo(section));
-  else goTo(section);
+byId('downloads-open').onclick = () => {
+  const found = Promise.all(Array.from(downloads.querySelectorAll('[data-file]:not([href])'), findApp));
+  titleScreen.confirm(false, async () => {
+    downloads.showModal();
+    await found;
+    if (document.activeElement === downloads.querySelector('.close')) stops(downloads)[0].focus();
+  });
 };
-bar.addEventListener('click', event => {
-  const link = event.target.closest('a');
-  if (!link || event.metaKey || event.ctrlKey || event.shiftKey) return;
-  event.preventDefault();
-  if (link.hash === '#gate') toTitle('auto');
-  else goTo(document.querySelector(link.hash));
-});
-// The bar marks where the page is. Chrome does that itself (scroll-target-group in start.css); it only has to be said too.
-const links = Array.from(bar.querySelectorAll('a'));
-function mark(current) {
-  for (const link of links) {
-    if (link === current) link.setAttribute('aria-current', 'true');
-    else link.removeAttribute('aria-current');
-  }
+byId('games-open').onclick = () => titleScreen.confirm(false, () => games.showModal());
+// In these two the arrows go from row to row, as in the menu. What the pointer is on is chosen too.
+function stops(shelf) {
+  return Array.from(shelf.querySelectorAll('a[href],.close'));
 }
-if (CSS.supports('scroll-target-group', 'auto')) {
-  const say = () => mark(bar.querySelector('a:target-current'));
-  say();
-  // After a jump the mark has moved only when the next picture is drawn.
-  document.addEventListener('scrollend', () => requestAnimationFrame(() => requestAnimationFrame(say)));
-} else {
-  const middle = new IntersectionObserver(entries => {
-    const entry = entries.findLast(one => one.isIntersecting);
-    if (!entry) return;
-    const current = links.find(link => link.hash === '#' + entry.target.id);
-    for (const link of links) link.classList.toggle('target-current', link === current);
-    mark(current);
-  }, {rootMargin:'-50% 0px'});
-  for (const part of [gate, ...below]) middle.observe(part);
+function moveStop(shelf, step) {
+  const all = stops(shelf);
+  all[(all.indexOf(document.activeElement) + step + all.length) % all.length].focus();
 }
-new IntersectionObserver(entries => {
-  if (entries.at(-1).isIntersecting) findApps();
-}, {rootMargin:'50%'}).observe(downloads);
-new IntersectionObserver(entries => {
-  if (entries.at(-1).isIntersecting) showGuide();
-}).observe(guide);
-const soon = globalThis.requestIdleCallback || (work => setTimeout(work, 200));
-const ready = () => soon(showGuide);
-if (document.readyState === 'complete') ready();
-else addEventListener('load', ready, {once:true});
-
-// From row to row in a list, as in the menu. False where there is no further row, or none is chosen.
-function moveRow(step) {
-  const shelf = document.activeElement.closest('.shelf a')?.closest('.shelf');
-  const next = shelf && rows(shelf)[rows(shelf).indexOf(document.activeElement) + step];
-  next?.focus();
-  return !!next;
-}
+for (const row of document.querySelectorAll('.shelf a')) row.addEventListener('pointerenter', () => row.focus());
 for (const dialog of document.querySelectorAll('dialog')) {
   dialog.querySelector('.close').onclick = () => dialog.close();
   dialog.addEventListener('click', event => {
@@ -741,21 +654,18 @@ document.addEventListener('keydown', event => {
   const down = event.key === 'ArrowDown' || does('down'), up = event.key === 'ArrowUp' || does('up');
   const confirm = event.key === 'Enter' || does('confirm');
   if (modal) {
-    if (does('cancel') || does('escape')) modal.close();
-    return;
-  }
-  // Below the title the keys are the browser's own, but for these.
-  if (away() || event.target.closest('#bar')) {
-    if (event.target.closest('input,select')) return;
-    if (event.target.closest('#guide') && (!narrow.matches || guide.classList.contains('reading'))) {
+    if (modal.classList.contains('shelf') && (up || down || confirm)) {
+      // The Enter that opened the panel may still be held, and its repeats choose nothing.
+      event.preventDefault();
+      if (up || down) moveStop(modal, down ? 1 : -1);
+      else if (!event.repeat) document.activeElement.click();
+      return;
+    }
+    if (modal === guide && event.target !== search && (!narrow.matches || guide.classList.contains('reading'))) {
       if (event.key === 'ArrowLeft') byId('prev').click();
       if (event.key === 'ArrowRight') byId('next').click();
     }
-    if ((up || down) && moveRow(down ? 1 : -1)) event.preventDefault();
-    else if (does('cancel') || does('escape')) {
-      event.preventDefault();
-      toTitle('auto');
-    }
+    if ((does('cancel') || does('escape')) && event.target !== search) modal.close();
     return;
   }
   if (titleScreen.scene !== 'menu') {
@@ -807,18 +717,14 @@ function pressPad(buttons) {
   if (stage !== 'title') return;
   const modal = document.querySelector('dialog[open]');
   if (modal) {
+    if (modal === guide && buttons & LEFT) byId('prev').click();
+    if (modal === guide && buttons & RIGHT) byId('next').click();
+    if (modal === guide && buttons & (UP | DOWN)) article.scrollBy({top:buttons & UP ? -120 : 120, behavior:'smooth'});
+    if (modal.classList.contains('shelf')) {
+      if (buttons & (UP | DOWN)) moveStop(modal, buttons & DOWN ? 1 : -1);
+      else if (buttons & (CIRCLE | START)) return document.activeElement.click();
+    }
     if (buttons & CROSS) modal.close();
-    return;
-  }
-  if (away()) {
-    const reading = guide.contains(document.activeElement), step = buttons & UP ? -1 : 1;
-    if (buttons & CROSS) toTitle('auto');
-    else if (buttons & (UP | DOWN)) {
-      if (moveRow(step)) return;
-      const inBox = reading && !narrow.matches && (step < 0 ? article.scrollTop > 0 : article.scrollTop + article.clientHeight < article.scrollHeight - 1);
-      (inBox ? article : window).scrollBy({top:step * innerHeight * .3, behavior:'smooth'});
-    } else if (reading && buttons & (LEFT | RIGHT)) byId(buttons & LEFT ? 'prev' : 'next').click();
-    else if (buttons & (CIRCLE | START) && document.activeElement.matches('main :is(a,button)')) document.activeElement.click();
     return;
   }
   if (titleScreen.scene !== 'menu') return titleScreen.open();

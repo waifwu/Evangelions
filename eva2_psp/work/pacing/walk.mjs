@@ -17,7 +17,7 @@ const browser = await chromium.launchPersistentContext(profile, { channel: 'chro
   args: ['--autoplay-policy=no-user-gesture-required', '--mute-audio'] });
 const page = browser.pages()[0] || await browser.newPage();
 page.on('pageerror', e => console.log('pageerror', e.message));
-await page.goto(`http://127.0.0.1:${port}/index.html?` + query);
+await page.goto(`http://127.0.0.1:${port}/index.html?direct&` + query);
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 const P = 0x08804000;
 const read = async label => {

@@ -26,13 +26,13 @@ button:active:not(:disabled){filter:brightness(.8)}
 :focus-visible{outline:2px solid #99eeff;outline-offset:-3px}
 button svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round}
 
-/* The first screen of the page is the PS2 title screen. svh, or it would grow and shrink while a phone scrolls. --u and --v are the width and height of one of its 512 x 448 pixels on a 4:3 picture that
+/* The PS2 title screen. --u and --v are the width and height of one of its 512 x 448 pixels on a 4:3 picture that
    fits the window; title.js puts everything in its place with them. */
 #gate{
-  --u:min(100vw/512,100svh/384);
+  --u:min(100vw/512,100dvh/384);
   --v:calc(var(--u)*6/7);
   --size:1;
-  position:relative;isolation:isolate;height:100svh;overflow:hidden;overflow:clip;cursor:default;
+  position:relative;isolation:isolate;height:100dvh;overflow:hidden;overflow:clip;cursor:default;
   background:linear-gradient(125deg,#000 12%,#00113f 45%,#0036d8)
 }
 #smoke{position:absolute;inset:0;width:100%;height:100%;visibility:hidden}
@@ -43,7 +43,7 @@ button svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8
 }
 /* In a window taller than it is wide the words are larger, and the places are in title.js. */
 @media(max-aspect-ratio:4/5){
-  #gate{--u:min(100vw/320,100svh/480);--size:1.4}
+  #gate{--u:min(100vw/320,100dvh/480);--size:1.4}
   #stage{width:calc(var(--u)*320);height:calc(var(--v)*560)}
 }
 #stage>:not(canvas),.option,#any,h1 img{position:absolute;left:0;top:0;transform-origin:0 0}
@@ -59,17 +59,16 @@ button svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8
 .option svg{opacity:.6}
 .option.selected svg{opacity:1}
 .option:focus-visible{outline:none}
-#ring{position:fixed;left:50%;top:50%;translate:-50% -50%;pointer-events:none}
+#ring{position:fixed;left:50%;top:50%;translate:-50% -50%;width:100vw;height:100dvh;pointer-events:none}
 h1{pointer-events:none}
 h1 img{width:calc(var(--u)*480);height:calc(var(--v)*168);max-width:none}
 h1 img[alt=""]{opacity:.25}
 .tools{position:absolute;right:max(1%,env(safe-area-inset-right));top:max(1%,env(safe-area-inset-top));display:flex}
 .tool{width:44px;height:44px;display:grid;place-items:center;color:#cee3ff}
-.tool:is(.tools *,#down){color:#ffffffa6}
-#down{position:absolute;left:50%;bottom:max(1%,env(safe-area-inset-bottom));translate:-50%}
-#down svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.8}
+.tools .tool{color:#ffffffa6}
 #language{width:auto;padding:0 10px;font-size:14px}
-.tool:is(.tools *,#down):is(:hover,:focus-visible){color:#fff}
+.tool:hover,.tools .tool:hover,.tools .tool:focus-visible{color:#fff}
+.tool:not(.tools *):hover,.tool:not(.tools *):focus-visible{background:#3465ad66}
 #curtain{position:absolute;inset:0;background:#000;pointer-events:none}
 noscript{position:absolute;inset:auto 0 12%;text-align:center}
 @media(prefers-reduced-motion:reduce){
@@ -122,58 +121,27 @@ video{display:block;width:100%;height:100%;object-fit:fill}
   }
 }
 
+/* Gold rules and navy panels follow the in-game system menu. */
 body:has(dialog[open]){overflow:hidden}
-dialog{padding:0;max-width:none}
+dialog{
+  padding:0;max-width:none;max-height:none;width:min(1120px,94vw);height:min(850px,94dvh);
+  color:white;border:1px solid #b39446;background:#040e29
+}
 dialog[open]{display:flex;flex-direction:column}
-
-/* Under the title: a bar that stays at the top, and the screens the menu leads to, one after the other. They go with the
-   title when the opening or the game takes the window. */
-:root{
-  --bar:52px;
-  --side:max(16px,env(safe-area-inset-left),env(safe-area-inset-right),(100% - 1120px)/2);
-  scroll-padding-top:calc(var(--bar) + env(safe-area-inset-top));scrollbar-color:#8d7a3a #000
-}
-/* Not before the guide is in its place: a page opened at #downloads would still be gliding while that moves it. */
-@media(prefers-reduced-motion:no-preference){:root:has(#topics button){scroll-behavior:smooth}}
-#gate[hidden]~*{display:none!important}
-main>[tabindex]:focus{outline:none}
-#bar{
-  position:sticky;top:0;z-index:3;display:flex;align-items:center;height:calc(var(--bar) + env(safe-area-inset-top));
-  padding:env(safe-area-inset-top) var(--side) 0;background:#0b090c;box-shadow:inset 0 -2px #ffa200;scroll-target-group:auto
-}
-#bar a{display:grid;place-items:center;height:100%;padding:0 14px;font-size:15px;line-height:1.15;text-align:center;text-wrap:balance;text-decoration:none;color:#dcdcdc}
-#bar a:hover{color:#fff}
-#bar a:has(img){flex:none;margin-right:auto;padding:0}
-#bar img{display:block;width:120px;height:42px}
-/* In one rule with :is(), because a browser that does not know :target-current would drop the whole of it. */
-#bar a:not(:has(img)):is(:target-current,.target-current){color:#fff;box-shadow:inset 0 -5px #ff0}
-#bar button{margin-left:14px;height:34px;font-size:15px}
-@media(max-width:760px){
-  #bar a:has(img){display:none}
-  /* Two words stand on two lines, so that all of it fits a small phone. */
-  #bar{justify-content:space-between;padding-inline:max(8px,env(safe-area-inset-left),env(safe-area-inset-right))}
-  #bar a{padding:0 5px;font-size:13px}
-  #bar button{margin-left:4px;padding:0 9px 0 17px;font-size:13px;line-height:1.15;white-space:normal}
-  :lang(ja) #bar :is(button,[href="#guide"]){white-space:nowrap}
-}
-@media(max-width:350px){#bar :is(a,button){font-size:12px}#bar a{padding:0 3px}}
-.touch #bar button{height:44px}
-
-/* Gold rules and navy boxes follow the in-game system menu. */
-#guide{--high:clamp(480px,100svh - var(--bar) - 84px,850px);padding-bottom:26px;background:#040e29}
-#guide header{display:flex;align-items:center;gap:20px;min-height:58px;padding:6px var(--side);background:#020719;border-bottom:2px solid var(--gold)}
-.modes,.paging{display:flex;align-items:center}
+dialog::backdrop{background:#000418bc}
+dialog header,.modes,.paging{display:flex;align-items:center}
+dialog header{flex:none;gap:20px;background:#020719;padding:6px 10px 6px 24px;border-bottom:2px solid var(--gold)}
 h2{font:italic bold 30px/1 var(--serif);color:var(--gold);margin-right:auto}
 .modes button,.paging button,#contents{min-height:44px;padding:0 16px;font-size:16px;font-weight:bold}
 .modes button{color:#b5c5e1}
 .modes [aria-pressed=true]{color:white;box-shadow:inset 0 -3px #77eeff}
 .modes button:hover,.paging button:enabled:hover,#contents:hover,.index button:hover{background:#1d3867}
-.reader{display:grid;grid-template-columns:26% 1fr;height:var(--high);margin-inline:var(--side);border:solid var(--line);border-width:0 1px 1px}
+.reader{display:grid;grid-template-columns:26% 1fr;min-height:0;flex:1}
 .library,.chapter{display:flex;flex-direction:column;min-height:0;min-width:0}
 .library{border-right:1px solid var(--line);background:#02091b}
 input{margin:18px 16px 4px;min-width:0;min-height:44px;padding:0 10px;background:#111f40;border:1px solid #657da7;border-radius:0}
 input::placeholder{color:#b7c6e5}
-.index,article{overflow-y:auto;scrollbar-color:#647ca9 #020719;scrollbar-width:thin}
+.index,article{overflow-y:auto;overscroll-behavior:contain;scrollbar-color:#647ca9 #020719;scrollbar-width:thin}
 .index{padding-bottom:16px}
 .index h3{color:var(--gold);margin:17px 17px 5px;font:italic bold 21px var(--serif)}
 .index button{display:flex;width:100%;align-items:baseline;min-height:44px;padding:11px 17px;gap:12px;font-size:16px;line-height:1.35;text-align:left}
@@ -185,7 +153,7 @@ article{flex:1;padding:18px clamp(14px,2.4vw,36px)}
 article:focus-visible{outline:0}
 article:focus-visible #topic-title{color:#c8f6ff}
 #topic-title{font:bold clamp(26px,2.6vw,40px)/1.05 var(--serif);margin:0 auto 14px;letter-spacing:-.025em}
-#scene,#guide:not(.reference) #topic-title,#guide:not(.reference) #copy{width:min(100%,max(490px,calc((var(--high) - 272px)*1.766)));margin-inline:auto}
+#scene,#guide:not(.reference) #topic-title,#guide:not(.reference) #copy{width:min(100%,max(490px,calc((94dvh - 330px)*1.766)));margin-inline:auto}
 #scene{position:relative;aspect-ratio:480/272;background:black;outline:1px solid #6889af}
 /* Some of the pictures were cut out of the page with the round corners of a window; what shone through there is cut off. */
 #scene img{display:block;width:100%;height:100%;clip-path:inset(0 round .8%)}
@@ -211,22 +179,12 @@ tbody th{font-weight:bold}
   table:has(th:nth-child(3)) tr{border-bottom:1px solid var(--line);padding:12px 0}
   table:has(th:nth-child(3)) tr :nth-child(2)::before{content:attr(data-column) " "}
 }
-/* The panels of look.css, as wide as the page */
-body main .panel.panel{max-width:none;max-height:none;box-shadow:none;padding-bottom:44px}
-main #touch-panel.panel{width:auto}
-main .panel-title{padding-right:var(--side)}
-main .panel-title span{padding-right:0}
-main #controls .keys{overflow:visible;padding:20px var(--side) 0}
-main #controls .panel-actions{padding:14px var(--side) 0}
-/* The lists to choose from: the apps and the other games */
-.shelf ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:6px 20px;margin:0;padding:22px var(--side) 0;list-style:none}
-#games ul{grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr))}
-/* The end of the page: these two together fill the window, so that each can come up to the bar */
-main #downloads{min-height:45svh}
-main #games{min-height:55svh;padding-bottom:calc(44px + env(safe-area-inset-bottom))}
-.shelf a{display:flex;align-items:center;gap:16px;min-height:84px;padding:7px 12px;border:1.5px solid transparent;border-radius:3px;color:#dcdcdc;font-size:14px;text-decoration:none;text-shadow:1px 1px 0 #000}
+/* The panels with a list to choose from: the apps and the other games */
+.panel.shelf{width:min(540px,100%)}
+.shelf ul{min-height:0;margin:0;padding:8px 16px 0;list-style:none;overflow-y:auto;overscroll-behavior:contain;scrollbar-color:#8d7a3a #0000;scrollbar-width:thin}
+.shelf a{display:flex;align-items:center;gap:16px;min-height:72px;padding:7px 12px;border:1.5px solid transparent;border-radius:3px;color:#dcdcdc;font-size:14px;text-decoration:none;text-shadow:1px 1px 0 #000}
 .shelf a:not([href]){opacity:.55}
-.shelf a[href]:is(:hover,:focus-visible){outline:none;border-color:#fff;background:#000000a0;box-shadow:0 0 7px 1px var(--glow)}
+.shelf a:focus{outline:none;border-color:#fff;background:#000000a0;box-shadow:0 0 7px 1px var(--glow)}
 .shelf a>span{flex:1;display:grid;gap:1px;min-width:0}
 .shelf b{font-size:18px;line-height:1.3;color:#fff}
 .shelf small{font-size:13px;color:var(--accent)}
@@ -236,28 +194,42 @@ main #games{min-height:55svh;padding-bottom:calc(44px + env(safe-area-inset-bott
 .shelf svg.face{padding:9px}
 .shelf .go{flex:none;width:22px;height:22px;color:var(--yellow)}
 .shelf a:not([href]) .go{visibility:hidden}
-.shelf>p{max-width:calc(70ch + 2*var(--side));padding:16px var(--side) 0;font-size:15px;line-height:1.45;color:#dcdcdc;text-shadow:1px 1px 0 #000}
-@media(max-width:480px){.shelf ul{padding-inline:max(4px,var(--side) - 12px)}}
+.shelf>p{padding:12px 28px 0;font-size:14px;line-height:1.45;color:#dcdcdc;text-shadow:1px 1px 0 #000}
+@media(max-width:480px){
+  .shelf ul{padding-inline:10px}
+  .shelf a{gap:12px;padding-inline:9px}
+  .shelf b{font-size:16px}
+  .shelf .face{width:48px;height:48px}
+  .shelf>p{padding-inline:20px}
+}
+@media(max-height:540px){
+  .shelf a{min-height:0;padding-block:2px;line-height:1.3}
+  .shelf .face{width:48px;height:48px}
+  .shelf>p{padding-top:8px}
+}
 .paging{border-top:1px solid var(--line);padding:4px 12px;justify-content:space-between}
 .paging button,#contents{color:var(--gold)}
 #count{color:#d6e7ff;font-variant-numeric:tabular-nums}
 #contents{display:none}
-/* Too small for a box that scrolls in the page: one column, as long as it is. (narrow in start.js) */
-@media(max-width:700px),(max-height:540px){
-  .reader{display:block;height:auto;margin:0;border:0}
-  .chapter{align-items:stretch}
-  #guide{--high:calc(100svh - var(--bar) + 252px);padding-bottom:0}
+@media(max-width:700px){
+  #guide{width:100%;height:100dvh;border:none}
+  .reader{display:flex}
+  .library,.chapter{flex:1}
   #guide:not(.reading) .chapter,#guide.reading .library{display:none}
-  .index,article{overflow:visible}
-  #contents{display:block;align-self:flex-start;margin-left:max(0px,var(--side) - 16px)}
-  article,.reference article{padding:4px var(--side) 18px}
-  #guide header{flex-wrap:wrap;gap:0 20px}
-  #guide h2{padding-top:6px}
-  .modes{margin-left:-10px}
+  #contents{display:block;align-self:flex-start}
+  article,.reference article{padding:4px 16px 18px}
+  dialog header{padding:4px 6px 4px 16px;gap:0}
+  #guide h2{position:absolute;clip-path:inset(100%)}
+  .modes{margin-right:auto}
   .modes button,.paging button{font-size:15px;padding:0 10px}
-  .paging{padding:4px max(6px,var(--side) - 10px)}
-  .library{border:0;padding-inline:max(0px,var(--side) - 17px)}
+  .paging{padding:4px 6px max(4px,env(safe-area-inset-bottom))}
   #markers .pin{font-size:clamp(11px,3vw,15px)}
+}
+@media(max-height:540px){
+  dialog header{padding-block:0}
+  .paging{padding-block:0}
+  #guide{width:100%;height:100dvh}
+  #guide:not(.reference) article{padding-top:6px}
 }
 @media(max-width:420px) and (max-height:660px){
   #copy p{font-size:15px;line-height:1.35;margin-top:10px}

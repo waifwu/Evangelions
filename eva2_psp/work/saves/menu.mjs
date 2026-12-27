@@ -96,7 +96,7 @@ const start = async () => {
   const page = await browser.newPage();
   page.on('console', m => { if (/^saves:/.test(m.text())) console.log(m.text()); });
   page.on('pageerror', e => console.log(e.message));
-  await page.goto(SITE + 'index.html?timer&fps=60');
+  await page.goto(SITE + 'index.html?direct&timer&fps=60');
   assert(await page.evaluate(async () => {
     // Select opens the title's menu and does nothing in it. Enter would choose there if it comes too late.
     for (let i = 0; i < 100 && T.screen().id !== 'title'; ++i) { if (T.screen().id) await T.tap('KeyO'); await T.sleep(250); }

@@ -42,7 +42,7 @@ const open = async (before, site = SITE) => {
   page.on('console', m => { if (/^saves:/.test(m.text())) warnings.push(m.text()); });
   page.on('pageerror', e => warnings.push(e.message));
   if (before) await page.addInitScript(before);
-  await page.goto(site + 'index.html');
+  await page.goto(site + 'index.html?direct');
   await page.waitForFunction(() => window.loaded, null, { timeout: 30000 });
   return page;
 };

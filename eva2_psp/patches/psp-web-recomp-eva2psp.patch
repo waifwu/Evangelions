@@ -22,7 +22,7 @@ index ba26035..ed7464f 100644
  ## Legal
  
 diff --git a/docs/internals.md b/docs/internals.md
-index 9007ab9..35821fd 100644
+index 9007ab9..77d586b 100644
 --- a/docs/internals.md
 +++ b/docs/internals.md
 @@ -10,16 +10,16 @@ This is the part of the documentation for working on the code: where things live
@@ -45,7 +45,7 @@ index 9007ab9..35821fd 100644
  
  The scripts each do one step, and `scripts/port.sh` chains them:
  
-@@ -54,22 +54,32 @@ To get to a later level without playing there, run the native runner on a copy o
+@@ -54,21 +54,31 @@ To get to a later level without playing there, run the native runner on a copy o
  
  `PSPWEB_PASS_FRAME=n` lists the extra GL passes of frame n: stencil and alpha syncing, pixel format reinterpretation and feedback copies. `PSPWEB_GE_PROFILE=1` times the GE's sections and breaks drawn pixels down by render target. `PSPWEB_NO_FLIP_THROTTLE=1` disables the frame swap throttle described below.
  
@@ -69,17 +69,17 @@ index 9007ab9..35821fd 100644
 +
  **The GE thread.** `sceGeListEnQueue` queues the list for the worker and returns; `sceGeListSync` and `sceGeDrawSync` block the guest thread, and while the guest waits the kernel lets real time pass instead of skipping ahead. The per-frame reset, presenting and resolution changes are queued too, so they stay in order with the lists. In the browser the main thread must not wait for the worker while it creates its WebGL context, because browsers need the main thread to answer during that step; the worker starts in the background and work queued meanwhile runs once it is ready.
  
- **Uploads.** Firefox re-validates a whole index buffer after any change to it, so each draw gets a small index buffer from a rotating pool. Vertex data is re-specified for every draw, which mobile drivers handle far better than writes into a buffer the GPU may still be reading.
- 
+-**Uploads.** Firefox re-validates a whole index buffer after any change to it, so each draw gets a small index buffer from a rotating pool. Vertex data is re-specified for every draw, which mobile drivers handle far better than writes into a buffer the GPU may still be reading.
++**Uploads.** Firefox re-validates a whole index buffer after any change to it, so each draw gets a small index buffer from a rotating pool. Vertex data is re-specified for every draw, which mobile drivers handle far better than writes into a buffer the GPU may still be reading. One ring buffer for a whole frame was tried on 26 December 2026: with ANGLE on Metal every write into it waited for the GPU, 28 ms a picture instead of 1.3.
++
 +**Reverb.** `reverb.hpp` is the PlayStation's reverb, which the PSP's sound library took over with its presets. It runs at half the output rate in floating point, with a filter for the change of rate that the PSP leaves out. `scripts/test_reverb.cpp` compares it with the documented formula and with a recording of a real PSP.
 +
 +**Saves.** The page keeps `PSP/SAVEDATA` in IndexedDB itself, in the form of Emscripten's IDBFS. IDBFS makes the storage a copy of the page's folder, which loses saves as soon as a second tab is open. `storeSaves` in `shell.html` writes only what this page changed, as soon as the game has saved, and `readSaves` takes over what another tab wrote. `Module.pspSavesStored` is done once nothing is left to store, also not what came meanwhile; code that takes the page down should wait for it. What fails is tried once more with a new connection; if that fails too, the page tells the player, and `beforeunload` asks as long as a save is not stored.
 +
 +**Messages.** `sceUtilityMsgDialogInitStart` hands the game's text to `Module.pspMessage` in `shell.html`, which shows it with Yes and No or with OK. The dialog's status stays at "visible" until the page calls `_pspweb_message_choice` with the PSP's number for the button. The page's own messages go through the same queue (`ask`). Keys and gamepads answer both these and the list of saves in one place, `press`, as buttons of the PSP; `window.gameControls` says which of them confirm and cancel. The native runner answers yes.
-+
+ 
  ## Changes to PSPRecomp
  
- `patches/` holds five commits on top of PSPRecomp, each with a description: a code generation loop on `jal` to import stubs, jumps to targets that are not translation unit entries, VFPU register numbers produced by data decoded as code, the `addi` instruction, the 16 KiB scratchpad at 0x00010000, functions only reachable through pointers (found by their prologue after a previous `jr ra`), and several VFPU instructions that were rejected before.
 diff --git a/profile/CMakeLists.txt b/profile/CMakeLists.txt
 index 95199e7..02f6d60 100644
 --- a/profile/CMakeLists.txt
@@ -513,10 +513,18 @@ index 0000000..7e691de
 +
 +} // namespace pspweb
 diff --git a/profile/host/ge.cpp b/profile/host/ge.cpp
-index 133bb23..4910f9b 100644
+index 133bb23..dbc13eb 100644
 --- a/profile/host/ge.cpp
 +++ b/profile/host/ge.cpp
-@@ -25,7 +25,7 @@ namespace {
+@@ -9,6 +9,7 @@
+ #include <bit>
+ #include <chrono>
+ #include <cmath>
++#include <cstddef>
+ #include <cstdlib>
+ #include <cstring>
+ #include <iostream>
+@@ -25,7 +26,7 @@ namespace {
  enum : std::uint32_t {
      kNop = 0x00, kVaddr = 0x01, kIaddr = 0x02, kPrim = 0x04, kJump = 0x08, kCall = 0x0A, kRet = 0x0B,
      kEnd = 0x0C, kSignal = 0x0E, kFinish = 0x0F, kBase = 0x10, kVertexType = 0x12, kOffsetAddr = 0x13, kOrigin = 0x14,
@@ -525,7 +533,7 @@ index 133bb23..4910f9b 100644
      kBlendEnable = 0x21, kAlphaTestEnable = 0x22, kZTestEnable = 0x23,
      kBoneMatrixNumber = 0x2A, kBoneMatrixData = 0x2B, kMorphWeight0 = 0x2C,
      kWorldMatrixNumber = 0x3A, kWorldMatrixData = 0x3B, kViewMatrixNumber = 0x3C, kViewMatrixData = 0x3D,
-@@ -34,8 +34,9 @@ enum : std::uint32_t {
+@@ -34,8 +35,9 @@ enum : std::uint32_t {
      kViewportXCenter = 0x45, kViewportYCenter = 0x46, kViewportZCenter = 0x47,
      kTexScaleU = 0x48, kTexScaleV = 0x49, kTexOffsetU = 0x4A, kTexOffsetV = 0x4B,
      kOffsetX = 0x4C, kOffsetY = 0x4D, kShadeMode = 0x50, kMaterialUpdate = 0x53,
@@ -537,7 +545,7 @@ index 133bb23..4910f9b 100644
      kLightAtt0 = 0x7B, kLightColor0 = 0x8F, kCull = 0x9B,
      kFrameBufPtr = 0x9C, kFrameBufWidth = 0x9D, kZBufPtr = 0x9E, kZBufWidth = 0x9F,
      kTexAddr0 = 0xA0, kTexBufWidth0 = 0xA8, kClutAddr = 0xB0, kClutAddrUpper = 0xB1,
-@@ -49,6 +50,7 @@ enum : std::uint32_t {
+@@ -49,6 +51,7 @@ enum : std::uint32_t {
  };
  
  constexpr std::uint32_t kVramBase = 0x04000000u;
@@ -545,7 +553,7 @@ index 133bb23..4910f9b 100644
  
  inline std::uint8_t expand5(std::uint32_t v) { return static_cast<std::uint8_t>((v << 3) | (v >> 2)); }
  inline std::uint8_t expand6(std::uint32_t v) { return static_cast<std::uint8_t>((v << 2) | (v >> 4)); }
-@@ -67,11 +69,71 @@ inline std::uint32_t decode16(std::uint32_t v, std::uint32_t format) {
+@@ -67,11 +70,71 @@ inline std::uint32_t decode16(std::uint32_t v, std::uint32_t format) {
      }
  }
  
@@ -618,14 +626,17 @@ index 133bb23..4910f9b 100644
      for (; i + 8u <= length; i += 8u) {
          std::uint64_t word;
          std::memcpy(&word, data + i, 8u);
-@@ -193,6 +255,19 @@ std::uint32_t Ge::relative_address(std::uint32_t data) const {
+@@ -193,6 +256,22 @@ std::uint32_t Ge::relative_address(std::uint32_t data) const {
  }
  
  bool Ge::run_list(std::uint32_t start, std::uint32_t stall) {
 +    if (!between_replay_) {
 +        ++stats_.lists;
 +        if (between_on_) {
-+            if (between_cur_.runs.empty()) between_cur_.start = between_state();
++            if (between_cur_.runs.empty()) {
++                between_cur_.start = between_state();
++                between_cur_.epoch = texture_epoch_;
++            }
 +            between_cur_.runs.emplace_back(start, stall);
 +        }
 +    }
@@ -638,7 +649,7 @@ index 133bb23..4910f9b 100644
      const double started = g_list_timing ? now_ms() : 0.0;
      struct Timer {
          Stats &stats;
-@@ -201,10 +276,9 @@ bool Ge::run_list(std::uint32_t start, std::uint32_t stall) {
+@@ -201,10 +280,9 @@ bool Ge::run_list(std::uint32_t start, std::uint32_t stall) {
              if (g_list_timing) stats.nanoseconds += static_cast<std::uint64_t>((now_ms() - start) * 1e6);
          }
      } timer{stats_, started};
@@ -651,7 +662,7 @@ index 133bb23..4910f9b 100644
      // Commands are read through a raw pointer to the current 4 KiB page.
      const std::uint8_t *page = nullptr;
      std::uint32_t page_start = 1u;
-@@ -223,7 +297,7 @@ bool Ge::run_list(std::uint32_t start, std::uint32_t stall) {
+@@ -223,7 +301,7 @@ bool Ge::run_list(std::uint32_t start, std::uint32_t stall) {
              if ((previous >> 24u) == kSignal) {
                  const std::uint32_t behaviour = (previous >> 16u) & 0xFFu;
                  if (behaviour == 8u) sync_barrier_ = true;
@@ -660,7 +671,7 @@ index 133bb23..4910f9b 100644
                  previous = op;
                  continue;
              }
-@@ -233,12 +307,17 @@ bool Ge::run_list(std::uint32_t start, std::uint32_t stall) {
+@@ -233,12 +311,17 @@ bool Ge::run_list(std::uint32_t start, std::uint32_t stall) {
                      previous = op;
                      continue;
                  }
@@ -679,7 +690,7 @@ index 133bb23..4910f9b 100644
      }
      return true;
  }
-@@ -304,12 +383,15 @@ void Ge::execute(std::uint32_t op) {
+@@ -304,12 +387,15 @@ void Ge::execute(std::uint32_t op) {
          break;
      default:
          if (cmd < kMorphWeight0 || cmd >= kMorphWeight0 + 8u) state_dirty_ = true;
@@ -697,7 +708,16 @@ index 133bb23..4910f9b 100644
  }
  
  std::vector<std::uint32_t> Ge::save_context() const {
-@@ -544,6 +626,7 @@ void Ge::decode_vertex(std::uint32_t address, ClipVertex &out) const {
+@@ -383,7 +469,7 @@ void Ge::compute_layout() {
+     layout_ = l;
+ }
+ 
+-void Ge::decode_vertex(std::uint32_t address, ClipVertex &out) const {
++void Ge::decode_vertex(std::uint32_t address, ClipVertex &out, float *placed) const {
+     const Layout &l = layout_;
+     float pos[3] = {0, 0, 0}, nrm[3] = {0, 0, 1}, uv[2] = {0, 0}, col[4] = {0, 0, 0, 0};
+     float weights[8] = {0, 0, 0, 0, 0, 0, 0, 0};
+@@ -544,6 +630,7 @@ void Ge::decode_vertex(std::uint32_t address, ClipVertex &out) const {
          std::memcpy(normal, skinned_n, sizeof normal);
      }
  
@@ -705,7 +725,14 @@ index 133bb23..4910f9b 100644
      if (use_wvp_) {
          out.cx = model[0] * wvp_[0] + model[1] * wvp_[4] + model[2] * wvp_[8] + wvp_[12];
          out.cy = model[0] * wvp_[1] + model[1] * wvp_[5] + model[2] * wvp_[9] + wvp_[13];
-@@ -570,7 +653,18 @@ void Ge::decode_vertex(std::uint32_t address, ClipVertex &out) const {
+@@ -564,13 +651,25 @@ void Ge::decode_vertex(std::uint32_t address, ClipVertex &out) const {
+     const std::uint32_t mapping = regs_[kTexMapMode] & 3u;
+     float world[3], world_n[3] = {0, 0, 1};
+     transform43(world_, model, world);
++    if (placed != nullptr) std::memcpy(placed, world, sizeof world);
+     if (lighting || mapping >= 2u) rotate43(world_, normal, world_n);
+     out.cx = world[0] * pv_[0] + world[1] * pv_[4] + world[2] * pv_[8] + pv_[12];
+     out.cy = world[0] * pv_[1] + world[1] * pv_[5] + world[2] * pv_[9] + pv_[13];
      out.cz = world[0] * pv_[2] + world[1] * pv_[6] + world[2] * pv_[10] + pv_[14];
      out.cw = world[0] * pv_[3] + world[1] * pv_[7] + world[2] * pv_[11] + pv_[15];
  
@@ -725,7 +752,7 @@ index 133bb23..4910f9b 100644
      out.r = col[0];
      out.g = col[1];
      out.b = col[2];
-@@ -607,6 +701,10 @@ void Ge::build_light_setup() {
+@@ -607,6 +706,10 @@ void Ge::build_light_setup() {
      l.update = regs_[kMaterialUpdate];
      color24(regs_[kMaterialAmbient], l.mat_ambient);
      color24(regs_[kMaterialDiffuse], l.mat_diffuse);
@@ -736,7 +763,7 @@ index 133bb23..4910f9b 100644
      color24(regs_[kMaterialEmissive], l.emissive);
      color24(regs_[kAmbientColor], l.global);
      l.alpha = static_cast<float>(regs_[kMaterialAlpha] & 0xFFu);
-@@ -616,6 +714,9 @@ void Ge::build_light_setup() {
+@@ -616,6 +719,9 @@ void Ge::build_light_setup() {
          if ((regs_[kLightEnable0 + i] & 1u) == 0u) continue;
          LightSetup::Light &light = l.lights[l.count++];
          light.type = (regs_[kLightType0 + i] >> 8u) & 3u;
@@ -746,7 +773,7 @@ index 133bb23..4910f9b 100644
          for (std::uint32_t k = 0; k < 3u; ++k) {
              light.pos[k] = cmd_float(regs_[kLightPos0 + i * 3u + k]);
              light.att[k] = cmd_float(regs_[kLightAtt0 + i * 3u + k]);
-@@ -623,13 +724,18 @@ void Ge::build_light_setup() {
+@@ -623,13 +729,18 @@ void Ge::build_light_setup() {
          if (light.type == 0u) { // directional: normalise once
              const float len = std::sqrt(light.pos[0] * light.pos[0] + light.pos[1] * light.pos[1] + light.pos[2] * light.pos[2]);
              if (len > 0.0f) for (float &c : light.pos) c /= len;
@@ -765,7 +792,7 @@ index 133bb23..4910f9b 100644
      }
  }
  
-@@ -644,10 +750,19 @@ void Ge::build_tex_setup() {
+@@ -644,10 +755,19 @@ void Ge::build_tex_setup() {
      tex_.th = static_cast<float>(1u << std::min((regs_[kTexSize0] >> 8u) & 0xFu, 9u));
  }
  
@@ -786,7 +813,7 @@ index 133bb23..4910f9b 100644
      const float alpha = (setup.update & 1u) != 0u ? color[3] : setup.alpha;
  
      float n[3] = {normal[0], normal[1], normal[2]};
-@@ -655,6 +770,8 @@ void Ge::light_vertex(const float pos[3], const float normal[3], float color[4])
+@@ -655,6 +775,8 @@ void Ge::light_vertex(const float pos[3], const float normal[3], float color[4])
      if (len2 > 0.0f) {
          const float inv = 1.0f / std::sqrt(len2);
          for (float &c : n) c *= inv;
@@ -795,7 +822,7 @@ index 133bb23..4910f9b 100644
      }
      float out[3];
      for (int k = 0; k < 3; ++k) out[k] = setup.emissive[k] + setup.global[k] * mat_ambient[k] * (1.0f / 255.0f);
-@@ -670,11 +787,24 @@ void Ge::light_vertex(const float pos[3], const float normal[3], float color[4])
+@@ -670,11 +792,24 @@ void Ge::light_vertex(const float pos[3], const float normal[3], float color[4])
              const float denom = light.att[0] + light.att[1] * d + light.att[2] * d * d;
              attenuation = denom > 0.0f ? std::min(1.0f / denom, 1.0f) : 1.0f;
              if (d > 0.0f) for (float &c : l) c /= d;
@@ -821,7 +848,7 @@ index 133bb23..4910f9b 100644
      for (int k = 0; k < 3; ++k) color[k] = clamp255(out[k]);
      // Like the colour, the alpha is global ambient x material ambient (emissive adds no alpha).
      color[3] = clamp255(alpha * setup.global_alpha);
-@@ -700,6 +830,9 @@ Ge::Vertex Ge::to_screen(const ClipVertex &cv) const {
+@@ -700,6 +835,9 @@ Ge::Vertex Ge::to_screen(const ClipVertex &cv) const {
      v.g = cv.g;
      v.b = cv.b;
      v.a = cv.a;
@@ -831,7 +858,7 @@ index 133bb23..4910f9b 100644
      return v;
  }
  
-@@ -707,8 +840,33 @@ Ge::Vertex Ge::to_screen(const ClipVertex &cv) const {
+@@ -707,8 +845,35 @@ Ge::Vertex Ge::to_screen(const ClipVertex &cv) const {
  // Primitives
  
  void Ge::draw_primitive(std::uint32_t type, std::uint32_t count) {
@@ -848,12 +875,14 @@ index 133bb23..4910f9b 100644
 +        std::array<std::array<float, 12>, 8> bones;
 +        explicit BetweenMatrices(Ge &g) : ge(g) {}
 +        void keep() {
-+            world = ge.world_; view = ge.view_; tgen = ge.tgen_; proj = ge.proj_; bones = ge.bones_;
++            world = ge.world_; view = ge.view_; tgen = ge.tgen_; proj = ge.proj_;
++            if (ge.layout_.weight != 0u) bones = ge.bones_; // between_place leaves them alone otherwise
 +        }
 +        ~BetweenMatrices() {
 +            if (!placed) return;
 +            if (ge.proj_ != proj) ge.state_dirty_ = true; // fog goes by the projection
-+            ge.world_ = world; ge.view_ = view; ge.tgen_ = tgen; ge.proj_ = proj; ge.bones_ = bones;
++            ge.world_ = world; ge.view_ = view; ge.tgen_ = tgen; ge.proj_ = proj;
++            if (ge.layout_.weight != 0u) ge.bones_ = bones;
 +            ge.matrix_dirty_ = ge.pv_dirty_ = true;
 +        }
 +    } between_matrices{*this};
@@ -866,9 +895,47 @@ index 133bb23..4910f9b 100644
      viewport_[0] = cmd_float(regs_[kViewportXScale]);
      viewport_[1] = cmd_float(regs_[kViewportYScale]);
      viewport_[2] = cmd_float(regs_[kViewportZScale]);
-@@ -806,8 +964,14 @@ void Ge::draw_primitive(std::uint32_t type, std::uint32_t count) {
+@@ -795,19 +960,45 @@ void Ge::draw_primitive(std::uint32_t type, std::uint32_t count) {
+     const std::uint32_t decode_base = vertex_address_ + first * stride;
+     vertex_raw_base_ = decode_base;
+     vertex_raw_ = count != 0u ? memory_.raw_pointer(decode_base, (max_index + 1u - first) * stride) : nullptr;
+-    if (shared) {
+-        for (std::uint32_t i = 0; i < count; ++i) indices[i] -= min_index;
+-        for (std::uint32_t i = 0; i < decoded; ++i) decode_vertex(decode_base + i * stride, vertices[i]);
++    // A picture between two frames: what has not moved since the frame was drawn was placed and lit then, and only the
++    // camera is another.
++    const bool solid = between_on_ && !l.through && !use_wvp_;
++    const BetweenFrame::Solid *const known = solid && between_replay_ ? between_known_solid(decoded) : nullptr;
++    BetweenFrame::Solid *const kept = solid && !between_replay_ ? between_record_solid(decoded) : nullptr;
++    if (shared) for (std::uint32_t i = 0; i < count; ++i) indices[i] -= min_index;
++    if (known != nullptr) {
++        for (std::uint32_t i = 0; i < decoded; ++i) {
++            const BetweenFrame::Solid &s = known[i];
++            ClipVertex &out = vertices[i];
++            out.cx = s.x * pv_[0] + s.y * pv_[4] + s.z * pv_[8] + pv_[12];
++            out.cy = s.x * pv_[1] + s.y * pv_[5] + s.z * pv_[9] + pv_[13];
++            out.cz = s.x * pv_[2] + s.y * pv_[6] + s.z * pv_[10] + pv_[14];
++            out.cw = s.x * pv_[3] + s.y * pv_[7] + s.z * pv_[11] + pv_[15];
++            static_assert(sizeof(ClipVertex) - offsetof(ClipVertex, u) == sizeof(BetweenFrame::Solid) - offsetof(BetweenFrame::Solid, u));
++            std::memcpy(&out.u, &s.u, sizeof(ClipVertex) - offsetof(ClipVertex, u));
++        }
+     } else {
+-        // Plain or sparsely indexed: one decode per position.
+-        for (std::uint32_t i = 0; i < count; ++i) {
+-            decode_vertex(decode_base + indices[i] * stride, vertices[i]);
+-            indices[i] = i;
++        // Indexed draws: each vertex of the range once.  Plain or sparsely indexed: one decode per position.
++        for (std::uint32_t i = 0; i < decoded; ++i) {
++            const std::uint32_t address = decode_base + (shared ? i : indices[i]) * stride;
++            if (kept == nullptr) {
++                decode_vertex(address, vertices[i]);
++                continue;
++            }
++            decode_vertex(address, vertices[i], &kept[i].x);
++            std::memcpy(&kept[i].u, &vertices[i].u, sizeof(ClipVertex) - offsetof(ClipVertex, u));
          }
      }
++    if (!shared) for (std::uint32_t i = 0; i < count; ++i) indices[i] = i;
      vertex_raw_ = nullptr;
 +    if (l.through && between_on_) {
 +        if (between_replay_) between_move_flat(vertices.data(), decoded);
@@ -881,7 +948,7 @@ index 133bb23..4910f9b 100644
      g_section_ms[0] += 0.0; // decode timer ends with scope below
      const std::uint32_t prim_index = prim_in_frame_++;
      if (frame_ == g_dump_frame) log_primitive(prim_index, type, count);
-@@ -842,16 +1006,17 @@ void Ge::draw_primitive(std::uint32_t type, std::uint32_t count) {
+@@ -842,16 +1033,17 @@ void Ge::draw_primitive(std::uint32_t type, std::uint32_t count) {
              scratch_screen_.resize(decoded);
              scratch_inside_.resize(decoded);
          }
@@ -902,7 +969,7 @@ index 133bb23..4910f9b 100644
          }
          const bool flat = (regs_[kShadeMode] & 1u) == 0u;
          // Backface culling (3D only), decided on the screen-space winding.  A
-@@ -885,7 +1050,9 @@ void Ge::draw_primitive(std::uint32_t type, std::uint32_t count) {
+@@ -885,7 +1077,9 @@ void Ge::draw_primitive(std::uint32_t type, std::uint32_t count) {
              }
              ++stats_.triangles;
              if (!flat) {
@@ -913,7 +980,7 @@ index 133bb23..4910f9b 100644
                  return;
              }
              GlVertex va = scratch_screen_[a], vb = scratch_screen_[b];
-@@ -894,6 +1061,9 @@ void Ge::draw_primitive(std::uint32_t type, std::uint32_t count) {
+@@ -894,6 +1088,9 @@ void Ge::draw_primitive(std::uint32_t type, std::uint32_t count) {
              va.g = vb.g = vc.g;
              va.b = vb.b = vc.b;
              va.a = vb.a = vc.a;
@@ -923,7 +990,7 @@ index 133bb23..4910f9b 100644
              gl_->triangle(va, vb, vc);
          };
          if (type == 3u) {
-@@ -934,42 +1104,83 @@ void Ge::draw_primitive(std::uint32_t type, std::uint32_t count) {
+@@ -934,42 +1131,83 @@ void Ge::draw_primitive(std::uint32_t type, std::uint32_t count) {
              emit_sprite(v, w);
          }
          break;
@@ -1021,7 +1088,7 @@ index 133bb23..4910f9b 100644
  void Ge::raster_triangle(const Vertex &a, const Vertex &b, const Vertex &c) {
      const float area = (b.x - a.x) * (c.y - a.y) - (b.y - a.y) * (c.x - a.x);
      if (area == 0.0f || !std::isfinite(area)) return;
-@@ -1230,7 +1441,22 @@ void Ge::load_clut() {
+@@ -1230,7 +1468,22 @@ void Ge::load_clut() {
      const std::uint32_t bytes = std::min<std::uint32_t>((regs_[kLoadClut] & 0x3Fu) * 32u, static_cast<std::uint32_t>(clut_.size()));
      const std::uint8_t *src = memory_.raw_pointer(address, bytes);
      if (src != nullptr) std::memcpy(clut_.data(), src, bytes);
@@ -1045,7 +1112,7 @@ index 133bb23..4910f9b 100644
  }
  
  std::uint32_t Ge::texture_bytes(std::uint32_t format, std::uint32_t buf_width, std::uint32_t height) const {
-@@ -1257,7 +1483,7 @@ void Ge::bind_texture() {
+@@ -1257,7 +1510,7 @@ void Ge::bind_texture() {
      const std::uint32_t buf_width = std::max(regs_[kTexBufWidth0] & 0x7FFu, 1u);
      const bool clut = format >= 4u && format <= 7u;
      const TextureKey key{address, format, width, height, buf_width, regs_[kTexMode] & 1u,
@@ -1054,7 +1121,7 @@ index 133bb23..4910f9b 100644
      texture_width_ = static_cast<int>(width);
      texture_height_ = static_cast<int>(height);
  
-@@ -1266,38 +1492,76 @@ void Ge::bind_texture() {
+@@ -1266,38 +1519,81 @@ void Ge::bind_texture() {
      // GL drawing does not write VRAM; pull in GPU pixels this texture covers.
      if (gl_ != nullptr && in_vram) gl_->prepare_vram_read(address, bytes); // may touch_vram()
      const std::uint64_t stamp = in_vram ? vram_stamp(address, bytes) : 0u;
@@ -1064,7 +1131,12 @@ index 133bb23..4910f9b 100644
      auto found = textures_.find(key);
 -    if (found != textures_.end() && found->second.frame == texture_epoch_ &&
 -        (!in_vram || found->second.vram_generation == stamp)) {
-+    if (found != textures_.end() && found->second.frame == texture_epoch_ && found->second.font_scale == font_scale &&
++    // Between two frames a frame is drawn again whose textures were looked at when it was drawn itself.  What is in
++    // memory now is the same, or already belongs to the next one.
++    const auto looked_at = [this](const CachedTexture &t) {
++        return t.frame == texture_epoch_ || (between_replay_ && t.frame - between_cur_.epoch <= texture_epoch_ - between_cur_.epoch);
++    };
++    if (found != textures_.end() && looked_at(found->second) && found->second.font_scale == font_scale &&
 +        found->second.hd_checked == hd && (!in_vram || found->second.vram_generation == stamp)) {
          texture_ = &found->second;
          return;
@@ -1145,7 +1217,7 @@ index 133bb23..4910f9b 100644
  void Ge::evict_textures(std::uint64_t need) {
      if (gl_ != nullptr) gl_->flush();
      std::vector<std::pair<std::uint32_t, TextureKey>> order;
-@@ -1309,6 +1573,7 @@ void Ge::evict_textures(std::uint64_t need) {
+@@ -1309,6 +1605,7 @@ void Ge::evict_textures(std::uint64_t need) {
          if (texture_cache_texels_ + need <= goal) break;
          const auto it = textures_.find(key);
          if (gl_ != nullptr) gl_->forget_texture(&it->second);
@@ -1153,7 +1225,7 @@ index 133bb23..4910f9b 100644
          texture_cache_texels_ -= static_cast<std::uint64_t>(key.width) * key.height;
          textures_.erase(it);
      }
-@@ -1322,14 +1587,17 @@ void Ge::dump_texture(const CachedTexture &texture, std::uint32_t address, std::
+@@ -1322,14 +1619,17 @@ void Ge::dump_texture(const CachedTexture &texture, std::uint32_t address, std::
      // RGB, then alpha as a grey image next to it.
      std::ofstream out(name.str() + ".ppm", std::ios::binary);
      out << "P6\n" << width * 2u << " " << height << "\n255\n";
@@ -1173,7 +1245,7 @@ index 133bb23..4910f9b 100644
              const char grey[3] = {a, a, a};
              out.write(grey, 3);
          }
-@@ -1405,6 +1673,16 @@ void Ge::prepare_pixel_state() {
+@@ -1405,6 +1705,16 @@ void Ge::prepare_pixel_state() {
      p.sy1 = static_cast<int>((regs_[kScissor1] >> 10u) & 0x3FFu);
      p.sx2 = std::min(static_cast<int>(regs_[kScissor2] & 0x3FFu), static_cast<int>(p.fb_stride) - 1);
      p.sy2 = static_cast<int>((regs_[kScissor2] >> 10u) & 0x3FFu);
@@ -1190,7 +1262,7 @@ index 133bb23..4910f9b 100644
  }
  
  std::uint32_t Ge::clut_lookup(std::uint32_t index) const {
-@@ -1429,48 +1707,12 @@ std::uint32_t Ge::fetch_texel(int x, int y) const {
+@@ -1429,48 +1739,12 @@ std::uint32_t Ge::fetch_texel(int x, int y) const {
  
      if (format >= 8u) { // DXT1/3/5: 4x4 blocks
          const std::uint32_t block_bytes = format == 8u ? 8u : 16u;
@@ -1245,7 +1317,7 @@ index 133bb23..4910f9b 100644
      }
  
      static constexpr std::uint32_t bits_per_texel[8] = {16, 16, 16, 32, 4, 8, 16, 32};
-@@ -1496,6 +1738,69 @@ std::uint32_t Ge::fetch_texel(int x, int y) const {
+@@ -1496,6 +1770,69 @@ std::uint32_t Ge::fetch_texel(int x, int y) const {
      }
  }
  
@@ -1315,7 +1387,7 @@ index 133bb23..4910f9b 100644
  void Ge::sample_texture(float u, float v, float rgba[4]) const {
      const int width = 1 << std::min(regs_[kTexSize0] & 0xFu, 9u);
      const int height = 1 << std::min((regs_[kTexSize0] >> 8u) & 0xFu, 9u);
-@@ -1618,6 +1923,10 @@ void Ge::submit_gl_state() {
+@@ -1618,6 +1955,10 @@ void Ge::submit_gl_state() {
      st.sy2 = p.sy2;
      st.clear = p.clear;
      st.clear_flags = p.clear ? (p.clear_flags & 0x700u) : 0u;
@@ -1326,7 +1398,7 @@ index 133bb23..4910f9b 100644
      if (!p.clear) {
          st.z_test = p.z_test;
          st.z_write = p.z_write;
-@@ -1675,12 +1984,27 @@ void Ge::submit_gl_state() {
+@@ -1675,12 +2016,27 @@ void Ge::submit_gl_state() {
              st.tex_buf_width = buf_width;
              st.tex_width = 1u << std::min(regs_[kTexSize0] & 0xFu, 9u);
              st.tex_height = 1u << std::min((regs_[kTexSize0] >> 8u) & 0xFu, 9u);
@@ -1354,7 +1426,7 @@ index 133bb23..4910f9b 100644
                  st.tex_width = static_cast<std::uint32_t>(texture_width_);
                  st.tex_height = static_cast<std::uint32_t>(texture_height_);
              } else {
-@@ -1702,7 +2026,9 @@ void Ge::emit_triangle(const Vertex &a, const Vertex &b, const Vertex &c) {
+@@ -1702,7 +2058,9 @@ void Ge::emit_triangle(const Vertex &a, const Vertex &b, const Vertex &c) {
          const Vertex &col = flat ? c : v;
          return GlVertex{v.x, v.y, v.z, v.w, v.u, v.v,
                          static_cast<std::uint8_t>(clamp255(col.r)), static_cast<std::uint8_t>(clamp255(col.g)),
@@ -1365,7 +1437,7 @@ index 133bb23..4910f9b 100644
      };
      gl_->triangle(convert(a), convert(b), convert(c));
  }
-@@ -1723,4 +2049,892 @@ void Ge::emit_sprite(const Vertex &a, const Vertex &b) {
+@@ -1723,4 +2081,922 @@ void Ge::emit_sprite(const Vertex &a, const Vertex &b) {
      gl_->triangle(tr, br, bl_);
  }
  
@@ -1469,6 +1541,7 @@ index 133bb23..4910f9b 100644
 +constexpr std::size_t kBetweenAlike = 4096u;
 +// 2D draws with more vertices than this are not kept (none seen: a screen of text is 2 to 4 a letter).
 +constexpr std::uint32_t kBetweenFlatMost = 8192u;
++constexpr std::size_t kBetweenSolidMost = 1u << 16u; // vertices of 3D draws a frame keeps (3 MiB); a battle has 16,000
 +
 +template <std::size_t N>
 +float between_diff(const std::array<float, N> &a, const std::array<float, N> &b, std::size_t from, std::size_t to) {
@@ -1622,6 +1695,7 @@ index 133bb23..4910f9b 100644
 +    between_at = 0.0f;
 +    if (!between_on_) return;
 +    std::swap(between_prev_, between_cur_);
++    between_cur_.solid.swap(between_prev_.solid); // of the frame before none are needed
 +    between_cur_.clear();
 +}
 +
@@ -1660,6 +1734,7 @@ index 133bb23..4910f9b 100644
 +    d.through = layout_.through;
 +    d.bones = -1;
 +    d.flat = -1;
++    d.solid = -1;
 +    if (d.through && (regs_[kTextureEnable] & 1u) != 0u)
 +        d.texture = ((regs_[kTexAddr0] & 0xFFFFF0u) | ((regs_[kTexBufWidth0] & 0x0F0000u) << 8u)) | 1u;
 +    if (!d.through) {
@@ -1701,11 +1776,11 @@ index 133bb23..4910f9b 100644
 +        const BetweenDraw &p = before.draws[static_cast<std::size_t>(i)];
 +        if (p.through && p.flat < 0) continue;
 +        const std::uint64_t key = p.through ? p.flat_placed : between_key(p.vaddr, p.vtype, p.prim, p.count);
-+        std::int32_t &first = between_first_.try_emplace(key, -1).first->second;
++        std::int32_t &first = between_first_.get(key, -1);
 +        between_next_[static_cast<std::size_t>(i)] = first;
 +        first = i;
 +        if (!p.through) continue;
-+        std::int32_t &loose = between_loose_.try_emplace(p.flat_picture, -1).first->second;
++        std::int32_t &loose = between_loose_.get(p.flat_picture, -1);
 +        between_loose_next_[static_cast<std::size_t>(i)] = loose;
 +        loose = i;
 +    }
@@ -1714,13 +1789,16 @@ index 133bb23..4910f9b 100644
 +    };
 +    between_pair_.assign(now.draws.size(), -1);
 +    between_flat_moves_.assign(now.draws.size(), 0u);
++    between_flats_.clear();
++    for (std::size_t i = 0; i < now.draws.size(); ++i)
++        if (now.draws[i].through) between_flats_.push_back(static_cast<std::uint32_t>(i));
 +    // 2D draws that are just as they were, colours and all.
-+    for (std::size_t i = 0; i < now.draws.size(); ++i) {
++    for (const std::size_t i : between_flats_) {
 +        const BetweenDraw &d = now.draws[i];
-+        if (!d.through || d.flat < 0) continue;
-+        const auto found = between_first_.find(d.flat_placed);
-+        if (found == between_first_.end()) continue;
-+        for (std::int32_t j = found->second; j >= 0; j = between_next_[static_cast<std::size_t>(j)]) {
++        if (d.flat < 0) continue;
++        const std::int32_t *found = between_first_.find(d.flat_placed);
++        if (found == nullptr) continue;
++        for (std::int32_t j = *found; j >= 0; j = between_next_[static_cast<std::size_t>(j)]) {
 +            const BetweenDraw &p = before.draws[static_cast<std::size_t>(j)];
 +            if (between_used_[static_cast<std::size_t>(j)] != 0 || !same_draw(p, d) || between_flat_colours(d, p) != 0.0f) continue;
 +            between_pair_[i] = j;
@@ -1739,7 +1817,8 @@ index 133bb23..4910f9b 100644
 +    };
 +    between_alike_.clear();
 +    bool on_target = false, moved = false;
-+    std::vector<std::uint32_t> view_uses(now.m43.size(), 0u);
++    std::vector<std::uint32_t> &view_uses = between_view_uses_;
++    view_uses.assign(now.m43.size(), 0u);
 +    for (std::size_t i = 0; i < now.draws.size(); ++i) {
 +        const BetweenDraw &d = now.draws[i];
 +        if (d.target == target) on_target = true;
@@ -1747,12 +1826,12 @@ index 133bb23..4910f9b 100644
 +        else if (d.flat < 0) continue;
 +        if (between_pair_[i] >= 0) continue;
 +        const std::uint64_t key = d.through ? d.flat_placed : between_key(d.vaddr, d.vtype, d.prim, d.count);
-+        const auto found = between_first_.find(key);
-+        if (found == between_first_.end() || found->second < 0) continue;
++        std::int32_t *found = between_first_.find(key);
++        if (found == nullptr || *found < 0) continue;
 +        std::int32_t pair = -1;
 +        if (d.through) { // in its place with other colours: the nearest
 +            float nearest = 0.0f;
-+            for (std::int32_t j = found->second; j >= 0; j = between_next_[static_cast<std::size_t>(j)]) {
++            for (std::int32_t j = *found; j >= 0; j = between_next_[static_cast<std::size_t>(j)]) {
 +                const BetweenDraw &p = before.draws[static_cast<std::size_t>(j)];
 +                if (between_used_[static_cast<std::size_t>(j)] != 0 || !same_draw(p, d)) continue;
 +                const float off = between_flat_colours(d, p);
@@ -1762,8 +1841,8 @@ index 133bb23..4910f9b 100644
 +            }
 +            if (pair < 0) continue;
 +        } else {
-+            while (found->second >= 0 && used(found->second)) found->second = between_next_[static_cast<std::size_t>(found->second)];
-+            for (std::int32_t j = found->second; j >= 0 && pair < 0; j = between_next_[static_cast<std::size_t>(j)]) {
++            while (*found >= 0 && used(*found)) *found = between_next_[static_cast<std::size_t>(*found)];
++            for (std::int32_t j = *found; j >= 0 && pair < 0; j = between_next_[static_cast<std::size_t>(j)]) {
 +                const BetweenDraw &p = before.draws[static_cast<std::size_t>(j)];
 +                if (!used(j) && same_draw(p, d) && p.vaddr == d.vaddr && in_its_place(d, p)) pair = j;
 +            }
@@ -1780,7 +1859,7 @@ index 133bb23..4910f9b 100644
 +        while (to < between_alike_.size() && between_alike_[to].first == between_alike_[from].first) ++to;
 +        const BetweenDraw &like = now.draws[between_alike_[from].second];
 +        between_left_.clear();
-+        for (std::int32_t j = between_first_.find(between_alike_[from].first)->second; j >= 0; j = between_next_[static_cast<std::size_t>(j)]) {
++        for (std::int32_t j = *between_first_.find(between_alike_[from].first); j >= 0; j = between_next_[static_cast<std::size_t>(j)]) {
 +            const BetweenDraw &p = before.draws[static_cast<std::size_t>(j)];
 +            if (!used(j) && same_draw(p, like) && p.vaddr == like.vaddr) between_left_.push_back(j);
 +        }
@@ -1817,20 +1896,20 @@ index 133bb23..4910f9b 100644
 +    // picture that is left; every such pair is a vote for the move it would be.
 +    between_votes_.clear();
 +    between_tries_.clear();
-+    for (std::size_t i = 0; i < now.draws.size(); ++i) {
++    for (const std::size_t i : between_flats_) {
 +        const BetweenDraw &d = now.draws[i];
-+        if (!d.through || d.flat < 0 || between_pair_[i] >= 0) continue;
-+        const auto found = between_loose_.find(d.flat_picture);
-+        if (found == between_loose_.end()) continue;
++        if (d.flat < 0 || between_pair_[i] >= 0) continue;
++        const std::int32_t *found = between_loose_.find(d.flat_picture);
++        if (found == nullptr) continue;
 +        std::uint32_t tried = 0;
-+        for (std::int32_t j = found->second; j >= 0 && tried < kBetweenTries; j = between_loose_next_[static_cast<std::size_t>(j)]) {
++        for (std::int32_t j = *found; j >= 0 && tried < kBetweenTries; j = between_loose_next_[static_cast<std::size_t>(j)]) {
 +            const BetweenDraw &p = before.draws[static_cast<std::size_t>(j)];
 +            if (between_used_[static_cast<std::size_t>(j)] != 0 || !same_draw(p, d)) continue;
 +            ++tried;
 +            BetweenTry go{static_cast<std::uint32_t>(i), j, 0.0f, 0.0f, 0.0f, 0u, false};
 +            const int change = between_flat_change(d, p, go.dx, go.dy, go.most, &go.recoloured);
 +            if (change == kFlatOther || go.most > (change == kFlatShape ? kBetweenFlat : kBetweenSlide)) continue;
-+            ++between_votes_[between_vote(d.texture, go.dx, go.dy)];
++            ++between_votes_.get(between_vote(d.texture, go.dx, go.dy));
 +            between_tries_.push_back(go);
 +        }
 +    }
@@ -1839,8 +1918,8 @@ index 133bb23..4910f9b 100644
 +        std::uint32_t votes = 0;
 +        for (int y = -1; y <= 1; ++y)
 +            for (int x = -1; x <= 1; ++x) {
-+                const auto found = between_votes_.find(between_vote(texture, dx + static_cast<float>(x), dy + static_cast<float>(y)));
-+                if (found != between_votes_.end()) votes += found->second;
++                const std::uint32_t *found = between_votes_.find(between_vote(texture, dx + static_cast<float>(x), dy + static_cast<float>(y)));
++                if (found != nullptr) votes += *found;
 +            }
 +        return votes;
 +    };
@@ -1863,39 +1942,39 @@ index 133bb23..4910f9b 100644
 +    between_pictures_.clear();
 +    between_changes_.assign(now.draws.size(), BetweenChange{});
 +    for (const BetweenDraw &p : before.draws)
-+        if (p.through && p.flat >= 0) ++between_pictures_[p.flat_picture];
-+    for (std::size_t i = 0; i < now.draws.size(); ++i) {
++        if (p.through && p.flat >= 0) ++between_pictures_.get(p.flat_picture);
++    for (const std::size_t i : between_flats_) {
 +        const BetweenDraw &d = now.draws[i];
-+        if (!d.through) continue;
-+        ++between_crowds_[d.texture];
++        ++between_crowds_.get(d.texture);
 +        if (d.flat < 0) continue;
-+        ++between_pictures_[d.flat_picture];
++        ++between_pictures_.get(d.flat_picture);
 +        if (between_pair_[i] < 0) continue;
 +        BetweenChange &c = between_changes_[i];
 +        c.change = between_flat_change(d, before.draws[static_cast<std::size_t>(between_pair_[i])], c.dx, c.dy, c.most);
-+        if (c.change == kFlatSlid) ++between_votes_[between_vote(d.texture, c.dx, c.dy)];
++        if (c.change == kFlatSlid) ++between_votes_.get(between_vote(d.texture, c.dx, c.dy));
 +    }
 +    between_groups_.clear();
 +    between_group_at_.clear();
-+    for (std::size_t i = 0; i < now.draws.size(); ++i) {
++    for (const std::size_t i : between_flats_) {
 +        const BetweenDraw &d = now.draws[i];
 +        BetweenChange &c = between_changes_[i];
-+        if (c.change != kFlatSlid || between_crowds_[d.texture] < kBetweenCrowd) continue;
++        if (c.change != kFlatSlid || *between_crowds_.find(d.texture) < kBetweenCrowd) continue;
 +        // The group is named by the move most draws made among those a pixel from this one's.
 +        std::uint64_t name = 0u;
 +        std::uint32_t most = 0u;
 +        for (int y = -1; y <= 1; ++y)
 +            for (int x = -1; x <= 1; ++x) {
 +                const std::uint64_t vote = between_vote(d.texture, c.dx + static_cast<float>(x), c.dy + static_cast<float>(y));
-+                const auto found = between_votes_.find(vote);
-+                if (found == between_votes_.end() || found->second < most || (found->second == most && vote > name)) continue;
-+                most = found->second;
++                const std::uint32_t *found = between_votes_.find(vote);
++                if (found == nullptr || *found < most || (*found == most && vote > name)) continue;
++                most = *found;
 +                name = vote;
 +            }
-+        const auto [at, added] = between_group_at_.try_emplace(name, static_cast<std::uint32_t>(between_groups_.size()));
++        bool added = false;
++        const std::uint32_t at = between_group_at_.get(name, static_cast<std::uint32_t>(between_groups_.size()), &added);
 +        if (added) between_groups_.push_back(BetweenGroup{d.texture, 0u, 0u, c.dx, c.dy, 1.0e9f, 1.0e9f, -1.0e9f, -1.0e9f});
-+        c.group = static_cast<std::int32_t>(at->second);
-+        BetweenGroup &g = between_groups_[at->second];
++        c.group = static_cast<std::int32_t>(at);
++        BetweenGroup &g = between_groups_[at];
 +        ++g.draws;
 +        const BetweenFrame::Flat *v = now.flat.data() + d.flat;
 +        for (std::uint32_t k = 0; k < d.flat_count; ++k) {
@@ -1928,9 +2007,10 @@ index 133bb23..4910f9b 100644
 +    // that slid in a group themselves (the lines of a list that folds up cross each other),
 +    // unless that group is the larger and they were drawn next to this one: then this group
 +    // is a few letters of their line gone astray.
-+    for (std::size_t i = 0; i < now.draws.size() && !between_groups_.empty(); ++i) {
++    for (const std::size_t i : between_flats_) {
++        if (between_groups_.empty()) break;
 +        const BetweenDraw &d = now.draws[i];
-+        if (!d.through || d.flat < 0 || d.flat_count == 0u || d.texture == 0u || between_crowds_[d.texture] < kBetweenCrowd) continue;
++        if (d.flat < 0 || d.flat_count == 0u || d.texture == 0u || *between_crowds_.find(d.texture) < kBetweenCrowd) continue;
 +        const BetweenChange &c = between_changes_[i];
 +        if (between_pair_[i] >= 0 && (c.change == kFlatSame || c.change == kFlatColour)) continue;
 +        const std::uint32_t own = between_pair_[i] >= 0 && c.group >= 0 ? between_groups_[static_cast<std::size_t>(c.group)].draws : 0u;
@@ -1965,16 +2045,16 @@ index 133bb23..4910f9b 100644
 +        for (std::size_t k = 0; k < between_groups_.size(); ++k) {
 +            if (between_groups_[k].texture == 0u || !with_its_line(between_groups_[k])) continue;
 +            const std::int32_t group = static_cast<std::int32_t>(k);
-+            for (std::size_t i = 0; i < now.draws.size(); ++i) {
++            for (const std::size_t i : between_flats_) {
 +                const BetweenDraw &d = now.draws[i];
 +                BetweenGroup &g = between_groups_[k];
-+                if (!d.through || d.texture != g.texture || d.flat < 0 || d.flat_count == 0u) continue;
++                if (d.texture != g.texture || d.flat < 0 || d.flat_count == 0u) continue;
 +                const std::int32_t own = between_changes_[i].group;
 +                if (own >= 0 && (own == group || with_its_line(between_groups_[static_cast<std::size_t>(own)]))) continue;
 +                if (!beside_in_now(i, group)) continue;
-+                const auto found = between_loose_.find(d.flat_picture);
-+                if (found == between_loose_.end()) continue;
-+                for (std::int32_t j = found->second; j >= 0; j = between_loose_next_[static_cast<std::size_t>(j)]) {
++                const std::int32_t *found = between_loose_.find(d.flat_picture);
++                if (found == nullptr) continue;
++                for (std::int32_t j = *found; j >= 0; j = between_loose_next_[static_cast<std::size_t>(j)]) {
 +                    const BetweenDraw &p = before.draws[static_cast<std::size_t>(j)];
 +                    const std::int32_t taker = between_used_[static_cast<std::size_t>(j)] - 1;
 +                    const std::int32_t takers = taker >= 0 ? between_changes_[static_cast<std::size_t>(taker)].group : -1;
@@ -2018,23 +2098,24 @@ index 133bb23..4910f9b 100644
 +    // The moves that are taken for certain: those of groups whose line came along, and of pieces with a texture of their own.
 +    between_votes_.clear();
 +    for (BetweenGroup &g : between_groups_)
-+        if (with_its_line(g)) ++between_votes_[between_vote(kBetweenAnyTexture, g.dx, g.dy)];
-+    for (std::size_t i = 0; i < now.draws.size(); ++i) {
++        if (with_its_line(g)) ++between_votes_.get(between_vote(kBetweenAnyTexture, g.dx, g.dy));
++    for (const std::size_t i : between_flats_) {
 +        const BetweenChange &c = between_changes_[i];
 +        if (c.change == kFlatSlid && c.group < 0 && c.most <= kBetweenSlide && now.draws[i].texture != 0u)
-+            ++between_votes_[between_vote(kBetweenAnyTexture, c.dx, c.dy)];
++            ++between_votes_.get(between_vote(kBetweenAnyTexture, c.dx, c.dy));
 +    }
-+    for (std::size_t i = 0; i < now.draws.size(); ++i) {
++    for (std::size_t i = 0; i < now.draws.size() && !moved; ++i) {
 +        if (between_pair_[i] < 0) continue;
 +        const BetweenDraw &d = now.draws[i], &p = before.draws[static_cast<std::size_t>(between_pair_[i])];
-+        if (!d.through) {
-+            if (!moved)
-+                moved = before.m43[p.world] != now.m43[d.world] || before.m43[p.view] != now.m43[d.view] ||
-+                        before.m43[p.tgen] != now.m43[d.tgen] || before.m44[p.proj] != now.m44[d.proj] ||
-+                        (d.bones >= 0 && p.bones >= 0 &&
-+                         before.bones[static_cast<std::size_t>(p.bones)] != now.bones[static_cast<std::size_t>(d.bones)]);
-+            continue;
-+        }
++        if (!d.through)
++            moved = before.m43[p.world] != now.m43[d.world] || before.m43[p.view] != now.m43[d.view] ||
++                    before.m43[p.tgen] != now.m43[d.tgen] || before.m44[p.proj] != now.m44[d.proj] ||
++                    (d.bones >= 0 && p.bones >= 0 &&
++                     before.bones[static_cast<std::size_t>(p.bones)] != now.bones[static_cast<std::size_t>(d.bones)]);
++    }
++    for (const std::size_t i : between_flats_) {
++        if (between_pair_[i] < 0) continue;
++        const BetweenDraw &d = now.draws[i];
 +        const BetweenChange &c = between_changes_[i];
 +        bool between = c.change == kFlatColour || (c.change == kFlatShape && c.most <= kBetweenFlat);
 +        if (c.change == kFlatSlid && c.most <= kBetweenSlide) {
@@ -2043,7 +2124,7 @@ index 133bb23..4910f9b 100644
 +                // With its line, or the way a line or a piece went (a tab's frame with its text)...
 +                between = votes_near(kBetweenAnyTexture, c.dx, c.dy) != 0u;
 +                // ...or alone, a short way: a piece no other draw shows (a cursor), or one without a texture.
-+                if (!between && c.most <= kBetweenFlat) between = d.texture == 0u || between_pictures_[d.flat_picture] == 2u;
++                if (!between && c.most <= kBetweenFlat) between = d.texture == 0u || *between_pictures_.find(d.flat_picture) == 2u;
 +            }
 +        }
 +        if (between) {
@@ -2172,6 +2253,27 @@ index 133bb23..4910f9b 100644
 +    d.flat_placed = picture ^ (placed * 0x9E3779B97F4A7C15ull);
 +}
 +
++Ge::BetweenFrame::Solid *Ge::between_record_solid(std::uint32_t count) {
++    BetweenFrame &f = between_cur_;
++    if (f.draws.empty() || f.solid_used + count > kBetweenSolidMost) return nullptr;
++    if (f.solid.size() < f.solid_used + count) f.solid.resize(std::max(f.solid.size() * 2u, f.solid_used + count));
++    BetweenDraw &d = f.draws.back(); // noted by between_record as this draw began
++    d.solid = static_cast<std::int32_t>(f.solid_used);
++    d.solid_count = count;
++    f.solid_used += count;
++    return f.solid.data() + d.solid;
++}
++
++const Ge::BetweenFrame::Solid *Ge::between_known_solid(std::uint32_t count) const {
++    if (between_current_ < 0) return nullptr;
++    const BetweenFrame &f = between_cur_;
++    const BetweenDraw &d = f.draws[static_cast<std::size_t>(between_current_)];
++    if (d.solid < 0 || d.solid_count != count || world_ != f.m43[d.world]) return nullptr;
++    if (layout_.weight != 0u && (d.bones < 0 || bones_ != f.bones[static_cast<std::size_t>(d.bones)])) return nullptr;
++    if ((regs_[kTexMapMode] & 3u) == 1u && tgen_ != f.m43[d.tgen]) return nullptr; // its texture coordinates go by that matrix
++    return f.solid.data() + d.solid;
++}
++
 +float Ge::between_flat_colours(const BetweenDraw &now, const BetweenDraw &before) const {
 +    const BetweenFrame::Flat *a = between_prev_.flat.data() + before.flat, *b = between_cur_.flat.data() + now.flat;
 +    float off = 0.0f;
@@ -2259,10 +2361,15 @@ index 133bb23..4910f9b 100644
 +
  } // namespace pspweb
 diff --git a/profile/host/ge.hpp b/profile/host/ge.hpp
-index 15fb828..713e093 100644
+index 15fb828..4e8939e 100644
 --- a/profile/host/ge.hpp
 +++ b/profile/host/ge.hpp
-@@ -11,6 +11,7 @@
+@@ -8,9 +8,12 @@
+ #include "ge_gl.hpp"
+ #include "psprecomp/guest_memory.hpp"
+ 
++#include "round_table.hpp"
++
  #include <array>
  #include <cstdint>
  #include <functional>
@@ -2270,7 +2377,7 @@ index 15fb828..713e093 100644
  #include <unordered_map>
  #include <vector>
  
-@@ -25,6 +26,11 @@ public:
+@@ -25,6 +28,11 @@ public:
      // Executes a display list from `start` until END or the stall address.
      // Returns true when the list reached its end.
      bool run_list(std::uint32_t start, std::uint32_t stall);
@@ -2282,7 +2389,7 @@ index 15fb828..713e093 100644
      void set_signal_sink(std::function<void(std::int32_t, bool, std::uint32_t)> sink) { signal_sink_ = std::move(sink); }
      void set_list_callback(std::int32_t callback) { list_callback_ = callback; }
  
-@@ -62,6 +68,34 @@ public:
+@@ -62,6 +70,34 @@ public:
      // Marks guest VRAM bytes as rewritten so cached textures there revalidate.
      void touch_vram(std::uint32_t address, std::uint32_t bytes);
  
@@ -2317,7 +2424,7 @@ index 15fb828..713e093 100644
  private:
      // Drawing-space vertex: pixels, depth 0..65535, texels, colour 0..255.
      struct Vertex {
-@@ -69,12 +103,14 @@ private:
+@@ -69,12 +105,14 @@ private:
          float w{1.0f};
          float u{}, v{};
          float r{}, g{}, b{}, a{};
@@ -2332,9 +2439,13 @@ index 15fb828..713e093 100644
      };
      struct Layout {
          std::uint32_t tc{}, col{}, nrm{}, pos{}, weight{}, idx{};
-@@ -92,9 +128,12 @@ private:
+@@ -90,11 +128,15 @@ private:
+     void load_clut();
+ 
      void compute_layout();
-     void decode_vertex(std::uint32_t address, ClipVertex &out) const;
+-    void decode_vertex(std::uint32_t address, ClipVertex &out) const;
++    // `placed`: where the vertex is in the world goes there too, if the draw is lit.
++    void decode_vertex(std::uint32_t address, ClipVertex &out, float *placed = nullptr) const;
      [[nodiscard]] Vertex to_screen(const ClipVertex &cv) const;
 -    void light_vertex(const float pos[3], const float normal[3], float color[4]) const;
 +    void light_vertex(const float pos[3], const float normal[3], float color[4], float specular[3]) const;
@@ -2346,7 +2457,7 @@ index 15fb828..713e093 100644
      void raster_triangle(const Vertex &a, const Vertex &b, const Vertex &c);
      void draw_sprite(const Vertex &a, const Vertex &b);
      void emit_triangle(const Vertex &a, const Vertex &b, const Vertex &c);
-@@ -147,13 +186,23 @@ private:
+@@ -147,13 +189,23 @@ private:
          }
      };
      struct CachedTexture {
@@ -2371,7 +2482,7 @@ index 15fb828..713e093 100644
      [[nodiscard]] std::uint32_t texture_bytes(std::uint32_t format, std::uint32_t buf_width, std::uint32_t height) const;
  
      PixelState ps_{};
-@@ -168,7 +217,10 @@ private:
+@@ -168,7 +220,10 @@ private:
      const CachedTexture *texture_{};
      int texture_width_{1}, texture_height_{1};
      std::uint64_t texture_cache_texels_{};
@@ -2382,7 +2493,7 @@ index 15fb828..713e093 100644
      std::uint32_t frame_{1};
      std::uint32_t texture_epoch_{1};
      std::uint32_t prim_in_frame_{}; // for PSPWEB_DUMP_FRAME / PSPWEB_SKIP_PRIMS
-@@ -199,14 +251,18 @@ private:
+@@ -199,14 +254,18 @@ private:
      // Lighting and texture-mapping parameters decoded from the registers once
      // per change instead of once per vertex.
      struct LightSetup {
@@ -2403,7 +2514,7 @@ index 15fb828..713e093 100644
          } lights[4];
      } light_{};
      struct TexSetup {
-@@ -223,6 +279,8 @@ private:
+@@ -223,6 +282,8 @@ private:
      std::uint32_t vertex_address_{};
      std::uint32_t index_address_{};
      std::vector<std::uint32_t> call_stack_;
@@ -2412,7 +2523,7 @@ index 15fb828..713e093 100644
      Layout layout_{};
  
      std::array<float, 12> world_{};
-@@ -234,6 +292,108 @@ private:
+@@ -234,6 +295,121 @@ private:
      std::array<float, 8> morph_weights_{};
      std::array<std::uint8_t, 2048> clut_{};
  
@@ -2429,6 +2540,9 @@ index 15fb828..713e093 100644
 +        std::uint32_t flat_count;
 +        // ...and what names the picture it draws (kind and texture coordinates), and that picture in its place.
 +        std::uint64_t flat_picture, flat_placed;
++        // 3D draws: where the frame keeps the draw's vertices, placed and lit (-1: not kept).
++        std::int32_t solid;
++        std::uint32_t solid_count;
 +    };
 +    // Everything a display list goes by that is not in guest memory.
 +    struct BetweenState {
@@ -2449,11 +2563,15 @@ index 15fb828..713e093 100644
 +        std::vector<std::array<std::array<float, 12>, 8>> bones;
 +        std::vector<std::pair<std::uint32_t, std::uint32_t>> runs; // run_list calls: start, stall
 +        BetweenState start;                                         // the state before the first of them
++        std::uint32_t epoch{};                                      // ...and texture_epoch_ then
 +        struct Flat { float x, y, u, v, r, g, b, a; };              // a vertex of a 2D draw
 +        std::vector<Flat> flat;
++        struct Solid { float x, y, z, u, v, r, g, b, a, sr, sg, sb; }; // a vertex of a 3D draw in the world, the rest as in ClipVertex
++        std::vector<Solid> solid;                                      // the first solid_used of them; stays as large as it was
++        std::size_t solid_used{};
 +        bool copied{}; // a block transfer was part of the frame: lists alone do not draw it again
 +        std::vector<std::array<std::uint32_t, 3>> targets; // the buffers drawn into: offset in VRAM, stride, format
-+        void clear() { draws.clear(); m43.clear(); m44.clear(); bones.clear(); runs.clear(); flat.clear(); targets.clear(); copied = false; }
++        void clear() { draws.clear(); m43.clear(); m44.clear(); bones.clear(); runs.clear(); flat.clear(); targets.clear(); solid_used = 0; copied = false; }
 +    };
 +    [[nodiscard]] BetweenState between_state() const;
 +    void between_apply(const BetweenState &state);
@@ -2467,6 +2585,10 @@ index 15fb828..713e093 100644
 +    // 2D draws: keeps the vertices just decoded (recording), or moves them (drawing again).
 +    void between_record_flat(const ClipVertex *vertices, std::uint32_t count);
 +    void between_move_flat(ClipVertex *vertices, std::uint32_t count);
++    // 3D draws: room for the vertices about to be decoded (recording), or those kept when the frame was drawn, if this
++    // draw is still where it was then (drawing again).  Null: none.
++    [[nodiscard]] BetweenFrame::Solid *between_record_solid(std::uint32_t count);
++    [[nodiscard]] const BetweenFrame::Solid *between_known_solid(std::uint32_t count) const;
 +    // How a 2D draw differs from its counterpart: not the same picture, the same in the same
 +    // place and colours, other colours only, moved as a whole by (dx, dy), or changed in shape
 +    // (`most`: the furthest a vertex went).
@@ -2484,19 +2606,20 @@ index 15fb828..713e093 100644
 +    float between_t_{0.5f};
 +    std::uint32_t between_index_{};
 +    BetweenFrame between_cur_, between_prev_;
++    std::vector<std::uint32_t> between_flats_; // the 2D draws of the frame, in their order
 +    std::vector<std::int32_t> between_pair_; // for each draw of the frame: its counterpart before, or -1
-+    std::unordered_map<std::uint64_t, std::int32_t> between_first_; // key of a draw -> first one before that may be unused
++    RoundTable<std::int32_t> between_first_; // key of a draw -> first one before that may be unused
 +    std::vector<std::int32_t> between_next_;                        // ...and the next with the same key
-+    std::unordered_map<std::uint64_t, std::int32_t> between_loose_; // the same for 2D draws, by their picture
++    RoundTable<std::int32_t> between_loose_; // the same for 2D draws, by their picture
 +    std::vector<std::int32_t> between_loose_next_;
 +    std::vector<std::int32_t> between_used_;                        // draws of the frame before: 1 + the draw they are the counterpart of, or 0
 +    std::vector<std::pair<std::uint64_t, std::uint32_t>> between_alike_; // 3D draws that moved: key, draw
 +    std::vector<std::int32_t> between_left_;                           // the draws before that are left for those of one key
 +    struct BetweenNear { float apart; std::uint32_t now; std::int32_t before; };
 +    std::vector<BetweenNear> between_nears_;
-+    std::unordered_map<std::uint32_t, std::uint32_t> between_crowds_;   // texture -> 2D draws from it in the frame
-+    std::unordered_map<std::uint64_t, std::uint32_t> between_pictures_; // picture -> 2D draws of it in the two frames
-+    std::unordered_map<std::uint64_t, std::uint32_t> between_votes_;    // texture and whole-pixel move -> pairs that make it
++    RoundTable<std::uint32_t> between_crowds_;   // texture -> 2D draws from it in the frame
++    RoundTable<std::uint32_t> between_pictures_; // picture -> 2D draws of it in the two frames
++    RoundTable<std::uint32_t> between_votes_;    // texture and whole-pixel move -> pairs that make it
 +    struct BetweenTry {                                              // a 2D draw and one before that it may be
 +        std::uint32_t now;
 +        std::int32_t before;
@@ -2515,17 +2638,34 @@ index 15fb828..713e093 100644
 +        float dx, dy, x0, y0, x1, y1;
 +    };
 +    std::vector<BetweenGroup> between_groups_;
-+    std::unordered_map<std::uint64_t, std::uint32_t> between_group_at_;
++    RoundTable<std::uint32_t> between_group_at_;
++    std::vector<std::uint32_t> between_view_uses_; // for each matrix of the frame: 3D draws it is the camera of
 +    BetweenStats between_stats_{};
 +
      Stats stats_{};
      std::function<void(std::int32_t, bool, std::uint32_t)> signal_sink_;
      std::int32_t list_callback_{-1};
 diff --git a/profile/host/ge_gl.cpp b/profile/host/ge_gl.cpp
-index 70263db..5c0b191 100644
+index 70263db..030e39c 100644
 --- a/profile/host/ge_gl.cpp
 +++ b/profile/host/ge_gl.cpp
-@@ -19,20 +19,29 @@ namespace {
+@@ -2,6 +2,7 @@
+ 
+ #ifdef __EMSCRIPTEN__
+ #include <emscripten.h>
++#include <webgl/webgl2.h>
+ #endif
+ 
+ #include <algorithm>
+@@ -12,6 +13,7 @@
+ #include <cstring>
+ #include <iostream>
+ #include <limits>
++#include <utility>
+ 
+ namespace pspweb {
+ namespace {
+@@ -19,20 +21,29 @@ namespace {
  constexpr std::uint32_t kVramSize = 0x200000u;
  constexpr std::uint32_t kNotVram = std::numeric_limits<std::uint32_t>::max();
  constexpr std::size_t kMaxTextures = 4096u;
@@ -2555,7 +2695,7 @@ index 70263db..5c0b191 100644
  out float v_fog;
  void main() {
      float w = a_pos.w;
-@@ -42,6 +51,7 @@ void main() {
+@@ -42,6 +53,7 @@ void main() {
      gl_Position = vec4(ndc * w, z * w, w);
      v_uv = a_uv;
      v_color = a_color;
@@ -2563,7 +2703,7 @@ index 70263db..5c0b191 100644
  }
  )";
  
-@@ -65,10 +75,14 @@ uniform bool u_clear;
+@@ -65,10 +77,14 @@ uniform bool u_clear;
  uniform vec2 u_tex_window; // PSP texture size when sampling part of a larger surface (else 0)
  uniform vec2 u_tex_clamp;  // 1 = clamp, 0 = repeat, per axis
  uniform bool u_tex_opaque; // sampling a 16-bit 565 surface: no alpha
@@ -2578,7 +2718,7 @@ index 70263db..5c0b191 100644
  in float v_fog;
  out vec4 o_color;
  bool compare(int f, int a, int b) {
-@@ -95,6 +109,11 @@ void main() {
+@@ -95,6 +111,11 @@ void main() {
          }
          vec4 t = texture(u_tex, (uv + u_tex_origin) / u_tex_size);
          if (u_tex_opaque) t.a = 1.0;
@@ -2590,7 +2730,7 @@ index 70263db..5c0b191 100644
          if (u_tex_func == 0) {
              c.rgb *= t.rgb;
              if (u_tex_alpha) c.a *= t.a;
-@@ -113,6 +132,7 @@ void main() {
+@@ -113,6 +134,7 @@ void main() {
          if (u_tex_double) c.rgb *= 2.0;
          c = clamp(c, 0.0, 1.0);
      }
@@ -2598,7 +2738,7 @@ index 70263db..5c0b191 100644
      if (u_alpha_test) {
          int a = int(c.a * 255.0 + 0.5) & u_alpha_mask;
          if (!compare(u_alpha_func, a, u_alpha_ref)) discard;
-@@ -203,6 +223,36 @@ out vec4 o_color;
+@@ -203,6 +225,36 @@ out vec4 o_color;
  void main() { o_color = vec4(0.0, 0.0, 0.0, u_value); }
  )";
  
@@ -2635,7 +2775,7 @@ index 70263db..5c0b191 100644
  const char *kPresentVertexShader = R"(#version 300 es
  uniform vec2 u_rect;
  uniform vec2 u_origin;
-@@ -291,6 +341,44 @@ GLenum blend_factor(std::uint32_t f, bool source, std::uint32_t fixed, bool &use
+@@ -291,6 +343,44 @@ GLenum blend_factor(std::uint32_t f, bool source, std::uint32_t fixed, bool &use
      }
  }
  
@@ -2680,7 +2820,7 @@ index 70263db..5c0b191 100644
  std::uint32_t to_rgba(std::uint32_t v, std::uint32_t format) {
      auto e5 = [](std::uint32_t x) { return (x << 3u) | (x >> 2u); };
      auto e6 = [](std::uint32_t x) { return (x << 2u) | (x >> 4u); };
-@@ -475,9 +563,12 @@ bool GeGl::init() {
+@@ -475,9 +565,12 @@ bool GeGl::init() {
      u_tex_window_ = glGetUniformLocation(program_, "u_tex_window");
      u_tex_clamp_ = glGetUniformLocation(program_, "u_tex_clamp");
      u_tex_opaque_ = glGetUniformLocation(program_, "u_tex_opaque");
@@ -2693,7 +2833,7 @@ index 70263db..5c0b191 100644
      u_present_tex_ = glGetUniformLocation(present_program_, "u_tex");
      u_present_rect_ = glGetUniformLocation(present_program_, "u_rect");
      u_present_origin_ = glGetUniformLocation(present_program_, "u_origin");
-@@ -494,6 +585,13 @@ bool GeGl::init() {
+@@ -494,6 +587,13 @@ bool GeGl::init() {
      u_st_bit_ = glGetUniformLocation(stencil_program_, "u_bit");
      alpha_program_ = link(kReinterpretVertexShader, kStencilToAlphaShader);
      u_al_value_ = glGetUniformLocation(alpha_program_, "u_value");
@@ -2707,7 +2847,7 @@ index 70263db..5c0b191 100644
      glUseProgram(program_);
      glUniform1i(u_tex_, 0);
      glUseProgram(0);
-@@ -510,6 +608,8 @@ bool GeGl::init() {
+@@ -510,6 +610,8 @@ bool GeGl::init() {
      glVertexAttribPointer(1, 2, GL_FLOAT, GL_FALSE, sizeof(GlVertex), reinterpret_cast<void *>(offsetof(GlVertex, u)));
      glEnableVertexAttribArray(2);
      glVertexAttribPointer(2, 4, GL_UNSIGNED_BYTE, GL_TRUE, sizeof(GlVertex), reinterpret_cast<void *>(offsetof(GlVertex, r)));
@@ -2716,7 +2856,7 @@ index 70263db..5c0b191 100644
      glGenVertexArrays(1, &present_vao_);
      glGenTextures(1, &scratch_texture_);
      // Bound whenever a draw samples nothing, so no framebuffer texture stays
-@@ -523,6 +623,15 @@ bool GeGl::init() {
+@@ -523,6 +625,15 @@ bool GeGl::init() {
          glSamplerParameteri(samplers_[i], GL_TEXTURE_WRAP_S, (i & 2) != 0 ? GL_CLAMP_TO_EDGE : GL_REPEAT);
          glSamplerParameteri(samplers_[i], GL_TEXTURE_WRAP_T, (i & 4) != 0 ? GL_CLAMP_TO_EDGE : GL_REPEAT);
      }
@@ -2732,7 +2872,7 @@ index 70263db..5c0b191 100644
      glGenTextures(1, &blank_texture_);
      glBindTexture(GL_TEXTURE_2D, blank_texture_);
      const std::uint32_t white = 0xFFFFFFFFu;
-@@ -533,6 +642,11 @@ bool GeGl::init() {
+@@ -533,6 +644,11 @@ bool GeGl::init() {
      glGenFramebuffers(1, &staging_fbo_);
      glBindFramebuffer(GL_FRAMEBUFFER, staging_fbo_);
      glFramebufferTexture2D(GL_FRAMEBUFFER, GL_COLOR_ATTACHMENT0, GL_TEXTURE_2D, staging_texture_, 0);
@@ -2744,7 +2884,7 @@ index 70263db..5c0b191 100644
      glGenFramebuffers(1, &stencil_fbo_);
      glBindFramebuffer(GL_FRAMEBUFFER, stencil_fbo_);
      const GLenum none = GL_NONE;
-@@ -544,10 +658,8 @@ bool GeGl::init() {
+@@ -544,10 +660,8 @@ bool GeGl::init() {
  }
  
  int GeGl::max_render_scale() const {
@@ -2757,7 +2897,7 @@ index 70263db..5c0b191 100644
      int scale = 4;
      while (scale > 1 && static_cast<GLint>(kMaxSurfaceStride) * scale > limit) --scale;
      return scale;
-@@ -562,7 +674,7 @@ int GeGl::set_render_scale(int scale) {
+@@ -562,7 +676,7 @@ int GeGl::set_render_scale(int scale) {
          download(s);
          glDeleteFramebuffers(1, &s.fbo);
          glDeleteTextures(1, &s.color);
@@ -2766,7 +2906,7 @@ index 70263db..5c0b191 100644
      }
      surfaces_.clear();
      current_ = nullptr;
-@@ -604,6 +716,10 @@ bool GeGl::locate(const Surface &s, std::uint32_t offset, int &ox, int &oy) cons
+@@ -604,6 +718,10 @@ bool GeGl::locate(const Surface &s, std::uint32_t offset, int &ox, int &oy) cons
  }
  
  GeGl::Surface *GeGl::find_surface(std::uint32_t offset, std::uint32_t stride, std::uint32_t format, int &ox, int &oy) {
@@ -2777,7 +2917,7 @@ index 70263db..5c0b191 100644
      for (auto &s : surfaces_)
          if (s.alive && s.stride == stride && s.format == format && locate(s, offset, ox, oy)) return &s;
      return nullptr;
-@@ -634,13 +750,16 @@ void GeGl::allocate(Surface &s, std::uint32_t height) {
+@@ -634,13 +752,16 @@ void GeGl::allocate(Surface &s, std::uint32_t height) {
      glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_MAG_FILTER, GL_NEAREST);
      glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_WRAP_S, GL_CLAMP_TO_EDGE);
      glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_WRAP_T, GL_CLAMP_TO_EDGE);
@@ -2798,7 +2938,7 @@ index 70263db..5c0b191 100644
      if (glCheckFramebufferStatus(GL_FRAMEBUFFER) != GL_FRAMEBUFFER_COMPLETE)
          std::cerr << "[gl] incomplete framebuffer at VRAM 0x" << std::hex << s.offset << std::dec << "\n";
      glDisable(GL_SCISSOR_TEST);
-@@ -651,6 +770,7 @@ void GeGl::allocate(Surface &s, std::uint32_t height) {
+@@ -651,6 +772,7 @@ void GeGl::allocate(Surface &s, std::uint32_t height) {
      glClear(GL_DEPTH_BUFFER_BIT | GL_STENCIL_BUFFER_BIT);
      s.stencil_bits = 0u;
      s.alpha_bits = 0u;
@@ -2806,7 +2946,14 @@ index 70263db..5c0b191 100644
      reset_cache();
  }
  
-@@ -664,7 +784,7 @@ void GeGl::grow(Surface &s, std::uint32_t height) {
+@@ -658,13 +780,14 @@ void GeGl::allocate(Surface &s, std::uint32_t height) {
+ void GeGl::grow(Surface &s, std::uint32_t height) {
+     height = std::min(height, kMaxSurfaceHeight);
+     if (height <= s.height) return;
++    fetch_kept(s, kColour | kDepth);
+     Surface old = s;
+     allocate(s, height);
+     const GLint area[4] = {0, 0, static_cast<GLint>(s.stride) * scale_, static_cast<GLint>(old.height) * scale_};
      blit(old.fbo, area, s.fbo, area, GL_COLOR_BUFFER_BIT | GL_DEPTH_BUFFER_BIT);
      glDeleteFramebuffers(1, &old.fbo);
      glDeleteTextures(1, &old.color);
@@ -2815,7 +2962,16 @@ index 70263db..5c0b191 100644
      upload_rect(s, Rect{0, static_cast<int>(old.height), static_cast<int>(s.stride) - 1, static_cast<int>(s.height) - 1});
      reset_cache();
  }
-@@ -686,6 +806,14 @@ void GeGl::absorb(Surface &into, Surface &from) {
+@@ -673,6 +796,8 @@ void GeGl::grow(Surface &s, std::uint32_t height) {
+ void GeGl::absorb(Surface &into, Surface &from) {
+     int ox = 0, oy = 0;
+     if (!locate(into, from.offset, ox, oy)) return;
++    fetch_kept(into, kColour | kDepth);
++    fetch_kept(from, kColour | kDepth);
+     apply_pending_uploads(into);
+     apply_pending_uploads(from);
+     for (Surface *each : {&into, &from}) {
+@@ -686,6 +811,14 @@ void GeGl::absorb(Surface &into, Surface &from) {
          const GLint src[4] = {0, 0, w * scale_, h * scale_};
          const GLint dst[4] = {ox * scale_, oy * scale_, (ox + w) * scale_, (oy + h) * scale_};
          blit(from.fbo, src, into.fbo, dst, GL_COLOR_BUFFER_BIT | GL_DEPTH_BUFFER_BIT);
@@ -2830,7 +2986,7 @@ index 70263db..5c0b191 100644
      }
      // Carry the drawn and dirty extents over row by row.
      if (into.rows.size() < into.height) into.rows.resize(into.height);
-@@ -708,24 +836,43 @@ void GeGl::absorb(Surface &into, Surface &from) {
+@@ -708,24 +841,43 @@ void GeGl::absorb(Surface &into, Surface &from) {
      from.alive = false;
      glDeleteFramebuffers(1, &from.fbo);
      glDeleteTextures(1, &from.color);
@@ -2883,15 +3039,31 @@ index 70263db..5c0b191 100644
      }
      surfaces_.emplace_back();
      Surface &n = surfaces_.back();
-@@ -813,6 +960,7 @@ void GeGl::upload_rect(Surface &s, const Rect &rect) {
+@@ -767,6 +919,7 @@ void GeGl::download(Surface &s) {
+         s.rows[y].dx1 = -1;
+     }
+     if (vram == nullptr || r.empty()) return;
++    fetch_kept(s, kColour);
+     ++downloads_;
+     const auto x0 = static_cast<std::uint32_t>(r.x0), y0 = static_cast<std::uint32_t>(r.y0);
+     const auto w = static_cast<std::uint32_t>(r.x1 - r.x0 + 1), h = static_cast<std::uint32_t>(r.y1 - r.y0 + 1);
+@@ -812,7 +965,9 @@ void GeGl::upload_rect(Surface &s, const Rect &rect) {
+     const std::uint8_t *vram = memory_.raw_pointer(0x04000000u, kVramSize);
      const Rect r = rect.clip(Rect{0, 0, static_cast<int>(s.stride) - 1, static_cast<int>(s.height) - 1});
      if (vram == nullptr || r.empty()) return;
++    fetch_kept(s, kColour);
      alpha_will_change(s, r);
 +    pixels_changed(s);
      ++uploads_;
      upload_pixels_ += static_cast<std::uint64_t>(r.x1 - r.x0 + 1) * static_cast<std::uint64_t>(r.y1 - r.y0 + 1);
      const auto x0 = static_cast<std::uint32_t>(r.x0), y0 = static_cast<std::uint32_t>(r.y0);
-@@ -888,6 +1036,7 @@ bool GeGl::reinterpret(Surface &into, const Surface &from, const Rect &hit) {
+@@ -884,10 +1039,13 @@ bool GeGl::reinterpret(Surface &into, const Surface &from, const Rect &hit) {
+     if (into_32 == from_32 || row_bytes(into) != row_bytes(from) || hit.empty()) return false;
+     const auto delta = static_cast<int>(static_cast<std::int64_t>(into.offset) - static_cast<std::int64_t>(from.offset));
+     if (delta % 2 != 0) return false;
++    fetch_kept(into, kColour);
++    fetch_kept(const_cast<Surface &>(from), kColour);
+     apply_pending_uploads(into);
      apply_pending_uploads(const_cast<Surface &>(from));
      resolve_alpha(const_cast<Surface &>(from), whole(from));
      alpha_will_change(into, hit);
@@ -2899,15 +3071,24 @@ index 70263db..5c0b191 100644
      into.alpha_bits = 0xFFu;
      ++passes_.reinterprets;
      if (frame_ == g_pass_frame)
-@@ -935,6 +1084,7 @@ void GeGl::resolve_alpha(Surface &s, const Rect &region, std::uint32_t bits) {
+@@ -935,6 +1093,8 @@ void GeGl::resolve_alpha(Surface &s, const Rect &region, std::uint32_t bits) {
      }
      const Rect r = s.alpha_stale.clip(region);
      if (r.empty()) return;
++    fetch_kept(s, kColour | kDepth);
 +    pixels_changed(s);
      const bool complete = (bits & 0xFFu) == 0xFFu;
      if (complete && r.x0 == s.alpha_stale.x0 && r.y0 == s.alpha_stale.y0 && r.x1 == s.alpha_stale.x1 &&
          r.y1 == s.alpha_stale.y1)
-@@ -1003,7 +1153,7 @@ void GeGl::resolve_stencil(Surface &s) {
+@@ -995,6 +1155,7 @@ void GeGl::resolve_stencil(Surface &s) {
+     const Rect r = s.stencil_stale.clip(whole(s));
+     s.stencil_stale = Rect{};
+     if (r.empty() || s.format == 0u) return;
++    fetch_kept(s, kColour | kDepth);
+     s.stencil_bits |= s.alpha_bits;
+     ++passes_.stencil_resolves;
+     if (frame_ == g_pass_frame)
+@@ -1003,7 +1164,7 @@ void GeGl::resolve_stencil(Surface &s) {
      passes_.pixels += static_cast<std::uint64_t>(1 + std::popcount(s.alpha_bits)) *
                        static_cast<std::uint64_t>((r.x1 - r.x0 + 1) * (r.y1 - r.y0 + 1) * scale_ * scale_);
      glBindFramebuffer(GL_FRAMEBUFFER, stencil_fbo_);
@@ -2916,7 +3097,7 @@ index 70263db..5c0b191 100644
      glViewport(0, 0, static_cast<GLsizei>(s.stride) * scale_, static_cast<GLsizei>(s.height) * scale_);
      glEnable(GL_SCISSOR_TEST);
      glScissor(r.x0 * scale_, r.y0 * scale_, (r.x1 - r.x0 + 1) * scale_, (r.y1 - r.y0 + 1) * scale_);
-@@ -1028,10 +1178,170 @@ void GeGl::resolve_stencil(Surface &s) {
+@@ -1028,10 +1189,172 @@ void GeGl::resolve_stencil(Surface &s) {
          glUniform1i(u_st_bit_, static_cast<GLint>(bit));
          glDrawArrays(GL_TRIANGLES, 0, 3);
      }
@@ -2963,10 +3144,11 @@ index 70263db..5c0b191 100644
 +    return name;
 +}
 +
-+void GeGl::colour_depth(const Surface &from, const Rect &window) {
++void GeGl::colour_depth(Surface &from, const Rect &window) {
 +    const auto width = static_cast<GLsizei>(from.stride) * scale_, height = static_cast<GLsizei>(from.height) * scale_;
 +    const auto palette = depth_palettes_.find(state_.tex_depth_palette);
 +    if (window.empty() || palette == depth_palettes_.end()) return;
++    fetch_kept(from, kDepth);
 +    glActiveTexture(GL_TEXTURE1);
 +    glBindTexture(GL_TEXTURE_2D, depth_palette_texture_);
 +    glBindSampler(1, samplers_[0]);
@@ -3007,13 +3189,14 @@ index 70263db..5c0b191 100644
 +    reset_cache();
 +}
 +
-+void GeGl::shrink(const Surface &from, Rect window) {
++void GeGl::shrink(Surface &from, Rect window) {
 +    const auto width = static_cast<GLsizei>(from.stride), height = static_cast<GLsizei>(from.height);
 +    const bool same_size = small_width_ == width && small_height_ == height;
 +    if (same_size && small_pixels_ == from.pixels) {
 +        if (small_window_.holds(window)) return;
 +        window.add(small_window_);
 +    }
++    fetch_kept(from, kColour);
 +    small_pixels_ = from.pixels;
 +    small_window_ = window;
 +    glActiveTexture(GL_TEXTURE0);
@@ -3088,7 +3271,7 @@ index 70263db..5c0b191 100644
  void GeGl::sync_overlaps(Surface &s) {
      for (auto &other : surfaces_) {
          if (&other == &s || !other.alive || other.content.empty() || other.last_draw == 0u) continue;
-@@ -1068,6 +1378,16 @@ bool GeGl::batch_uses(const Surface &s) const {
+@@ -1068,6 +1391,16 @@ bool GeGl::batch_uses(const Surface &s) const {
      return state_.tex_from_target && locate(s, vram_offset(state_.tex_address), ox, oy);
  }
  
@@ -3105,7 +3288,7 @@ index 70263db..5c0b191 100644
  bool GeGl::prepare_vram_read(std::uint32_t address, std::uint32_t bytes) {
      const std::uint32_t offset = vram_offset(address);
      if (offset == kNotVram) return false;
-@@ -1106,10 +1426,106 @@ void GeGl::triangle(const GlVertex &a, const GlVertex &b, const GlVertex &c) {
+@@ -1106,10 +1439,106 @@ void GeGl::triangle(const GlVertex &a, const GlVertex &b, const GlVertex &c) {
      indices_.push_back(base + 2u);
  }
  
@@ -3212,16 +3395,17 @@ index 70263db..5c0b191 100644
      if (s.tex_from_target) {
          if (source != nullptr) {
              set_uniform(u_tex_size_, static_cast<float>(source->stride), static_cast<float>(source->height), 0.0f, 2);
-@@ -1117,7 +1533,7 @@ GLuint GeGl::texture_for_state(Surface *source, int ox, int oy) {
+@@ -1117,7 +1546,8 @@ GLuint GeGl::texture_for_state(Surface *source, int ox, int oy) {
              set_uniform(u_tex_window_, static_cast<float>(s.tex_width), static_cast<float>(s.tex_height), 0.0f, 2);
              set_uniform(u_tex_clamp_, s.clamp_u ? 1.0f : 0.0f, s.clamp_v ? 1.0f : 0.0f, 0.0f, 2);
              set_uniform_int(u_tex_opaque_, s.tex_format == 0u ? 1 : 0);
 -            if (source != current_) return source->color;
++            fetch_kept(*source, kColour);
 +            if (source != current_) return source->shrunk && scale_ > 1 ? small_picture_ : source->color;
              ++passes_.feedback_copies;
              // Sampling the surface being drawn: read from a snapshot of the sampled part.
              bind_texture0(scratch_texture_);
-@@ -1143,12 +1559,72 @@ GLuint GeGl::texture_for_state(Surface *source, int ox, int oy) {
+@@ -1143,12 +1573,72 @@ GLuint GeGl::texture_for_state(Surface *source, int ox, int oy) {
              return scratch_texture_;
          }
      }
@@ -3295,7 +3479,7 @@ index 70263db..5c0b191 100644
      GlTexture &texture = textures_[s.texture_identity];
      if (texture.id == 0u) glGenTextures(1, &texture.id);
      if (texture.hash != s.texture_hash || texture.width != s.tex_width || texture.height != s.tex_height) {
-@@ -1204,8 +1680,16 @@ void GeGl::apply_state() {
+@@ -1204,8 +1694,17 @@ void GeGl::apply_state() {
                                    source_oy + static_cast<int>(s.tex_height) - 1};
                  resolve_alpha(*source, window, bits);
              }
@@ -3309,10 +3493,11 @@ index 70263db..5c0b191 100644
 +                                       source_oy + static_cast<int>(s.tex_height) - 1}.clip(whole(*source)));
 +    }
 +    sampled_ = source;
++    fetch_kept_under_batch(surface, ox, oy);
      const bool stencil_on = s.clear ? (s.clear_flags & 0x200u) != 0u : s.stencil;
      const Rect scissored = Rect{std::max(s.sx1, 0) + ox, std::max(s.sy1, 0) + oy, s.sx2 + ox, s.sy2 + oy}.clip(whole(surface));
      if (!s.clear && s.blend && (is_dst_alpha_factor(s.src_factor) || is_dst_alpha_factor(s.dst_factor)))
-@@ -1398,15 +1882,26 @@ void GeGl::apply_state() {
+@@ -1398,15 +1897,26 @@ void GeGl::apply_state() {
          return;
      }
      bind_texture0(texture);
@@ -3341,7 +3526,7 @@ index 70263db..5c0b191 100644
      if (s.tex_func == 2u)
          set_uniform(u_env_, static_cast<float>(s.env & 0xFFu) / 255.0f, static_cast<float>((s.env >> 8u) & 0xFFu) / 255.0f,
                      static_cast<float>((s.env >> 16u) & 0xFFu) / 255.0f, 3);
-@@ -1431,6 +1926,180 @@ GeGl::Rect GeGl::batch_bounds(bool &rectangle) const {
+@@ -1431,6 +1941,180 @@ GeGl::Rect GeGl::batch_bounds(bool &rectangle) const {
      return Rect{x0, y0, x1, y1};
  }
  
@@ -3522,7 +3707,7 @@ index 70263db..5c0b191 100644
  void GeGl::flush() {
      if (batch_.empty() || indices_.empty() || !state_valid_) {
          batch_.clear();
-@@ -1445,6 +2114,7 @@ void GeGl::flush() {
+@@ -1445,6 +2129,7 @@ void GeGl::flush() {
          bool on;
          ~FlushTimer() { if (on) total += clock_ms() - start; }
      } flush_timer{flush_ms_, started, timed};
@@ -3530,7 +3715,7 @@ index 70263db..5c0b191 100644
      clear_alpha_ = batch_.front().a;
      apply_state();
      if (current_ != nullptr) {
-@@ -1465,6 +2135,24 @@ void GeGl::flush() {
+@@ -1465,6 +2150,24 @@ void GeGl::flush() {
              }
          }
          current_->last_draw = ++draw_sequence_;
@@ -3555,7 +3740,7 @@ index 70263db..5c0b191 100644
      }
      // Each draw re-specifies the vertex buffer (orphaning) and gets an index
      // buffer of its own from a rotating pool.  Writing into a buffer the GPU may
-@@ -1508,6 +2196,11 @@ void GeGl::after_transfer(const TransferRect &dst) {
+@@ -1508,6 +2211,11 @@ void GeGl::after_transfer(const TransferRect &dst) {
      // example textures packed into the unused part of a framebuffer stride) are
      // read from VRAM directly.  A copy covering a row's whole drawn extent
      // retires that row: VRAM is the truth there again and nothing is uploaded.
@@ -3567,7 +3752,7 @@ index 70263db..5c0b191 100644
      for (auto &s : surfaces_) {
          if (!s.alive || s.content.empty()) continue;
          bool flushed = false, retired = false;
-@@ -1526,6 +2219,7 @@ void GeGl::after_transfer(const TransferRect &dst) {
+@@ -1526,6 +2234,7 @@ void GeGl::after_transfer(const TransferRect &dst) {
              partial.add(std::max(x0, span.cx0), row, std::min(x1, span.cx1), row);
          });
          if (retired) recompute_bounds(s);
@@ -3575,7 +3760,7 @@ index 70263db..5c0b191 100644
          if (!partial.empty()) {
              // One rectangle per copy keeps the number of GL uploads low.
              if (!s.pending_uploads.empty()) {
-@@ -1544,12 +2238,12 @@ void GeGl::after_transfer(const TransferRect &dst) {
+@@ -1544,17 +2253,18 @@ void GeGl::after_transfer(const TransferRect &dst) {
  
  void GeGl::present(std::uint32_t fb_address, std::uint32_t stride, std::uint32_t format,
                     GLuint out_fbo, int out_width, int out_height) {
@@ -3591,7 +3776,13 @@ index 70263db..5c0b191 100644
      int ox = 0, oy = 0;
      Surface *s = offset != kNotVram ? find_surface(offset, stride, format, ox, oy) : nullptr;
      if (s != nullptr && !s->content.empty()) {
-@@ -1593,6 +2287,9 @@ void GeGl::present(std::uint32_t fb_address, std::uint32_t stride, std::uint32_t
+         apply_pending_uploads(*s);
+         sync_overlaps(*s);
++        fetch_kept(*s, kColour);
+         texture = s->color;
+         rect_w = static_cast<float>(width) / static_cast<float>(s->stride);
+         rect_h = static_cast<float>(height) / static_cast<float>(s->height);
+@@ -1593,6 +2303,9 @@ void GeGl::present(std::uint32_t fb_address, std::uint32_t stride, std::uint32_t
      glBindVertexArray(present_vao_);
      glActiveTexture(GL_TEXTURE0);
      glBindTexture(GL_TEXTURE_2D, texture);
@@ -3601,31 +3792,57 @@ index 70263db..5c0b191 100644
      glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_MIN_FILTER, GL_NEAREST);
      glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_MAG_FILTER, GL_NEAREST);
      glUniform1i(u_present_tex_, 0);
-@@ -1603,6 +2300,144 @@ void GeGl::present(std::uint32_t fb_address, std::uint32_t stride, std::uint32_t
+@@ -1603,6 +2316,257 @@ void GeGl::present(std::uint32_t fb_address, std::uint32_t stride, std::uint32_t
      reset_cache();
  }
  
-+bool GeGl::black_picture(std::uint32_t fb_address, std::uint32_t stride, std::uint32_t format) {
++void GeGl::look_at_picture(std::uint32_t fb_address, std::uint32_t stride, std::uint32_t format) {
++    look_pixels_ = 0u;
 +    flush();
 +    const std::uint32_t offset = vram_offset(fb_address);
 +    int ox = 0, oy = 0;
 +    Surface *s = offset != kNotVram ? find_surface(offset, stride, format, ox, oy) : nullptr;
-+    if (s == nullptr || s->content.empty()) return false; // drawn by the CPU, or nothing yet: not looked into
++    if (s == nullptr || s->content.empty()) return; // drawn by the CPU, or nothing yet: not looked into
 +    apply_pending_uploads(*s);
 +    sync_overlaps(*s);
 +    const Rect shown = Rect{ox, oy, ox + 479, oy + 271}.clip(whole(*s));
-+    if (shown.empty()) return false;
++    if (shown.empty()) return;
++    fetch_kept(*s, kColour);
 +    GLuint fbo = s->fbo;
 +    if (scale_ != 1) { // averaged down first, or 16 times as much would be read at 4x
 +        shrink(*s, shown);
 +        fbo = small_fbo_;
 +    }
 +    const auto width = static_cast<std::size_t>(shown.x1 - shown.x0 + 1), height = static_cast<std::size_t>(shown.y1 - shown.y0 + 1);
-+    pixels_.resize(width * height * 4u);
++    look_pixels_ = width * height;
++    if (look_buffer_ == 0u) glGenBuffers(1, &look_buffer_);
++    glBindBuffer(GL_PIXEL_PACK_BUFFER, look_buffer_);
++    if (look_room_ < look_pixels_ * 4u) {
++        look_room_ = look_pixels_ * 4u;
++        glBufferData(GL_PIXEL_PACK_BUFFER, static_cast<GLsizeiptr>(look_room_), nullptr, GL_STREAM_READ);
++    }
 +    glBindFramebuffer(GL_FRAMEBUFFER, fbo);
-+    glReadPixels(shown.x0, shown.y0, static_cast<GLsizei>(width), static_cast<GLsizei>(height), GL_RGBA, GL_UNSIGNED_BYTE, pixels_.data());
++    glReadPixels(shown.x0, shown.y0, static_cast<GLsizei>(width), static_cast<GLsizei>(height), GL_RGBA, GL_UNSIGNED_BYTE, nullptr);
++    glBindBuffer(GL_PIXEL_PACK_BUFFER, 0u);
++    glFlush();
 +    reset_cache();
-+    return is_black(pixels_.data(), width * height);
++}
++
++bool GeGl::looked_black() {
++    const std::size_t count = std::exchange(look_pixels_, 0u);
++    if (count == 0u) return false;
++    glBindBuffer(GL_PIXEL_PACK_BUFFER, look_buffer_);
++#ifdef __EMSCRIPTEN__
++    pixels_.resize(count * 4u);
++    glGetBufferSubData(GL_PIXEL_PACK_BUFFER, 0, static_cast<GLsizeiptr>(count * 4u), pixels_.data());
++    const bool black = is_black(pixels_.data(), count);
++#else
++    const void *copy = glMapBufferRange(GL_PIXEL_PACK_BUFFER, 0, static_cast<GLsizeiptr>(count * 4u), GL_MAP_READ_BIT);
++    const bool black = copy != nullptr && is_black(static_cast<const std::uint8_t *>(copy), count);
++    if (copy != nullptr) glUnmapBuffer(GL_PIXEL_PACK_BUFFER);
++#endif
++    glBindBuffer(GL_PIXEL_PACK_BUFFER, 0u);
++    return black;
 +}
 +
 +bool GeGl::is_black(const std::uint8_t *rgba, std::size_t pixels) {
@@ -3689,7 +3906,9 @@ index 70263db..5c0b191 100644
 +        glTexImage2D(GL_TEXTURE_2D, 0, GL_RGBA8, width, height, 0, GL_RGBA, GL_UNSIGNED_BYTE, nullptr);
 +        glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_MIN_FILTER, GL_NEAREST);
 +        glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_MAG_FILTER, GL_NEAREST);
-+        // As a surface's own (make_surface): depth and stencil go from one to the other bit for bit.
++        glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_WRAP_S, GL_CLAMP_TO_EDGE);
++        glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_WRAP_T, GL_CLAMP_TO_EDGE);
++        // As a surface's own (allocate): depth and stencil go from one to the other bit for bit.
 +        glBindTexture(GL_TEXTURE_2D, k.depth);
 +        glTexImage2D(GL_TEXTURE_2D, 0, GL_DEPTH24_STENCIL8, width, height, 0, GL_DEPTH_STENCIL, GL_UNSIGNED_INT_24_8, nullptr);
 +        glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_MIN_FILTER, GL_NEAREST);
@@ -3700,9 +3919,9 @@ index 70263db..5c0b191 100644
 +        k.width = width;
 +        k.height = height;
 +    }
-+    const GLint all[4] = {0, 0, width, height};
-+    glStencilMask(0xFFu);
-+    blit(s->fbo, all, k.fbo, all, GL_COLOR_BUFFER_BIT | GL_DEPTH_BUFFER_BIT | GL_STENCIL_BUFFER_BIT);
++    exchange(*s, k);
++    s->awaited = kColour | kDepth;
++    s->kept_at = kept_count_;
 +    reset_cache();
 +    k.offset = s->offset;
 +    k.stride = s->stride;
@@ -3716,9 +3935,96 @@ index 70263db..5c0b191 100644
 +    return true;
 +}
 +
++void GeGl::exchange(Surface &s, KeptPicture &k) {
++    std::swap(s.fbo, k.fbo);
++    std::swap(s.color, k.color);
++    std::swap(s.depth, k.depth);
++}
++
++void GeGl::fetch_kept(Surface &s, unsigned parts) {
++    parts &= s.awaited;
++    if (parts == 0u) return;
++    s.awaited &= ~parts;
++    const KeptPicture &k = kept_[s.kept_at];
++    const GLint all[4] = {0, 0, k.width, k.height};
++    glStencilMask(0xFFu);
++    cache_.stencil_key = ~0ull;
++    blit(k.fbo, all, s.fbo, all, ((parts & kColour) != 0u ? GL_COLOR_BUFFER_BIT : 0u) |
++                                     ((parts & kDepth) != 0u ? GL_DEPTH_BUFFER_BIT | GL_STENCIL_BUFFER_BIT : 0u));
++}
++
++GeGl::Rect GeGl::batch_covers() const {
++    // As Ge::emit_sprite makes them: two triangles, (tl, tr, bl) and (tr, br, bl).
++    constexpr std::size_t kMost = 64u;
++    const std::size_t count = batch_.size() / 6u;
++    if (count == 0u || count > kMost || batch_.size() % 6u != 0u || indices_.size() != batch_.size()) return Rect{};
++    std::array<std::pair<float, float>, kMost> across;
++    const float top = batch_.front().y, bottom = batch_[4].y;
++    for (std::size_t i = 0; i < count; ++i) {
++        const GlVertex *v = &batch_[i * 6u];
++        const auto at = [](const GlVertex &p, float x, float y) { return p.x == x && p.y == y && p.w == 1.0f; };
++        const float left = v[0].x, right = v[4].x;
++        if (!(left < right && top < bottom && at(v[0], left, top) && at(v[1], right, top) && at(v[2], left, bottom) &&
++              at(v[3], right, top) && at(v[4], right, bottom) && at(v[5], left, bottom)))
++            return Rect{};
++        for (std::uint32_t k = 0; k < 6u; ++k)
++            if (indices_[i * 6u + k] != i * 6u + k) return Rect{};
++        across[i] = {left, right};
++    }
++    std::sort(across.begin(), across.begin() + static_cast<std::ptrdiff_t>(count));
++    const float first = across[0].first;
++    float last = across[0].second;
++    for (std::size_t i = 1; i < count; ++i) {
++        if (across[i].first > last) return Rect{};
++        last = std::max(last, across[i].second);
++    }
++    const auto whole_pixel = [](float x) { return x == std::floor(x) && std::abs(x) < 65536.0f; };
++    if (!whole_pixel(first) || !whole_pixel(last) || !whole_pixel(top) || !whole_pixel(bottom)) return Rect{};
++    return Rect{std::max(static_cast<int>(first), std::max(state_.sx1, 0)), std::max(static_cast<int>(top), std::max(state_.sy1, 0)),
++                std::min(static_cast<int>(last) - 1, state_.sx2), std::min(static_cast<int>(bottom) - 1, state_.sy2)};
++}
++
++void GeGl::fetch_kept_under_batch(Surface &s, int ox, int oy) {
++    if (s.awaited == 0u) return;
++    const GlDrawState &d = state_;
++    const bool wipes = d.clear && (d.clear_flags & 0x700u) == 0x700u;
++    // The colours alone, by a draw that lets nothing through; without an alpha in the format there is none to keep.
++    const bool paints = !d.clear && d.fb_format == 0u && !d.blend && !d.alpha_test && !d.z_test && !d.stencil && d.mask_rgb == 0u &&
++                        sampled_ != &s;
++    const unsigned replaced = wipes ? kColour | kDepth : paints ? kColour : 0u;
++    if ((s.awaited & replaced) != 0u) {
++        const Rect covered = batch_covers().shifted(ox, oy).clip(whole(s));
++        if (covered.holds(s.content) && covered.holds(s.alpha_stale) && covered.holds(s.stencil_stale)) {
++            // Beside what the game has drawn there is still what was uploaded with the surface.
++            const unsigned parts = s.awaited & replaced;
++            const KeptPicture &k = kept_[s.kept_at];
++            const GLbitfield mask = ((parts & kColour) != 0u ? GL_COLOR_BUFFER_BIT : 0u) |
++                                    ((parts & kDepth) != 0u ? GL_DEPTH_BUFFER_BIT | GL_STENCIL_BUFFER_BIT : 0u);
++            const Rect all = whole(s);
++            glStencilMask(0xFFu);
++            cache_.stencil_key = ~0ull;
++            for (const Rect &beside : {Rect{covered.x1 + 1, 0, all.x1, all.y1}, Rect{0, 0, covered.x0 - 1, all.y1},
++                                       Rect{covered.x0, covered.y1 + 1, covered.x1, all.y1}, Rect{covered.x0, 0, covered.x1, covered.y0 - 1}}) {
++                if (beside.empty()) continue;
++                const GLint area[4] = {beside.x0 * scale_, beside.y0 * scale_, (beside.x1 + 1) * scale_, (beside.y1 + 1) * scale_};
++                blit(k.fbo, area, s.fbo, area, mask);
++            }
++            s.awaited &= ~parts;
++            if (wipes) { // stencil and alpha are the same everywhere now
++                if (!s.stencil_stale.empty()) s.stencil_bits |= s.alpha_bits;
++                s.alpha_stale = s.stencil_stale = Rect{};
++                s.stale_value = -1;
++            }
++        }
++    }
++    const bool depth = d.clear ? (d.clear_flags & 0x600u) != 0u : d.z_test || d.stencil;
++    fetch_kept(s, kColour | (depth ? kDepth : 0u));
++}
++
 +void GeGl::restore_picture() {
 +    if (kept_count_ == 0u) return;
 +    flush();
++    for (auto &s : surfaces_) s.awaited = 0u;
 +    for (std::size_t i = 0; i < kept_count_; ++i) {
 +        const KeptPicture &k = kept_[i];
 +        // Found again: drawing may have made the surface anew.
@@ -3727,9 +4033,7 @@ index 70263db..5c0b191 100644
 +        if (s == nullptr || s->offset != k.offset || static_cast<GLsizei>(s->stride) * scale_ != k.width ||
 +            static_cast<GLsizei>(s->height) * scale_ != k.height)
 +            continue;
-+        const GLint all[4] = {0, 0, k.width, k.height};
-+        glStencilMask(0xFFu);
-+        blit(k.fbo, all, s->fbo, all, GL_COLOR_BUFFER_BIT | GL_DEPTH_BUFFER_BIT | GL_STENCIL_BUFFER_BIT);
++        exchange(*s, kept_[i]);
 +        s->alpha_stale = k.alpha_stale;
 +        s->stencil_stale = k.stencil_stale;
 +        s->stencil_bits = k.stencil_bits;
@@ -3747,7 +4051,7 @@ index 70263db..5c0b191 100644
      for (const auto &s : surfaces_) {
          if (!s.alive) continue;
 diff --git a/profile/host/ge_gl.hpp b/profile/host/ge_gl.hpp
-index 39cb869..24bf50b 100644
+index 39cb869..ef9e702 100644
 --- a/profile/host/ge_gl.hpp
 +++ b/profile/host/ge_gl.hpp
 @@ -13,14 +13,19 @@
@@ -3813,13 +4117,15 @@ index 39cb869..24bf50b 100644
      // Makes VRAM current for a range the CPU is about to read (texture decode).
      // Returns true when GPU pixels were downloaded into the range.
      bool prepare_vram_read(std::uint32_t address, std::uint32_t bytes);
-@@ -109,7 +127,39 @@ public:
+@@ -109,7 +127,41 @@ public:
      // Draws the displayed framebuffer into `out_fbo` (0 = the canvas).
      void present(std::uint32_t fb_address, std::uint32_t stride, std::uint32_t format,
                   GLuint out_fbo, int out_width, int out_height);
 -    void next_frame() { ++frame_; }
-+    // Whether nothing but black is in the displayed framebuffer.  Waits for the GPU and reads the picture back.
-+    bool black_picture(std::uint32_t fb_address, std::uint32_t stride, std::uint32_t format);
++    // Whether nothing but black is in the displayed framebuffer, asked in two steps so that nothing waits for the GPU:
++    // the first has it copy the picture as soon as it is drawn, the second, a frame later, looks at the copy.
++    void look_at_picture(std::uint32_t fb_address, std::uint32_t stride, std::uint32_t format);
++    bool looked_black(); // false too if there was no picture to look at
 +    [[nodiscard]] static bool is_black(const std::uint8_t *rgba, std::size_t pixels);
 +    void next_frame() {
 +        ++frame_;
@@ -3834,9 +4140,9 @@ index 39cb869..24bf50b 100644
 +    void evict_hd(bool on_screen_too = false) noexcept;
 +    // Carries both out.  On the thread that draws, with its context current; only needed while no frames are drawn.
 +    void trim_hd();
-+    // For a picture between two frames (see ge.cpp): keeps a copy of the colours of the
-+    // surface at `fb_address` so that it can be drawn over, and puts them back.
-+    // Keeps what is in a buffer (colour, depth and stencil) so that it can be drawn over and put back.
++    // For a picture between two frames (see ge.cpp): keeps what is in the buffer at `fb_address` (colour, depth and
++    // stencil) so that it can be drawn over and put back.  Nothing is copied for it: the buffer's own textures are laid
++    // aside and spare ones take their place, and what was in it is copied there only once a draw needs it (fetch_kept).
 +    // `more`: besides those kept already; otherwise those are forgotten first.  False: there is no such buffer.
 +    bool keep_picture(std::uint32_t fb_address, std::uint32_t stride, std::uint32_t format, bool more = false);
 +    // Puts every kept buffer back as it was.
@@ -3854,7 +4160,7 @@ index 39cb869..24bf50b 100644
      // Internal resolution as a multiple of the PSP's (1 = native 480x272).
      // Changing it writes GPU-only pixels back to VRAM and rebuilds every
      // surface at the new size.  Returns the scale actually used, which the GL
-@@ -144,6 +194,7 @@ private:
+@@ -144,6 +196,7 @@ private:
              if (!intersects(o)) return Rect{};
              return Rect{std::max(x0, o.x0), std::max(y0, o.y0), std::min(x1, o.x1), std::min(y1, o.y1)};
          }
@@ -3862,9 +4168,14 @@ index 39cb869..24bf50b 100644
          [[nodiscard]] Rect shifted(int dx, int dy) const {
              return empty() ? Rect{} : Rect{x0 + dx, y0 + dy, x1 + dx, y1 + dy};
          }
-@@ -155,6 +206,15 @@ private:
+@@ -154,7 +207,20 @@ private:
+         Rect gpu_dirty;  // drawn by the GPU since the last download to VRAM
          Rect content;    // everything the GPU has drawn
          bool alive{true};
++        // While a picture between frames is drawn: the parts (kColour, kDepth) of this surface whose pixels are still
++        // only in kept_[kept_at], not in its own textures yet.
++        unsigned awaited{};
++        std::size_t kept_at{};
          std::uint64_t last_draw{};  // draw sequence of the newest batch drawn into it
 +        std::uint64_t pixels{};     // another number after every change to `color`, unlike any other surface's
 +        // Holds a much smaller copy of another surface.  Games make those to blur with,
@@ -3878,7 +4189,7 @@ index 39cb869..24bf50b 100644
          std::vector<Rect> pending_uploads; // VRAM rectangles a block transfer rewrote
          // The PSP keeps the stencil in the framebuffer's alpha.  Here it lives
          // in the GL stencil buffer while drawing and is copied into the colour
-@@ -183,6 +243,22 @@ private:
+@@ -183,6 +249,34 @@ private:
          std::uint64_t hash{};
          std::uint32_t width{}, height{};
      };
@@ -3896,12 +4207,24 @@ index 39cb869..24bf50b 100644
 +        int width{}, height{};
 +    };
 +    std::array<WaitingPicture, kWaitingPlaces> waiting_;
++    GLuint look_buffer_{};
++    std::size_t look_room_{}, look_pixels_{}; // of the buffer, in bytes; of the picture in it that was not looked at yet
 +    std::vector<KeptPicture> kept_; // textures stay for the next time; the first kept_count_ hold a buffer
 +    std::size_t kept_count_{};
++    static constexpr unsigned kColour = 1u, kDepth = 2u; // parts of a surface; the stencil goes with the depth
++    // Copies what `parts` of a surface held when it was kept into its own textures, if that has not been done yet.
++    // Has to come before anything reads those pixels or changes only some of them.
++    void fetch_kept(Surface &s, unsigned parts);
++    // The same for the pending batch, which is about to be drawn into `s`: nothing it is sure to cover is copied.
++    void fetch_kept_under_batch(Surface &s, int ox, int oy);
++    // The pixels the pending batch covers without a gap, if it is made of upright rectangles side by side; else empty.
++    [[nodiscard]] Rect batch_covers() const;
++    // Puts the textures of a surface and of a kept picture in each other's place.
++    static void exchange(Surface &s, KeptPicture &k);
  
      [[nodiscard]] static std::uint32_t bpp_of(std::uint32_t format) { return format == 3u ? 4u : 2u; }
      [[nodiscard]] std::uint32_t row_bytes(const Surface &s) const { return s.stride * bpp_of(s.format); }
-@@ -193,8 +269,23 @@ private:
+@@ -193,8 +287,23 @@ private:
      Surface &surface_for_draw(std::uint32_t offset, std::uint32_t stride, std::uint32_t format,
                                std::uint32_t rows, int &ox, int &oy);
      Surface *find_surface(std::uint32_t offset, std::uint32_t stride, std::uint32_t format, int &ox, int &oy);
@@ -3911,10 +4234,10 @@ index 39cb869..24bf50b 100644
 +        return s.z_offset + static_cast<std::uint32_t>(std::max(s.content.y1 + 1 - s.z_oy, 0)) * s.z_stride * 2u;
 +    }
 +    // Draws `window` of a surface's depth, coloured by the palette of the current state, into depth_picture_.
-+    void colour_depth(const Surface &from, const Rect &window);
++    void colour_depth(Surface &from, const Rect &window);
 +    void pixels_changed(Surface &s) { s.pixels = ++pixel_changes_; }
 +    // Averages `window` of a surface down to PSP size in small_picture_, unless that still holds it.
-+    void shrink(const Surface &from, Rect window);
++    void shrink(Surface &from, Rect window);
 +    // What the pending batch can sample of `from`, where its texture starts at (ox, oy).
 +    [[nodiscard]] Rect batch_texels(const Surface &from, int ox, int oy) const;
 +    // Texels per pixel of the pending batch, on the axis where that is lower.
@@ -3925,7 +4248,7 @@ index 39cb869..24bf50b 100644
      void absorb(Surface &into, Surface &from);
      // Brings `s` up to date with GPU pixels of overlapping surfaces in another layout.
      void sync_overlaps(Surface &s);
-@@ -213,6 +304,8 @@ private:
+@@ -213,6 +322,8 @@ private:
      // Part of a VRAM rectangle that falls inside `s`, in surface pixels.
      [[nodiscard]] Rect overlap(const Surface &s, const TransferRect &rect) const;
      [[nodiscard]] bool batch_uses(const Surface &s) const;
@@ -3934,7 +4257,7 @@ index 39cb869..24bf50b 100644
      GLuint texture_for_state(Surface *source, int ox, int oy);
      [[nodiscard]] static Rect whole(const Surface &s) {
          return Rect{0, 0, static_cast<int>(s.stride) - 1, static_cast<int>(s.height) - 1};
-@@ -229,7 +322,7 @@ private:
+@@ -229,7 +340,7 @@ private:
      bool batch_writes_stencil_{};
      int batch_stencil_value_{-1}; // value a rectangular stencil batch sets everywhere it covers
      GLsizei scratch_width_{}, scratch_height_{};
@@ -3943,7 +4266,7 @@ index 39cb869..24bf50b 100644
      void apply_state();
      // glBlitFramebuffer with the scissor test off and all colour channels on.
      void blit(GLuint from, const GLint src[4], GLuint to, const GLint dst[4], GLbitfield mask);
-@@ -257,6 +350,7 @@ private:
+@@ -257,6 +368,7 @@ private:
      void set_uniform_int(GLint location, int value);
      Cache cache_{};
      GLuint samplers_[8]{};
@@ -3951,7 +4274,7 @@ index 39cb869..24bf50b 100644
  
      psprecomp::GuestMemory &memory_;
      GLuint program_{}, present_program_{};
-@@ -270,6 +364,7 @@ private:
+@@ -270,6 +382,7 @@ private:
      GLint u_tex_alpha_{}, u_tex_double_{}, u_env_{}, u_alpha_test_{}, u_alpha_func_{}, u_alpha_ref_{}, u_alpha_mask_{};
      GLint u_src_scale_{}, u_clear_{}, u_tex_window_{}, u_tex_clamp_{};
      GLint u_fog_{}, u_fog_enable_{}, u_fog_color_{};
@@ -3959,7 +4282,7 @@ index 39cb869..24bf50b 100644
      GLint u_present_tex_{}, u_present_rect_{}, u_present_origin_{};
      GLuint reinterpret_program_{};
      GLint u_ri_src_{}, u_ri_mode_{}, u_ri_format_{}, u_ri_delta_{}, u_ri_row_bytes_{}, u_ri_src_size_{};
-@@ -280,11 +375,46 @@ private:
+@@ -280,11 +393,46 @@ private:
      GLuint staging_fbo_{}, staging_texture_{};
      GLint u_ri_scale_{};
      GLuint stencil_program_{}, alpha_program_{}, stencil_fbo_{};
@@ -4006,7 +4329,7 @@ index 39cb869..24bf50b 100644
      std::vector<GlVertex> batch_;
      GlDrawState state_{};
      bool state_valid_{};
-@@ -295,7 +425,7 @@ private:
+@@ -295,7 +443,7 @@ private:
  public:
      // Extra GL passes per kind, for profiling.
      struct PassCounters {
@@ -5603,7 +5926,7 @@ index 16bb2e6..0d7aa8e 100644
      std::uint32_t pad_buttons_{};
      std::uint32_t latch_make_{}, latch_break_{}; // buttons pressed / released since the last sceCtrlReadLatch
 diff --git a/profile/host/main.cpp b/profile/host/main.cpp
-index 7a0e556..ae38ca2 100644
+index 7a0e556..76b4b06 100644
 --- a/profile/host/main.cpp
 +++ b/profile/host/main.cpp
 @@ -2,8 +2,11 @@
@@ -5632,14 +5955,14 @@ index 7a0e556..ae38ca2 100644
  #else
  #include <EGL/egl.h>
  #include <EGL/eglext.h>
-@@ -126,35 +131,162 @@ bool enable_gl() {
+@@ -126,35 +131,165 @@ bool enable_gl() {
      return true;
  }
  
 +// Looks at the next pictures for the page: how many in a row, up to the newest, were black from edge to edge.
 +struct BlackWatch {
 +    int left = 0;            // pictures still to come that are looked at (main thread)
-+    bool due = false;        // the last one is still to be looked at (main thread)
++    bool due = false;        // the last one has been copied, but not looked at yet (main thread)
 +    std::uint32_t turn = 0;  // counts the requests (main thread)
 +    std::atomic<std::uint32_t> found{0}; // the request it belongs to in the upper bits, the number in the lower 8
 +
@@ -5658,19 +5981,24 @@ index 7a0e556..ae38ca2 100644
  bool step(double budget_ms) {
      auto &s = g_session;
      if (!s.running) return false;
-+    // A picture is looked at when the next frame begins: right after its own, reading it back would wait for the GPU to draw it.
++    // A picture is looked at when the next frame begins: by then the GPU has drawn and copied it, and nothing waits.
 +    if (std::exchange(g_black.due, false)) {
-+        const auto &d = s.kernel->display();
-+        s.kernel->ge_worker().post([turn = g_black.turn, fb = d.framebuffer, stride = d.stride, format = d.format] {
-+            if (auto *gl = g_session.gl.get()) g_black.add(turn, gl->black_picture(fb, stride, format));
++        s.kernel->ge_worker().post([turn = g_black.turn] {
++            if (auto *gl = g_session.gl.get()) g_black.add(turn, gl->looked_black());
 +        });
 +    }
      s.running = s.kernel->frame(budget_ms);
      if (s.use_gl) {
-         s.kernel->ge_worker().post([] {
-             if (auto *gl = g_session.gl.get()) gl->next_frame();
-         });
+-        s.kernel->ge_worker().post([] {
+-            if (auto *gl = g_session.gl.get()) gl->next_frame();
++        const auto &d = s.kernel->display();
 +        g_black.due = g_black.left > 0;
++        s.kernel->ge_worker().post([look = g_black.due, fb = d.framebuffer, stride = d.stride, format = d.format] {
++            if (auto *gl = g_session.gl.get()) {
++                gl->next_frame();
++                if (look) gl->look_at_picture(fb, stride, format);
++            }
+         });
      } else {
          s.kernel->read_framebuffer(s.rgba.data());
 +        if (g_black.left > 0) g_black.add(g_black.turn, pspweb::GeGl::is_black(s.rgba.data(), s.rgba.size() / 4u));
@@ -5700,8 +6028,8 @@ index 7a0e556..ae38ca2 100644
 +#if defined(__EMSCRIPTEN__)
 +// Finished pictures on their way to the display (outbox.hpp); on the GE thread, but for its counts.
 +pspweb::Outbox g_outbox;
-+// In menus a picture goes on the canvas as soon as it is finished: a cursor that answers a frame sooner counts for more
-+// there than even steps from picture to picture.
++// In menus and timing checks a picture goes on the canvas as soon as it is finished: a cursor that answers a frame sooner,
++// or a mark that is seen where it is, counts for more there than even steps from picture to picture.
 +std::atomic<bool> g_at_once{false};
 +static_assert(pspweb::Outbox::kPlaces == pspweb::GeGl::kWaitingPlaces);
 +#endif
@@ -5746,7 +6074,7 @@ index 7a0e556..ae38ca2 100644
 -        gl->present(fb, stride, format, fbo, static_cast<int>(kWidth) * scale, static_cast<int>(kHeight) * scale);
 +        const int width = static_cast<int>(kWidth) * scale, height = static_cast<int>(kHeight) * scale;
 +        auto &ge = g_session.kernel->ge();
-+        // Where the picture goes: a place in the outbox, or the canvas itself in menus and while no refreshes come in.
++        // Where the picture goes: a place in the outbox, or the canvas itself in menus and timing checks and while no refreshes come in.
 +        const auto out = [&]() -> GLuint {
 +#if defined(__EMSCRIPTEN__)
 +            if (asked_ms != 0.0 && worker.refreshes()) {
@@ -5801,7 +6129,7 @@ index 7a0e556..ae38ca2 100644
  }
  
  // Runs on the thread with the GL context: sets up the GL renderer.
-@@ -180,16 +312,33 @@ int out_height() { return static_cast<int>(kHeight) * g_session.scale.load(); }
+@@ -180,16 +315,33 @@ int out_height() { return static_cast<int>(kHeight) * g_session.scale.load(); }
  #if defined(__EMSCRIPTEN__)
  
  namespace {
@@ -5836,7 +6164,7 @@ index 7a0e556..ae38ca2 100644
  void report_web_profile() {
      auto &p = g_web_profile;
      if (!p.enabled || ++p.frames < 60) return;
-@@ -198,45 +347,127 @@ void report_web_profile() {
+@@ -198,45 +350,127 @@ void report_web_profile() {
      const double steps = std::max(p.steps, 1);
      const double ge_ms = (worker.busy_ms() - p.ge_busy_from) / steps;
      const double wait_ms = (s.kernel->ge_wait_ms() - p.ge_wait_from) / steps;
@@ -5904,7 +6232,7 @@ index 7a0e556..ae38ca2 100644
 +    p.flips_from = flips;
 +}
 +
-+// start.html lets the game get ready behind the opening movie: it runs until it opens the file the page has named
++// The title screen lets the game get ready behind the opening movie: it runs until it opens the file the page has named
 +// (the music of the title) and goes on when the page shows it.  The page answers for that file, or for none while
 +// the game stands still.
 +bool g_waiting = false;
@@ -5981,7 +6309,7 @@ index 7a0e556..ae38ca2 100644
          report_web_profile();
          // The frame's cost is whichever thread was busier: the guest (not
          // counting time spent waiting for the GE) or the GE.
-@@ -245,10 +476,11 @@ void web_frame() {
+@@ -245,10 +479,11 @@ void web_frame() {
          if (worker.threaded()) cost = std::max(cost, ge_busy - ge_busy_last);
          ge_busy_last = ge_busy;
          ge_wait_last = ge_wait;
@@ -5994,7 +6322,7 @@ index 7a0e556..ae38ca2 100644
      }
      if (!s.running) {
          EM_ASM({ if (Module.pspStatus) Module.pspStatus(UTF8ToString($0)); }, s.kernel->halt_reason().c_str());
-@@ -256,6 +488,14 @@ void web_frame() {
+@@ -256,6 +491,14 @@ void web_frame() {
  }
  } // namespace
  
@@ -6009,7 +6337,7 @@ index 7a0e556..ae38ca2 100644
  // Sets the internal resolution (1..4 times 480x272) and resizes the canvas.
  // Returns the scale that will be used, or 0 while the GL renderer is not up yet.
  extern "C" EMSCRIPTEN_KEEPALIVE int pspweb_set_render_scale(int scale) {
-@@ -271,19 +511,79 @@ extern "C" EMSCRIPTEN_KEEPALIVE int pspweb_set_render_scale(int scale) {
+@@ -271,19 +514,79 @@ extern "C" EMSCRIPTEN_KEEPALIVE int pspweb_set_render_scale(int scale) {
      return scale;
  }
  
@@ -6023,7 +6351,7 @@ index 7a0e556..ae38ca2 100644
      EM_ASM({ if (Module.pspAudio) Module.pspAudio(HEAP16.subarray($0 >> 1, ($0 >> 1) + $1 * 2)); }, samples, frames);
  }
  
-+// Whether a menu is open (see g_at_once); the page says so before each frame of the game.
++// Whether a menu or a timing check is open (see g_at_once); the page says so before each frame of the game.
 +extern "C" EMSCRIPTEN_KEEPALIVE void pspweb_show_at_once(int on) { g_at_once.store(on != 0); }
 +
  extern "C" EMSCRIPTEN_KEEPALIVE void pspweb_set_pad(std::uint32_t buttons, std::uint32_t lx, std::uint32_t ly) {
@@ -6089,7 +6417,7 @@ index 7a0e556..ae38ca2 100644
  namespace {
  // Creates the WebGL2 context on the calling thread (the GE thread when there
  // is one: the canvas has been handed to it) and the GL renderer.
-@@ -296,22 +596,35 @@ void init_web_gl(bool threaded) {
+@@ -296,27 +599,40 @@ void init_web_gl(bool threaded) {
      attributes.depth = false;
      attributes.stencil = false;
      attributes.antialias = false;
@@ -6128,12 +6456,18 @@ index 7a0e556..ae38ca2 100644
          return 1;
      // The GE gets a thread of its own (with the canvas) unless ?threads=0 or the
      // browser cannot draw WebGL2 on an OffscreenCanvas.
-@@ -324,15 +637,39 @@ int main() {
+     const bool threaded = EM_ASM_INT({
+-        if (/[?&]threads=0(&|$)/.test(location.search)) return 0;
++        if (/[?&]threads=0(&|$)/.test(Module.pspQuery || location.search)) return 0;
+         try {
+             return typeof OffscreenCanvas != 'undefined' && !!new OffscreenCanvas(1, 1).getContext('webgl2') ? 1 : 0;
+         } catch (e) {
+@@ -324,15 +640,39 @@ int main() {
          }
      }) != 0;
      g_session.use_gl = true;
 +    pspweb::hd_textures().start();
-+    const bool message_loop = EM_ASM_INT({ return location.search.indexOf('timer') >= 0 ? 1 : 0; }) != 0;
++    const bool message_loop = EM_ASM_INT({ return (Module.pspQuery || location.search).indexOf('timer') >= 0 ? 1 : 0; }) != 0;
 +    g_display_loop = !message_loop;
 +    pspweb::g_page_hidden.store(EM_ASM_INT({ return document.hidden ? 1 : 0; }) != 0);
 +    emscripten_set_visibilitychange_callback(nullptr, false,
@@ -6170,7 +6504,7 @@ index 7a0e556..ae38ca2 100644
  
 diff --git a/profile/host/outbox.hpp b/profile/host/outbox.hpp
 new file mode 100644
-index 0000000..1175572
+index 0000000..e6e0c76
 --- /dev/null
 +++ b/profile/host/outbox.hpp
 @@ -0,0 +1,91 @@
@@ -6190,7 +6524,7 @@ index 0000000..1175572
 +// and there is a whole frame's time to draw one.  A picture that is not finished
 +// by then is shown at the next refresh, or never if its follower is due as well.
 +//
-+// Menus do without it: there each picture goes on the canvas as it is finished (g_at_once in main.cpp).
++// Menus and timing checks do without it: there each picture goes on the canvas as it is finished (g_at_once in main.cpp).
 +//
 +// This only keeps the times; the buffers are GeGl's (waiting_picture).
 +// scripts/test_outbox.cpp replays displays of several rates against it.
@@ -6454,6 +6788,87 @@ index 0000000..b9db54d
 +    std::int32_t position_{};
 +    std::array<Last<39>, 2> in_{};
 +    std::array<Last<20>, 2> out_{};
++};
++
++} // namespace pspweb
+diff --git a/profile/host/round_table.hpp b/profile/host/round_table.hpp
+new file mode 100644
+index 0000000..042de55
+--- /dev/null
++++ b/profile/host/round_table.hpp
+@@ -0,0 +1,75 @@
++#pragma once
++
++#include <cstddef>
++#include <cstdint>
++#include <vector>
++
++namespace pspweb {
++
++// A table of numbers by 64-bit key that is filled anew for every picture.  Clearing it only starts a new round, whatever
++// was put in, and nothing is allocated any more once it has grown to what a picture needs (an std::unordered_map
++// allocates and frees every entry).  Places in it hold until the next entry is added.
++template <typename V>
++class RoundTable {
++public:
++    void clear() {
++        used_ = 0;
++        if (++round_ != 0u) return;
++        for (Slot &slot : slots_) slot.round = 0u; // the count came round: what is left from its last time must not count
++        round_ = 1u;
++    }
++
++    [[nodiscard]] V *find(std::uint64_t key) {
++        if (used_ == 0u) return nullptr;
++        for (std::size_t at = place(key);; at = (at + 1u) & (slots_.size() - 1u)) {
++            Slot &slot = slots_[at];
++            if (slot.round != round_) return nullptr;
++            if (slot.key == key) return &slot.value;
++        }
++    }
++
++    // The entry of `key`, made with `first` in it if there is none.
++    V &get(std::uint64_t key, V first = V{}, bool *added = nullptr) {
++        if ((used_ + 1u) * 2u > slots_.size()) grow();
++        for (std::size_t at = place(key);; at = (at + 1u) & (slots_.size() - 1u)) {
++            Slot &slot = slots_[at];
++            const bool is_new = slot.round != round_;
++            if (!is_new && slot.key != key) continue;
++            if (added != nullptr) *added = is_new;
++            if (is_new) {
++                slot = Slot{key, round_, first};
++                ++used_;
++            }
++            return slot.value;
++        }
++    }
++
++private:
++    struct Slot {
++        std::uint64_t key{};
++        std::uint32_t round{};
++        V value{};
++    };
++
++    [[nodiscard]] std::size_t place(std::uint64_t key) const {
++        // The upper half has every bit of the key in it.
++        key ^= key >> 32u;
++        return static_cast<std::size_t>((key * 0x9E3779B97F4A7C15ull) >> 32u) & (slots_.size() - 1u);
++    }
++
++    void grow() {
++        std::vector<Slot> old(slots_.empty() ? 256u : slots_.size() * 2u);
++        old.swap(slots_);
++        const std::uint32_t round = round_;
++        used_ = 0;
++        round_ = 1u;
++        for (const Slot &slot : old)
++            if (slot.round == round) get(slot.key) = slot.value;
++    }
++
++    std::vector<Slot> slots_; // a power of two of them, at most half in use
++    std::size_t used_{};
++    std::uint32_t round_{1u};
 +};
 +
 +} // namespace pspweb
@@ -6930,7 +7345,7 @@ index 3ec9a33..a906532 100644
          std::function<void(bool)> done;
          bool failed{};
 diff --git a/profile/web/shell.html b/profile/web/shell.html
-index eab338e..ee772cc 100644
+index eab338e..958aa94 100644
 --- a/profile/web/shell.html
 +++ b/profile/web/shell.html
 @@ -11,63 +11,90 @@
@@ -7289,7 +7704,7 @@ index eab338e..ee772cc 100644
    <div id="touch" class="controls" aria-hidden="true">
      <div class="cluster left">
        <div class="ctl shoulder" data-btn="256">L</div>
-@@ -221,38 +285,248 @@
+@@ -221,38 +285,255 @@
        </div>
      </div>
    </div>
@@ -7317,11 +7732,21 @@ index eab338e..ee772cc 100644
 -      'Cross-Origin-Embedder-Policy headers (scripts/serve.py does this).';
 -    statusEl.className = 'status err';
 +  var words = window.gameWords || null;
++  // This page can be a file of its own or a part of another one that opens it in a frame (web/index.html of the game). There it
++  // has no address, and the frame says what comes after the ? in data-query.
++  var query = window.frameElement && window.frameElement.dataset.query || location.search;
++  function startAgain(language) { // in another language if one is named
++    if (outer.restartGame) { outer.restartGame(language); return; }
++    if (!language) { location.reload(); return; }
++    var address = new URL(location.href);
++    address.searchParams.set('language', language);
++    location.replace(address);
+   }
 +  function t(text) { // a text of this page in the player's language; {0} and on are the arguments after it
 +    if (words) return words.t.apply(null, arguments);
 +    for (var n = 1; n < arguments.length; n++) text = text.replaceAll('{' + (n - 1) + '}', arguments[n]);
 +    return text;
-   }
++  }
 +  var messageEl = document.getElementById('message'), statusEl = document.getElementById('status');
    var fpsEl = document.getElementById('fps');
 +  // Everything the game prints goes to the browser's console. The last lines are kept for when it stops.
@@ -7402,7 +7827,7 @@ index eab338e..ee772cc 100644
 +        var path = folder + '/' + name;
 +        tree[path] = FS.lookupPath(path).node;
 +        if (FS.isDir(tree[path].mode)) walk(path);
-+      });
+       });
 +    })(SAVE_ROOT);
 +    return tree;
 +  }
@@ -7419,7 +7844,7 @@ index eab338e..ee772cc 100644
 +      if (cursor) { times[cursor.primaryKey] = +cursor.key; cursor.continue(); return; }
 +      Object.keys(times).forEach(function (path) {
 +        if (times[path] !== savesKept[path] || news.includes(path)) store.get(path).onsuccess = function (e) { entries[path] = e.target.result; };
-       });
++      });
 +    };
 +    await finished(work);
 +    var tree = saveTree();
@@ -7464,7 +7889,7 @@ index eab338e..ee772cc 100644
 +        title: t('Saves'),
 +        text: t('The browser could not read your saves: {0}.\n\nNothing was deleted, but new saves may not be stored either.', reason(e)),
 +        buttons: [t('Try again'), t('Play without them')],
-+        answer: function (i) { if (i === 0) location.reload(); }
++        answer: function (i) { if (i === 0) startAgain(); }
 +      });
 +    }
 +  }); }
@@ -7547,10 +7972,7 @@ index eab338e..ee772cc 100644
 +          text: t('The Japanese version could not be loaded: {0}.', String(e.message || e)),
 +          buttons: [t('Try again'), t('Play in English')],
 +          answer: function (i) {
-+            if (i === 0) { location.reload(); return; }
-+            var english = new URL(location.href);
-+            english.searchParams.set('language', 'en');
-+            location.replace(english);
++            startAgain(i === 0 ? '' : 'en');
 +          }
 +        });
 +      });
@@ -7558,7 +7980,7 @@ index eab338e..ee772cc 100644
    }
    // Which GPU the browser draws with (software renderers make high resolutions slow).
    (function () {
-@@ -260,65 +534,184 @@
+@@ -260,65 +541,185 @@
        var gl = document.createElement('canvas').getContext('webgl2');
        var info = gl && gl.getExtension('WEBGL_debug_renderer_info');
        var name = gl ? (info ? gl.getParameter(info.UNMASKED_RENDERER_WEBGL) : gl.getParameter(gl.RENDERER)) : 'no WebGL2';
@@ -7568,11 +7990,12 @@ index eab338e..ee772cc 100644
      } catch (e) {}
    })();
    var Module = {
++    pspQuery: query, // for host/main.cpp
      canvas: document.getElementById('canvas'),
 -    // ?profile: per-frame timing breakdown in the log (see README).
 -    preRun: [mountSaves].concat(/[?&]profile\b/.test(location.search) ? [function () { ENV.PSPWEB_FRAME_PROFILE = '1'; }] : []),
 +    // ?profile: per-frame timing breakdown in a corner of the picture (see README).
-+    preRun: [mountSaves, loadLanguage].concat(/[?&]profile\b/.test(location.search) ? [function () { ENV.PSPWEB_FRAME_PROFILE = '1'; }] : []),
++    preRun: [mountSaves, loadLanguage].concat(/[?&]profile\b/.test(query) ? [function () { ENV.PSPWEB_FRAME_PROFILE = '1'; }] : []),
      print: function (text) { console.log(text); appendLog(text); },
      printErr: function (text) { console.warn(text); appendLog(text); },
 -    setStatus: function (text) { if (text) statusEl.textContent = text; },
@@ -7608,7 +8031,7 @@ index eab338e..ee772cc 100644
 +        title: t('Picture lost'),
 +        text: t('The graphics of this device were reset, and the picture of the game with them.\n\nReload the page and go on from your last save.'),
 +        buttons: [t('Reload'), t('Close')],
-+        answer: function (i) { if (i === 0) location.reload(); }
++        answer: function (i) { if (i === 0) startAgain(); }
 +      });
 +    },
 +    pspNoGraphics: function () {
@@ -7676,7 +8099,7 @@ index eab338e..ee772cc 100644
 +  }
 +  if (WebAssembly.instantiateStreaming) {
 +    Module.instantiateWasm = function (imports, receive) {
-+      var url = new URL('index.wasm', location.href).href;
++      var url = new URL('index.wasm', document.baseURI).href;
 +      WebAssembly.instantiateStreaming(fetchWasm(url), imports)
 +        .catch(async function () {
 +          // Retry from the server if cached bytes or the Wasm MIME type were bad.
@@ -7764,16 +8187,18 @@ index eab338e..ee772cc 100644
    window.addEventListener('keydown', function (e) { onKey(e, true); });
    window.addEventListener('keyup', function (e) { onKey(e, false); });
  
-@@ -327,7 +720,7 @@
+@@ -327,8 +728,8 @@
    // from one button to the next works.
    var touchRoot = document.getElementById('touch'), knob = document.getElementById('knob');
    var touchPad = { buttons: 0, x: 0, y: 0, stick: false };
 -  var fingers = {};
+-  if (matchMedia('(pointer: coarse)').matches || /[?&]touch\b/.test(location.search)) document.body.classList.add('touch');
 +  var fingers = {}, touch = null; // touch is what gameTouch made
-   if (matchMedia('(pointer: coarse)').matches || /[?&]touch\b/.test(location.search)) document.body.classList.add('touch');
++  if (matchMedia('(pointer: coarse)').matches || /[?&]touch\b/.test(query)) document.body.classList.add('touch');
    function circleOf(el) {
      var r = el.getBoundingClientRect();
-@@ -375,79 +768,204 @@
+     return { x: r.left + r.width / 2, y: r.top + r.height / 2, r: r.width / 2 };
+@@ -375,79 +776,204 @@
        el.classList.toggle('on', (buttons & Number(el.dataset.dir)) !== 0);
      });
    }
@@ -7786,7 +8211,7 @@ index eab338e..ee772cc 100644
 -  // Layout: hiding the on-screen controls, and fullscreen. Browsers without
 -  // the Fullscreen API (iPhone Safari) get the same layout inside the page.
 -  var body = document.body, root = document.documentElement;
-+  // start.html shows this page in a frame, so that the screen stays full from the opening into the game: a
++  // The title screen shows this page in a frame, so that the screen stays full from the opening into the game: a
 +  // browser leaves fullscreen when it opens another page. There the outer page is the one that fills the screen.
 +  var outer = window;
 +  try { if (parent.document) outer = parent; } catch (e) {}
@@ -7993,7 +8418,7 @@ index eab338e..ee772cc 100644
 +  // Frame rate: the game draws its rooms and battles 30 times a second; at 60 the
 +  // renderer adds a picture between each two.  ?fps=30 or 60 in the address chooses
 +  // for one visit and leaves the saved choice alone.
-+  var askedRate = /[?&]fps=(30|60)\b/.exec(location.search);
++  var askedRate = /[?&]fps=(30|60)\b/.exec(query);
 +  var wantedRate = askedRate ? Number(askedRate[1]) : (prefs.rate === 30 ? 30 : 60), appliedRate = 0;
 +  function showRate() { each('rate', function (el) { el.value = String(wantedRate); }); }
 +  showRate();
@@ -8018,20 +8443,23 @@ index eab338e..ee772cc 100644
      // Smooth filtering when the picture is shrunk to fit; crisp pixels at native size.
      Module.canvas.style.imageRendering = used > 1 ? 'auto' : 'pixelated';
    }
-@@ -460,24 +978,38 @@
+@@ -460,24 +986,45 @@
      '  constructor(options) {',
      '    super();',
      '    this.queue = []; this.pos = 0; this.frames = 0; this.primed = false;',
 -    '    this.base = 44100 / options.processorOptions.rate; this.drift = 0; this.target = 4410; this.under = 0; this.blocks = 0;',
 +    '    this.base = 44100 / options.processorOptions.rate; this.drift = 0; this.under = 0; this.blocks = 0;',
-+    // Start with five game frames for the first scene change. Settle at
-+    // three frames (50 ms) for steady play. Grow by a frame on underrun,
-+    // then give one back after each ten seconds of uninterrupted playback.
-+    '    this.target = 3675; this.stable = 0;',
++    // Start with five game frames for the first scene change. Grow by a frame
++    // on underrun, then give one back after each ten seconds of uninterrupted
++    // playback, down to three frames (50 ms). Below that, down to 25 ms, half a
++    // frame at a time, and only if in those ten seconds so much was left at the
++    // worst moment (low) that 10 ms would still have been. Where it runs out
++    // down there all the same, 50 ms are the least from then on.
++    '    this.target = 3675; this.stable = 0; this.least = 1103; this.low = Infinity;',
      '    this.port.onmessage = (e) => {',
 +    '      if (e.data === null) {',
 +    '        this.queue.length = 0; this.frames = this.pos = this.drift = this.stable = 0;',
-+    '        this.primed = false; this.target = 2205; return;',
++    '        this.primed = false; this.target = 2205; this.low = Infinity; return;',
 +    '      }',
      '      this.queue.push(e.data); this.frames += e.data.length / 2;',
 -    '      while (this.frames > 44100 * 0.25 && this.queue.length > 1) {',
@@ -8048,7 +8476,11 @@ index eab338e..ee772cc 100644
 +    '    if (++this.blocks % 344 === 0) this.port.postMessage({ queued: this.frames, target: this.target, under: this.under });',
 +    '    if (!this.primed) { if (this.frames < this.target) { left.fill(0); right.fill(0); return true; } this.primed = true; }',
 +    '    this.stable += left.length * this.base;',
-+    '    if (this.stable >= 441000) { this.target = Math.max(2205, this.target - 735); this.stable = 0; }',
++    '    if (this.stable >= 441000) {',
++    '      if (this.target > 2205) this.target = Math.max(2205, this.target - 735);',
++    '      else if (this.low >= 809) this.target = Math.max(this.least, this.target - 368);',
++    '      this.stable = 0; this.low = Infinity;',
++    '    }',
      '    const error = Math.max(-1, Math.min(1, (this.frames - this.target) / this.target));',
      '    this.drift = Math.max(-0.008, Math.min(0.008, this.drift + error * 0.00000025));',
 -    '    const step = this.base * (1 + Math.max(-0.01, Math.min(0.01, this.drift + error * 0.004)));',
@@ -8058,13 +8490,19 @@ index eab338e..ee772cc 100644
 -    '      if (!chunk) { left[i] = right[i] = 0; if (this.primed) this.under++; this.primed = false; continue; }',
 +    '      if (!chunk) {',
 +    '        left.fill(0, i); right.fill(0, i); this.under++; this.primed = false;',
-+    '        this.target = Math.min(4410, this.target + 735);',
-+    '        this.stable = this.frames = this.pos = this.drift = 0; break;',
++    '        if (this.target < 2205) this.least = this.target = 2205; else this.target = Math.min(4410, this.target + 735);',
++    '        this.stable = this.frames = this.pos = this.drift = 0; this.low = Infinity; break;',
 +    '      }',
      '      const whole = Math.floor(this.pos), at = whole * 2, f = this.pos - whole;',
      '      const next = at + 2 < chunk.length ? chunk : this.queue[1], n = at + 2 < chunk.length ? at + 2 : 0;',
      '      const l = chunk[at], r = chunk[at + 1];',
-@@ -491,17 +1023,18 @@
+@@ -486,22 +1033,24 @@
+     '      this.frames -= Math.floor(this.pos) - whole;',
+     '      if (this.pos * 2 >= chunk.length) { this.pos -= chunk.length / 2; this.queue.shift(); }',
+     '    }',
++    '    if (this.primed) this.low = Math.min(this.low, this.frames);',
+     '    return true;',
+     '  }',
      '}',
      "registerProcessor('psp-output', PspOutput);"
    ].join('\n');
@@ -8088,7 +8526,7 @@ index eab338e..ee772cc 100644
      try { sound.context = new AudioContextClass({ sampleRate: 44100, latencyHint: 'interactive' }); }
      catch (e) { sound.context = new AudioContextClass(); }
      var url = URL.createObjectURL(new Blob([WORKLET], { type: 'application/javascript' }));
-@@ -512,18 +1045,42 @@
+@@ -512,18 +1061,42 @@
        sound.gain = sound.context.createGain();
        sound.gain.gain.value = sound.muted ? 0 : 1;
        sound.node.connect(sound.gain).connect(sound.context.destination);
@@ -8118,7 +8556,7 @@ index eab338e..ee772cc 100644
 +  onPress('sound', function () { mute(!sound.muted); });
 +  // In the frame, the press that chose Start Game counts for this page too.
 +  if (outer !== window) startSound();
-+  // start.html opens this page while the opening movie still runs, with data-wait on the frame: the end of the name
++  // The title screen opens this page while the opening movie still runs, with data-wait on the frame: the end of the name
 +  // of the disc file at which the game stands still until the frame is shown (see g_waiting in host/main.cpp).
 +  Module.pspWaitsAt = function (path) {
 +    var at = window.frameElement && window.frameElement.dataset.wait;
@@ -8136,7 +8574,7 @@ index eab338e..ee772cc 100644
    Module.pspAudio = function (samples) {
      if (!sound.node || sound.muted || sound.context.state !== 'running') return;
      var data = new Float32Array(samples.length);
-@@ -532,75 +1089,216 @@
+@@ -532,75 +1105,216 @@
    };
  
    var PAD_BUTTONS = [0x4000, 0x2000, 0x8000, 0x1000, 0x100, 0x200, 0, 0, 0x1, 0x8, 0, 0, 0x10, 0x40, 0x80, 0x20];
@@ -8278,7 +8716,7 @@ index eab338e..ee772cc 100644
 +    if (game) {
 +      var pad = game.frame({ keys: keys, struck: struck, strokes: strokes, buttons: buttons, x: ax, y: ay, touch: byTouch });
 +      buttons = pad.buttons; ax = pad.x; ay = pad.y;
-+      if (Module._pspweb_show_at_once) Module._pspweb_show_at_once(pad.menu ? 1 : 0);
++      if (Module._pspweb_show_at_once) Module._pspweb_show_at_once(pad.atOnce ? 1 : 0);
 +    } else buttons |= keys | struck;
 +    struck = 0; strokes = [];
      if (Module._pspweb_set_pad) {
@@ -8400,7 +8838,7 @@ index eab338e..ee772cc 100644
    var SAVE_WORDS = { load: ['Load game', 'Load'], save: ['Save game', 'Save'], delete: ['Delete saved data', 'Delete'] };
    function saveIcon(dir) {
      try {
-@@ -611,6 +1309,11 @@
+@@ -611,6 +1325,11 @@
        return null;
      }
    }
@@ -8412,7 +8850,7 @@ index eab338e..ee772cc 100644
    function renderSaves() {
      var info = saveUi.info;
      saveUi.urls.forEach(function (url) { URL.revokeObjectURL(url); });
-@@ -626,31 +1329,88 @@
+@@ -626,31 +1345,88 @@
        var text = document.createElement('div');
        text.className = 'slot-text';
        var head = document.createElement('b');
@@ -8510,7 +8948,7 @@ index eab338e..ee772cc 100644
      if (Module._pspweb_save_choice) Module._pspweb_save_choice(choice);
    }
    function confirmSave() {
-@@ -660,11 +1420,12 @@
+@@ -660,11 +1436,12 @@
        renderSaves();
        return;
      }
@@ -8525,7 +8963,7 @@ index eab338e..ee772cc 100644
        renderSaves();
        return;
      }
-@@ -673,25 +1434,31 @@
+@@ -673,25 +1450,31 @@
    function moveSave(step) {
      var n = saveUi.info.slots.length;
      saveUi.index = (saveUi.index + step + n) % n;
@@ -8570,7 +9008,7 @@ index eab338e..ee772cc 100644
    document.getElementById('saves-cancel').addEventListener('click', function () { if (saveUi.info) cancelSave(); });
  
    var CRC_TABLE = (function () {
-@@ -708,15 +1475,6 @@
+@@ -708,15 +1491,6 @@
      for (var i = 0; i < data.length; i++) c = CRC_TABLE[(c ^ data[i]) & 255] ^ (c >>> 8);
      return (c ^ 0xFFFFFFFF) >>> 0;
    }
@@ -8586,7 +9024,7 @@ index eab338e..ee772cc 100644
    function makeZip(files) {
      var encoder = new TextEncoder(), parts = [], central = [], offset = 0, now = new Date();
      var time = (now.getHours() << 11) | (now.getMinutes() << 5) | (now.getSeconds() >> 1);
-@@ -739,58 +1497,125 @@
+@@ -739,58 +1513,125 @@
      end.setUint32(12, size, true); end.setUint32(16, offset, true);
      return new Blob(parts.concat(central, [end]), { type: 'application/zip' });
    }
@@ -8826,10 +9264,10 @@ index f1845e3..d0a82a6 100644
  if origin is None:
      sys.exit('no generated code for the main executable in ' + generated)
 diff --git a/scripts/serve.py b/scripts/serve.py
-index 130114e..de982b3 100644
+index 130114e..e9a1df6 100644
 --- a/scripts/serve.py
 +++ b/scripts/serve.py
-@@ -3,8 +3,10 @@
+@@ -3,21 +3,47 @@
  Usage: serve.py <directory> [port] [--mount /url/prefix=/host/dir ...]
  
  A file with an up-to-date ".gz" sibling is sent gzip-compressed to clients
@@ -8841,8 +9279,9 @@ index 130114e..de982b3 100644
 +be reachable through a tunnel.
  """
  import http.server
++import io
  import os
-@@ -12,14 +14,40 @@ import re
+ import re
  import sys
  from functools import partial
  
@@ -8878,13 +9317,8 @@ index 130114e..de982b3 100644
 +
      def translate_path(self, path):
          clean = path.split("?", 1)[0].split("#", 1)[0]
-+        # A game can supply an opening menu while retaining index.html for direct boot.
-+        if clean == "/" and os.path.isfile(os.path.join(self.directory, "start.html")):
-+            return os.path.join(self.directory, "start.html")
          for prefix, target in self.mounts.items():
-             if clean.startswith(prefix + "/"):
-                 rel = clean[len(prefix) + 1:]
-@@ -31,26 +59,42 @@ class Handler(http.server.SimpleHTTPRequestHandler):
+@@ -31,26 +57,52 @@ class Handler(http.server.SimpleHTTPRequestHandler):
          self.send_error(404, "File not found")
          return None
  
@@ -8924,6 +9358,16 @@ index 130114e..de982b3 100644
 +        self.send_header("Content-Length", str(stat.st_size))
 +        return self.with_body(f)
 +
++    def send_game(self, path):
++        """The game alone, as a page of its own: for the tests that drive it (eva2_psp/work)."""
++        with open(path, encoding="utf-8") as f:
++            part = re.search(r'<template id="game-page">(.*)</template>', f.read(), re.S)
++        body = ("<!doctype html>" + part[1]).encode()
++        self.send_response(200)
++        self.send_header("Content-Type", "text/html; charset=utf-8")
++        self.send_header("Content-Length", str(len(body)))
++        return self.with_body(io.BytesIO(body))
++
 +    def with_body(self, f):
 +        try:
 +            self.end_headers()
@@ -8940,13 +9384,22 @@ index 130114e..de982b3 100644
          # Cross-origin isolation: lets the page use SharedArrayBuffer, which the
          # GE thread needs.
          self.send_header("Cross-Origin-Opener-Policy", "same-origin")
-@@ -60,9 +104,11 @@ class Handler(http.server.SimpleHTTPRequestHandler):
+@@ -60,9 +112,20 @@ class Handler(http.server.SimpleHTTPRequestHandler):
      def send_head(self):
          match = RANGE.match(self.headers.get("Range", ""))
          path = self.translate_path(self.path)
 -        packed = self.send_compressed(path)
 -        if packed is not None:
 -            return packed
++        clean, _, query = self.path.partition("?")
++        if clean == "/start.html" and not os.path.isfile(path):  # the title's address until 26 December 2026
++            self.send_response(301)
++            self.send_header("Location", "/" + ("?" + query if query else ""))
++            self.send_header("Content-Length", "0")
++            self.end_headers()
++            return None
++        if clean == "/index.html" and re.search(r"(^|&)direct\b", query):
++            return self.send_game(path)
 +        if not self.headers.get("Range") and os.path.isfile(path) and (
 +            os.path.basename(path) in ("index.wasm", "index.js", "index.data", "index.bin", "font.bin")
 +            or os.path.isfile(path + ".gz")
@@ -8955,7 +9408,7 @@ index 130114e..de982b3 100644
          if not match or not os.path.isfile(path):
              return super().send_head()
          size = os.path.getsize(path)
-@@ -81,17 +127,20 @@ class Handler(http.server.SimpleHTTPRequestHandler):
+@@ -81,17 +144,20 @@ class Handler(http.server.SimpleHTTPRequestHandler):
          self.send_header("Content-Type", self.guess_type(path))
          self.send_header("Content-Range", f"bytes {start}-{end}/{size}")
          self.send_header("Content-Length", str(end - start + 1))
