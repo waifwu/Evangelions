@@ -349,7 +349,7 @@ daily life, and how to progress. Use the left and right arrows or Previous and N
 **Reference** searches 37 topics: seven on the scenarios (how they open, who opens which, a list of all twenty,
 endings, Watch Mode, Secret Info, saving), taken from the program and its data, and the 30 English adaptations
 of the PSP tutorials from `free/f2tuto.bin`. **Controls** lists the mouse buttons and the keys, and is where they are changed.
-The word at the top right, **日本語** or **English**, changes the language of the page and of the game (see "In Japanese"). The row's settings are in the
+The GitHub mark at the top right opens the source code in a new tab. The word beside it, **日本語** or **English**, changes the language of the page and of the game (see "In Japanese"). The row's settings are in the
 game's own **OPTIONS** too (see "The settings in the game's Options").
 
 The opening shows its song as karaoke: slim serif letters (Hoefler Text), light blue until they are sung

@@ -103,6 +103,7 @@ h1 img[alt=""]{opacity:.25}
 .tools{position:absolute;right:max(1%,env(safe-area-inset-right));top:max(1%,env(safe-area-inset-top));display:flex}
 .tool{width:44px;height:44px;display:grid;place-items:center;color:#cee3ff}
 .tools .tool{color:#ffffffa6}
+#repo svg{width:22px;height:22px;fill:currentColor}
 #language{width:auto;padding:0 10px;font-size:14px}
 .tool:hover,.tools .tool:hover,.tools .tool:focus-visible{color:#fff}
 .tool:not(.tools *):hover,.tool:not(.tools *):focus-visible{background:#3465ad66}

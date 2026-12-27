@@ -41,6 +41,7 @@
     'Controls': '操作設定',
     'Downloads': 'ダウンロード',
     'Other Games': 'ほかのゲーム',
+    'Source code on GitHub': 'GitHubでソースコードを見る',
     'Mute sound': 'サウンドをオフ',
     'Turn sound on': 'サウンドをオン',
     'Stop the background': '背景の動きを止める',
