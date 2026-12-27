@@ -105,12 +105,6 @@ tried from a fresh copy of this repository.
 The other READMEs are working notes, written along the way for one Mac. Some paths in them exist only there. They also
 name `eva2_recomp`, `check_report` and `pictures_for_image_gen`, which are not part of this edition.
 
-## What is still open
-
-- No person has proofread the whole translation. The text that only the PSP version has was translated by AI.
-- 13 small pictures still show Japanese.
-- The apps wait for a test on a real Windows PC and a real Android phone.
-
 ## From others
 
 The recompiler is [psp-web-recomp](https://github.com/snuri00/psp-web-recomp) by Samir Nuri (MIT). It is here with the
