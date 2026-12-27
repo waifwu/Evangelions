@@ -73,7 +73,9 @@ GitHub takes up to 2 GB a file) and give its row in `web/index.html` that addres
 3. When nothing else is going on: rooms, characters, music and the scenario's own scenes; battle files once a battle
    begins. This is about 100 to 190 MB in a sitting. It is left out on mobile data, with the browser's data saver on and
    while the page is hidden. Safari and Firefox do not say what line they are on: there it is left out on phones and
-   tablets, also on Wi-Fi, and done on computers.
+   tablets, also on Wi-Fi, and done on computers. On phones and tablets it goes one by one with a rest of 0.35 seconds after
+   each while a game is played, so that it takes nothing from the game: about 250 pieces in 15 seconds of a first room
+   instead of 880, with what the game itself asks for.
 
 A list or a piece that does not come is asked for again, for minutes if need be. A title page that was opened before a new
 version went online knows the old names only, so the game in it then brings its own loader and list.

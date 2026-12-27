@@ -202,6 +202,33 @@ pspweb::Outbox g_outbox;
 // or a mark that is seen where it is, counts for more there than even steps from picture to picture.
 std::atomic<bool> g_at_once{false};
 static_assert(pspweb::Outbox::kPlaces == pspweb::GeGl::kWaitingPlaces);
+
+// A device or a browser that cannot show 60 pictures a second shows some late and leaves others out, and what moves jerks:
+// the game's own 30, evenly, look better and are half the work.  So when a quarter of the pictures came late or never for two
+// times two seconds, the pictures between rest: for ten seconds, and for twice as long each time that was too short.
+struct Rest {
+    std::uint32_t asked_from = 0, behind_from = 0;
+    int frames = 0, bad = 0;
+    double until_ms = 0.0, length_ms = 10000.0;
+
+    [[nodiscard]] bool on(double now) const noexcept { return now < until_ms; }
+    void frame(double now, int count) {
+        if (on(now)) return;
+        if ((frames += count) < 120) return;
+        const std::uint32_t asked = g_outbox.asked.load(), behind = g_outbox.behind.load();
+        const std::uint32_t pictures = asked - asked_from, wrong = behind - behind_from;
+        asked_from = asked, behind_from = behind, frames = 0;
+        // One is asked for in every call that runs game frames, two of them in a call where calls are missing.  Menus and
+        // timing checks ask for none.
+        const bool much = pictures >= 50u, slow = much && wrong * 4u >= pictures;
+        bad = slow ? bad + 1 : 0;
+        if (bad == 2) {
+            until_ms = now + length_ms;
+            length_ms = std::min(length_ms * 2.0, 80000.0);
+            bad = 0;
+        } else if (much && !slow && now - until_ms > 60000.0) length_ms = 10000.0; // a minute without trouble
+    }
+} g_rest;
 #endif
 
 // Queues drawing the displayed framebuffer with GL into `fbo` (0 = the canvas),
@@ -247,7 +274,9 @@ void present_gl(GLuint fbo, double since_ms = 0.0, float between = -1.0f, double
                 worker.set_waiting(g_outbox.next_due());
                 return waiting;
             }
-            g_outbox.clear();
+            // A browser that calls this thread for no refresh at all (Safari's engine) shows such pictures as well as any.
+            if (asked_ms != 0.0 && worker.refreshes(2000.0)) g_outbox.none();
+            else g_outbox.clear();
             worker.set_waiting(0.0);
 #else
             (void)asked_ms;
@@ -326,6 +355,8 @@ struct WebProfile {
     bool enabled = std::getenv("PSPWEB_FRAME_PROFILE") != nullptr;
     int frames = 0, steps = 0;
     int calls[3] = {0, 0, 0}; // calls of web_frame that ran 0, 1 and 2 game frames
+    int late = 0;             // game frames run by the timer, for refreshes the browser left out
+    bool rest = false;        // no pictures between for now (Rest)
     std::uint64_t flips_from = 0;
     double step_ms = 0.0, ge_busy_from = 0.0, ge_wait_from = 0.0, gl_from = 0.0;
 } g_web_profile;
@@ -373,15 +404,15 @@ void report_web_profile() {
         if (text == nullptr) return;
         std::snprintf(text, kLength,
                       "game %.1f | GE %.1f%s (GL %.1f) | waiting for GE %.1f | draws %.0f | tris %.0fk | readbacks %.1f"
-                      " | pictures %d in %d frames | calls with 0/1/2 frames %d/%d/%d | display %.2f Hz | drawn after %.1f ms (%.1f at most)"
+                      " | pictures %d in %d frames | calls with 0/1/2 frames %d/%d/%d, %d by the timer | display %.2f Hz | drawn after %.1f ms (%.1f at most)"
                       " | on the display %d, %d late, %d skipped"
-                      " | between %d drawn, %d still, %d cut, %d elsewhere, %d changed; moved %d of %d draws, %d held; 2D moved %d of %d; %.1f ms at most",
+                      " | between%s %d drawn, %d still, %d cut, %d elsewhere, %d changed; moved %d of %d draws, %d held; 2D moved %d of %d; %.1f ms at most",
                       game_ms, ge_ms, own ? " on its own thread" : "", gl != nullptr ? gl->flush_ms() / steps : 0.0, wait_ms,
                       gl != nullptr ? gl->draw_calls() / steps : 0.0, static_cast<double>(ge.stats().triangles) / steps / 1000.0,
                       gl != nullptr ? gl->downloads() / steps : 0.0, pictures, p.steps, p.calls[0],
-                      p.calls[1], p.calls[2], refresh > 0.0 ? 1000.0 / refresh : 0.0, g_shown.total_ms / std::max(g_shown.count, 1),
+                      p.calls[1], p.calls[2], p.late, refresh > 0.0 ? 1000.0 / refresh : 0.0, g_shown.total_ms / std::max(g_shown.count, 1),
                       g_shown.worst_ms, g_outbox.shown.exchange(0), g_outbox.late.exchange(0), g_outbox.skipped.exchange(0),
-                      static_cast<int>(between.pictures - between_from.pictures), static_cast<int>(between.still - between_from.still),
+                      p.rest ? " (resting)" : "", static_cast<int>(between.pictures - between_from.pictures), static_cast<int>(between.still - between_from.still),
                       static_cast<int>(between.cuts - between_from.cuts), static_cast<int>(between.elsewhere - between_from.elsewhere),
                       static_cast<int>(between.changed - between_from.changed), static_cast<int>(between.moved - between_from.moved),
                       static_cast<int>(between.draws - between_from.draws), static_cast<int>(between.held - between_from.held),
@@ -411,21 +442,14 @@ void watch_open(const std::string &path) {
     if (EM_ASM_INT({ return Module.pspWaitsAt && Module.pspWaitsAt(UTF8ToString($0)) ? 1 : 0; }, path.c_str()) != 0) g_waiting = true;
 }
 
-void web_frame() {
-    if (g_waiting) {
-        if (EM_ASM_INT({ return Module.pspWaitsAt() ? 1 : 0; }) != 0) return;
-        g_waiting = false;
-    }
+// Runs the `due` frames of the game that belong to the display's refresh at `refresh_time` (0: not known); `next_time`: the
+// refresh that brings the next one.
+void run_frames(int due, double now, double refresh_time, double next_time) {
     auto &s = g_session;
     auto &worker = s.kernel->ge_worker();
-    // Advance the guest at the PSP's 59.94 Hz whatever the display's rate: the
-    // pacer says how many of its frames are due at this call (frame_pacer.hpp).
-    const double now = emscripten_get_now();
     static double ge_busy_last = 0.0, ge_wait_last = 0.0;
     static std::uint64_t flips_last = 0, submissions_last = 0;
     static std::uint32_t between_last = 0;
-    const double refresh_time = g_display_loop ? refresh_time_ms() : 0.0;
-    const int due = g_pacer.frames(refresh_time != 0.0 ? refresh_time : now, g_display_loop);
     // A picture between frames is drawn from lists and vertices in the game's memory, so the game does not go on
     // while one is being drawn.  One that the graphics thread has not come to yet is given up instead: waiting for
     // a thread that is behind would hold the game, and with it the sound.  Only when the game is about to go on:
@@ -458,9 +482,14 @@ void web_frame() {
     // another buffer gets its buffer shown as ever.
     const std::uint64_t submissions = worker.submissions();
     float between = -1.0f;
-    if (g_between.wanted.load() && pictures == 0 && display.change_period >= 2u && display.change_period <= 4u) {
+    g_rest.frame(now, frames);
+    // Without pictures between, the one on the screen stays until the game shows its next: handing it over once more would
+    // only be work, for some phones much.
+    bool stays = false;
+    if (pictures == 0 && display.change_period >= 2u && display.change_period <= 4u) {
         const std::uint32_t since = display.vcount - display.change_vcount;
-        if (since >= 1u && since < display.change_period) between = static_cast<float>(since) / static_cast<float>(display.change_period);
+        if (!g_between.wanted.load() || g_rest.on(now)) stays = !g_at_once.load() && since >= 1u && since < display.change_period;
+        else if (since >= 1u && since < display.change_period) between = static_cast<float>(since) / static_cast<float>(display.change_period);
         else if (since >= display.change_period && since < 30u && submissions == submissions_last) between = 0.0f;
     }
     const std::uint32_t made = g_between.made.load();
@@ -469,8 +498,9 @@ void web_frame() {
     flips_last = flips;
     submissions_last = submissions;
     if (s.use_gl) {
-        present_gl(0, g_web_profile.enabled ? now : 0.0, between, refresh_time != 0.0 ? refresh_time : now, g_pacer.refresh_ms(),
-                   g_pacer.next_ms());
+        if (!stays) present_gl(0, g_web_profile.enabled ? now : 0.0, between, refresh_time != 0.0 ? refresh_time : now, g_pacer.refresh_ms(),
+                                next_time);
+        g_web_profile.rest = g_rest.on(now);
         report_web_profile();
         // The frame's cost is whichever thread was busier: the guest (not
         // counting time spent waiting for the GE) or the GE.
@@ -488,6 +518,42 @@ void web_frame() {
     if (!s.running) {
         EM_ASM({ if (Module.pspStatus) Module.pspStatus(UTF8ToString($0)); }, s.kernel->halt_reason().c_str());
     }
+}
+
+// The browser's call for a refresh of the display may not come although this thread has nothing to do: in Chrome on slow
+// processor cores up to six in a row were missing, and the game, and with it the sound, stood still that long.  A timer
+// stands by for them.
+int g_late_timer = 0;
+void web_late(void *);
+void watch_for_late() {
+    if (g_late_timer != 0) emscripten_clear_timeout(g_late_timer);
+    g_late_timer = 0;
+    if (!g_display_loop || g_waiting || pspweb::g_page_hidden.load()) return;
+    if (const double wait = g_pacer.late_in_ms(emscripten_get_now()); wait > 0.0) g_late_timer = emscripten_set_timeout(&web_late, wait, nullptr);
+}
+void web_late(void *) {
+    g_late_timer = 0;
+    if (g_waiting || pspweb::g_page_hidden.load()) return;
+    const double now = emscripten_get_now();
+    if (const int due = g_pacer.late(now); due > 0) {
+        g_web_profile.late += due;
+        run_frames(due, now, g_pacer.beat_ms(), g_pacer.next_by_beat_ms());
+    }
+    watch_for_late();
+}
+
+void web_frame() {
+    if (g_waiting) {
+        if (EM_ASM_INT({ return Module.pspWaitsAt() ? 1 : 0; }) != 0) return;
+        g_waiting = false;
+    }
+    // Advance the guest at the PSP's 59.94 Hz whatever the display's rate: the
+    // pacer says how many of its frames are due at this call (frame_pacer.hpp).
+    const double now = emscripten_get_now();
+    const double refresh_time = g_display_loop ? refresh_time_ms() : 0.0;
+    const int due = g_pacer.frames(refresh_time != 0.0 ? refresh_time : now, g_display_loop);
+    run_frames(due, now, refresh_time, g_pacer.next_ms());
+    watch_for_late();
 }
 } // namespace
 
@@ -602,7 +668,7 @@ void init_web_gl(bool threaded) {
     // Browsers now and then show a worker's canvas again when nothing new has been drawn on it, and unless the canvas
     // keeps the last picture, that is a black one for a refresh of the display: about once a second in Safari, every
     // two seconds in Chrome on a slow Android device.  So it is kept in every browser.
-    attributes.preserveDrawingBuffer = true;
+    attributes.preserveDrawingBuffer = std::getenv("PSPWEB_NO_KEEP") == nullptr; // ?keep=0, to see on a phone what it costs
     if (threaded) attributes.proxyContextToMainThread = EMSCRIPTEN_WEBGL_CONTEXT_PROXY_DISALLOW;
     const EMSCRIPTEN_WEBGL_CONTEXT_HANDLE context = emscripten_webgl_create_context("#canvas", &attributes);
     if (context <= 0) {

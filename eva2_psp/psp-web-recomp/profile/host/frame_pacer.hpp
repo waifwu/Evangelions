@@ -30,6 +30,11 @@
 // confirm an old length for good.  The time between calls is therefore also
 // looked at by itself (seen), and if it speaks for another rate, that counts.
 //
+// A busy browser leaves calls out for several refreshes although the page has
+// time (Chrome did on slow processor cores): the game would run slow
+// and its sound run out for no other reason.  late() counts such refreshes by
+// the clock; a call that comes for one of them after all finds it counted.
+//
 // scripts/test_pacer.cpp replays displays of several rates against it.
 
 #include <algorithm>
@@ -56,7 +61,7 @@ public:
         const bool first = last_ms_ == 0.0;
         if (!first && passed <= 0.0) return 0; // called again within the same refresh
         last_ms_ = now_ms;
-        if (first || passed > 100.0) {
+        if (first || (passed > 100.0 && now_ms - late_ms_ > 100.0)) {
             // The first call, or the page was held up or hidden: start afresh.
             owed_ = 0.0;
             beat_ms_ = now_ms;
@@ -65,7 +70,9 @@ public:
         }
         double credit = passed / kFrameMs;
         if (display) watch(now_ms, passed);
-        if (display && measure()) {
+        if (display && late_ms_ > 0.0 && refresh_ms_ > 0.0 && now_ms < beat_ms_ - 0.5 * refresh_ms_) {
+            credit = 0.0; // for a refresh before the last one that late() has counted
+        } else if (display && measure()) {
             const double whole = std::max(std::round((now_ms - beat_ms_) / refresh_ms_), 0.0);
             // The beat moves on by those refreshes, then a tenth of the way to this call.
             beat_ms_ += whole * refresh_ms_;
@@ -77,15 +84,29 @@ public:
         } else {
             beat_ms_ = now_ms;
         }
-        owed_ += credit;
-        int count = 0;
-        const double due = display ? 1.0 - kSlack : 1.0;
-        while (owed_ >= due && count < kMaxFrames) {
-            owed_ -= 1.0;
-            ++count;
-        }
-        if (owed_ < 0.0 || owed_ > kMaxBehind) owed_ = 0.0;
-        return count;
+        return take(credit, display ? 1.0 - kSlack : 1.0);
+    }
+
+    // Between two calls of the display: the number of frames to run at `now_ms` for refreshes whose call has not come.
+    // None as long as the rate is not known, or after a second without any call (then nothing is shown at all).
+    int late(double now_ms) {
+        if (refresh_ms_ == 0.0 || last_ms_ == 0.0 || now_ms - last_ms_ > 1000.0) return 0;
+        const double whole = std::max(std::floor((now_ms - beat_ms_) / refresh_ms_ - kLate), 0.0);
+        beat_ms_ += whole * refresh_ms_;
+        refreshes_ += whole;
+        if (whole > 0.0) late_ms_ = now_ms;
+        return take(std::min(whole / per_frame_, kMaxBehind), 1.0 - kSlack);
+    }
+    // How long to wait from `now_ms` on before asking late(), 0 if there is no use in it.
+    [[nodiscard]] double late_in_ms(double now_ms) const {
+        if (refresh_ms_ == 0.0 || last_ms_ == 0.0 || now_ms - last_ms_ > 1000.0) return 0.0;
+        const double refreshes = std::max(std::ceil((1.0 - kSlack - owed_) * per_frame_), 0.0);
+        return std::max(beat_ms_ + refreshes * refresh_ms_ + std::max((kLate + 0.05) * refresh_ms_, 6.0) - now_ms, 1.0);
+    }
+    // The display's last refresh by its beat, and the one that brings the next frame.
+    [[nodiscard]] double beat_ms() const noexcept { return beat_ms_; }
+    [[nodiscard]] double next_by_beat_ms() const {
+        return beat_ms_ + std::max(std::ceil((1.0 - kSlack - owed_) * per_frame_), 1.0) * refresh_ms_;
     }
 
     // Length of one refresh of the display as measured, 0 while unknown.
@@ -98,6 +119,19 @@ public:
     }
 
 private:
+    static constexpr double kLate = 0.35; // part of a refresh to wait for its call
+
+    int take(double credit, double due) {
+        owed_ += credit;
+        int count = 0;
+        while (owed_ >= due && count < kMaxFrames) {
+            owed_ -= 1.0;
+            ++count;
+        }
+        if (owed_ < 0.0 || owed_ > kMaxBehind) owed_ = 0.0;
+        return count;
+    }
+
     // The length of a refresh by nothing but the time between calls: the last `count` of them but for the `newer` after
     // those.  A call that was left out makes one time as long as two or more, and it counts as that many.  0: too few yet.
     [[nodiscard]] double seen(std::size_t count, std::size_t newer = 0) const {
@@ -167,6 +201,7 @@ private:
 
     double last_ms_ = 0.0;
     double owed_ = 0.0;      // frames due and not yet run
+    double late_ms_ = 0.0;   // when late() last counted a refresh
     double beat_ms_ = 0.0;   // when the display last refreshed, as far as the calls tell
     double refresh_ms_ = 0.0;
     double per_frame_ = 1.0; // refreshes of the display in one frame

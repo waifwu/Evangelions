@@ -202,6 +202,48 @@ int main() {
         std::printf("after an 80 ms stall: %ld frames run, %.1f due\n", frames, due);
         if (frames < due - 1.5 || frames > due + 1.5) failed = true, std::printf("  FAILED\n");
     }
+    // A browser that leaves out calls although the page has time, with the timer that stands by for them (web_late in main.cpp):
+    // the game keeps its speed, no two frames of it are far apart, and the rate stays known.
+    for (const double hz : {59.94, 60.0, 90.0, 120.0, 144.0}) for (const double left_out : {0.0, 0.2, 0.6}) {
+        pspweb::FramePacer pacer;
+        std::mt19937 random(3u);
+        std::uniform_real_distribution<double> chance(0.0, 1.0);
+        const double refresh = 1000.0 / hz;
+        double due = 0.0, last = 0.0, longest = 0.0, worst = 0.0;
+        long frames = 0, by_timer = 0, without = 0;
+        int skip = 0;
+        const auto ran = [&](double at, int count) {
+            frames += count;
+            if (count != 0) {
+                if (at > 2000.0) longest = std::max(longest, at - last);
+                last = at;
+            }
+        };
+        for (int i = 1; i <= static_cast<int>(120.0 * hz); ++i) {
+            const double at = 1000.0 + i * refresh;
+            while (due != 0.0 && due < at) {
+                const double now = due + chance(random); // timers are late, too
+                const int count = pacer.late(now);
+                by_timer += count;
+                ran(now, count);
+                const double wait = pacer.late_in_ms(now);
+                due = wait > 0.0 ? now + wait : 0.0;
+            }
+            if (skip == 0 && i > 120 && chance(random) < left_out) skip = 2 + static_cast<int>(chance(random) * 5.0);
+            if (skip > 0 && --skip > 0) {
+                ++without;
+                continue;
+            }
+            ran(at, pacer.frames(at, true));
+            if (i > 200) worst = std::max(worst, std::abs(pacer.refresh_ms() / refresh - 1.0));
+            const double wait = pacer.late_in_ms(at);
+            due = wait > 0.0 ? at + wait : 0.0;
+        }
+        const double speed = static_cast<double>(frames) / 120.0;
+        std::printf("%.2f Hz, %.0f%% of the calls left out: %.2f frames/s, %ld by the timer, %.1f ms between two at most, the rate off by %.1f%% at most\n", hz,
+                    100.0 * static_cast<double>(without) / (120.0 * hz), speed, by_timer, longest, worst * 100.0);
+        if (speed < 59.5 || speed > 60.5 || longest > 45.0 || worst > 0.02 || (left_out == 0.0 && by_timer != 0)) failed = true, std::printf("  FAILED\n");
+    }
     // Two calls with the same time (the browser has not moved on) run one frame, not two.
     {
         pspweb::FramePacer pacer;

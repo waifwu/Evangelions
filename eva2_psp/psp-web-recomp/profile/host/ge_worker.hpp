@@ -66,7 +66,7 @@ public:
     // Set before start().
     void on_refresh(std::function<void(double)> work) { on_refresh_ = std::move(work); }
     // GE side: refreshes are coming in (they stop on a hidden page, and not every browser has them on a thread).
-    [[nodiscard]] bool refreshes() const noexcept;
+    [[nodiscard]] bool refreshes(double within_ms = 100.0) const noexcept;
     // GE side: a picture waits for a refresh, the first one from `due_ms` on, so the thread is to be free when it comes.
     // 0: none waits.
     void set_waiting(double due_ms) noexcept { waiting_due_ms_ = due_ms; }

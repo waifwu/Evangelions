@@ -199,11 +199,12 @@ database (see "Keeping the saves: in the browser port"). Clearing all site data 
 `serve.py` does not send a copy that is older than its file. It keeps a connection open for the
 next request: a walk from the start page into Shinji's room made 178 requests over 8 connections.
 
-The audio queue starts with about 83 ms of sound. Every ten seconds of uninterrupted playback
-reduces the target by one game frame down to 50 ms. Since 26 December 2026 it goes on from there to 33 ms at the
-least, but only as far as the measured rest allows (see "Quicker answers"). A shortage adds a frame up to
-100 ms. Muting discards queued samples. The `?profile` display reports queued audio and the
-number of underruns. It does not measure the output device's own delay.
+The audio queue starts with about 83 ms of sound. Every ten seconds in which enough was left at the worst moment
+reduce the target by one game frame down to 50 ms and by half a one from there to 33 ms at the
+least (see "Quicker answers"). A shortage adds a frame up to
+100 ms. On phones and tablets it starts with 100 ms and stays between 67 and 150 (see "Phones"). Muting discards queued samples, softly.
+The `?profile` display reports queued audio, what is aimed at, the number of underruns, and what was repeated or left out to avoid one.
+It does not measure the output device's own delay.
 
 Sound used to run out several times on the way into a scenario. Reading the disc was not the cause:
 a read of a second did not interrupt it. Chrome compiles a piece of WebAssembly when it is first
@@ -3273,6 +3274,53 @@ Played in the browser: scenario 2 from the bedroom to the map in English and in 
 The apps' tests: `tests/sound.cpp` (Mac), `sound.cpp` and `presses.cpp` (Android), `parts.cpp` under Wine (76 right, none wrong) and `presses.mjs` for the browser's script.
 
 Not tried: a phone, a Windows PC, the sound by ear, a pulse check that comes up in play, and the two battles with `strike`.
+
+### Phones: crackling sound and late pictures, 26 December 2026
+
+Reported from an Android phone at 3x and 60 pictures: the sound crackled in Firefox now and then and in Chrome very often, and in Chrome the game was
+laggy too. No phone was at hand. The stand-ins: Chrome held on the Mac's slow cores (`taskpolicy`), the real Firefox set up as a phone, Safari's engine
+as an iPhone, and real sound through the page's player with made-up bad supply (`work/phone_sound`).
+
+**What was wrong**
+
+- The player filled a gap with silence and cut the wave hard at both ends, and dropped surplus the same way. Each of these is a click.
+- Its reserve came down again every ten seconds until the next gap, however often a device had shown that it needs more.
+- It asked a phone for 44,100 Hz and the shortest delay. A phone's sound runs at 48,000.
+- The game ran only when the browser called for a refresh of the display. On the slow cores Chrome left out up to six in a row while the page's thread was
+  three quarters idle, so the game ran at 61 to 68 % of its speed and its sound ran dry. There the display's clock itself is slowed by macOS; whether a phone's Chrome does
+  the same for the same reason is **not known**.
+- In Chrome alone 100 to 190 MB were fetched ahead during play on Wi-Fi. Firefox does not say what line it is on, so there it was left out.
+
+**What changed**
+
+- *The player* (`WORKLET` in `profile/web/shell.html`) never cuts. Shortly before it would run dry it plays the last 5 to 20 ms once more, from where the wave looks the same, faded
+  over 5 ms; surplus is left out the same way. Only after 50 ms without anything does it fade out, and in again. A second shortage within 90 seconds sets the least it goes down to.
+  Computers keep 33 to 100 ms, phones have 67 to 150, their own rate and 40 ms of the browser's own delay (`latencyHint`).
+- *Calls that do not come*: 6 ms after a refresh should have called, a timer runs the frame (`web_late` in `main.cpp`, `late()` in `frame_pacer.hpp`). A call that comes after all finds it counted.
+- *Pictures between rest*: when a quarter of the pictures came late or never for two times two seconds, the game's own 30 a second are shown evenly for ten seconds, longer each time that was
+  too short, 80 at most (`Rest`). A browser that gives the graphics thread no refreshes at all (Safari's engine in the test) does not count as late.
+- With 30 pictures, by choice or by that rest, each is handed to the browser once and no longer twice.
+- *Fetching ahead* on phones and tablets goes one by one with a rest after each while a game is played (`loader.js`).
+
+**Measured**, old and new at the same time on the slow cores, 3x and 60:
+
+| | speed before | now | dropouts in the visit before | now | in the room before | now |
+|---|---|---|---|---|---|---|
+| first | 61 % | 97 % | 92 | 2 | 31 | 0 |
+| second | 63 % | 99 % | 103 | 4 | 34 | 0 |
+| third, with the rest | 68 % | 98 % | 126 | 4 | 68 | 1 |
+
+A later run beside another game had 13 (3 in the room), with the Mac swapping: single tasks of 300 to 1,100 ms, against which no reserve helps. Firefox as a phone: none. Chrome as a computer: 60 of 60 pictures
+in time, never resting. A pure tone with gaps of 100 ms every two seconds, at 85 % speed, around a pause and at mute is bent by 0.0016 at most, where a cut makes 0.2 to 0.5
+(`scripts/test_audio.mjs`). Pacing with up to 64 % of the calls missing: 60 frames a second at 60 to 144 Hz (`scripts/test_pacer.cpp`).
+
+**The other suggestions.** That the compiled program is not kept was out of date, as was a least of 25 ms. `preserveDrawingBuffer` stays: without it Chrome on Android and Safari showed single black
+pictures. What it costs on a phone can be seen there with `?keep=0` in the address, beside `?profile`. The messages of the graphics thread and its waiting cost next to nothing in the trace (0.13 of a core).
+
+Online at eva.ayanami.date since the same evening (upload `7b269f7f`, the one before was `29a89732`), and played there as a phone: Chrome and Firefox at full speed, no dropout in the room.
+
+Not tried: a real phone, and the sound by ear. The files of before are in `work/before_phone_sound/`. The apps are not built with it; of the shared files `frame_pacer.hpp`, `outbox.hpp` and `ge_worker.*` changed; for the apps
+they only count a little more and act as before.
 
 ## Not done
 

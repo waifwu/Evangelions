@@ -146,18 +146,31 @@ window.pages = (() => {
   // hardly ever.
   const line = navigator.connection, unknown = !line && matchMedia('(pointer:coarse)').matches;
   const quiet = () => document.hidden || unknown || line?.saveData || line?.type === 'cellular';
+  // On a phone every piece takes time from the game (its line, its store, 512 KB more to clear away each time). So while one
+  // plays, what may come at some time comes one by one with a rest after each: all of it in two or three minutes.
+  const phone = matchMedia('(pointer:coarse)').matches, REST = 350;
+  let playing = false, resting = false;
   async function ahead() {
     const all = await list();
     // Nothing new is begun while the game itself waits for something.
-    while (!held && !wanted && !short() && running < (soon.length ? 4 : 2) && (soon.length || later.length && !quiet())) {
-      const item = own(all, soon.length ? soon.shift() : later.shift());
+    const slow = phone && playing;
+    while (!held && !wanted && !short() && running < (soon.length ? 4 : slow ? 1 : 2) && (soon.length || later.length && !quiet() && !resting)) {
+      const some = !soon.length;
+      const item = own(all, some ? later.shift() : soon.shift());
       if (item === undefined) continue;
       const [url, size] = find(all, item);
       if (had.has(url) || flying.has(url)) continue;
       ++running;
       load(url, size, {priority:'low'}).catch(() => {}).finally(() => {
         --running;
-        ahead();
+        if (some && slow) {
+          resting = true;
+          setTimeout(() => {
+            resting = false;
+            ahead().catch(() => {});
+          }, REST);
+        }
+        ahead().catch(() => {});
       });
     }
   }
@@ -166,6 +179,7 @@ window.pages = (() => {
   // The game asks for a piece of its disc.
   async function piece(name, start) {
     held = false;
+    playing ||= !titlePage; // on the title page it reads its first files behind the opening
     ++wanted;
     try {
       const all = await insist(list), place = all.places.get(name.replace(/^disc\//, ''));
@@ -215,6 +229,7 @@ window.pages = (() => {
   // more: it leaves the memory, or the line to the game if it was still on its way.
   async function opening(video, line, end) {
     held = false; // its turn is now, and it is not fetched once more later if it is skipped
+    end.addEventListener('abort', () => playing = true);
     if (!film?.blob) {
       ++wanted; // nothing is fetched ahead meanwhile
       let waits = true;

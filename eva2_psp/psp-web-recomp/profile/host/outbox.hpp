@@ -25,6 +25,7 @@
 #include <atomic>
 #include <cmath>
 #include <cstddef>
+#include <cstdint>
 
 namespace pspweb {
 
@@ -37,9 +38,10 @@ public:
     // (0: not known).  Times are in ms by any one clock.
     std::size_t add(double asked_ms, double refresh_ms) {
         if (refresh_ms <= 0.0) refresh_ms = FramePacer::kFrameMs;
+        ++asked;
         if (count_ == kPlaces) {
             take();
-            ++skipped;
+            ++skipped, ++behind;
         }
         const std::size_t place = (first_ + count_++) % kPlaces;
         // A seventh of a refresh early will do: where a PSP frame is one refresh or several, a hair's difference
@@ -52,8 +54,8 @@ public:
     std::size_t refresh(double at_ms) {
         std::size_t place = kNone;
         while (count_ > 0u && places_[first_].due <= at_ms) {
-            if (place != kNone) ++skipped;
-            if (at_ms - places_[first_].due > places_[first_].refresh) ++late;
+            if (place != kNone) ++skipped, ++behind;
+            if (at_ms - places_[first_].due > places_[first_].refresh) ++late, ++behind;
             place = first_;
             take();
         }
@@ -63,6 +65,12 @@ public:
     // When the picture that waits longest is due, 0 if none waits.
     [[nodiscard]] double next_due() const noexcept { return count_ > 0u ? places_[first_].due : 0.0; }
     void clear() noexcept { count_ = 0u; }
+    // A picture that is asked for while the display brings no refreshes at all; what waits is given up.
+    void none() noexcept {
+        ++asked;
+        behind += 1u + static_cast<std::uint32_t>(count_);
+        count_ = 0u;
+    }
 
     // The refresh at which a picture that is `due_ms` is shown.  `last_ms` is any refresh before, and one is `refresh_ms` long.
     static double refresh_for(double due_ms, double last_ms, double refresh_ms) {
@@ -77,6 +85,8 @@ public:
 
     // For ?profile: pictures shown, those that came a refresh or more after they were due, and those a newer one overtook.
     std::atomic<int> shown{0}, late{0}, skipped{0};
+    // For who decides whether this device can show so many (Rest in main.cpp): pictures so far, and those late or skipped.
+    std::atomic<std::uint32_t> asked{0}, behind{0};
 
 private:
     struct Place { double due{}, refresh{}; };

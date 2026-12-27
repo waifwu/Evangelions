@@ -296,7 +296,7 @@ bool GeWorker::rather_after_refresh() {
     return Outbox::rather_after(now_ms(), waiting_due_ms_, refresh_at_ms_, refresh_ms_, long_ms_, queue_.front().before_ms);
 }
 
-bool GeWorker::refreshes() const noexcept { return refreshed_ms_ > 0.0 && now_ms() - refreshed_ms_ < 100.0; }
+bool GeWorker::refreshes(double within_ms) const noexcept { return refreshed_ms_ > 0.0 && now_ms() - refreshed_ms_ < within_ms; }
 
 void GeWorker::refresh(void *self_pointer, double at_ms) {
     auto *self = static_cast<GeWorker *>(self_pointer);

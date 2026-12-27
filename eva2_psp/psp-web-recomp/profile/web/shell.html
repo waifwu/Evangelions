@@ -549,7 +549,8 @@
     pspQuery: query, // for host/main.cpp
     canvas: document.getElementById('canvas'),
     // ?profile: per-frame timing breakdown in a corner of the picture (see README).
-    preRun: [mountSaves, loadLanguage].concat(/[?&]profile\b/.test(query) ? [function () { ENV.PSPWEB_FRAME_PROFILE = '1'; }] : []),
+    preRun: [mountSaves, loadLanguage].concat(/[?&]profile\b/.test(query) ? [function () { ENV.PSPWEB_FRAME_PROFILE = '1'; }] : [])
+      .concat(/[?&]keep=0\b/.test(query) ? [function () { ENV.PSPWEB_NO_KEEP = '1'; }] : []),
     print: function (text) { console.log(text); appendLog(text); },
     printErr: function (text) { console.warn(text); appendLog(text); },
     setStatus: function (text) {
@@ -593,7 +594,8 @@
     pspProfile: function (text) {
       var el = document.getElementById('profile');
       el.hidden = false;
-      if (sound.stats) text += ' | audio ' + Math.round(sound.stats.queued / 44.1) + ' ms queued, ' + sound.stats.under + ' underruns';
+      if (sound.stats) text += ' | audio ' + Math.round(sound.stats.queued / 44.1) + ' of ' + Math.round(sound.stats.target / 44.1) + ' ms queued, ' + sound.stats.under + ' underruns, repeated ' +
+        Math.round(sound.stats.repeated / 44.1) + ' ms, skipped ' + Math.round(sound.stats.skipped / 44.1) + ' ms';
       el.textContent = text;
     },
     pspFrame: function (cpuMs, steps, pictures) {
@@ -981,59 +983,126 @@
   // Audio: the game hands over 44.1 kHz stereo once per frame; an AudioWorklet
   // plays it from a small queue.  Browsers only start audio after a user
   // gesture, so the first tap, click or key press turns it on.
+  //
+  // The frames come from the page's main thread, and a browser that is busy
+  // leaves gaps between them: on phones often, longer than any queue one would
+  // like to wait for.  The wave is therefore never cut.  When the queue is about
+  // to run out, 5 to 20 ms that were just played are played once more, and when
+  // too much has piled up as much is left out, each time where the wave looks the
+  // same (match) and faded over 5 ms.  Pitch stays, and it is hardly heard.  Only
+  // when nothing has come for longer does the sound fade out, and in again.
   var WORKLET = [
+    'const SIZE = 131072, MASK = SIZE - 1, FADE = 220, LOOK = 256;', // frames: what is remembered, a crossfade, what is compared
     'class PspOutput extends AudioWorkletProcessor {',
     '  constructor(options) {',
     '    super();',
-    '    this.queue = []; this.pos = 0; this.frames = 0; this.primed = false;',
-    '    this.base = 44100 / options.processorOptions.rate; this.drift = 0; this.under = 0; this.blocks = 0;',
-    // Start with five game frames for the first scene change. Grow by a frame
-    // on underrun, then give one back after each ten seconds of uninterrupted
-    // playback, down to three frames (50 ms). Below that, down to 33 ms, half a
-    // frame at a time, and only if in those ten seconds so much was left at the
-    // worst moment (low) that 10 ms would still have been. Where it runs out
-    // down there all the same, 50 ms are the least from then on.
-    '    this.target = 3675; this.stable = 0; this.least = 1470; this.low = Infinity;',
-    '    this.port.onmessage = (e) => {',
-    '      if (e.data === null) {',
-    '        this.queue.length = 0; this.frames = this.pos = this.drift = this.stable = 0;',
-    '        this.primed = false; this.target = 2205; this.low = Infinity; return;',
+    '    const { rate, start = 3675, least = 1470, most = 4410 } = options.processorOptions;',
+    '    this.left = new Float32Array(SIZE); this.right = new Float32Array(SIZE);',
+    '    this.base = 44100 / rate; this.floor = least; this.most = most;',
+    '    this.under = this.repeated = this.skipped = this.blocks = 0;',
+    // target: frames that are to wait.  It starts with five game frames for the
+    // first scene change, and grows by one when the queue all but ran out.  After
+    // each ten seconds in which that much was left at the worst moment (low), one
+    // is given back.  Where it runs short again within 90 seconds, this device
+    // needs what it had then (least), until it has done without for as long.
+    '    this.least = least; this.start = start; this.calm = 0; this.shortage = -1e9; this.now = 0;',
+    '    this.reset(start);',
+    '    this.port.onmessage = (e) => { if (e.data === null) this.ending = true; else this.push(e.data); };', // null: muted
+    '  }',
+    '  reset(target) {',
+    '    this.write = this.read = 0; this.target = target; this.drift = this.stable = this.forced = 0; this.low = this.trough = Infinity;',
+    '    this.primed = this.ending = false; this.gain = 0; this.old = 0; this.fading = 0; this.window = 0; this.left.fill(0); this.right.fill(0);',
+    '  }',
+    '  get frames() { return this.write - this.read; }',
+    '  push(data) {',
+    '    for (let i = 0; i + 1 < data.length; i += 2) {',
+    '      const at = this.write++ & MASK; this.left[at] = data[i]; this.right[at] = data[i + 1];',
+    '    }',
+    '    this.forced = 0;',
+    '    if (this.frames > SIZE / 2) { this.read = this.write - this.target; this.fading = 0; this.gain = 0; }', // nobody has played for a second and a half
+    '  }',
+    // How far from where it is now (from .. to frames, back below zero) the sound before a place is most like the sound before this one.
+    '  match(from, to) {',
+    '    const { left, right } = this, here = Math.floor(this.read) - LOOK;',
+    '    const like = (d) => {',
+    '      let both = 0, own = 1e-6;',
+    '      for (let i = 0; i < LOOK; i += 2) {',
+    '        const a = here + i & MASK, b = here + d + i & MASK, y = left[b] + right[b];',
+    '        both += (left[a] + right[a]) * y; own += y * y;',
     '      }',
-    '      this.queue.push(e.data); this.frames += e.data.length / 2;',
-    '      while (this.frames > this.target + 2205 && this.queue.length > 1) {',
-    '        this.frames -= this.queue[0].length / 2 - Math.floor(this.pos); this.queue.shift(); this.pos = 0;',
-    '      }',
+    '      return both / Math.sqrt(own);',
     '    };',
+    '    let best = from, most = -Infinity;',
+    '    for (let d = from; d <= to; d += 4) { const l = like(d); if (l > most) { most = l; best = d; } }',
+    '    for (let d = Math.max(from, best - 3), end = Math.min(to, best + 3); d <= end; d++) { const l = like(d); if (l > most) { most = l; best = d; } }',
+    '    return best;',
+    '  }',
+    '  jump(by, step) {',
+    '    const ahead = Math.floor((this.frames - 3) / step);',
+    '    this.old = this.read; this.read += by; this.fading = this.fade = Math.max(0, Math.min(FADE, ahead));',
+    '  }',
+    // Before each block of the output, 3 ms.
+    '  steer(step, length) {',
+    '    const left = this.frames; this.trough = Math.min(this.trough, left);',
+    '    if (this.fading) return;',
+    '    if (left < length * step + FADE + 8) {',
+    '      if (this.forced === 0) this.short();',
+    '      if (this.forced < 2205 || this.gain > 0) { const by = this.match(-880, -220); this.forced -= by; this.repeated -= by; this.jump(by, step); }',
+    '      this.window = 0; this.trough = Infinity; return;',
+    '    }',
+    '    if (left > this.target + 6615) { const over = Math.floor(left - this.target); this.skipped += over; this.jump(this.match(over - 440, over), step); return; }',
+    // Every 40 ms: was the least that waited much less than it should be, or much more?
+    '    this.window += length * step; if (this.window < 1764) return;',
+    '    const trough = this.trough; this.window = 0; this.trough = Infinity;',
+    '    if (trough < this.target / 3) { const by = this.match(-880, -220); this.repeated -= by; this.jump(by, step); }',
+    '    else if (trough > this.target + 1102) { const by = this.match(220, 880); this.skipped += by; this.jump(by, step); }',
+    '  }',
+    // The queue all but ran out.
+    '  short() {',
+    '    if (this.now - this.shortage < 22050) return;', // the same trouble still
+    '    const soon = this.now - this.shortage < 3969000; this.shortage = this.now; this.calm = 0;',
+    '    this.target = Math.min(this.most, this.target + 735);',
+    '    if (soon) this.least = Math.max(this.least, Math.min(this.most - 2205, this.target));',
+    '    this.stable = 0; this.low = Infinity;',
+    '  }',
+    '  settle(passed) {',
+    '    this.now += passed; this.calm += passed; this.stable += passed; this.low = Math.min(this.low, this.frames - passed);',
+    '    if (this.calm >= 3969000) { this.least = Math.max(this.floor, this.least - 735); this.calm = 0; }',
+    '    if (this.stable < 441000) return;',
+    '    const by = this.target > 2205 ? 735 : 368;',
+    '    if (this.low >= by + 441) this.target = Math.max(this.least, this.target - by);',
+    '    this.stable = 0; this.low = Infinity;',
+    '  }',
+    // Between four frames, since a phone plays 48 kHz.
+    '  between(of, at) {',
+    '    const i = Math.floor(at), f = at - i, a = of[i - 1 & MASK], b = of[i & MASK], c = of[i + 1 & MASK], d = of[i + 2 & MASK];',
+    '    if (f === 0) return b;',
+    '    return b + 0.5 * f * (c - a + f * (2 * a - 5 * b + 4 * c - d + f * (3 * (b - c) + d - a)));',
     '  }',
     '  process(inputs, outputs) {',
-    '    const left = outputs[0][0], right = outputs[0][1] || outputs[0][0];',
-    '    if (++this.blocks % 344 === 0) this.port.postMessage({ queued: this.frames, target: this.target, under: this.under });',
-    '    if (!this.primed) { if (this.frames < this.target) { left.fill(0); right.fill(0); return true; } this.primed = true; }',
-    '    this.stable += left.length * this.base;',
-    '    if (this.stable >= 441000) {',
-    '      if (this.target > 2205) this.target = Math.max(2205, this.target - 735);',
-    '      else if (this.low >= 809) this.target = Math.max(this.least, this.target - 368);',
-    '      this.stable = 0; this.low = Infinity;',
+    '    const left = outputs[0][0], right = outputs[0][1] || outputs[0][0], length = left.length;',
+    '    if (++this.blocks % 344 === 0) this.port.postMessage({ queued: this.frames, target: this.target, under: this.under, repeated: this.repeated, skipped: this.skipped });',
+    '    if (this.ending && this.gain === 0) this.reset(Math.max(this.least, 2205));',
+    '    if (!this.primed) {',
+    '      if (this.frames < (this.now ? Math.min(this.target, 2205) : this.target)) { left.fill(0); right.fill(0); return true; }',
+    '      this.primed = true; this.gain = 0; this.fading = this.drift = this.forced = 0; this.window = 0; this.trough = Infinity;',
     '    }',
     '    const error = Math.max(-1, Math.min(1, (this.frames - this.target) / this.target));',
     '    this.drift = Math.max(-0.008, Math.min(0.008, this.drift + error * 0.00000025));',
     '    const step = this.base * (1 + Math.max(-0.01, Math.min(0.01, this.drift + error * 0.01)));',
-    '    for (let i = 0; i < left.length; i++) {',
-    '      const chunk = this.queue[0];',
-    '      if (!chunk) {',
-    '        left.fill(0, i); right.fill(0, i); this.under++; this.primed = false;',
-    '        if (this.target < 2205) this.least = this.target = 2205; else this.target = Math.min(4410, this.target + 735);',
-    '        this.stable = this.frames = this.pos = this.drift = 0; this.low = Infinity; break;',
+    '    this.settle(length * this.base);',
+    '    this.steer(step, length);',
+    '    const slope = this.ending ? -1 / 441 : this.forced > 1764 ? -1 / 1323 : 1 / 441;', // nothing came for long: out in 30 ms.  In again in 10
+    '    for (let i = 0; i < length; i++) {',
+    '      let l = this.between(this.left, this.read), r = this.between(this.right, this.read);',
+    '      if (this.fading) {',
+    '        const was = this.fading-- / (this.fade + 1);',
+    '        l += (this.between(this.left, this.old) - l) * was; r += (this.between(this.right, this.old) - r) * was; this.old += step;',
     '      }',
-    '      const whole = Math.floor(this.pos), at = whole * 2, f = this.pos - whole;',
-    '      const next = at + 2 < chunk.length ? chunk : this.queue[1], n = at + 2 < chunk.length ? at + 2 : 0;',
-    '      const l = chunk[at], r = chunk[at + 1];',
-    '      left[i] = next ? l + (next[n] - l) * f : l; right[i] = next ? r + (next[n + 1] - r) * f : r;',
-    '      this.pos += step;',
-    '      this.frames -= Math.floor(this.pos) - whole;',
-    '      if (this.pos * 2 >= chunk.length) { this.pos -= chunk.length / 2; this.queue.shift(); }',
+    '      this.gain = Math.max(0, Math.min(1, this.gain + slope));',
+    '      left[i] = l * this.gain; right[i] = r * this.gain; this.read += step;',
     '    }',
-    '    if (this.primed) this.low = Math.min(this.low, this.frames);',
+    '    if (this.gain === 0) { this.primed = false; if (!this.ending) this.under++; }',
     '    return true;',
     '  }',
     '}',
@@ -1051,12 +1120,15 @@
     }
     var AudioContextClass = window.AudioContext || window.webkitAudioContext;
     if (!AudioContextClass || !window.AudioWorkletNode || sound.failures > 4) return;
-    try { sound.context = new AudioContextClass({ sampleRate: 44100, latencyHint: 'interactive' }); }
+    // A phone's own rate is 48 kHz.  Asked for another, and for the shortest delay, it has to turn one into the other in a
+    // few thousandths of a second each time, beside a game that needs all of it.  The worklet turns 44.1 into 48 itself.
+    var phone = matchMedia('(pointer: coarse)').matches;
+    try { sound.context = new AudioContextClass(phone ? { latencyHint: 0.04 } : { sampleRate: 44100, latencyHint: 'interactive' }); }
     catch (e) { sound.context = new AudioContextClass(); }
     var url = URL.createObjectURL(new Blob([WORKLET], { type: 'application/javascript' }));
     sound.context.audioWorklet.addModule(url).then(function () {
       sound.node = new AudioWorkletNode(sound.context, 'psp-output',
-        { outputChannelCount: [2], processorOptions: { rate: sound.context.sampleRate } });
+        { outputChannelCount: [2], processorOptions: phone ? { rate: sound.context.sampleRate, start: 4410, least: 2940, most: 6615 } : { rate: sound.context.sampleRate } });
       sound.node.port.onmessage = function (e) { sound.stats = e.data; };
       sound.gain = sound.context.createGain();
       sound.gain.gain.value = sound.muted ? 0 : 1;
