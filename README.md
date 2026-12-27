@@ -3,8 +3,11 @@
 The PSP game *Evangelion 2: Another Cases* in English, recompiled to run in a browser and as an app for the Mac, Windows
 and Android. Two scenarios and other material that only the PS2 version had are in it as well.
 
-**The game itself is not in this repository.** Here are the code, the translation and the tools. To build anything you
-need your own discs. There are no finished downloads yet.
+Play in the browser at **[eva.ayanami.date](https://eva.ayanami.date/)**, or download the Mac, Windows or Android app
+from [Releases](https://github.com/waifwu/Evangelions/releases/latest).
+
+**The game itself is not in this repository.** Here are the code, the translation and the tools. To build from source
+you need your own discs.
 
 ## What this edition has
 
@@ -18,14 +21,15 @@ need your own discs. There are no finished downloads yet.
 
 ## The versions
 
-| Version | Needs |
-|---|---|
-| [Browser](eva2_psp/README.md) | A current browser |
-| [Mac](eva2_mac/README.md) | Apple silicon, macOS 14 or later |
-| [Windows](eva2_windows/README.md) | Windows 10 (1607) or later, 64 bit, OpenGL 3.3 |
-| [Android](eva2_android/README.md) | Android 10 or later, arm64, OpenGL ES 3.0 |
+| Version | Needs | Download |
+|---|---|---|
+| [Browser](eva2_psp/README.md) | A current browser | [eva.ayanami.date](https://eva.ayanami.date/) |
+| [Mac](eva2_mac/README.md) | Apple silicon, macOS 14 or later | [Evangelion2.dmg](https://github.com/waifwu/Evangelions/releases/latest/download/Evangelion2.dmg) (1.64 GB) |
+| [Windows](eva2_windows/README.md) | Windows 10 (1607) or later, 64 bit, OpenGL 3.3 | [Evangelion2-Setup.exe](https://github.com/waifwu/Evangelions/releases/latest/download/Evangelion2-Setup.exe) (1.72 GB) |
+| [Android](eva2_android/README.md) | Android 10 or later, arm64, OpenGL ES 3.0 | [Evangelion2.apk](https://github.com/waifwu/Evangelions/releases/latest/download/Evangelion2.apk) (1.74 GB) |
 
-Each app holds the whole game and takes 1.6 to 1.7 GB.
+Each app holds the whole game and takes 1.6 to 1.7 GB. They are not signed with an Apple or Microsoft certificate: on a
+Mac allow the first start in System Settings > Privacy & Security, and on Windows choose "More info" and "Run anyway".
 
 **On a phone's browser,** Start Game fills the screen and turns it sideways by itself. An iPhone allows neither, so the
 page turns the picture there. Open the game from the Home Screen to get rid of Safari's bars.

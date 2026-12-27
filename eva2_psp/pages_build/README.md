@@ -57,9 +57,9 @@ changed: the first Japanese copy read the English disc, because the copy's own `
 
 ## The apps under Downloads
 
-An app is over 1 GB, and Pages takes no file over 25 MiB. So `downloads/` is left out, and `make_pages.py` writes "Coming soon"
-into the rows (the ordinary version asks for each file). To offer an app, put it somewhere that takes large files (a release on
-GitHub takes up to 2 GB a file) and give its row in `web/index.html` that address as `href` instead of `data-file`.
+An app is over 1 GB, and Pages takes no file over 25 MiB. So `downloads/` is left out; any row still using `data-file`
+gets "Coming soon" from `make_pages.py`. All three rows in `web/index.html` point directly to the latest release at
+`github.com/waifwu/Evangelions/releases/latest/download/`.
 
 ## What is fetched ahead
 
