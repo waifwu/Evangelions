@@ -43,16 +43,16 @@ of the browser version changes (`controls.js`, `bindings.js`, the saves in `shel
 
 ## A new version
 
-Version 1.1 is out since 27 December 2026, with the builds of 1:48 and 1:49 that day, at
-[github.com/waifwu/Evangelions/releases](https://github.com/waifwu/Evangelions/releases). Version 1.2 was built that day at 3:25 (Windows 3:28) in all three apps
-and is not released yet. A release needs a higher number than the one before: an app only offers a release whose number is above its own,
-so another 1.1 would reach nobody who has one. (Builds before the release were called 1.1, too. Whoever has one of those has to download the release by hand.)
+Version 1.2 is out since 27 December 2026, with the builds of 3:24 (Android), 3:25 (Mac) and 3:28 (Windows) that day, at
+[github.com/waifwu/Evangelions/releases](https://github.com/waifwu/Evangelions/releases). Version 1.1 came out earlier the same day,
+with the builds of 1:48 and 1:49. A release needs a higher number than the one before: an app only offers a release whose number is above its own,
+so another 1.2 would reach nobody who has one. (Builds from before the first release were called 1.1, too. They are offered 1.2 like any 1.1.)
 
 1. Raise the number in all three apps, always to the same one: `CFBundleShortVersionString` and `CFBundleVersion` in `app/Info.plist`; `versionName` and `versionCode` in
    `../eva2_android/app/AndroidManifest.xml`; all three lines of `../eva2_windows/app/version.h`, and the number in `app.manifest` beside it.
 2. Build all three: `tools/build_app.sh` and `tools/make_dmg.sh` here, `tools/build_native.sh` and `tools/build_apk.sh` for Android (with the same key as before, see its README), `tools/build_app.sh` for Windows.
-3. Make a release at github.com/waifwu/Evangelions with the tag `v1.2` (the number with a v) and the files `Evangelion2.dmg`, `Evangelion2.apk` and `Evangelion2-Setup.exe`, always all three, under these
-   names. The APK is called `evangelion2.apk` when it is built and needs its capital letter. GitHub takes files up to 2 GB; those of 1.1 have 1.64, 1.74 and 1.72 GB.
+3. Make a release at github.com/waifwu/Evangelions with the tag `v1.3` (the next number with a v) and the files `Evangelion2.dmg`, `Evangelion2.apk` and `Evangelion2-Setup.exe`, always all three, under these
+   names. The APK is called `evangelion2.apk` when it is built and needs its capital letter. GitHub takes files up to 2 GB; those of 1.2 have 1.64, 1.74 and 1.72 GB.
 4. The links on the site and in the READMEs go to the latest release and stay as they are. Only the sizes beside them, in `../eva2_psp/web/index.html` and the READMEs, are written by hand.
 
 An app offers a release only if its own file is in it. The apps look at the latest release alone: one with a repair for a single system still needs all three files, or it hides the release before it from the others.
