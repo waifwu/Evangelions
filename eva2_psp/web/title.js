@@ -27,7 +27,7 @@ const titleScreen = (() => {
 
   const find = id => document.getElementById(id);
   const gate = find('gate'), stage = find('stage'), curtain = find('curtain');
-  const any = find('any'), logo = find('logo');
+  const any = find('any'), about = find('about'), logo = find('logo');
   const commands = Array.from(gate.querySelectorAll('.option'));
   // Four fainter copies follow the logo as it shrinks, 4 frames apart.
   const trail = [1,2,3,4].map(() => {
@@ -75,8 +75,8 @@ const titleScreen = (() => {
     });
 
     const words = first ? 1 : opening ? clamp(1 - step / SHRINK, 0, 1) : 0;
-    any.style.opacity = words;
-    any.hidden = !words;
+    any.style.opacity = about.style.opacity = words;
+    any.hidden = about.hidden = !words;
     if (first && !still.matches && !paused && (n < PROMPT || (n - PROMPT) % BLINK >= SHOWN)) any.style.opacity = 0;
     const pressed = n < HOP ? 8 : 0;
     place(any, layout.any[0] + (opening ? pressed : 0), layout.any[1] + (opening ? pressed : 0));

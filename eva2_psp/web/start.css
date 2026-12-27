@@ -63,6 +63,24 @@ button svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8
 h1{pointer-events:none}
 h1 img{width:calc(var(--u)*480);height:calc(var(--v)*168);max-width:none}
 h1 img[alt=""]{opacity:.25}
+/* What the game is, at the foot of the first screen, where the PS2 has its copyright lines. It goes with PUSH ANY BUTTON.
+   The words keep to the space under it: 111 of the picture's 224 lines below the middle are above them, 70 of 280 in a
+   tall window. The dark behind them is for the brightest smoke, on which white alone is too faint. */
+#about{
+  position:absolute;inset:calc(50% + var(--v)*111) 0 0;pointer-events:none;
+  display:grid;grid-template-columns:repeat(2,auto);place-content:center;gap:0 clamp(1.5rem,5vw,5rem);
+  padding:0 max(16px,env(safe-area-inset-right)) max(4px,env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left));
+  font-size:clamp(.75rem,var(--v)*8.5,1.25rem);line-height:1.45;color:#fff;
+  background:linear-gradient(#0000,#0007 35%)
+}
+#about h2{margin:0 0 .25em;font:bold 1.3em/1.2 var(--serif);color:inherit}
+#about ul{margin:0;padding:0;list-style:none}
+#about li{text-wrap:balance}
+@media(max-aspect-ratio:4/5){
+  #about{top:calc(50% + var(--v)*70);grid-template-columns:auto;gap:1.3em;text-align:center;font-size:clamp(.75rem,var(--v)*13,1.375rem);line-height:1.4}
+}
+/* No room for it under the button */
+@media(max-height:280px),(max-aspect-ratio:4/5) and (max-height:430px){#about{display:none}}
 .tools{position:absolute;right:max(1%,env(safe-area-inset-right));top:max(1%,env(safe-area-inset-top));display:flex}
 .tool{width:44px;height:44px;display:grid;place-items:center;color:#cee3ff}
 .tools .tool{color:#ffffffa6}

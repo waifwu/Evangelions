@@ -382,7 +382,7 @@ lists and the vertex trace of the native PS2 runner (`PS2_CAPTURE` and `PS2_TRAC
 
 A ring is drawn for a press and at no other time. What differs from the PS2: **How to Play** and **Controls**
 stand where **Load Data** and **Options** were, **Downloads** and **Other Games** are new below them (so the five are 55 apart, not 60), the lettering is drawn by the browser at the size of the window,
-the three copyright lines at the foot are left out, PUSH ANY BUTTON blinks once in 1.6 seconds instead of 0.53,
+the three copyright lines at the foot are left out (what the game is stands there instead), PUSH ANY BUTTON blinks once in 1.6 seconds instead of 0.53,
 commands that are not chosen are at 60 % instead of 50 % so that they can be read over the brightest smoke, a
 window wider than 4:3 shows more of the smoke at the sides, and one taller than it is wide has its own places
 (`TALL`). The word beside the small buttons is the other language. The three small buttons mute the sound (of the game too), stop the background and turn fullscreen on. A browser allows
@@ -394,6 +394,11 @@ after every change of the window's size twice as many, three times as many and s
 (`Evangelion2.apk`, `Evangelion2.dmg`, `Evangelion2-Setup.exe`), here and online; the sizes in them are written by hand. A row can also name a file beside the page with
 `data-file` instead of `href`: the page then asks for it, and one that is not there reads "Coming soon". `rebuild.sh` still links the own builds into `downloads/` for that.
 **Other Games** leads to four more Evangelion games, in the same tab; their pictures are `web/title/game-*.png`.
+
+Since 27 December 2026 the first screen also says what the game is, at the foot, where the PS2 has its copyright lines: what is in it
+from the PSP and the PS2, and what is new (`#about` in `web/index.html`, its Japanese in `web/words.js`). It goes with PUSH ANY
+BUTTON, so the menu has none of it. It does not say "everything from the PS2", because some of that is not in here: see "What exists
+only on the PS2 disc". Each line is short enough to stay one line on a phone 320 wide, and in a window too low for all of them they are left out.
 
 The walkthrough uses captures from the English browser build (`web/guide/`, 966 x 547), with pin positions in `web/guide.js`.
 A topic's body in that file is a list of paragraphs; an entry `{columns, rows}` becomes a table. `guide.js`,
