@@ -145,8 +145,172 @@ index 95199e7..02f6d60 100644
 +        COMMAND "${CMAKE_COMMAND}" -P "${PSPWEB_DIR}/web/version_assets.cmake"
 +        WORKING_DIRECTORY "$<TARGET_FILE_DIR:pspweb>" VERBATIM)
  endif()
+diff --git a/profile/host/auto_size.hpp b/profile/host/auto_size.hpp
+new file mode 100644
+index 0000000..f2e0adb
+--- /dev/null
++++ b/profile/host/auto_size.hpp
+@@ -0,0 +1,158 @@
++#pragma once
++
++// Finds the largest picture size (1 to 4 times the PSP's) that this device shows without coming late.
++//
++// What a browser tells about the device says little about its graphics chip, so nothing is guessed from it: the size
++// goes by how many of the pictures came late or never (Outbox::asked and behind), looked at every 120 frames of the game.
++//
++//  - Too slow for four seconds: one size smaller, and smaller again until the pictures come in time.  If not even the
++//    smallest shows more of them, the size is not what holds the device up: back to where it was, and for some minutes
++//    the size is left alone (Rest in main.cpp then lowers the frame rate).
++//  - Twenty seconds in time: one size larger, at a moment when nothing moves or half a minute later.  Six seconds decide
++//    whether it stays.  A size that was too much then is not tried again for five minutes, then ten, and so on.  One that
++//    was only left on the way down is tried after ten seconds in time: the trouble may have been a scene that was loading.
++//
++// scripts/test_auto_size.cpp replays devices of several speeds against it.
++
++#include <algorithm>
++#include <cstdint>
++
++namespace pspweb {
++
++class AutoSize {
++public:
++    static constexpr int kWindow = 120;           // frames of the game that are judged together
++    static constexpr std::uint32_t kEnough = 50u; // pictures in them; fewer (menus, loading) say nothing
++
++    // `size`: where to begin.  `most`: the largest that is of use on this screen.  `limit`: a size known to be too much from an
++    // earlier visit, 0 if none; it is tried again after ten minutes.
++    void start(int size, int most, int limit) {
++        *this = AutoSize{};
++        most_ = std::clamp(most, 1, 4);
++        size_ = std::clamp(size, 1, most_);
++        limit_ = limit > size_ ? limit : 0;
++        limit_until_ms_ = -1.0;
++        sure_ = true;
++        on_ = true;
++    }
++    void stop() noexcept { on_ = false; }
++    [[nodiscard]] bool on() const noexcept { return on_; }
++    [[nodiscard]] int size() const noexcept { return size_; }
++    [[nodiscard]] int most() const noexcept { return most_; }
++    // The smallest size that was tried and found too much, 0 if none.
++    [[nodiscard]] int limit() const noexcept { return sure_ ? limit_ : 0; }
++    // The size is not being tried out: worth remembering for the next visit.
++    [[nodiscard]] bool settled() const noexcept { return state_ == State::Stays; }
++    // A smaller picture may still help, so the frame rate is left alone.
++    [[nodiscard]] bool may_help(double now_ms) const noexcept {
++        return on_ && (state_ != State::Stays || (size_ > 1 && now_ms >= alone_until_ms_));
++    }
++
++    // After `frames` frames of the game.  `asked`, `behind`: pictures so far, and those of them that came late or never.
++    // `resting`: the pictures between rest, so half as many are asked for.  `still`: nothing moves on the screen.
++    // True if the size, or what is known about it, has changed.
++    bool frame(double now_ms, int frames, std::uint32_t asked, std::uint32_t behind, bool resting, bool still) {
++        if (!on_) return false;
++        const bool held_up = now_ms - last_ms_ > 1000.0; // a hidden page: no fault of the size
++        last_ms_ = now_ms;
++        if (limit_until_ms_ < 0.0) limit_until_ms_ = now_ms + 600000.0;
++        if (held_up || resting) {
++            begin(now_ms, asked, behind);
++            return false;
++        }
++        if (skip_ > 0) { // the first pictures of a new size wait for its buffers
++            skip_ -= frames;
++            begin(now_ms, asked, behind);
++            return false;
++        }
++        const bool unproven = limit_ == size_ + 1 && !sure_;
++        if (good_ >= (unproven ? kGoodBefore / 2 : kGoodBefore) && larger_allowed(now_ms) &&
++            (still || unproven || good_ >= kGoodBefore + kWaitForStill)) {
++            state_ = State::Larger;
++            checks_ = 0;
++            return change(size_ + 1, now_ms, asked, behind);
++        }
++        if (still) { // costs next to nothing, or a scene is loading
++            begin(now_ms, asked, behind);
++            return false;
++        }
++        const std::uint32_t pictures = asked - asked_, wrong = std::min(behind - behind_, pictures);
++        // Less than half speed: two seconds of the game would take too long to wait for.
++        const bool crawls = now_ms - since_ms_ > 4000.0 && pictures >= 8u;
++        if ((frames_ += frames) < kWindow && !crawls) return false;
++        const double rate = (pictures - wrong) * 1000.0 / std::max(now_ms - since_ms_, 1.0); // shown in time, a second
++        begin(now_ms, asked, behind);
++        if (pictures < kEnough && !crawls) return false;
++        const bool slow = wrong * 4u >= pictures, good = wrong * 20u <= pictures;
++        switch (state_) {
++        case State::Stays:
++            bad_ = slow ? bad_ + 1 : 0;
++            good_ = good ? good_ + 1 : slow ? 0 : std::max(good_ - 3, 0);
++            if (bad_ < 2 || size_ == 1 || now_ms < alone_until_ms_) return false;
++            from_ = size_;
++            from_rate_ = rate;
++            state_ = State::Smaller;
++            return change(size_ - 1, now_ms, asked, behind);
++        case State::Smaller:
++            if (slow && size_ > 1) return change(size_ - 1, now_ms, asked, behind);
++            state_ = State::Stays;
++            if (slow && rate < 1.15 * from_rate_) { // as slow as before: it is not the size
++                alone_until_ms_ = now_ms + alone_ms_;
++                alone_ms_ = std::min(alone_ms_ * 2.0, 1800000.0);
++                return change(from_, now_ms, asked, behind);
++            }
++            limit_ = size_ + 1;
++            limit_until_ms_ = now_ms;
++            sure_ = false;
++            bad_ = good_ = 0;
++            return true;
++        case State::Larger:
++            if (slow || (!good && ++doubts_ == 2)) {
++                too_much(size_, now_ms);
++                state_ = State::Stays;
++                return change(size_ - 1, now_ms, asked, behind);
++            }
++            if (++checks_ < 3) return false;
++            state_ = State::Stays;
++            bad_ = good_ = 0;
++            if (limit_ <= size_) limit_ = 0;
++            return true;
++        }
++        return false;
++    }
++
++private:
++    enum class State { Stays, Smaller, Larger };
++    static constexpr int kGoodBefore = 10, kWaitForStill = 15; // windows
++
++    [[nodiscard]] bool larger_allowed(double now_ms) const noexcept {
++        return state_ == State::Stays && size_ < most_ && (limit_ == 0 || size_ + 1 < limit_ || now_ms >= limit_until_ms_);
++    }
++    void too_much(int size, double now_ms) noexcept {
++        limit_ = size;
++        sure_ = true;
++        limit_until_ms_ = now_ms + again_ms_;
++        again_ms_ = std::min(again_ms_ * 2.0, 3600000.0);
++    }
++    void begin(double now_ms, std::uint32_t asked, std::uint32_t behind) noexcept {
++        since_ms_ = now_ms, asked_ = asked, behind_ = behind, frames_ = 0;
++    }
++    bool change(int size, double now_ms, std::uint32_t asked, std::uint32_t behind) noexcept {
++        size_ = size;
++        skip_ = kWindow / 2;
++        bad_ = good_ = doubts_ = 0;
++        begin(now_ms, asked, behind);
++        return true;
++    }
++
++    bool on_ = false, sure_ = false;
++    int size_ = 1, most_ = 4, limit_ = 0;
++    State state_ = State::Stays;
++    int frames_ = 0, skip_ = 0, bad_ = 0, good_ = 0, checks_ = 0, doubts_ = 0, from_ = 1;
++    std::uint32_t asked_ = 0, behind_ = 0;
++    double last_ms_ = 0.0, since_ms_ = 0.0, from_rate_ = 0.0;
++    double limit_until_ms_ = 0.0, again_ms_ = 300000.0; // when a size that was too much may be tried again
++    double alone_until_ms_ = 0.0, alone_ms_ = 120000.0; // until when smaller ones are known not to help
++};
++
++} // namespace pspweb
 diff --git a/profile/host/devices.cpp b/profile/host/devices.cpp
-index 65b5c8e..5416711 100644
+index 65b5c8e..5958eac 100644
 --- a/profile/host/devices.cpp
 +++ b/profile/host/devices.cpp
 @@ -1,6 +1,6 @@
@@ -173,7 +337,18 @@ index 65b5c8e..5416711 100644
  namespace pspweb {
  namespace {
  
-@@ -75,6 +80,8 @@ void Kernel::install_devices() {
+@@ -24,6 +29,10 @@ constexpr std::uint32_t kErrorAudioNoChannel = 0x80260002u;
+ constexpr std::uint32_t kErrorAudioChannelBusy = 0x80260002u;
+ constexpr std::uint32_t kErrorInvalidSystemParam = 0x80110103u;
+ constexpr std::uint32_t kAudioRate = 44100u;
++// How long the mix waits for a channel's next buffer (50 ms).  The guest's clock runs on real time within a frame, so on a
++// slow device the game's sound thread gets its turn after the last buffer's end, or only in the next frame.  A PSP's
++// is never late: without the wait each such turn leaves a hole of a millisecond or two in the sound, which is heard as a crackle.
++constexpr std::uint64_t kAudioWait = 2205u;
+ 
+ std::uint32_t align_up(std::uint32_t value, std::uint32_t alignment) {
+     return (value + alignment - 1u) & ~(alignment - 1u);
+@@ -75,6 +84,8 @@ void Kernel::install_devices() {
      hle("sceUmdUser", 0x8EF08FCEu, "sceUmdWaitDriveStat", &Kernel::return_zero);
      hle("sceUmdUser", 0x4A9E5E29u, "sceUmdWaitDriveStatCB", &Kernel::return_zero);
      hle("sceUmdUser", 0x6AF9B50Au, "sceUmdCancelWaitDriveStat", &Kernel::return_zero);
@@ -182,7 +357,7 @@ index 65b5c8e..5416711 100644
      hle("sceImpose", 0x24FD7BCFu, "sceImposeGetLanguageMode", &Kernel::sceImposeGetLanguageMode);
      hle("sceImpose", 0x36AA6E91u, "sceImposeSetLanguageMode", &Kernel::return_zero);
      hle("sceDisplay", 0xDBA6C4C4u, "sceDisplayGetFramePerSec", &Kernel::sceDisplayGetFramePerSec);
-@@ -90,6 +97,10 @@ void Kernel::install_devices() {
+@@ -90,6 +101,10 @@ void Kernel::install_devices() {
      hle(util, 0x9A1C91D7u, "sceUtilityMsgDialogGetStatus", &Kernel::sceUtilityMsgDialogGetStatus);
      hle(util, 0x95FC253Bu, "sceUtilityMsgDialogUpdate", &Kernel::return_zero);
      hle(util, 0x67AF3428u, "sceUtilityMsgDialogShutdownStart", &Kernel::sceUtilityMsgDialogShutdownStart);
@@ -193,7 +368,7 @@ index 65b5c8e..5416711 100644
  
      const char *tm = "ThreadManForUser";
      hle(tm, 0xC07BB470u, "sceKernelCreateFpl", &Kernel::sceKernelCreateFpl);
-@@ -97,6 +108,7 @@ void Kernel::install_devices() {
+@@ -97,6 +112,7 @@ void Kernel::install_devices() {
      hle(tm, 0xD979E9BFu, "sceKernelAllocateFpl", &Kernel::sceKernelAllocateFpl);
      hle(tm, 0xF6414A71u, "sceKernelFreeFpl", &Kernel::sceKernelFreeFpl);
      hle(tm, 0x623AE665u, "sceKernelTryAllocateFpl", &Kernel::sceKernelTryAllocateFpl);
@@ -201,7 +376,7 @@ index 65b5c8e..5416711 100644
      hle(tm, 0x17C1684Eu, "sceKernelReferThreadStatus", &Kernel::sceKernelReferThreadStatus);
      hle(tm, 0xA66B0120u, "sceKernelReferEventFlagStatus", &Kernel::sceKernelReferEventFlagStatus);
      hle(tm, 0x3AD58B8Cu, "sceKernelSuspendDispatchThread", &Kernel::return_one);
-@@ -115,7 +127,7 @@ void Kernel::install_devices() {
+@@ -115,7 +131,7 @@ void Kernel::install_devices() {
      hle("SysMemUserForUser", 0x91DE343Cu, "sceKernelSetCompiledSdkVersion500_505", &Kernel::return_zero);
      hle("SysMemUserForUser", 0xEBD5C3E6u, "sceKernelSetCompiledSdkVersion395", &Kernel::return_zero);
      // Memory stick callbacks and folders need no work: the memory stick is a host folder.
@@ -210,7 +385,47 @@ index 65b5c8e..5416711 100644
      hle("IoFileMgrForUser", 0x06A70004u, "sceIoMkdir", &Kernel::return_zero);
      hle("scePower", 0xEBD177D6u, "scePowerSetClockFrequency", &Kernel::return_zero);
      hle("scePower", 0x469989ADu, "scePowerSetClockFrequency2", &Kernel::return_zero);
-@@ -344,6 +356,39 @@ void Kernel::sceAudioOutput2ChangeLength(Ctx &ctx) {
+@@ -191,11 +207,14 @@ void Kernel::audio_output(Ctx &ctx, AudioChannel &channel, std::uint32_t buffer,
+     // A buffer starts when the channel's previous one ends, or now if it is idle.
+     const std::uint64_t now = now_us();
+     const std::uint64_t now_sample = now * kAudioRate / 1000000u;
+-    const std::uint64_t start = std::max(now_sample, channel.next_sample);
++    const bool late = channel.flowing && channel.next_sample < now_sample && now_sample - channel.next_sample <= kAudioWait;
++    const std::uint64_t start = late ? channel.next_sample : std::max(now_sample, channel.next_sample);
++    if (late) ++audio_stats_.late;
+     if (!blocking && start > now_sample) {
+         finish(ctx, kErrorAudioChannelBusy); // the previous buffer has not started playing yet
+         return;
+     }
++    channel.flowing = start == channel.next_sample;
+     channel.next_sample = start + frames;
+     channel.busy_until_us = channel.next_sample * 1000000u / kAudioRate;
+     if (frames != 0u && buffer != 0u) {
+@@ -244,8 +263,22 @@ void Kernel::mix_audio(std::uint64_t start_sample, const std::int16_t *stereo, s
+ }
+ 
+ void Kernel::drain_audio(std::uint64_t until_us) {
+-    const std::uint64_t until = until_us * kAudioRate / 1000000u;
++    std::uint64_t until = until_us * kAudioRate / 1000000u;
+     if (mix_ring_.empty() || mix_read_ == 0u || until <= mix_read_) return;
++    // Only what every stream has filled is handed over; the page's reserve covers the wait for the rest.
++    const std::uint64_t frame_end = until;
++    const auto wait_for = [&](AudioChannel &channel) {
++        if (!channel.flowing || channel.next_sample >= frame_end) return;
++        if (channel.reserved && frame_end - channel.next_sample <= kAudioWait) {
++            until = std::min(until, channel.next_sample);
++        } else {
++            channel.flowing = false;
++            ++audio_stats_.ended;
++        }
++    };
++    for (AudioChannel &channel : audio_channels_) wait_for(channel);
++    wait_for(audio_output2_);
++    if (until <= mix_read_) return;
+     const auto frames = static_cast<std::uint32_t>(std::min<std::uint64_t>(until - mix_read_, kMixRingFrames));
+     mix_out_.resize(static_cast<std::size_t>(frames) * 2u);
+     for (std::uint32_t i = 0; i < frames; ++i) {
+@@ -344,6 +377,39 @@ void Kernel::sceAudioOutput2ChangeLength(Ctx &ctx) {
  // ---------------------------------------------------------------------------
  // UMD, impose, display, clocks
  
@@ -250,7 +465,7 @@ index 65b5c8e..5416711 100644
  void Kernel::sceUmdCheckMedium(Ctx &ctx) { finish(ctx, 1u); }
  void Kernel::sceUmdGetDriveStat(Ctx &ctx) { finish(ctx, 0x32u); } // present, ready, readable
  
-@@ -426,29 +471,57 @@ void Kernel::sceRtcGetCurrentClockLocalTime(Ctx &ctx) {
+@@ -426,29 +492,57 @@ void Kernel::sceRtcGetCurrentClockLocalTime(Ctx &ctx) {
  }
  
  // ---------------------------------------------------------------------------
@@ -324,10 +539,10 @@ index 65b5c8e..5416711 100644
  
 diff --git a/profile/host/frame_pacer.hpp b/profile/host/frame_pacer.hpp
 new file mode 100644
-index 0000000..7e691de
+index 0000000..36e62fe
 --- /dev/null
 +++ b/profile/host/frame_pacer.hpp
-@@ -0,0 +1,184 @@
+@@ -0,0 +1,219 @@
 +#pragma once
 +
 +// Decides how many of the PSP's 59.94 Hz frames to run at each turn of the
@@ -360,6 +575,11 @@ index 0000000..7e691de
 +// confirm an old length for good.  The time between calls is therefore also
 +// looked at by itself (seen), and if it speaks for another rate, that counts.
 +//
++// A busy browser leaves calls out for several refreshes although the page has
++// time (Chrome did on slow processor cores): the game would run slow
++// and its sound run out for no other reason.  late() counts such refreshes by
++// the clock; a call that comes for one of them after all finds it counted.
++//
 +// scripts/test_pacer.cpp replays displays of several rates against it.
 +
 +#include <algorithm>
@@ -386,7 +606,7 @@ index 0000000..7e691de
 +        const bool first = last_ms_ == 0.0;
 +        if (!first && passed <= 0.0) return 0; // called again within the same refresh
 +        last_ms_ = now_ms;
-+        if (first || passed > 100.0) {
++        if (first || (passed > 100.0 && now_ms - late_ms_ > 100.0)) {
 +            // The first call, or the page was held up or hidden: start afresh.
 +            owed_ = 0.0;
 +            beat_ms_ = now_ms;
@@ -395,7 +615,9 @@ index 0000000..7e691de
 +        }
 +        double credit = passed / kFrameMs;
 +        if (display) watch(now_ms, passed);
-+        if (display && measure()) {
++        if (display && late_ms_ > 0.0 && refresh_ms_ > 0.0 && now_ms < beat_ms_ - 0.5 * refresh_ms_) {
++            credit = 0.0; // for a refresh before the last one that late() has counted
++        } else if (display && measure()) {
 +            const double whole = std::max(std::round((now_ms - beat_ms_) / refresh_ms_), 0.0);
 +            // The beat moves on by those refreshes, then a tenth of the way to this call.
 +            beat_ms_ += whole * refresh_ms_;
@@ -407,15 +629,29 @@ index 0000000..7e691de
 +        } else {
 +            beat_ms_ = now_ms;
 +        }
-+        owed_ += credit;
-+        int count = 0;
-+        const double due = display ? 1.0 - kSlack : 1.0;
-+        while (owed_ >= due && count < kMaxFrames) {
-+            owed_ -= 1.0;
-+            ++count;
-+        }
-+        if (owed_ < 0.0 || owed_ > kMaxBehind) owed_ = 0.0;
-+        return count;
++        return take(credit, display ? 1.0 - kSlack : 1.0);
++    }
++
++    // Between two calls of the display: the number of frames to run at `now_ms` for refreshes whose call has not come.
++    // None as long as the rate is not known, or after a second without any call (then nothing is shown at all).
++    int late(double now_ms) {
++        if (refresh_ms_ == 0.0 || last_ms_ == 0.0 || now_ms - last_ms_ > 1000.0) return 0;
++        const double whole = std::max(std::floor((now_ms - beat_ms_) / refresh_ms_ - kLate), 0.0);
++        beat_ms_ += whole * refresh_ms_;
++        refreshes_ += whole;
++        if (whole > 0.0) late_ms_ = now_ms;
++        return take(std::min(whole / per_frame_, kMaxBehind), 1.0 - kSlack);
++    }
++    // How long to wait from `now_ms` on before asking late(), 0 if there is no use in it.
++    [[nodiscard]] double late_in_ms(double now_ms) const {
++        if (refresh_ms_ == 0.0 || last_ms_ == 0.0 || now_ms - last_ms_ > 1000.0) return 0.0;
++        const double refreshes = std::max(std::ceil((1.0 - kSlack - owed_) * per_frame_), 0.0);
++        return std::max(beat_ms_ + refreshes * refresh_ms_ + std::max((kLate + 0.05) * refresh_ms_, 6.0) - now_ms, 1.0);
++    }
++    // The display's last refresh by its beat, and the one that brings the next frame.
++    [[nodiscard]] double beat_ms() const noexcept { return beat_ms_; }
++    [[nodiscard]] double next_by_beat_ms() const {
++        return beat_ms_ + std::max(std::ceil((1.0 - kSlack - owed_) * per_frame_), 1.0) * refresh_ms_;
 +    }
 +
 +    // Length of one refresh of the display as measured, 0 while unknown.
@@ -428,6 +664,19 @@ index 0000000..7e691de
 +    }
 +
 +private:
++    static constexpr double kLate = 0.35; // part of a refresh to wait for its call
++
++    int take(double credit, double due) {
++        owed_ += credit;
++        int count = 0;
++        while (owed_ >= due && count < kMaxFrames) {
++            owed_ -= 1.0;
++            ++count;
++        }
++        if (owed_ < 0.0 || owed_ > kMaxBehind) owed_ = 0.0;
++        return count;
++    }
++
 +    // The length of a refresh by nothing but the time between calls: the last `count` of them but for the `newer` after
 +    // those.  A call that was left out makes one time as long as two or more, and it counts as that many.  0: too few yet.
 +    [[nodiscard]] double seen(std::size_t count, std::size_t newer = 0) const {
@@ -497,6 +746,7 @@ index 0000000..7e691de
 +
 +    double last_ms_ = 0.0;
 +    double owed_ = 0.0;      // frames due and not yet run
++    double late_ms_ = 0.0;   // when late() last counted a refresh
 +    double beat_ms_ = 0.0;   // when the display last refreshed, as far as the calls tell
 +    double refresh_ms_ = 0.0;
 +    double per_frame_ = 1.0; // refreshes of the display in one frame
@@ -4339,7 +4589,7 @@ index 39cb869..ef9e702 100644
      };
      [[nodiscard]] const PassCounters &passes() const noexcept { return passes_; }
 diff --git a/profile/host/ge_worker.cpp b/profile/host/ge_worker.cpp
-index 82b1bf6..1e3c692 100644
+index 82b1bf6..4c03c2f 100644
 --- a/profile/host/ge_worker.cpp
 +++ b/profile/host/ge_worker.cpp
 @@ -1,7 +1,9 @@
@@ -4552,7 +4802,7 @@ index 82b1bf6..1e3c692 100644
 +    return Outbox::rather_after(now_ms(), waiting_due_ms_, refresh_at_ms_, refresh_ms_, long_ms_, queue_.front().before_ms);
 +}
 +
-+bool GeWorker::refreshes() const noexcept { return refreshed_ms_ > 0.0 && now_ms() - refreshed_ms_ < 100.0; }
++bool GeWorker::refreshes(double within_ms) const noexcept { return refreshed_ms_ > 0.0 && now_ms() - refreshed_ms_ < within_ms; }
 +
 +void GeWorker::refresh(void *self_pointer, double at_ms) {
 +    auto *self = static_cast<GeWorker *>(self_pointer);
@@ -4576,7 +4826,7 @@ index 82b1bf6..1e3c692 100644
  #endif
  
 diff --git a/profile/host/ge_worker.hpp b/profile/host/ge_worker.hpp
-index 5467329..5db0d71 100644
+index 5467329..f4c8eb2 100644
 --- a/profile/host/ge_worker.hpp
 +++ b/profile/host/ge_worker.hpp
 @@ -22,6 +22,10 @@ namespace pspweb {
@@ -4614,7 +4864,7 @@ index 5467329..5db0d71 100644
 +    // Set before start().
 +    void on_refresh(std::function<void(double)> work) { on_refresh_ = std::move(work); }
 +    // GE side: refreshes are coming in (they stop on a hidden page, and not every browser has them on a thread).
-+    [[nodiscard]] bool refreshes() const noexcept;
++    [[nodiscard]] bool refreshes(double within_ms = 100.0) const noexcept;
 +    // GE side: a picture waits for a refresh, the first one from `due_ms` on, so the thread is to be free when it comes.
 +    // 0: none waits.
 +    void set_waiting(double due_ms) noexcept { waiting_due_ms_ = due_ms; }
@@ -5845,10 +6095,16 @@ index 2c45b2d..3ed133e 100644
      if (ctx.gpr[5] != 0u) display_.stride = ctx.gpr[5];
      display_.format = ctx.gpr[6];
 diff --git a/profile/host/kernel.hpp b/profile/host/kernel.hpp
-index 16bb2e6..0d7aa8e 100644
+index 16bb2e6..9f85bf2 100644
 --- a/profile/host/kernel.hpp
 +++ b/profile/host/kernel.hpp
-@@ -188,6 +188,7 @@ struct AudioChannel {
+@@ -183,11 +183,13 @@ struct AudioChannel {
+     std::uint32_t format{}; // 0 stereo, 0x10 mono
+     std::uint64_t busy_until_us{};
+     std::uint64_t next_sample{};  // 44.1 kHz sample index where the next buffer starts
++    bool flowing{};               // its last buffer began where the one before ended
+ };
+ 
  struct UtilityDialog {
      std::uint32_t status{};   // 0 none, 1 init, 2 visible, 3 quit, 4 finished
      std::uint32_t params{};
@@ -5856,7 +6112,7 @@ index 16bb2e6..0d7aa8e 100644
  };
  
  struct DisplayState {
-@@ -196,7 +197,22 @@ struct DisplayState {
+@@ -196,7 +198,22 @@ struct DisplayState {
      std::uint32_t format{3};
      std::uint32_t vcount{};
      std::uint64_t flips{}; // sceDisplaySetFrameBuf calls
@@ -5879,9 +6135,13 @@ index 16bb2e6..0d7aa8e 100644
  };
  
  class Kernel {
-@@ -251,6 +267,11 @@ public:
+@@ -250,7 +267,15 @@ public:
+     // Receives the mixed 44.1 kHz stereo output once per frame.
      using AudioSink = void (*)(const std::int16_t *samples, std::uint32_t frames);
      void set_audio_sink(AudioSink sink) { audio_sink_ = sink; }
++    // Buffers that came after their time and were still fitted in, and streams that ended or came too late for that.
++    struct AudioStats { std::uint32_t late{}, ended{}; };
++    [[nodiscard]] const AudioStats &audio_stats() const noexcept { return audio_stats_; }
      void savedata_choose(int index);
 +    // Told the path of every disc file the game opens, before the game goes on.
 +    using OpenWatch = void (*)(const std::string &path);
@@ -5891,7 +6151,7 @@ index 16bb2e6..0d7aa8e 100644
      [[nodiscard]] bool interrupt_pending() const noexcept { return ge_event_pending_.load(std::memory_order_relaxed); }
  
  private:
-@@ -424,6 +445,8 @@ private:
+@@ -424,6 +449,8 @@ private:
      void sceIoDclose(Ctx &ctx);
      void sceIoOpenAsync(Ctx &ctx);
      void sceIoReadAsync(Ctx &ctx);
@@ -5900,7 +6160,7 @@ index 16bb2e6..0d7aa8e 100644
      void sceIoLseekAsync(Ctx &ctx);
      void sceIoCloseAsync(Ctx &ctx);
      void sceIoWaitAsync(Ctx &ctx);
-@@ -462,7 +485,6 @@ private:
+@@ -462,7 +489,6 @@ private:
      void install_devices();
      void audio_output(Ctx &ctx, AudioChannel &channel, std::uint32_t buffer, std::uint32_t lvol, std::uint32_t rvol,
                        bool blocking = true);
@@ -5908,7 +6168,7 @@ index 16bb2e6..0d7aa8e 100644
      void sceCtrlPeekBufferPositive(Ctx &ctx);
      void sceCtrlReadBufferPositive(Ctx &ctx);
      void sceCtrlSetSamplingMode(Ctx &ctx);
-@@ -478,6 +500,8 @@ private:
+@@ -478,6 +504,8 @@ private:
      void sceAudioOutput2Reserve(Ctx &ctx);
      void sceAudioOutput2OutputBlocking(Ctx &ctx);
      void sceAudioOutput2ChangeLength(Ctx &ctx);
@@ -5917,7 +6177,15 @@ index 16bb2e6..0d7aa8e 100644
      void sceUmdCheckMedium(Ctx &ctx);
      void sceUmdGetDriveStat(Ctx &ctx);
      void sceUtilityGetSystemParamInt(Ctx &ctx);
-@@ -548,6 +572,7 @@ private:
+@@ -537,6 +565,7 @@ private:
+     void drain_audio(std::uint64_t until_us);
+     std::vector<std::int32_t> mix_ring_;    // stereo, indexed by sample % ring size
+     std::uint64_t mix_read_{};              // next sample handed to the sink
++    AudioStats audio_stats_{};
+     std::vector<std::int16_t> mix_out_;
+     std::shared_ptr<void> sas_;             // sas.cpp state
+     void install_atrac();    // atrac.cpp: ATRAC3/ATRAC3+ streams (music, speech)
+@@ -548,6 +577,7 @@ private:
      std::array<AudioChannel, 8> audio_channels_{};
      AudioChannel audio_output2_{};
      AudioSink audio_sink_{};
@@ -5926,13 +6194,14 @@ index 16bb2e6..0d7aa8e 100644
      std::uint32_t pad_buttons_{};
      std::uint32_t latch_make_{}, latch_break_{}; // buttons pressed / released since the last sceCtrlReadLatch
 diff --git a/profile/host/main.cpp b/profile/host/main.cpp
-index 7a0e556..76b4b06 100644
+index 7a0e556..14348e9 100644
 --- a/profile/host/main.cpp
 +++ b/profile/host/main.cpp
-@@ -2,8 +2,11 @@
+@@ -2,8 +2,12 @@
  // dumps the framebuffer to a PPM for checking) and with Emscripten (presents
  // every frame to a <canvas> from requestAnimationFrame).
  
++#include "auto_size.hpp"
 +#include "frame_pacer.hpp"
  #include "ge_gl.hpp"
 +#include "hd_textures.hpp"
@@ -5941,7 +6210,7 @@ index 7a0e556..76b4b06 100644
  
  #include "psprecomp/elf32.hpp"
  #include "psprecomp/interpreter.hpp"
-@@ -20,11 +23,13 @@
+@@ -20,11 +24,13 @@
  #include <iostream>
  #include <memory>
  #include <string>
@@ -5955,7 +6224,7 @@ index 7a0e556..76b4b06 100644
  #else
  #include <EGL/egl.h>
  #include <EGL/eglext.h>
-@@ -126,35 +131,165 @@ bool enable_gl() {
+@@ -126,35 +132,213 @@ bool enable_gl() {
      return true;
  }
  
@@ -6032,6 +6301,51 @@ index 7a0e556..76b4b06 100644
 +// or a mark that is seen where it is, counts for more there than even steps from picture to picture.
 +std::atomic<bool> g_at_once{false};
 +static_assert(pspweb::Outbox::kPlaces == pspweb::GeGl::kWaitingPlaces);
++
++// A device or a browser that cannot show 60 pictures a second shows some late and leaves others out, and what moves jerks:
++// the game's own 30, evenly, look better and are half the work.  So when a quarter of the pictures came late or never for two
++// times two seconds, the pictures between rest: for ten seconds, and for twice as long each time that was too short.
++struct Rest {
++    std::uint32_t asked_from = 0, behind_from = 0;
++    int frames = 0, bad = 0;
++    double until_ms = 0.0, length_ms = 10000.0;
++
++    [[nodiscard]] bool on(double now) const noexcept { return now < until_ms; }
++    // `wait`: a smaller picture may help as well (AutoSize), and is tried first.
++    void frame(double now, int count, bool wait) {
++        if (wait) bad = 0;
++        if (on(now) || wait) {
++            asked_from = g_outbox.asked.load();
++            behind_from = g_outbox.behind.load();
++            frames = 0;
++            return;
++        }
++        if ((frames += count) < 120) return;
++        const std::uint32_t asked = g_outbox.asked.load(), behind = g_outbox.behind.load();
++        const std::uint32_t pictures = asked - asked_from, wrong = behind - behind_from;
++        asked_from = asked, behind_from = behind, frames = 0;
++        // One is asked for in every frame of the game, whether it was drawn or not.  Menus and timing checks ask for none.
++        const bool much = pictures >= 50u, slow = much && wrong * 4u >= pictures;
++        bad = slow ? bad + 1 : 0;
++        if (bad == 2) {
++            until_ms = now + length_ms;
++            length_ms = std::min(length_ms * 2.0, 80000.0);
++            bad = 0;
++        } else if (much && !slow && now - until_ms > 60000.0) length_ms = 10000.0; // a minute without trouble
++    }
++} g_rest;
++
++// The picture size, if the page leaves it to this (pspweb_auto_size).
++pspweb::AutoSize g_auto_size;
++// The newest picture was drawn between two calls of the display, by this page's own thread: it is seen only if the next call draws none.
++bool g_drawn_between_calls = false;
++// For ?profile.
++std::string automatic_size() {
++    if (!g_auto_size.on()) return "";
++    std::string text = " (automatic, at most " + std::to_string(g_auto_size.most());
++    if (g_auto_size.limit() != 0) text += ", " + std::to_string(g_auto_size.limit()) + " was too much";
++    return text + (g_auto_size.settled() ? ")" : ", trying)");
++}
 +#endif
 +
  // Queues drawing the displayed framebuffer with GL into `fbo` (0 = the canvas),
@@ -6082,7 +6396,10 @@ index 7a0e556..76b4b06 100644
 +                worker.set_waiting(g_outbox.next_due());
 +                return waiting;
 +            }
-+            g_outbox.clear();
++            // A browser that calls this thread for no refresh at all (Safari's engine) shows such pictures as well as any.
++            if (asked_ms != 0.0 && worker.refreshes(2000.0)) g_outbox.none();
++            else if (asked_ms != 0.0) g_outbox.direct();
++            else g_outbox.clear();
 +            worker.set_waiting(0.0);
 +#else
 +            (void)asked_ms;
@@ -6129,7 +6446,7 @@ index 7a0e556..76b4b06 100644
  }
  
  // Runs on the thread with the GL context: sets up the GL renderer.
-@@ -180,16 +315,33 @@ int out_height() { return static_cast<int>(kHeight) * g_session.scale.load(); }
+@@ -180,16 +364,35 @@ int out_height() { return static_cast<int>(kHeight) * g_session.scale.load(); }
  #if defined(__EMSCRIPTEN__)
  
  namespace {
@@ -6145,6 +6462,8 @@ index 7a0e556..76b4b06 100644
      bool enabled = std::getenv("PSPWEB_FRAME_PROFILE") != nullptr;
      int frames = 0, steps = 0;
 +    int calls[3] = {0, 0, 0}; // calls of web_frame that ran 0, 1 and 2 game frames
++    int late = 0;             // game frames run by the timer, for refreshes the browser left out
++    bool rest = false;        // no pictures between for now (Rest)
 +    std::uint64_t flips_from = 0;
      double step_ms = 0.0, ge_busy_from = 0.0, ge_wait_from = 0.0, gl_from = 0.0;
  } g_web_profile;
@@ -6164,7 +6483,7 @@ index 7a0e556..76b4b06 100644
  void report_web_profile() {
      auto &p = g_web_profile;
      if (!p.enabled || ++p.frames < 60) return;
-@@ -198,45 +350,127 @@ void report_web_profile() {
+@@ -198,45 +401,134 @@ void report_web_profile() {
      const double steps = std::max(p.steps, 1);
      const double ge_ms = (worker.busy_ms() - p.ge_busy_from) / steps;
      const double wait_ms = (s.kernel->ge_wait_ms() - p.ge_wait_from) / steps;
@@ -6185,7 +6504,8 @@ index 7a0e556..76b4b06 100644
 +    const std::uint64_t flips = s.kernel->display().flips;
 +    const double refresh = g_pacer.refresh_ms();
 +    // The rest is counted on the GE thread, which reads it, starts it over and has the line shown.
-+    worker.post([p = WebProfile(p), steps, ge_ms, wait_ms, game_ms, refresh, pictures = static_cast<int>(flips - p.flips_from), own = worker.threaded()] {
++    worker.post([p = WebProfile(p), steps, ge_ms, wait_ms, game_ms, refresh, pictures = static_cast<int>(flips - p.flips_from), own = worker.threaded(), sound = s.kernel->audio_stats(),
++                 size = automatic_size()] {
 +        auto *gl = g_session.gl.get();
 +        auto &ge = g_session.kernel->ge();
 +        // Pacing: pictures the game showed, how many calls ran 0, 1 and 2 frames, the
@@ -6197,25 +6517,26 @@ index 7a0e556..76b4b06 100644
 +        // draws how many moved.
 +        static pspweb::Ge::BetweenStats between_from;
 +        const pspweb::Ge::BetweenStats between = ge.between_stats();
-+        constexpr std::size_t kLength = 700;
++        constexpr std::size_t kLength = 900;
 +        auto *text = static_cast<char *>(std::malloc(kLength)); // freed once shown
 +        if (text == nullptr) return;
 +        std::snprintf(text, kLength,
 +                      "game %.1f | GE %.1f%s (GL %.1f) | waiting for GE %.1f | draws %.0f | tris %.0fk | readbacks %.1f"
-+                      " | pictures %d in %d frames | calls with 0/1/2 frames %d/%d/%d | display %.2f Hz | drawn after %.1f ms (%.1f at most)"
++                      " | pictures %d in %d frames | calls with 0/1/2 frames %d/%d/%d, %d by the timer | display %.2f Hz | drawn after %.1f ms (%.1f at most)"
 +                      " | on the display %d, %d late, %d skipped"
-+                      " | between %d drawn, %d still, %d cut, %d elsewhere, %d changed; moved %d of %d draws, %d held; 2D moved %d of %d; %.1f ms at most",
++                      " | between%s %d drawn, %d still, %d cut, %d elsewhere, %d changed; moved %d of %d draws, %d held; 2D moved %d of %d; %.1f ms at most | sound buffers late %u, streams ended %u | size %d%s",
 +                      game_ms, ge_ms, own ? " on its own thread" : "", gl != nullptr ? gl->flush_ms() / steps : 0.0, wait_ms,
 +                      gl != nullptr ? gl->draw_calls() / steps : 0.0, static_cast<double>(ge.stats().triangles) / steps / 1000.0,
 +                      gl != nullptr ? gl->downloads() / steps : 0.0, pictures, p.steps, p.calls[0],
-+                      p.calls[1], p.calls[2], refresh > 0.0 ? 1000.0 / refresh : 0.0, g_shown.total_ms / std::max(g_shown.count, 1),
++                      p.calls[1], p.calls[2], p.late, refresh > 0.0 ? 1000.0 / refresh : 0.0, g_shown.total_ms / std::max(g_shown.count, 1),
 +                      g_shown.worst_ms, g_outbox.shown.exchange(0), g_outbox.late.exchange(0), g_outbox.skipped.exchange(0),
-+                      static_cast<int>(between.pictures - between_from.pictures), static_cast<int>(between.still - between_from.still),
++                      p.rest ? " (resting)" : "", static_cast<int>(between.pictures - between_from.pictures), static_cast<int>(between.still - between_from.still),
 +                      static_cast<int>(between.cuts - between_from.cuts), static_cast<int>(between.elsewhere - between_from.elsewhere),
 +                      static_cast<int>(between.changed - between_from.changed), static_cast<int>(between.moved - between_from.moved),
 +                      static_cast<int>(between.draws - between_from.draws), static_cast<int>(between.held - between_from.held),
 +                      static_cast<int>(between.flat_moved - between_from.flat_moved), static_cast<int>(between.flat - between_from.flat),
-+                      g_between.worst_ms);
++                      g_between.worst_ms, static_cast<unsigned>(sound.late), static_cast<unsigned>(sound.ended),
++                      gl != nullptr ? gl->render_scale() : 1, size.c_str());
 +        between_from = between;
 +        g_shown = {};
 +        g_between.worst_ms = 0.0;
@@ -6230,33 +6551,28 @@ index 7a0e556..76b4b06 100644
      p.ge_busy_from = worker.busy_ms();
      p.ge_wait_from = s.kernel->ge_wait_ms();
 +    p.flips_from = flips;
-+}
-+
+ }
+ 
+-void web_frame() {
 +// The title screen lets the game get ready behind the opening movie: it runs until it opens the file the page has named
 +// (the music of the title) and goes on when the page shows it.  The page answers for that file, or for none while
 +// the game stands still.
 +bool g_waiting = false;
 +void watch_open(const std::string &path) {
 +    if (EM_ASM_INT({ return Module.pspWaitsAt && Module.pspWaitsAt(UTF8ToString($0)) ? 1 : 0; }, path.c_str()) != 0) g_waiting = true;
- }
- 
- void web_frame() {
-+    if (g_waiting) {
-+        if (EM_ASM_INT({ return Module.pspWaitsAt() ? 1 : 0; }) != 0) return;
-+        g_waiting = false;
-+    }
++}
++
++// Runs the `due` frames of the game that belong to the display's refresh at `refresh_time` (0: not known); `next_time`: the
++// refresh that brings the next one.
++void run_frames(int due, double now, double refresh_time, double next_time, bool by_timer) {
      auto &s = g_session;
      auto &worker = s.kernel->ge_worker();
 -    // Advance the guest at the PSP's 59.94 Hz regardless of the display rate.
-+    // Advance the guest at the PSP's 59.94 Hz whatever the display's rate: the
-+    // pacer says how many of its frames are due at this call (frame_pacer.hpp).
-     const double now = emscripten_get_now();
+-    const double now = emscripten_get_now();
      static double ge_busy_last = 0.0, ge_wait_last = 0.0;
 -    if (g_last_frame_ms == 0.0) g_last_frame_ms = now - 16.683;
 +    static std::uint64_t flips_last = 0, submissions_last = 0;
 +    static std::uint32_t between_last = 0;
-+    const double refresh_time = g_display_loop ? refresh_time_ms() : 0.0;
-+    const int due = g_pacer.frames(refresh_time != 0.0 ? refresh_time : now, g_display_loop);
 +    // A picture between frames is drawn from lists and vertices in the game's memory, so the game does not go on
 +    // while one is being drawn.  One that the graphics thread has not come to yet is given up instead: waiting for
 +    // a thread that is behind would hold the game, and with it the sound.  Only when the game is about to go on:
@@ -6292,9 +6608,16 @@ index 7a0e556..76b4b06 100644
 +    // another buffer gets its buffer shown as ever.
 +    const std::uint64_t submissions = worker.submissions();
 +    float between = -1.0f;
-+    if (g_between.wanted.load() && pictures == 0 && display.change_period >= 2u && display.change_period <= 4u) {
++    g_rest.frame(now, frames, g_auto_size.may_help(now));
++    const bool sixty = g_between.wanted.load() && !g_rest.on(now);
++    if (const int wanted = sixty ? frames : pictures; wanted > 1 && !g_at_once.load()) g_outbox.lost(wanted - 1);
++    // Without pictures between, the one on the screen stays until the game shows its next: handing it over once more would
++    // only be work, for some phones much.
++    bool stays = false;
++    if (pictures == 0 && display.change_period >= 2u && display.change_period <= 4u) {
 +        const std::uint32_t since = display.vcount - display.change_vcount;
-+        if (since >= 1u && since < display.change_period) between = static_cast<float>(since) / static_cast<float>(display.change_period);
++        if (!g_between.wanted.load() || g_rest.on(now)) stays = !g_at_once.load() && since >= 1u && since < display.change_period;
++        else if (since >= 1u && since < display.change_period) between = static_cast<float>(since) / static_cast<float>(display.change_period);
 +        else if (since >= display.change_period && since < 30u && submissions == submissions_last) between = 0.0f;
 +    }
 +    const std::uint32_t made = g_between.made.load();
@@ -6304,12 +6627,17 @@ index 7a0e556..76b4b06 100644
 +    submissions_last = submissions;
      if (s.use_gl) {
 -        present_gl(0);
-+        present_gl(0, g_web_profile.enabled ? now : 0.0, between, refresh_time != 0.0 ? refresh_time : now, g_pacer.refresh_ms(),
-+                   g_pacer.next_ms());
++        if (g_drawn_between_calls && !stays && !g_at_once.load()) g_outbox.overtaken();
++        g_drawn_between_calls = by_timer && !stays && !worker.threaded();
++        if (!stays) present_gl(0, g_web_profile.enabled ? now : 0.0, between, refresh_time != 0.0 ? refresh_time : now, g_pacer.refresh_ms(),
++                                next_time);
++        g_web_profile.rest = g_rest.on(now);
++        if (g_auto_size.frame(now, frames, g_outbox.asked.load(), g_outbox.behind.load(), g_rest.on(now), display.vcount - display.change_vcount >= 20u))
++            EM_ASM({ if (Module.pspSize) Module.pspSize($0, $1, $2); }, g_auto_size.size(), g_auto_size.limit(), g_auto_size.settled() ? 1 : 0);
          report_web_profile();
          // The frame's cost is whichever thread was busier: the guest (not
          // counting time spent waiting for the GE) or the GE.
-@@ -245,10 +479,11 @@ void web_frame() {
+@@ -245,17 +537,63 @@ void web_frame() {
          if (worker.threaded()) cost = std::max(cost, ge_busy - ge_busy_last);
          ge_busy_last = ge_busy;
          ge_wait_last = ge_wait;
@@ -6322,8 +6650,45 @@ index 7a0e556..76b4b06 100644
      }
      if (!s.running) {
          EM_ASM({ if (Module.pspStatus) Module.pspStatus(UTF8ToString($0)); }, s.kernel->halt_reason().c_str());
-@@ -256,6 +491,14 @@ void web_frame() {
+     }
  }
++
++// The browser's call for a refresh of the display may not come although this thread has nothing to do: in Chrome on slow
++// processor cores up to six in a row were missing, and the game, and with it the sound, stood still that long.  A timer
++// stands by for them.
++int g_late_timer = 0;
++void web_late(void *);
++void watch_for_late() {
++    if (g_late_timer != 0) emscripten_clear_timeout(g_late_timer);
++    g_late_timer = 0;
++    if (!g_display_loop || g_waiting || pspweb::g_page_hidden.load()) return;
++    if (const double wait = g_pacer.late_in_ms(emscripten_get_now()); wait > 0.0) g_late_timer = emscripten_set_timeout(&web_late, wait, nullptr);
++}
++void web_late(void *) {
++    g_late_timer = 0;
++    if (g_waiting || pspweb::g_page_hidden.load()) return;
++    const double now = emscripten_get_now();
++    if (const int due = g_pacer.late(now); due > 0) {
++        g_web_profile.late += due;
++        run_frames(due, now, g_pacer.beat_ms(), g_pacer.next_by_beat_ms(), true);
++    }
++    watch_for_late();
++}
++
++void web_frame() {
++    if (g_waiting) {
++        if (EM_ASM_INT({ return Module.pspWaitsAt() ? 1 : 0; }) != 0) return;
++        g_waiting = false;
++    }
++    // Advance the guest at the PSP's 59.94 Hz whatever the display's rate: the
++    // pacer says how many of its frames are due at this call (frame_pacer.hpp).
++    const double now = emscripten_get_now();
++    const double refresh_time = g_display_loop ? refresh_time_ms() : 0.0;
++    const int due = g_pacer.frames(refresh_time != 0.0 ? refresh_time : now, g_display_loop);
++    if (due == 0) g_drawn_between_calls = false; // this call takes what is there
++    run_frames(due, now, refresh_time, g_pacer.next_ms(), false);
++    watch_for_late();
++}
  } // namespace
  
 +// Pictures between the game's frames, for 60 a second where the game draws 30: on or off.
@@ -6337,10 +6702,16 @@ index 7a0e556..76b4b06 100644
  // Sets the internal resolution (1..4 times 480x272) and resizes the canvas.
  // Returns the scale that will be used, or 0 while the GL renderer is not up yet.
  extern "C" EMSCRIPTEN_KEEPALIVE int pspweb_set_render_scale(int scale) {
-@@ -271,19 +514,79 @@ extern "C" EMSCRIPTEN_KEEPALIVE int pspweb_set_render_scale(int scale) {
+@@ -271,19 +609,85 @@ extern "C" EMSCRIPTEN_KEEPALIVE int pspweb_set_render_scale(int scale) {
      return scale;
  }
  
++// The size is found by how the pictures come (AutoSize), which tells the page by Module.pspSize; with a `size` of 0 no more.
++extern "C" EMSCRIPTEN_KEEPALIVE void pspweb_auto_size(int size, int most, int limit) {
++    if (size > 0) g_auto_size.start(size, std::min(most, std::max(g_session.max_scale, 1)), limit);
++    else g_auto_size.stop();
++}
++
 +// The page wants to know whether the screen is black (web/pauses.js): the next `pictures` are looked at...
 +extern "C" EMSCRIPTEN_KEEPALIVE void pspweb_look_for_black(int pictures) { g_black.start(pictures); }
 +// ...and this many of them in a row, up to the newest, were nothing but black.
@@ -6417,7 +6788,7 @@ index 7a0e556..76b4b06 100644
  namespace {
  // Creates the WebGL2 context on the calling thread (the GE thread when there
  // is one: the canvas has been handed to it) and the GL renderer.
-@@ -296,27 +599,40 @@ void init_web_gl(bool threaded) {
+@@ -296,27 +700,43 @@ void init_web_gl(bool threaded) {
      attributes.depth = false;
      attributes.stencil = false;
      attributes.antialias = false;
@@ -6425,7 +6796,7 @@ index 7a0e556..76b4b06 100644
 +    // Browsers now and then show a worker's canvas again when nothing new has been drawn on it, and unless the canvas
 +    // keeps the last picture, that is a black one for a refresh of the display: about once a second in Safari, every
 +    // two seconds in Chrome on a slow Android device.  So it is kept in every browser.
-+    attributes.preserveDrawingBuffer = true;
++    attributes.preserveDrawingBuffer = std::getenv("PSPWEB_NO_KEEP") == nullptr; // ?keep=0, to see on a phone what it costs
      if (threaded) attributes.proxyContextToMainThread = EMSCRIPTEN_WEBGL_CONTEXT_PROXY_DISALLOW;
      const EMSCRIPTEN_WEBGL_CONTEXT_HANDLE context = emscripten_webgl_create_context("#canvas", &attributes);
      if (context <= 0) {
@@ -6454,15 +6825,20 @@ index 7a0e556..76b4b06 100644
 +    if (!start_session(japanese ? "/game/EBOOT.JA.BIN" : "/game/EBOOT.BIN", "/game/disc", "/game/ms0", PSPWEB_GUEST_PATH,
 +                       japanese ? "/game/japanese.manifest" : streamed ? "/game/disc.manifest" : "", "disc"))
          return 1;
-     // The GE gets a thread of its own (with the canvas) unless ?threads=0 or the
-     // browser cannot draw WebGL2 on an OffscreenCanvas.
+-    // The GE gets a thread of its own (with the canvas) unless ?threads=0 or the
+-    // browser cannot draw WebGL2 on an OffscreenCanvas.
++    // The GE gets a thread of its own (with the canvas) unless ?threads=0, Android Chromium
++    // (where OffscreenCanvas worker commits stall VSync on phones; ?threads=1 overrides),
++    // or the browser cannot draw WebGL2 on an OffscreenCanvas.
      const bool threaded = EM_ASM_INT({
 -        if (/[?&]threads=0(&|$)/.test(location.search)) return 0;
-+        if (/[?&]threads=0(&|$)/.test(Module.pspQuery || location.search)) return 0;
++        var q = Module.pspQuery || location.search;
++        if (/[?&]threads=0(&|$)/.test(q)) return 0;
++        if (!/[?&]threads=1(&|$)/.test(q) && /Android/.test(navigator.userAgent) && navigator.userAgent.indexOf('Chrome/') >= 0) return 0;
          try {
              return typeof OffscreenCanvas != 'undefined' && !!new OffscreenCanvas(1, 1).getContext('webgl2') ? 1 : 0;
          } catch (e) {
-@@ -324,15 +640,39 @@ int main() {
+@@ -324,15 +744,39 @@ int main() {
          }
      }) != 0;
      g_session.use_gl = true;
@@ -6504,10 +6880,10 @@ index 7a0e556..76b4b06 100644
  
 diff --git a/profile/host/outbox.hpp b/profile/host/outbox.hpp
 new file mode 100644
-index 0000000..e6e0c76
+index 0000000..b619122
 --- /dev/null
 +++ b/profile/host/outbox.hpp
-@@ -0,0 +1,91 @@
+@@ -0,0 +1,114 @@
 +#pragma once
 +
 +// Decides at which refresh of the display each finished picture is shown.
@@ -6535,6 +6911,7 @@ index 0000000..e6e0c76
 +#include <atomic>
 +#include <cmath>
 +#include <cstddef>
++#include <cstdint>
 +
 +namespace pspweb {
 +
@@ -6547,9 +6924,10 @@ index 0000000..e6e0c76
 +    // (0: not known).  Times are in ms by any one clock.
 +    std::size_t add(double asked_ms, double refresh_ms) {
 +        if (refresh_ms <= 0.0) refresh_ms = FramePacer::kFrameMs;
++        ++asked;
 +        if (count_ == kPlaces) {
 +            take();
-+            ++skipped;
++            ++skipped, ++behind;
 +        }
 +        const std::size_t place = (first_ + count_++) % kPlaces;
 +        // A seventh of a refresh early will do: where a PSP frame is one refresh or several, a hair's difference
@@ -6562,8 +6940,8 @@ index 0000000..e6e0c76
 +    std::size_t refresh(double at_ms) {
 +        std::size_t place = kNone;
 +        while (count_ > 0u && places_[first_].due <= at_ms) {
-+            if (place != kNone) ++skipped;
-+            if (at_ms - places_[first_].due > places_[first_].refresh) ++late;
++            if (place != kNone) ++skipped, ++behind;
++            if (at_ms - places_[first_].due > places_[first_].refresh) ++late, ++behind;
 +            place = first_;
 +            take();
 +        }
@@ -6573,6 +6951,25 @@ index 0000000..e6e0c76
 +    // When the picture that waits longest is due, 0 if none waits.
 +    [[nodiscard]] double next_due() const noexcept { return count_ > 0u ? places_[first_].due : 0.0; }
 +    void clear() noexcept { count_ = 0u; }
++    // A picture that is asked for while the display brings no refreshes at all; what waits is given up.
++    void none() noexcept {
++        ++asked;
++        behind += 1u + static_cast<std::uint32_t>(count_);
++        count_ = 0u;
++    }
++    // A picture that goes on the canvas as soon as it is finished, because the page's own thread draws or the graphics
++    // thread gets no refreshes.  Whether such a one comes late shows only in the page's calls: lost() and overtaken().
++    void direct() noexcept {
++        ++asked, ++shown;
++        count_ = 0u;
++    }
++    // `count` pictures that nobody drew, since one call of the display had to run several frames of the game.
++    void lost(int count) noexcept {
++        asked += static_cast<std::uint32_t>(count), behind += static_cast<std::uint32_t>(count);
++        skipped += count;
++    }
++    // A picture that was drawn after the display's call had not come, and the next was drawn before any other call.
++    void overtaken() noexcept { ++behind, ++skipped, --shown; }
 +
 +    // The refresh at which a picture that is `due_ms` is shown.  `last_ms` is any refresh before, and one is `refresh_ms` long.
 +    static double refresh_for(double due_ms, double last_ms, double refresh_ms) {
@@ -6587,6 +6984,8 @@ index 0000000..e6e0c76
 +
 +    // For ?profile: pictures shown, those that came a refresh or more after they were due, and those a newer one overtook.
 +    std::atomic<int> shown{0}, late{0}, skipped{0};
++    // For who decides whether this device can show so many (Rest in main.cpp): pictures so far, and those late or skipped.
++    std::atomic<std::uint32_t> asked{0}, behind{0};
 +
 +private:
 +    struct Place { double due{}, refresh{}; };
@@ -7345,7 +7744,7 @@ index 3ec9a33..a906532 100644
          std::function<void(bool)> done;
          bool failed{};
 diff --git a/profile/web/shell.html b/profile/web/shell.html
-index eab338e..958aa94 100644
+index eab338e..ea291b2 100644
 --- a/profile/web/shell.html
 +++ b/profile/web/shell.html
 @@ -11,63 +11,90 @@
@@ -7483,7 +7882,7 @@ index eab338e..958aa94 100644
    }
    .dpad .up { grid-area: 1 / 2; border-radius: 8px 8px 0 0; } .dpad .down { grid-area: 3 / 2; border-radius: 0 0 8px 8px; }
    .dpad .left { grid-area: 2 / 1; border-radius: 8px 0 0 8px; } .dpad .right { grid-area: 2 / 3; border-radius: 0 8px 8px 0; }
-@@ -99,105 +126,142 @@
+@@ -99,105 +126,144 @@
  
    body.touch.no-controls .controls { display: none; }
  
@@ -7610,6 +8009,7 @@ index eab338e..958aa94 100644
 -      <select id="scale" aria-label="Resolution" title="Internal resolution">
 +  <div id="bar" class="bar" role="group" aria-label="Settings">
 +    <select data-do="scale" aria-label="Picture size" title="Picture size">
++        <option value="0">Automatic</option>
          <option value="1">480×272</option>
          <option value="2">960×544</option>
          <option value="3">1440×816</option>
@@ -7655,6 +8055,7 @@ index eab338e..958aa94 100644
 +      </select></span>
 +      <label for="scale">Picture size</label>
 +      <span><select id="scale" data-do="scale">
++        <option value="0">Automatic</option>
 +        <option value="1">480×272</option>
 +        <option value="2">960×544</option>
 +        <option value="3">1440×816</option>
@@ -7704,7 +8105,7 @@ index eab338e..958aa94 100644
    <div id="touch" class="controls" aria-hidden="true">
      <div class="cluster left">
        <div class="ctl shoulder" data-btn="256">L</div>
-@@ -221,38 +285,255 @@
+@@ -221,38 +287,255 @@
        </div>
      </div>
    </div>
@@ -7741,12 +8142,12 @@ index eab338e..958aa94 100644
 +    var address = new URL(location.href);
 +    address.searchParams.set('language', language);
 +    location.replace(address);
-   }
++  }
 +  function t(text) { // a text of this page in the player's language; {0} and on are the arguments after it
 +    if (words) return words.t.apply(null, arguments);
 +    for (var n = 1; n < arguments.length; n++) text = text.replaceAll('{' + (n - 1) + '}', arguments[n]);
 +    return text;
-+  }
+   }
 +  var messageEl = document.getElementById('message'), statusEl = document.getElementById('status');
    var fpsEl = document.getElementById('fps');
 +  // Everything the game prints goes to the browser's console. The last lines are kept for when it stops.
@@ -7827,7 +8228,7 @@ index eab338e..958aa94 100644
 +        var path = folder + '/' + name;
 +        tree[path] = FS.lookupPath(path).node;
 +        if (FS.isDir(tree[path].mode)) walk(path);
-       });
++      });
 +    })(SAVE_ROOT);
 +    return tree;
 +  }
@@ -7844,7 +8245,7 @@ index eab338e..958aa94 100644
 +      if (cursor) { times[cursor.primaryKey] = +cursor.key; cursor.continue(); return; }
 +      Object.keys(times).forEach(function (path) {
 +        if (times[path] !== savesKept[path] || news.includes(path)) store.get(path).onsuccess = function (e) { entries[path] = e.target.result; };
-+      });
+       });
 +    };
 +    await finished(work);
 +    var tree = saveTree();
@@ -7891,7 +8292,7 @@ index eab338e..958aa94 100644
 +        buttons: [t('Try again'), t('Play without them')],
 +        answer: function (i) { if (i === 0) startAgain(); }
 +      });
-+    }
+     }
 +  }); }
 +  // Everything that changes the saves goes through here. work is what is to be done, once it is its turn.
 +  function storeSaves(work) {
@@ -7948,7 +8349,7 @@ index eab338e..958aa94 100644
 +      var now = saveTree();
 +      paths.forEach(function (path) { if (now[path] && now[path].mtime === time(path) + 0.5) setTime(path, changed[path]); });
 +      throw e;
-     }
++    }
 +    paths.forEach(function (path) { savesKept[path] = time(path); });
 +    gone.forEach(function (path) { delete savesKept[path]; });
 +    otherTabs.postMessage(paths);
@@ -7980,7 +8381,7 @@ index eab338e..958aa94 100644
    }
    // Which GPU the browser draws with (software renderers make high resolutions slow).
    (function () {
-@@ -260,65 +541,185 @@
+@@ -260,65 +543,187 @@
        var gl = document.createElement('canvas').getContext('webgl2');
        var info = gl && gl.getExtension('WEBGL_debug_renderer_info');
        var name = gl ? (info ? gl.getParameter(info.UNMASKED_RENDERER_WEBGL) : gl.getParameter(gl.RENDERER)) : 'no WebGL2';
@@ -7995,7 +8396,8 @@ index eab338e..958aa94 100644
 -    // ?profile: per-frame timing breakdown in the log (see README).
 -    preRun: [mountSaves].concat(/[?&]profile\b/.test(location.search) ? [function () { ENV.PSPWEB_FRAME_PROFILE = '1'; }] : []),
 +    // ?profile: per-frame timing breakdown in a corner of the picture (see README).
-+    preRun: [mountSaves, loadLanguage].concat(/[?&]profile\b/.test(query) ? [function () { ENV.PSPWEB_FRAME_PROFILE = '1'; }] : []),
++    preRun: [mountSaves, loadLanguage].concat(/[?&]profile\b/.test(query) ? [function () { ENV.PSPWEB_FRAME_PROFILE = '1'; }] : [])
++      .concat(/[?&]keep=0\b/.test(query) ? [function () { ENV.PSPWEB_NO_KEEP = '1'; }] : []),
      print: function (text) { console.log(text); appendLog(text); },
      printErr: function (text) { console.warn(text); appendLog(text); },
 -    setStatus: function (text) { if (text) statusEl.textContent = text; },
@@ -8047,7 +8449,9 @@ index eab338e..958aa94 100644
      pspProfile: function (text) {
        var el = document.getElementById('profile');
        el.hidden = false;
-       if (sound.stats) text += ' | audio ' + Math.round(sound.stats.queued / 44.1) + ' ms queued, ' + sound.stats.under + ' underruns';
+-      if (sound.stats) text += ' | audio ' + Math.round(sound.stats.queued / 44.1) + ' ms queued, ' + sound.stats.under + ' underruns';
++      if (sound.stats) text += ' | audio ' + Math.round(sound.stats.queued / 44.1) + ' of ' + Math.round(sound.stats.target / 44.1) + ' ms queued, ' + sound.stats.under + ' underruns, repeated ' +
++        Math.round(sound.stats.repeated / 44.1) + ' ms, skipped ' + Math.round(sound.stats.skipped / 44.1) + ' ms' + (sound.buffered ? ' [buffer]' : '');
        el.textContent = text;
      },
 -    pspFrame: function (cpuMs, steps) {
@@ -8187,7 +8591,7 @@ index eab338e..958aa94 100644
    window.addEventListener('keydown', function (e) { onKey(e, true); });
    window.addEventListener('keyup', function (e) { onKey(e, false); });
  
-@@ -327,8 +728,8 @@
+@@ -327,8 +732,8 @@
    // from one button to the next works.
    var touchRoot = document.getElementById('touch'), knob = document.getElementById('knob');
    var touchPad = { buttons: 0, x: 0, y: 0, stick: false };
@@ -8198,7 +8602,7 @@ index eab338e..958aa94 100644
    function circleOf(el) {
      var r = el.getBoundingClientRect();
      return { x: r.left + r.width / 2, y: r.top + r.height / 2, r: r.width / 2 };
-@@ -375,79 +776,204 @@
+@@ -375,79 +780,237 @@
        el.classList.toggle('on', (buttons & Number(el.dataset.dir)) !== 0);
      });
    }
@@ -8288,9 +8692,7 @@ index eab338e..958aa94 100644
 +      var keyboard = outer.navigator.keyboard;
 +      if (game && keyboard && keyboard.lock) keyboard.lock(['Escape']).catch(function () {});
 +    }).catch(function () {});
-   }
--  function onFullscreenChange() {
--    if (!nativeFullscreen() && fullscreen && requestFullscreen) { fullscreen = false; updateLayout(); }
++  }
 +  // The outer page stays when the game is taken off, and with it whatever was left there of this one.
 +  var left = new AbortController();
 +  window.addEventListener('pagehide', function (e) { if (!e.persisted) left.abort(); });
@@ -8307,10 +8709,8 @@ index eab338e..958aa94 100644
 +    fullAgain = false;
 +    if (pageKey(e.code || 'Mouse' + e.button) !== 'fullscreen' && !isFullscreen()) toggleFullscreen();
    }
--  document.addEventListener('fullscreenchange', onFullscreenChange);
--  document.addEventListener('webkitfullscreenchange', onFullscreenChange);
--  if (landscape.addEventListener) landscape.addEventListener('change', updateLayout);
--  else if (landscape.addListener) landscape.addListener(updateLayout);
+-  function onFullscreenChange() {
+-    if (!nativeFullscreen() && fullscreen && requestFullscreen) { fullscreen = false; updateLayout(); }
 +  window.addEventListener('keydown', onNextPress);
 +  window.addEventListener('pointerup', onNextPress);
 +
@@ -8319,7 +8719,11 @@ index eab338e..958aa94 100644
 +    closePanels();
 +    letGo();
 +    panel.showModal();
-+  }
+   }
+-  document.addEventListener('fullscreenchange', onFullscreenChange);
+-  document.addEventListener('webkitfullscreenchange', onFullscreenChange);
+-  if (landscape.addEventListener) landscape.addEventListener('change', updateLayout);
+-  else if (landscape.addListener) landscape.addListener(updateLayout);
 +  onPress('settings', function () { openPanel(settings); });
 +  onPress('controls', function () { openPanel(controls); });
    controlsButton.addEventListener('click', function () {
@@ -8394,20 +8798,51 @@ index eab338e..958aa94 100644
  
    // Internal resolution, applied once the game is running and on every change.
 -  var scaleSelect = document.getElementById('scale');
-   // Phones start at native resolution (their GPUs pay much more per pixel);
-   // computers at 3x.  An explicit choice is remembered either way.
-   var wantedScale = Number(prefs.scale) || (body.classList.contains('touch') ? 1 : 3), appliedScale = 0;
+-  // Phones start at native resolution (their GPUs pay much more per pixel);
+-  // computers at 3x.  An explicit choice is remembered either way.
+-  var wantedScale = Number(prefs.scale) || (body.classList.contains('touch') ? 1 : 3), appliedScale = 0;
 -  scaleSelect.value = String(wantedScale);
 -  scaleSelect.addEventListener('change', function () {
 -    wantedScale = Number(scaleSelect.value);
 -    prefs.scale = wantedScale;
-+  function showScale() { each('scale', function (el) { el.value = String(wantedScale); }); }
++  // Automatic, unless one was chosen: the game looks at how its pictures come and finds the size this device
++  // manages (AutoSize in host/auto_size.hpp).  Phones begin at 2x, computers at 3x, later visits with what was
++  // found (prefs.auto: size, the smallest that was too much, and when that was).
++  var DAY = 86400000, handheld = body.classList.contains('touch');
++  // The largest size of use here: beyond it the picture is only made smaller again.  A phone also gets hot from 4x.
++  function largestScale() {
++    var dots = window.devicePixelRatio || 1, wide = Math.max(screen.width, screen.height) * dots, high = Math.min(screen.width, screen.height) * dots;
++    return Math.max(1, Math.min(handheld ? 3 : 4, Math.ceil(Math.min(wide / 480, high / 272) - 0.1)));
++  }
++  function foundScale() { return Math.min((prefs.auto && Number(prefs.auto.size)) || (handheld ? 2 : 3), largestScale()); }
++  var autoScale = !Number(prefs.scale), autoStarted = false;
++  var wantedScale = autoScale ? foundScale() : Number(prefs.scale), appliedScale = 0;
++  function showScale() {
++    each('scale', function (el) {
++      el.options[0].textContent = t('Automatic') + (autoScale ? ' (' + el.options[wantedScale].textContent + ')' : '');
++      el.value = autoScale ? '0' : String(wantedScale);
++    });
++  }
 +  showScale();
-+  function setScale(scale) {
-+    prefs.scale = wantedScale = scale;
-     savePrefs();
++  function setScale(scale) { // 0: automatic
++    if (autoStarted) Module._pspweb_auto_size(0, 0, 0);
++    autoStarted = false;
++    autoScale = !scale;
++    if (scale) prefs.scale = scale; else delete prefs.scale;
++    wantedScale = scale || foundScale();
++    savePrefs();
 +    showScale();
 +  }
++  // The game has found another size, or that this one stays.
++  Module.pspSize = function (size, limit, settled) {
++    if (!autoScale) return;
++    wantedScale = size;
++    showScale();
++    if (!settled) return;
++    var was = prefs.auto || {};
++    prefs.auto = { size: size, limit: limit, at: limit && limit === was.limit ? was.at : Date.now() };
+     savePrefs();
++  };
 +  each('scale', function (el) {
 +    el.addEventListener('change', function () {
 +      setScale(Number(el.value));
@@ -8434,6 +8869,11 @@ index eab338e..958aa94 100644
 +    appliedRate = wantedRate;
 +  }
    function applyScale() {
++    if (autoScale && !autoStarted && appliedScale === wantedScale && Module._pspweb_auto_size) {
++      var found = prefs.auto || {};
++      Module._pspweb_auto_size(wantedScale, largestScale(), found.limit && Date.now() - found.at < DAY ? found.limit : 0);
++      autoStarted = true;
++    }
      if (appliedScale === wantedScale || !Module._pspweb_set_render_scale) return;
      var used = Module._pspweb_set_render_scale(wantedScale);
      if (used === 0) return; // renderer not started yet: try again next frame
@@ -8443,64 +8883,150 @@ index eab338e..958aa94 100644
      // Smooth filtering when the picture is shrunk to fit; crisp pixels at native size.
      Module.canvas.style.imageRendering = used > 1 ? 'auto' : 'pixelated';
    }
-@@ -460,24 +986,45 @@
+@@ -455,152 +1018,507 @@
+   // Audio: the game hands over 44.1 kHz stereo once per frame; an AudioWorklet
+   // plays it from a small queue.  Browsers only start audio after a user
+   // gesture, so the first tap, click or key press turns it on.
++  //
++  // The frames come from the page's main thread, and a browser that is busy
++  // leaves gaps between them: on phones often, longer than any queue one would
++  // like to wait for.  The wave is therefore never cut.  When the queue is about
++  // to run out, 5 to 20 ms that were just played are played once more, and when
++  // too much has piled up as much is left out, each time where the wave looks the
++  // same (match) and faded over 5 ms.  Pitch stays, and it is hardly heard.  Only
++  // when nothing has come for longer does the sound fade out, and in again.
+   var WORKLET = [
++    'const SIZE = 131072, MASK = SIZE - 1, FADE = 220, LOOK = 256;', // frames: what is remembered, a crossfade, what is compared
+     'class PspOutput extends AudioWorkletProcessor {',
      '  constructor(options) {',
      '    super();',
-     '    this.queue = []; this.pos = 0; this.frames = 0; this.primed = false;',
+-    '    this.queue = []; this.pos = 0; this.frames = 0; this.primed = false;',
 -    '    this.base = 44100 / options.processorOptions.rate; this.drift = 0; this.target = 4410; this.under = 0; this.blocks = 0;',
-+    '    this.base = 44100 / options.processorOptions.rate; this.drift = 0; this.under = 0; this.blocks = 0;',
-+    // Start with five game frames for the first scene change. Grow by a frame
-+    // on underrun, then give one back after each ten seconds of uninterrupted
-+    // playback, down to three frames (50 ms). Below that, down to 25 ms, half a
-+    // frame at a time, and only if in those ten seconds so much was left at the
-+    // worst moment (low) that 10 ms would still have been. Where it runs out
-+    // down there all the same, 50 ms are the least from then on.
-+    '    this.target = 3675; this.stable = 0; this.least = 1103; this.low = Infinity;',
-     '    this.port.onmessage = (e) => {',
-+    '      if (e.data === null) {',
-+    '        this.queue.length = 0; this.frames = this.pos = this.drift = this.stable = 0;',
-+    '        this.primed = false; this.target = 2205; this.low = Infinity; return;',
-+    '      }',
-     '      this.queue.push(e.data); this.frames += e.data.length / 2;',
+-    '    this.port.onmessage = (e) => {',
+-    '      this.queue.push(e.data); this.frames += e.data.length / 2;',
 -    '      while (this.frames > 44100 * 0.25 && this.queue.length > 1) {',
 -    '        this.frames -= this.queue[0].length / 2 - this.pos; this.queue.shift(); this.pos = 0;',
-+    '      while (this.frames > this.target + 2205 && this.queue.length > 1) {',
-+    '        this.frames -= this.queue[0].length / 2 - Math.floor(this.pos); this.queue.shift(); this.pos = 0;',
++    '    const { rate, start = 3675, least = 1470, most = 4410 } = options.processorOptions;',
++    '    this.left = new Float32Array(SIZE); this.right = new Float32Array(SIZE);',
++    '    this.base = 44100 / rate; this.floor = least; this.most = most;',
++    '    this.under = this.repeated = this.skipped = this.blocks = 0;',
++    // target: frames that are to wait.  It starts with five game frames for the
++    // first scene change, and grows by one when the queue all but ran out.  After
++    // each ten seconds in which that much was left at the worst moment (low), one
++    // is given back.  Where it runs short again within 90 seconds, this device
++    // needs what it had then (least), until it has done without for as long.
++    '    this.least = least; this.start = start; this.calm = 0; this.shortage = -1e9; this.now = 0;',
++    '    this.reset(start);',
++    '    this.port.onmessage = (e) => { if (e.data === null) this.ending = true; else this.push(e.data); };', // null: muted
++    '  }',
++    '  reset(target) {',
++    '    this.write = this.read = 0; this.target = target; this.drift = this.stable = this.forced = 0; this.low = this.trough = Infinity;',
++    '    this.primed = this.ending = false; this.gain = 0; this.old = 0; this.fading = 0; this.window = 0; this.left.fill(0); this.right.fill(0);',
++    '  }',
++    '  get frames() { return this.write - this.read; }',
++    '  push(data) {',
++    '    for (let i = 0; i + 1 < data.length; i += 2) {',
++    '      const at = this.write++ & MASK; this.left[at] = data[i]; this.right[at] = data[i + 1];',
++    '    }',
++    '    this.forced = 0;',
++    '    if (this.frames > SIZE / 2) { this.read = this.write - this.target; this.fading = 0; this.gain = 0; }', // nobody has played for a second and a half
++    '  }',
++    // How far from where it is now (from .. to frames, back below zero) the sound before a place is most like the sound before this one.
++    '  match(from, to) {',
++    '    const { left, right } = this, here = Math.floor(this.read) - LOOK;',
++    '    const like = (d) => {',
++    '      let both = 0, own = 1e-6;',
++    '      for (let i = 0; i < LOOK; i += 2) {',
++    '        const a = here + i & MASK, b = here + d + i & MASK, y = left[b] + right[b];',
++    '        both += (left[a] + right[a]) * y; own += y * y;',
      '      }',
++    '      return both / Math.sqrt(own);',
      '    };',
++    '    let best = from, most = -Infinity;',
++    '    for (let d = from; d <= to; d += 4) { const l = like(d); if (l > most) { most = l; best = d; } }',
++    '    for (let d = Math.max(from, best - 3), end = Math.min(to, best + 3); d <= end; d++) { const l = like(d); if (l > most) { most = l; best = d; } }',
++    '    return best;',
++    '  }',
++    '  jump(by, step) {',
++    '    const ahead = Math.floor((this.frames - 3) / step);',
++    '    this.old = this.read; this.read += by; this.fading = this.fade = Math.max(0, Math.min(FADE, ahead));',
++    '  }',
++    // Before each block of the output, 3 ms.
++    '  steer(step, length) {',
++    '    const left = this.frames; this.trough = Math.min(this.trough, left);',
++    '    if (this.fading) return;',
++    '    if (left < length * step + FADE + 8) {',
++    '      if (this.forced === 0) this.short();',
++    '      if (this.forced < 2205 || this.gain > 0) { const by = this.match(-880, -220); this.forced -= by; this.repeated -= by; this.jump(by, step); }',
++    '      this.window = 0; this.trough = Infinity; return;',
++    '    }',
++    '    if (left > this.target + 6615) { const over = Math.floor(left - this.target); this.skipped += over; this.jump(this.match(over - 440, over), step); return; }',
++    // Every 40 ms: was the least that waited much less than it should be, or much more?
++    '    this.window += length * step; if (this.window < 1764) return;',
++    '    const trough = this.trough; this.window = 0; this.trough = Infinity;',
++    '    if (trough < this.target / 3) { const by = this.match(-880, -220); this.repeated -= by; this.jump(by, step); }',
++    '    else if (trough > this.target + 1102) { const by = this.match(220, 880); this.skipped += by; this.jump(by, step); }',
++    '  }',
++    // The queue all but ran out.
++    '  short() {',
++    '    if (this.now - this.shortage < 22050) return;', // the same trouble still
++    '    const soon = this.now - this.shortage < 3969000; this.shortage = this.now; this.calm = 0;',
++    '    this.target = Math.min(this.most, this.target + 735);',
++    '    if (soon) this.least = Math.max(this.least, Math.min(this.most - 2205, this.target));',
++    '    this.stable = 0; this.low = Infinity;',
++    '  }',
++    '  settle(passed) {',
++    '    this.now += passed; this.calm += passed; this.stable += passed; this.low = Math.min(this.low, this.frames - passed);',
++    '    if (this.calm >= 3969000) { this.least = Math.max(this.floor, this.least - 735); this.calm = 0; }',
++    '    if (this.stable < 441000) return;',
++    '    const by = this.target > 2205 ? 735 : 368;',
++    '    if (this.low >= by + 441) this.target = Math.max(this.least, this.target - by);',
++    '    this.stable = 0; this.low = Infinity;',
++    '  }',
++    // Between four frames, since a phone plays 48 kHz.
++    '  between(of, at) {',
++    '    const i = Math.floor(at), f = at - i, a = of[i - 1 & MASK], b = of[i & MASK], c = of[i + 1 & MASK], d = of[i + 2 & MASK];',
++    '    if (f === 0) return b;',
++    '    return b + 0.5 * f * (c - a + f * (2 * a - 5 * b + 4 * c - d + f * (3 * (b - c) + d - a)));',
      '  }',
      '  process(inputs, outputs) {',
-     '    const left = outputs[0][0], right = outputs[0][1] || outputs[0][0];',
+-    '    const left = outputs[0][0], right = outputs[0][1] || outputs[0][0];',
 -    '    if (++this.blocks % 344 === 0) this.port.postMessage({ queued: this.frames, under: this.under });',
 -    '    if (!this.primed) { if (this.frames < 2048) { left.fill(0); right.fill(0); return true; } this.primed = true; }',
-+    '    if (++this.blocks % 344 === 0) this.port.postMessage({ queued: this.frames, target: this.target, under: this.under });',
-+    '    if (!this.primed) { if (this.frames < this.target) { left.fill(0); right.fill(0); return true; } this.primed = true; }',
-+    '    this.stable += left.length * this.base;',
-+    '    if (this.stable >= 441000) {',
-+    '      if (this.target > 2205) this.target = Math.max(2205, this.target - 735);',
-+    '      else if (this.low >= 809) this.target = Math.max(this.least, this.target - 368);',
-+    '      this.stable = 0; this.low = Infinity;',
++    '    const left = outputs[0][0], right = outputs[0][1] || outputs[0][0], length = left.length;',
++    '    if (++this.blocks % 344 === 0) this.port.postMessage({ queued: this.frames, target: this.target, under: this.under, repeated: this.repeated, skipped: this.skipped });',
++    '    if (this.ending && this.gain === 0) this.reset(Math.max(this.least, 2205));',
++    '    if (!this.primed) {',
++    '      if (this.frames < (this.now ? Math.min(this.target, 2205) : this.target)) { left.fill(0); right.fill(0); return true; }',
++    '      this.primed = true; this.gain = 0; this.fading = this.drift = this.forced = 0; this.window = 0; this.trough = Infinity;',
 +    '    }',
      '    const error = Math.max(-1, Math.min(1, (this.frames - this.target) / this.target));',
      '    this.drift = Math.max(-0.008, Math.min(0.008, this.drift + error * 0.00000025));',
 -    '    const step = this.base * (1 + Math.max(-0.01, Math.min(0.01, this.drift + error * 0.004)));',
-+    '    const step = this.base * (1 + Math.max(-0.01, Math.min(0.01, this.drift + error * 0.01)));',
-     '    for (let i = 0; i < left.length; i++) {',
-     '      const chunk = this.queue[0];',
+-    '    for (let i = 0; i < left.length; i++) {',
+-    '      const chunk = this.queue[0];',
 -    '      if (!chunk) { left[i] = right[i] = 0; if (this.primed) this.under++; this.primed = false; continue; }',
-+    '      if (!chunk) {',
-+    '        left.fill(0, i); right.fill(0, i); this.under++; this.primed = false;',
-+    '        if (this.target < 2205) this.least = this.target = 2205; else this.target = Math.min(4410, this.target + 735);',
-+    '        this.stable = this.frames = this.pos = this.drift = 0; this.low = Infinity; break;',
+-    '      const whole = Math.floor(this.pos), at = whole * 2, f = this.pos - whole;',
+-    '      const next = at + 2 < chunk.length ? chunk : this.queue[1], n = at + 2 < chunk.length ? at + 2 : 0;',
+-    '      const l = chunk[at], r = chunk[at + 1];',
+-    '      left[i] = next ? l + (next[n] - l) * f : l; right[i] = next ? r + (next[n + 1] - r) * f : r;',
+-    '      this.pos += step;',
+-    '      this.frames -= Math.floor(this.pos) - whole;',
+-    '      if (this.pos * 2 >= chunk.length) { this.pos -= chunk.length / 2; this.queue.shift(); }',
++    '    const step = this.base * (1 + Math.max(-0.01, Math.min(0.01, this.drift + error * 0.01)));',
++    '    this.settle(length * this.base);',
++    '    this.steer(step, length);',
++    '    const slope = this.ending ? -1 / 441 : this.forced > 1764 ? -1 / 1323 : 1 / 441;', // nothing came for long: out in 30 ms.  In again in 10
++    '    for (let i = 0; i < length; i++) {',
++    '      let l = this.between(this.left, this.read), r = this.between(this.right, this.read);',
++    '      if (this.fading) {',
++    '        const was = this.fading-- / (this.fade + 1);',
++    '        l += (this.between(this.left, this.old) - l) * was; r += (this.between(this.right, this.old) - r) * was; this.old += step;',
 +    '      }',
-     '      const whole = Math.floor(this.pos), at = whole * 2, f = this.pos - whole;',
-     '      const next = at + 2 < chunk.length ? chunk : this.queue[1], n = at + 2 < chunk.length ? at + 2 : 0;',
-     '      const l = chunk[at], r = chunk[at + 1];',
-@@ -486,22 +1033,24 @@
-     '      this.frames -= Math.floor(this.pos) - whole;',
-     '      if (this.pos * 2 >= chunk.length) { this.pos -= chunk.length / 2; this.queue.shift(); }',
++    '      this.gain = Math.max(0, Math.min(1, this.gain + slope));',
++    '      left[i] = l * this.gain; right[i] = r * this.gain; this.read += step;',
      '    }',
-+    '    if (this.primed) this.low = Math.min(this.low, this.frames);',
++    '    if (this.gain === 0) { this.primed = false; if (!this.ending) this.under++; }',
      '    return true;',
      '  }',
      '}',
@@ -8509,7 +9035,91 @@ index eab338e..958aa94 100644
 -  var sound = { context: null, node: null, gain: null, muted: !!prefs.muted };
 -  var soundButton = document.getElementById('sound');
 -  function updateSoundButton() { soundButton.textContent = sound.muted ? 'Unmute' : 'Mute'; }
-+  var sound = { context: null, node: null, gain: null, muted: !!prefs.muted, failures: 0 };
++  var sound = { context: null, node: null, gain: null, muted: !!prefs.muted, failures: 0, buffered: false, sources: new Set() };
++  // On phones, JS AudioWorklet threads miss Android's strict 128-sample hardware deadlines under heavy Wasm/WebGL load
++  // (causing driver-level crackling even with 0 worklet underruns), whereas native C++ AudioBufferSourceNode playback
++  // (like the title music) stays clean.  Schedule ~33 ms chunks with a 5 ms shared-sample overlap-add crossfade so every
++  // chunk boundary reconstructs to 1.0 seamlessly across 44.1 -> 48 kHz resampling and never clicks on underrun.
++  var BUF_RATE = 44100, BUF_CHUNK = 1470, BUF_FADE = 220, BUF_TARGET = 0.10;
++  var bufL = new Float32Array(16384), bufR = new Float32Array(16384), bufStaged = 0;
++  var bufNext = 0, bufDrift = 0, bufRate = 1, bufUnder = 0, bufSkipped = 0;
++  function clearBuffered() {
++    sound.sources.forEach(function (src) { try { src.stop(); src.disconnect(); } catch (e) {} });
++    sound.sources.clear();
++    bufStaged = 0; bufNext = 0; bufDrift = 0; bufRate = 1;
++  }
++  function pushBuffered(samples) {
++    var ctx = sound.context, frames = samples.length >> 1;
++    if (!frames || !sound.gain) return;
++    if (bufStaged + frames > bufL.length) {
++      var keep = Math.min(bufStaged, BUF_FADE), drop = bufStaged - keep;
++      if (drop > 0) {
++        bufL.copyWithin(0, drop, bufStaged); bufR.copyWithin(0, drop, bufStaged);
++        bufStaged = keep; bufSkipped += drop;
++      }
++      if (bufStaged + frames > bufL.length) frames = bufL.length - bufStaged;
++    }
++    for (var i = 0; i < frames; i++) {
++      bufL[bufStaged + i] = samples[i * 2] / 32768;
++      bufR[bufStaged + i] = samples[i * 2 + 1] / 32768;
++    }
++    bufStaged += frames;
++    var needed = BUF_CHUNK + BUF_FADE;
++    if (bufStaged > BUF_CHUNK * 6 + BUF_FADE) {
++      var trim = bufStaged - needed;
++      bufL.copyWithin(0, trim, bufStaged); bufR.copyWithin(0, trim, bufStaged);
++      bufStaged = needed; bufSkipped += trim;
++    }
++    while (bufStaged >= needed) {
++      var now = ctx.currentTime, ahead = bufNext - now;
++      if (bufNext === 0 || ahead < 0.012) {
++        if (bufNext !== 0) bufUnder++;
++        bufNext = now + BUF_TARGET;
++        bufDrift = 0; bufRate = 1;
++        ahead = BUF_TARGET;
++      } else if (ahead > 0.22) {
++        bufL.copyWithin(0, BUF_CHUNK, bufStaged); bufR.copyWithin(0, BUF_CHUNK, bufStaged);
++        bufStaged -= BUF_CHUNK; bufSkipped += BUF_CHUNK;
++        continue;
++      } else {
++        var err = Math.max(-1, Math.min(1, (ahead - BUF_TARGET) / BUF_TARGET));
++        bufDrift = Math.max(-0.008, Math.min(0.008, bufDrift + err * 0.00015));
++        var want = 1 + Math.max(-0.01, Math.min(0.01, bufDrift + err * 0.01));
++        bufRate += Math.max(-0.001, Math.min(0.001, want - bufRate));
++      }
++      var audioBuf = ctx.createBuffer(2, needed, BUF_RATE);
++      var outL = audioBuf.getChannelData(0), outR = audioBuf.getChannelData(1);
++      for (var k = 0; k < BUF_FADE; k++) {
++        var w = k / BUF_FADE;
++        outL[k] = bufL[k] * w; outR[k] = bufR[k] * w;
++      }
++      for (var k = BUF_FADE; k < BUF_CHUNK; k++) {
++        outL[k] = bufL[k]; outR[k] = bufR[k];
++      }
++      for (var k = 0; k < BUF_FADE; k++) {
++        var w = (BUF_FADE - k) / BUF_FADE;
++        outL[BUF_CHUNK + k] = bufL[BUF_CHUNK + k] * w;
++        outR[BUF_CHUNK + k] = bufR[BUF_CHUNK + k] * w;
++      }
++      bufL.copyWithin(0, BUF_CHUNK, bufStaged); bufR.copyWithin(0, BUF_CHUNK, bufStaged);
++      bufStaged -= BUF_CHUNK;
++      var src = ctx.createBufferSource();
++      src.buffer = audioBuf;
++      src.playbackRate.value = bufRate;
++      src.connect(sound.gain);
++      sound.sources.add(src);
++      src.onended = (function (node) {
++        return function () { sound.sources.delete(node); node.disconnect(); };
++      })(src);
++      src.start(bufNext);
++      bufNext += BUF_CHUNK / (BUF_RATE * bufRate);
++    }
++    if (bufNext > 0) sound.stats = {
++      queued: Math.max(0, Math.round((bufNext - ctx.currentTime) * BUF_RATE + bufStaged)),
++      target: Math.round((BUF_TARGET + BUF_CHUNK / BUF_RATE) * BUF_RATE),
++      under: bufUnder, repeated: 0, skipped: bufSkipped
++    };
++  }
 +  function updateSoundButton() { setLabel('sound', t(sound.muted ? 'Unmute' : 'Mute')); }
    updateSoundButton();
    function startSound() {
@@ -8522,11 +9132,27 @@ index eab338e..958aa94 100644
      }
      var AudioContextClass = window.AudioContext || window.webkitAudioContext;
 -    if (!AudioContextClass || !window.AudioWorkletNode) return;
-+    if (!AudioContextClass || !window.AudioWorkletNode || sound.failures > 4) return;
-     try { sound.context = new AudioContextClass({ sampleRate: 44100, latencyHint: 'interactive' }); }
+-    try { sound.context = new AudioContextClass({ sampleRate: 44100, latencyHint: 'interactive' }); }
++    var phone = matchMedia('(pointer: coarse)').matches;
++    var useBuffer = /[?&]audio=buffer\b/.test(query) || (phone && !/[?&]audio=worklet\b/.test(query));
++    if (!AudioContextClass || (!useBuffer && !window.AudioWorkletNode) || sound.failures > 4) return;
++    sound.buffered = useBuffer;
++    // Phones use native C++ AudioBufferSourceNode scheduling with 'playback' latency so Android keeps its native 48 kHz
++    // deep buffer and avoids JS AudioWorklet thread overruns.  Computers keep the low-latency 44.1 kHz AudioWorklet.
++    try { sound.context = new AudioContextClass(useBuffer ? { latencyHint: 'playback' } : phone ? { latencyHint: 0.04 } : { sampleRate: 44100, latencyHint: 'interactive' }); }
      catch (e) { sound.context = new AudioContextClass(); }
++    if (useBuffer) {
++      sound.gain = sound.context.createGain();
++      sound.gain.gain.value = sound.muted ? 0 : 1;
++      sound.gain.connect(sound.context.destination);
++      return;
++    }
      var url = URL.createObjectURL(new Blob([WORKLET], { type: 'application/javascript' }));
-@@ -512,18 +1061,42 @@
+     sound.context.audioWorklet.addModule(url).then(function () {
+       sound.node = new AudioWorkletNode(sound.context, 'psp-output',
+-        { outputChannelCount: [2], processorOptions: { rate: sound.context.sampleRate } });
++        { outputChannelCount: [2], processorOptions: phone ? { rate: sound.context.sampleRate, start: 4410, least: 2940, most: 6615 } : { rate: sound.context.sampleRate } });
+       sound.node.port.onmessage = function (e) { sound.stats = e.data; };
        sound.gain = sound.context.createGain();
        sound.gain.gain.value = sound.muted ? 0 : 1;
        sound.node.connect(sound.gain).connect(sound.context.destination);
@@ -8549,7 +9175,10 @@ index eab338e..958aa94 100644
 +    prefs.muted = sound.muted = quiet;
      savePrefs();
      if (sound.gain) sound.gain.gain.value = sound.muted ? 0 : 1;
-+    if (sound.muted && sound.node) sound.node.port.postMessage(null);
++    if (sound.muted) {
++      if (sound.buffered) clearBuffered();
++      else if (sound.node) sound.node.port.postMessage(null);
++    }
      updateSoundButton();
 -  });
 +  }
@@ -8572,9 +9201,13 @@ index eab338e..958aa94 100644
 +    startSound();
 +  };
    Module.pspAudio = function (samples) {
-     if (!sound.node || sound.muted || sound.context.state !== 'running') return;
+-    if (!sound.node || sound.muted || sound.context.state !== 'running') return;
++    if (!sound.context || sound.muted || sound.context.state !== 'running') return;
++    if (sound.buffered) return pushBuffered(samples);
++    if (!sound.node) return;
      var data = new Float32Array(samples.length);
-@@ -532,75 +1105,216 @@
+     for (var i = 0; i < samples.length; i++) data[i] = samples[i] / 32768;
+     sound.node.port.postMessage(data, [data.buffer]);
    };
  
    var PAD_BUTTONS = [0x4000, 0x2000, 0x8000, 0x1000, 0x100, 0x200, 0, 0, 0x1, 0x8, 0, 0, 0x10, 0x40, 0x80, 0x20];
@@ -8652,7 +9285,7 @@ index eab338e..958aa94 100644
 +  // files only right after a key or a click. A gamepad is none: then full screen stays off, and the panel offers the file.
 +  if (window.gameOptions) gameOptions.rows({
 +    language: words && { value: function () { return words.japanese ? 1 : 0; }, choose: function (n) { setLanguage(n ? 'ja' : 'en'); } },
-+    size: { value: function () { return wantedScale - 1; }, choose: function (n) { setScale(n + 1); } },
++    sizeAuto: { value: function () { return autoScale ? 0 : wantedScale; }, choose: function (n) { setScale(n); } },
 +    rate: { value: function () { return wantedRate === 60 ? 0 : 1; }, choose: function (n) { setRate(n ? 30 : 60); } },
 +    full: requestFullscreen && { value: function () { return isFullscreen() ? 1 : 0; }, choose: function (n) { if (isFullscreen() !== !!n) toggleFullscreen(); } },
 +    sound: { value: function () { return sound.muted ? 0 : 1; }, choose: function (n) { mute(!n); } },
@@ -8838,7 +9471,7 @@ index eab338e..958aa94 100644
    var SAVE_WORDS = { load: ['Load game', 'Load'], save: ['Save game', 'Save'], delete: ['Delete saved data', 'Delete'] };
    function saveIcon(dir) {
      try {
-@@ -611,6 +1325,11 @@
+@@ -611,6 +1529,11 @@
        return null;
      }
    }
@@ -8850,7 +9483,7 @@ index eab338e..958aa94 100644
    function renderSaves() {
      var info = saveUi.info;
      saveUi.urls.forEach(function (url) { URL.revokeObjectURL(url); });
-@@ -626,31 +1345,88 @@
+@@ -626,31 +1549,88 @@
        var text = document.createElement('div');
        text.className = 'slot-text';
        var head = document.createElement('b');
@@ -8948,7 +9581,7 @@ index eab338e..958aa94 100644
      if (Module._pspweb_save_choice) Module._pspweb_save_choice(choice);
    }
    function confirmSave() {
-@@ -660,11 +1436,12 @@
+@@ -660,11 +1640,12 @@
        renderSaves();
        return;
      }
@@ -8963,7 +9596,7 @@ index eab338e..958aa94 100644
        renderSaves();
        return;
      }
-@@ -673,25 +1450,31 @@
+@@ -673,25 +1654,31 @@
    function moveSave(step) {
      var n = saveUi.info.slots.length;
      saveUi.index = (saveUi.index + step + n) % n;
@@ -9008,7 +9641,7 @@ index eab338e..958aa94 100644
    document.getElementById('saves-cancel').addEventListener('click', function () { if (saveUi.info) cancelSave(); });
  
    var CRC_TABLE = (function () {
-@@ -708,15 +1491,6 @@
+@@ -708,15 +1695,6 @@
      for (var i = 0; i < data.length; i++) c = CRC_TABLE[(c ^ data[i]) & 255] ^ (c >>> 8);
      return (c ^ 0xFFFFFFFF) >>> 0;
    }
@@ -9024,7 +9657,7 @@ index eab338e..958aa94 100644
    function makeZip(files) {
      var encoder = new TextEncoder(), parts = [], central = [], offset = 0, now = new Date();
      var time = (now.getHours() << 11) | (now.getMinutes() << 5) | (now.getSeconds() >> 1);
-@@ -739,58 +1513,125 @@
+@@ -739,58 +1717,125 @@
      end.setUint32(12, size, true); end.setUint32(16, offset, true);
      return new Blob(parts.concat(central, [end]), { type: 'application/zip' });
    }
@@ -9457,10 +10090,10 @@ index 418e0ec..c760bd0 100755
  exec python3 -I "$ROOT/scripts/serve.py" "$dir" "$port" "${mounts[@]}"
 diff --git a/scripts/test_audio.mjs b/scripts/test_audio.mjs
 new file mode 100644
-index 0000000..c1c14aa
+index 0000000..198bc33
 --- /dev/null
 +++ b/scripts/test_audio.mjs
-@@ -0,0 +1,46 @@
+@@ -0,0 +1,90 @@
 +// Exercise the actual AudioWorklet with synthetic game frames, without audio hardware.
 +// Run with node scripts/test_audio.mjs.
 +import assert from 'node:assert/strict';
@@ -9475,37 +10108,146 @@ index 0000000..c1c14aa
 +  registerProcessor(name, processor) { Output = processor; }
 +});
 +
-+for (const rate of [44100, 48000]) {
-+  const player = new Output({processorOptions: {rate}});
++const PHONE = {start:4410, least:2940, most:6615};
++for (const [rate, options, floor, most] of [[44100, {}, 1470, 4410], [48000, {}, 1470, 4410], [48000, PHONE, 2940, 6615]]) {
++  const player = new Output({processorOptions: {rate, ...options}});
 +  const channels = [new Float32Array(128), new Float32Array(128)];
-+  const push = () => player.port.onmessage({data: new Float32Array(735 * 2).fill(0.5)});
-+  const render = () => player.process([], [channels]);
-+  const steady = seconds => {
-+    let due = 0;
-+    for (let frame = 0; frame < seconds * rate; frame += 128) {
-+      if (frame >= due) { push(); due += rate / 60; }
-+      render();
-+      if (frame >= rate) assert.equal(channels[0][0], 0.5);
++  let sent = 0, before = 0, before2 = 0, roughest = 0, lowest = 1;
++  // A steady tone of 220 Hz: any cut or missing piece bends the wave more than the tone itself does.
++  const push = () => {
++    const data = new Float32Array(735 * 2);
++    for (let i = 0; i < 735; ++i, ++sent) data[2 * i] = data[2 * i + 1] = 0.5 * Math.sin(sent * 2 * Math.PI * 220 / 44100);
++    player.port.onmessage({data});
++  };
++  const render = () => {
++    player.process([], [channels]);
++    let loudest = 0;
++    for (const s of channels[0]) {
++      roughest = Math.max(roughest, Math.abs(s - 2 * before + before2)); before2 = before; before = s; loudest = Math.max(loudest, Math.abs(s));
++    }
++    return loudest;
++  };
++  let now = 0, due = 0;
++  // `late`: how many of the PSP's frames at `frame` are still to come
++  const play = (seconds, late = () => 0) => {
++    for (const end = now + seconds * rate; now < end; now += 128) {
++      while (due + late(Math.floor(due / (rate / 60))) * rate / 60 <= now) { push(); due += rate / 60; }
++      lowest = Math.min(lowest, render());
 +    }
 +  };
-+  steady(36);
++  play(1); roughest = 0; lowest = 1;
++  play(100);
 +  assert.equal(player.under, 0);
-+  assert.equal(player.target, 2205);
-+  assert.ok(player.frames / 44.1 < 70);
-+  for (let i = 0; i < 60; ++i) render(); // a long scheduling stall
-+  assert.equal(player.under, 1);
-+  assert.equal(player.target, 2940);
-+  steady(12);
-+  assert.equal(player.under, 1);
-+  assert.equal(player.target, 2205);
-+  for (let i = 0; i < 30; ++i) push();
-+  assert.ok(player.frames <= 4410);
-+  player.port.onmessage({data: null}); // mute
-+  render();
-+  assert.equal(player.frames, 0);
-+  assert.equal(player.under, 1);
++  assert.equal(player.repeated, 0);
++  assert.equal(player.target, floor); // the least wait there is, after a hundred quiet seconds
++  assert.ok(player.frames / 44.1 < floor / 44.1 + 20);
++  const tone = roughest;
++  assert.ok(tone < 0.001);
++  // Six refreshes in a row without a frame, every two seconds, as on a slow phone: not heard as a cut or a hole, and it learns.
++  const gaps = frame => (frame % 120 < 6 ? 6 - frame % 120 : 0);
++  play(6, gaps);
++  assert.ok(player.under <= (options.start ? 0 : 1)); // the first is longer than what a computer lets wait: once it fades out
++  const learned = player.under;
++  lowest = 1;
++  play(54, gaps);
++  assert.equal(player.under, learned);
++  assert.ok(player.target <= most && player.target > floor, 'target ' + player.target);
++  assert.ok(player.repeated / 44100 < 1, 'repeated ' + player.repeated); // of 3 s that came late
++  assert.ok(roughest < 0.004, 'a click: ' + roughest);
++  assert.ok(lowest > 0.1, 'a hole: ' + lowest);
++  // The game at 85 % speed, then as fast as it should be again.
++  const start = due / (rate / 60), slow = [player.repeated, player.under];
++  play(20, frame => (frame - start) * 0.15 / 0.85);
++  assert.equal(player.under, slow[1]);
++  assert.ok(roughest < 0.004, 'a click at 85 %: ' + roughest);
++  due = now;
++  // Nothing at all for half a second: out softly, silence, in again softly.
++  for (let i = 0; i < 0.5 * rate / 128; ++i) render();
++  assert.equal(player.under, slow[1] + 1);
 +  assert.ok(channels.every(c => c.every(s => s === 0)));
-+  console.log(rate + ' Hz passed');
++  now = due = 0;
++  play(5);
++  assert.ok(roughest < 0.004, 'a click around a pause: ' + roughest);
++  // Much too much at once is left out.
++  for (let i = 0; i < 40; ++i) push();
++  now = due = 0;
++  play(3);
++  assert.ok(player.frames <= player.target + 1102 + 735, 'left ' + player.frames);
++  assert.ok(roughest < 0.004, 'a click at a jump: ' + roughest);
++  // Six quiet minutes later it waits no longer than at first.
++  play(400);
++  assert.equal(player.target, floor);
++  player.port.onmessage({data: null}); // mute
++  for (let i = 0; i < 6; ++i) render(); // 16 ms, softly
++  assert.ok(roughest < 0.004, 'a click at mute: ' + roughest);
++  assert.equal(player.frames, 0);
++  assert.ok(channels.every(c => c.every(s => s === 0)));
++  console.log(rate + ' Hz' + (options.start ? ', phone' : '') + ' passed; roughest ' + roughest.toFixed(5) + ', the tone alone ' + tone.toFixed(5));
++}
+diff --git a/scripts/test_auto_size.cpp b/scripts/test_auto_size.cpp
+new file mode 100644
+index 0000000..16b01b3
+--- /dev/null
++++ b/scripts/test_auto_size.cpp
+@@ -0,0 +1,59 @@
++// Replays devices of several speeds against AutoSize: how long a picture takes at each size, and what the processor needs.
++//   c++ -std=c++20 -O2 -I profile/host scripts/test_auto_size.cpp -o /tmp/test_auto_size && /tmp/test_auto_size
++// For each it prints the sizes it went through and fails if it ends at the wrong one, takes too long, or keeps changing.
++#include "auto_size.hpp"
++#include <cmath>
++#include <cstdio>
++#include <functional>
++#include <string>
++
++struct Device { const char *name; int begin, most, limit; std::function<double(int size, double at_s)> ms; int want; double by_s; int changes; double minutes; bool pauses; };
++
++int main() {
++    // ms: what the slower of graphics chip and processor needs for one picture
++    const auto chip = [](double at_one, double per_size) { return [=](int s, double) { return at_one + per_size * s * s; }; };
++    const Device devices[] = {
++        {"fast phone, room for 3", 2, 3, 0, chip(2, 0.8), 3, 60, 1, 20, true},
++        {"phone that manages 2, not 3", 2, 3, 0, chip(3, 2.0), 2, 70, 6, 20, true},
++        {"the same, known from before", 2, 3, 3, chip(3, 2.0), 2, 1, 4, 20, true},
++        {"weak phone that manages 1", 2, 3, 0, chip(3, 5.0), 1, 12, 7, 20, true},
++        {"weak chip on a computer, 3 to 1", 3, 4, 0, chip(1, 6.0), 1, 20, 8, 20, true},
++        {"computer that manages 4", 3, 4, 0, chip(1, 0.3), 4, 60, 1, 20, true},
++        {"processor too slow, size no matter", 3, 3, 0, [](int, double) { return 26.0; }, 3, 25, 16, 20, false},
++        {"processor too slow for 60, chip too", 3, 3, 0, [](int s, double) { return std::max(20.0, 7.0 * s * s); }, 1, 25, 6, 20, false},
++        {"phone that gets hot after 5 minutes", 3, 3, 0, [](int s, double t) { return (3 + 1.3 * s * s) * (t > 300 ? 1.6 : 1.0); }, 2, 320, 7, 20, true},
++        {"loading takes 7 rough seconds", 2, 3, 0, [](int s, double t) { return t < 8 ? 60.0 : 2.0 + s; }, 3, 120, 4, 20, true},
++        {"drawn in software, 0.2 s and more", 3, 3, 0, [](int s, double) { return 15.0 + 60.0 * (s - 1); }, 1, 40, 8, 20, true},
++        {"one bad second every minute", 3, 3, 0, [](int s, double t) { return std::fmod(t, 60.0) < 1.0 ? 60.0 : 2.0 + s; }, 3, 1, 0, 20, true},
++    };
++    bool ok = true;
++    for (const Device &d : devices) {
++        pspweb::AutoSize a;
++        a.start(d.begin, d.most, d.limit);
++        std::uint32_t asked = 0, behind = 0;
++        double now = 1000.0, last_change = 0.0;
++        int size = d.begin, changes = 0;
++        std::string way = std::to_string(size);
++        // A 60 Hz display; two frames of the game in a call that comes late, as FramePacer has it.
++        for (double owed = 0.0; now < d.minutes * 60000.0;) {
++            const double t = now / 1000.0;
++            const double ms = d.ms(size, t), step = std::max(std::ceil(ms / 16.667 - 0.02), 1.0) * 16.667;
++            now += step;
++            owed = std::min(owed + step / 16.667, 6.0);
++            const int frames = std::min(static_cast<int>(owed + 0.01), 2);
++            owed -= frames;
++            asked += static_cast<std::uint32_t>(frames), behind += static_cast<std::uint32_t>(frames - 1);
++            const bool still = d.pauses && std::fmod(t, 45.0) < 1.0;
++            if (a.frame(now, frames, asked, behind, false, still) && a.size() != size) {
++                size = a.size(), ++changes, last_change = now / 1000.0;
++                if (way.size() < 60) way += " " + std::to_string(static_cast<int>(t)) + "s:" + std::to_string(size);
++            }
++        }
++        // Where it was for most of the time after `by_s`
++        const bool good = size == d.want && changes <= d.changes && (changes > 1 || last_change <= d.by_s);
++        ok = ok && good;
++        std::printf("%-38s %s  ends at %d (%d wanted), %d changes: %s\n", d.name, good ? "ok  " : "BAD ", size, d.want, changes, way.c_str());
++    }
++    std::puts(ok ? "passed" : "FAILED");
++    return ok ? 0 : 1;
 +}
 diff --git a/scripts/test_outbox.cpp b/scripts/test_outbox.cpp
 new file mode 100644
@@ -9686,10 +10428,10 @@ index 0000000..4ac3af9
 +}
 diff --git a/scripts/test_pacer.cpp b/scripts/test_pacer.cpp
 new file mode 100644
-index 0000000..54aaa1d
+index 0000000..56cb5be
 --- /dev/null
 +++ b/scripts/test_pacer.cpp
-@@ -0,0 +1,218 @@
+@@ -0,0 +1,260 @@
 +// Replays the browser's frame loop on displays of several rates and compares
 +// the frame count web_frame used before with FramePacer.
 +//
@@ -9893,6 +10635,48 @@ index 0000000..54aaa1d
 +        const double due = (at - 1000.0) / pspweb::FramePacer::kFrameMs;
 +        std::printf("after an 80 ms stall: %ld frames run, %.1f due\n", frames, due);
 +        if (frames < due - 1.5 || frames > due + 1.5) failed = true, std::printf("  FAILED\n");
++    }
++    // A browser that leaves out calls although the page has time, with the timer that stands by for them (web_late in main.cpp):
++    // the game keeps its speed, no two frames of it are far apart, and the rate stays known.
++    for (const double hz : {59.94, 60.0, 90.0, 120.0, 144.0}) for (const double left_out : {0.0, 0.2, 0.6}) {
++        pspweb::FramePacer pacer;
++        std::mt19937 random(3u);
++        std::uniform_real_distribution<double> chance(0.0, 1.0);
++        const double refresh = 1000.0 / hz;
++        double due = 0.0, last = 0.0, longest = 0.0, worst = 0.0;
++        long frames = 0, by_timer = 0, without = 0;
++        int skip = 0;
++        const auto ran = [&](double at, int count) {
++            frames += count;
++            if (count != 0) {
++                if (at > 2000.0) longest = std::max(longest, at - last);
++                last = at;
++            }
++        };
++        for (int i = 1; i <= static_cast<int>(120.0 * hz); ++i) {
++            const double at = 1000.0 + i * refresh;
++            while (due != 0.0 && due < at) {
++                const double now = due + chance(random); // timers are late, too
++                const int count = pacer.late(now);
++                by_timer += count;
++                ran(now, count);
++                const double wait = pacer.late_in_ms(now);
++                due = wait > 0.0 ? now + wait : 0.0;
++            }
++            if (skip == 0 && i > 120 && chance(random) < left_out) skip = 2 + static_cast<int>(chance(random) * 5.0);
++            if (skip > 0 && --skip > 0) {
++                ++without;
++                continue;
++            }
++            ran(at, pacer.frames(at, true));
++            if (i > 200) worst = std::max(worst, std::abs(pacer.refresh_ms() / refresh - 1.0));
++            const double wait = pacer.late_in_ms(at);
++            due = wait > 0.0 ? at + wait : 0.0;
++        }
++        const double speed = static_cast<double>(frames) / 120.0;
++        std::printf("%.2f Hz, %.0f%% of the calls left out: %.2f frames/s, %ld by the timer, %.1f ms between two at most, the rate off by %.1f%% at most\n", hz,
++                    100.0 * static_cast<double>(without) / (120.0 * hz), speed, by_timer, longest, worst * 100.0);
++        if (speed < 59.5 || speed > 60.5 || longest > 45.0 || worst > 0.02 || (left_out == 0.0 && by_timer != 0)) failed = true, std::printf("  FAILED\n");
 +    }
 +    // Two calls with the same time (the browser has not moved on) run one frame, not two.
 +    {
