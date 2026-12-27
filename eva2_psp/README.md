@@ -200,7 +200,7 @@ database (see "Keeping the saves: in the browser port"). Clearing all site data 
 next request: a walk from the start page into Shinji's room made 178 requests over 8 connections.
 
 The audio queue starts with about 83 ms of sound. Every ten seconds of uninterrupted playback
-reduces the target by one game frame down to 50 ms. Since 26 December 2026 it goes on from there to 25 ms at the
+reduces the target by one game frame down to 50 ms. Since 26 December 2026 it goes on from there to 33 ms at the
 least, but only as far as the measured rest allows (see "Quicker answers"). A shortage adds a frame up to
 100 ms. Muting discards queued samples. The `?profile` display reports queued audio and the
 number of underruns. It does not measure the output device's own delay.
@@ -3260,6 +3260,10 @@ menus have: now and then a picture stays for two refreshes. Walking and other ba
 
 (Waiting: average of the second half.) The apps' queue with made-up devices: 25 ms where a device takes 5 ms at a time, or 11 evenly; 33 ms where it takes 21, or 11 unevenly; a game that is late by 18 ms every eleven seconds costs one gap,
 once. Android went to 25 ms before without looking; there it is safer now rather than quicker.
+
+**33 ms instead of 25, later that evening.** On the Mac the one gap of the test came while 24 to 32 ms were waiting, and in the story recording 25 ms brought a gap more and the way back to 50. With 33 ms as the least the browser has as many
+gaps as with 50 in all five recordings and, but for the two slowed ones, 30 to 31 ms waiting. In the apps nothing is left of the measured rule: 33 ms are their old least, so `audio.cpp` is the old one again (Android with 33 instead of 25). The browser
+version has it since 17:40; **the apps are not built with it yet**, on the user's word. The files of before are in `work/before_sound_floor/`. `sound.cpp` (Mac, Android) runs without a fault, and the Windows file compiles.
 
 **After a walk.** When the stick is let go the game plays the movement in which the person comes to a stand, and in that loop it did not look at the buttons. Now it does, as while standing and walking. Pressed 0 to 16 frames after a walk
 in the game alone: before, frames 1 to 8 were lost, now every press opens its list after 21 frames (circle) or 19 to 20 (triangle), as from standing. In the browser, where the press used to be repeated: circle 460 to 560 ms before and 343 to

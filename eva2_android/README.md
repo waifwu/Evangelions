@@ -123,6 +123,6 @@ The APK of 13:19 that day has the repairs for even pictures ("Even pictures" in 
 without a difference, `screens.cpp`, `fingers.cpp`, `presses.cpp` and `unlocks.cpp` without a fault. The time at which a picture is shown was only worked out, not seen on a phone.
 
 New in the APK of 26 December 2026, 16:54 ("Quicker answers" in `../eva2_psp/README.md`): in menus, messages and timing checks a picture is shown as soon as it is finished, not 25 ms after its
-refresh; the sound's reserve goes below 33 ms only if the phone has left enough over, and stays there once it ran out; circle and triangle count as soon as a walk ends. The same holds for the changes of that
+refresh; the sound's reserve goes below 33 ms only if the phone has left enough over, and stays there once it ran out (in the source never below 33 since, **not in a built app yet**); circle and triangle count as soon as a walk ends. The same holds for the changes of that
 afternoon ("Smoother motion" there). `check_apk` in both languages without a fault. It had to learn that the disc is read by a thread of its own: it now
 waits for the next frame like the game, or it takes nearly every file for a wrong one. All 2,071 files in the APK were also compared byte by byte without the app's code. `sound.cpp`, `presses.cpp` and `disc.cpp` without a fault. Still never on a phone.

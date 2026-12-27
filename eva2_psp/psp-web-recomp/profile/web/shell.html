@@ -989,11 +989,11 @@
     '    this.base = 44100 / options.processorOptions.rate; this.drift = 0; this.under = 0; this.blocks = 0;',
     // Start with five game frames for the first scene change. Grow by a frame
     // on underrun, then give one back after each ten seconds of uninterrupted
-    // playback, down to three frames (50 ms). Below that, down to 25 ms, half a
+    // playback, down to three frames (50 ms). Below that, down to 33 ms, half a
     // frame at a time, and only if in those ten seconds so much was left at the
     // worst moment (low) that 10 ms would still have been. Where it runs out
     // down there all the same, 50 ms are the least from then on.
-    '    this.target = 3675; this.stable = 0; this.least = 1103; this.low = Infinity;',
+    '    this.target = 3675; this.stable = 0; this.least = 1470; this.low = Infinity;',
     '    this.port.onmessage = (e) => {',
     '      if (e.data === null) {',
     '        this.queue.length = 0; this.frames = this.pos = this.drift = this.stable = 0;',

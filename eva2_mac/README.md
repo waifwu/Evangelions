@@ -110,7 +110,7 @@ through the room and the town in the test app at 60 pictures a second without a 
 
 New in the app and disk image of 26 December 2026, 16:55 ("Smoother motion" in `../eva2_psp/README.md`): the disc is read by a thread of its own, the room camera has 10 and 4 degrees, and on
 displays of 118 Hz and more pictures come evenly. The changed files were compiled, nothing more: this Mac has 60 Hz.
-Also in it ("Quicker answers" there): the sound's reserve goes down to 25 ms where the device allows it, pictures do not wait for a refresh in timing checks, and circle and triangle count as soon
+Also in it ("Quicker answers" there): the sound's reserve goes down to 25 ms where the device allows it (33 at the least in the source since, **not in a built app yet**), pictures do not wait for a refresh in timing checks, and circle and triangle count as soon
 as a walk ends.
 Tested with that build: in the test app from the title to Shinji's room, circle and triangle four pictures after a walk, and on to the map, in English and Japanese, at 59 to 60 pictures a second with one gap in the sound in 135
 seconds; `compare.cpp` 1,500 frames without a difference; the app in the disk image is the same as `build/Evangelion 2.app`, and its program and sharp pictures are the project's. The finished app itself was not started.

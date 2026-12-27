@@ -62,7 +62,7 @@ refresh is told 8 to 37 ms after the last, so the display counts as 85 to 111 Hz
 
 New in the installer of 26 December 2026, 16:56 ("Smoother motion" in `../eva2_psp/README.md`): the disc is read by a thread of its own, the room camera has 10 and 4 degrees, and on
 displays of 118 Hz and more pictures come evenly (`../eva2_mac/native/even_spacing.hpp`, `rest_until` in `wgl.cpp`). The changed files were compiled, and `parts.cpp` tests the rule for the spacing.
-Also in it ("Quicker answers" there): the sound's reserve goes down to 25 ms where the device allows it, pictures do not wait for a refresh in timing checks, and circle and triangle count as soon
+Also in it ("Quicker answers" there): the sound's reserve goes down to 25 ms where the device allows it (33 at the least in the source since, **not in a built app yet**), pictures do not wait for a refresh in timing checks, and circle and triangle count as soon
 as a walk ends.
 Tested with that build under Wine 7.7: from the start to Shinji's room, circle and triangle four pictures after a walk, and on to the map, in English and Japanese; `parts.cpp` 76 right, none wrong; all 2,071 files in the two packs are the
 project's. One of five such walks did not reach the map within its 110 seconds, though the game ran on at full speed; the same script arrived in 35 to 38 seconds twice afterwards, and why it did not that once is not known. The sound has a
