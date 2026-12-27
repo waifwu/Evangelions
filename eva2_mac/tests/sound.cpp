@@ -12,7 +12,7 @@ int main() {
     using namespace eva2::audio;
     int wrong = 0;
     for (const double ahead : {1.0, 1.003, 0.997}) { // the display a little faster or slower than the sound
-        g_written = g_read = g_underruns = 0; g_target = kFirst; g_at = g_drift = g_steady = 0; g_primed = false; g_volume = 0;
+        g_written = g_read = g_underruns = 0; g_target = kFirst; g_at = g_drift = g_steady = 0; g_primed = false; g_volume = 0; g_least = kLeast; g_low = kRoom;
         std::mt19937 dice(7);
         std::vector<float> out;
         std::vector<std::int16_t> block(kPspFrame * 2);
@@ -43,13 +43,37 @@ int main() {
         wrong += !good;
         std::printf("%s the game at %.1f %%: loudest %.3f of 0.366, sharpest bend %.5f of %.5f allowed, %u gaps, %.0f ms waiting\n", good ? "ok  " : "FAIL", ahead * 100, peak, bend, allowed, g_underruns.load(), (g_written - g_read) / 44.1);
     }
+    // How far the reserve goes down in three minutes: on a device that takes little at once, on one that takes much, and in a game
+    // that is late by 18 ms every eleven seconds, for which 33 ms are enough. A gap may come at most once, while it finds out.
+    struct { const char *what; UInt32 frames; double jitter, late; std::uint32_t least, most, gaps; } const kinds[] = {
+        {"little at once", 235, 0.001, 0, kLeast, kLeast, 0}, {"512 at 48 kHz, even", 470, 0.0005, 0, kLeast, kLeast, 0},
+        {"512 at 48 kHz, uneven", 470, 0.006, 0, kUsual, kUsual, 0}, {"1024 at 48 kHz", 941, 0.002, 0, kUsual, kUsual + kPspFrame, 1},
+        {"late every eleven seconds", 235, 0.001, 0.018, kUsual, kUsual, 1}};
+    for (const auto &kind : kinds) {
+        g_written = g_read = g_underruns = 0; g_target = kFirst; g_at = g_drift = g_steady = 0; g_primed = false; g_volume = 0; g_least = kLeast; g_low = kRoom;
+        std::mt19937 dice(11);
+        std::uniform_real_distribution<double> late(0.0, kind.jitter);
+        std::vector<std::int16_t> block(kPspFrame * 2, 1000);
+        std::vector<float> part(kind.frames * 2);
+        double next = 0, clock = 0, waiting = 0;
+        std::uint64_t blocks = 0, calls = 0;
+        for (; clock < 180.0; clock += kind.frames / kGameRate) {
+            for (; next <= clock; next = static_cast<double>(blocks) / 60 + late(dice) + (blocks % 660 == 0 ? kind.late : 0)) push(block.data(), kPspFrame), ++blocks;
+            AudioBufferList list{1, {{2, static_cast<UInt32>(part.size() * 4), part.data()}}};
+            fill(nullptr, nullptr, nullptr, 0, kind.frames, &list);
+            if (clock > 90) waiting += g_written - g_read, ++calls;
+        }
+        const bool good = g_target >= kind.least && g_target <= kind.most && g_underruns <= kind.gaps;
+        wrong += !good;
+        std::printf("%s %s: the reserve ends at %.0f ms, %.0f ms waiting on average, %u gaps\n", good ? "ok  " : "FAIL", kind.what, g_target / 44.1, waiting / static_cast<double>(calls) / 44.1, g_underruns.load());
+    }
     // Nobody takes the sound for ten seconds (a pause, or no device that opens); then it is started again. All that is heard has
     // to be new, and it has to begin at once.
     {
         g_written = g_read = g_underruns = 0; g_target = kFirst;
         std::vector<std::int16_t> before(kPspFrame * 2, 9000), after(kPspFrame * 2, -9000);
         for (int i = 0; i < 600; ++i) push(before.data(), kPspFrame);
-        g_target = kLeast; g_at = 0.7; g_drift = 0.008; g_primed = true; g_volume = 1;
+        g_target = kUsual; g_at = 0.7; g_drift = 0.008; g_primed = true; g_volume = 1;
         const auto waited = g_written - g_read;
         forget();
         std::vector<float> part(470 * 2);

@@ -979,14 +979,17 @@
     '    super();',
     '    this.queue = []; this.pos = 0; this.frames = 0; this.primed = false;',
     '    this.base = 44100 / options.processorOptions.rate; this.drift = 0; this.under = 0; this.blocks = 0;',
-    // Start with five game frames for the first scene change. Settle at
-    // three frames (50 ms) for steady play. Grow by a frame on underrun,
-    // then give one back after each ten seconds of uninterrupted playback.
-    '    this.target = 3675; this.stable = 0;',
+    // Start with five game frames for the first scene change. Grow by a frame
+    // on underrun, then give one back after each ten seconds of uninterrupted
+    // playback, down to three frames (50 ms). Below that, down to 25 ms, half a
+    // frame at a time, and only if in those ten seconds so much was left at the
+    // worst moment (low) that 10 ms would still have been. Where it runs out
+    // down there all the same, 50 ms are the least from then on.
+    '    this.target = 3675; this.stable = 0; this.least = 1103; this.low = Infinity;',
     '    this.port.onmessage = (e) => {',
     '      if (e.data === null) {',
     '        this.queue.length = 0; this.frames = this.pos = this.drift = this.stable = 0;',
-    '        this.primed = false; this.target = 2205; return;',
+    '        this.primed = false; this.target = 2205; this.low = Infinity; return;',
     '      }',
     '      this.queue.push(e.data); this.frames += e.data.length / 2;',
     '      while (this.frames > this.target + 2205 && this.queue.length > 1) {',
@@ -999,7 +1002,11 @@
     '    if (++this.blocks % 344 === 0) this.port.postMessage({ queued: this.frames, target: this.target, under: this.under });',
     '    if (!this.primed) { if (this.frames < this.target) { left.fill(0); right.fill(0); return true; } this.primed = true; }',
     '    this.stable += left.length * this.base;',
-    '    if (this.stable >= 441000) { this.target = Math.max(2205, this.target - 735); this.stable = 0; }',
+    '    if (this.stable >= 441000) {',
+    '      if (this.target > 2205) this.target = Math.max(2205, this.target - 735);',
+    '      else if (this.low >= 809) this.target = Math.max(this.least, this.target - 368);',
+    '      this.stable = 0; this.low = Infinity;',
+    '    }',
     '    const error = Math.max(-1, Math.min(1, (this.frames - this.target) / this.target));',
     '    this.drift = Math.max(-0.008, Math.min(0.008, this.drift + error * 0.00000025));',
     '    const step = this.base * (1 + Math.max(-0.01, Math.min(0.01, this.drift + error * 0.01)));',
@@ -1007,8 +1014,8 @@
     '      const chunk = this.queue[0];',
     '      if (!chunk) {',
     '        left.fill(0, i); right.fill(0, i); this.under++; this.primed = false;',
-    '        this.target = Math.min(4410, this.target + 735);',
-    '        this.stable = this.frames = this.pos = this.drift = 0; break;',
+    '        if (this.target < 2205) this.least = this.target = 2205; else this.target = Math.min(4410, this.target + 735);',
+    '        this.stable = this.frames = this.pos = this.drift = 0; this.low = Infinity; break;',
     '      }',
     '      const whole = Math.floor(this.pos), at = whole * 2, f = this.pos - whole;',
     '      const next = at + 2 < chunk.length ? chunk : this.queue[1], n = at + 2 < chunk.length ? at + 2 : 0;',
@@ -1018,6 +1025,7 @@
     '      this.frames -= Math.floor(this.pos) - whole;',
     '      if (this.pos * 2 >= chunk.length) { this.pos -= chunk.length / 2; this.queue.shift(); }',
     '    }',
+    '    if (this.primed) this.low = Math.min(this.low, this.frames);',
     '    return true;',
     '  }',
     '}',
@@ -1197,7 +1205,7 @@
     if (game) {
       var pad = game.frame({ keys: keys, struck: struck, strokes: strokes, buttons: buttons, x: ax, y: ay, touch: byTouch });
       buttons = pad.buttons; ax = pad.x; ay = pad.y;
-      if (Module._pspweb_show_at_once) Module._pspweb_show_at_once(pad.menu ? 1 : 0);
+      if (Module._pspweb_show_at_once) Module._pspweb_show_at_once(pad.atOnce ? 1 : 0);
     } else buttons |= keys | struck;
     struck = 0; strokes = [];
     if (Module._pspweb_set_pad) {

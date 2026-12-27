@@ -1,4 +1,4 @@
-# Evangelion 2 · Another Cases for Android
+# Evangelion 2 · Master Edition for Android
 
 The translated game of `../eva2_psp` as a native app (arm64, Android 10 or later, OpenGL ES 3.0). It opens straight into the
 game. Everything is in the APK, which is 1.7 GB for that reason; the app reads the game's files right there and unpacks nothing.
@@ -89,6 +89,7 @@ All run on the Mac, without a phone; the head of each file has its command.
 | `saves.cpp` | saving on a disk that is really full, when a call to the system fails, and when the app ends in the middle |
 | `unlocks.cpp`, `unlocks.mjs` | the clear file, in C++ and in the browser's script |
 | `presses.cpp`, `presses.mjs` | presses while a menu changes, and letting everything go |
+| `disc.cpp` | the reader of the disc (`disc_files.cpp`, a thread of its own since 26 December 2026) with files that come at once, late, twice or not at all |
 | `sound.cpp` | `audio.cpp` with a stand-in for the phone's sound: devices that go away or refuse to open, 8 to 192 kHz (half a minute) |
 | `damaged.cpp` | an APK whose list of files is damaged |
 | `check_apk.cpp`, `check_hd.cpp` | every file of the game in the APK against the original, once for each language; every finer picture unpacked with the phone's code |
@@ -120,3 +121,8 @@ name that `libeva2.so` offers is in the app's code, `compare.cpp` three games of
 
 The APK of 13:19 that day has the repairs for even pictures ("Even pictures" in `../eva2_psp/README.md`). `check_apk` in both languages without a fault, `compare.cpp` 1,800 frames
 without a difference, `screens.cpp`, `fingers.cpp`, `presses.cpp` and `unlocks.cpp` without a fault. The time at which a picture is shown was only worked out, not seen on a phone.
+
+New in the APK of 26 December 2026, 16:54 ("Quicker answers" in `../eva2_psp/README.md`): in menus, messages and timing checks a picture is shown as soon as it is finished, not 25 ms after its
+refresh; the sound's reserve goes below 33 ms only if the phone has left enough over, and stays there once it ran out; circle and triangle count as soon as a walk ends. The same holds for the changes of that
+afternoon ("Smoother motion" there). `check_apk` in both languages without a fault. It had to learn that the disc is read by a thread of its own: it now
+waits for the next frame like the game, or it takes nearly every file for a wrong one. All 2,071 files in the APK were also compared byte by byte without the app's code. `sound.cpp`, `presses.cpp` and `disc.cpp` without a fault. Still never on a phone.

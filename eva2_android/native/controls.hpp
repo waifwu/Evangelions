@@ -102,6 +102,8 @@ public:
         double x = 0, y = 0;
     };
     [[nodiscard]] Screen screen() const; // what is waiting now
+    // In a menu, and where a press has to meet a moment, each picture is to be shown as soon as it is finished. As of the last frame()
+    [[nodiscard]] bool at_once() const { return menu_.has_value() || timed_ > 0; }
     // Once before each frame of the game
     Output frame(const Input &input, const Screen &screen, double now_ms);
 
@@ -198,6 +200,7 @@ private:
         bool operator==(const Menu &) const = default;
     };
     std::optional<Menu> menu_; // the one that is open or turning
+    int timed_ = 0;            // frames for which a timing check still counts as open
     int turned_ = 0, looking_ = 0, waited_ = 0; // frames it has been doing that or been back, and those the first press in the queue has waited
     // Buttons that are down but whose press is still waiting or was overtaken by another one; what gamepads held; and where
     // the stick is pushed

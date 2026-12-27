@@ -234,6 +234,7 @@ void displays() {
 
 // ---- Pictures that wait for the display ----
 
+#include "../../../eva2_mac/native/even_spacing.hpp"
 #include "../../../eva2_mac/native/picture_queue.hpp"
 
 struct Driver {
@@ -283,6 +284,17 @@ Seen ten_minutes(int room, const std::function<double(int)> &work) {
         if (const int more = queue.shown(now - asked, now, std::exchange(gap, false)); more > 0) leave_out = more;
     }
     return seen;
+}
+
+void spacing() {
+    using eva2::handed_over_after;
+    for (const double hertz : {24.0, 59.94, 60.0, 75.0, 85.0, 90.0, 100.0, 110.0}) check(handed_over_after(1000 / hertz, false) == 0, words("%.2f Hz: no picture waits to be handed over", hertz));
+    for (const double hertz : {119.88, 120.0, 143.86, 144.0, 165.0, 175.0, 200.0, 240.0, 360.0}) {
+        // Soon after a refresh that is not the first, and before the game's next frame can begin
+        const double after = handed_over_after(1000 / hertz, false), into = std::fmod(after, 1000 / hertz), next = std::floor(16.6834 * hertz / 1000 + 0.02) * 1000 / hertz;
+        check(after > 1000 / hertz && after <= 11.001 && after <= next - 2.999 && into > 0.9 && into < 1.1, words("%.2f Hz: handed over after %.1f ms, %.1f into a refresh", hertz, after, into));
+    }
+    check(handed_over_after(1000 / 120.0, true) == 0 && handed_over_after(0, false) == 0, "not in a menu, nor while the rate is not known");
 }
 
 void queues() {
@@ -549,6 +561,7 @@ int main(int count, char **given) {
     }
     rates();
     displays();
+    spacing();
     queues();
     layers();
     sounds();

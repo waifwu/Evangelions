@@ -4,7 +4,7 @@ import UniformTypeIdentifiers
 private func theApp() -> AppDelegate { NSApp.delegate as! AppDelegate }
 
 final class AppDelegate: NSObject, NSApplicationDelegate, NSWindowDelegate, NSMenuItemValidation {
-    private let title = "Neon Genesis Evangelion 2 · Another Cases"
+    private let title = "Neon Genesis Evangelion 2 · Master Edition"
     private let settings = Settings.shared, panels = Panels.shared, bindings = Bindings.shared, updater = Updater.shared
     private(set) var window: NSWindow!
     private(set) var game: GameView!

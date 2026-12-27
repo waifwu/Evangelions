@@ -13,7 +13,7 @@ if ! menu_ready; then
     print "The web build is missing. Run rebuild.sh in eva2_psp first."
     exit 1
   fi
-  print "Starting Another Cases. Keep this window open while you play."
+  print "Starting Evangelion 2. Keep this window open while you play."
   scripts/serve.sh eva2psp "$port" &
   server_pid=$!
   trap 'kill "$server_pid" 2>/dev/null' EXIT

@@ -368,8 +368,8 @@ def _(p, name):
     use[:40] = True
     s, k = M.glow_of(old, p.a[..., 3] / 255, use)
     c = enlarge(p.c)
-    al = glow(new[..., 3] / 255, s, k)[:27 * SCALE, :, None] * 255
-    c[:27 * SCALE] = np.repeat(al, 4, 2)
+    al = glow(new[..., 3] / 255, s, k)[..., None] * 255
+    c[:] = np.repeat(al, 4, 2)
     return c
 
 

@@ -622,7 +622,7 @@ std::uint32_t Controls::strikes(const std::vector<std::uint32_t> &strokes, std::
 // and in talks they go to the game at once, as above.
 
 namespace {
-bool at_once(const Screen &s) {
+bool no_menu(const Screen &s) {
     using Id = Screen::Id;
     return s.stick || s.text || s.id == Id::Start || s.id == Id::Timing || s.id == Id::Strike || s.id == Id::Steering || s.id == Id::Attack ||
            s.id == Id::Credits || s.id == Id::Prompt || s.id == Id::Walking || s.id == Id::Pause;
@@ -636,6 +636,9 @@ void one_by_one(std::uint32_t bits, std::vector<std::uint32_t> &list) {
 } // namespace
 
 void Controls::follow_menu(const Screen &screen, std::uint32_t pad_now) {
+    // Pulse checks, and two battles. Between two looks of the game no known loop is waiting (Other): it goes on then.
+    if (screen.id != Screen::Id::Other) timed_ = screen.id == Screen::Id::Timing || screen.id == Screen::Id::Strike ? 30 : 0;
+    else if (timed_ > 0) --timed_;
     if (screen.id == Screen::Id::Other) { // turning, or gone
         looking_ = 0;
         if (menu_ && ++turned_ > (menu_->one != Screen::One::None ? 60 : 30)) { // from list to list takes 36 frames in OPTIONS
@@ -647,7 +650,7 @@ void Controls::follow_menu(const Screen &screen, std::uint32_t pad_now) {
     const auto was = menu_;
     turned_ = 0;
     ++looking_;
-    if (at_once(screen)) menu_.reset();
+    if (no_menu(screen)) menu_.reset();
     else if (screen.one != Screen::One::None) menu_ = Menu{screen.one, Screen::Id::Other, 0u};
     else menu_ = Menu{Screen::One::None, screen.id, screen.which};
     // What was meant for one menu must not choose something in the next. A press that the game has read may have opened it.
@@ -722,7 +725,8 @@ std::uint32_t Controls::hear(const Screen &screen, std::uint32_t held, std::uint
     return keys;
 }
 
-// For some nine frames after walking stops the game reads circle and triangle in a room but does nothing with them.
+// Until tools/stop_walk.py the game read circle and triangle in a room for some nine frames after walking stops but did nothing
+// with them, so what opened no list is pressed again. That is only a safety net now.
 std::uint32_t Controls::insist(const Screen &screen, std::uint32_t pad_now, std::uint32_t buttons, bool moving) {
     constexpr std::uint32_t kOpeners = kConfirm | kMenu;
     const std::uint32_t read = pad_now & kOpeners;

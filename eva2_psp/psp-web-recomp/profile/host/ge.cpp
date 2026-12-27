@@ -9,6 +9,7 @@
 #include <bit>
 #include <chrono>
 #include <cmath>
+#include <cstddef>
 #include <cstdlib>
 #include <cstring>
 #include <iostream>
@@ -258,7 +259,10 @@ bool Ge::run_list(std::uint32_t start, std::uint32_t stall) {
     if (!between_replay_) {
         ++stats_.lists;
         if (between_on_) {
-            if (between_cur_.runs.empty()) between_cur_.start = between_state();
+            if (between_cur_.runs.empty()) {
+                between_cur_.start = between_state();
+                between_cur_.epoch = texture_epoch_;
+            }
             between_cur_.runs.emplace_back(start, stall);
         }
     }
@@ -465,7 +469,7 @@ void Ge::compute_layout() {
     layout_ = l;
 }
 
-void Ge::decode_vertex(std::uint32_t address, ClipVertex &out) const {
+void Ge::decode_vertex(std::uint32_t address, ClipVertex &out, float *placed) const {
     const Layout &l = layout_;
     float pos[3] = {0, 0, 0}, nrm[3] = {0, 0, 1}, uv[2] = {0, 0}, col[4] = {0, 0, 0, 0};
     float weights[8] = {0, 0, 0, 0, 0, 0, 0, 0};
@@ -647,6 +651,7 @@ void Ge::decode_vertex(std::uint32_t address, ClipVertex &out) const {
     const std::uint32_t mapping = regs_[kTexMapMode] & 3u;
     float world[3], world_n[3] = {0, 0, 1};
     transform43(world_, model, world);
+    if (placed != nullptr) std::memcpy(placed, world, sizeof world);
     if (lighting || mapping >= 2u) rotate43(world_, normal, world_n);
     out.cx = world[0] * pv_[0] + world[1] * pv_[4] + world[2] * pv_[8] + pv_[12];
     out.cy = world[0] * pv_[1] + world[1] * pv_[5] + world[2] * pv_[9] + pv_[13];
@@ -852,12 +857,14 @@ void Ge::draw_primitive(std::uint32_t type, std::uint32_t count) {
         std::array<std::array<float, 12>, 8> bones;
         explicit BetweenMatrices(Ge &g) : ge(g) {}
         void keep() {
-            world = ge.world_; view = ge.view_; tgen = ge.tgen_; proj = ge.proj_; bones = ge.bones_;
+            world = ge.world_; view = ge.view_; tgen = ge.tgen_; proj = ge.proj_;
+            if (ge.layout_.weight != 0u) bones = ge.bones_; // between_place leaves them alone otherwise
         }
         ~BetweenMatrices() {
             if (!placed) return;
             if (ge.proj_ != proj) ge.state_dirty_ = true; // fog goes by the projection
-            ge.world_ = world; ge.view_ = view; ge.tgen_ = tgen; ge.proj_ = proj; ge.bones_ = bones;
+            ge.world_ = world; ge.view_ = view; ge.tgen_ = tgen; ge.proj_ = proj;
+            if (ge.layout_.weight != 0u) ge.bones_ = bones;
             ge.matrix_dirty_ = ge.pv_dirty_ = true;
         }
     } between_matrices{*this};
@@ -953,16 +960,36 @@ void Ge::draw_primitive(std::uint32_t type, std::uint32_t count) {
     const std::uint32_t decode_base = vertex_address_ + first * stride;
     vertex_raw_base_ = decode_base;
     vertex_raw_ = count != 0u ? memory_.raw_pointer(decode_base, (max_index + 1u - first) * stride) : nullptr;
-    if (shared) {
-        for (std::uint32_t i = 0; i < count; ++i) indices[i] -= min_index;
-        for (std::uint32_t i = 0; i < decoded; ++i) decode_vertex(decode_base + i * stride, vertices[i]);
+    // A picture between two frames: what has not moved since the frame was drawn was placed and lit then, and only the
+    // camera is another.
+    const bool solid = between_on_ && !l.through && !use_wvp_;
+    const BetweenFrame::Solid *const known = solid && between_replay_ ? between_known_solid(decoded) : nullptr;
+    BetweenFrame::Solid *const kept = solid && !between_replay_ ? between_record_solid(decoded) : nullptr;
+    if (shared) for (std::uint32_t i = 0; i < count; ++i) indices[i] -= min_index;
+    if (known != nullptr) {
+        for (std::uint32_t i = 0; i < decoded; ++i) {
+            const BetweenFrame::Solid &s = known[i];
+            ClipVertex &out = vertices[i];
+            out.cx = s.x * pv_[0] + s.y * pv_[4] + s.z * pv_[8] + pv_[12];
+            out.cy = s.x * pv_[1] + s.y * pv_[5] + s.z * pv_[9] + pv_[13];
+            out.cz = s.x * pv_[2] + s.y * pv_[6] + s.z * pv_[10] + pv_[14];
+            out.cw = s.x * pv_[3] + s.y * pv_[7] + s.z * pv_[11] + pv_[15];
+            static_assert(sizeof(ClipVertex) - offsetof(ClipVertex, u) == sizeof(BetweenFrame::Solid) - offsetof(BetweenFrame::Solid, u));
+            std::memcpy(&out.u, &s.u, sizeof(ClipVertex) - offsetof(ClipVertex, u));
+        }
     } else {
-        // Plain or sparsely indexed: one decode per position.
-        for (std::uint32_t i = 0; i < count; ++i) {
-            decode_vertex(decode_base + indices[i] * stride, vertices[i]);
-            indices[i] = i;
+        // Indexed draws: each vertex of the range once.  Plain or sparsely indexed: one decode per position.
+        for (std::uint32_t i = 0; i < decoded; ++i) {
+            const std::uint32_t address = decode_base + (shared ? i : indices[i]) * stride;
+            if (kept == nullptr) {
+                decode_vertex(address, vertices[i]);
+                continue;
+            }
+            decode_vertex(address, vertices[i], &kept[i].x);
+            std::memcpy(&kept[i].u, &vertices[i].u, sizeof(ClipVertex) - offsetof(ClipVertex, u));
         }
     }
+    if (!shared) for (std::uint32_t i = 0; i < count; ++i) indices[i] = i;
     vertex_raw_ = nullptr;
     if (l.through && between_on_) {
         if (between_replay_) between_move_flat(vertices.data(), decoded);
@@ -1496,7 +1523,12 @@ void Ge::bind_texture() {
     const bool hd = gl_ != nullptr && !in_vram && hd_textures().ready();
     const int font_scale = hd && HdFont::shape(format, width, height, buf_width) ? std::max(2, gl_->render_scale()) : 0;
     auto found = textures_.find(key);
-    if (found != textures_.end() && found->second.frame == texture_epoch_ && found->second.font_scale == font_scale &&
+    // Between two frames a frame is drawn again whose textures were looked at when it was drawn itself.  What is in
+    // memory now is the same, or already belongs to the next one.
+    const auto looked_at = [this](const CachedTexture &t) {
+        return t.frame == texture_epoch_ || (between_replay_ && t.frame - between_cur_.epoch <= texture_epoch_ - between_cur_.epoch);
+    };
+    if (found != textures_.end() && looked_at(found->second) && found->second.font_scale == font_scale &&
         found->second.hd_checked == hd && (!in_vram || found->second.vram_generation == stamp)) {
         texture_ = &found->second;
         return;
@@ -2149,6 +2181,7 @@ constexpr float kBetweenRounding = 2.0f;
 constexpr std::size_t kBetweenAlike = 4096u;
 // 2D draws with more vertices than this are not kept (none seen: a screen of text is 2 to 4 a letter).
 constexpr std::uint32_t kBetweenFlatMost = 8192u;
+constexpr std::size_t kBetweenSolidMost = 1u << 16u; // vertices of 3D draws a frame keeps (3 MiB); a battle has 16,000
 
 template <std::size_t N>
 float between_diff(const std::array<float, N> &a, const std::array<float, N> &b, std::size_t from, std::size_t to) {
@@ -2302,6 +2335,7 @@ void Ge::end_frame() {
     between_at = 0.0f;
     if (!between_on_) return;
     std::swap(between_prev_, between_cur_);
+    between_cur_.solid.swap(between_prev_.solid); // of the frame before none are needed
     between_cur_.clear();
 }
 
@@ -2340,6 +2374,7 @@ void Ge::between_record(std::uint32_t type, std::uint32_t count) {
     d.through = layout_.through;
     d.bones = -1;
     d.flat = -1;
+    d.solid = -1;
     if (d.through && (regs_[kTextureEnable] & 1u) != 0u)
         d.texture = ((regs_[kTexAddr0] & 0xFFFFF0u) | ((regs_[kTexBufWidth0] & 0x0F0000u) << 8u)) | 1u;
     if (!d.through) {
@@ -2381,11 +2416,11 @@ int Ge::between_plan(std::uint32_t target) {
         const BetweenDraw &p = before.draws[static_cast<std::size_t>(i)];
         if (p.through && p.flat < 0) continue;
         const std::uint64_t key = p.through ? p.flat_placed : between_key(p.vaddr, p.vtype, p.prim, p.count);
-        std::int32_t &first = between_first_.try_emplace(key, -1).first->second;
+        std::int32_t &first = between_first_.get(key, -1);
         between_next_[static_cast<std::size_t>(i)] = first;
         first = i;
         if (!p.through) continue;
-        std::int32_t &loose = between_loose_.try_emplace(p.flat_picture, -1).first->second;
+        std::int32_t &loose = between_loose_.get(p.flat_picture, -1);
         between_loose_next_[static_cast<std::size_t>(i)] = loose;
         loose = i;
     }
@@ -2394,13 +2429,16 @@ int Ge::between_plan(std::uint32_t target) {
     };
     between_pair_.assign(now.draws.size(), -1);
     between_flat_moves_.assign(now.draws.size(), 0u);
+    between_flats_.clear();
+    for (std::size_t i = 0; i < now.draws.size(); ++i)
+        if (now.draws[i].through) between_flats_.push_back(static_cast<std::uint32_t>(i));
     // 2D draws that are just as they were, colours and all.
-    for (std::size_t i = 0; i < now.draws.size(); ++i) {
+    for (const std::size_t i : between_flats_) {
         const BetweenDraw &d = now.draws[i];
-        if (!d.through || d.flat < 0) continue;
-        const auto found = between_first_.find(d.flat_placed);
-        if (found == between_first_.end()) continue;
-        for (std::int32_t j = found->second; j >= 0; j = between_next_[static_cast<std::size_t>(j)]) {
+        if (d.flat < 0) continue;
+        const std::int32_t *found = between_first_.find(d.flat_placed);
+        if (found == nullptr) continue;
+        for (std::int32_t j = *found; j >= 0; j = between_next_[static_cast<std::size_t>(j)]) {
             const BetweenDraw &p = before.draws[static_cast<std::size_t>(j)];
             if (between_used_[static_cast<std::size_t>(j)] != 0 || !same_draw(p, d) || between_flat_colours(d, p) != 0.0f) continue;
             between_pair_[i] = j;
@@ -2419,7 +2457,8 @@ int Ge::between_plan(std::uint32_t target) {
     };
     between_alike_.clear();
     bool on_target = false, moved = false;
-    std::vector<std::uint32_t> view_uses(now.m43.size(), 0u);
+    std::vector<std::uint32_t> &view_uses = between_view_uses_;
+    view_uses.assign(now.m43.size(), 0u);
     for (std::size_t i = 0; i < now.draws.size(); ++i) {
         const BetweenDraw &d = now.draws[i];
         if (d.target == target) on_target = true;
@@ -2427,12 +2466,12 @@ int Ge::between_plan(std::uint32_t target) {
         else if (d.flat < 0) continue;
         if (between_pair_[i] >= 0) continue;
         const std::uint64_t key = d.through ? d.flat_placed : between_key(d.vaddr, d.vtype, d.prim, d.count);
-        const auto found = between_first_.find(key);
-        if (found == between_first_.end() || found->second < 0) continue;
+        std::int32_t *found = between_first_.find(key);
+        if (found == nullptr || *found < 0) continue;
         std::int32_t pair = -1;
         if (d.through) { // in its place with other colours: the nearest
             float nearest = 0.0f;
-            for (std::int32_t j = found->second; j >= 0; j = between_next_[static_cast<std::size_t>(j)]) {
+            for (std::int32_t j = *found; j >= 0; j = between_next_[static_cast<std::size_t>(j)]) {
                 const BetweenDraw &p = before.draws[static_cast<std::size_t>(j)];
                 if (between_used_[static_cast<std::size_t>(j)] != 0 || !same_draw(p, d)) continue;
                 const float off = between_flat_colours(d, p);
@@ -2442,8 +2481,8 @@ int Ge::between_plan(std::uint32_t target) {
             }
             if (pair < 0) continue;
         } else {
-            while (found->second >= 0 && used(found->second)) found->second = between_next_[static_cast<std::size_t>(found->second)];
-            for (std::int32_t j = found->second; j >= 0 && pair < 0; j = between_next_[static_cast<std::size_t>(j)]) {
+            while (*found >= 0 && used(*found)) *found = between_next_[static_cast<std::size_t>(*found)];
+            for (std::int32_t j = *found; j >= 0 && pair < 0; j = between_next_[static_cast<std::size_t>(j)]) {
                 const BetweenDraw &p = before.draws[static_cast<std::size_t>(j)];
                 if (!used(j) && same_draw(p, d) && p.vaddr == d.vaddr && in_its_place(d, p)) pair = j;
             }
@@ -2460,7 +2499,7 @@ int Ge::between_plan(std::uint32_t target) {
         while (to < between_alike_.size() && between_alike_[to].first == between_alike_[from].first) ++to;
         const BetweenDraw &like = now.draws[between_alike_[from].second];
         between_left_.clear();
-        for (std::int32_t j = between_first_.find(between_alike_[from].first)->second; j >= 0; j = between_next_[static_cast<std::size_t>(j)]) {
+        for (std::int32_t j = *between_first_.find(between_alike_[from].first); j >= 0; j = between_next_[static_cast<std::size_t>(j)]) {
             const BetweenDraw &p = before.draws[static_cast<std::size_t>(j)];
             if (!used(j) && same_draw(p, like) && p.vaddr == like.vaddr) between_left_.push_back(j);
         }
@@ -2497,20 +2536,20 @@ int Ge::between_plan(std::uint32_t target) {
     // picture that is left; every such pair is a vote for the move it would be.
     between_votes_.clear();
     between_tries_.clear();
-    for (std::size_t i = 0; i < now.draws.size(); ++i) {
+    for (const std::size_t i : between_flats_) {
         const BetweenDraw &d = now.draws[i];
-        if (!d.through || d.flat < 0 || between_pair_[i] >= 0) continue;
-        const auto found = between_loose_.find(d.flat_picture);
-        if (found == between_loose_.end()) continue;
+        if (d.flat < 0 || between_pair_[i] >= 0) continue;
+        const std::int32_t *found = between_loose_.find(d.flat_picture);
+        if (found == nullptr) continue;
         std::uint32_t tried = 0;
-        for (std::int32_t j = found->second; j >= 0 && tried < kBetweenTries; j = between_loose_next_[static_cast<std::size_t>(j)]) {
+        for (std::int32_t j = *found; j >= 0 && tried < kBetweenTries; j = between_loose_next_[static_cast<std::size_t>(j)]) {
             const BetweenDraw &p = before.draws[static_cast<std::size_t>(j)];
             if (between_used_[static_cast<std::size_t>(j)] != 0 || !same_draw(p, d)) continue;
             ++tried;
             BetweenTry go{static_cast<std::uint32_t>(i), j, 0.0f, 0.0f, 0.0f, 0u, false};
             const int change = between_flat_change(d, p, go.dx, go.dy, go.most, &go.recoloured);
             if (change == kFlatOther || go.most > (change == kFlatShape ? kBetweenFlat : kBetweenSlide)) continue;
-            ++between_votes_[between_vote(d.texture, go.dx, go.dy)];
+            ++between_votes_.get(between_vote(d.texture, go.dx, go.dy));
             between_tries_.push_back(go);
         }
     }
@@ -2519,8 +2558,8 @@ int Ge::between_plan(std::uint32_t target) {
         std::uint32_t votes = 0;
         for (int y = -1; y <= 1; ++y)
             for (int x = -1; x <= 1; ++x) {
-                const auto found = between_votes_.find(between_vote(texture, dx + static_cast<float>(x), dy + static_cast<float>(y)));
-                if (found != between_votes_.end()) votes += found->second;
+                const std::uint32_t *found = between_votes_.find(between_vote(texture, dx + static_cast<float>(x), dy + static_cast<float>(y)));
+                if (found != nullptr) votes += *found;
             }
         return votes;
     };
@@ -2543,39 +2582,39 @@ int Ge::between_plan(std::uint32_t target) {
     between_pictures_.clear();
     between_changes_.assign(now.draws.size(), BetweenChange{});
     for (const BetweenDraw &p : before.draws)
-        if (p.through && p.flat >= 0) ++between_pictures_[p.flat_picture];
-    for (std::size_t i = 0; i < now.draws.size(); ++i) {
+        if (p.through && p.flat >= 0) ++between_pictures_.get(p.flat_picture);
+    for (const std::size_t i : between_flats_) {
         const BetweenDraw &d = now.draws[i];
-        if (!d.through) continue;
-        ++between_crowds_[d.texture];
+        ++between_crowds_.get(d.texture);
         if (d.flat < 0) continue;
-        ++between_pictures_[d.flat_picture];
+        ++between_pictures_.get(d.flat_picture);
         if (between_pair_[i] < 0) continue;
         BetweenChange &c = between_changes_[i];
         c.change = between_flat_change(d, before.draws[static_cast<std::size_t>(between_pair_[i])], c.dx, c.dy, c.most);
-        if (c.change == kFlatSlid) ++between_votes_[between_vote(d.texture, c.dx, c.dy)];
+        if (c.change == kFlatSlid) ++between_votes_.get(between_vote(d.texture, c.dx, c.dy));
     }
     between_groups_.clear();
     between_group_at_.clear();
-    for (std::size_t i = 0; i < now.draws.size(); ++i) {
+    for (const std::size_t i : between_flats_) {
         const BetweenDraw &d = now.draws[i];
         BetweenChange &c = between_changes_[i];
-        if (c.change != kFlatSlid || between_crowds_[d.texture] < kBetweenCrowd) continue;
+        if (c.change != kFlatSlid || *between_crowds_.find(d.texture) < kBetweenCrowd) continue;
         // The group is named by the move most draws made among those a pixel from this one's.
         std::uint64_t name = 0u;
         std::uint32_t most = 0u;
         for (int y = -1; y <= 1; ++y)
             for (int x = -1; x <= 1; ++x) {
                 const std::uint64_t vote = between_vote(d.texture, c.dx + static_cast<float>(x), c.dy + static_cast<float>(y));
-                const auto found = between_votes_.find(vote);
-                if (found == between_votes_.end() || found->second < most || (found->second == most && vote > name)) continue;
-                most = found->second;
+                const std::uint32_t *found = between_votes_.find(vote);
+                if (found == nullptr || *found < most || (*found == most && vote > name)) continue;
+                most = *found;
                 name = vote;
             }
-        const auto [at, added] = between_group_at_.try_emplace(name, static_cast<std::uint32_t>(between_groups_.size()));
+        bool added = false;
+        const std::uint32_t at = between_group_at_.get(name, static_cast<std::uint32_t>(between_groups_.size()), &added);
         if (added) between_groups_.push_back(BetweenGroup{d.texture, 0u, 0u, c.dx, c.dy, 1.0e9f, 1.0e9f, -1.0e9f, -1.0e9f});
-        c.group = static_cast<std::int32_t>(at->second);
-        BetweenGroup &g = between_groups_[at->second];
+        c.group = static_cast<std::int32_t>(at);
+        BetweenGroup &g = between_groups_[at];
         ++g.draws;
         const BetweenFrame::Flat *v = now.flat.data() + d.flat;
         for (std::uint32_t k = 0; k < d.flat_count; ++k) {
@@ -2608,9 +2647,10 @@ int Ge::between_plan(std::uint32_t target) {
     // that slid in a group themselves (the lines of a list that folds up cross each other),
     // unless that group is the larger and they were drawn next to this one: then this group
     // is a few letters of their line gone astray.
-    for (std::size_t i = 0; i < now.draws.size() && !between_groups_.empty(); ++i) {
+    for (const std::size_t i : between_flats_) {
+        if (between_groups_.empty()) break;
         const BetweenDraw &d = now.draws[i];
-        if (!d.through || d.flat < 0 || d.flat_count == 0u || d.texture == 0u || between_crowds_[d.texture] < kBetweenCrowd) continue;
+        if (d.flat < 0 || d.flat_count == 0u || d.texture == 0u || *between_crowds_.find(d.texture) < kBetweenCrowd) continue;
         const BetweenChange &c = between_changes_[i];
         if (between_pair_[i] >= 0 && (c.change == kFlatSame || c.change == kFlatColour)) continue;
         const std::uint32_t own = between_pair_[i] >= 0 && c.group >= 0 ? between_groups_[static_cast<std::size_t>(c.group)].draws : 0u;
@@ -2645,16 +2685,16 @@ int Ge::between_plan(std::uint32_t target) {
         for (std::size_t k = 0; k < between_groups_.size(); ++k) {
             if (between_groups_[k].texture == 0u || !with_its_line(between_groups_[k])) continue;
             const std::int32_t group = static_cast<std::int32_t>(k);
-            for (std::size_t i = 0; i < now.draws.size(); ++i) {
+            for (const std::size_t i : between_flats_) {
                 const BetweenDraw &d = now.draws[i];
                 BetweenGroup &g = between_groups_[k];
-                if (!d.through || d.texture != g.texture || d.flat < 0 || d.flat_count == 0u) continue;
+                if (d.texture != g.texture || d.flat < 0 || d.flat_count == 0u) continue;
                 const std::int32_t own = between_changes_[i].group;
                 if (own >= 0 && (own == group || with_its_line(between_groups_[static_cast<std::size_t>(own)]))) continue;
                 if (!beside_in_now(i, group)) continue;
-                const auto found = between_loose_.find(d.flat_picture);
-                if (found == between_loose_.end()) continue;
-                for (std::int32_t j = found->second; j >= 0; j = between_loose_next_[static_cast<std::size_t>(j)]) {
+                const std::int32_t *found = between_loose_.find(d.flat_picture);
+                if (found == nullptr) continue;
+                for (std::int32_t j = *found; j >= 0; j = between_loose_next_[static_cast<std::size_t>(j)]) {
                     const BetweenDraw &p = before.draws[static_cast<std::size_t>(j)];
                     const std::int32_t taker = between_used_[static_cast<std::size_t>(j)] - 1;
                     const std::int32_t takers = taker >= 0 ? between_changes_[static_cast<std::size_t>(taker)].group : -1;
@@ -2698,23 +2738,24 @@ int Ge::between_plan(std::uint32_t target) {
     // The moves that are taken for certain: those of groups whose line came along, and of pieces with a texture of their own.
     between_votes_.clear();
     for (BetweenGroup &g : between_groups_)
-        if (with_its_line(g)) ++between_votes_[between_vote(kBetweenAnyTexture, g.dx, g.dy)];
-    for (std::size_t i = 0; i < now.draws.size(); ++i) {
+        if (with_its_line(g)) ++between_votes_.get(between_vote(kBetweenAnyTexture, g.dx, g.dy));
+    for (const std::size_t i : between_flats_) {
         const BetweenChange &c = between_changes_[i];
         if (c.change == kFlatSlid && c.group < 0 && c.most <= kBetweenSlide && now.draws[i].texture != 0u)
-            ++between_votes_[between_vote(kBetweenAnyTexture, c.dx, c.dy)];
+            ++between_votes_.get(between_vote(kBetweenAnyTexture, c.dx, c.dy));
     }
-    for (std::size_t i = 0; i < now.draws.size(); ++i) {
+    for (std::size_t i = 0; i < now.draws.size() && !moved; ++i) {
         if (between_pair_[i] < 0) continue;
         const BetweenDraw &d = now.draws[i], &p = before.draws[static_cast<std::size_t>(between_pair_[i])];
-        if (!d.through) {
-            if (!moved)
-                moved = before.m43[p.world] != now.m43[d.world] || before.m43[p.view] != now.m43[d.view] ||
-                        before.m43[p.tgen] != now.m43[d.tgen] || before.m44[p.proj] != now.m44[d.proj] ||
-                        (d.bones >= 0 && p.bones >= 0 &&
-                         before.bones[static_cast<std::size_t>(p.bones)] != now.bones[static_cast<std::size_t>(d.bones)]);
-            continue;
-        }
+        if (!d.through)
+            moved = before.m43[p.world] != now.m43[d.world] || before.m43[p.view] != now.m43[d.view] ||
+                    before.m43[p.tgen] != now.m43[d.tgen] || before.m44[p.proj] != now.m44[d.proj] ||
+                    (d.bones >= 0 && p.bones >= 0 &&
+                     before.bones[static_cast<std::size_t>(p.bones)] != now.bones[static_cast<std::size_t>(d.bones)]);
+    }
+    for (const std::size_t i : between_flats_) {
+        if (between_pair_[i] < 0) continue;
+        const BetweenDraw &d = now.draws[i];
         const BetweenChange &c = between_changes_[i];
         bool between = c.change == kFlatColour || (c.change == kFlatShape && c.most <= kBetweenFlat);
         if (c.change == kFlatSlid && c.most <= kBetweenSlide) {
@@ -2723,7 +2764,7 @@ int Ge::between_plan(std::uint32_t target) {
                 // With its line, or the way a line or a piece went (a tab's frame with its text)...
                 between = votes_near(kBetweenAnyTexture, c.dx, c.dy) != 0u;
                 // ...or alone, a short way: a piece no other draw shows (a cursor), or one without a texture.
-                if (!between && c.most <= kBetweenFlat) between = d.texture == 0u || between_pictures_[d.flat_picture] == 2u;
+                if (!between && c.most <= kBetweenFlat) between = d.texture == 0u || *between_pictures_.find(d.flat_picture) == 2u;
             }
         }
         if (between) {
@@ -2850,6 +2891,27 @@ void Ge::between_record_flat(const ClipVertex *vertices, std::uint32_t count) {
     }
     d.flat_picture = picture;
     d.flat_placed = picture ^ (placed * 0x9E3779B97F4A7C15ull);
+}
+
+Ge::BetweenFrame::Solid *Ge::between_record_solid(std::uint32_t count) {
+    BetweenFrame &f = between_cur_;
+    if (f.draws.empty() || f.solid_used + count > kBetweenSolidMost) return nullptr;
+    if (f.solid.size() < f.solid_used + count) f.solid.resize(std::max(f.solid.size() * 2u, f.solid_used + count));
+    BetweenDraw &d = f.draws.back(); // noted by between_record as this draw began
+    d.solid = static_cast<std::int32_t>(f.solid_used);
+    d.solid_count = count;
+    f.solid_used += count;
+    return f.solid.data() + d.solid;
+}
+
+const Ge::BetweenFrame::Solid *Ge::between_known_solid(std::uint32_t count) const {
+    if (between_current_ < 0) return nullptr;
+    const BetweenFrame &f = between_cur_;
+    const BetweenDraw &d = f.draws[static_cast<std::size_t>(between_current_)];
+    if (d.solid < 0 || d.solid_count != count || world_ != f.m43[d.world]) return nullptr;
+    if (layout_.weight != 0u && (d.bones < 0 || bones_ != f.bones[static_cast<std::size_t>(d.bones)])) return nullptr;
+    if ((regs_[kTexMapMode] & 3u) == 1u && tgen_ != f.m43[d.tgen]) return nullptr; // its texture coordinates go by that matrix
+    return f.solid.data() + d.solid;
 }
 
 float Ge::between_flat_colours(const BetweenDraw &now, const BetweenDraw &before) const {

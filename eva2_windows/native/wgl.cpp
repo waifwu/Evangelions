@@ -53,6 +53,7 @@ namespace gl {
 #undef glGetShaderiv
 #undef glGetUniformLocation
 #undef glLinkProgram
+#undef glMapBufferRange
 #undef glSamplerParameteri
 #undef glShaderSource
 #undef glUniform1f
@@ -61,6 +62,7 @@ namespace gl {
 #undef glUniform2i
 #undef glUniform3f
 #undef glUniform4f
+#undef glUnmapBuffer
 #undef glUseProgram
 #undef glVertexAttribPointer
 #define EVA2_ONE(type, name) type name = nullptr;
@@ -179,6 +181,17 @@ bool wgl::swap() {
     SwapBuffers(g_dc);
     static int turn = 0;
     return g_reset == nullptr || ++turn % 32 != 0 || g_reset() == GL_NO_ERROR;
+}
+
+double wgl::rest_until(double at_ms) {
+    static const HANDLE timer = CreateWaitableTimerExW(nullptr, nullptr, CREATE_WAITABLE_TIMER_HIGH_RESOLUTION, TIMER_ALL_ACCESS);
+    const double began = now_ms(), left = at_ms - began;
+    if (timer == nullptr || left <= 0.0) return 0.0;
+    LARGE_INTEGER due;
+    due.QuadPart = -static_cast<LONGLONG>(left * 1e4);
+    if (!SetWaitableTimer(timer, &due, 0, nullptr, nullptr, FALSE)) return 0.0;
+    WaitForSingleObject(timer, 20);
+    return now_ms() - began;
 }
 
 // ---- The display's refreshes ----

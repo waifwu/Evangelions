@@ -6,11 +6,13 @@
 #include "webfs.hpp"
 
 #include <algorithm>
+#include <chrono>
 #include <cstdio>
 #include <cstring>
 #include <filesystem>
 #include <fstream>
 #include <random>
+#include <thread>
 
 namespace fs = std::filesystem;
 static int g_wrong = 0;
@@ -22,6 +24,21 @@ static std::vector<std::uint8_t> original(const fs::path &path) {
     std::vector<std::uint8_t> bytes(fs::file_size(path));
     std::ifstream(path, std::ios::binary).read(reinterpret_cast<char *>(bytes.data()), static_cast<std::streamsize>(bytes.size()));
     return bytes;
+}
+
+namespace pspweb { void webfs_native_poll(WebFs &); }
+// As the kernel does it: what is not there within the frame's 4 ms is asked for, and copied in a later frame when it has come.
+static bool read(pspweb::WebFs &disc, const pspweb::WebFile &file, std::uint64_t from, std::size_t size, std::uint8_t *to) {
+    const auto length = static_cast<std::uint32_t>(size);
+    pspweb::webfs_native_poll(disc); // a new frame
+    if (disc.read_cached(file, from, length, to)) return true;
+    bool told = false, there = false;
+    disc.fetch(file, from, length, [&](bool ok) { told = true, there = ok && disc.read_cached(file, from, length, to); });
+    while (!told) {
+        std::this_thread::sleep_for(std::chrono::microseconds(200));
+        pspweb::webfs_native_poll(disc);
+    }
+    return there;
 }
 
 int main(int argc, char **argv) {
@@ -53,11 +70,11 @@ int main(int argc, char **argv) {
         const auto want = original(changed ? root / "japanese" / name : entry.path());
         own += changed;
         std::vector<std::uint8_t> got(want.size());
-        if (file->size != want.size() || !disc.read_cached(*file, 0, static_cast<std::uint32_t>(want.size()), got.data()) || got != want) wrong("different", name);
+        if (file->size != want.size() || !read(disc, *file, 0, want.size(), got.data()) || got != want) wrong("different", name);
         for (int i = 0; i < 4 && !want.empty(); ++i, ++reads) { // pieces, up to the very end
             const std::size_t from = i == 0 ? want.size() - 1 : random() % want.size();
             const std::size_t size = std::min<std::size_t>(want.size() - from, 1 + random() % 300000);
-            if (!disc.read_cached(*file, from, static_cast<std::uint32_t>(size), got.data()) || std::memcmp(got.data(), want.data() + from, size) != 0) wrong("different piece", name);
+            if (!read(disc, *file, from, size, got.data()) || std::memcmp(got.data(), want.data() + from, size) != 0) wrong("different piece", name);
         }
         if (disc.read_cached(*file, want.size(), 1, got.data())) wrong("reads beyond the end", name);
         bytes += want.size();

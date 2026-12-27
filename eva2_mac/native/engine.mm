@@ -3,6 +3,7 @@
 #include "app.hpp"
 #include "audio.hpp"
 #include "desk.hpp"
+#include "even_spacing.hpp"
 #include "options.hpp"
 #include "picture_queue.hpp"
 #include "platform_files.hpp"
@@ -40,6 +41,7 @@
 #include <iostream>
 #include <mutex>
 #include <optional>
+#include <thread>
 #include <utility>
 
 #ifndef EGL_PLATFORM_ANGLE_TYPE_METAL_ANGLE
@@ -272,10 +274,12 @@ void open_window(CAMetalLayer *layer) {
 
 struct BlackWatch {
     int left = 0;
+    bool due = false; // the last picture has been copied, but not looked at yet
     std::uint32_t turn = 0;
     std::atomic<std::uint32_t> found{0};
     void start(int pictures) {
         left = std::clamp(pictures, 0, 200);
+        due = false;
         found.store(++turn << 8u);
     }
     void add(std::uint32_t of, bool black) {
@@ -296,8 +300,10 @@ struct Wanted { // a picture for the tests
 };
 
 std::atomic<int> g_leave_out{0}; // pictures, to empty the display's queue (picture_queue.hpp)
+std::atomic<double> g_rested{0}; // ms that the graphics thread has waited to hand a picture over (even_spacing.hpp)
 
-void present(float between, Wanted wanted = {}) {
+// `hand_over_at`: not before then by now_ms(); 0: as soon as it is finished
+void present(float between, Wanted wanted = {}, double hand_over_at = 0) {
     const auto &d = g.kernel->display();
     auto &worker = g.kernel->ge_worker();
     static bool gap = false; // the last one was left out
@@ -321,7 +327,7 @@ void present(float between, Wanted wanted = {}) {
         if (request == 0u) request = ++g_between.requests * 2u;
         g_between.state.store(request);
     }
-    worker.post([&worker, fb = d.framebuffer, back = d.previous, stride = d.stride, format = d.format, between, request, wanted, after_gap = std::exchange(gap, false)] {
+    worker.post([&worker, fb = d.framebuffer, back = d.previous, stride = d.stride, format = d.format, between, request, wanted, hand_over_at, after_gap = std::exchange(gap, false)] {
         g_shown.waiting.fetch_sub(1);
         Window &s = g_window;
         auto *gl = s.gl.get();
@@ -372,6 +378,13 @@ void present(float between, Wanted wanted = {}) {
                 glPixelStorei(GL_PACK_ALIGNMENT, 1);
                 glReadPixels(0, 0, std::min(wanted.w, width), std::min(wanted.h, height), GL_RGBA, GL_UNSIGNED_BYTE, wanted.rgba);
             }
+            double rested = 0;
+            if (hand_over_at > 0) {
+                glFlush(); // the graphics card goes on meanwhile
+                rested = std::max(hand_over_at - now_ms(), 0.0);
+                if (rested > 0) std::this_thread::sleep_for(std::chrono::duration<double, std::milli>(rested));
+                g_rested.store(g_rested.load() + rested);
+            }
             const double began = now_ms();
             if (!eglSwapBuffers(s.display, s.surface)) {
                 const EGLint error = eglGetError();
@@ -383,7 +396,7 @@ void present(float between, Wanted wanted = {}) {
             if (wanted.rgba == nullptr) {
                 static PictureQueue queue;
                 static const bool say = std::getenv("EVA2_SPEED") != nullptr;
-                if (const int leave_out = queue.shown(ended - asked_at, ended, after_gap); leave_out > 0) {
+                if (const int leave_out = queue.shown(ended - asked_at - rested, ended, after_gap); leave_out > 0) {
                     g_leave_out.store(leave_out);
                     if (say) std::cout << "[graphics] leaving out " << leave_out << " pictures\n";
                 }
@@ -406,13 +419,18 @@ void show_again() {
 
 bool step(double budget_ms) {
     auto &kernel = *g.kernel;
+    // A picture is looked at when the next frame begins: by then the GPU has drawn and copied it, and nothing waits.
+    if (std::exchange(g_black.due, false))
+        kernel.ge_worker().post([turn = g_black.turn] {
+            if (auto *gl = g_window.gl.get()) g_black.add(turn, gl->looked_black());
+        });
     const bool running = kernel.frame(budget_ms);
     const auto &d = kernel.display();
-    const bool look = g_black.left > 0;
-    kernel.ge_worker().post([look, turn = g_black.turn, fb = d.framebuffer, stride = d.stride, format = d.format] {
+    const bool look = g_black.due = g_black.left > 0;
+    kernel.ge_worker().post([look, fb = d.framebuffer, stride = d.stride, format = d.format] {
         if (auto *gl = g_window.gl.get()) {
             gl->next_frame();
-            if (look) g_black.add(turn, gl->black_picture(fb, stride, format));
+            if (look) gl->look_at_picture(fb, stride, format);
         }
     });
     if (look) --g_black.left;
@@ -515,7 +533,10 @@ void measure(double game, double graphics, int frames) {
     g_line = line;
 }
 
-void on_refresh(double refresh_at_ms) {
+// `ago_ms`: how long the refresh is past; `fastest_ms`: the shortest time from one to the next that this display has. The link asks for 60 a
+// second, but a display of 120 may go on with those for something else on the screen.
+void on_refresh(double refresh_at_ms, double ago_ms, double fastest_ms) {
+    const double refresh_was = now_ms() - ago_ms;
     if (!g.active || g.stage == Stage::Stopped) return;
     if (g.stage == Stage::Starting) {
         const double until = now_ms() + 12.0;
@@ -551,8 +572,9 @@ void on_refresh(double refresh_at_ms) {
     }
     flips_last = flips;
     submissions_last = submissions;
-    if (g_has_window) present(between);
-    const double busy = worker.busy_ms(), waited = kernel.ge_wait_ms();
+    const double after = handed_over_after(fastest_ms, g.asked || g.controls->at_once());
+    if (g_has_window) present(between, {}, after > 0 ? refresh_was + after : 0);
+    const double busy = worker.busy_ms() - g_rested.load(), waited = kernel.ge_wait_ms();
     measure(now_ms() - began - (waited - wait_last), busy - busy_last, due);
     busy_last = busy;
     wait_last = waited;
@@ -670,7 +692,7 @@ const Guest &guest_for_tests() { return g.guest; } // tests/peek.mm
 @interface Eva2Refresh : NSObject
 @end
 @implementation Eva2Refresh
-- (void)refresh:(CADisplayLink *)link { eva2::on_refresh(link.timestamp * 1000.0); }
+- (void)refresh:(CADisplayLink *)link { eva2::on_refresh(link.timestamp * 1000.0, (CACurrentMediaTime() - link.timestamp) * 1000.0, link.duration * 1000.0); }
 @end
 
 // ---- From the app's main thread ----

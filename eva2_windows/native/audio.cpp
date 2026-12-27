@@ -23,8 +23,11 @@ constexpr double kGameRate = 44100.0;
 constexpr std::uint32_t kPspFrame = 735;  // samples in 1/60 s
 constexpr std::uint32_t kRoom = 1u << 14; // 0.37 s
 // How much sound is kept waiting. It starts with three PSP frames, gives back half a frame after every five quiet
-// seconds, and takes one more whenever it has run out.
-constexpr std::uint32_t kLeast = kPspFrame * 2, kMost = kPspFrame * 6, kFirst = kPspFrame * 3;
+// seconds, and takes one more whenever it has run out. Below two frames (33 ms), down to 25 ms, it goes only if in those
+// five seconds so much was left at the worst moment that some would still have been. Where it runs out down there all the
+// same, two frames are the least from then on.
+constexpr std::uint32_t kUsual = kPspFrame * 2, kLeast = kUsual - kPspFrame / 2, kMost = kPspFrame * 6, kFirst = kPspFrame * 3;
+constexpr std::uint32_t kSpare = 220; // 5 ms
 
 // One thread writes and one reads, so two counters are all the locking there is.
 std::array<std::int16_t, kRoom * 2> g_ring;
@@ -34,7 +37,8 @@ std::atomic<std::uint32_t> g_underruns{0}, g_target{kFirst};
 std::atomic<bool> g_muted{false};
 
 // Only the thread that plays uses these.
-std::uint32_t g_least = kLeast; // more on a device that takes more at once
+std::uint32_t g_usual = kUsual; // more on a device that takes more at once, and g_least is the same then
+std::uint32_t g_least = kLeast, g_low = kRoom; // the least that is ever kept, and what was left at the worst moment lately
 double g_at = 0.0, g_drift = 0.0, g_steady = 0.0;
 bool g_primed = false;
 float g_volume = 0.0f;
@@ -61,9 +65,11 @@ void fill(float *out, std::uint32_t frames) {
         if (g_primed && written - read < 4u) {
             g_primed = false;
             g_underruns.fetch_add(1, std::memory_order_relaxed);
-            target = std::min(std::max(kMost, g_least), target + kPspFrame);
+            if (target < g_usual) g_least = target = g_usual;
+            else target = std::min(std::max(kMost, g_usual), target + kPspFrame);
             g_target.store(target, std::memory_order_relaxed);
             g_steady = g_drift = 0.0;
+            g_low = kRoom;
         }
         g_volume += std::clamp((g_primed ? wanted : 0.0f) - g_volume, -0.004f, 0.004f); // no clicks
         if (!g_primed) {
@@ -82,9 +88,13 @@ void fill(float *out, std::uint32_t frames) {
         read += whole;
     }
     g_read.store(read, std::memory_order_release);
+    if (g_primed) g_low = std::min(g_low, written - read);
     if (g_primed && (g_steady += frames) >= kGameRate * 5.0) {
+        if (target > g_usual) target = std::max(g_usual, target - kPspFrame / 2);
+        else if (g_low >= kPspFrame / 2 + kSpare) target = std::max(g_least, target - kPspFrame / 2);
+        g_target.store(target, std::memory_order_relaxed);
         g_steady = 0.0;
-        g_target.store(std::max(g_least, target - std::min(target, kPspFrame / 2)), std::memory_order_relaxed);
+        g_low = kRoom;
     }
 }
 
@@ -158,12 +168,16 @@ End play(IMMDeviceEnumerator *all, Watch &watch, HRESULT &why) {
     // until the next frame, or it would run out of sound whenever the queue has become short again.
     REFERENCE_TIME period = 0; // in units of 0.1 us
     client->GetDevicePeriod(&period, nullptr);
-    const std::uint32_t at_once = room >= kLeast ? room : std::min(room, static_cast<std::uint32_t>(static_cast<double>(period) * kGameRate * 1e-7));
-    g_least = std::clamp(at_once + kPspFrame, kLeast, kRoom / 2u);
-    g_target.store(std::max(g_target.load(std::memory_order_relaxed), g_least), std::memory_order_relaxed);
+    const std::uint32_t at_once = room >= kUsual ? room : std::min(room, static_cast<std::uint32_t>(static_cast<double>(period) * kGameRate * 1e-7));
+    const std::uint32_t before = g_usual;
+    g_usual = std::clamp(at_once + kPspFrame, kUsual, kRoom / 2u);
+    if (g_usual > kUsual) g_least = g_usual;
+    else if (before > kUsual) g_least = kLeast;
+    g_target.store(std::max(g_target.load(std::memory_order_relaxed), g_usual), std::memory_order_relaxed);
     // What came while nobody took any, in a pause or without a device, is old by now.
     g_read.store(g_written.load(std::memory_order_acquire), std::memory_order_release);
     g_at = g_drift = g_steady = 0.0;
+    g_low = kRoom;
     g_primed = false;
     g_volume = 0.0f;
     // Some versions of Windows 10 do not signal the event when they convert the sound as well, so it is not relied on.

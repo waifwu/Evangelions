@@ -21,6 +21,7 @@ It needs an Apple silicon Mac with macOS 14 or later. Everything is in the app (
 | `native/desk.cpp` | Mouse, keys and gamepad, after `../eva2_psp/web/controls.js`. It builds on the Android app's reading of the screens. |
 | `native/audio.cpp` | Sound. The queue is that of the Android app. |
 | `native/picture_queue.hpp` | Finds out whether pictures are queued before the display. |
+| `native/even_spacing.hpp` | When a finished picture is handed to a display of 118 Hz and more. |
 | `native/eva2.h` | All that the Swift side can call, and what the engine calls back. |
 | `app/` | Swift: window, menus, settings, messages, list of saves, gamepads. |
 | `third_party/angle/` | OpenGL ES on Metal. The two libraries are copies of those in the Chrome that Playwright keeps in `~/Library/Caches/ms-playwright/chromium_headless_shell-1234`; nothing was downloaded. Its licence is in the app. |
@@ -58,7 +59,7 @@ The app does not put a new version in its own place for the same reason. `update
       cmake --build build/native --target compare
       build/native/compare "$PWD/build/game" "$PWD/../eva2_psp/web" <empty folder> <frames> <seed> [0 first keys | 1 other keys]
 
-- `tests/sound.cpp`: the sound's queue without a loudspeaker, and that nothing old is heard when the sound starts again. Until 26 December 2026, 14:00, the Mac
+- `tests/sound.cpp`: the sound's queue without a loudspeaker, how far its reserve goes down on made-up devices, and that nothing old is heard when the sound starts again. Until 26 December 2026, 14:00, the Mac
   kept what waited: 33 ms after a pause, which only went on where it had stopped, but up to 0.37 s of old sound if no device had opened for a while (`forget()` in `native/audio.cpp`).
 - `tests/Script.swift`: `tools/build_app.sh test` makes a second app with settings of its own that plays a file of commands
   with real window events: `tools/try.sh <commands> <folder for saves>`. It stays behind all windows. `room` and `town` walk
@@ -106,3 +107,10 @@ the updater against releases with and without a file for the Mac.
 
 The app and disk image of 13:18 that day have all of this and the repairs for even pictures ("Even pictures" in `../eva2_psp/README.md`): `compare.cpp` 1,800 frames without a difference, and a walk
 through the room and the town in the test app at 60 pictures a second without a gap in the sound. A real change to fullscreen was not tried with it.
+
+New in the app and disk image of 26 December 2026, 16:55 ("Smoother motion" in `../eva2_psp/README.md`): the disc is read by a thread of its own, the room camera has 10 and 4 degrees, and on
+displays of 118 Hz and more pictures come evenly. The changed files were compiled, nothing more: this Mac has 60 Hz.
+Also in it ("Quicker answers" there): the sound's reserve goes down to 25 ms where the device allows it, pictures do not wait for a refresh in timing checks, and circle and triangle count as soon
+as a walk ends.
+Tested with that build: in the test app from the title to Shinji's room, circle and triangle four pictures after a walk, and on to the map, in English and Japanese, at 59 to 60 pictures a second with one gap in the sound in 135
+seconds; `compare.cpp` 1,500 frames without a difference; the app in the disk image is the same as `build/Evangelion 2.app`, and its program and sharp pictures are the project's. The finished app itself was not started.

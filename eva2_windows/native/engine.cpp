@@ -3,6 +3,7 @@
 #include "app.hpp"
 #include "audio.hpp"
 #include "desk.hpp"
+#include "even_spacing.hpp"
 #include "layers.hpp"
 #include "options.hpp"
 #include "picture_queue.hpp"
@@ -127,6 +128,7 @@ void raise(std::atomic<double> &most, double value) {
     for (double was = most.load(std::memory_order_relaxed); value > was && !most.compare_exchange_weak(was, value, std::memory_order_relaxed);) {}
 }
 
+std::atomic<double> g_rested{0}; // ms that the graphics thread has waited to hand a picture over (even_spacing.hpp)
 struct Measured {
     double since = 0, busy = 0;          // when it began, and what the graphics have worked since
     double busy_last = 0, wait_last = 0; // the sums of the graphics thread and the kernel at the last refresh
@@ -136,7 +138,7 @@ struct Measured {
 // Begins anew. The time of a pause belongs to no speed.
 void measure_again() {
     auto &worker = g.kernel->ge_worker();
-    g_measured = {now_ms(), 0.0, worker.busy_ms(), g.kernel->ge_wait_ms(), audio::stats().underruns};
+    g_measured = {now_ms(), 0.0, worker.busy_ms() - g_rested.load(), g.kernel->ge_wait_ms(), audio::stats().underruns};
     for (auto *one : {&g_speed.game, &g_speed.game_worst, &g_speed.between_worst, &g_speed.late_worst}) one->store(0.0);
     for (auto *one : {&g_speed.pictures, &g_speed.frames}) one->store(0);
 }
@@ -187,10 +189,12 @@ void stop_with(const std::string &reason) {
 
 struct BlackWatch {
     int left = 0;
+    bool due = false; // the last picture has been copied, but not looked at yet
     std::uint32_t turn = 0;
     std::atomic<std::uint32_t> found{0};
     void start(int pictures) {
         left = std::clamp(pictures, 0, 200);
+        due = false;
         found.store(++turn << 8u);
     }
     void add(std::uint32_t of, bool black) {
@@ -212,8 +216,8 @@ struct Wanted { // a picture for the tests
 
 std::atomic<int> g_leave_out{0}; // pictures, to empty the display's queue (picture_queue.hpp)
 
-// `must`: whatever else is on its way, as perhaps none follows
-void present(float between, bool must = false, Wanted wanted = {}) {
+// `must`: whatever else is on its way, as perhaps none follows; `hand_over_at`: not before then by now_ms(), 0: as soon as it is finished
+void present(float between, bool must = false, Wanted wanted = {}, double hand_over_at = 0) {
     const auto &d = g.kernel->display();
     auto &worker = g.kernel->ge_worker();
     static bool gap = false; // the last one was left out
@@ -239,7 +243,7 @@ void present(float between, bool must = false, Wanted wanted = {}) {
         if (request == 0u) request = ++g_between.requests * 2u;
         g_between.state.store(request);
     }
-    worker.post([&worker, fb = d.framebuffer, back = d.previous, stride = d.stride, format = d.format, between, must, request, wanted, after_gap = std::exchange(gap, false)] {
+    worker.post([&worker, fb = d.framebuffer, back = d.previous, stride = d.stride, format = d.format, between, must, request, wanted, hand_over_at, after_gap = std::exchange(gap, false)] {
         g_shown.waiting.fetch_sub(1);
         if (must && wanted.rgba == nullptr) g_shown.will_be = false;
         Window &s = g_window;
@@ -290,6 +294,12 @@ void present(float between, bool must = false, Wanted wanted = {}) {
             glPixelStorei(GL_PACK_ALIGNMENT, 1);
             glReadPixels(0, 0, std::min(wanted.w, width), std::min(wanted.h, height), GL_RGBA, GL_UNSIGNED_BYTE, wanted.rgba);
         }
+        double rested = 0;
+        if (hand_over_at > 0) {
+            glFlush(); // the graphics card goes on meanwhile
+            rested = wgl::rest_until(hand_over_at);
+            g_rested.store(g_rested.load() + rested);
+        }
         const double began = now_ms();
         if (!wgl::swap() && !g_lost.exchange(true))
             post([] { stop_with("Windows has reset the graphics, and the game’s picture is lost with them. What you have saved is still there."); });
@@ -298,7 +308,7 @@ void present(float between, bool must = false, Wanted wanted = {}) {
         if (wanted.rgba == nullptr) {
             static PictureQueue queue;
             static const bool say = std::getenv("EVA2_SPEED") != nullptr;
-            if (const int leave_out = queue.shown(ended - asked_at, ended, after_gap); leave_out > 0) {
+            if (const int leave_out = queue.shown(ended - asked_at - rested, ended, after_gap); leave_out > 0) {
                 g_leave_out.store(leave_out);
                 if (say) std::cout << "[graphics] leaving out " << leave_out << " pictures\n";
             }
@@ -323,13 +333,18 @@ void show_again() {
 
 bool step(double budget_ms) {
     auto &kernel = *g.kernel;
+    // A picture is looked at when the next frame begins: by then the GPU has drawn and copied it, and nothing waits.
+    if (std::exchange(g_black.due, false))
+        kernel.ge_worker().post([turn = g_black.turn] {
+            if (auto *gl = g_window.gl.get()) g_black.add(turn, gl->looked_black());
+        });
     const bool running = kernel.frame(budget_ms);
     const auto &d = kernel.display();
-    const bool look = g_black.left > 0;
-    kernel.ge_worker().post([look, turn = g_black.turn, fb = d.framebuffer, stride = d.stride, format = d.format] {
+    const bool look = g_black.due = g_black.left > 0;
+    kernel.ge_worker().post([look, fb = d.framebuffer, stride = d.stride, format = d.format] {
         if (auto *gl = g_window.gl.get()) {
             gl->next_frame();
-            if (look) g_black.add(turn, gl->black_picture(fb, stride, format));
+            if (look) gl->look_at_picture(fb, stride, format);
         }
     });
     if (look) --g_black.left;
@@ -481,8 +496,9 @@ void on_refresh(double refresh_at_ms) {
     }
     flips_last = flips;
     submissions_last = submissions;
-    present(between);
-    const double busy = worker.busy_ms(), waited = kernel.ge_wait_ms();
+    const double after = handed_over_after(g.pacer.refresh_ms(), g.asked || g.controls->at_once());
+    present(between, false, {}, after > 0 ? refresh_at_ms + after : 0);
+    const double busy = worker.busy_ms() - g_rested.load(), waited = kernel.ge_wait_ms();
     measure(now_ms() - began - (waited - g_measured.wait_last), busy - g_measured.busy_last, due);
     g_measured.busy_last = busy;
     g_measured.wait_last = waited;

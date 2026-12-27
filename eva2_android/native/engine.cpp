@@ -371,10 +371,12 @@ void watch_graphics_chip() {
 
 struct BlackWatch {
     int left = 0;
+    bool due = false; // the last picture has been copied, but not looked at yet
     std::uint32_t turn = 0;
     std::atomic<std::uint32_t> found{0};
     void start(int pictures) {
         left = std::clamp(pictures, 0, 200);
+        due = false;
         found.store(++turn << 8u);
     }
     void add(std::uint32_t of, bool black) {
@@ -393,7 +395,7 @@ bool same(const std::vector<Overlay::Instance> &a, const std::vector<Overlay::In
     return a.size() == b.size() && (a.empty() || std::memcmp(a.data(), b.data(), a.size() * sizeof a[0]) == 0);
 }
 
-// `asked_ns`: the refresh of the display this is asked for in. `lead_ns`: how much later it is to be seen.
+// `asked_ns`: the refresh of the display this is asked for in. `lead_ns`: how much later it is to be seen; 0: as soon as it is finished.
 // `must`: whatever else is on its way, as perhaps none follows.
 void present(float between, std::int64_t asked_ns, std::int64_t lead_ns, bool must = false) {
     const auto &d = g.kernel->display();
@@ -490,13 +492,18 @@ void show_again() {
 
 bool step(double budget_ms) {
     auto &kernel = *g.kernel;
+    // A picture is looked at when the next frame begins: by then the GPU has drawn and copied it, and nothing waits.
+    if (std::exchange(g_black.due, false))
+        kernel.ge_worker().post([turn = g_black.turn] {
+            if (auto *gl = g_screen.gl.get()) g_black.add(turn, gl->looked_black());
+        });
     const bool running = kernel.frame(budget_ms);
     const auto &d = kernel.display();
-    const bool look = g_black.left > 0;
-    kernel.ge_worker().post([look, turn = g_black.turn, fb = d.framebuffer, stride = d.stride, format = d.format] {
+    const bool look = g_black.due = g_black.left > 0;
+    kernel.ge_worker().post([look, fb = d.framebuffer, stride = d.stride, format = d.format] {
         if (auto *gl = g_screen.gl.get()) {
             gl->next_frame();
-            if (look) g_black.add(turn, gl->black_picture(fb, stride, format));
+            if (look) gl->look_at_picture(fb, stride, format);
         }
     });
     if (look) --g_black.left;
@@ -671,7 +678,9 @@ void on_refresh(std::int64_t frame_ns) {
     // so that a hair's difference between two clocks does not make it three. The 23 ms are no whole number of refreshes
     // at 60, 72, 75, 90, 120, 144 or 165 Hz: with 25, three at 120 Hz, the measured length decided between three and four.
     const double refresh = g.pacer.refresh_ms() > 0 ? g.pacer.refresh_ms() : pspweb::FramePacer::kFrameMs;
-    const double lead = (std::ceil(23.0 / refresh) - 0.5) * refresh;
+    // In a menu and in a timing check the answer to a finger counts for more than even steps from picture to picture: nothing is said
+    // there, and Android shows the picture at the first refresh after it is finished.
+    const double lead = g.asked || g.controls->at_once() ? 0.0 : (std::ceil(23.0 / refresh) - 0.5) * refresh;
     if (g_has_window) present(between, frame_ns, static_cast<std::int64_t>(lead * 1e6));
     const double busy = worker.busy_ms(), waited = kernel.ge_wait_ms();
     const double game = now_ms() - began - (waited - g_speed.wait_last), graphics = busy - g_speed.busy_last;

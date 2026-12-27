@@ -1,4 +1,4 @@
-# Neon Genesis Evangelion 2: Another Cases, master edition
+# Neon Genesis Evangelion 2: Master Edition
 
 The PSP game *Evangelion 2: Another Cases* in English, recompiled to run in a browser and as an app for the Mac, Windows
 and Android. Two scenarios and other material that only the PS2 version had are in it as well.

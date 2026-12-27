@@ -99,6 +99,26 @@ def put_entry(path, name, picture):
     open(path, 'wb').write(nge.har_write(h))
 
 
+EDITION = {'title.har': ('title12.hpt', 'title13.hpt'), 'staff.har': ('staff18.hpt',), 'save.har': ('ls00.png', 'lsyy.png')}
+
+
+def put_edition(top, titles):
+    """the pictures that say "master edition" (tools/master_edition.py) into the folder with PSP_GAME"""
+    import nge
+    read = lambda name: open(os.path.join(titles, name), 'rb').read()
+    for archive, names in EDITION.items():
+        path = os.path.join(top, 'PSP_GAME', 'USRDIR', 'game', archive)
+        for name in names:
+            if name.endswith('.hpt'):
+                put_entry(path, name, read(name))
+                continue
+            har = nge.har_read(open(path, 'rb').read())
+            nge.har_put(har, name, read(name))
+            open(path, 'wb').write(nge.har_write(har))
+    for name in ('ICON0', 'PIC1'):
+        shutil.copyfile(os.path.join(titles, name + '.png'), os.path.join(top, 'PSP_GAME', name + '.PNG'))
+
+
 class Same(dict):
     """what add_scenarios.opening() looks the English up in: every line stays as it is"""
     def get(self, key, other=None):
@@ -126,6 +146,7 @@ def disc(psp, ps2, titles, root):
         shutil.copyfile(os.path.join(psp, U, 'game', name), os.path.join(game, name))
     a.save_icons(os.path.join(game, 'save.har'), titles)
     a.end_titles(os.path.join(game, 'staff.har'), titles)
+    put_edition(out, titles)
     buttons, = csv.DictReader(open(os.path.join(BUILD, 'button_pictures', 'list.csv'), encoding='utf-8-sig'))
     where, name, _ = buttons['stored_in'].split('|')
     assert where == 'game/cmnbtn.har'

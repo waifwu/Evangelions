@@ -60,6 +60,14 @@ Built again on 26 December 2026 at 13:20 with the repairs for even pictures ("Ev
 displays, queues and panels right. Its normal sound device ran dry twice in 12 seconds, although `audio.cpp` is as it was. This was under the Wine 7.7 of Apple's Game Porting Toolkit, not Wine 11: there a
 refresh is told 8 to 37 ms after the last, so the display counts as 85 to 111 Hz, with the count of before as well. A walk through Shinji's room ran at full speed.
 
+New in the installer of 26 December 2026, 16:56 ("Smoother motion" in `../eva2_psp/README.md`): the disc is read by a thread of its own, the room camera has 10 and 4 degrees, and on
+displays of 118 Hz and more pictures come evenly (`../eva2_mac/native/even_spacing.hpp`, `rest_until` in `wgl.cpp`). The changed files were compiled, and `parts.cpp` tests the rule for the spacing.
+Also in it ("Quicker answers" there): the sound's reserve goes down to 25 ms where the device allows it, pictures do not wait for a refresh in timing checks, and circle and triangle count as soon
+as a walk ends.
+Tested with that build under Wine 7.7: from the start to Shinji's room, circle and triangle four pictures after a walk, and on to the map, in English and Japanese; `parts.cpp` 76 right, none wrong; all 2,071 files in the two packs are the
+project's. One of five such walks did not reach the map within its 110 seconds, though the game ran on at full speed; the same script arrived in 35 to 38 seconds twice afterwards, and why it did not that once is not known. The sound has a
+gap every 15 to 20 seconds under this Wine, with the sound code of before as well (4 gaps against 5 in 77 seconds, side by side). When the time limit of `tools/try.sh` ends the game, Wine's services can keep it waiting: write to a file then.
+
 **Not tried: a real Windows PC**, a real gamepad (`gamepads.cpp` ran with made-up ones), the sound by ear, the pages and questions of the installer
 (it ran silently), a processor without SSE4.2, displays with more than 60 Hz, battles.
 

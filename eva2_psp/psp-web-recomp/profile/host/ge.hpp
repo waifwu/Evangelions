@@ -8,6 +8,8 @@
 #include "ge_gl.hpp"
 #include "psprecomp/guest_memory.hpp"
 
+#include "round_table.hpp"
+
 #include <array>
 #include <cstdint>
 #include <functional>
@@ -126,7 +128,8 @@ private:
     void load_clut();
 
     void compute_layout();
-    void decode_vertex(std::uint32_t address, ClipVertex &out) const;
+    // `placed`: where the vertex is in the world goes there too, if the draw is lit.
+    void decode_vertex(std::uint32_t address, ClipVertex &out, float *placed = nullptr) const;
     [[nodiscard]] Vertex to_screen(const ClipVertex &cv) const;
     void light_vertex(const float pos[3], const float normal[3], float color[4], float specular[3]) const;
 
@@ -305,6 +308,9 @@ private:
         std::uint32_t flat_count;
         // ...and what names the picture it draws (kind and texture coordinates), and that picture in its place.
         std::uint64_t flat_picture, flat_placed;
+        // 3D draws: where the frame keeps the draw's vertices, placed and lit (-1: not kept).
+        std::int32_t solid;
+        std::uint32_t solid_count;
     };
     // Everything a display list goes by that is not in guest memory.
     struct BetweenState {
@@ -325,11 +331,15 @@ private:
         std::vector<std::array<std::array<float, 12>, 8>> bones;
         std::vector<std::pair<std::uint32_t, std::uint32_t>> runs; // run_list calls: start, stall
         BetweenState start;                                         // the state before the first of them
+        std::uint32_t epoch{};                                      // ...and texture_epoch_ then
         struct Flat { float x, y, u, v, r, g, b, a; };              // a vertex of a 2D draw
         std::vector<Flat> flat;
+        struct Solid { float x, y, z, u, v, r, g, b, a, sr, sg, sb; }; // a vertex of a 3D draw in the world, the rest as in ClipVertex
+        std::vector<Solid> solid;                                      // the first solid_used of them; stays as large as it was
+        std::size_t solid_used{};
         bool copied{}; // a block transfer was part of the frame: lists alone do not draw it again
         std::vector<std::array<std::uint32_t, 3>> targets; // the buffers drawn into: offset in VRAM, stride, format
-        void clear() { draws.clear(); m43.clear(); m44.clear(); bones.clear(); runs.clear(); flat.clear(); targets.clear(); copied = false; }
+        void clear() { draws.clear(); m43.clear(); m44.clear(); bones.clear(); runs.clear(); flat.clear(); targets.clear(); solid_used = 0; copied = false; }
     };
     [[nodiscard]] BetweenState between_state() const;
     void between_apply(const BetweenState &state);
@@ -343,6 +353,10 @@ private:
     // 2D draws: keeps the vertices just decoded (recording), or moves them (drawing again).
     void between_record_flat(const ClipVertex *vertices, std::uint32_t count);
     void between_move_flat(ClipVertex *vertices, std::uint32_t count);
+    // 3D draws: room for the vertices about to be decoded (recording), or those kept when the frame was drawn, if this
+    // draw is still where it was then (drawing again).  Null: none.
+    [[nodiscard]] BetweenFrame::Solid *between_record_solid(std::uint32_t count);
+    [[nodiscard]] const BetweenFrame::Solid *between_known_solid(std::uint32_t count) const;
     // How a 2D draw differs from its counterpart: not the same picture, the same in the same
     // place and colours, other colours only, moved as a whole by (dx, dy), or changed in shape
     // (`most`: the furthest a vertex went).
@@ -360,19 +374,20 @@ private:
     float between_t_{0.5f};
     std::uint32_t between_index_{};
     BetweenFrame between_cur_, between_prev_;
+    std::vector<std::uint32_t> between_flats_; // the 2D draws of the frame, in their order
     std::vector<std::int32_t> between_pair_; // for each draw of the frame: its counterpart before, or -1
-    std::unordered_map<std::uint64_t, std::int32_t> between_first_; // key of a draw -> first one before that may be unused
+    RoundTable<std::int32_t> between_first_; // key of a draw -> first one before that may be unused
     std::vector<std::int32_t> between_next_;                        // ...and the next with the same key
-    std::unordered_map<std::uint64_t, std::int32_t> between_loose_; // the same for 2D draws, by their picture
+    RoundTable<std::int32_t> between_loose_; // the same for 2D draws, by their picture
     std::vector<std::int32_t> between_loose_next_;
     std::vector<std::int32_t> between_used_;                        // draws of the frame before: 1 + the draw they are the counterpart of, or 0
     std::vector<std::pair<std::uint64_t, std::uint32_t>> between_alike_; // 3D draws that moved: key, draw
     std::vector<std::int32_t> between_left_;                           // the draws before that are left for those of one key
     struct BetweenNear { float apart; std::uint32_t now; std::int32_t before; };
     std::vector<BetweenNear> between_nears_;
-    std::unordered_map<std::uint32_t, std::uint32_t> between_crowds_;   // texture -> 2D draws from it in the frame
-    std::unordered_map<std::uint64_t, std::uint32_t> between_pictures_; // picture -> 2D draws of it in the two frames
-    std::unordered_map<std::uint64_t, std::uint32_t> between_votes_;    // texture and whole-pixel move -> pairs that make it
+    RoundTable<std::uint32_t> between_crowds_;   // texture -> 2D draws from it in the frame
+    RoundTable<std::uint32_t> between_pictures_; // picture -> 2D draws of it in the two frames
+    RoundTable<std::uint32_t> between_votes_;    // texture and whole-pixel move -> pairs that make it
     struct BetweenTry {                                              // a 2D draw and one before that it may be
         std::uint32_t now;
         std::int32_t before;
@@ -391,7 +406,8 @@ private:
         float dx, dy, x0, y0, x1, y1;
     };
     std::vector<BetweenGroup> between_groups_;
-    std::unordered_map<std::uint64_t, std::uint32_t> between_group_at_;
+    RoundTable<std::uint32_t> between_group_at_;
+    std::vector<std::uint32_t> between_view_uses_; // for each matrix of the frame: 3D draws it is the camera of
     BetweenStats between_stats_{};
 
     Stats stats_{};

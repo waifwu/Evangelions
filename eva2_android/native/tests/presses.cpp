@@ -70,6 +70,15 @@ int main() {
           presses += out.buttons == O && !was; was = out.buttons == O;
       }
       check(presses == 2, "a gamepad's taps in two frames running are two presses"); }
+    { Game g; Screen timing; timing.id = Screen::Id::Timing; Screen strike; strike.id = Screen::Id::Strike; const Screen other;
+      g.play(list(1)); const bool menu = g.c.at_once();
+      g.play(room()); const bool walking = g.c.at_once();
+      bool timed = true;
+      for (const Screen &s : {timing, strike}) for (int i = 0; i < 60; ++i) { g.play(i % 20 == 0 ? s : other); timed &= g.c.at_once(); }
+      g.play(room()); const bool after = g.c.at_once();
+      g.play(timing); int on = 0;
+      while (g.c.at_once() && on < 100) { g.play(other); ++on; }
+      check(menu && !walking && timed && !after && on == 30, "pictures are shown at once in menus and timing checks, not while walking"); }
     std::cout << wrong << " wrong\n";
     return wrong != 0;
 }

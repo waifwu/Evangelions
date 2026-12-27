@@ -127,8 +127,10 @@ public:
     // Draws the displayed framebuffer into `out_fbo` (0 = the canvas).
     void present(std::uint32_t fb_address, std::uint32_t stride, std::uint32_t format,
                  GLuint out_fbo, int out_width, int out_height);
-    // Whether nothing but black is in the displayed framebuffer.  Waits for the GPU and reads the picture back.
-    bool black_picture(std::uint32_t fb_address, std::uint32_t stride, std::uint32_t format);
+    // Whether nothing but black is in the displayed framebuffer, asked in two steps so that nothing waits for the GPU:
+    // the first has it copy the picture as soon as it is drawn, the second, a frame later, looks at the copy.
+    void look_at_picture(std::uint32_t fb_address, std::uint32_t stride, std::uint32_t format);
+    bool looked_black(); // false too if there was no picture to look at
     [[nodiscard]] static bool is_black(const std::uint8_t *rgba, std::size_t pixels);
     void next_frame() {
         ++frame_;
@@ -143,9 +145,9 @@ public:
     void evict_hd(bool on_screen_too = false) noexcept;
     // Carries both out.  On the thread that draws, with its context current; only needed while no frames are drawn.
     void trim_hd();
-    // For a picture between two frames (see ge.cpp): keeps a copy of the colours of the
-    // surface at `fb_address` so that it can be drawn over, and puts them back.
-    // Keeps what is in a buffer (colour, depth and stencil) so that it can be drawn over and put back.
+    // For a picture between two frames (see ge.cpp): keeps what is in the buffer at `fb_address` (colour, depth and
+    // stencil) so that it can be drawn over and put back.  Nothing is copied for it: the buffer's own textures are laid
+    // aside and spare ones take their place, and what was in it is copied there only once a draw needs it (fetch_kept).
     // `more`: besides those kept already; otherwise those are forgotten first.  False: there is no such buffer.
     bool keep_picture(std::uint32_t fb_address, std::uint32_t stride, std::uint32_t format, bool more = false);
     // Puts every kept buffer back as it was.
@@ -205,6 +207,10 @@ private:
         Rect gpu_dirty;  // drawn by the GPU since the last download to VRAM
         Rect content;    // everything the GPU has drawn
         bool alive{true};
+        // While a picture between frames is drawn: the parts (kColour, kDepth) of this surface whose pixels are still
+        // only in kept_[kept_at], not in its own textures yet.
+        unsigned awaited{};
+        std::size_t kept_at{};
         std::uint64_t last_draw{};  // draw sequence of the newest batch drawn into it
         std::uint64_t pixels{};     // another number after every change to `color`, unlike any other surface's
         // Holds a much smaller copy of another surface.  Games make those to blur with,
@@ -257,8 +263,20 @@ private:
         int width{}, height{};
     };
     std::array<WaitingPicture, kWaitingPlaces> waiting_;
+    GLuint look_buffer_{};
+    std::size_t look_room_{}, look_pixels_{}; // of the buffer, in bytes; of the picture in it that was not looked at yet
     std::vector<KeptPicture> kept_; // textures stay for the next time; the first kept_count_ hold a buffer
     std::size_t kept_count_{};
+    static constexpr unsigned kColour = 1u, kDepth = 2u; // parts of a surface; the stencil goes with the depth
+    // Copies what `parts` of a surface held when it was kept into its own textures, if that has not been done yet.
+    // Has to come before anything reads those pixels or changes only some of them.
+    void fetch_kept(Surface &s, unsigned parts);
+    // The same for the pending batch, which is about to be drawn into `s`: nothing it is sure to cover is copied.
+    void fetch_kept_under_batch(Surface &s, int ox, int oy);
+    // The pixels the pending batch covers without a gap, if it is made of upright rectangles side by side; else empty.
+    [[nodiscard]] Rect batch_covers() const;
+    // Puts the textures of a surface and of a kept picture in each other's place.
+    static void exchange(Surface &s, KeptPicture &k);
 
     [[nodiscard]] static std::uint32_t bpp_of(std::uint32_t format) { return format == 3u ? 4u : 2u; }
     [[nodiscard]] std::uint32_t row_bytes(const Surface &s) const { return s.stride * bpp_of(s.format); }
@@ -275,10 +293,10 @@ private:
         return s.z_offset + static_cast<std::uint32_t>(std::max(s.content.y1 + 1 - s.z_oy, 0)) * s.z_stride * 2u;
     }
     // Draws `window` of a surface's depth, coloured by the palette of the current state, into depth_picture_.
-    void colour_depth(const Surface &from, const Rect &window);
+    void colour_depth(Surface &from, const Rect &window);
     void pixels_changed(Surface &s) { s.pixels = ++pixel_changes_; }
     // Averages `window` of a surface down to PSP size in small_picture_, unless that still holds it.
-    void shrink(const Surface &from, Rect window);
+    void shrink(Surface &from, Rect window);
     // What the pending batch can sample of `from`, where its texture starts at (ox, oy).
     [[nodiscard]] Rect batch_texels(const Surface &from, int ox, int oy) const;
     // Texels per pixel of the pending batch, on the axis where that is lower.

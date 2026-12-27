@@ -265,7 +265,8 @@ class Items:
         self.within = {}
 
     def piece(self, path, n):
-        return [self.place[path] * 2048 + n] if path in self.place else []
+        # none where the file has become shorter since the recording in routes.json
+        return [self.place[path] * 2048 + n] if path in self.place and n * PIECE < max(1, self.files[self.place[path]][2]) else []
 
     def pieces(self, path):
         return [x for n in range(-(-self.files[self.place[path]][2] // PIECE)) for x in self.piece(path, n)] if path in self.place else []

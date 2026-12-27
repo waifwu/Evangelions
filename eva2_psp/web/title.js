@@ -101,7 +101,7 @@ const titleScreen = (() => {
   // of 8 is clear inside and solid outside, where the last pixel is brighter than the colour itself.
   const sheet = find('ring');
   const pen = sheet.getContext('2d');
-  let view = {x:0, y:0, u:1, v:1, ratio:1};
+  let view = {x:0, y:0, u:1, v:1, ratio:1, wide:0, high:0};
   function ring(x, y) {
     if (!still.matches) rings.push({x, y, since:performance.now()});
   }
@@ -111,8 +111,8 @@ const titleScreen = (() => {
     pen.setTransform(view.u * view.ratio, 0, 0, view.v * view.ratio, view.x * view.ratio, view.y * view.ratio);
     rings = rings.filter(({x, y, since:start}) => {
       const r = 16 + 8 * frames(now, start);
-      const across = Math.max(x + view.x / view.u, (innerWidth - view.x) / view.u - x);
-      const down = Math.max(y + view.y / view.v, (innerHeight - view.y) / view.v - y);
+      const across = Math.max(x + view.x / view.u, (view.wide - view.x) / view.u - x);
+      const down = Math.max(y + view.y / view.v, (view.high - view.y) / view.v - y);
       if (r - 8 > Math.hypot(across, down)) return false;
       const band = pen.createRadialGradient(x, y, r - 7.5, x, y, r + 1);
       band.addColorStop(0, '#40a0f000');
@@ -229,8 +229,9 @@ const titleScreen = (() => {
   function busy() {
     return rings.length || scene !== 'menu' && performance.now() - since < 100 * FRAME;
   }
+  let seen = true;         // not when the page is scrolled down to what lies under the title
   function moving() {
-    return !gate.hidden && !document.hidden &&
+    return !gate.hidden && !document.hidden && seen &&
       (busy() || !still.matches && !paused && !document.querySelector('dialog[open]'));
   }
   function tick(now) {
@@ -247,20 +248,24 @@ const titleScreen = (() => {
   function wake() {
     if (!request) request = requestAnimationFrame(tick);
   }
+  function measure(canvas, width, height) {
+    if (canvas.width !== width) canvas.width = width; // setting it empties the canvas, even to what it is
+    if (canvas.height !== height) canvas.height = height;
+  }
   function resize() {
     if (gate.hidden) return;     // a hidden page has no size; menu() measures it
     layout = upright.matches ? TALL : WIDE;
-    const box = stage.getBoundingClientRect();
+    const box = stage.getBoundingClientRect(), all = gate.getBoundingClientRect();
     const ratio = Math.min(devicePixelRatio || 1, 2);
     // The page's own size: Safari changes innerHeight by itself while its bars move, and the smoke did not reach the top.
     const wide = gate.clientWidth, high = gate.clientHeight;
-    view = {x:box.left, y:box.top, u:box.width / layout.width, v:box.height / layout.height, ratio, wide, high};
-    sheet.width = Math.round(wide * ratio);
-    sheet.height = Math.round(high * ratio);
+    view = {x:box.left - all.left, y:box.top - all.top, u:box.width / layout.width, v:box.height / layout.height, ratio, wide, high};
+    measure(sheet, Math.round(wide * ratio), Math.round(high * ratio));
+    sheet.style.width = wide + 'px';
+    sheet.style.height = high + 'px';
     // The smoke is soft, so a big window does not need all its pixels.
     const soft = Math.min(ratio, 1600 / wide);
-    canvas.width = Math.round(wide * soft);
-    canvas.height = Math.round(high * soft);
+    measure(canvas, Math.round(wide * soft), Math.round(high * soft));
     tick(performance.now());
   }
   function enter(next, after, then) {
@@ -277,6 +282,10 @@ const titleScreen = (() => {
   shapes.observe(gate);
   shapes.observe(stage);
   still.addEventListener('change', wake);
+  new IntersectionObserver(entries => {
+    seen = entries.at(-1).isIntersecting;
+    if (moving()) wake();
+  }).observe(gate);
   // A panel or the game has gone. pose() sets hidden as well, so without the question this would never rest.
   new MutationObserver(() => {
     if (moving()) wake();

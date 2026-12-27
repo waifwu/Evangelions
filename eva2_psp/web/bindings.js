@@ -152,7 +152,7 @@
   // Keys that the browser or the system does not hand over.
   var KEPT = /^(CapsLock|Fn|FnLock|ContextMenu|F5|F11|F12|(Alt|Meta|OS)(Left|Right))$/;
 
-  // Fills .keys of a dialog with the actions, and its row of buttons with what explains and answers.
+  // Fills .keys of a dialog, or of a part of the page, with the actions, and its row of buttons with what explains and answers.
   function panel(dialog) {
     var list = dialog.querySelector('.keys'), foot = dialog.querySelector('.panel-actions'), close = foot.querySelector('button');
     var waiting = null; // { id, slot } while the next press is taken as the new input
@@ -226,7 +226,8 @@
       if (again) again.focus({ preventScroll: true });
       reset.textContent = t(undo ? 'Undo' : 'Defaults');
       reset.disabled = !undo && !changed();
-      reset.hidden = close.hidden = !!waiting;
+      reset.hidden = !!waiting;
+      if (close) close.hidden = !!waiting;
       leave.hidden = !waiting;
       remove.hidden = !waiting || waiting.slot >= bound[waiting.id].length;
     }

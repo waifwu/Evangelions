@@ -16,6 +16,10 @@ and it is never more than so many degrees behind: past that it goes along at the
 to the side (MOST) and for the tilt (MOST_TILT, less: with 7 a player who runs from a camera close by had the head at the upper
 edge).  Where the camera stands, and what the rooms show at rest, stay as they were.
 
+The ends were 7 and 3 until 26 December 2026.  A soft end (a pull that grows before it) and a weight for the place on the rail were
+worked out on the same four walks and not taken: more middling jumps and no fewer large ones, and no difference ("The room camera
+turns smoothly" in ../README.md).
+
 It points at the player at once, as before, when the picture changes anyway: after the block was cleared (another room), and
 when the camera or the player is more than CUT away from where they were a tick ago (another camera, a scene).
 
@@ -33,7 +37,7 @@ CODE, CODE_END = 0x1607c8, 0x160a68
 AIM = 0x68ee4                               # a0: the camera, a1: tilt, a2: turn, a3: roll; 65536 is a whole turn
 SITE = 0xb34a4                              # the one call of it that points the room camera at the player
 W = 0.6
-MOST, MOST_TILT = 7, 3                      # degrees
+MOST, MOST_TILT = 10, 4                     # degrees
 CUT = 0x3f80                                # upper half of 1.0; a walk is 0.19 a tick at most, the camera's own ways 0.18
 TILT, TURN, EYE, HEAD, KNOWN = 0x00, 0x08, 0x10, 0x18, 0x20      # {angle * 256, v}, the same, {x, z}, {x, z}, not 0: all this is of the last tick
 KEEP = round(256 / (1 + W) ** 2)

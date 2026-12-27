@@ -33,7 +33,7 @@
 namespace app {
 namespace {
 
-const wchar_t kTitle[] = L"Neon Genesis Evangelion 2 · Another Cases", kClass[] = L"Evangelion2Game";
+const wchar_t kTitle[] = L"Neon Genesis Evangelion 2 · Master Edition", kClass[] = L"Evangelion2Game";
 enum Item : UINT {
     kSettings = 100, kExport, kImport, kFolder, kBackToTitle, kQuit, kFullscreen, kSound, kSpeed, kUpdate, kAbout, kLanguage = 200, kScale = 300, kRate = 400
 };

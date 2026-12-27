@@ -72,7 +72,7 @@ In the browser, `?profile` shows per-frame timings in a corner of the picture an
 
 **The GE thread.** `sceGeListEnQueue` queues the list for the worker and returns; `sceGeListSync` and `sceGeDrawSync` block the guest thread, and while the guest waits the kernel lets real time pass instead of skipping ahead. The per-frame reset, presenting and resolution changes are queued too, so they stay in order with the lists. In the browser the main thread must not wait for the worker while it creates its WebGL context, because browsers need the main thread to answer during that step; the worker starts in the background and work queued meanwhile runs once it is ready.
 
-**Uploads.** Firefox re-validates a whole index buffer after any change to it, so each draw gets a small index buffer from a rotating pool. Vertex data is re-specified for every draw, which mobile drivers handle far better than writes into a buffer the GPU may still be reading.
+**Uploads.** Firefox re-validates a whole index buffer after any change to it, so each draw gets a small index buffer from a rotating pool. Vertex data is re-specified for every draw, which mobile drivers handle far better than writes into a buffer the GPU may still be reading. One ring buffer for a whole frame was tried on 26 December 2026: with ANGLE on Metal every write into it waited for the GPU, 28 ms a picture instead of 1.3.
 
 **Reverb.** `reverb.hpp` is the PlayStation's reverb, which the PSP's sound library took over with its presets. It runs at half the output rate in floating point, with a filter for the change of rate that the PSP leaves out. `scripts/test_reverb.cpp` compares it with the documented formula and with a recording of a real PSP.
 

@@ -664,6 +664,17 @@ def _(p, name):
 SUBTITLE = None                                            # the plain subtitle, old and new alpha, kept for its glowing copy
 
 
+EDITION = 'master edition', 'Georgia-Bold', (45.4, 226.8, 37.1, 9.5)    # the line in place of "another cases": word, font, left, right, baseline, capitals
+
+
+def edition(p):
+    """the lower line of the subtitle, between its two dashes"""
+    word, font, (x0, x1, base, cap) = EDITION
+    p.clear(41, 26, 232, p.h)
+    p.rows(41, 25, 232, 26, 39)                            # under the line of light, without the tops of h and t
+    p.text(word, x0, x1, base, cap, ((245, 252, 253), (12, 120, 190), 1.2, 2), 'left', font, (0, 24, p.w, p.h), spread=True)
+
+
 @picture('title12')
 def _(p, name):
     global SUBTITLE
@@ -673,6 +684,7 @@ def _(p, name):
         k = int(d)
         p.c[y] = c[k] * (1 - d + k) + c[k + 1] * (d - k)
     p.text('THE CREATED WORLD', 38, 236, 17.5, 11, ((245, 252, 253), (18, 96, 148), .9, 3), 'center', SERIF, (0, 0, p.w, 24), spread=True)
+    edition(p)
     SUBTITLE = c[..., 3] / 255, p.c[..., 3] / 255
 
 
@@ -682,10 +694,9 @@ def _(p, name):
     use = np.zeros(old.shape, bool)
     use[:40] = True
     s, k = glow_of(old, p.a[..., 3] / 255, use)
-    al = np.clip(k * blur(new, s), 0, 1) * 255
-    al = al[:27, :, None]
-    p.c[:27] = np.concatenate([np.repeat(al, 3, 2), al], 2)
-    p.words.append('THE CREATED WORLD')
+    al = np.clip(k * blur(new, s), 0, 1)[..., None] * 255
+    p.c[:] = np.repeat(al, 4, 2)
+    p.words += ['THE CREATED WORLD', EDITION[0]]
 
 
 # ------------------------------------------------------------------ back into the PSP's format

@@ -12,6 +12,7 @@ namespace wgl {
 bool open(void *window, std::string &why);
 void size(int &width, int &height); // of what the window shows; 0 while it is minimised
 bool swap();                        // false once the driver has been reset, and the pictures with it
+double rest_until(double at_ms);     // by now_ms(); returns how long that was. Before Windows 10 version 1803 no timer is exact enough: it does not wait
 } // namespace wgl
 
 struct Refresh {

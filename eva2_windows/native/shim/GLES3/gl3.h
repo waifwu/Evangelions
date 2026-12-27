@@ -26,9 +26,11 @@
     X(PFNGLGENBUFFERSPROC, glGenBuffers) X(PFNGLGENERATEMIPMAPPROC, glGenerateMipmap) X(PFNGLGENFRAMEBUFFERSPROC, glGenFramebuffers) \
     X(PFNGLGENSAMPLERSPROC, glGenSamplers) X(PFNGLGENVERTEXARRAYSPROC, glGenVertexArrays) X(PFNGLGETPROGRAMINFOLOGPROC, glGetProgramInfoLog) \
     X(PFNGLGETPROGRAMIVPROC, glGetProgramiv) X(PFNGLGETSHADERINFOLOGPROC, glGetShaderInfoLog) X(PFNGLGETSHADERIVPROC, glGetShaderiv) \
-    X(PFNGLGETUNIFORMLOCATIONPROC, glGetUniformLocation) X(PFNGLLINKPROGRAMPROC, glLinkProgram) X(PFNGLSAMPLERPARAMETERIPROC, glSamplerParameteri) \
+    X(PFNGLGETUNIFORMLOCATIONPROC, glGetUniformLocation) X(PFNGLLINKPROGRAMPROC, glLinkProgram) X(PFNGLMAPBUFFERRANGEPROC, glMapBufferRange) \
+    X(PFNGLSAMPLERPARAMETERIPROC, glSamplerParameteri) \
     X(PFNGLSHADERSOURCEPROC, glShaderSource) X(PFNGLUNIFORM1FPROC, glUniform1f) X(PFNGLUNIFORM1IPROC, glUniform1i) \
     X(PFNGLUNIFORM2FPROC, glUniform2f) X(PFNGLUNIFORM2IPROC, glUniform2i) X(PFNGLUNIFORM3FPROC, glUniform3f) X(PFNGLUNIFORM4FPROC, glUniform4f) \
+    X(PFNGLUNMAPBUFFERPROC, glUnmapBuffer) \
     X(PFNGLUSEPROGRAMPROC, glUseProgram) X(PFNGLVERTEXATTRIBPOINTERPROC, glVertexAttribPointer)
 
 namespace eva2::gl {
@@ -73,6 +75,7 @@ void shader_source(GLuint shader, GLsizei count, const GLchar *const *text, cons
 #define glGetShaderiv eva2::gl::glGetShaderiv
 #define glGetUniformLocation eva2::gl::glGetUniformLocation
 #define glLinkProgram eva2::gl::glLinkProgram
+#define glMapBufferRange eva2::gl::glMapBufferRange
 #define glSamplerParameteri eva2::gl::glSamplerParameteri
 #define glShaderSource eva2::gl::shader_source
 #define glUniform1f eva2::gl::glUniform1f
@@ -81,6 +84,7 @@ void shader_source(GLuint shader, GLsizei count, const GLchar *const *text, cons
 #define glUniform2i eva2::gl::glUniform2i
 #define glUniform3f eva2::gl::glUniform3f
 #define glUniform4f eva2::gl::glUniform4f
+#define glUnmapBuffer eva2::gl::glUnmapBuffer
 #define glUseProgram eva2::gl::glUseProgram
 #define glVertexAttribPointer eva2::gl::glVertexAttribPointer
 #define glClearDepthf(depth) glClearDepth(static_cast<double>(depth))

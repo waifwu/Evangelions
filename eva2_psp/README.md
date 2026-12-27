@@ -200,7 +200,8 @@ database (see "Keeping the saves: in the browser port"). Clearing all site data 
 next request: a walk from the start page into Shinji's room made 178 requests over 8 connections.
 
 The audio queue starts with about 83 ms of sound. Every ten seconds of uninterrupted playback
-reduces the target by one game frame to a minimum of 50 ms. A shortage adds a frame up to
+reduces the target by one game frame down to 50 ms. Since 26 December 2026 it goes on from there to 25 ms at the
+least, but only as far as the measured rest allows (see "Quicker answers"). A shortage adds a frame up to
 100 ms. Muting discards queued samples. The `?profile` display reports queued audio and the
 number of underruns. It does not measure the output device's own delay.
 
@@ -285,7 +286,7 @@ $P -I tools/end_titles.py build/drawn_pictures build/english_pictures build/scen
 # (see "Letter spacing"), the voiced lines (see "Voiced lines"), the key names (see "Key names in the
 # game's text"), the lists that go round (see "Lists that go round"), the captions (see "Captions: what
 # somebody is doing"), the columns (see "Cards with columns"), the shorter waits (see "Shorter waits"), the fight
-# against Tabris (`tools/old_map.py`), the smooth room camera (`tools/steady_camera.py`), pages without a recording of their own (`tools/voice_pages.py`), small
+# against Tabris (`tools/old_map.py`), the smooth room camera (`tools/steady_camera.py`), buttons that count as soon as a walk ends (`tools/stop_walk.py`), pages without a recording of their own (`tools/voice_pages.py`), small
 # faults (`tools/small_repairs.py`) and the start without company logos; writes root/EBOOT.BIN
 python3 -I tools/add_scenarios.py build/program/EBOOT.english.bin <PS2 disc> <pristine PSP disc> \
         psp-web-recomp/games/eva2psp/root build/scenarios/titles \
@@ -331,14 +332,14 @@ with `tools/japanese.py program`, which writes both programs, and then `./rebuil
 
 Open `http://localhost:8613/` or `http://localhost:8613/start.html` for the title screen, a copy of the PS2
 game's: any key, click or tap on the first screen opens the menu. There, use the arrow keys (or W and S) and
-Enter, or click a menu item. **Start Game** runs the opening, and the game gets ready behind it (see "Shorter waits"). The movie fills
+Enter, or click a menu item. The rest of the page lies under the title: see "One page". **Start Game** runs the opening, and the game gets ready behind it (see "Shorter waits"). The movie fills
 the window without the browser's player; **Skip opening** shows when the mouse moves, and it, Enter, Space, X or
 Esc goes straight to the game. On a computer or tablet neither goes to fullscreen by itself (since 25 December 2026): F and the buttons on the title and in the game do. On a phone
 **Start Game** does (since 26 December 2026), and turns the game sideways: see "Touch controls". Back leads to the menu again, and a reload starts the game
 again. In a window, a row of buttons above the picture holds the picture size, sound, fullscreen, copies of the saves as a
 ZIP file and the list of controls. **M** opens the same as a panel, with the frame rate, and is the way to it in fullscreen,
 which shows the picture alone.
-**How to Play** opens a 23-screen walkthrough: what is in the game, the first scenario, the first battle,
+**How to Play** is a 23-screen walkthrough: what is in the game, the first scenario, the first battle,
 daily life, and how to progress. Use the left and right arrows or Previous and Next to turn pages.
 **Reference** searches 37 topics: seven on the scenarios (how they open, who opens which, a list of all twenty,
 endings, Watch Mode, Secret Info, saving), taken from the program and its data, and the 30 English adaptations
@@ -382,7 +383,7 @@ window wider than 4:3 shows more of the smoke at the sides, and one taller than 
 (`TALL`). The word beside the small buttons is the other language. The three small buttons mute the sound (of the game too), stop the background and turn fullscreen on. A browser allows
 sound only after the first press, so the music starts with the menu. Reduced motion leaves out the drift, the
 blinking, the slides and the rings. It draws only while something on it moves and can be seen: not under the running game,
-behind a panel or with the background stopped. (Until 21 December 2026 it drew 60 pictures a second under the game too, and
+behind a panel, scrolled out of sight or with the background stopped. (Until 21 December 2026 it drew 60 pictures a second under the game too, and
 after every change of the window's size twice as many, three times as many and so on; `work/title/drawing.mjs` counts them.)
 **Downloads** offers the apps that lie in `downloads/` beside the page. Since 26 December 2026 the Windows installer is one of them (`eva2_windows/README.md`). The page asks for each file named in `start.html`
 (`Evangelion2.apk`, `Evangelion2.dmg`, `Evangelion2-Setup.exe`); one that is not there reads "Coming soon". `rebuild.sh` links the
@@ -393,8 +394,30 @@ The walkthrough uses captures from the English browser build (`web/guide/`, 966 
 A topic's body in that file is a list of paragraphs; an entry `{columns, rows}` becomes a table. `guide.js`,
 `title.js` and `start.js` share one set of names on the page: a `const` declared twice stops the whole menu.
 The rebuild script copies these files from `web/` beside the game.
-Since 26 December 2026 `guide.js` or `guide.ja.js` is loaded only when How to Play is opened, and only the one of the language in
+Since 26 December 2026 `guide.js` or `guide.ja.js` is loaded after the rest of the page, and only the one of the language in
 use; `topic()`, `lesson()` and `forFingers` are in `start.js` (`loadGuide()`).
+
+#### One page
+
+Since 26 December 2026 everything is on one page: the title fills the first screen (`100svh`, which stays the same while a phone's
+bars come and go), and under it follow How to Play, Controls, Downloads and Other Games, which were panels before. The commands of the
+menu and the small arrow at the foot scroll there; the bar stays at the top, marks where the page is and has Start Game too, which
+goes up to the title and starts as the command does. Esc, or cross on a gamepad, goes back up. `start.html#downloads` opens at the
+downloads. While the opening or the game runs, all of it is hidden with the title (`#gate[hidden]~*` in `start.css`).
+
+- The parts are `main>*` in `start.html`; `goTo()` and `toTitle()` in `start.js` move between them. A press does not change the
+  address: Back must lead from the game to the menu, and nowhere else.
+- On a window up to 700 px wide or 540 px high (`narrow`) the guide is as long as its lesson; on a larger one it is a box of its own.
+- On a touch screen Controls shows the panel for fingers, and "Mouse and keys" changes it for the other (`gameTouch.panel` with a
+  heading makes a part of the page instead of a dialog). In the game both are still panels.
+- Chrome marks the place in the bar itself (`scroll-target-group`, `:target-current`); for Safari and Firefox an
+  `IntersectionObserver` does it.
+- Downloads and Other Games together are as high as the window, so that Downloads can come up to the bar.
+- A pointer that lies still chooses no command while the page scrolls under it (`pointermove` in `start.js`).
+
+Checked in Chromium and WebKit without a window, 1280 x 800 and as a phone of 390 x 760: every command and link, the way back, the
+arrows, search, setting a key, Start Game from the bar, back from the game. Looked at from 320 to 1440 px, in both languages. Not on
+a real phone. The files as they were: `work/before_master_edition/web`.
 
 The game page (`psp-web-recomp/profile/web/shell.html`) is the picture on black with a row of buttons
 above it. `start.js` opens it
@@ -1481,7 +1504,7 @@ save icons and the disc's two pictures are plain PNG files; `put_pictures.py` ha
 
 | What | How | English |
 |---|---|---|
-| `ICON0.PNG`, `PIC1.PNG`, `ls00`, `lsyy` | The English logo and subtitle of the title screen, laid over the Japanese ones at the same size | NEON GENESIS, THE CREATED WORLD |
+| `ICON0.PNG`, `PIC1.PNG`, `ls00`, `lsyy` | The English logo and subtitle of the title screen, laid over the Japanese ones at the same size | NEON GENESIS, THE CREATED WORLD, master edition |
 | Save icons `ls01` to `ls18` | Scenario titles as on the episode cards. What the Japanese letters hid of the face comes from the portrait of the scenario screen the icon was made from; only for `ls05` there is none with that look, and its hair was filled in smoothly | ANGEL ATTACK to SHIBAMURATIC BALANCE |
 | `staff17` to `staff20` | White on blue glow like the other credits. Each name has its rectangle in the sheet's header; the names were sorted into the sheet anew and the rectangles moved | 31 staff names, roles, the production lines |
 | `c060105`, `c142702` | Lettering at the slant of the sign | METAPHYSICAL BIOLOGY LABORATORY NO. 1, Fuyutsuki; Toji Suzuhara |
@@ -1654,7 +1677,17 @@ redrawn with thin, hard outlines, without the soft glow and the grey between the
 enlarged ones blurry; at 1768 x 552 and 1096 x 184 they are 288 and 66 KB in the pack instead of 845 and 129. The part's
 name sorts last, so it wins over the older two in `words` and `sheets` at every join. Both are also there as PNG files.
 No script of the project makes this part, so do not delete it. The index from before is in `work/before_logo_swap`, with
-how to go back. `title13`, the white flash of the subtitle, is unchanged.
+how to go back.
+
+**"Master Edition".** Since 26 December 2026 the game says "master edition" where it said "another cases", in English and in
+Japanese: under the title (`title12`, and its white flash `title13`), on the save icons (`ls00`, `lsyy`), on the disc's own pictures
+(`ICON0.PNG`, `PIC1.PNG`) and in the credits (`staff18`), as well as in the title of the page and of the Mac's and the Windows window. The
+word, its font and place are `EDITION` in `tools/draw_menus.py` and `tools/draw_signs.py`. After a change there: `draw_menus.py` and
+`draw_signs.py` for those names, `build_hd_sheets.py` and `build_hd_words.py` for `title12 title13` and `staff18`,
+`tools/master_edition.py fine` for the part `z_logo`, `hd_pack.py`, `put_pictures.py in` for both folders, `tools/master_edition.py
+japanese <port root>`, `rebuild.sh`. In `pages_build/routes.json` the old keys of the three sharp pictures give way to the new ones.
+The names inside the apps that updates and saves depend on (`eva2.anothercases` and the like) stay.
+The pictures, packs and pages from before are in `work/before_master_edition`.
 
 How a word is redrawn. `tools/hd_lettering.py` sets it in the likely fonts at a high resolution, shrinks
 each try to the game's size and slides, stretches and tracks it until it lies on the game's own letters.
@@ -1925,7 +1958,7 @@ Checked:
   refresh. With the repaints replaced by a 120 Hz and a 144 Hz clock: 60 and 84 of them a second run nothing, 60 run one.
 - The room's picture is drawn 3.1 to 3.6 ms after the repaint begins (7.4 to 10.7 at most); with the timer loop put back
   for comparison, 4.4 to 5.0 ms (7.7 to 13.2 at most).
-- The sound queue holds 45 to 61 ms in the room with no dropouts.
+- The sound queue holds 45 to 61 ms in the room with no dropouts (about 31 on average since 26 December 2026).
 
 Left as it is:
 
@@ -1937,7 +1970,7 @@ Left as it is:
   finished picture is shown" below.)
 - Disc files still come in 256 KB pieces on first use. From the local server a piece takes about 1 ms. What the game itself
   waited at each file is shorter now (see "Shorter waits").
-- The game's own wait of about nine refreshes before it takes circle or triangle after a walk (`controls.js` presses again).
+- (Until 26 December 2026 the game took no circle or triangle for some nine refreshes after a walk; see "Quicker answers".)
 
 ### 60 pictures a second: in the browser port
 
@@ -1960,7 +1993,8 @@ How it works (`host/ge.cpp`, "Pictures between frames"):
   memory. Each 3D draw finds its counterpart in the frame before (one with the same vertex address,
   type, primitive and count; of several the one in the same place, else the nearest) and is drawn with every matrix halfway between the two. That picture is shown, and
   every buffer the frame drew into (the one it is in, and any it made a texture in or keeps for later frames) gets
-  its own colours, depth and stencil back before the game goes on (`GeGl::keep_picture`, `restore_picture`; a
+  its own colours, depth and stencil back before the game goes on (`GeGl::keep_picture`, `restore_picture`, without copying
+  since 26 December 2026: "Faster pictures"; a
   frame that drew into more than 8 buffers gets no picture between).
   So the screen shows frame, half-way picture, next frame. (Each of them is shown one refresh after it was asked for
   since 21 December 2026: "When a finished picture is shown" below.)
@@ -2142,10 +2176,10 @@ things were wrong:
 | Arms and legs of somebody who runs | Over the limit of 0.5 at some steps, so a leg was a frame ahead of the body. | The limit is 1.2 (0.5 to 0.8 was seen while running). |
 
 **The price is one refresh of delay** (16.7 ms at 60 Hz): every picture is shown one refresh later than it could be
-at best. Since 26 December 2026 menus do without it: `controls.js` says whether one is open (`menu` in what `frame()` returns), the page hands
+at best. Since 26 December 2026 menus do without it, and since that evening pulse checks and the two battles fought with circle at the right moment: `controls.js` says so (`atOnce` in what `frame()` returns), the page hands
 that on with `pspweb_show_at_once()`, and the picture goes on the canvas as soon as it is finished. From a key press to the picture that shows the
 cursor on its next row it took 64 ms on average before and 44 ms now (32 presses each, system menu in a room, headless Chrome at 60 Hz). Behind an open list 1 to 5 of 100
-pictures stay for two refreshes; walking is as even as before (0/659/0). The apps never had this delay. If the thread gets no refreshes from the browser (a hidden tab, `?threads=0`) pictures go on the canvas directly, as before.
+pictures stay for two refreshes; walking is as even as before (0/659/0). Mac and Windows never had this delay; Android had one of 25 ms in menus as well until that evening (see "Quicker answers"). If the thread gets no refreshes from the browser (a hidden tab, `?threads=0`) pictures go on the canvas directly, as before.
 
 Measured on 21 December 2026 in headless Chrome on an M2 (60 Hz, 3x), the same route through the living room of
 scenario 2 for 11 seconds, old and new build in turn, twice each, and once on the installed page:
@@ -2208,7 +2242,8 @@ player anew on every tick, rigidly, so the player stands still in the picture an
 behind: a step along a desk stopped the room for a frame, a step up tilted it by a degree at once, a turn changed its speed from one
 frame to the next. This is in the game's own code, so a PSP should show it too; that was not tried.
 
-Now the camera follows with a weight, about a ninth of a second behind the player, at most 7 degrees to the side and 3 in the tilt. So
+Now the camera follows with a weight, about a ninth of a second behind the player, at most 10 degrees to the side and 4 in the tilt (7 and 3 until
+26 December 2026: see the end of this section; the tables here are from before). So
 the player moves a little off their usual place in the picture while walking and is back there a moment after stopping. Another camera, another room
 or a scene is still shown at once. How strongly it is smoothed is my choice: `W`, `MOST` and `MOST_TILT` in the tool.
 The controls are as they were, as the game takes "up" from where camera and player stand, not from where the camera looks.
@@ -2230,13 +2265,30 @@ There the player's head may leave the picture, as it did before.
 In a small room it brings less. A walk through Shinji's bedroom with a hard turn about every 0.8 seconds, the camera 0.4 to 2.8 away, 709 frames, played
 in the app's engine on the Mac: jumps of more than 12 px went from 28 to 19, of more than 6 px stayed (38 and 39), and of more than 3 px
 rose from 66 to 88, as one large jump becomes several small ones. Worked out from the same walk, `MOST` = 12 would leave 9, 24 and 108, with the player
-up to 12 degrees off their place. Left at 7.
+up to 12 degrees off their place. Left at 7 then.
 
 Played after the change without a fault: the flat with its bedroom door, the way over the map to the school, the classroom, Rei's scenario, "Another World"
 and "Toji Again" from the start into their first rooms and a few steps there, and scenario 1 into the first battle. After a stop the camera is back at
 exactly 10 degrees beside the player within half a second. The routine was also run in a small MIPS interpreter over
-three recorded walks, across 0 degrees and for a half turn: within 0.012 degrees of the formula. The files as they were are in
-`work/before_steady_camera`. The Android app has it since its build of 25 December 2026, 19:50.
+three recorded walks, across 0 degrees and for a half turn: within 0.012 degrees of the formula. The Android app has it since its build of 25 December 2026, 19:50.
+
+**10 and 4 degrees since 26 December 2026.** A list the user brought said that the hard end switches the smoothing off in the middle of a walk, and that the camera's
+place on its rail is not smoothed. The first is true: 242 of 1,481 walking ticks were at the 7 degrees, 346 at the 3. Four walks through the bedroom and the living room
+(10,884 ticks, `work/camera_rules`) were recorded with the rigid camera and every rule worked out on them, since the way walked does not depend on where the camera looks:
+
+| Changes of the room's speed, four walks together | side > 3 px | > 6 | > 12 | tilt > 1.5 px | > 3 | > 6 |
+|---|---|---|---|---|---|---|
+| 7 and 3 degrees, hard end | 1,197 | 691 | 415 | 1,310 | 566 | 288 |
+| a soft end, 5 to 9 and 2 to 4 (suggested) | 1,266 | 727 | 402 | 1,333 | 622 | 286 |
+| the place on the rail damped as well (suggested) | 1,218 | 693 | 415 | 1,310 | 566 | 288 |
+| **10 and 4 degrees, hard end** | 1,222 | 647 | 357 | 1,299 | 548 | 256 |
+
+So a soft end only makes several middling jumps of a large one, also as a pull that grows with the distance (400 settings
+tried for the turn to the side, none better than the hard end in all numbers).
+The game eases the camera along its rail by itself. What helps is room: with 10 and 4 there are 14 and 11 % fewer large jumps. It is a small gain; three quarters of the
+large jumps come with the player less than one step from the camera, where it has to swing round. The player is up to 153 px from the middle of the picture instead of 128
+(its edge is at 240). In the eight worst moments of a walk the player is as much in the picture as before.
+The program itself, walked the same three ways, is within 0.003 degrees of the formula on 8,567 ticks. Two instructions differ in each of the two programs.
 
 ### Shorter waits: in the browser port
 
@@ -2282,7 +2334,7 @@ does not lose pictures by it; it starts about 0.1 s later than before.
 The 1,004 scene scripts hold 6,018 waits, and by the lists alone up to 2,400 of them, 45 minutes, could be black. Which ones are
 cannot be told from the lists: a room may lie behind the scene, or the last line may still be open. So the port looks at the picture.
 While the game is in such a wait (0x46734, called from the command's 0x43264), `web/pauses.js` has the runtime read back the pictures the
-game shows (`pspweb_look_for_black`, `GeGl::black_picture`). Eight in a row that are black from edge to edge end the wait, which takes
+game shows (`pspweb_look_for_black`, `GeGl::look_at_picture`, `looked_black`). Eight in a row that are black from edge to edge end the wait, which takes
 about 0.16 s. It does so by setting the ticks that are left, in the waiting task's saved registers, to 0. Nothing on the disc and
 nothing in the program is changed, and building the texts again does not bring these pauses back.
 
@@ -2467,9 +2519,9 @@ quickly. They have to end on the same row. The files as they were are in `work/b
 The game goes by how far the stick is pushed, whatever the direction: on its scale, where straight on and all the way is
 127, it walks from 50 and runs from 115 (`0x353e2c`). Shift pushes it to 83 straight on and on a diagonal alike.
 
-In a room the game itself ignores circle and triangle for about nine frames after walking stops (measured: frames
-2 to 9, every time). `insist()` presses them again until the list is open, four times at most, and a key still held
-by then does not choose its first row.
+In a room the game itself ignored circle and triangle for about nine frames after walking stops (frames 2 to 9, every time) until
+`tools/stop_walk.py` changed that on 26 December 2026 (see "Quicker answers"). `insist()`, which presses them again until the list is
+open, four times at most, is only a safety net since then. A key still held by then does not choose the list's first row.
 
 `profile/host/main.cpp` exports `pspweb_ram()`, where the game's memory starts; `shell.html` loads
 `controls.js` if the page has one and falls back to the old keys if not, so other games using the template are
@@ -2519,7 +2571,7 @@ actions and the panel; `controls.js` and the title screen ask it what a key does
   let go and at a list of choices without choosing. Holding the mouse button takes 40, the same as before the change.
 - Left and right Shift count as one key, and so do the two Ctrl keys and the two Enter keys.
 - Keys are kept by their place on the keyboard and shown as they are printed, where the browser tells (Chrome, Edge).
-- On the title screen's menu the arrow keys and Enter always work, whatever is set. Esc always closes a panel.
+- On the title screen's menu the arrow keys and Enter always work, whatever is set. Esc always goes back up to it.
 - The walkthrough and the Reference name the keys as they are set now. In `web/guide.js` a key is written in brackets,
   `[Enter]`, by its first name; `KEYS_IN_TEXT` in `start.js` says which action that is. The right mouse button is `[Right click]`.
 
@@ -3103,6 +3155,120 @@ busy; in the quiet last 16 seconds it was 12 of 480 without and none of 481 with
 
 Not tried: a phone, a Windows PC, a real display with 120 or 144 Hz or one that changes its rate, a real change to fullscreen on the Mac.
 
+
+### Faster pictures: 26 December 2026
+
+Six suggestions for the renderer, from a list the user brought. Each was tried on ten recordings of the real game (2,784 pictures of the title, a story scene, rooms, a door
+and the first battle) played through the old and the new renderer. The files and finished versions of before are in `work/before_faster_pictures/`.
+
+| Suggestion | Done? | What was found |
+|---|---|---|
+| Textures looked at again for the picture between | Yes | It takes the texture its frame had (`BetweenFrame::epoch`). That was only 2.4 % of its time, but it is also more right: in 3 of the pictures the game was already writing over that memory. |
+| One large buffer for the vertices of all draws, 16-bit indices | No | On the Mac's graphics layer every write into it waited for the graphics card: 28 ms for a picture instead of 1.3. The shorter indices changed nothing. |
+| Flat tables in `between_plan` | Yes | `profile/host/round_table.hpp`: emptied by counting up a number, and nothing is allocated for a picture. |
+| No copies of the frame's buffers for the picture between | Yes | The buffer's textures are laid aside and spare ones take their place (`GeGl::exchange`). What was in them is copied only when a draw needs it (`fetch_kept`), and the game nearly always clears first. |
+| 3D points not worked out a second time | Partly | A draw that stands still keeps its points and light from the frame itself (`between_known_solid`), 75 to 100 % of all points. Working them out on the graphics card was not done: 2,200 to 4,500 draws with matrices of their own go out as about 80 today, and that would be lost. |
+| The look for black pictures waits for the graphics card | Yes | The picture is copied as soon as it is drawn and looked at when the next frame begins. The answer comes when it did before in the browser, one frame later in the apps. |
+| Sound through shared memory | No | Handing over a frame's sound takes 0.1 ms, without a dropout in 25 seconds. |
+| Several finer pictures at once from the server | No | The copy for Cloudflare fetches four at a time ahead of the game already. With 40 ms delay and 50 Mbit/s, 89 of 90 were there when they were asked for. |
+
+| For one picture between, at 2x on an M2 | Before | Now |
+|---|---|---|
+| Processor, walking in a room | 2.27 ms | 1.22 ms |
+| Processor, moving in the battle | 1.65 ms | 1.03 ms |
+| Graphics card, laying aside and putting back, room | 1.30 ms | 0.34 ms |
+| The same at 4x | 3.50 ms | 0.74 ms |
+| The same at 4x, battle | 1.38 ms | 0.01 ms |
+| One look for black at 2x, room (not in every picture) | 1.55 ms, 6.3 at most | 0.17 ms, 0.9 at most |
+
+The game's own frames take 1 to 2 % more processor work, for what the picture between uses again. In headless Chrome, old and new side by side, the graphics thread took 2.6 instead of 3.0 ms a refresh in
+the bedroom and 2.3 instead of 2.8 in the battle, and the longest picture between of a second 2.9 instead of 4.3 ms there. Both ended the same 9 black waits of a story scene.
+
+**The same pictures.** Without the finer pictures the graphics card repeats itself exactly, and then all 2,784 are the same to the last bit at 1x, 2x and 4x. With them a room differs in a few pixels, as two
+runs of the old renderer do.
+
+Not tried: a phone, a Windows PC, Safari and Firefox.
+
+### Smoother motion: 26 December 2026
+
+Four suggestions, from a list the user brought. The files of before are in `work/before_smoother_motion/`. The apps have them
+since the builds of 16:54 to 16:56 that day.
+
+| Suggestion | Done? | What was found |
+|---|---|---|
+| A soft end for the room camera, its place on the rail damped | Another way | Both were worked out on four recorded walks and bring nothing. More room does: 10 and 4 degrees instead of 7 and 3. See "The room camera turns smoothly". |
+| The apps scale the picture without smoothing | It was so already | `GL_NEAREST` in `ge_gl.cpp` is for the browser, whose canvas is smoothed by the page. `carry_over.py` gives all three apps a sampler with `GL_LINEAR` for the picture that goes into the window. |
+| Mac: old sound after a pause | It was so already | `forget()` in `eva2_mac/native/audio.cpp`, since 14:05 of the same day. |
+| The apps read the disc on the game's thread | Yes, in all three | `eva2_android/native/disc_files.cpp` (below). |
+| Pictures come unevenly on fast displays | Yes, Mac and Windows | `eva2_mac/native/even_spacing.hpp` (below). Android gives each picture its time already. |
+
+**The disc.** A room asks for up to 5.4 MB in one read, a battle for 2.7. From memory that takes a few milliseconds; from a slow card or a hard disk longer than the sound that is kept waiting
+(from 25 ms on a phone, from 33 on Mac and Windows). Now a thread of its own reads. The game's thread waits for it up to 4 ms in a frame, all reads together, which is enough for nearly all, and the game goes on in the same frame. What takes longer
+is given to the game as the PSP's drive did: only the part that asked waits, and sound and picture go on. The kernel's side of that is what the browser version always used.
+The real game without a window, into the bedroom and the living room, on a made-up disk of 100 MB/s with 10 ms for each access: the longest frames of the game's thread took 68, 62, 52, 37
+and 33 ms, now one takes 16, before the title, and no other more than 12. Into the first battle: 61, 43, 31 and 26 ms before, 16 and 12 now. On fast storage no frame waited for the disc. (With 4 ms for each read instead of each frame one took 43.)
+`eva2_android/native/tests/disc.cpp` tries late, failing and doubled reads and several in one frame, with the checkers for threads and for memory. On Windows a wait of 4 ms can take up to 16, as its clock is coarser.
+
+**Fast displays.** The game's own picture is finished about 4 ms after its refresh, one between two of them after 5, one in twenty after 11 (M2, 4x). On a 60 Hz display that is always the same refresh. On a
+faster one, or one that changes its rate, it is not, and pictures come too early or too late by chance. So on those every picture waits for the same moment, 1 ms after a refresh, so that all have a whole refresh to come in time:
+the last refresh within 10 ms that leaves 3 ms before the game's next frame can begin. Below about 118 Hz there is no such refresh and nothing changes, nor does it in menus, where the answer to a key counts for more. Worked out with the times of 1,194 real pictures (`work/even_spacing`), gaps wrong by more than 2 ms and the time until a picture is seen:
+
+| Display (4x) | as soon as finished | **now** | one PSP frame later (suggested) |
+|---|---|---|---|
+| 120 Hz | 36 %, 10.8 ms | 1 %, 16.7 ms | 0.3 %, 25.0 ms |
+| 144 Hz | 38 %, 13.8 ms | 4 %, 16.9 ms | 0.4 %, 23.6 ms |
+| 165 Hz | 41 %, 12.5 ms | 7 %, 14.7 ms | 0.6 %, 20.5 ms |
+| 200 Hz | 53 %, 11.0 ms | 3 %, 16.8 ms | 0.4 %, 21.7 ms |
+| 240 Hz | 62 %, 8.8 ms | 6 %, 12.7 ms | 0.4 %, 20.9 ms |
+| VRR up to 120 Hz | 54 %, 6.4 ms | 7 %, 9.9 ms | 0.5 %, 17.0 ms |
+| VRR up to 144 Hz | 54 %, 6.4 ms | 11 %, 8.7 ms | 0.4 %, 17.0 ms |
+| 100 Hz (as before) | 17 %, 15.1 ms | 17 %, 15.1 ms | 0.4 %, 23.4 ms |
+
+The Mac app asks its display for 60 refreshes a second; `CADisplayLink.duration` still gives the display's own shortest time (tried here with 30 asked of 60). Before Windows 10 version 1803 there is no timer
+exact enough, and pictures go out as before.
+
+Played in the browser with the new camera: scenario 2 from the bedroom to the map in English (twice) and in Japanese, scenario 1 as far as the episode title and into the first battle, without a fault; the walk takes as long as
+in the build of before. The copy in `pages` was made anew and checked, not uploaded. `parts.cpp` under Wine: nothing wrong.
+
+Not tried: a display with more than 60 Hz or with VRR, a real slow card or hard disk, a phone, a Windows PC.
+
+### Quicker answers: 26 December 2026
+
+Three suggestions, from a third list the user brought. The files of before are in `work/before_quicker_answers/`, the tests in `work/quicker_answers/`. The apps have them
+since the builds of 16:54 to 16:56 that day.
+
+| Suggestion | Done? | What was found |
+|---|---|---|
+| Menus and timing checks without the delay of the display | Yes, everywhere | Android told the system in menus too to show each picture 25 ms (at 60 Hz) after its refresh. The browser and, on fast displays, Mac and Windows left out menus but not the timing checks. |
+| Less sound kept waiting | Yes, as far as it was found safe | Not simply 25 to 33 ms: that much less brings a gap every 20 to 100 seconds. The reserve now follows what was measured (below). The ring in shared memory was tried for the first list and brings nothing. |
+| Circle and triangle right after a walk | Yes, in the game's program | `tools/stop_walk.py` (below). |
+
+**At once.** One rule for all: `atOnce()` in `controls.js`, `Controls::at_once()` in the apps. It holds in menus, in the pulse checks (`timing`) and in the two battles fought with circle at the right moment (`strike`). Between two looks of
+the game no known loop is waiting, so it stays for half a second. In a pulse check in the browser no picture waits for the next refresh now; before, all 60 a second did. That is one refresh, 16.7 ms at 60 Hz. The price is the one
+menus have: now and then a picture stays for two refreshes. Walking and other battles are as before, on purpose. All nine taps on the three bars still send the right button.
+
+**The sound.** Down to 50 ms (browser) and 33 ms (apps) everything is as before. Below that, to 25 ms at the least, half a frame at a time, and only if in the last ten seconds (apps: five) so much was left at the worst moment that
+10 ms (5) would still have been. Where it runs out down there all the same, it never goes below the old value again. The page's own code run over recordings from the game, stretched to 3 to 12 minutes:
+
+| Recording | waiting before | **now** | gaps before | **now** |
+|---|---|---|---|---|
+| Room to map | 47 ms | 31 ms | 0 | 0 |
+| First battle | 48 ms | 31 ms | 0 | 0 |
+| Story | 48 ms | 50 ms | 1 | 2 |
+| Room to map, computer slowed four times | 48 ms | 48 ms | 1 | 1 |
+| First battle, slowed four times | 64 ms | 64 ms | 10 | 10 |
+
+(Waiting: average of the second half.) The apps' queue with made-up devices: 25 ms where a device takes 5 ms at a time, or 11 evenly; 33 ms where it takes 21, or 11 unevenly; a game that is late by 18 ms every eleven seconds costs one gap,
+once. Android went to 25 ms before without looking; there it is safer now rather than quicker.
+
+**After a walk.** When the stick is let go the game plays the movement in which the person comes to a stand, and in that loop it did not look at the buttons. Now it does, as while standing and walking. Pressed 0 to 16 frames after a walk
+in the game alone: before, frames 1 to 8 were lost, now every press opens its list after 21 frames (circle) or 19 to 20 (triangle), as from standing. In the browser, where the press used to be repeated: circle 460 to 560 ms before and 343 to
+368 now, triangle 520 to 535 and 305 to 335, always with a single press. The person stands properly behind the list. The stick still counts only when the movement has ended.
+
+Played in the browser: scenario 2 from the bedroom to the map in English and in Japanese, scenario 1 into the first battle and its first texts, a pulse check started by hand. The copy in `pages` was made anew and checked, not uploaded.
+The apps' tests: `tests/sound.cpp` (Mac), `sound.cpp` and `presses.cpp` (Android), `parts.cpp` under Wine (76 right, none wrong) and `presses.mjs` for the browser's script.
+
+Not tried: a phone, a Windows PC, the sound by ear, a pulse check that comes up in play, and the two battles with `strike`.
 
 ## Not done
 

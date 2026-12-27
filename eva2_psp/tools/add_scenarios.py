@@ -63,6 +63,7 @@ What it does (addresses are those of the program file's own layout, load address
 17. Room for the names of keys beside the buttons of the store, and in the titles of the travel maps: tools/label_keys.py.
 18. The room camera turns after the player smoothly: tools/steady_camera.py.
 19. The Options screen has rows for the settings of the page or app: tools/options_rows.py.
+20. Circle and triangle count as soon as a walk ends: tools/stop_walk.py.
 """
 import collections, csv, glob, os, re, struct, sys
 sys.dont_write_bytecode = True
@@ -70,7 +71,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 sys.path.insert(0, os.path.join(HERE, '..', '..', 'eva2_script', 'image_fix'))
 sys.path.insert(0, os.path.join(HERE, '..', '..', 'eva2_script', 'image_check'))
-import camera_cuts, captions, columns, convert_scenario, font_spacing, hgpt, hgput, key_names, label_keys, menu_cycle, nge, old_map, options_rows, psp_hgpt, pulse_buttons, scene_sounds, short_waits, small_repairs, steady_camera, voice_pages, voice_text
+import camera_cuts, captions, columns, convert_scenario, font_spacing, hgpt, hgput, key_names, label_keys, menu_cycle, nge, old_map, options_rows, psp_hgpt, pulse_buttons, scene_sounds, short_waits, small_repairs, steady_camera, stop_walk, voice_pages, voice_text
 
 OFF = 0x80                      # file offset of address 0
 CAPTION_TEXTS = os.path.join(HERE, '..', 'text', 'captions.csv')
@@ -267,6 +268,7 @@ def patch_program(b, japanese=0):
     columns.patch(b, o, n // 8, stops, digits, not japanese)              # behind the captions: it uses the room they leave
     camera_cuts.patch(b, o, n // 8)
     steady_camera.patch(b, o, n // 8)
+    stop_walk.patch(b, o, n // 8)
     pulse_buttons.patch(b)
     label_keys.patch(b, not japanese)
     short_waits.patch(b)

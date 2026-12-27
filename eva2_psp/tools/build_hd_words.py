@@ -159,7 +159,7 @@ CREDITS = {
     'staff20': "/Maria Kawamura; Kyoko Zeppelin Soryu; Toji's Mother; Producer; Scenario; Planner & Director; Assistant Producer",
 }
 EXTRA = {'staff14': [((8, 48, 30, 72), '\u00a9', ROMAN, R), ((322, 47, 418, 72), 'TV Tokyo', ROMAN, R), ((8, 88, 30, 112), '\u00a9', ROMAN, R)],
-         'staff18': [((28, 128, 152, 152), 'Another Cases', ROMAN, R)]}
+         'staff18': [((21, 128, 153, 152), 'Master Edition', ROMAN, R)]}
 
 
 def credits(name, parts):

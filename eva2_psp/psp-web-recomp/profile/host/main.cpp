@@ -134,7 +134,7 @@ bool enable_gl() {
 // Looks at the next pictures for the page: how many in a row, up to the newest, were black from edge to edge.
 struct BlackWatch {
     int left = 0;            // pictures still to come that are looked at (main thread)
-    bool due = false;        // the last one is still to be looked at (main thread)
+    bool due = false;        // the last one has been copied, but not looked at yet (main thread)
     std::uint32_t turn = 0;  // counts the requests (main thread)
     std::atomic<std::uint32_t> found{0}; // the request it belongs to in the upper bits, the number in the lower 8
 
@@ -153,19 +153,22 @@ struct BlackWatch {
 bool step(double budget_ms) {
     auto &s = g_session;
     if (!s.running) return false;
-    // A picture is looked at when the next frame begins: right after its own, reading it back would wait for the GPU to draw it.
+    // A picture is looked at when the next frame begins: by then the GPU has drawn and copied it, and nothing waits.
     if (std::exchange(g_black.due, false)) {
-        const auto &d = s.kernel->display();
-        s.kernel->ge_worker().post([turn = g_black.turn, fb = d.framebuffer, stride = d.stride, format = d.format] {
-            if (auto *gl = g_session.gl.get()) g_black.add(turn, gl->black_picture(fb, stride, format));
+        s.kernel->ge_worker().post([turn = g_black.turn] {
+            if (auto *gl = g_session.gl.get()) g_black.add(turn, gl->looked_black());
         });
     }
     s.running = s.kernel->frame(budget_ms);
     if (s.use_gl) {
-        s.kernel->ge_worker().post([] {
-            if (auto *gl = g_session.gl.get()) gl->next_frame();
-        });
+        const auto &d = s.kernel->display();
         g_black.due = g_black.left > 0;
+        s.kernel->ge_worker().post([look = g_black.due, fb = d.framebuffer, stride = d.stride, format = d.format] {
+            if (auto *gl = g_session.gl.get()) {
+                gl->next_frame();
+                if (look) gl->look_at_picture(fb, stride, format);
+            }
+        });
     } else {
         s.kernel->read_framebuffer(s.rgba.data());
         if (g_black.left > 0) g_black.add(g_black.turn, pspweb::GeGl::is_black(s.rgba.data(), s.rgba.size() / 4u));
@@ -195,8 +198,8 @@ struct BetweenShown {
 #if defined(__EMSCRIPTEN__)
 // Finished pictures on their way to the display (outbox.hpp); on the GE thread, but for its counts.
 pspweb::Outbox g_outbox;
-// In menus a picture goes on the canvas as soon as it is finished: a cursor that answers a frame sooner counts for more
-// there than even steps from picture to picture.
+// In menus and timing checks a picture goes on the canvas as soon as it is finished: a cursor that answers a frame sooner,
+// or a mark that is seen where it is, counts for more there than even steps from picture to picture.
 std::atomic<bool> g_at_once{false};
 static_assert(pspweb::Outbox::kPlaces == pspweb::GeGl::kWaitingPlaces);
 #endif
@@ -236,7 +239,7 @@ void present_gl(GLuint fbo, double since_ms = 0.0, float between = -1.0f, double
         const int scale = gl->render_scale();
         const int width = static_cast<int>(kWidth) * scale, height = static_cast<int>(kHeight) * scale;
         auto &ge = g_session.kernel->ge();
-        // Where the picture goes: a place in the outbox, or the canvas itself in menus and while no refreshes come in.
+        // Where the picture goes: a place in the outbox, or the canvas itself in menus and timing checks and while no refreshes come in.
         const auto out = [&]() -> GLuint {
 #if defined(__EMSCRIPTEN__)
             if (asked_ms != 0.0 && worker.refreshes()) {
@@ -521,7 +524,7 @@ void web_audio_sink(const std::int16_t *samples, std::uint32_t frames) {
     EM_ASM({ if (Module.pspAudio) Module.pspAudio(HEAP16.subarray($0 >> 1, ($0 >> 1) + $1 * 2)); }, samples, frames);
 }
 
-// Whether a menu is open (see g_at_once); the page says so before each frame of the game.
+// Whether a menu or a timing check is open (see g_at_once); the page says so before each frame of the game.
 extern "C" EMSCRIPTEN_KEEPALIVE void pspweb_show_at_once(int on) { g_at_once.store(on != 0); }
 
 extern "C" EMSCRIPTEN_KEEPALIVE void pspweb_set_pad(std::uint32_t buttons, std::uint32_t lx, std::uint32_t ly) {

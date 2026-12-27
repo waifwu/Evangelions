@@ -1,4 +1,4 @@
-// Mouse, keyboard and touch controls for Another Cases.
+// Mouse, keyboard and touch controls for the game.
 //
 // The game only knows a PSP pad. This script works out from the game's own memory which screen is
 // waiting for the player, where its rows are and where its cursor stands, and then presses the pad
@@ -653,8 +653,14 @@
   // frames it has been doing that, looking how many it has been
   // back, and waited those the first press in the queue has. leaning is where the stick is pushed.
   var menu = null, turned = 0, looking = 0, waited = 0, padsHeld = 0, leaning = 0;
+  // In a menu, and where a press has to meet a moment (pulse checks, two battles), the page shows each picture as soon as it
+  // is finished, not one refresh later. Between two looks of the game no known loop is waiting ('other'): it goes on then.
+  var TIMED = /^(timing|strike)$/, timed = 0;
+  function atOnce() { return !!menu || timed > 0; }
   var HALF = PROGRAM + 0x2f78e0; // not 0: the game takes two frames for each of its own (FUN_00015b48)
   function followMenu(screen, padNow) {
+    if (screen.id !== 'other') timed = TIMED.test(screen.id) ? 30 : 0;
+    else if (timed) timed--;
     if (screen.id === 'other') { // turning, or gone
       looking = 0;
       if (menu && ++turned > (menu.lists ? 60 : 30)) { menu = null; queue = []; }
@@ -731,9 +737,9 @@
     };
   }
 
-  // For some nine frames after walking stops the game reads circle and triangle in a room but does
-  // nothing with them. Each opens a list there, so it is pressed again until one is open. A key still
-  // held by then counts as used up, or it would choose the first row of that list.
+  // Circle and triangle each open a list in a room. Until tools/stop_walk.py the game read them for some nine frames
+  // after walking stops but did nothing with them, so what opened nothing is pressed again until a list is open. That is
+  // only a safety net now. A key still held by then counts as used up, or it would choose the first row of that list.
   var OPENERS = CONFIRM | MENU, heard = 0, quiet = 0, again = 0, spent = 0;
   function insist(screen, padNow, buttons, moving) {
     var read = padNow & OPENERS;
@@ -1238,7 +1244,7 @@
     if (canvas.style.cursor !== shape) canvas.style.cursor = shape;
     buttons |= stepPresses(padNow, screen);
     dpadChoice(sent.buttons, buttons);
-    return { buttons: buttons, x: x, y: y, menu: !!menu };
+    return { buttons: buttons, x: x, y: y, atOnce: atOnce() };
   }
 
   // The page (shell.html) calls these.
@@ -1246,7 +1252,7 @@
     keys: KEYS, bits: BITS, start: start, frame: frame, letGo: letGo, finger: finger,
     // Which bits answer the page's own list of saves
     confirm: CONFIRM, cancel: CANCEL | ESCAPE | BACK, up: UP | SCROLL_UP, down: DOWN | SCROLL_DOWN,
-    title: gameWords.t('Neon Genesis Evangelion 2 · Another Cases'),
+    title: gameWords.t('Neon Genesis Evangelion 2 · Master Edition'),
     panel: gameBindings.panel, // fills the Controls panel
     // What an input does on the page itself: 'fullscreen', 'settings' or nothing
     page: function (code) { return gameBindings.of(code).find(function (id) { return !BITS[id]; }); },

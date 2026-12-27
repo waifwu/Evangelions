@@ -20,8 +20,11 @@ constexpr double kGameRate = 44100.0;
 constexpr std::uint32_t kPspFrame = 735; // samples in 1/60 s
 constexpr std::uint32_t kRoom = 1u << 14; // 0.37 s
 // How much sound is kept waiting. It starts with three PSP frames, gives back half a frame after every five quiet
-// seconds, and takes one more whenever it has run out. The browser needs at least 50 ms; here 25 will do.
-constexpr std::uint32_t kLeast = kPspFrame * 3 / 2, kMost = kPspFrame * 6, kFirst = kPspFrame * 3;
+// seconds, and takes one more whenever it has run out. Below two frames (33 ms), down to 25 ms, it goes only if in those
+// five seconds so much was left at the worst moment that some would still have been. Where it runs out down there all the
+// same, two frames are the least from then on.
+constexpr std::uint32_t kUsual = kPspFrame * 2, kLeast = kUsual - kPspFrame / 2, kMost = kPspFrame * 6, kFirst = kPspFrame * 3;
+constexpr std::uint32_t kSpare = 220; // 5 ms
 
 // One thread writes and one reads, so two counters are all the locking there is.
 std::array<std::int16_t, kRoom * 2> g_ring;
@@ -44,6 +47,7 @@ std::uint32_t g_wishes = 0;    // calls of start() and stop()
 
 // Only the callback uses these.
 double g_at = 0.0, g_drift = 0.0, g_steady = 0.0;
+std::uint32_t g_least = kLeast, g_low = kRoom; // the least that is ever kept, and what was left at the worst moment lately
 bool g_primed = false;
 float g_volume = 0.0f;
 
@@ -73,9 +77,11 @@ aaudio_data_callback_result_t fill(AAudioStream *, void *, void *data, std::int3
         if (g_primed && written - read < least) {
             g_primed = false;
             g_underruns.fetch_add(1, std::memory_order_relaxed);
-            target = std::min(kMost, target + kPspFrame);
+            if (target < kUsual) g_least = target = kUsual;
+            else target = std::min(kMost, target + kPspFrame);
             g_target.store(target, std::memory_order_relaxed);
             g_steady = g_drift = 0.0;
+            g_low = kRoom;
         }
         g_volume += std::clamp((g_primed ? wanted : 0.0f) - g_volume, -0.004f, 0.004f); // no clicks
         if (!g_primed) {
@@ -94,9 +100,13 @@ aaudio_data_callback_result_t fill(AAudioStream *, void *, void *data, std::int3
         read += whole;
     }
     g_read.store(read, std::memory_order_release);
+    if (g_primed) g_low = std::min(g_low, written - read);
     if (g_primed && (g_steady += frames * base) >= kGameRate * 5.0) {
+        if (target > kUsual) target = std::max(kUsual, target - kPspFrame / 2);
+        else if (g_low >= kPspFrame / 2 + kSpare) target = std::max(g_least, target - kPspFrame / 2);
+        g_target.store(target, std::memory_order_relaxed);
         g_steady = 0.0;
-        g_target.store(std::max(kLeast, target - std::min(target, kPspFrame / 2)), std::memory_order_relaxed);
+        g_low = kRoom;
     }
     return AAUDIO_CALLBACK_RESULT_CONTINUE;
 }
@@ -142,6 +152,7 @@ aaudio_result_t open_locked(aaudio_sharing_mode_t sharing) {
         // What came while nobody took any, in a pause or without a device, is old by now.
         g_read.store(g_written.load(std::memory_order_acquire), std::memory_order_release);
         g_at = g_drift = g_steady = 0.0;
+        g_low = kRoom;
         g_primed = false;
         g_volume = 0.0f;
         g_burst = AAudioStream_getFramesPerBurst(g_stream);

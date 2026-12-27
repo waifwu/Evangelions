@@ -44,7 +44,7 @@ class Game {
     now += 16.7;
     this.window.madeUp = { ...screen };
     const out = this.controls.frame({ keys, struck, buttons: pad, tapped, x: 0, y });
-    return { buttons: out.buttons & 0xffff, y: out.y };
+    return { buttons: out.buttons & 0xffff, y: out.y, atOnce: out.atOnce };
   }
   play(screen, input) { const out = this.frame(screen, input); this.reads(out.buttons); return out; } // it reads at once what it was given
   times(n, screen, input, how = 'play') { let any = 0, y = 0; while (n--) { const out = this[how](screen, input); any |= out.buttons; y ||= out.y; } return { any, y }; }
@@ -107,6 +107,16 @@ const O = { pad: CONFIRM };
     was = is;
   }
   check(presses === 2, "a gamepad's taps in two frames running are two presses");
+}
+{
+  const g = new Game(), other = { id: 'other' }, room = { id: 7, stick: true, menu: true }, is = s => g.play(s).atOnce;
+  const menu = is(list('one')), walking = is(room);
+  let timed = true, on = 0;
+  for (const id of ['timing', 'strike']) for (let i = 0; i < 60; i++) timed = is(i % 20 ? other : { id }) && timed;
+  const after = is(room);
+  is({ id: 'timing' });
+  while (g.play(other).atOnce && on < 100) on++;
+  check(menu && !walking && timed && !after && on === 29, 'pictures are shown at once in menus and timing checks, not while walking (' + [menu, walking, timed, after, on] + ')');
 }
 console.log(wrong + ' wrong');
 process.exit(wrong ? 1 : 0);

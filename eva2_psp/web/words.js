@@ -18,9 +18,9 @@
 
   var JA = {
     // ---- The title screen ----
-    'Neon Genesis Evangelion 2 · Another Cases': '新世紀エヴァンゲリオン2 造られしセカイ -another cases-',
+    'Neon Genesis Evangelion 2 · Master Edition': '新世紀エヴァンゲリオン2 造られしセカイ -master edition-',
     'Neon Genesis Evangelion 2': '新世紀エヴァンゲリオン2',
-    'Another Cases': '造られしセカイ -another cases-',
+    'Master Edition': '造られしセカイ -master edition-',
     'Push any button': 'いずれかのボタンを押してください',
     'Main menu': 'メインメニュー',
     'Start Game': 'ゲームスタート',
@@ -28,6 +28,8 @@
     'Controls': '操作設定',
     'Downloads': 'ダウンロード',
     'Other Games': 'ほかのゲーム',
+    'On this page': 'このページの内容',
+    'More on this page': 'このページの続き',
     'Mute sound': 'サウンドをオフ',
     'Turn sound on': 'サウンドをオン',
     'Stop the background': '背景の動きを止める',
@@ -41,7 +43,6 @@
     'Starting opening…': 'オープニングを読み込み中…',
     'Walkthrough': 'ガイド',
     'Reference': 'リファレンス',
-    'Close guide': 'ガイドを閉じる',
     'Search reference': 'リファレンスを検索',
     'Search topics…': '項目を検索…',
     '‹ Contents': '‹ 目次',

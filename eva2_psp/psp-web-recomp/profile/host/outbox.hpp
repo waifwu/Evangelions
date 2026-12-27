@@ -14,7 +14,7 @@
 // and there is a whole frame's time to draw one.  A picture that is not finished
 // by then is shown at the next refresh, or never if its follower is due as well.
 //
-// Menus do without it: there each picture goes on the canvas as it is finished (g_at_once in main.cpp).
+// Menus and timing checks do without it: there each picture goes on the canvas as it is finished (g_at_once in main.cpp).
 //
 // This only keeps the times; the buffers are GeGl's (waiting_picture).
 // scripts/test_outbox.cpp replays displays of several rates against it.

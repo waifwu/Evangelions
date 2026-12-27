@@ -2,6 +2,7 @@
 
 #ifdef __EMSCRIPTEN__
 #include <emscripten.h>
+#include <webgl/webgl2.h>
 #endif
 
 #include <algorithm>
@@ -12,6 +13,7 @@
 #include <cstring>
 #include <iostream>
 #include <limits>
+#include <utility>
 
 namespace pspweb {
 namespace {
@@ -778,6 +780,7 @@ void GeGl::allocate(Surface &s, std::uint32_t height) {
 void GeGl::grow(Surface &s, std::uint32_t height) {
     height = std::min(height, kMaxSurfaceHeight);
     if (height <= s.height) return;
+    fetch_kept(s, kColour | kDepth);
     Surface old = s;
     allocate(s, height);
     const GLint area[4] = {0, 0, static_cast<GLint>(s.stride) * scale_, static_cast<GLint>(old.height) * scale_};
@@ -793,6 +796,8 @@ void GeGl::grow(Surface &s, std::uint32_t height) {
 void GeGl::absorb(Surface &into, Surface &from) {
     int ox = 0, oy = 0;
     if (!locate(into, from.offset, ox, oy)) return;
+    fetch_kept(into, kColour | kDepth);
+    fetch_kept(from, kColour | kDepth);
     apply_pending_uploads(into);
     apply_pending_uploads(from);
     for (Surface *each : {&into, &from}) {
@@ -914,6 +919,7 @@ void GeGl::download(Surface &s) {
         s.rows[y].dx1 = -1;
     }
     if (vram == nullptr || r.empty()) return;
+    fetch_kept(s, kColour);
     ++downloads_;
     const auto x0 = static_cast<std::uint32_t>(r.x0), y0 = static_cast<std::uint32_t>(r.y0);
     const auto w = static_cast<std::uint32_t>(r.x1 - r.x0 + 1), h = static_cast<std::uint32_t>(r.y1 - r.y0 + 1);
@@ -959,6 +965,7 @@ void GeGl::upload_rect(Surface &s, const Rect &rect) {
     const std::uint8_t *vram = memory_.raw_pointer(0x04000000u, kVramSize);
     const Rect r = rect.clip(Rect{0, 0, static_cast<int>(s.stride) - 1, static_cast<int>(s.height) - 1});
     if (vram == nullptr || r.empty()) return;
+    fetch_kept(s, kColour);
     alpha_will_change(s, r);
     pixels_changed(s);
     ++uploads_;
@@ -1032,6 +1039,8 @@ bool GeGl::reinterpret(Surface &into, const Surface &from, const Rect &hit) {
     if (into_32 == from_32 || row_bytes(into) != row_bytes(from) || hit.empty()) return false;
     const auto delta = static_cast<int>(static_cast<std::int64_t>(into.offset) - static_cast<std::int64_t>(from.offset));
     if (delta % 2 != 0) return false;
+    fetch_kept(into, kColour);
+    fetch_kept(const_cast<Surface &>(from), kColour);
     apply_pending_uploads(into);
     apply_pending_uploads(const_cast<Surface &>(from));
     resolve_alpha(const_cast<Surface &>(from), whole(from));
@@ -1084,6 +1093,7 @@ void GeGl::resolve_alpha(Surface &s, const Rect &region, std::uint32_t bits) {
     }
     const Rect r = s.alpha_stale.clip(region);
     if (r.empty()) return;
+    fetch_kept(s, kColour | kDepth);
     pixels_changed(s);
     const bool complete = (bits & 0xFFu) == 0xFFu;
     if (complete && r.x0 == s.alpha_stale.x0 && r.y0 == s.alpha_stale.y0 && r.x1 == s.alpha_stale.x1 &&
@@ -1145,6 +1155,7 @@ void GeGl::resolve_stencil(Surface &s) {
     const Rect r = s.stencil_stale.clip(whole(s));
     s.stencil_stale = Rect{};
     if (r.empty() || s.format == 0u) return;
+    fetch_kept(s, kColour | kDepth);
     s.stencil_bits |= s.alpha_bits;
     ++passes_.stencil_resolves;
     if (frame_ == g_pass_frame)
@@ -1220,10 +1231,11 @@ std::uint64_t GeGl::depth_palette(const std::uint32_t *colours) {
     return name;
 }
 
-void GeGl::colour_depth(const Surface &from, const Rect &window) {
+void GeGl::colour_depth(Surface &from, const Rect &window) {
     const auto width = static_cast<GLsizei>(from.stride) * scale_, height = static_cast<GLsizei>(from.height) * scale_;
     const auto palette = depth_palettes_.find(state_.tex_depth_palette);
     if (window.empty() || palette == depth_palettes_.end()) return;
+    fetch_kept(from, kDepth);
     glActiveTexture(GL_TEXTURE1);
     glBindTexture(GL_TEXTURE_2D, depth_palette_texture_);
     glBindSampler(1, samplers_[0]);
@@ -1264,13 +1276,14 @@ void GeGl::colour_depth(const Surface &from, const Rect &window) {
     reset_cache();
 }
 
-void GeGl::shrink(const Surface &from, Rect window) {
+void GeGl::shrink(Surface &from, Rect window) {
     const auto width = static_cast<GLsizei>(from.stride), height = static_cast<GLsizei>(from.height);
     const bool same_size = small_width_ == width && small_height_ == height;
     if (same_size && small_pixels_ == from.pixels) {
         if (small_window_.holds(window)) return;
         window.add(small_window_);
     }
+    fetch_kept(from, kColour);
     small_pixels_ = from.pixels;
     small_window_ = window;
     glActiveTexture(GL_TEXTURE0);
@@ -1533,6 +1546,7 @@ GLuint GeGl::texture_for_state(Surface *source, int ox, int oy) {
             set_uniform(u_tex_window_, static_cast<float>(s.tex_width), static_cast<float>(s.tex_height), 0.0f, 2);
             set_uniform(u_tex_clamp_, s.clamp_u ? 1.0f : 0.0f, s.clamp_v ? 1.0f : 0.0f, 0.0f, 2);
             set_uniform_int(u_tex_opaque_, s.tex_format == 0u ? 1 : 0);
+            fetch_kept(*source, kColour);
             if (source != current_) return source->shrunk && scale_ > 1 ? small_picture_ : source->color;
             ++passes_.feedback_copies;
             // Sampling the surface being drawn: read from a snapshot of the sampled part.
@@ -1690,6 +1704,7 @@ void GeGl::apply_state() {
                                        source_oy + static_cast<int>(s.tex_height) - 1}.clip(whole(*source)));
     }
     sampled_ = source;
+    fetch_kept_under_batch(surface, ox, oy);
     const bool stencil_on = s.clear ? (s.clear_flags & 0x200u) != 0u : s.stencil;
     const Rect scissored = Rect{std::max(s.sx1, 0) + ox, std::max(s.sy1, 0) + oy, s.sx2 + ox, s.sy2 + oy}.clip(whole(surface));
     if (!s.clear && s.blend && (is_dst_alpha_factor(s.src_factor) || is_dst_alpha_factor(s.dst_factor)))
@@ -2249,6 +2264,7 @@ void GeGl::present(std::uint32_t fb_address, std::uint32_t stride, std::uint32_t
     if (s != nullptr && !s->content.empty()) {
         apply_pending_uploads(*s);
         sync_overlaps(*s);
+        fetch_kept(*s, kColour);
         texture = s->color;
         rect_w = static_cast<float>(width) / static_cast<float>(s->stride);
         rect_h = static_cast<float>(height) / static_cast<float>(s->height);
@@ -2300,27 +2316,53 @@ void GeGl::present(std::uint32_t fb_address, std::uint32_t stride, std::uint32_t
     reset_cache();
 }
 
-bool GeGl::black_picture(std::uint32_t fb_address, std::uint32_t stride, std::uint32_t format) {
+void GeGl::look_at_picture(std::uint32_t fb_address, std::uint32_t stride, std::uint32_t format) {
+    look_pixels_ = 0u;
     flush();
     const std::uint32_t offset = vram_offset(fb_address);
     int ox = 0, oy = 0;
     Surface *s = offset != kNotVram ? find_surface(offset, stride, format, ox, oy) : nullptr;
-    if (s == nullptr || s->content.empty()) return false; // drawn by the CPU, or nothing yet: not looked into
+    if (s == nullptr || s->content.empty()) return; // drawn by the CPU, or nothing yet: not looked into
     apply_pending_uploads(*s);
     sync_overlaps(*s);
     const Rect shown = Rect{ox, oy, ox + 479, oy + 271}.clip(whole(*s));
-    if (shown.empty()) return false;
+    if (shown.empty()) return;
+    fetch_kept(*s, kColour);
     GLuint fbo = s->fbo;
     if (scale_ != 1) { // averaged down first, or 16 times as much would be read at 4x
         shrink(*s, shown);
         fbo = small_fbo_;
     }
     const auto width = static_cast<std::size_t>(shown.x1 - shown.x0 + 1), height = static_cast<std::size_t>(shown.y1 - shown.y0 + 1);
-    pixels_.resize(width * height * 4u);
+    look_pixels_ = width * height;
+    if (look_buffer_ == 0u) glGenBuffers(1, &look_buffer_);
+    glBindBuffer(GL_PIXEL_PACK_BUFFER, look_buffer_);
+    if (look_room_ < look_pixels_ * 4u) {
+        look_room_ = look_pixels_ * 4u;
+        glBufferData(GL_PIXEL_PACK_BUFFER, static_cast<GLsizeiptr>(look_room_), nullptr, GL_STREAM_READ);
+    }
     glBindFramebuffer(GL_FRAMEBUFFER, fbo);
-    glReadPixels(shown.x0, shown.y0, static_cast<GLsizei>(width), static_cast<GLsizei>(height), GL_RGBA, GL_UNSIGNED_BYTE, pixels_.data());
+    glReadPixels(shown.x0, shown.y0, static_cast<GLsizei>(width), static_cast<GLsizei>(height), GL_RGBA, GL_UNSIGNED_BYTE, nullptr);
+    glBindBuffer(GL_PIXEL_PACK_BUFFER, 0u);
+    glFlush();
     reset_cache();
-    return is_black(pixels_.data(), width * height);
+}
+
+bool GeGl::looked_black() {
+    const std::size_t count = std::exchange(look_pixels_, 0u);
+    if (count == 0u) return false;
+    glBindBuffer(GL_PIXEL_PACK_BUFFER, look_buffer_);
+#ifdef __EMSCRIPTEN__
+    pixels_.resize(count * 4u);
+    glGetBufferSubData(GL_PIXEL_PACK_BUFFER, 0, static_cast<GLsizeiptr>(count * 4u), pixels_.data());
+    const bool black = is_black(pixels_.data(), count);
+#else
+    const void *copy = glMapBufferRange(GL_PIXEL_PACK_BUFFER, 0, static_cast<GLsizeiptr>(count * 4u), GL_MAP_READ_BIT);
+    const bool black = copy != nullptr && is_black(static_cast<const std::uint8_t *>(copy), count);
+    if (copy != nullptr) glUnmapBuffer(GL_PIXEL_PACK_BUFFER);
+#endif
+    glBindBuffer(GL_PIXEL_PACK_BUFFER, 0u);
+    return black;
 }
 
 bool GeGl::is_black(const std::uint8_t *rgba, std::size_t pixels) {
@@ -2384,7 +2426,9 @@ bool GeGl::keep_picture(std::uint32_t fb_address, std::uint32_t stride, std::uin
         glTexImage2D(GL_TEXTURE_2D, 0, GL_RGBA8, width, height, 0, GL_RGBA, GL_UNSIGNED_BYTE, nullptr);
         glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_MIN_FILTER, GL_NEAREST);
         glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_MAG_FILTER, GL_NEAREST);
-        // As a surface's own (make_surface): depth and stencil go from one to the other bit for bit.
+        glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_WRAP_S, GL_CLAMP_TO_EDGE);
+        glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_WRAP_T, GL_CLAMP_TO_EDGE);
+        // As a surface's own (allocate): depth and stencil go from one to the other bit for bit.
         glBindTexture(GL_TEXTURE_2D, k.depth);
         glTexImage2D(GL_TEXTURE_2D, 0, GL_DEPTH24_STENCIL8, width, height, 0, GL_DEPTH_STENCIL, GL_UNSIGNED_INT_24_8, nullptr);
         glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_MIN_FILTER, GL_NEAREST);
@@ -2395,9 +2439,9 @@ bool GeGl::keep_picture(std::uint32_t fb_address, std::uint32_t stride, std::uin
         k.width = width;
         k.height = height;
     }
-    const GLint all[4] = {0, 0, width, height};
-    glStencilMask(0xFFu);
-    blit(s->fbo, all, k.fbo, all, GL_COLOR_BUFFER_BIT | GL_DEPTH_BUFFER_BIT | GL_STENCIL_BUFFER_BIT);
+    exchange(*s, k);
+    s->awaited = kColour | kDepth;
+    s->kept_at = kept_count_;
     reset_cache();
     k.offset = s->offset;
     k.stride = s->stride;
@@ -2411,9 +2455,96 @@ bool GeGl::keep_picture(std::uint32_t fb_address, std::uint32_t stride, std::uin
     return true;
 }
 
+void GeGl::exchange(Surface &s, KeptPicture &k) {
+    std::swap(s.fbo, k.fbo);
+    std::swap(s.color, k.color);
+    std::swap(s.depth, k.depth);
+}
+
+void GeGl::fetch_kept(Surface &s, unsigned parts) {
+    parts &= s.awaited;
+    if (parts == 0u) return;
+    s.awaited &= ~parts;
+    const KeptPicture &k = kept_[s.kept_at];
+    const GLint all[4] = {0, 0, k.width, k.height};
+    glStencilMask(0xFFu);
+    cache_.stencil_key = ~0ull;
+    blit(k.fbo, all, s.fbo, all, ((parts & kColour) != 0u ? GL_COLOR_BUFFER_BIT : 0u) |
+                                     ((parts & kDepth) != 0u ? GL_DEPTH_BUFFER_BIT | GL_STENCIL_BUFFER_BIT : 0u));
+}
+
+GeGl::Rect GeGl::batch_covers() const {
+    // As Ge::emit_sprite makes them: two triangles, (tl, tr, bl) and (tr, br, bl).
+    constexpr std::size_t kMost = 64u;
+    const std::size_t count = batch_.size() / 6u;
+    if (count == 0u || count > kMost || batch_.size() % 6u != 0u || indices_.size() != batch_.size()) return Rect{};
+    std::array<std::pair<float, float>, kMost> across;
+    const float top = batch_.front().y, bottom = batch_[4].y;
+    for (std::size_t i = 0; i < count; ++i) {
+        const GlVertex *v = &batch_[i * 6u];
+        const auto at = [](const GlVertex &p, float x, float y) { return p.x == x && p.y == y && p.w == 1.0f; };
+        const float left = v[0].x, right = v[4].x;
+        if (!(left < right && top < bottom && at(v[0], left, top) && at(v[1], right, top) && at(v[2], left, bottom) &&
+              at(v[3], right, top) && at(v[4], right, bottom) && at(v[5], left, bottom)))
+            return Rect{};
+        for (std::uint32_t k = 0; k < 6u; ++k)
+            if (indices_[i * 6u + k] != i * 6u + k) return Rect{};
+        across[i] = {left, right};
+    }
+    std::sort(across.begin(), across.begin() + static_cast<std::ptrdiff_t>(count));
+    const float first = across[0].first;
+    float last = across[0].second;
+    for (std::size_t i = 1; i < count; ++i) {
+        if (across[i].first > last) return Rect{};
+        last = std::max(last, across[i].second);
+    }
+    const auto whole_pixel = [](float x) { return x == std::floor(x) && std::abs(x) < 65536.0f; };
+    if (!whole_pixel(first) || !whole_pixel(last) || !whole_pixel(top) || !whole_pixel(bottom)) return Rect{};
+    return Rect{std::max(static_cast<int>(first), std::max(state_.sx1, 0)), std::max(static_cast<int>(top), std::max(state_.sy1, 0)),
+                std::min(static_cast<int>(last) - 1, state_.sx2), std::min(static_cast<int>(bottom) - 1, state_.sy2)};
+}
+
+void GeGl::fetch_kept_under_batch(Surface &s, int ox, int oy) {
+    if (s.awaited == 0u) return;
+    const GlDrawState &d = state_;
+    const bool wipes = d.clear && (d.clear_flags & 0x700u) == 0x700u;
+    // The colours alone, by a draw that lets nothing through; without an alpha in the format there is none to keep.
+    const bool paints = !d.clear && d.fb_format == 0u && !d.blend && !d.alpha_test && !d.z_test && !d.stencil && d.mask_rgb == 0u &&
+                        sampled_ != &s;
+    const unsigned replaced = wipes ? kColour | kDepth : paints ? kColour : 0u;
+    if ((s.awaited & replaced) != 0u) {
+        const Rect covered = batch_covers().shifted(ox, oy).clip(whole(s));
+        if (covered.holds(s.content) && covered.holds(s.alpha_stale) && covered.holds(s.stencil_stale)) {
+            // Beside what the game has drawn there is still what was uploaded with the surface.
+            const unsigned parts = s.awaited & replaced;
+            const KeptPicture &k = kept_[s.kept_at];
+            const GLbitfield mask = ((parts & kColour) != 0u ? GL_COLOR_BUFFER_BIT : 0u) |
+                                    ((parts & kDepth) != 0u ? GL_DEPTH_BUFFER_BIT | GL_STENCIL_BUFFER_BIT : 0u);
+            const Rect all = whole(s);
+            glStencilMask(0xFFu);
+            cache_.stencil_key = ~0ull;
+            for (const Rect &beside : {Rect{covered.x1 + 1, 0, all.x1, all.y1}, Rect{0, 0, covered.x0 - 1, all.y1},
+                                       Rect{covered.x0, covered.y1 + 1, covered.x1, all.y1}, Rect{covered.x0, 0, covered.x1, covered.y0 - 1}}) {
+                if (beside.empty()) continue;
+                const GLint area[4] = {beside.x0 * scale_, beside.y0 * scale_, (beside.x1 + 1) * scale_, (beside.y1 + 1) * scale_};
+                blit(k.fbo, area, s.fbo, area, mask);
+            }
+            s.awaited &= ~parts;
+            if (wipes) { // stencil and alpha are the same everywhere now
+                if (!s.stencil_stale.empty()) s.stencil_bits |= s.alpha_bits;
+                s.alpha_stale = s.stencil_stale = Rect{};
+                s.stale_value = -1;
+            }
+        }
+    }
+    const bool depth = d.clear ? (d.clear_flags & 0x600u) != 0u : d.z_test || d.stencil;
+    fetch_kept(s, kColour | (depth ? kDepth : 0u));
+}
+
 void GeGl::restore_picture() {
     if (kept_count_ == 0u) return;
     flush();
+    for (auto &s : surfaces_) s.awaited = 0u;
     for (std::size_t i = 0; i < kept_count_; ++i) {
         const KeptPicture &k = kept_[i];
         // Found again: drawing may have made the surface anew.
@@ -2422,9 +2553,7 @@ void GeGl::restore_picture() {
         if (s == nullptr || s->offset != k.offset || static_cast<GLsizei>(s->stride) * scale_ != k.width ||
             static_cast<GLsizei>(s->height) * scale_ != k.height)
             continue;
-        const GLint all[4] = {0, 0, k.width, k.height};
-        glStencilMask(0xFFu);
-        blit(k.fbo, all, s->fbo, all, GL_COLOR_BUFFER_BIT | GL_DEPTH_BUFFER_BIT | GL_STENCIL_BUFFER_BIT);
+        exchange(*s, kept_[i]);
         s->alpha_stale = k.alpha_stale;
         s->stencil_stale = k.stencil_stale;
         s->stencil_bits = k.stencil_bits;

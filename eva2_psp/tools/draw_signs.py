@@ -196,10 +196,10 @@ LOGO = {'ICON0': ((.318, 1.72, .3205, 11.51), (.3175, 55.85, .3138, 54.69)), 'ls
         'PIC1': ((.5613, 217.98, .5613, 17.51), (.5613, 313.44, .5575, 93.20)), 'lsyy': ((.5613, 217.98, .5613, 17.51), (.5613, 313.44, .5575, 93.20))}
 
 
-@picture(*LOGO)
-def _(p, name):
-    for (folder, sheet), t in zip(((ENGLISH, 'title00'), (MENUS, 'title12')), LOGO[name]):
-        jp, en = (np.clip(warp(other(folder, sheet, k), p.w, p.h, t), 0, 255) for k in ('jp', 'en'))
+def laid_over(p, pairs):
+    """pairs: (the picture before, the one after, where it lies on p)"""
+    for before, after, t in pairs:
+        jp, en = (np.clip(warp(c, p.w, p.h, t), 0, 255) for c in (before, after))
         diff = abs(jp - en).max(2) > 6
         # the ground: what is left of the picture without the Japanese, filled in where letters cover it
         a = jp[..., 3:] / 255
@@ -209,7 +209,12 @@ def _(p, name):
         ground = np.where(around[..., None], smooth(ground, hidden), p.c)
         p.c = np.where(around[..., None], en + ground * (1 - en[..., 3:] / 255), p.c)
         p.c[..., 3] = 255
-    p.words += ['NEON GENESIS (EVANGELIONS 2)', 'THE CREATED WORLD', '(-another cases-)']
+
+
+@picture(*LOGO)
+def _(p, name):
+    laid_over(p, [(other(folder, sheet, 'jp'), other(folder, sheet, 'en'), t) for (folder, sheet), t in zip(((ENGLISH, 'title00'), (MENUS, 'title12')), LOGO[name])])
+    p.words += ['NEON GENESIS (EVANGELIONS 2)', 'THE CREATED WORLD', '- master edition -']
 
 
 # ------------------------------------------------------------------ save icons of the scenarios
@@ -342,11 +347,14 @@ def _(p, name):
               1: ('Produced by BANDAI NAMCO Games Inc.', SANS, 14, 0, 40, 1, False)})
 
 
+title = lambda t, y: (t, SERIF, 15, 0, y, .86, False)      # as narrow as "Neon Genesis EVANGELIONS" on the same sheet
+EDITION = {3: title('\u2013 Master Edition \u2013', 120)}    # in place of "Another Cases", in both languages
+
+
 @picture('staff18')
 def _(p, name):
-    title = lambda t, y: (t, SERIF, 15, 0, y, .86, False)  # as narrow as "Neon Genesis EVANGELIONS" below it
     role = lambda t, y: (t, SANS, CAP, 0, y, 1, False)
-    names(p, {0: title('Neon Genesis Evangelion 2', 0), 2: title('The Created World', 80), 4: role('Male Staff', 160), 5: role('Female Staff', 200),
+    names(p, {0: title('Neon Genesis Evangelion 2', 0), 2: title('The Created World', 80), **EDITION, 4: role('Male Staff', 160), 5: role('Female Staff', 200),
               6: role('Programmer', 240), 7: role('Producer', 280), 8: role('Planner & Director', 320)})
 
 
