@@ -63,7 +63,7 @@ These keys work in the browser, on the Mac and on Windows. They can be changed i
 |---|---|
 | WASD or arrows | Move |
 | Enter, Space or X | Confirm |
-| Esc, B, Backspace or Z | Back |
+| Esc, Backspace or Z | Back |
 | V | Menu |
 | C | Square button |
 | Q and E | L and R |

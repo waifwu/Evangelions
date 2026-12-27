@@ -119,7 +119,7 @@ The game's own code translated to C++ and compiled to WebAssembly: 475 code unit
 psp-web-recomp/scripts/serve.sh eva2psp 8613  # then open http://localhost:8613/
 ```
 
-Keys: WASD or arrows move, Enter, Space or X = circle (confirm), Esc, B, Backspace or Z = cross (Esc and B open the menu when nothing is open),
+Keys: WASD or arrows move, Enter, Space or X = circle (confirm), Esc, Backspace or Z = cross (Esc opens the menu when nothing is open; B does the same as Esc, but only a pulse check shows it),
 V = triangle (the menu), C = square, Q/E = L/R, P = Start, O = Select, Shift = walk slowly, F = fullscreen,
 M = settings. The mouse plays the whole game too; see "Mouse and keyboard: in the browser port", and so do fingers ("Touch controls"). These are the
 keys to begin with: each can be changed in the Controls panel ("Changing the controls").
