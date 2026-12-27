@@ -40,8 +40,9 @@ Saves belong to an address. Those of the local version come along with "Export s
 | `make_pages.py` | Makes the folder. It changes copies of the pages by exact match and stops if the build no longer looks the way it expects. It takes comments and spaces out of the scripts with the minifier that comes with Emscripten, and leaves them if that is not there. |
 | `loader.js` | Runs in the copy: hands the game its disc in small files and fetches ahead. |
 | `routes.json` | What the game read in three recordings: its start, the first scene, the way to the first room and to the map, the first battle. |
+| `functions/program/[name].js` | The only thing that runs at Cloudflare: hands out the game's program packed with Brotli, or gzip for a browser that asks for that. `wrangler` takes it along by itself; `_routes.json` (written by `make_pages.py`) lets it run for `/program/*` only. |
 | `wrangler.toml` | Name, folder and date for Cloudflare's upload tool. |
-| `serve_pages.py` | A local server with the rules of Pages: `_headers`, no parts of files. `--delay` and `--rate` make the line slower. |
+| `serve_pages.py` | A local server with the rules of Pages: `_headers`, the function, no parts of files, like `pages.dev`. `--parts` gives parts of the movie, like `eva.ayanami.date`; `--no-function` is a day on which the function's allowance is used up. `--delay` and `--rate` make the line slower. |
 | `trace.mjs` | Plays a route in Chrome and writes down what was read and how long the game waited. Its recordings make `routes.json` (`make_pages.py --routes`). |
 
 ## In Japanese
@@ -62,8 +63,11 @@ GitHub takes up to 2 GB a file) and give its row in `web/index.html` that addres
 
 ## What is fetched ahead
 
-1. At the title: the program, then the opening, then what the game reads up to its own menu. With "Start Game" the opening is
-   called for at once. Until it is there the page shows how far it is, it can be skipped, and nothing else is fetched ahead.
+1. At the title: the list at once, and after the page has loaded the program, then the opening, then what the game reads up to
+   its own menu. On a line that should be spared (3.) the opening is not fetched before "Start Game".
+   With "Start Game" the opening plays from what is there already. If it is not there it plays while it comes, where the server
+   gives parts of files; while less than eight seconds of it are in hand nothing else is fetched ahead. `pages.dev` gives no parts:
+   there it comes whole first, the page shows how far it is, and it can be skipped.
 2. When the game opens a file: its finer pictures. For a scene also the faces and voices of its lines, in order. For a
    scenario its opening scene and the first room or battle.
 3. When nothing else is going on: rooms, characters, music and the scenario's own scenes; battle files once a battle
@@ -78,11 +82,46 @@ Voices outside of scenes, in talks the player starts, cannot be known in advance
 
 The place of a recording comes from the program's own table (`Voices` in `make_pages.py`): all 34,075 were compared.
 
+## The program
+
+`index.wasm` is 56.6 MB, and 8.1 MB with gzip. With Brotli it is 3.5 MB, but Chrome cannot unpack that in a script (159: no,
+WebKit 27.2: yes), only when the answer itself says `Content-Encoding: br`, and Pages sends no file of ours that way. So a small
+function does. `/program/<name>.wasm` answers with `app/<name>.br.bin`, or `.gz.bin` where the browser does not take Brotli.
+If that does not work, `loader.js` fetches the `.gz.bin` and unpacks it as before.
+
+The free plan gives 100,000 calls of functions a day; a first visit needs two (program and data), a later one none.
+The project is set to "fail open": beyond that the site goes on, and the program comes the second way. Tried with `--no-function`.
+
+`make_pages.py` needs the `brotli` command for this (`brew install brotli`). Packing takes a while and is only done anew when
+the program has changed.
+
+## The opening
+
+`build/movie/opening.small.mp4` (12.95 MB) takes the place of `web/opening.mp4` (19.05 MB) in the copy; if it is missing,
+the big one is used. The picture was encoded from the PS2 disc's `MOVIE/OPENING.PSS`, not from the present file; the sound
+is the present one, byte for byte. Both have 2,703 frames. Against the disc (VMAF): 90.2 before, 89.0 now.
+
+```bash
+ffmpeg -i OPENING.PSS -i ../web/opening.mp4 -map 0:v:0 -map 1:a:0 -c:a copy -c:v libx264 -preset veryslow -crf 20 \
+  -pix_fmt yuv420p -vf setsar=7/6 -x264-params keyint=60 -movflags +faststart ../build/movie/opening.small.mp4
+```
+
 ## Headers
 
-`make_pages.py` writes `_headers`. Cloudflare may keep `app`, `disc` and `hd` near the player (`public`), since their names change
-with their content. `hd/<version>/index.bin` and `title/smoke.bin` are called JSON there because Cloudflare packs by type and
-never packs plain bytes.
+`make_pages.py` writes `_headers`. Every file of the page lies in `app/` under a name that changes with its content, so `app`,
+`disc` and `hd` are kept for good, by the browser and (`public`) by Cloudflare near the player. Only `index.html`,
+`app.webmanifest` and `robots.txt` are asked for again. Cloudflare keeps a file by the ending of its name and not by its headers:
+`.json`, `.vtt` and `.m4a` are not among them, so these get `.bin` behind their names and their type in `_headers`.
+`hd/<version>/index.bin` and the points of the smoke are called JSON because Cloudflare packs by type and never packs plain bytes.
+
+Nothing in Cloudflare's dashboard is needed for all this:
+
+| Setting | Why not |
+|---|---|
+| Cache Rule | The names do it. Cloudflare advises against own rules in front of Pages: they can go on giving out old files after an upload. |
+| Tiered Cache | Files of a Pages project always come through it, whatever the switch says. |
+| Early Hints | Always on for Pages, whatever the switch says. What it needs are the `Link` lines under `/`, which `make_pages.py` writes. |
+| HSTS | The switch is for the whole domain. `Strict-Transport-Security` in `_headers` does it for this address alone. A browser remembers it for a year. |
 
 The page, with the game in it (`tools/one_page.py`), has a Content-Security-Policy: scripts, workers, pictures and connections only from here, plus Cloudflare's own
 count of visits. The script inside it is let through by its sum, which is worked out anew each time, so an attribute
@@ -91,8 +130,31 @@ like `onclick=` in a page would not run; `make_pages.py` stops when it finds one
 
 ## Memory
 
-The copy takes about as much as the ordinary version, 20 to 50 MB more: see "Memory" in `../README.md`. Chrome does not keep the
-compiled program between visits here, since the copy unpacks it itself; a second visit was not slower for it.
+The copy takes about as much as the ordinary version, 20 to 50 MB more: see "Memory" in `../README.md`. Chrome keeps the
+compiled program between visits (30 to 60 MB on the disk) since the program comes from the function: only an answer handed on as it
+came is kept, so `loader.js` counts the progress on a copy of it. The copy no longer puts the unpacked program (56.6 MB)
+into the browser's store, and takes away what an older version left there.
+
+## Measured on 2026-12-26: loading
+
+Chrome on the Mac, simulated line, the copy before and after this day's work on loading. Seconds from "Start Game":
+
+| | Before | After |
+|---|---|---|
+| 50 Mbit, 40 ms, first visit, pressed at once: opening plays | 7.8 s | 1.4 s |
+| the same: the game's program runs | 4.9 s | 1.3 s |
+| 10 Mbit, 80 ms, first visit, pressed after 5 s: opening plays | 28.6 s | 1.5 s |
+| the same: the game's program runs | 14.1 s | 4.3 s |
+| Requests before a second visit's page is loaded | 16 | 1 |
+
+About a second of it is the title's own fade. The first picture of the page comes no sooner on the simulated line (0.24 s both). On 4 Mbit with 100 ms the opening starts after 2.2 s and stops three times in its first
+45 s. Without parts (`pages.dev`) it plays after 5.0 s, without the function the program runs after 5.0 s, both on 50 Mbit.
+WebKit plays it in both ways, also as a phone.
+
+On `eva.ayanami.date`, right after the upload: the program comes as Brotli with 3,479,516 bytes in 0.4 to 0.5 s; list, sounds, subtitles
+and smoke are `HIT`; the movie answers 206; `/` answers 103 with the `Link` lines; the opening plays 1.1 to 1.4 s after "Start Game" in
+Chrome and 1.7 s in WebKit. The very first visits took 3.0 and 4.3 s, most likely because Cloudflare's store near the player was still empty.
+Played there to the map in both languages. Measured from one place only, and no real phone was tried.
 
 ## Measured on 2026-12-25
 

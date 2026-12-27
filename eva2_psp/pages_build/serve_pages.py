@@ -1,12 +1,13 @@
 """Serves the pages folder on this Mac the way Cloudflare Pages does, to try it before it goes anywhere.
 
-  python3 pages_build/serve_pages.py [folder] [--port 8650] [--delay 40] [--rate 50] [--log requests.tsv]
+  python3 pages_build/serve_pages.py [folder] [--port 8650] [--delay 40] [--rate 50] [--log requests.tsv] [--parts] [--no-function]
 
 Like Pages: headers from _headers, /name for name.html, 404.html for what is not there, no parts of files (the Range
-header is not looked at). --delay adds milliseconds before every answer and --rate shares so many Mbit a second among
+header is not looked at), and /program/ as functions/program answers it. --parts sends parts of the opening, as Cloudflare's
+store does for an address of one's own. --no-function: /program/ is not there, as when that has had enough for the day. --delay adds milliseconds before every answer and --rate shares so many Mbit a second among
 all answers, for a line slower than the Mac's own. --log writes time, seconds taken, status, bytes and address.
 """
-import argparse, gzip, hashlib, http.server, mimetypes, os, threading, time, urllib.parse
+import argparse, gzip, hashlib, http.server, mimetypes, os, re, threading, time, urllib.parse
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 TEXT = ('text/', 'application/javascript', 'application/json', 'application/manifest+json')
@@ -59,13 +60,20 @@ class Handler(http.server.BaseHTTPRequestHandler):
             file = os.path.join(file, 'index.html')
         elif not os.path.isfile(file):
             file += '.html'
+        given, encoding = {}, None
+        if parts[:1] == ['program'] and not o.no_function:
+            encoding = ('br', 'br') if 'br' in self.headers.get('Accept-Encoding', '') else ('gz', 'gzip')
+            file = os.path.join(o.folder, 'app', '%s.%s.bin' % (parts[-1], encoding[0]))
         status = 200
         if not os.path.isfile(file) or path == '/_headers':
             status, file = 404, os.path.join(o.folder, '404.html')
         body = open(file, 'rb').read()
         kind = 'text/javascript' if file.endswith('.js') else mimetypes.guess_type(file)[0] or 'application/octet-stream'
         head = {'Content-Type': kind, 'Cache-Control': 'public, max-age=0, must-revalidate', 'ETag': '"%s"' % hashlib.md5(body).hexdigest()}
-        given = {}
+        if encoding and status == 200:
+            return self.answer(began, 200, body, {'Content-Type': 'application/wasm' if path.endswith('.wasm') else 'application/octet-stream',
+                                                  'Content-Encoding': encoding[1], 'Vary': 'Accept-Encoding',
+                                                  'Cache-Control': 'public, max-age=31536000, immutable, no-transform'})
         for rule, pairs in self.server.rules:
             if path == rule or rule.endswith('*') and path.startswith(rule[:-1]):
                 for name, value in pairs:
@@ -75,6 +83,11 @@ class Handler(http.server.BaseHTTPRequestHandler):
             head['Cache-Control'] = 'no-store'
         if status == 200 and self.headers.get('If-None-Match') == head['ETag']:
             return self.answer(began, 304, b'', head)
+        span = re.fullmatch(r'bytes=(\d+)-(\d*)', self.headers.get('Range', ''))
+        if o.parts and span and file.endswith('.mp4'):
+            first, last = int(span[1]), min(int(span[2] or len(body) - 1), len(body) - 1)
+            head['Content-Range'] = 'bytes %d-%d/%d' % (first, last, len(body))
+            return self.answer(began, 206, body[first:last + 1], head)
         if head['Content-Type'].startswith(TEXT) and 'gzip' in self.headers.get('Accept-Encoding', ''):
             body = gzip.compress(body, 5)
             head['Content-Encoding'] = 'gzip'
@@ -115,6 +128,8 @@ if __name__ == '__main__':
     p.add_argument('--delay', type=float, default=0)
     p.add_argument('--rate', type=float, default=0)
     p.add_argument('--log')
+    p.add_argument('--parts', action='store_true')
+    p.add_argument('--no-function', action='store_true')
     o = p.parse_args()
     s = Server(('127.0.0.1', o.port), Handler)
     s.options, s.rules, s.line, s.log = o, read_rules(o.folder), Line(o.rate * 125000), open(o.log, 'w') if o.log else None

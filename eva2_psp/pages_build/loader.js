@@ -14,11 +14,14 @@ window.pages = (() => {
 
   // A packed file of the page itself. The page shows how much of it is there next to what else it counts.
   let coming; // in the frame: what the title page is loading right now, so that it is not loaded twice
+  const onItsWay = url => coming?.get(new URL(url, document.baseURI).pathname)?.catch(() => {});
   async function unpack(url, type, size) {
-    const there = await coming?.get(new URL(url, document.baseURI).pathname)?.catch(() => {});
+    const there = await onItsWay(url);
     const packed = there ? new Response(there) : await fetch(url);
     if (!packed.ok) throw new Error(packed.status + ': ' + url);
-    let body = packed.body.pipeThrough(new DecompressionStream('gzip'));
+    return counted(packed.body.pipeThrough(new DecompressionStream('gzip')), url, type, size);
+  }
+  function counted(body, url, type, size) {
     if (size) {
       const all = Module.dataFileDownloads ||= {}, own = all[url] = {loaded:0, total:size};
       body = body.pipeThrough(new TransformStream({transform(bytes, out) {
@@ -29,6 +32,17 @@ window.pages = (() => {
       }}));
     }
     return new Response(body, {headers:{'Content-Type':type}});
+  }
+  // The program and its data come from functions/program, half as large, and the browser unpacks them itself. Where that does
+  // not answer (another server, or too many visits in a day) the packed file beside it is taken.
+  async function program(url, spare, type, size) {
+    await onItsWay(url);
+    const answer = await fetch(url).catch(() => {});
+    if (!answer?.ok || answer.headers.get('Content-Type') !== type) return unpack(spare, type, size);
+    if (type !== 'application/wasm') return counted(answer.body, url, type, size);
+    // Chrome keeps the compiled program for the next visit, but only for an answer as it came. So a copy of it is counted.
+    counted(answer.clone().body, url, type, size).body.pipeTo(new WritableStream()).catch(() => {});
+    return answer;
   }
 
   // While a piece does not come the game stands still. After a few seconds the page says why.
@@ -46,7 +60,7 @@ window.pages = (() => {
     if (parent !== window && parent.pages?.list === LIST) {
       parent.pages.speak(japanese);
       coming = parent.pages.flying;
-      return {...parent.pages, piece:told(parent.pages.piece), unpack};
+      return {...parent.pages, piece:told(parent.pages.piece), unpack, program};
     }
   } catch {}
 
@@ -91,6 +105,16 @@ window.pages = (() => {
     }
     return going;
   }
+  // The same for what comes from functions/program. It is large once it is unpacked, so nobody keeps it here: it is only to be
+  // in the browser's store.
+  function loadProgram([url, spare, size]) {
+    const going = fetch(url, {priority:'low'}).then(async answer => {
+      if (!answer.ok) throw new Error('HTTP ' + answer.status);
+      await answer.body.pipeTo(new WritableStream());
+    }).finally(() => flying.delete(url));
+    flying.set(url, going);
+    return going.catch(() => load(spare, size, {priority:'low'}));
+  }
   function find({files, pictures}, item) {
     if (item < 0) return [`/hd/${pictures.version}/${pictures.at[~item]}.bin`, pictures.size[~item]];
     const [, hash, size] = files[item >> 11], n = item & 2047;
@@ -110,6 +134,14 @@ window.pages = (() => {
   let wanted = 0, running = 0;
   // The disc waits for the opening, which is what Start Game shows and leaves a minute and a half for all the rest.
   let held = titlePage;
+  // The opening while it comes in parts: with less than eight seconds of it in hand the line is its own.
+  let shown;
+  function short() {
+    if (!shown) return false;
+    const {buffered, currentTime, duration, ended} = shown;
+    for (let i = 0; i < buffered.length; ++i) if (buffered.start(i) <= currentTime + .1 && buffered.end(i) > Math.min(currentTime + 8, duration - 1)) return false;
+    return !ended;
+  }
   // Safari and Firefox do not say what line they are on. For a phone or tablet it may be one that counts, for a computer
   // hardly ever.
   const line = navigator.connection, unknown = !line && matchMedia('(pointer:coarse)').matches;
@@ -117,7 +149,7 @@ window.pages = (() => {
   async function ahead() {
     const all = await list();
     // Nothing new is begun while the game itself waits for something.
-    while (!held && !wanted && running < (soon.length ? 4 : 2) && (soon.length || later.length && !quiet())) {
+    while (!held && !wanted && !short() && running < (soon.length ? 4 : 2) && (soon.length || later.length && !quiet())) {
       const item = own(all, soon.length ? soon.shift() : later.shift());
       if (item === undefined) continue;
       const [url, size] = find(all, item);
@@ -150,8 +182,9 @@ window.pages = (() => {
     }
   }
 
-  // The opening is played from memory: Safari plays no movie from a server that cannot send it in parts, and Pages may
-  // not. Until all of it is there the line over the black says how far it is, and it can be skipped as ever.
+  // The opening. If all of it is here by Start Game it is played from memory. If not, it is played while it comes, from a server
+  // that sends a movie in parts: Cloudflare's store near the player does, Pages itself does not, and Safari plays none from
+  // there. Then all of it has to come first; the line over the black says how far it is, and it can be skipped as ever.
   let film; // {got: bytes so far, all: a promise, blob: once it is there, stop}
   function loadFilm() {
     if (film) return film;
@@ -171,42 +204,78 @@ window.pages = (() => {
     });
     return own;
   }
+  function comesInParts() {
+    const stop = new AbortController(), late = setTimeout(() => stop.abort(), 3000);
+    return fetch(OPENING, {headers:{Range:'bytes=0-1'}, signal:stop.signal}).then(answer => answer.status === 206, () => false).finally(() => {
+      clearTimeout(late);
+      stop.abort(); // or all of it would come from a server that knows no parts
+    });
+  }
   // Puts the opening into the video, before it returns if it is there already. Once `end` is aborted nobody watches it any
   // more: it leaves the memory, or the line to the game if it was still on its way.
   async function opening(video, line, end) {
-    const own = loadFilm();
-    let address;
     held = false; // its turn is now, and it is not fetched once more later if it is skipped
+    if (!film?.blob) {
+      ++wanted; // nothing is fetched ahead meanwhile
+      let waits = true;
+      const goOn = () => {
+        if (!waits) return;
+        waits = false;
+        --wanted;
+        ahead().catch(() => {});
+      };
+      const count = setInterval(() => {
+        const text = film && say('Loading opening… {0}%', Math.floor(100 * film.got / OPENING_SIZE));
+        if (text && line.textContent !== text) line.textContent = text;
+      }, 200);
+      const inParts = await comesInParts();
+      if (inParts && !film?.blob && !end.aborted) {
+        clearInterval(count);
+        film?.stop.abort();
+        film = undefined;
+        goOn();
+        shown = video;
+        const look = setInterval(() => ahead().catch(() => {}), 1000);
+        end.addEventListener('abort', () => {
+          clearInterval(look);
+          shown = undefined;
+          ahead().catch(() => {});
+        });
+        video.src = OPENING;
+        return;
+      }
+      if (!end.aborted) {
+        const stop = loadFilm().stop;
+        end.addEventListener('abort', () => stop.abort());
+        await film.all;
+      }
+      clearInterval(count);
+      goOn();
+      if (end.aborted) return forget();
+    }
+    const address = film?.blob && URL.createObjectURL(film.blob);
     end.addEventListener('abort', () => {
-      own.stop.abort();
-      if (film === own) film = undefined;
+      forget();
       setTimeout(() => URL.revokeObjectURL(address), 1000); // Safari may be in the middle of reading it
     });
-    if (!own.blob) {
-      const count = setInterval(() => {
-        const text = say('Loading opening… {0}%', Math.floor(100 * own.got / OPENING_SIZE));
-        if (line.textContent !== text) line.textContent = text;
-      }, 200);
-      ++wanted; // nothing is fetched ahead meanwhile
-      await own.all;
-      --wanted;
-      clearInterval(count);
-      ahead().catch(() => {});
-      if (end.aborted) return;
-    }
-    video.src = own.blob ? address = URL.createObjectURL(own.blob) : OPENING;
+    video.src = address || OPENING;
+  }
+  function forget() {
+    film?.stop.abort();
+    film = undefined;
   }
 
   // While the title is on the screen: the game itself, the opening and what the game reads until its own menu. The game goes
   // first, for it is needed whether the opening is watched or skipped. When Start Game calls for the opening before its
-  // turn, that one goes ahead on the same line (priority).
+  // turn, that one goes ahead on the same line (priority). On a line that counts what it carries the opening waits for that call.
   async function preload() {
-    const {start, sets, language} = await insist(list), ofPage = start.filter(Array.isArray);
+    const {start, sets, language, program:parts} = await insist(list), ofPage = start.filter(Array.isArray);
     soon.push(...start.filter(item => !Array.isArray(item)));
     later.push(...sets.first.splice(0));
     if (held) { // not if the game has been started by now: then it loads itself
-      await Promise.all([...ofPage, ...language[japanese ? 'ja' : 'en']].map(([url, size]) => load(url, size, {priority:'low'}).catch(() => {})));
-      if (held) await loadFilm().all;
+      await Promise.all([...[...ofPage, ...language[japanese ? 'ja' : 'en']].map(([url, size]) => load(url, size, {priority:'low'})),
+        ...parts.map(loadProgram)].map(going => going.catch(() => {})));
+      if (held && !quiet()) await loadFilm().all;
     }
     held = false;
     await ahead();
@@ -221,8 +290,12 @@ window.pages = (() => {
     }).catch(() => {});
   }
   const begin = () => preload().catch(() => {});
-  if (titlePage) window.addEventListener('load', begin);
-  else begin();
+  if (titlePage) {
+    // The list is small and all the rest waits for it, so it does not wait for the page's pictures as the rest does.
+    list({priority:'low'}).catch(() => {});
+    window.addEventListener('load', begin);
+    window.caches?.delete('pspweb-wasm-v1').catch(() => {}); // 57 MB that earlier versions of this copy put there
+  } else begin();
 
-  return {list:LIST, flying, piece:titlePage ? piece : told(piece), opening, unpack, speak};
+  return {list:LIST, flying, piece:titlePage ? piece : told(piece), opening, unpack, program, speak};
 })();
