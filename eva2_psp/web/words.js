@@ -90,6 +90,7 @@
     'Settings': '設定',
     'Language': '言語',
     'Picture size': '画面サイズ',
+    'Automatic': '自動',
     'Frame rate': 'フレームレート',
     '60 a second': '60 FPS',
     'As the game draws it': 'オリジナル',

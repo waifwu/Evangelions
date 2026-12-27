@@ -2,7 +2,7 @@
 import { chromium } from '/Users/h009/src/fateextra/node_modules/playwright-core/index.mjs';
 import fs from 'node:fs'; import os from 'node:os';
 const [, , address, name, stay = 40, folder] = process.argv, profile = folder || fs.mkdtempSync(os.tmpdir() + '/eva2-phone-');
-const b = await chromium.launchPersistentContext(profile, {executablePath:new URL('slowchrome.sh', import.meta.url).pathname, headless:true, viewport:{width:915, height:412}, deviceScaleFactor:2.6, hasTouch:true, isMobile:true,
+const b = await chromium.launchPersistentContext(profile, {executablePath:decodeURIComponent(new URL('slowchrome.sh', import.meta.url).pathname), headless:true, viewport:{width:915, height:412}, deviceScaleFactor:2.6, hasTouch:true, isMobile:true,
   userAgent:'Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36', args:['--autoplay-policy=no-user-gesture-required', '--mute-audio']});
 const p = b.pages()[0], began = Date.now(), at = () => +((Date.now() - began) / 1000).toFixed(1), marks = [], faults = []; p.on('pageerror', e => faults.push(e.message));
 const cdp = await b.newCDPSession(p); const events = [];

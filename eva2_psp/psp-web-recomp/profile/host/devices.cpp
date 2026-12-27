@@ -29,6 +29,10 @@ constexpr std::uint32_t kErrorAudioNoChannel = 0x80260002u;
 constexpr std::uint32_t kErrorAudioChannelBusy = 0x80260002u;
 constexpr std::uint32_t kErrorInvalidSystemParam = 0x80110103u;
 constexpr std::uint32_t kAudioRate = 44100u;
+// How long the mix waits for a channel's next buffer (50 ms).  The guest's clock runs on real time within a frame, so on a
+// slow device the game's sound thread gets its turn after the last buffer's end, or only in the next frame.  A PSP's
+// is never late: without the wait each such turn leaves a hole of a millisecond or two in the sound, which is heard as a crackle.
+constexpr std::uint64_t kAudioWait = 2205u;
 
 std::uint32_t align_up(std::uint32_t value, std::uint32_t alignment) {
     return (value + alignment - 1u) & ~(alignment - 1u);
@@ -203,11 +207,14 @@ void Kernel::audio_output(Ctx &ctx, AudioChannel &channel, std::uint32_t buffer,
     // A buffer starts when the channel's previous one ends, or now if it is idle.
     const std::uint64_t now = now_us();
     const std::uint64_t now_sample = now * kAudioRate / 1000000u;
-    const std::uint64_t start = std::max(now_sample, channel.next_sample);
+    const bool late = channel.flowing && channel.next_sample < now_sample && now_sample - channel.next_sample <= kAudioWait;
+    const std::uint64_t start = late ? channel.next_sample : std::max(now_sample, channel.next_sample);
+    if (late) ++audio_stats_.late;
     if (!blocking && start > now_sample) {
         finish(ctx, kErrorAudioChannelBusy); // the previous buffer has not started playing yet
         return;
     }
+    channel.flowing = start == channel.next_sample;
     channel.next_sample = start + frames;
     channel.busy_until_us = channel.next_sample * 1000000u / kAudioRate;
     if (frames != 0u && buffer != 0u) {
@@ -256,8 +263,22 @@ void Kernel::mix_audio(std::uint64_t start_sample, const std::int16_t *stereo, s
 }
 
 void Kernel::drain_audio(std::uint64_t until_us) {
-    const std::uint64_t until = until_us * kAudioRate / 1000000u;
+    std::uint64_t until = until_us * kAudioRate / 1000000u;
     if (mix_ring_.empty() || mix_read_ == 0u || until <= mix_read_) return;
+    // Only what every stream has filled is handed over; the page's reserve covers the wait for the rest.
+    const std::uint64_t frame_end = until;
+    const auto wait_for = [&](AudioChannel &channel) {
+        if (!channel.flowing || channel.next_sample >= frame_end) return;
+        if (channel.reserved && frame_end - channel.next_sample <= kAudioWait) {
+            until = std::min(until, channel.next_sample);
+        } else {
+            channel.flowing = false;
+            ++audio_stats_.ended;
+        }
+    };
+    for (AudioChannel &channel : audio_channels_) wait_for(channel);
+    wait_for(audio_output2_);
+    if (until <= mix_read_) return;
     const auto frames = static_cast<std::uint32_t>(std::min<std::uint64_t>(until - mix_read_, kMixRingFrames));
     mix_out_.resize(static_cast<std::size_t>(frames) * 2u);
     for (std::uint32_t i = 0; i < frames; ++i) {

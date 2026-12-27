@@ -71,6 +71,19 @@ public:
         behind += 1u + static_cast<std::uint32_t>(count_);
         count_ = 0u;
     }
+    // A picture that goes on the canvas as soon as it is finished, because the page's own thread draws or the graphics
+    // thread gets no refreshes.  Whether such a one comes late shows only in the page's calls: lost() and overtaken().
+    void direct() noexcept {
+        ++asked, ++shown;
+        count_ = 0u;
+    }
+    // `count` pictures that nobody drew, since one call of the display had to run several frames of the game.
+    void lost(int count) noexcept {
+        asked += static_cast<std::uint32_t>(count), behind += static_cast<std::uint32_t>(count);
+        skipped += count;
+    }
+    // A picture that was drawn after the display's call had not come, and the next was drawn before any other call.
+    void overtaken() noexcept { ++behind, ++skipped, --shown; }
 
     // The refresh at which a picture that is `due_ms` is shown.  `last_ms` is any refresh before, and one is `refresh_ms` long.
     static double refresh_for(double due_ms, double last_ms, double refresh_ms) {

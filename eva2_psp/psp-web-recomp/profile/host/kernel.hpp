@@ -183,6 +183,7 @@ struct AudioChannel {
     std::uint32_t format{}; // 0 stereo, 0x10 mono
     std::uint64_t busy_until_us{};
     std::uint64_t next_sample{};  // 44.1 kHz sample index where the next buffer starts
+    bool flowing{};               // its last buffer began where the one before ended
 };
 
 struct UtilityDialog {
@@ -266,6 +267,9 @@ public:
     // Receives the mixed 44.1 kHz stereo output once per frame.
     using AudioSink = void (*)(const std::int16_t *samples, std::uint32_t frames);
     void set_audio_sink(AudioSink sink) { audio_sink_ = sink; }
+    // Buffers that came after their time and were still fitted in, and streams that ended or came too late for that.
+    struct AudioStats { std::uint32_t late{}, ended{}; };
+    [[nodiscard]] const AudioStats &audio_stats() const noexcept { return audio_stats_; }
     void savedata_choose(int index);
     // Told the path of every disc file the game opens, before the game goes on.
     using OpenWatch = void (*)(const std::string &path);
@@ -561,6 +565,7 @@ private:
     void drain_audio(std::uint64_t until_us);
     std::vector<std::int32_t> mix_ring_;    // stereo, indexed by sample % ring size
     std::uint64_t mix_read_{};              // next sample handed to the sink
+    AudioStats audio_stats_{};
     std::vector<std::int16_t> mix_out_;
     std::shared_ptr<void> sas_;             // sas.cpp state
     void install_atrac();    // atrac.cpp: ATRAC3/ATRAC3+ streams (music, speech)

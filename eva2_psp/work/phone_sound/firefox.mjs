@@ -14,7 +14,7 @@ const run = async (text, userActivation = true) => { const r = await send('scrip
 const began = Date.now(), at = () => ((Date.now() - began) / 1000).toFixed(1), say = (...w) => console.log(name, at(), ...w); let bad;
 try {
   const helpers = fs.readFileSync('/Users/h009/Desktop/Evangelion 2/eva2_psp/work/pacing/helpers.js', 'utf8');
-  await send('script.addPreloadScript', {functionDeclaration:`() => { try { const o = JSON.parse(localStorage.getItem('pspweb-ui') || '{}'); o.scale = 3; localStorage.setItem('pspweb-ui', JSON.stringify(o)); } catch {} ${helpers} }`});
+  await send('script.addPreloadScript', {functionDeclaration:`() => { try { const o = JSON.parse(localStorage.getItem('pspweb-ui') || '{}'); if ('${process.env.SCALE || 3}' !== '0') o.scale = +'${process.env.SCALE || 3}'; localStorage.setItem('pspweb-ui', JSON.stringify(o)); } catch {} ${helpers} }`});
   await send('browsingContext.navigate', {context, url:address + '?profile', wait:'interactive'});
   const enter = () => send('input.performActions', {context, actions:[{type:'key', id:'k', actions:[{type:'keyDown', value:'\uE007'}, {type:'pause', duration:40}, {type:'keyUp', value:'\uE007'}]}]});
   for (let i = 0; i < 80 && await run(`async () => typeof titleScreen === 'object' && titleScreen.scene`) !== 'menu'; i++) { await enter(); await sleep(300); }

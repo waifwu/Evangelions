@@ -2,6 +2,7 @@
 // dumps the framebuffer to a PPM for checking) and with Emscripten (presents
 // every frame to a <canvas> from requestAnimationFrame).
 
+#include "auto_size.hpp"
 #include "frame_pacer.hpp"
 #include "ge_gl.hpp"
 #include "hd_textures.hpp"
@@ -212,14 +213,20 @@ struct Rest {
     double until_ms = 0.0, length_ms = 10000.0;
 
     [[nodiscard]] bool on(double now) const noexcept { return now < until_ms; }
-    void frame(double now, int count) {
-        if (on(now)) return;
+    // `wait`: a smaller picture may help as well (AutoSize), and is tried first.
+    void frame(double now, int count, bool wait) {
+        if (wait) bad = 0;
+        if (on(now) || wait) {
+            asked_from = g_outbox.asked.load();
+            behind_from = g_outbox.behind.load();
+            frames = 0;
+            return;
+        }
         if ((frames += count) < 120) return;
         const std::uint32_t asked = g_outbox.asked.load(), behind = g_outbox.behind.load();
         const std::uint32_t pictures = asked - asked_from, wrong = behind - behind_from;
         asked_from = asked, behind_from = behind, frames = 0;
-        // One is asked for in every call that runs game frames, two of them in a call where calls are missing.  Menus and
-        // timing checks ask for none.
+        // One is asked for in every frame of the game, whether it was drawn or not.  Menus and timing checks ask for none.
         const bool much = pictures >= 50u, slow = much && wrong * 4u >= pictures;
         bad = slow ? bad + 1 : 0;
         if (bad == 2) {
@@ -229,6 +236,18 @@ struct Rest {
         } else if (much && !slow && now - until_ms > 60000.0) length_ms = 10000.0; // a minute without trouble
     }
 } g_rest;
+
+// The picture size, if the page leaves it to this (pspweb_auto_size).
+pspweb::AutoSize g_auto_size;
+// The newest picture was drawn between two calls of the display, by this page's own thread: it is seen only if the next call draws none.
+bool g_drawn_between_calls = false;
+// For ?profile.
+std::string automatic_size() {
+    if (!g_auto_size.on()) return "";
+    std::string text = " (automatic, at most " + std::to_string(g_auto_size.most());
+    if (g_auto_size.limit() != 0) text += ", " + std::to_string(g_auto_size.limit()) + " was too much";
+    return text + (g_auto_size.settled() ? ")" : ", trying)");
+}
 #endif
 
 // Queues drawing the displayed framebuffer with GL into `fbo` (0 = the canvas),
@@ -276,6 +295,7 @@ void present_gl(GLuint fbo, double since_ms = 0.0, float between = -1.0f, double
             }
             // A browser that calls this thread for no refresh at all (Safari's engine) shows such pictures as well as any.
             if (asked_ms != 0.0 && worker.refreshes(2000.0)) g_outbox.none();
+            else if (asked_ms != 0.0) g_outbox.direct();
             else g_outbox.clear();
             worker.set_waiting(0.0);
 #else
@@ -387,7 +407,8 @@ void report_web_profile() {
     const std::uint64_t flips = s.kernel->display().flips;
     const double refresh = g_pacer.refresh_ms();
     // The rest is counted on the GE thread, which reads it, starts it over and has the line shown.
-    worker.post([p = WebProfile(p), steps, ge_ms, wait_ms, game_ms, refresh, pictures = static_cast<int>(flips - p.flips_from), own = worker.threaded()] {
+    worker.post([p = WebProfile(p), steps, ge_ms, wait_ms, game_ms, refresh, pictures = static_cast<int>(flips - p.flips_from), own = worker.threaded(), sound = s.kernel->audio_stats(),
+                 size = automatic_size()] {
         auto *gl = g_session.gl.get();
         auto &ge = g_session.kernel->ge();
         // Pacing: pictures the game showed, how many calls ran 0, 1 and 2 frames, the
@@ -399,14 +420,14 @@ void report_web_profile() {
         // draws how many moved.
         static pspweb::Ge::BetweenStats between_from;
         const pspweb::Ge::BetweenStats between = ge.between_stats();
-        constexpr std::size_t kLength = 700;
+        constexpr std::size_t kLength = 900;
         auto *text = static_cast<char *>(std::malloc(kLength)); // freed once shown
         if (text == nullptr) return;
         std::snprintf(text, kLength,
                       "game %.1f | GE %.1f%s (GL %.1f) | waiting for GE %.1f | draws %.0f | tris %.0fk | readbacks %.1f"
                       " | pictures %d in %d frames | calls with 0/1/2 frames %d/%d/%d, %d by the timer | display %.2f Hz | drawn after %.1f ms (%.1f at most)"
                       " | on the display %d, %d late, %d skipped"
-                      " | between%s %d drawn, %d still, %d cut, %d elsewhere, %d changed; moved %d of %d draws, %d held; 2D moved %d of %d; %.1f ms at most",
+                      " | between%s %d drawn, %d still, %d cut, %d elsewhere, %d changed; moved %d of %d draws, %d held; 2D moved %d of %d; %.1f ms at most | sound buffers late %u, streams ended %u | size %d%s",
                       game_ms, ge_ms, own ? " on its own thread" : "", gl != nullptr ? gl->flush_ms() / steps : 0.0, wait_ms,
                       gl != nullptr ? gl->draw_calls() / steps : 0.0, static_cast<double>(ge.stats().triangles) / steps / 1000.0,
                       gl != nullptr ? gl->downloads() / steps : 0.0, pictures, p.steps, p.calls[0],
@@ -417,7 +438,8 @@ void report_web_profile() {
                       static_cast<int>(between.changed - between_from.changed), static_cast<int>(between.moved - between_from.moved),
                       static_cast<int>(between.draws - between_from.draws), static_cast<int>(between.held - between_from.held),
                       static_cast<int>(between.flat_moved - between_from.flat_moved), static_cast<int>(between.flat - between_from.flat),
-                      g_between.worst_ms);
+                      g_between.worst_ms, static_cast<unsigned>(sound.late), static_cast<unsigned>(sound.ended),
+                      gl != nullptr ? gl->render_scale() : 1, size.c_str());
         between_from = between;
         g_shown = {};
         g_between.worst_ms = 0.0;
@@ -444,7 +466,7 @@ void watch_open(const std::string &path) {
 
 // Runs the `due` frames of the game that belong to the display's refresh at `refresh_time` (0: not known); `next_time`: the
 // refresh that brings the next one.
-void run_frames(int due, double now, double refresh_time, double next_time) {
+void run_frames(int due, double now, double refresh_time, double next_time, bool by_timer) {
     auto &s = g_session;
     auto &worker = s.kernel->ge_worker();
     static double ge_busy_last = 0.0, ge_wait_last = 0.0;
@@ -482,7 +504,9 @@ void run_frames(int due, double now, double refresh_time, double next_time) {
     // another buffer gets its buffer shown as ever.
     const std::uint64_t submissions = worker.submissions();
     float between = -1.0f;
-    g_rest.frame(now, frames);
+    g_rest.frame(now, frames, g_auto_size.may_help(now));
+    const bool sixty = g_between.wanted.load() && !g_rest.on(now);
+    if (const int wanted = sixty ? frames : pictures; wanted > 1 && !g_at_once.load()) g_outbox.lost(wanted - 1);
     // Without pictures between, the one on the screen stays until the game shows its next: handing it over once more would
     // only be work, for some phones much.
     bool stays = false;
@@ -498,9 +522,13 @@ void run_frames(int due, double now, double refresh_time, double next_time) {
     flips_last = flips;
     submissions_last = submissions;
     if (s.use_gl) {
+        if (g_drawn_between_calls && !stays && !g_at_once.load()) g_outbox.overtaken();
+        g_drawn_between_calls = by_timer && !stays && !worker.threaded();
         if (!stays) present_gl(0, g_web_profile.enabled ? now : 0.0, between, refresh_time != 0.0 ? refresh_time : now, g_pacer.refresh_ms(),
                                 next_time);
         g_web_profile.rest = g_rest.on(now);
+        if (g_auto_size.frame(now, frames, g_outbox.asked.load(), g_outbox.behind.load(), g_rest.on(now), display.vcount - display.change_vcount >= 20u))
+            EM_ASM({ if (Module.pspSize) Module.pspSize($0, $1, $2); }, g_auto_size.size(), g_auto_size.limit(), g_auto_size.settled() ? 1 : 0);
         report_web_profile();
         // The frame's cost is whichever thread was busier: the guest (not
         // counting time spent waiting for the GE) or the GE.
@@ -537,7 +565,7 @@ void web_late(void *) {
     const double now = emscripten_get_now();
     if (const int due = g_pacer.late(now); due > 0) {
         g_web_profile.late += due;
-        run_frames(due, now, g_pacer.beat_ms(), g_pacer.next_by_beat_ms());
+        run_frames(due, now, g_pacer.beat_ms(), g_pacer.next_by_beat_ms(), true);
     }
     watch_for_late();
 }
@@ -552,7 +580,8 @@ void web_frame() {
     const double now = emscripten_get_now();
     const double refresh_time = g_display_loop ? refresh_time_ms() : 0.0;
     const int due = g_pacer.frames(refresh_time != 0.0 ? refresh_time : now, g_display_loop);
-    run_frames(due, now, refresh_time, g_pacer.next_ms());
+    if (due == 0) g_drawn_between_calls = false; // this call takes what is there
+    run_frames(due, now, refresh_time, g_pacer.next_ms(), false);
     watch_for_late();
 }
 } // namespace
@@ -578,6 +607,12 @@ extern "C" EMSCRIPTEN_KEEPALIVE int pspweb_set_render_scale(int scale) {
         g_session.scale.store(used);
     });
     return scale;
+}
+
+// The size is found by how the pictures come (AutoSize), which tells the page by Module.pspSize; with a `size` of 0 no more.
+extern "C" EMSCRIPTEN_KEEPALIVE void pspweb_auto_size(int size, int most, int limit) {
+    if (size > 0) g_auto_size.start(size, std::min(most, std::max(g_session.max_scale, 1)), limit);
+    else g_auto_size.stop();
 }
 
 // The page wants to know whether the screen is black (web/pauses.js): the next `pictures` are looked at...
@@ -695,10 +730,13 @@ int main() {
     if (!start_session(japanese ? "/game/EBOOT.JA.BIN" : "/game/EBOOT.BIN", "/game/disc", "/game/ms0", PSPWEB_GUEST_PATH,
                        japanese ? "/game/japanese.manifest" : streamed ? "/game/disc.manifest" : "", "disc"))
         return 1;
-    // The GE gets a thread of its own (with the canvas) unless ?threads=0 or the
-    // browser cannot draw WebGL2 on an OffscreenCanvas.
+    // The GE gets a thread of its own (with the canvas) unless ?threads=0, Android Chromium
+    // (where OffscreenCanvas worker commits stall VSync on phones; ?threads=1 overrides),
+    // or the browser cannot draw WebGL2 on an OffscreenCanvas.
     const bool threaded = EM_ASM_INT({
-        if (/[?&]threads=0(&|$)/.test(Module.pspQuery || location.search)) return 0;
+        var q = Module.pspQuery || location.search;
+        if (/[?&]threads=0(&|$)/.test(q)) return 0;
+        if (!/[?&]threads=1(&|$)/.test(q) && /Android/.test(navigator.userAgent) && navigator.userAgent.indexOf('Chrome/') >= 0) return 0;
         try {
             return typeof OffscreenCanvas != 'undefined' && !!new OffscreenCanvas(1, 1).getContext('webgl2') ? 1 : 0;
         } catch (e) {

@@ -3319,7 +3319,34 @@ pictures. What it costs on a phone can be seen there with `?keep=0` in the addre
 
 Online at eva.ayanami.date since the same evening (upload `7b269f7f`, the one before was `29a89732`), and played there as a phone: Chrome and Firefox at full speed, no dropout in the room.
 
-Not tried: a real phone, and the sound by ear. The files of before are in `work/before_phone_sound/`. The apps are not built with it; of the shared files `frame_pacer.hpp`, `outbox.hpp` and `ge_worker.*` changed; for the apps
+**Changed again the same evening (20:29 to 20:32, not by the session that wrote the above), online since 27 December 2026, about 0:17** (upload `5f3674d6`, the one before was `7b269f7f`):
+
+- *Phones play the sound another way*: `pushBuffered` in `shell.html` hands the browser pieces of 33 ms with 5 ms of overlap, about 100 ms ahead, and no longer uses the `WORKLET` above, which is for computers now.
+  `?audio=worklet` and `?audio=buffer` choose. The `?profile` line ends with `[buffer]` when it is in use.
+- *Chrome on Android draws on the page's own thread* (`?threads=1` brings the graphics thread back). Firefox keeps the graphics thread.
+- `Rest` starts its count afresh after each rest.
+
+Tried before the upload: a pure tone (`work/phone_sound/tone.mjs`) has no click, but the pieces hide no shortage: at 97 % speed it has eight gaps in 30 seconds, together 0.7 s. On the slow cores, side by side, both ways at full
+speed: 20 shortages in the visit against 7 with the worklet, nearly all while loading; in the room 1 against 0. Online as a phone, Chrome: 6 in the visit, none in the room; Firefox: none in the room; Chrome as a computer: 60 of 60 in time.
+For about a minute after the upload Cloudflare still gave one browser the page of before.
+
+**The crackle was in the game's own sound, found on 27 December 2026.** The phone crackled with both players while `?profile` showed 0 underruns: neither player could hear of it. The guest's clock runs on real time within a frame, and
+at the end of each frame `drain_audio` (`profile/host/devices.cpp`) handed over that frame's sound whether the game's sound thread had had its turn or not. On a slow device it had not: a hole of 0.2 to 2.7 ms, and the late buffer began later.
+Now the mix hands over only what every stream has filled, waits up to 50 ms for the rest (the player's reserve covers that), and a late buffer goes exactly where the one before ended (`kAudioWait`, `flowing`).
+`?profile` counts it: `sound buffers late` were rescued, `streams ended` were not.
+
+| The game's sound before any player, in the room | Speed | Holes before | now |
+|---|---|---|---|
+| Chrome, processor slowed 5 times | 100 % | 230 in 12 s | 0 (236 late buffers rescued) |
+| the same, slowed 10 times | about 70 % | not measured | 0, but 28 underruns: below full speed the player runs dry |
+| Chrome at the Mac's own speed | 100 % | 2 in 15 s | not measured |
+
+Firefox at the Mac's own speed had 95 late buffers in under half a minute, each a hole before. From the title through loading to the map (slowed 3 times) and into the first battle (as a computer): no hole with a hard edge, no faults.
+Tests: `work/phone_sound/raw.mjs`, `whole.mjs`, `holes.py`, `steps.py`. `work/pacing/loads.mjs` no longer reaches the game since it lives in a frame. Way back: `work/before_sound_holes/`.
+Online since 27 December 2026 (upload `0e844b8e`, the one before was `5f3674d6`). Checked there: Chrome slowed 5 times at full speed, 243 late buffers rescued, no hole; Firefox at full speed, 35 late buffers, none lost.
+On the phone that had crackled it "seems fixed now" (its owner, 27 December 2026).
+
+The files of before the first repairs are in `work/before_phone_sound/`. The apps are not built with it; of the shared files `frame_pacer.hpp`, `outbox.hpp` and `ge_worker.*` changed; for the apps
 they only count a little more and act as before.
 
 ## Not done
@@ -3343,6 +3370,27 @@ they only count a little more and act as before.
   chosen addresses.
 - REA did not start in this session, so Ghidra was run directly.
 
+### Automatic picture size (browser version), 27 December 2026
+
+**What it does.** *Picture size* begins with **Automatic**, and that is what holds unless a size was chosen by hand; a chosen one is never touched. The setting shows what was found, as in "Automatic (960×544)".
+A browser says little about a device's graphics chip, so nothing is guessed: the game counts the pictures that come late or never. Phones begin at 960×544, computers at 1440×816, never above what the screen can show, and phones not
+above 1440×816 (heat). What was found is remembered (`auto` in the page's settings), a size that proved too much for a day.
+
+- A quarter of the pictures late for four seconds: one size smaller, until they come in time. If not even the smallest shows more of them, the size is not the reason: back, and for two minutes (then four, ...) left alone.
+- Ten seconds in time after going down: the size before is tried again, since a scene may only have been loading.
+- Twenty seconds in time otherwise: one size larger at a moment when nothing moves, or half a minute later. It stays after six good seconds. If not, it is tried again after five minutes, then ten, up to an hour.
+- The pictures between (`Rest`) rest only when a smaller size can not help.
+
+**Where.** `profile/host/auto_size.hpp` decides, `main.cpp` feeds it (`g_auto_size`, `pspweb_auto_size`), `shell.html` has the setting (`setScale`, `Module.pspSize`). OPTIONS uses the row the app for Android already had. `?profile` ends with
+`size 2 (automatic, at most 3, 3 was too much)`.
+
+**Repaired with it: late pictures were not counted where the page's own thread draws**, that is in Chrome on Android since 26 December 2026, so `Rest` never came there. `Outbox::direct`, `lost` and `overtaken` count them from the display's calls,
+also for a browser that gives the graphics thread no refreshes.
+
+**Tried** on this Mac: twelve made-up devices (`scripts/test_auto_size.cpp`); with `work/auto_size/sizes.mjs` Chrome as a fast phone (2 to 3 after 50 s), drawn in software (2 to 1 within 5 s, then 30 pictures a second), slowed 8 times (down, no help, back to 2),
+as a computer (3 to 4), Safari's engine as an iPhone (stays at 2), Firefox as a phone (stays at 2 for the 45 s); a size chosen by hand stays; the setting in the page and in OPTIONS in both languages (`setting.mjs`); the map and the first
+battle without faults or holes in the sound. **Not tried:** a real phone, a phone that gets hot. As it was before: `work/before_auto_size/`. Online since 27 December 2026; the apps do not have it yet.
+
 ### The settings in the game's Options
 
 **What it does.** OPTIONS, on the title screen and in the system menu, has the settings of the page or app between "D-Pad Behavior" and "Exit Options". It is
@@ -3351,7 +3399,7 @@ used like the rows above them: Enter opens the values, the arrows choose, Enter 
 | Row | Browser | Mac | Android |
 |---|---|---|---|
 | Language | yes | yes | yes |
-| Picture Size | four sizes | four sizes | Automatic and four sizes |
+| Picture Size | Automatic and four sizes | four sizes | Automatic and four sizes |
 | Frame Rate: 60 FPS, Original | yes | yes | yes |
 | Full Screen | where the browser can | yes | no, it always is |
 | Sound | yes | yes | yes |
