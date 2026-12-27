@@ -4,13 +4,16 @@ The master edition of *Evangelion 2: Another Cases* as a Windows program: the sa
 with OpenGL 3.3, sound through WASAPI. Built on this Mac, without a Windows PC. It needs Windows 10 (version 1607) or later,
 64 bit, a processor with SSE4.2 and a graphics card with OpenGL 3.3.
 
-| | |
+**Download:** [Evangelion2-Setup.exe](https://github.com/waifwu/Evangelions/releases/latest/download/Evangelion2-Setup.exe) (1.72 GB). Run it; it installs for you alone and needs no
+administrator. Nobody has signed the program, so Windows may warn before the first start: choose "More info", then "Run anyway".
+
+"Check for Updates" in the menu and in OPTIONS asks GitHub for a newer release; the app also looks by itself. The new installer goes over the old version, and saves and settings stay.
+
+| Where | What |
 |---|---|
-| `build/Evangelion2-Setup.exe` | the installer, 1.72 GB. For the user alone, no administrator needed; English and Japanese |
+| `build/Evangelion2-Setup.exe` | the installer as `tools/build_app.sh` makes it, in English and Japanese |
 | `build/Evangelion 2/` | the same program with `game.pak` and `pictures.pak`; runs from any folder |
 | Saves, settings, `log.txt` | `%APPDATA%\Evangelion 2`; the uninstaller leaves them. A log of 4 MB becomes `log.old.txt` |
-
-Nobody has signed the program, so Windows may warn before the first start ("More info", then "Run anyway").
 
 ## How it is made
 
@@ -25,7 +28,7 @@ Nobody has signed the program, so Windows may warn before the first start ("More
 
 `tools/build_app.sh` makes all of it (Homebrew's `mingw-w64`, `cmake`, `ninja`; `makensis` out of electron-builder's cache).
 The first build translates the 475 generated files and takes minutes, later ones seconds.
-A new version: raise the numbers in `app/version.h`, build, and put `Evangelion2-Setup.exe` under this name into the GitHub release.
+A new version: raise the numbers in `app/version.h`, build, and make a release for all three apps (`../eva2_mac/README.md`, "A new version").
 The app only offers a release that has this file, so one for the other systems alone does not reach Windows.
 The installer may not grow much more: with 2 GB `makensis` can make none, and it has 1.72 GB.
 
@@ -62,7 +65,7 @@ refresh is told 8 to 37 ms after the last, so the display counts as 85 to 111 Hz
 
 New in the installer of 26 December 2026, 16:56 ("Smoother motion" in `../eva2_psp/README.md`): the disc is read by a thread of its own, the room camera has 10 and 4 degrees, and on
 displays of 118 Hz and more pictures come evenly (`../eva2_mac/native/even_spacing.hpp`, `rest_until` in `wgl.cpp`). The changed files were compiled, and `parts.cpp` tests the rule for the spacing.
-Also in it ("Quicker answers" there): the sound's reserve goes down to 25 ms where the device allows it (33 at the least in the source since, **not in a built app yet**), pictures do not wait for a refresh in timing checks, and circle and triangle count as soon
+Also in it ("Quicker answers" there): the sound's reserve goes down to 25 ms where the device allows it (33 at the least since the build of 27 December), pictures do not wait for a refresh in timing checks, and circle and triangle count as soon
 as a walk ends.
 Tested with that build under Wine 7.7: from the start to Shinji's room, circle and triangle four pictures after a walk, and on to the map, in English and Japanese; `parts.cpp` 76 right, none wrong; all 2,071 files in the two packs are the
 project's. One of five such walks did not reach the map within its 110 seconds, though the game ran on at full speed; the same script arrived in 35 to 38 seconds twice afterwards, and why it did not that once is not known. The sound has a

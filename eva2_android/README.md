@@ -3,13 +3,10 @@
 The translated game of `../eva2_psp` as a native app (arm64, Android 10 or later, OpenGL ES 3.0). It opens straight into the
 game. Everything is in the APK, which is 1.7 GB for that reason; the app reads the game's files right there and unpacks nothing.
 
+**Download:** [Evangelion2.apk](https://github.com/waifwu/Evangelions/releases/latest/download/Evangelion2.apk) (1.74 GB). Open it on the phone and allow the browser or file manager
+to install apps when Android asks. It takes twice its size until the downloaded file is deleted.
+
 ## On the phone
-
-Turn on USB debugging, connect the phone, then:
-
-    tools/install.sh
-
-Or copy `build/evangelion2.apk` to the phone and open it there. It then takes twice its size until the copy is deleted.
 
 The three lines at the upper left, or the phone's back button, open the settings: picture size, frame rate, sound, touch
 buttons, what the fingers do, and saves as a ZIP file (the browser version's export can be imported). "Speed" shows
@@ -46,7 +43,7 @@ That is what the app has the right to use the network for (`INTERNET`); the game
 whether the file is there before it says anything. How to make a release: `../eva2_mac/README.md`, "A new version".
 
 **26 December 2026:** after a message was closed, the first presses could get lost, because the controls waited until nothing was held. Now only a gamepad's
-buttons are waited for (`feed_controls` in `native/engine.cpp`). Built into the APK, not yet tried on a phone.
+buttons are waited for (`feed_controls` in `native/engine.cpp`).
 
 ## Building
 
@@ -55,17 +52,20 @@ buttons are waited for (`feed_controls` in `native/engine.cpp`). Built into the 
 
 They need the Android SDK with an NDK, CMake, Ninja and Android Studio's Kotlin compiler, and download nothing.
 
+To put a build of your own on a phone, turn on USB debugging, connect it and run `tools/install.sh`. It goes over the downloaded app only if both have the same key (below).
+
 `tools/build_apk.sh test` makes `build/evangelion2.test.apk` for measuring and trying, not for players: simpleperf and `run-as` get into it, and it takes
 settings from the start (`adb shell am start -n eva2.anothercases/eva2.app.MainActivity --ei scale 1 --ez speed true --es language ja`). `tools/install.sh test` puts it on the phone.
 The other one takes neither. Kotlin's library goes through R8, which leaves out what the app does not use; the app's own classes stay as written (`app/keep.txt`).
 
 ### The key
 
-Android installs a new version over the old one only if both are signed with the same key. The key is `~/.android/debug.keystore` of this Mac: keep a copy of it.
-For a key of your own, `build_apk.sh` reads `EVA2_KEYSTORE` (the file), `EVA2_KEYSTORE_PASSWORD`, `EVA2_KEY_ALIAS` and `EVA2_KEY_PASSWORD` (left out if it is the same).
+Android installs a new version over the old one only if both are signed with the same key. Version 1.1 is out since 27 December 2026, signed
+with `~/.android/debug.keystore` of the Mac it was made on. **Every later release needs that same file: keep a copy of it somewhere else.** Its certificate begins with `cb5579ba` (SHA-256), which `build_apk.sh` prints at its end.
+For a build with another key, `build_apk.sh` reads `EVA2_KEYSTORE` (the file), `EVA2_KEYSTORE_PASSWORD`, `EVA2_KEY_ALIAS` and `EVA2_KEY_PASSWORD` (left out if it is the same).
 
 **Another key means that every installed copy refuses the update.** Whoever has one must export the saves in the settings, uninstall the app (which deletes its
-saves), install the new one and import them. So change it before the app is given to anybody, or not at all. Android can also be shown that a new key follows the
+saves), install the new one and import them. So the key stays as it is, now that the app is out. Android can also be shown that a new key follows the
 old one (`apksigner rotate`), which needs both keys; that has not been tried here.
 
 - `native/`: window, frame timing, sound, touch buttons and controls. The game and its engine are read from
@@ -101,8 +101,8 @@ saves, which are `native/save_files.cpp`. What only a window of Android's does i
 
 Checked on 25 December 2026, with the APK of 19:50 that day, the first with the smooth room camera (`../eva2_psp/README.md`,
 "The room camera turns smoothly"): all of these, without a fault; `compare.cpp` in three games of 2,600 frames, none of which came to a room.
-A walk through the bedroom in this engine, built for the Mac, turned the camera as the formula says. **The app has not run on a phone or in an
-emulator yet.** Only there can be seen: picture and sound, speed and heat, vibration, a real gamepad and camera hole, a graphics
+A walk through the bedroom in this engine, built for the Mac, turned the camera as the formula says. The app had not run on a phone or in an
+emulator then; the emulator came on 27 December 2026 (below). Only on a phone can be seen: picture and sound, speed and heat, vibration, a real gamepad and camera hole, a graphics
 reset, the picture behind the settings after coming back, and whether the sound drops out while a room loads.
 
 Checked again on 25 December 2026 with version 1.1 (APK of 23:42): all of these, without a fault; `compare.cpp` in two games of 1,500 frames. The panels also in Japanese,

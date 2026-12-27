@@ -3,7 +3,9 @@
 The master edition (`../eva2_psp`) as an app of its own: the C++ of the port, compiled for Apple silicon, without a browser.
 It needs an Apple silicon Mac with macOS 14 or later. Everything is in the app (1.6 GB), and it opens straight into the game.
 
-- `build/Evangelion 2.app` is the finished app. It can be moved anywhere, for instance to Applications.
+**Download:** [Evangelion2.dmg](https://github.com/waifwu/Evangelions/releases/latest/download/Evangelion2.dmg) (1.64 GB). Open it and drag the app to Applications. It has no
+certificate from Apple, so macOS refuses the first start of a downloaded copy: allow it in System Settings > Privacy & Security ("Open Anyway").
+
 - Saves: `~/Library/Application Support/Evangelion 2/PSP/SAVEDATA`, each a folder. Game > Export Saves and Import Saves use the
   same ZIP files as the browser version and the apps for Android and Windows. An import is checked as a whole first; a damaged file changes nothing.
 - Settings: Command-comma or M. Fullscreen: F, or Control-Command-F. The game's own OPTIONS has all of them too, with the saves, the
@@ -11,7 +13,7 @@ It needs an Apple silicon Mac with macOS 14 or later. Everything is in the app (
 - Language: the Mac's, English or Japanese; Settings, View > Language or OPTIONS choose another. The app starts itself again for it.
 - Updates: five seconds after the start and every six hours the app asks GitHub for the newest release, and says so when it is newer and has a file for the Mac. "Check for
   Updates" in the app's menu and in OPTIONS asks at once. It then opens the download in the browser; the new app is dragged over the old one. Saves and settings stay.
-- It is signed for this Mac only ("ad hoc"). On another Mac, macOS warns at the first start.
+- A build of your own is `build/Evangelion 2.app`. It is signed "ad hoc", for the Mac that made it, and starts there without a question.
 
 ## How it is made
 
@@ -33,7 +35,7 @@ The app only reads `../eva2_psp` and `../eva2_android` and changes nothing there
     cmake -S native -B build/native -G Ninja -DCMAKE_BUILD_TYPE=Release -DCMAKE_OSX_DEPLOYMENT_TARGET=14.0   # once
     cmake --build build/native -j 4     # minutes the first time, seconds later
     tools/build_app.sh                  # the app, with copies of the game's files that share their room on the disk
-    tools/make_dmg.sh                   # build/Evangelion2.dmg, for a release and for Downloads in the browser version
+    tools/make_dmg.sh                   # build/Evangelion2.dmg, for a release
 
 After a change in `../eva2_psp` (texts, pictures, program) or in the Android app's sources, run the last two again. When a script
 of the browser version changes (`controls.js`, `bindings.js`, the saves in `shell.html`), its twin here has to change too:
@@ -41,15 +43,21 @@ of the browser version changes (`controls.js`, `bindings.js`, the saves in `shel
 
 ## A new version
 
-1. Raise `CFBundleShortVersionString` and `CFBundleVersion` in `app/Info.plist`, then `tools/build_app.sh` and `tools/make_dmg.sh`.
-2. For Android, `versionName` and `versionCode` in `../eva2_android/app/AndroidManifest.xml`, then its `tools/build_apk.sh`. Both apps get the same number.
-3. A release at github.com/waifwu/Evangelions with the tag `v1.2` (the number with a v) and the files `Evangelion2.dmg`, `Evangelion2.apk` and `Evangelion2-Setup.exe`, always all three, under these
-   names. GitHub takes files up to 2 GB; on 25 December 2026 they had 1.64 and 1.74 GB. A release without `Evangelion2.dmg` is not offered on the Mac, one without `Evangelion2.apk` not on Android, and one without `Evangelion2-Setup.exe` not on Windows. The apps only look at the latest release: one with a repair for a single system still needs all three files, or it hides the release before it from the others.
+Version 1.1 is out since 27 December 2026, with the builds of 1:48 and 1:49 that day, at
+[github.com/waifwu/Evangelions/releases](https://github.com/waifwu/Evangelions/releases). The next one needs a higher number, 1.2: an app only offers a release whose number is above its own,
+so another 1.1 would reach nobody who has one. (Builds before the release were called 1.1, too. Whoever has one of those has to download the release by hand.)
 
-The updaters see a release only if the repository is public: they ask `/releases/latest` as anybody would and hold no key. On 25 December 2026 it was private and had
-no release, so "Check for Updates" says that GitHub answered 404. The address is `Releases` in `Info.plist`, and `Updater.kt` on Android.
-macOS does not know the maker of this app (there is no Apple certificate). The first start of a downloaded copy has to be allowed in System Settings > Privacy & Security.
-The app does not put a new version in its own place for the same reason. `updater.log` beside the saves says what GitHub answered.
+1. Raise the number in all three apps, always to the same one: `CFBundleShortVersionString` and `CFBundleVersion` in `app/Info.plist`; `versionName` and `versionCode` in
+   `../eva2_android/app/AndroidManifest.xml`; all three lines of `../eva2_windows/app/version.h`.
+2. Build all three: `tools/build_app.sh` and `tools/make_dmg.sh` here, `tools/build_native.sh` and `tools/build_apk.sh` for Android (with the same key as before, see its README), `tools/build_app.sh` for Windows.
+3. Make a release at github.com/waifwu/Evangelions with the tag `v1.2` (the number with a v) and the files `Evangelion2.dmg`, `Evangelion2.apk` and `Evangelion2-Setup.exe`, always all three, under these
+   names. The APK is called `evangelion2.apk` when it is built and needs its capital letter. GitHub takes files up to 2 GB; those of 1.1 have 1.64, 1.74 and 1.72 GB.
+4. The links on the site and in the READMEs go to the latest release and stay as they are. Only the sizes beside them, in `../eva2_psp/web/index.html` and the READMEs, are written by hand.
+
+An app offers a release only if its own file is in it. The apps look at the latest release alone: one with a repair for a single system still needs all three files, or it hides the release before it from the others.
+
+The updaters ask `/releases/latest` as anybody would and hold no key, so they work only while the repository is public. Without a release they say that GitHub answered 404. The address is `Releases` in `Info.plist`,
+`Updater.kt` on Android and `updater.cpp` on Windows. The app does not put a new version in its own place, because macOS has to allow each downloaded copy. `updater.log` beside the saves says what GitHub answered.
 
 ## Tests
 
@@ -100,7 +108,7 @@ On 26 December 2026, with presses that wait until a menu takes them ("Presses th
 languages without a difference, now also with several keys struck in one frame; in the test app quick and overlapping keys and a gamepad's tap of 24 ms, all counted.
 Built again at 8:11 because one press moved two rows on the title screen: `compare.cpp` 1,500 frames without a difference, one row for each press on the title.
 
-Later on 26 December 2026, after repairs to the saves, the restart, the updater and the gamepad (not yet in the finished app or the disk image): `compare.cpp` 1,500 frames
+Later on 26 December 2026, after repairs to the saves, the restart, the updater and the gamepad: `compare.cpp` 1,500 frames
 in each language and with both sets of keys without a difference; 55 made-up ZIP files, good and damaged, with the same answers as the browser version; in the test app
 an import of 18 saves zipped as the Finder does it, deleting, quitting and going back to the title right after a save with a slow disk, an app that was moved while it ran, and
 the updater against releases with and without a file for the Mac.

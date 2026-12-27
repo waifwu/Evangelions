@@ -1,7 +1,11 @@
 # Evangelion 2: Another Cases (PSP) — master version groundwork
 
 The English master build uses the PSP edition (disc ID ULJS00061, v1.01) and material
-from the PS2 version. On a Mac, double-click **Play Another Cases.command** to open
+from the PS2 version. It is finished and out: online at [eva.ayanami.date](https://eva.ayanami.date/), and as apps for the
+Mac, Windows and Android under [Releases](https://github.com/waifwu/Evangelions/releases/latest). These are the working
+notes behind it, written along the way; where a dated passage says that something is not in the apps, it was so on that day.
+
+To play a build of your own on a Mac, double-click **Play Another Cases.command** to open
 the title screen. Keep the server window open while you play.
 The PPSSPP fallback still uses the original Japanese disc.
 
@@ -20,7 +24,7 @@ The PPSSPP fallback still uses the original Japanese disc.
 | `patches/psp-web-recomp-eva2psp.patch` | The changes made to that clone's runtime for this game (`git apply` it on a fresh clone) |
 | `patches/psprecomp-eva2psp.patch` | The same for `PSPRecomp` inside it: one translation for two programs (`--alternate`), see "In Japanese"; the clock that is looked at in nested calls; memory accesses at its edge |
 | `rebuild.sh` | Rebuilds the recompiled page with the Homebrew Emscripten |
-| `pages_build/` | Makes `pages/`, a private copy of the browser version for Cloudflare Pages, with files fetched ahead; see its README |
+| `pages_build/` | Makes `pages/`, the copy of the browser version for Cloudflare Pages that is online at `eva.ayanami.date`, with files fetched ahead; see its README |
 | `ppsspp-web/site/` | The unofficial PPSSPP WebAssembly page, copied from `root-hunter.github.io/ppsspp-web` on 2026-12-18. `another_cases.iso` in it is a link to `disc/` |
 
 ## How the program was obtained
@@ -386,10 +390,10 @@ sound only after the first press, so the music starts with the menu. Reduced mot
 blinking, the slides and the rings. It draws only while something on it moves and can be seen: not under the running game,
 behind a panel or with the background stopped. (Until 21 December 2026 it drew 60 pictures a second under the game too, and
 after every change of the window's size twice as many, three times as many and so on; `work/title/drawing.mjs` counts them.)
-**Downloads** offers the apps that lie in `downloads/` beside the page. Since 26 December 2026 the Windows installer is one of them (`eva2_windows/README.md`). The page asks for each file named in `index.html`
-(`Evangelion2.apk`, `Evangelion2.dmg`, `Evangelion2-Setup.exe`); one that is not there reads "Coming soon". `rebuild.sh` links the
-Android app, the Mac's disk image and the Windows installer there. An app that lies elsewhere gets its address as `href` in `web/index.html` instead of
-`data-file`. **Other Games** leads to four more Evangelion games, in the same tab; their pictures are `web/title/game-*.png`.
+**Downloads** has the three apps. Since 27 December 2026 its rows in `web/index.html` lead to the latest release on GitHub
+(`Evangelion2.apk`, `Evangelion2.dmg`, `Evangelion2-Setup.exe`), here and online; the sizes in them are written by hand. A row can also name a file beside the page with
+`data-file` instead of `href`: the page then asks for it, and one that is not there reads "Coming soon". `rebuild.sh` still links the own builds into `downloads/` for that.
+**Other Games** leads to four more Evangelion games, in the same tab; their pictures are `web/title/game-*.png`.
 
 The walkthrough uses captures from the English browser build (`web/guide/`, 966 x 547), with pin positions in `web/guide.js`.
 A topic's body in that file is a list of paragraphs; an entry `{columns, rows}` becomes a table. `guide.js`,
@@ -3131,7 +3135,7 @@ again on Android. The graphics thread does not spin when idle, it sleeps 4 ms at
 
 **Left.** The waiting in `GeWorker::call` spins in the browser, where the main thread may not sleep. Finer pictures are loaded one after another, on a thread that nothing
 waits for. The apps keep a second copy of the letters in memory (2.5 MB, 5.7 in Japanese). While the ordinary page loads it can show up to 157 %, because it counts
-unpacked bytes against the packed length (`Content-Length` in `index.js`); the copy for Cloudflare counts right. The apps are not signed by a known maker. Nothing is released on GitHub, so the updaters find nothing.
+unpacked bytes against the packed length (`Content-Length` in `index.js`); the copy for Cloudflare counts right. The apps are not signed by a known maker.
 
 ### Even pictures: second repairs of 26 December 2026
 
@@ -3264,7 +3268,7 @@ once. Android went to 25 ms before without looking; there it is safer now rather
 
 **33 ms instead of 25, later that evening.** On the Mac the one gap of the test came while 24 to 32 ms were waiting, and in the story recording 25 ms brought a gap more and the way back to 50. With 33 ms as the least the browser has as many
 gaps as with 50 in all five recordings and, but for the two slowed ones, 30 to 31 ms waiting. In the apps nothing is left of the measured rule: 33 ms are their old least, so `audio.cpp` is the old one again (Android with 33 instead of 25). The browser
-version has it since 17:40; **the apps are not built with it yet**, on the user's word. The files of before are in `work/before_sound_floor/`. `sound.cpp` (Mac, Android) runs without a fault, and the Windows file compiles.
+version has it since 17:40; the apps have it since their builds of 27 December 2026, which are the released ones. The files of before are in `work/before_sound_floor/`. `sound.cpp` (Mac, Android) runs without a fault, and the Windows file compiles.
 
 **After a walk.** When the stick is let go the game plays the movement in which the person comes to a stand, and in that loop it did not look at the buttons. Now it does, as while standing and walking. Pressed 0 to 16 frames after a walk
 in the game alone: before, frames 1 to 8 were lost, now every press opens its list after 21 frames (circle) or 19 to 20 (triangle), as from standing. In the browser, where the press used to be repeated: circle 460 to 560 ms before and 343 to
@@ -3346,7 +3350,7 @@ Tests: `work/phone_sound/raw.mjs`, `whole.mjs`, `holes.py`, `steps.py`. `work/pa
 Online since 27 December 2026 (upload `0e844b8e`, the one before was `5f3674d6`). Checked there: Chrome slowed 5 times at full speed, 243 late buffers rescued, no hole; Firefox at full speed, 35 late buffers, none lost.
 On the phone that had crackled it "seems fixed now" (its owner, 27 December 2026).
 
-The files of before the first repairs are in `work/before_phone_sound/`. The apps are not built with it; of the shared files `frame_pacer.hpp`, `outbox.hpp` and `ge_worker.*` changed; for the apps
+The files of before the first repairs are in `work/before_phone_sound/`. The apps have it since their builds of 27 December 2026; of the shared files `frame_pacer.hpp`, `outbox.hpp` and `ge_worker.*` changed; for the apps
 they only count a little more and act as before.
 
 ## Not done
@@ -3400,7 +3404,7 @@ Windows begin with four times the PSP's size and stop at what the largest screen
 **What it does.** OPTIONS, on the title screen and in the system menu, has the settings of the page or app between "D-Pad Behavior" and "Exit Options". It is
 used like the rows above them: Enter opens the values, the arrows choose, Enter takes one. A row with one value does something at once.
 
-| Row | Browser | Mac | Android |
+| Row | Browser | Mac and Windows | Android |
 |---|---|---|---|
 | Language | yes | yes | yes |
 | Picture Size | Automatic and four sizes | Automatic and four sizes | Automatic and four sizes |
@@ -3410,7 +3414,7 @@ used like the rows above them: Enter opens the values, the arrows choose, Enter 
 | Show Speed | no | yes | yes |
 | Controls | the list of keys | Settings > Controls | the touch controls in Settings |
 | Export Saves, Import Saves | yes | yes | yes |
-| Saves Folder | no | shows it in the Finder | no |
+| Saves Folder | no | shows it in the Finder or Explorer | no |
 | Check for Updates | no | yes | yes |
 | Back to Title | when the game runs in the start page | yes | yes |
 
@@ -3420,7 +3424,7 @@ Exit" puts them back too. During play, Language and Back to Title ask first, sin
 **How it works.** The screen's loop and its choice of a value are written anew in C (`tools/options_rows.c`), with the same calls and movements; the texts of all rows, in
 both languages, are in `tools/options_rows.py`. The program and the page or app talk through 0x114 bytes at 0x08801000, below the program: which rows there
 are, what they stand at, and up to eight choices the page has not read yet. `web/options.js` is the page's side,
-`../eva2_android/native/options.hpp` that of both apps. Where nobody writes to that memory, the screen has only its own rows. `gameOptions` in `shell.html` says what each row does.
+`../eva2_android/native/options.hpp` that of the three apps. Where nobody writes to that memory, the screen has only its own rows. `gameOptions` in `shell.html` says what each row does.
 
 A browser opens its list of files only after a real press, which a gamepad is not. Import then opens the settings with a note instead.
 
