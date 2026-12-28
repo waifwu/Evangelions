@@ -1,12 +1,15 @@
 # Neon Genesis Evangelion 2: Master Edition
 
-The PSP game *Evangelion 2: Another Cases* in English, recompiled to run in a browser and as an app for the Mac, Windows
-and Android. Two scenarios and other material that only the PS2 version had are in it as well.
+The PSP game *Evangelion 2: Another Cases* in English and Spanish, recompiled to run in a browser and as an app for the
+Mac, Windows and Android. Two scenarios and other material that only the PS2 version had are in it as well.
 
 **Play it in the browser** at [eva.ayanami.date](https://eva.ayanami.date/), or **download the app** for the
 [Mac](https://github.com/waifwu/Evangelions/releases/latest/download/Evangelion2.dmg),
 [Windows](https://github.com/waifwu/Evangelions/releases/latest/download/Evangelion2-Setup.exe) or
 [Android](https://github.com/waifwu/Evangelions/releases/latest/download/Evangelion2.apk).
+In Spanish it is an app of its own, for the [Mac](https://github.com/waifwu/Evangelions/releases/latest/download/Evangelion2-ES.dmg),
+[Windows](https://github.com/waifwu/Evangelions/releases/latest/download/Evangelion2-ES-Setup.exe) or
+[Android](https://github.com/waifwu/Evangelions/releases/latest/download/Evangelion2-ES.apk).
 The site and the apps are complete: you need nothing else to play.
 
 This repository has the code, the translation and the tools they are made with. The game's own files are not among them.
@@ -14,6 +17,8 @@ This repository has the code, the translation and the tools they are made with. 
 ## What this edition has
 
 - **English throughout:** story, menus, help and most lettering in pictures. Japanese can be chosen as well.
+- **Spanish:** story, menus, help, battle screens and title cards. Other lettering in pictures stays English. In the browser
+  you choose it like the other languages; the Spanish app stands beside the ordinary one and has its own saves.
 - **20 scenarios:** the 18 of the PSP version, and "Another World" and "Toji Again" from the PS2 version.
 - **Finer pictures:** sharper letters, portraits, cards and drawings, and 3D rooms drawn at full size.
 - **60 pictures a second,** at the game's original speed. The original rate can be chosen in the settings.
@@ -29,12 +34,16 @@ This repository has the code, the translation and the tools they are made with. 
 | Mac | Apple silicon, macOS 14 or later | [Evangelion2.dmg](https://github.com/waifwu/Evangelions/releases/latest/download/Evangelion2.dmg) (1.64 GB) |
 | Windows | Windows 10 (1607) or later, 64 bit, OpenGL 3.3 | [Evangelion2-Setup.exe](https://github.com/waifwu/Evangelions/releases/latest/download/Evangelion2-Setup.exe) (1.72 GB) |
 | Android | Android 10 or later, arm64, OpenGL ES 3.0 | [Evangelion2.apk](https://github.com/waifwu/Evangelions/releases/latest/download/Evangelion2.apk) (1.74 GB) |
+| Mac, in Spanish | The same | [Evangelion2-ES.dmg](https://github.com/waifwu/Evangelions/releases/latest/download/Evangelion2-ES.dmg) (1.68 GB) |
+| Windows, in Spanish | The same | [Evangelion2-ES-Setup.exe](https://github.com/waifwu/Evangelions/releases/latest/download/Evangelion2-ES-Setup.exe) (1.75 GB) |
+| Android, in Spanish | The same | [Evangelion2-ES.apk](https://github.com/waifwu/Evangelions/releases/latest/download/Evangelion2-ES.apk) (1.78 GB) |
 
 All versions are listed under [Releases](https://github.com/waifwu/Evangelions/releases).
 
 ### Installing an app
 
-The apps are not signed with an Apple or Microsoft certificate, so your system asks before the first start.
+The apps are not signed with an Apple or Microsoft certificate, so your system asks before the first start. The Spanish
+apps install the same way; their files have `-ES` in the name.
 
 - **Mac:** open `Evangelion2.dmg` and drag the app to Applications. If macOS refuses to open it, go to System Settings >
   Privacy & Security and choose Open Anyway.
@@ -48,7 +57,8 @@ The apps are not signed with an Apple or Microsoft certificate, so your system a
 The apps look for a new release by themselves and tell you when there is one. "Check for Updates" in OPTIONS asks at once.
 Install the new version over the old one; saves and settings stay.
 
-Export Saves in OPTIONS writes a ZIP file that every version can import, so you can move from the browser to an app and back.
+Export Saves in OPTIONS writes a ZIP file that every version can import, so you can move from the browser to an app and back,
+or between the ordinary app and the Spanish one.
 
 ### In a phone's browser
 
