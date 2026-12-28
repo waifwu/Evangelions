@@ -74,15 +74,16 @@ Version 1.3 is out since 27 December 2026, with the builds of 10:15 (Android), 1
 with the builds of 1:48 and 1:49, and of 3:24, 3:25 and 3:28. A release needs a higher number than the one before: an app only offers a release whose number is above its own,
 so another 1.3 would reach nobody who has one. (Builds from before the first release were called 1.1, too. They are offered 1.3 like any 1.1.)
 
-Version 1.4 is built since 27 December 2026, 23:07 to 23:09, both editions, and lies ready under the release names in `../release_1.4` with a text for the release. It is not out yet.
+Version 1.4 is out since 27 December 2026, 23:46, both editions, with the builds of 23:07 to 23:09 that night. The next release needs 1.5.
 
 1. Raise the number in all three apps, always to the same one: `CFBundleShortVersionString` and `CFBundleVersion` in `app/Info.plist`; `versionName` and `versionCode` in
    `../eva2_android/app/AndroidManifest.xml`; all three lines of `../eva2_windows/app/version.h`, and the number in `app.manifest` beside it.
 2. Build all three: `tools/build_app.sh` and `tools/make_dmg.sh` here, `tools/build_native.sh` and `tools/build_apk.sh` for Android (with the same key as before, see its README), `tools/build_app.sh` for Windows.
    For the Spanish edition add `es` to the commands for the Mac and Windows.
-3. Make a release at github.com/waifwu/Evangelions with the number and a v as its tag (the next is `v1.4`) and the files `Evangelion2.dmg`, `Evangelion2.apk` and `Evangelion2-Setup.exe`, always all three, under these
+3. Make a release at github.com/waifwu/Evangelions with the number and a v as its tag (the next is `v1.5`) and the files `Evangelion2.dmg`, `Evangelion2.apk` and `Evangelion2-Setup.exe`, always all three, under these
    names. The APK is called `evangelion2.apk` when it is built and needs its capital letter. GitHub takes files up to 2 GB; those of 1.2 and 1.3 have 1.64, 1.74 and 1.72 GB.
-4. The links on the site and in the READMEs go to the latest release and stay as they are. Only the sizes beside them, in `../eva2_psp/web/index.html` and the READMEs, are written by hand.
+4. The links on the site and in the READMEs go to the latest release and stay as they are. Only the sizes beside them, in `../eva2_psp/web/index.html` and the READMEs, are written by hand,
+   and so is the version for search engines: `softwareVersion` in `../eva2_psp/web/index.html` and `../eva2_psp/pages_build/seo.py`. Raise it after the release and upload the site.
 
 The Spanish editions look for `Evangelion2-ES.dmg` and `Evangelion2-ES-Setup.exe` in the same release; those belong in it as well once the first of them is out.
 

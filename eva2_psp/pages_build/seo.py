@@ -475,7 +475,7 @@ def _title_json_ld(lang):
                 'numberOfPlayers': {'@type': 'QuantitativeValue', 'minValue': 1, 'maxValue': 1},
                 'inLanguage': ['en', 'ja', 'es'],
                 'browserRequirements': m['browser_req'],
-                'softwareVersion': '1.3',
+                'softwareVersion': '1.4',
                 'isAccessibleForFree': True,
                 'offers': {
                     '@type': 'Offer',

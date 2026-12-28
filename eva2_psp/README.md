@@ -3300,7 +3300,7 @@ Whether one of the two was the player's crash is not proven: with Windows' ordin
 
 **Checked:** the Windows test program with a guard that takes every freed block's pages away at once: episode 2, save, episode 3's classroom; and episode 3, battle (won by a test command), save, episode 4's classroom, with
 random play there. Before the repairs it stopped at both places, after them nowhere. On the Mac the shared code under AddressSanitizer, with the graphics on one and on two threads, pictures in between and changing sizes. Of all 34,075 sounds on the disc (2.68 million
-frames) not one is decoded differently. Not tried: a real Windows PC. The tools are in `work/memory_check`. Online since 27 December 2026, about 23:16 (upload `ceb3fe28`, the one before was `15cbeef4`), and in version 1.4 of the apps, built that night at 23:07 to 23:09 and not released yet.
+frames) not one is decoded differently. Not tried: a real Windows PC. The tools are in `work/memory_check`. Online since 27 December 2026, about 23:16 (upload `ceb3fe28`, the one before was `15cbeef4`), and in version 1.4 of the apps, built that night at 23:07 to 23:09 and released at 23:46.
 Played before and after the upload in Chrome from the saves before episodes 3 and 4, 35 to 40 seconds each at 100 % speed, without an error.
 
 The same evening a second opinion on that crash named more places. What was found of them, all repaired in the sources as well:
