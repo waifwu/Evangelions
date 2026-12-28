@@ -4,7 +4,6 @@ import UniformTypeIdentifiers
 private func theApp() -> AppDelegate { NSApp.delegate as! AppDelegate }
 
 final class AppDelegate: NSObject, NSApplicationDelegate, NSWindowDelegate, NSMenuItemValidation {
-    private let title = "Neon Genesis Evangelion 2 · Master Edition"
     private let settings = Settings.shared, panels = Panels.shared, bindings = Bindings.shared, updater = Updater.shared
     private(set) var window: NSWindow!
     private(set) var game: GameView!
@@ -24,7 +23,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSWindowDelegate, NSMe
         NSApp.mainMenu = menu()
         makeWindow()
         connect()
-        eva2_start(host(), given.string(forKey: "game") ?? Bundle.main.resourcePath! + "/game", Saves.memoryStick.path, Language.now == 1, settings.forEngine)
+        eva2_start(host(), given.string(forKey: "game") ?? Bundle.main.resourcePath! + "/game", Saves.memoryStick.path, Int32(Language.now), settings.forEngine)
         tellOptions()
         KeyArt.tellEngine()
         Gamepads.shared.start()
@@ -43,7 +42,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSWindowDelegate, NSMe
 
     private func makeWindow() {
         window = NSWindow(contentRect: NSRect(x: 0, y: 0, width: 960, height: 544), styleMask: [.titled, .closable, .miniaturizable, .resizable], backing: .buffered, defer: false)
-        window.title = title
+        window.title = Edition.title
         window.isReleasedWhenClosed = false
         window.backgroundColor = .black
         window.collectionBehavior = .fullScreenPrimary
@@ -276,7 +275,8 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSWindowDelegate, NSMe
     // ---- The app's rows in the game's Options ----
 
     private func tellOptions() {
-        let shown: [Eva2Row] = [EVA2_LANGUAGE, EVA2_AUTOMATIC_SIZE, EVA2_RATE, EVA2_FULLSCREEN, EVA2_SOUND, EVA2_SPEED, EVA2_CONTROLS, EVA2_EXPORT, EVA2_IMPORT, EVA2_FOLDER, EVA2_UPDATE, EVA2_TITLE]
+        let shown: [Eva2Row] = (Language.canChange ? [EVA2_LANGUAGE] : [])
+            + [EVA2_AUTOMATIC_SIZE, EVA2_RATE, EVA2_FULLSCREEN, EVA2_SOUND, EVA2_SPEED, EVA2_CONTROLS, EVA2_EXPORT, EVA2_IMPORT, EVA2_FOLDER, EVA2_UPDATE, EVA2_TITLE]
         var values = [Int32](repeating: 0, count: Int(EVA2_ROWS.rawValue))
         let holds: [(Eva2Row, Int)] = [(EVA2_LANGUAGE, Language.now), (EVA2_AUTOMATIC_SIZE, settings.scale), (EVA2_RATE, settings.rate == 60 ? 0 : 1),
                                        (EVA2_FULLSCREEN, window.styleMask.contains(.fullScreen) ? 1 : 0), (EVA2_SOUND, settings.sound ? 1 : 0), (EVA2_SPEED, settings.showsSpeed ? 1 : 0)]
@@ -361,8 +361,8 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSWindowDelegate, NSMe
         ])
         _ = add("View", [
             item("Sound", #selector(toggleSound(_:)), "s", [.command, .shift]), line(), choices("Picture Size", Settings.sizes, #selector(chooseSize(_:))),
-            choices("Frame Rate", Settings.rates, #selector(chooseRate(_:))), item("Show the Speed", #selector(toggleSpeed(_:))), line(),
-            choices("Language", Language.all, #selector(chooseLanguage(_:))), line(),
+            choices("Frame Rate", Settings.rates, #selector(chooseRate(_:))), item("Show the Speed", #selector(toggleSpeed(_:))), line()
+        ] + (Language.canChange ? [choices("Language", Language.all, #selector(chooseLanguage(_:))), line()] : []) + [
             item("Enter Full Screen", #selector(NSWindow.toggleFullScreen(_:)), "f", [.command, .control])
         ])
         NSApp.windowsMenu = add("Window", [

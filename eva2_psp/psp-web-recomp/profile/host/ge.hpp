@@ -283,6 +283,7 @@ private:
     std::uint32_t offset_{};
     std::uint32_t vertex_address_{};
     std::uint32_t index_address_{};
+    bool follow_list(std::uint32_t stall); // go_on without its safety net
     std::vector<std::uint32_t> call_stack_;
     std::function<bool()> pause_;
     bool paused_{};

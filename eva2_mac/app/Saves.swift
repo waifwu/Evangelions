@@ -8,7 +8,7 @@ enum Saves {
         let errorDescription: String?
         init(_ words: String) { errorDescription = words }
     }
-    static var memoryStick = FileManager.default.urls(for: .applicationSupportDirectory, in: .userDomainMask)[0].appendingPathComponent("Evangelion 2")
+    static var memoryStick = FileManager.default.urls(for: .applicationSupportDirectory, in: .userDomainMask)[0].appendingPathComponent(Edition.name)
     static var folder: URL { memoryStick.appendingPathComponent("PSP/SAVEDATA") }
 
     static func prepare() { try? FileManager.default.createDirectory(at: folder, withIntermediateDirectories: true) }

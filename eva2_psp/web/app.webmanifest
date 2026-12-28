@@ -1,6 +1,10 @@
 {
+  "id": "./",
   "name": "Neon Genesis Evangelion 2 · Master Edition",
   "short_name": "Evangelion 2",
+  "description": "Play Neon Genesis Evangelion 2 (Another Cases) in your browser: all 18 PSP scenarios plus 2 PS2 exclusives, 60 fps, in English, Japanese and Spanish.",
+  "lang": "en",
+  "categories": ["games"],
   "start_url": "./",
   "scope": "./",
   "display": "fullscreen",

@@ -17,13 +17,19 @@ struct Lines {
     std::vector<std::wstring> lines;
     double size, width;
 };
-// Buttons in front of a word: the piece of a numbered sheet, where its word is (from .. to), and the middle of the word
+// Buttons in front of a word: the piece of a numbered sheet, where its word is (from .. to), and the middle of the word.
+// The Spanish words are others: OBJETOS, ESTADO, TOMAR, CANASTA, DEVOLVER, ESTANTE.
 struct Label {
     int sheet, key;
     double x, y, w, from, to, mid;
 };
-constexpr Label kLabels[] = {{1, 0, 128, 88, 96, 19.5, 63, 10},  {1, 0, 128, 108, 96, 20, 76.25, 9.5}, {2, 0, 0, 24, 92, 21, 56.75, 10},
-                             {2, 3, 92, 24, 92, 21.75, 73, 10}, {2, 0, 0, 48, 92, 20.75, 72, 8.5},    {2, 3, 92, 48, 92, 23, 60, 8.5}};
+#ifdef EVA2_SPANISH
+constexpr double kEnds[] = {85, 78, 67.75, 79, 72, 79};
+#else
+constexpr double kEnds[] = {63, 76.25, 56.75, 73, 72, 60};
+#endif
+constexpr Label kLabels[] = {{1, 0, 128, 88, 96, 19.5, kEnds[0], 10},  {1, 0, 128, 108, 96, 20, kEnds[1], 9.5}, {2, 0, 0, 24, 92, 21, kEnds[2], 10},
+                             {2, 3, 92, 24, 92, 21.75, kEnds[3], 10}, {2, 0, 0, 48, 92, 20.75, kEnds[4], 8.5}, {2, 3, 92, 48, 92, 23, kEnds[5], 8.5}};
 constexpr double kHigh = 20, kLeft = 2.5, kGap = 1.5, kSignW = 40, kSignH = 16, kSignRoom = 30;
 
 paint::Style style(double size) { return {.size = size, .colour = Color(255, 0, 255, 0), .bold = true}; } // green as in the game's texts

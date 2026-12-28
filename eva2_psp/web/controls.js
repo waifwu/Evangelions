@@ -58,6 +58,9 @@
   // The program shows these in place of its pictures of circle, cross, square and triangle, and the pictures where
   // a name is empty (tools/key_names.py): for a button without a key, and for who plays with a gamepad or by touch.
   var NAMES = PROGRAM + 0x59060, MAGIC = 'KEY NAMES 1\0', NAME = 16;
+  // What spell() gives besides plain letters, in the game's code: the letters of the Spanish game and signs of double width
+  var CODES = { 'Á': '#', 'É': '<', 'Í': '>', 'Ó': '[', 'Ú': ']', 'Ñ': '=', '¿': '~', '¡': '\\',
+    '｀': '\x81\x4d', '＾': '\x81\x4f', '＿': '\x81\x51', '｛': '\x81\x6f', '｝': '\x81\x70', '｜': '\x81\x62', '＠': '\x81\x97', '＃': '\x81\x94', '＜': '\x81\x83', '＞': '\x81\x84', '［': '\x81\x6d', '］': '\x81\x6e', '＝': '\x81\x81' };
   var pad = false, touched = false, namesNow = ''; // touched: with fingers, and not a gamepad
   function keysNow() { // for circle, cross, square and triangle
     var key = gameBindings.keyOf;
@@ -69,6 +72,7 @@
     if (all === namesNow) return;
     for (var n = 0; n < MAGIC.length; n++) if (byte(NAMES + n) !== MAGIC.charCodeAt(n)) return; // not loaded yet
     list.forEach(function (name, k) {
+      name = CODES[name] || name;
       for (var i = 0; i < NAME; i++) view.setUint8(at(NAMES + (k + 1) * NAME + i), i < NAME - 1 ? name.charCodeAt(i) || 0 : 0);
     });
     namesNow = all;
@@ -99,14 +103,15 @@
   }
   // Buttons in front of a word that is a picture: "ITEMS" and "STATUS" on the Status pages, "TAKE", "BASKET", "PUT BACK"
   // and "SHELF" in the store. tools/label_keys.py gives their sheets the numbers. The renderer lays the key over the
-  // button and moves the word (from .. to, of a piece w wide) behind it. `mid` is the middle of the word.
+  // button and moves the word (from .. to, of a piece w wide) behind it. `mid` is the middle of the word. In Spanish the
+  // words are others: OBJETOS, ESTADO, TOMAR, CANASTA, DEVOLVER, ESTANTE (tools/spanish_menus.py); they end at `es`.
   var LABELS = [
-    { sheet: 1, key: 0, x: 128, y: 88, w: 96, from: 19.5, to: 63, mid: 10 },
-    { sheet: 1, key: 0, x: 128, y: 108, w: 96, from: 20, to: 76.25, mid: 9.5 },
-    { sheet: 2, key: 0, x: 0, y: 24, w: 92, from: 21, to: 56.75, mid: 10 },
-    { sheet: 2, key: 3, x: 92, y: 24, w: 92, from: 21.75, to: 73, mid: 10 },
-    { sheet: 2, key: 0, x: 0, y: 48, w: 92, from: 20.75, to: 72, mid: 8.5 },
-    { sheet: 2, key: 3, x: 92, y: 48, w: 92, from: 23, to: 60, mid: 8.5 }
+    { sheet: 1, key: 0, x: 128, y: 88, w: 96, from: 19.5, to: 63, es: 85, mid: 10 },
+    { sheet: 1, key: 0, x: 128, y: 108, w: 96, from: 20, to: 76.25, es: 78, mid: 9.5 },
+    { sheet: 2, key: 0, x: 0, y: 24, w: 92, from: 21, to: 56.75, es: 67.75, mid: 10 },
+    { sheet: 2, key: 3, x: 92, y: 24, w: 92, from: 21.75, to: 73, es: 79, mid: 10 },
+    { sheet: 2, key: 0, x: 0, y: 48, w: 92, from: 20.75, to: 72, es: 72, mid: 8.5 },
+    { sheet: 2, key: 3, x: 92, y: 48, w: 92, from: 23, to: 60, es: 79, mid: 8.5 }
   ], LABEL = { h: 20, fine: 4, left: 2.5, gap: 1.5 }, labelsNow = ['', '', '', ''];
   function putLabels() {
     var list = keysNow().map(gameBindings.label);
@@ -117,7 +122,7 @@
       if (name === labelsNow[l.key]) return;
       if (!name) { put(0); return; }
       var sheet = document.createElement('canvas'), pen = sheet.getContext('2d', { willReadFrequently: true });
-      var text = setName(pen, name, l.w - (l.to - l.from) - LABEL.left - LABEL.gap - 6);
+      var text = setName(pen, name, l.w - ((Module.pspLanguage === 'es' ? l.es : l.to) - l.from) - LABEL.left - LABEL.gap - 6);
       var wide = sheet.width = Math.ceil(Math.max(l.from, LABEL.left + signWidth(text) + LABEL.gap) * fine);
       sheet.height = LABEL.h * fine;
       pen.scale(fine, fine);

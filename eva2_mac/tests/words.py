@@ -1,10 +1,9 @@
 #!/usr/bin/env python3
-"""Whether every word of the app is in app/ja.lproj: tests/words.py"""
+"""Whether every word of the app is in app/ja.lproj, and in app/es.lproj for the Spanish edition: tests/words.py"""
 import json, re, subprocess, sys
 from pathlib import Path
 
 app = Path(__file__).resolve().parent.parent / 'app'
-have = json.loads(subprocess.check_output(['plutil', '-convert', 'json', '-o', '-', app / 'ja.lproj/Localizable.strings']))
 text = r'"((?:[^"\\]|\\.)*)"'
 used = {}
 for path in sorted(app.glob('*.swift')) + [app.parent / 'native/engine.mm']:
@@ -29,12 +28,16 @@ for path in sorted(app.glob('*.swift')) + [app.parent / 'native/engine.mm']:
     for one in found:
         used.setdefault(one.replace('\\n', '\n'), path.name)
 skip = {'', '⌃⌘F', 'save', 'delete', '1920 × 1088', 'en', 'ja'}
-missing = {k: v for k, v in used.items() if k not in have and k not in skip and '\\(' not in k}
-wrong = [k for k in have if sorted(re.findall(r'%(?:\d\$)?[@d]', k)) != sorted(re.findall(r'%(?:\d\$)?[@d]', have[k]))]
-for k, v in missing.items():
-    print('missing, from', v + ':', k)
-for k in wrong:
-    print('other parts:', k)
-print('not found in the app:', [k for k in have if k not in used][:40])
-print(len(have), 'words')
-sys.exit(1 if missing or wrong else 0)
+bad = False
+for language in ('ja', 'es'):
+    have = json.loads(subprocess.check_output(['plutil', '-convert', 'json', '-o', '-', app / f'{language}.lproj/Localizable.strings']))
+    missing = {k: v for k, v in used.items() if k not in have and k not in skip and '\\(' not in k}
+    wrong = [k for k in have if sorted(re.findall(r'%(?:\d\$)?[@d]', k)) != sorted(re.findall(r'%(?:\d\$)?[@d]', have[k]))]
+    for k, v in missing.items():
+        print(language, 'missing, from', v + ':', k)
+    for k in wrong:
+        print(language, 'other parts:', k)
+    print(language, 'not found in the app:', [k for k in have if k not in used][:40])
+    print(language, len(have), 'words')
+    bad = bad or bool(missing or wrong)
+sys.exit(1 if bad else 0)

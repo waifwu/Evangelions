@@ -3286,6 +3286,36 @@ Not tried: Linux, a Steam Deck, Firefox on a phone. The changed files compile wi
 Online since 27 December 2026 (upload `4c69c19e`, the one before was `09115f24`), together with "Reusing scenery lighting across frames". Played there right after: Firefox 16 rounds in the
 cage without a standstill, Chrome in the living room at 60 pictures a second. Not on GitHub yet.
 
+### Memory that is no longer there, 27 December 2026
+
+A player's report: on Windows, in English, the game crashed in the classroom at the start of episode 3 of scenario 1, and again there at the start of episode 4, each time right after the save at the end of the chapter
+before. The crash itself was never seen here. The same way was played under two memory checkers instead, and they found two faults in the shared host code, which all versions have:
+
+- `Kernel::exit_thread` (`profile/host/kernel.cpp`): when a handler for an interrupt, an alarm or the GE had finished, its thread was deleted and then looked at once more. Such a handler has the caller 0, and `thread(0)`
+  means "the running thread", which was the deleted one. That happened with every picture. It goes well as long as the freed memory can still be read; if the system has taken the page back, the program ends there.
+- `Atrac::run` (`profile/host/atrac.cpp`): the ATRAC3+ decoder looks up to 3 bytes past the frame it decodes and asks for 32 spare bytes, but got the last frame of a buffer without any. It is given a copy with that room now.
+  On the Windows build this stopped the program about a second after the battle of episode 3 was won, before the save and episode 4.
+
+Whether one of the two was the player's crash is not proven: with Windows' ordinary memory neither made the program fall under Wine. Both can only fall now and then, which fits the report.
+
+**Checked:** the Windows test program with a guard that takes every freed block's pages away at once: episode 2, save, episode 3's classroom; and episode 3, battle (won by a test command), save, episode 4's classroom, with
+random play there. Before the repairs it stopped at both places, after them nowhere. On the Mac the shared code under AddressSanitizer, with the graphics on one and on two threads, pictures in between and changing sizes. Of all 34,075 sounds on the disc (2.68 million
+frames) not one is decoded differently. Not tried: a real Windows PC. The tools are in `work/memory_check`. Online since 27 December 2026, about 23:16 (upload `ceb3fe28`, the one before was `15cbeef4`), and in version 1.4 of the apps, built that night at 23:07 to 23:09 and not released yet.
+Played before and after the upload in Chrome from the saves before episodes 3 and 4, 35 to 40 seconds each at 100 % speed, without an error.
+
+The same evening a second opinion on that crash named more places. What was found of them, all repaired in the sources as well:
+
+- **A picture between two frames from lists that were written over** (`ge.cpp`): they are played again from the game's memory, and the check that they are still the same came after their vertices had been read, and not at all
+  between two draws. An address outside the memory throws `psprecomp::Error`, and on the graphics thread nobody caught that: the program was gone without a word. With other data written over the lists on purpose the old code
+  ended that way at once; now 328 such lists were skipped. `go_on` catches it for every list, the replay stops at the first difference, and lists that call each other end at 64 deep. On Windows the game waits while such a
+  picture is drawn, so nothing changes in the middle of one (in the browser it does not wait for ever). In about 65,000 frames of play in both classrooms (11,600 pictures between) no list had changed.
+- **A disc file closed while it is read** (`io.cpp`): the end of the read looked up the file by its number, which could be another file's by then, or one of the memory stick (no disc file at all: a crash). Files have a serial
+  now. Shown with a made-up case only; in the game it did not come up, with a slow disc either. A failed `sceIoOpenAsync` kept its number for good (61 of 100 tries, then none was left); it is free after the answer now.
+- **Sorting distances that are no numbers** (`between_plan`): they count as furthest now. Not seen.
+- The picture that is kept for copies was made anew at another size without noting it (`ge_gl.cpp`), and the Windows program leaves out `highp` before `sampler2D`, which only OpenGL ES asks for. Neither is a crash.
+
+Not taken over: that the window's pixel format is set on the graphics thread is usual and no fault was found in it, and the shaders' link status is checked (`link`).
+
 ### Smoother motion: 26 December 2026
 
 Four suggestions, from a list the user brought. The files of before are in `work/before_smoother_motion/`. The apps have them
@@ -3522,7 +3552,7 @@ A browser opens its list of files only after a real press, which a gamepad is no
 
 ### In Japanese
 
-**What it does.** The page and the apps open in the first language of the browser or the device that they know, English or Japanese; any other gives English.
+**What it does.** The page and the apps open in the first language of the browser or the device that they know, English, Japanese or (since 27 December 2026) Spanish; any other gives English.
 A choice made on the title screen, in the settings or in OPTIONS is stronger and is remembered (`language` in the page's settings). In Japanese the game is the
 PSP game as it was sold, with this port's repairs, finer textures and rows, and the two PS2 scenarios with their text from the PS2 disc. The page, the guide, the
 controls and all messages are Japanese as well. Saves are the same files: one made in English goes on in Japanese and the other way round. The name on a save
@@ -3548,3 +3578,73 @@ English ones show the player's key: the Japanese pieces have no room for a key's
 at the title and during play; every row; scenarios 1, 2, 19 and 20 begun in Japanese, the first battle's map, a room, the city map, Status, Relations, the store and the pulse check; the page on a
 phone's size; an English save loaded in Japanese; every touch test of `work/touch` that this could change. Not checked: a whole scenario in Japanese, Safari,
 Firefox and a real phone. Full Screen in OPTIONS was tried with Playwright's `chrome-headless-shell`, since Chrome without a window refuses it; in the Mac app it was not tried, because it would have covered the screen in use. The files as they were: `work/before_japanese`.
+
+### In Spanish
+
+**What it does.** The third language of OPTIONS, of the title screen and of the settings: the game's text, the page, the guide and all messages. It is translated from the
+Japanese, with the English beside it for reference, into a neutral Spanish that leans to Latin America (ustedes, celular, enojado). The painted words are Spanish where one has to read them (**The pictures**, below);
+the rest and the subtitles of the opening film are English. Saves are the same files in all three languages.
+
+**The letters.** The game's text has one byte a letter and no accents. Fifteen signs that the Spanish text does not need stand for them (`tools/spanish_letters.py`):
+`` ` ^ _ { } | ~ \ @ # < > [ ] = `` are á é í ó ú ñ ¿ ¡ ü Á É Í Ó Ú Ñ. The program's table from bytes to letters is changed, and `build/hd/font.spanish.bin` has their
+pictures (`tools/build_hd_font.py --spanish`). `|` is ñ in the other two programs as well, for the word "Español".
+A key can have such a sign on it, and the game's texts name the player's keys. `spell()` in `web/bindings.js` therefore gives the sign in the double width that Japanese text has
+(`［`, `＜`, `｜`), which all three fonts hold, and in Spanish the letters Ñ, ¡, ¿ and the accented capitals as themselves; `CODES` in `web/controls.js` puts both in the game's
+code. The Mac and Windows apps do the same in `Bindings.swift` and `bindings.cpp`, with the codes in the Mac app's `desk.cpp`, which both share; that is in their source since
+27 December 2026 and in the built Spanish apps; the ordinary apps get it with their next build. `work/es/zeichen.mjs PORT LANGUAGE` shows the hint line of the battle map with the signs of any keyboard and the bytes the game gets.
+
+**The program.** `root/EBOOT.ES.BIN` is the finished English program with other data (`tools/spanish_program.py`); its code is the same to the byte, so nothing is translated
+to C++ for it. Texts that do not fit where the English ones are lie in a third segment behind the program. `tools/spanish_disc.py` writes the 609 files that differ to
+`root/spanish/` with `root/spanish.manifest`; `web/options.js` sends requests there as for Japanese. The pictures come in after it; with them it is 639 files.
+
+**The pictures.** The user wanted only the important ones: the menus, the battle screens, and the story and title cards. `tools/spanish_cards.py` sets the 416 cards from
+`text/spanish_pictures_cards.txt` in the face of the patch, whose missing accents it makes itself; `tools/spanish_menus.py` draws the sheets of the menus and battles from
+`text/spanish_pictures_menus.csv` with the recipes of the English ones. `tools/spanish_pictures.py` puts both into `root/spanish/` and joins their finer versions into
+`build/hd/index.spanish.bin` and `pictures.spanish.pak`, which only the game in Spanish reads (`hd_textures.cpp`), so the ordinary apps do not carry them. **Left in English** on
+purpose: signs and writing in drawings and photographs, the icons of the saves, the credits, writing on walls in the 3D rooms, collages, and the pictures of the guide.
+Names of Angels and people are the same. On Status and in the store a key of the player's stands before a painted word; how long the Spanish words are is written beside the
+English ones (`es` in `LABELS`, `web/controls.js`; `ends` in the Mac app's `KeyArt.swift`, `kEnds` in the Windows app's `keyart.cpp`), so change it there with the word.
+The joining leaves out what the ordinary pack has already, picture for picture (two of 491: the word TUTORIAL and one card).
+`tools/hd_pack.py --check build/hd spanish` checks the pack, `work/es/kanten.py` whether a letter runs over the edge of a piece the game cuts out of a sheet.
+
+**The texts.** `text/spanish_script.csv` (34,341), `text/spanish_program.csv` (4,570), `text/spanish_own.csv` (tables with columns, by address), `text/spanish_save_screen.csv`,
+`web/words.js` and `web/guide.es.js`. The first three are made; what to edit lies in `work/es`: `out/*.txt` has the answers as `number|text`, `in/*.txt` the Japanese and
+English with the same numbers, `make_own.py` the tables, `GUIA.md` the rules and names. After a change there, or in `root/disc` or `root/EBOOT.BIN`:
+
+```bash
+R=psp-web-recomp/games/eva2psp/root
+python3 -I tools/check_spanish.py d00                # the batch that was changed: lengths, codes, letters
+python3 -I work/es/make_own.py && python3 -I tools/spanish_texts.py
+python3 -I tools/spanish_disc.py text/spanish_script.csv $R build/report
+python3 -I tools/spanish_program.py $R/EBOOT.BIN build/report text $R/EBOOT.ES.BIN
+$P -I tools/build_hd_font.py --spanish $R/flash0/font/jpn0.pgf $R/EBOOT.ES.BIN build/hd
+$P -I tools/spanish_cards.py                          # only after a change to the words of the pictures; with names, only those
+$P -I tools/spanish_menus.py $R/disc/PSP_GAME/USRDIR build/spanish_menus build/hd_parts_spanish/menus
+python3 -I tools/spanish_pictures.py $R build/hd build/spanish_cards build/spanish_menus     # always after spanish_disc.py, which leaves pictures out
+./rebuild.sh
+```
+
+**The reading round** (27 December 2026, afternoon). Every one of the 38,911 texts, the guide, the page's messages and the painted words were read once more against the Japanese,
+only for how the Spanish sounds; 1,542 texts, 63 on the page, 8 painted ones and 15 in tables changed. Mostly: word-for-word sentences, unclear "su", "Buen trabajo" as a greeting, two rows of dots in
+a line, the past with "ha" for what is just over, halves of the memory list that did not join. In `work/es`: `LESEN.md` is the readers' brief, `lesen.py` makes the lists to read (`lesen/`),
+`korr.py NAME` checks a list of corrections (`korr/NAME.txt`), `runde.txt` has the wording that crosses files, and `runde.py --write` puts all of it into `out/`, always starting from
+`before_reading/`, the texts before the round. **After a later change in `out/` by hand, do not run `runde.py` again**: it would undo it. The rules it settled stand at the end of `GUIA.md`.
+Looked at afterwards: scenarios 1 to 3 from their start, the first battle, the pause menu's pages, the shop, the six changed cards as drawn, all 60 pages of the guide on a wide
+window and at a phone's size (`seite_es.mjs`, which finds text that runs out of its box), and a start in English and Japanese.
+
+**Online** at eva.ayanami.date since 27 December 2026, about 13:54 (deployment 7c949797); with the texts of the reading round, the signs in key names and the packed list of pictures
+since about 14:45 that day (deployment 737cc79e); with the Spanish apps under Downloads when the page is in Spanish since about 15:57 (deployment a7208ce8).
+
+**The apps.** Spanish is a third language on the page only. For Mac, Windows and Android it is an app of its own, "Evangelion 2 Español", from the same source: `build_app.sh es` and
+`build_apk.sh es`. **Built on 27 December 2026** as version 1.3, between 15:00 and 15:16 (the three READMEs say what was tested), and released on `v1.3` (`Evangelion2-ES.apk`,
+`Evangelion2-ES.dmg`, `Evangelion2-ES-Setup.exe`). The ordinary apps stay English and Japanese; on the page, Downloads offers the Spanish apps when the page is in Spanish and the
+ordinary apps in English and Japanese. So the programs count two languages in OPTIONS (`IN_APPS` in `tools/options_rows.py`), and the page raises that to three (`LANGUAGES` in `web/options.js`).
+
+**Not carried over.** Lines and scenes that treat the fourteen-year-olds in a sexual way are not translated: about 240 lines have neutral wording instead
+(`work/es/neutral2.txt`, `neutral3.txt`), and 221 lines of one kind of scene, which any two characters can play, are only "..." (`work/es/neutral.py`). The voices are the game's own and unchanged.
+
+**Checked** on 27 December 2026 in Chrome without a window: every text by the checker (length, codes, letters); scenario 1 from its start into the first battle with its map, unit
+and attack pages; scenarios 2, 19 and 20 from their start; a room, actions, a conversation, the city map, Status, Relations, Secret Info, Tutorial, Options, the store of saves; with
+the Spanish pictures the title menu, all 20 rows of the scenario list, the cards at the start of scenario 1, the battle screens, the pages of the pause menu and the shop's shelf and basket; a
+Spanish save loaded in Spanish and in English; the switch from English to Spanish in OPTIONS; the title page, menu, guide and controls; English and Japanese still start; the copy for Cloudflare Pages, made in a folder apart, compared file by file and played as far as the first room. Not
+checked: a whole scenario, the later battles and the later cards in the game (only as drawn), the damage report after a battle and the ten sheets of the battle training (only piece by piece), the endings, a phone, Safari and Firefox. The files as they were: `work/es/before`.

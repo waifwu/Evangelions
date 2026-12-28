@@ -57,7 +57,7 @@
   ];
   // The panel is a dialog like the one for the keys (bindings.js). more is an extra button for it, if there is one.
   function panel(parent, more) {
-    var dialog = make('dialog', 'panel'), title = make('h1', 'panel-title'), name = make('span', '', t('Touch'));
+    var dialog = make('dialog', 'panel'), title = make('h2', 'panel-title'), name = make('span', '', t('Touch'));
     dialog.id = 'touch-panel';
     name.id = 'touch-title';
     dialog.setAttribute('aria-labelledby', name.id);

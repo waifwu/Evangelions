@@ -74,6 +74,9 @@ void shader_source(GLuint shader, GLsizei count, const GLchar *const *text, cons
     std::string all;
     for (GLsizei i = 0; i < count; ++i) all += lengths != nullptr && lengths[i] >= 0 ? std::string(text[i], static_cast<std::size_t>(lengths[i])) : std::string(text[i]);
     if (all.starts_with(old)) all.replace(0, old.size(), "#version 330 core");
+    // OpenGL ES wants a precision for these, desktop GLSL 3.30 only names numbers there: a strict driver could refuse it.
+    static const std::string precise = "uniform highp sampler2D";
+    for (std::size_t at = 0; (at = all.find(precise, at)) != std::string::npos;) all.replace(at, precise.size(), "uniform sampler2D");
     const GLchar *one = all.c_str();
     glShaderSource(shader, 1, &one, nullptr);
 }

@@ -5,6 +5,7 @@
 #include "auto_size.hpp"
 #include "frame_pacer.hpp"
 #include "ge_gl.hpp"
+#include "hd_font.hpp"
 #include "hd_textures.hpp"
 #include "kernel.hpp"
 #include "outbox.hpp"
@@ -741,10 +742,12 @@ void init_web_gl(bool threaded) {
 
 int main() {
     const bool streamed = std::ifstream("/game/disc.manifest").good();
-    // The page puts these two there for who plays in Japanese (loadJapanese in web/options.js).
-    const bool japanese = std::ifstream("/game/EBOOT.JA.BIN").good();
-    if (!start_session(japanese ? "/game/EBOOT.JA.BIN" : "/game/EBOOT.BIN", "/game/disc", "/game/ms0", PSPWEB_GUEST_PATH,
-                       japanese ? "/game/japanese.manifest" : streamed ? "/game/disc.manifest" : "", "disc"))
+    // The page puts two of these there for who plays in Japanese or Spanish (`other` in web/options.js).
+    const bool japanese = std::ifstream("/game/EBOOT.JA.BIN").good(), spanish = std::ifstream("/game/EBOOT.ES.BIN").good();
+    pspweb::hd_font().spanish(!japanese && spanish);
+    pspweb::hd_textures().spanish(!japanese && spanish);
+    if (!start_session(japanese ? "/game/EBOOT.JA.BIN" : spanish ? "/game/EBOOT.ES.BIN" : "/game/EBOOT.BIN", "/game/disc", "/game/ms0", PSPWEB_GUEST_PATH,
+                       japanese ? "/game/japanese.manifest" : spanish ? "/game/spanish.manifest" : streamed ? "/game/disc.manifest" : "", "disc"))
         return 1;
     // The GE gets a thread of its own (with the canvas) unless ?threads=0, Android Chromium
     // (where OffscreenCanvas worker commits stall VSync on phones; ?threads=1 overrides),

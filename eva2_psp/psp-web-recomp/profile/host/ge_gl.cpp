@@ -2290,6 +2290,8 @@ void GeGl::present(std::uint32_t fb_address, std::uint32_t stride, std::uint32_t
         }
         glBindTexture(GL_TEXTURE_2D, scratch_texture_);
         glTexImage2D(GL_TEXTURE_2D, 0, GL_RGBA8, width, height, 0, GL_RGBA, GL_UNSIGNED_BYTE, pixels_.data());
+        scratch_width_ = static_cast<decltype(scratch_width_)>(width); // or the next copy into it is made for the size it had
+        scratch_height_ = static_cast<decltype(scratch_height_)>(height);
         texture = scratch_texture_;
     }
     glBindFramebuffer(GL_FRAMEBUFFER, out_fbo);

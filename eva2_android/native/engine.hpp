@@ -38,8 +38,8 @@ struct Host {
     virtual void chosen(int row, int value) = 0;    // in the game's Options: a row of Options::Row
 };
 
-// `data`: the APK, which has the game in it, in English and in Japanese
-void start(Host &host, const std::string &data, const std::string &memory_stick, bool japanese, const Settings &settings);
+// `data`: the APK, which has the game in it: in English and Japanese, or in Spanish
+void start(Host &host, const std::string &data, const std::string &memory_stick, int language, const Settings &settings);
 void window(ANativeWindow *window); // takes the reference over; the same one again if it has another size
 void place(const Display &display, float density);
 void run(bool on);                  // false in the background and behind the settings

@@ -152,9 +152,9 @@ JNIEXPORT jint JNI_OnLoad(JavaVM *vm, void *) {
     return JNI_VERSION_1_6;
 }
 
-JNIEXPORT void JNICALL Java_eva2_app_Engine_start(JNIEnv *env, jobject self, jstring data, jstring memory_stick, jboolean japanese, jfloatArray settings) {
+JNIEXPORT void JNICALL Java_eva2_app_Engine_start(JNIEnv *env, jobject self, jstring data, jstring memory_stick, jint language, jfloatArray settings) {
     if (g_engine == nullptr) g_engine = env->NewGlobalRef(self);
-    engine::start(g_app, text(env, data), text(env, memory_stick), japanese != JNI_FALSE, settings_from(env, settings));
+    engine::start(g_app, text(env, data), text(env, memory_stick), language, settings_from(env, settings));
 }
 JNIEXPORT void JNICALL Java_eva2_app_Engine_window(JNIEnv *env, jobject, jobject surface) {
     engine::window(surface != nullptr ? ANativeWindow_fromSurface(env, surface) : nullptr);

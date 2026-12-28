@@ -38,7 +38,7 @@ typedef struct {
     void (*chosen)(int row, int value); // in the game's Options: an Eva2Row
 } Eva2Host;
 
-void eva2_start(Eva2Host host, const char *data, const char *memory_stick, bool japanese, Eva2Settings settings);
+void eva2_start(Eva2Host host, const char *data, const char *memory_stick, int language, Eva2Settings settings);
 // A CAMetalLayer and the CADisplayLink of the view it belongs to (made with eva2_refresh_target as its target)
 void eva2_window(void *layer, void *display_link);
 void *eva2_refresh_target(void); // responds to refresh:

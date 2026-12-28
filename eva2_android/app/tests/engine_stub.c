@@ -7,7 +7,11 @@ static char told[1 << 16];
 void tell(const char *line) { if (strlen(told) + strlen(line) + 2 < sizeof told) strcat(strcat(told, line), "\n"); }
 #define NATIVE(type, name) JNIEXPORT type JNICALL Java_eva2_app_Engine_##name
 
-NATIVE(void, start)(JNIEnv *env, jobject self, jstring data, jstring stick, jboolean japanese, jfloatArray settings) { tell(japanese ? "start in Japanese" : "start"); }
+NATIVE(void, start)(JNIEnv *env, jobject self, jstring data, jstring stick, jint language, jfloatArray settings) {
+    char line[64];
+    snprintf(line, sizeof line, "start in language %d", (int)language);
+    tell(line);
+}
 NATIVE(void, window)(JNIEnv *env, jobject self, jobject surface) { tell("window"); }
 NATIVE(void, place)(JNIEnv *env, jobject self, jfloat density, jfloatArray screen) {
     char line[256];

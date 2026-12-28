@@ -1,0 +1,188 @@
+﻿at,en,es
+0x1c40bc,%s OFF,%s NO
+0x1c40c8,%s ON,%s SÍ
+0x1c40e0,"Tokyo-3
+Damage:%-5D x100M
+Budget:%-5D x100M
+Rebuilt:%-5D pct/ea
+","Tokio-3
+Daños:%-5D x100M
+Fondos:%-5D x100M
+Repar.:%-5D pct/ud
+"
+0x1c4130,"Evangelion
+Damage:%-5D x100M
+Budget:%-5D x100M
+Rate:%-5D pct/HP
+Unit-00:%3D/%3D
+Unit-01:%3D/%3D
+Unit-02:%3D/%3D
+Unit-03:%3D/%3D
+Unit-04:%3D/%3D
+","Evangelion
+Daños:%-5D x100M
+Fondos:%-5D x100M
+Ritmo:%-5D pct/PV
+Unidad 00:%3D/%3D
+Unidad 01:%3D/%3D
+Unidad 02:%3D/%3D
+Unidad 03:%3D/%3D
+Unidad 04:%3D/%3D
+"
+0x1c47f4,Tokyo-3          \x16\x04,Tokio-3           \x16\x04
+0x1c480c,NERV Site       \x16\x04,NERV              \x16\x04
+0x1c7414,Sync       ,Sincro　    
+0x1c7420,Tactics　,Estrateg.　
+0x1c742c,R&D        ,Desarr.      
+0x1c7438,Operation,Operac.     
+0x1c7444,Spy　　  ,Espion.      
+0x1c7a64,"EVA %s status ...{>330}Lost
+","Estado Eva %s ...{>330}Perdido
+"
+0x1c7aac,"Tokyo-3 damage ...{>330}%s
+","Daños en Tokio-3 ...{>330}%s
+"
+0x1c7ad0,"Support facility ...{>318}%d{|}%%%%
+","Instalaciones ...{>318}%d{|}%%%%
+"
+0x1c7af4,"EVA %s status ...{>318}%d{|}%%%%
+","Estado Eva %s ...{>318}%d{|}%%%%
+"
+0x1c8778,%s{>234}￥%d,%s{>234}￥%d
+0x1c879c,"Intr{66}%d
+Like{66}%d
+Rate{66}%s","Inte{66}%d
+Simp{66}%d
+Opin{66}%s"
+0x1cad48,Great success! Intel+%d,¡Gran éxito! Info. +%d
+0x1cad60,Success! Intel+%d,¡Éxito! Info. +%d
+0x1cad74,Not bad. Intel+%d,No está mal. Info. +%d
+0x1cad8c,Average. Intel+%d,Normal. Info. +%d
+0x1cada0,Off form. Intel+%d,Un mal día. Info. +%d
+0x1cadb8,Failed. Intel+%d,Fracaso. Info. +%d
+0x1cb138,"EVA %s Battle Actions
+
+Action{204}AT{318}Impulse{444}Sync skill
+","Eva %s: acciones
+
+Acción{204}A.T.{318}Impulso{444}Hab. sinc.
+"
+0x1cb234,"Eva & Pilot Info
+
+Eva{>168}Durability{204}Pilot{>360}AT{>450}Impulse
+","Evas y pilotos
+
+Eva{>168}Resist.{204}Piloto{>360}A.T.{>450}Impulso
+"
+0x1cb29c,"Weapon Info
+
+Weapon{>330}Range{>450}Attack
+","Armamento
+
+Arma{>330}Alcance{>450}Ataque
+"
+0x1cb328,"NERV General Info
+
+Tokyo-3 status{>228}%s{|}%%
+Tokyo-3 budget{>228}%s{|} x100M yen
+Facility repair{>228}%s{|}%%
+
+Eva budget{>228}%s{|} x100M yen
+Eva repair rate{>228}%s{|}%%
+","Informe general de NERV
+
+Estado Tokio-3{>228}%s{|}%%
+Fondos Tokio-3{>228}%s{|} x100M yen
+Reparar instal.{>228}%s{|}%%
+
+Fondos Evas{>228}%s{|} x100M yen
+Reparar Evas{>228}%s{|}%%
+"
+0x1cb3c8,"NERV General Info
+
+Maya work rating{>228}%s
+Hyuga work rating{>228}%s
+Aoba work rating{>228}%s
+
+NERV anti-intruder{>228}%s{|}%%
+","Informe general de NERV
+
+Labor de Maya{>228}%s
+Labor de Hyuga{>228}%s
+Labor de Aoba{>228}%s
+
+Defensa NERV{>228}%s{|}%%
+"
+0x1cb57c,"Impulse cap up by %D.
+Impulse cap %D->%D
+","Impulso máximo: +%D.
+Impulso máximo: %D a %D
+"
+0x1d1bb4, AT change,Cambiar AT
+0x1d1f00,%1iBack %2iBack,%1iVolver %2iVolver
+0x1d1f58,%1i OK  %2i Cancel,%1i OK  %2i Cancelar
+0x1d1f70,\x16\x01End Move \x16\x02Cancel,\x16\x01Terminar \x16\x02Cancelar
+0x1d1f88,\x16\x03To Eva \x16\x04To UN,\x16\x03Al Eva \x16\x04A la ONU
+0x1d1fa0,\x16\x03To Eva,\x16\x03Al Eva
+0x1d1fb4,\x16\x01Make Plan,\x16\x01Planear
+0x1d23b4,\x16\x01Details \x16\x02Exit,\x16\x01Detalles \x16\x02Salir
+0x1d23c8,\x16\x02Exit,\x16\x02Salir
+0x1d23d0,\x16\x03To Eva \x16\x04To UN,\x16\x03Al Eva \x16\x04A la ONU
+0x1d23e8,\x16\x03To Eva,\x16\x03Al Eva
+0x1d2790,"
+Durability:%3d","
+Resistencia:%3d"
+0x1d27b8,"
+Sync rate:%3d%%","
+Sincronía:%3d%%"
+0x1d27cc,"
+ATF:%3d","
+Campo A.T.:%3d"
+0x1d27e0,"
+Neut. range:%3d","
+Alc. neutr.:%3d"
+0x1d27f4,"
+Move Speed:%3d","
+Velocidad:%3d"
+0x1d2808,"
+Turn Speed:%3d","
+Giro:%3d"
+0x1d281c,"
+Power    :%3d","
+Poder:%3d"
+0x1d2844,"Angel durability calc
+　%s","Resistencia del Ángel
+　%s"
+0x1d2860,"
+Angel move speed formula
+　%s","
+Velocidad del Ángel
+　%s"
+0x1d2880,"
+Angel sync rate formula
+　%s","
+Sincronización del Ángel
+　%s"
+0x1d28a4,"
+Angel power formula
+　%s","
+Poder del Ángel
+　%s"
+0x1d46d0,%1iAttack List %2iBack,%1iAtaques %2iVolver
+0x1d46e8,%1iBack %2iBack,%1iVolver %2iVolver
+0x2406c8,"Desk　　　%02d
+Intel　　　 %02d
+Melee　　  %02d
+%s　%02d
+","Oficina　   %02d
+Info.　　　%02d
+Lucha　　 %02d
+%s%02d
+"
+0x240708,"Desk　　　%02d
+Intel　　　 %02d
+Melee　　  %02d
+","Oficina　   %02d
+Info.　　　%02d
+Lucha　　 %02d
+"

@@ -248,17 +248,27 @@ std::string plain_label(const std::string &code) {
     CharUpperBuffW(on.data(), static_cast<DWORD>(on.size()));
     return on.empty() ? named(code) : narrow(on);
 }
+// The game's font has a letter in the place of some signs: ñ in that of |, and in Spanish the accented ones in many more
+// (eva2_psp/tools/spanish_letters.py). desk.cpp puts these letters and the signs of double width in the game's code.
+#ifdef EVA2_SPANISH
+constexpr std::wstring_view kOwnLetters = L"\u00c1\u00c9\u00cd\u00d3\u00da\u00d1\u00bf\u00a1";
+constexpr std::string_view kTaken = "`^_{}|@#<>[]=";
+#else
+constexpr std::wstring_view kOwnLetters = L"";
+constexpr std::string_view kTaken = "|";
+#endif
 // The same in plain letters, for the texts of the game: "O umlaut" for the key with an O and two dots. A French 2 has an
 // accented E on it as well.
 std::string plain_name(const std::string &code) {
     static const std::map<wchar_t, std::string> marks = {{0x300, "grave"}, {0x301, "acute"}, {0x302, "hat"}, {0x303, "tilde"}, {0x308, "umlaut"}, {0x30a, "ring"}, {0x30c, "caron"}, {0x327, "cedilla"}};
     static const std::map<std::wstring, std::string> signs = {{L"\u00b2", "Squared"}, {L"\u00b4", "Acute"}, {L"\u00a8", "Umlaut"}, {L"\u00a7", "Section"}, {L"\u00b0", "Degree"}, {L"\u00c6", "AE"},
-        {L"\u0152", "OE"}, {L"\u00d8", "O slash"}, {L"\\", "Backslash"}, {L"~", "Tilde"}}; // the game's font has a yen sign and a line above in these two places
+        {L"\u0152", "OE"}, {L"\u00d8", "O slash"}, {L"\u00a1", "Inverted !"}, {L"\u00bf", "Inverted ?"}, {L"\u00ba", "Ordinal"}, {L"\u00ab", "Guillemet"}, {L"\u00bd", "Half"}, {L"\\", "Backslash"}, {L"~", "Tilde"}}; // the game's font has a yen sign and a line above in these two places
     const std::string name = plain_label(code);
     const std::wstring letters = wide(name);
     const auto sign = signs.find(letters);
     if (std::all_of(letters.begin(), letters.end(), [](wchar_t c) { return c >= L' ' && c <= L'~'; })) return sign != signs.end() ? sign->second : name;
     if (code.starts_with("Digit")) return named(code);
+    if (letters.size() == 1 && kOwnLetters.find(letters[0]) != std::wstring_view::npos) return name;
     wchar_t apart[8] = {};
     if (NormalizeString(NormalizationD, letters.c_str(), static_cast<int>(letters.size()), apart, 8) == 2 && apart[0] >= L'A' && apart[0] <= L'Z')
         if (const auto mark = marks.find(apart[1]); mark != marks.end()) return std::string(1, static_cast<char>(apart[0])) + " " + mark->second;
@@ -275,7 +285,10 @@ std::wstring spoken(const std::string &code) {
 std::string spell(const std::string &code) {
     if (code.empty()) return "";
     const auto it = kSpoken.find(code);
-    return (it != kSpoken.end() ? it->second : plain_name(code)).substr(0, 12);
+    const std::string name = it != kSpoken.end() ? it->second : plain_name(code);
+    // A sign that has lost its place there is shown in the double width that Japanese text has.
+    if (name.size() == 1 && kTaken.find(name[0]) != std::string_view::npos) return narrow(std::wstring(1, static_cast<wchar_t>(name[0] + 0xfee0)));
+    return name.substr(0, 12);
 }
 std::array<std::string, 4> on_buttons() {
     const std::string escape = key_of("escape", "Escape");

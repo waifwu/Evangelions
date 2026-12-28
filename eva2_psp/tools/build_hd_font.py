@@ -2,6 +2,10 @@
 
   <python with numpy> -I tools/build_hd_font.py <jpn0.pgf> <EBOOT.BIN> <output folder> [sample.png]
   <python with numpy> -I tools/build_hd_font.py --japanese <jpn0.pgf> <EBOOT.JA.BIN> <output folder> [sample.png]
+  <python with numpy> -I tools/build_hd_font.py --spanish <jpn0.pgf> <EBOOT.ES.BIN> <output folder> [sample.png]
+
+The third makes hd/font.spanish.bin: the first with the letters of tools/spanish_letters.py.  The other two have the ñ of
+"Español" from there.  A capital with an accent is drawn lower than the others, or the accent would not fit into the cell.
 
 The second makes hd/font.japanese.bin for the Japanese program (tools/japanese.py), with the characters of the original
 script from the tables in text/.  That program steps and places its letters as it always did, so there the Latin letters
@@ -32,14 +36,16 @@ import numpy as np
 sys.dont_write_bytecode = True
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
-import font_spacing, pgf
+import font_spacing, pgf, spanish_letters
 
 FONT = 'HiraginoSans-W5'
 CELL, SHOWN = 20, 19            # the game draws the first 19 rows and columns of a cell
 SCALES = (2, 3, 4)
 LATIN_FONT = 'HelveticaNeue-Medium'
 EM, TRACKING = 17.5, 0.18
-JAPANESE = '--japanese' in sys.argv
+JAPANESE, SPANISH = ('--%s' % word in sys.argv for word in ('japanese', 'spanish'))
+ACCENTED = {ord(c) for c in (spanish_letters.CODES if SPANISH else 'ñ')}       # letters the game knows by a byte below 0x80 too
+LATIN = lambda code: code < 0x80 or code in ACCENTED
 PADDING = 0.75                  # room for negative left bearings, removed by the renderer
 WORST = 0.60                    # share of a picture's ink that may differ before it is left to the game
 # Signs that stand right behind letters: the note after a sung word.  The letters end before the place the game gives it,
@@ -95,12 +101,12 @@ def game_picture(f, code):
     return t
 
 
-def foot_row(code):             # where the game puts the foot line in a cell (0x64da4 as changed by font_spacing)
-    return 17 - font_spacing.RAISE if code < 0x80 and not JAPANESE else 17
+def foot_row(code):             # where the foot line of the finer letter is in a cell
+    return 17 - font_spacing.RAISE if LATIN(code) and not JAPANESE else 17
 
 
-def in_cell(t, code):
-    y = FOOT - foot_row(code)
+def in_cell(t, code):           # as the game has it (0x64da4 as changed by font_spacing): it raises what is below 0x80 only, no accents
+    y = FOOT - (foot_row(code) if code < 0x80 else 17)
     return t[y:y + CELL, PEN:PEN + CELL]
 
 
@@ -153,7 +159,7 @@ def fit(r, code, t, bold=0.0):
 def characters(program):
     """Plain letters, the symbols, kana and Greek of JIS rows 1 to 6, and every double-byte character in a
     run of valid text in the program (its data holds some runs that only look like text; they cost little)."""
-    found = set(range(0x21, 0x7f))
+    found = set(range(0x21, 0x7f)) | ACCENTED
     for row in range(1, 7):
         for col in range(1, 95):
             try:
@@ -183,8 +189,8 @@ def write_png(path, a):
 
 
 def main():
-    if JAPANESE:
-        sys.argv.remove('--japanese')
+    if JAPANESE or SPANISH:
+        sys.argv.remove('--japanese' if JAPANESE else '--spanish')
     if len(sys.argv) not in (4, 5):
         sys.exit(__doc__)
     f, program = pgf.PGF(sys.argv[1]), open(sys.argv[2], 'rb').read()
@@ -200,7 +206,7 @@ def main():
     no_game = [c for c in codes if pictures[c] is None]
     codes = [c for c in codes if pictures[c] is not None]
     letters = [c for c in codes if c < 0x80]
-    latin = [] if JAPANESE else letters
+    latin = [] if JAPANESE else [c for c in codes if LATIN(c)]
 
     # As heavy as the game's: the line drawn along the outline that gives the letters the same ink.
     plain = [c for c in letters if chr(c).isalnum()]
@@ -233,13 +239,15 @@ def main():
     for c in latin:
         x0, y0, x1, y1, advance = pool[0].box(c, LATIN_FONT)
         assert 0 <= PADDING + x0 * scale < PADDING + x1 * scale <= SHOWN, chr(c)
-        assert 0 <= foot_row(c) - y1 * scale < foot_row(c) - y0 * scale <= SHOWN, chr(c)
-        places[c] = (scale, scale, PEN + PADDING, FOOT)
-        metrics[c] = (font_spacing.STEPS[CELL][c - font_spacing.FIRST], round((advance * scale + TRACKING) * 64))
+        tall = min(scale, (foot_row(c) - 0.1) / y1) if c in ACCENTED else scale
+        assert 0 <= foot_row(c) - y1 * tall < foot_row(c) - y0 * tall <= SHOWN, chr(c)
+        places[c] = (scale, tall, PEN + PADDING, FOOT)
+        step = spanish_letters.STEPS[CELL][chr(c)] if c in ACCENTED else font_spacing.STEPS[CELL][c - font_spacing.FIRST]
+        metrics[c] = (step, round((advance * scale + TRACKING) * 64))
 
     def made(r, c):
         out = []
-        font, stroke = (LATIN_FONT, 0.0) if c in metrics and c < 0x80 else (FONT, bold)
+        font, stroke = (LATIN_FONT, 0.0) if c in metrics and LATIN(c) else (FONT, bold)
         for k in SCALES:
             # Drawn at four times the size wanted and averaged, with the game's cell cut out of the working square.
             n = r.draw(c, *places[c], stroke, BOX, k * 4, font).astype(float).reshape(BOX * k, 4, BOX * k, 4).mean((1, 3))
@@ -269,7 +277,7 @@ def main():
         entry.pack(h, *(v + start * (i % 2 == 0) for i, v in enumerate(s)),
                     *metrics.get(seen[h], (0, 0))) for h, s in entries) + body
     os.makedirs(sys.argv[3], exist_ok=True)
-    path = os.path.join(sys.argv[3], 'font.japanese.bin' if JAPANESE else 'font.bin')
+    path = os.path.join(sys.argv[3], 'font.japanese.bin' if JAPANESE else 'font.spanish.bin' if SPANISH else 'font.bin')
     open(path + '.new', 'wb').write(blob)
 
     # Read back, and compare each letter, made coarse again, with the game's.

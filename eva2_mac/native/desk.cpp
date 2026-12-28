@@ -2,6 +2,7 @@
 
 #include <algorithm>
 #include <cmath>
+#include <string_view>
 #include <utility>
 
 // The reasons are given in web/controls.js, which this follows function by function.
@@ -74,6 +75,18 @@ Screen Desk::screen() const {
     if (s.un) presses.push_back(kMenu);
     s.spots = hints(presses);
     return s;
+}
+
+// Besides plain letters a name can be one letter of the Spanish game or one sign of double width; both go in the game's code.
+void Desk::name_keys(std::array<std::string, 4> names) {
+    static constexpr std::pair<std::string_view, std::string_view> kCodes[] = {
+        {"Á", "#"}, {"É", "<"}, {"Í", ">"}, {"Ó", "["}, {"Ú", "]"}, {"Ñ", "="}, {"¿", "~"}, {"¡", "\\"},
+        {"｀", "\x81\x4d"}, {"＾", "\x81\x4f"}, {"＿", "\x81\x51"}, {"｛", "\x81\x6f"}, {"｝", "\x81\x70"}, {"｜", "\x81\x62"}, {"＠", "\x81\x97"}, {"＃", "\x81\x94"}, {"＜", "\x81\x83"}, {"＞", "\x81\x84"}, {"［", "\x81\x6d"}, {"］", "\x81\x6e"}, {"＝", "\x81\x81"}};
+    for (std::string &name : names)
+        if (const auto *code = std::find_if(std::begin(kCodes), std::end(kCodes), [&](const auto &one) { return one.first == name; }); code != std::end(kCodes))
+            name = code->second;
+    names_ = std::move(names);
+    named_ = false;
 }
 
 // The program shows these in place of its pictures of the four buttons, and the pictures where a name is empty.

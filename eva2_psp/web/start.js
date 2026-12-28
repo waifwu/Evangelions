@@ -60,16 +60,37 @@ movie.onvolumechange = () => {
   titleScreen.mute(movie.muted);
   tool(audio, movie.muted ? 'Turn sound on' : 'Mute sound', movie.muted ? 'mute' : 'sound');
 };
-// The other language, by its own name. Everything here is written once, so the page starts again for it.
-const language = byId('language'), other = gameWords.japanese ? ['en', 'English', 'Play in English'] : ['ja', '日本語', '日本語で遊ぶ'];
-language.lang = other[0];
-language.textContent = other[1];
-language.title = other[2];
-language.setAttribute('aria-label', other[2]);
-language.onclick = () => {
-  gameWords.keep(other[0]);
-  location.reload();
+// The other languages, each by its own name. On Cloudflare Pages each language has its own path (/, /ja/, /es/); locally
+// the single page reloads with the saved choice.
+const hasRoutes = !!document.documentElement.dataset.routes;
+const routeFor = code => code === 'en' ? '/' : '/' + code + '/';
+window.switchLanguage = code => {
+  gameWords.keep(code);
+  if (hasRoutes) location.replace(routeFor(code));
+  else location.reload();
 };
+const languages = [['en', 'English', 'Play in English'], ['ja', '日本語', '日本語で遊ぶ'], ['es', 'Español', 'Jugar en español']];
+languages.filter(([code]) => code !== gameWords.language).forEach(([code, name, offer], n) => {
+  const link = byId(n ? 'language-2' : 'language');
+  link.href = routeFor(code);
+  link.hreflang = code;
+  link.lang = code;
+  link.textContent = name;
+  link.title = offer;
+  link.setAttribute('aria-label', offer);
+  link.onclick = event => {
+    gameWords.keep(code);
+    if (!hasRoutes) {
+      event.preventDefault();
+      location.reload();
+    }
+  };
+});
+const guidePage = byId('guide-page');
+if (guidePage) {
+  if (hasRoutes) guidePage.href = (gameWords.language === 'en' ? '' : '/' + gameWords.language) + '/guide/';
+  else guidePage.hidden = true;
+}
 const motion = byId('motion');
 let stopped = false;
 motion.onclick = () => {
@@ -225,6 +246,7 @@ function loadGame(wait, query = location.search) {
   frame.title = document.title;
   // Its page is in this one, so there is no second file to load. It has no address of its own: the frame says what comes after the ?.
   frame.dataset.query = query;
+  frame.dataset.language = gameWords.language;
   frame.srcdoc = '<!doctype html>' + byId('game-page').innerHTML;
   if (wait) frame.dataset.wait = wait;
   frame.inert = !!wait;
@@ -398,7 +420,7 @@ const markers = byId('markers');
 const copy = byId('copy');
 let reference = false;
 let matches = [];
-// What the guide says is long, and is there only when somebody opens it: guide.js, or guide.ja.js in Japanese.
+// What the guide says is long, and is there only when somebody opens it: guide.js, guide.ja.js or guide.es.js.
 const guideEntries = [], walkthrough = [], forFingers = [];
 function topic(group, title, ...body) {
   const number = String(guideEntries.length + 1).padStart(2, '0');
@@ -412,7 +434,7 @@ let guideComes;
 function loadGuide() {
   return guideComes ||= new Promise(done => {
     const script = document.createElement('script');
-    script.src = gameWords.japanese ? 'guide.ja.js' : 'guide.js';
+    script.src = gameWords.japanese ? 'guide.ja.js' : gameWords.spanish ? 'guide.es.js' : 'guide.js';
     script.onload = done;
     script.onerror = () => {
       guideComes = undefined; // the next click tries again

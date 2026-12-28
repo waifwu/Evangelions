@@ -38,6 +38,7 @@ Saves belong to an address. Those of the local version come along with "Export s
 | File | What it is |
 |---|---|
 | `make_pages.py` | Makes the folder. It changes copies of the pages by exact match and stops if the build no longer looks the way it expects. It takes comments and spaces out of the scripts with the minifier that comes with Emscripten, and leaves them if that is not there. |
+| `seo.py` | Builds the SEO files from `web/words.js` and `web/guide*.js`: localized entry pages (`/ja/`, `/es/`), standalone crawlable play guides (`/guide/`, `/ja/guide/`, `/es/guide/`), multilingual `sitemap.xml`, `robots.txt`, and `404.html`. |
 | `loader.js` | Runs in the copy: hands the game its disc in small files and fetches ahead. |
 | `routes.json` | What the game read in three recordings: its start, the first scene, the way to the first room and to the map, the first battle. |
 | `functions/program/[name].js` | The only thing that runs at Cloudflare: hands out the game's program packed with Brotli, or gzip for a browser that asks for that. `wrangler` takes it along by itself; `_routes.json` (written by `make_pages.py`) lets it run for `/program/*` only. |
@@ -45,11 +46,11 @@ Saves belong to an address. Those of the local version come along with "Export s
 | `serve_pages.py` | A local server with the rules of Pages: `_headers`, the function, no parts of files, like `pages.dev`. `--parts` gives parts of the movie, like `eva.ayanami.date`; `--no-function` is a day on which the function's allowance is used up. `--delay` and `--rate` make the line slower. |
 | `trace.mjs` | Plays a route in Chrome and writes down what was read and how long the game waited. Its recordings make `routes.json` (`make_pages.py --routes`). |
 
-## In Japanese
+## In Japanese and Spanish
 
-The copy has both languages, like the ordinary version. The 655 Japanese files lie among the others and stand in `list.json`
-as `japanese/...`; the Japanese program and its list of the disc are packed in `app/`. Only a player in Japanese loads
-them. The list names what to fetch ahead by the English files, and `loader.js` turns each into its Japanese version, also
+The copy has all three languages, like the ordinary version. The 655 Japanese and 609 Spanish files lie among the others and stand in
+`list.json` as `japanese/...` and `spanish/...`; their programs and lists of the disc are packed in `app/`. Only a player in that language loads
+them. The list names what to fetch ahead by the English files, and `loader.js` turns each into its version in the player's language, also
 after a change of the language in the running game.
 
 `make_pages.py` replaces two functions of the build by its own (`FETCH`, `HD_READ`) and stops when the originals have
@@ -108,13 +109,14 @@ ffmpeg -i OPENING.PSS -i ../web/opening.mp4 -map 0:v:0 -map 1:a:0 -c:a copy -c:v
   -pix_fmt yuv420p -vf setsar=7/6 -x264-params keyint=60 -movflags +faststart ../build/movie/opening.small.mp4
 ```
 
-## Headers
+## Headers and SEO
 
-`make_pages.py` writes `_headers`. Every file of the page lies in `app/` under a name that changes with its content, so `app`,
-`disc` and `hd` are kept for good, by the browser and (`public`) by Cloudflare near the player. Only `index.html`,
-`app.webmanifest` and `robots.txt` are asked for again. Cloudflare keeps a file by the ending of its name and not by its headers:
+`make_pages.py` writes `_headers`, `robots.txt`, and `sitemap.xml`. Every hashed asset of the page lies in `app/` under a name that changes with its content, so `app`,
+`disc` and `hd` are kept for good, by the browser and (`public`) by Cloudflare near the player. Only the HTML pages (`/`, `/ja/`, `/es/`, `/guide/`, `/ja/guide/`, `/es/guide/`),
+`app.webmanifest`, `robots.txt` and `sitemap.xml` are revalidated; stable root social cards (`/og.jpg`, `/og-ja.jpg`, `/og-es.jpg`) and favicons (`/favicon.ico`, `/icon-192.png`) are cached for a week with `Cross-Origin-Resource-Policy: cross-origin`.
+Search engines can index `eva.ayanami.date` while `eva2-master.pages.dev`, preview subdomains, `/disc/*`, `/hd/*` and `/program/*` stay `noindex` / disallowed. Cloudflare keeps a file by the ending of its name and not by its headers:
 `.json`, `.vtt` and `.m4a` are not among them, so these get `.bin` behind their names and their type in `_headers`.
-`hd/<version>/index.bin` and the points of the smoke are called JSON because Cloudflare packs by type and never packs plain bytes.
+`hd/<version>/index.bin`, `index.spanish.bin` beside it and the points of the smoke are called JSON because Cloudflare packs by type and never packs plain bytes.
 
 Nothing in Cloudflare's dashboard is needed for all this:
 

@@ -23,7 +23,7 @@ struct File {
 };
 
 std::wstring g_folder; // empty: a pack
-bool g_japanese = false;
+int g_language = 0;
 std::vector<File> g_files;                         // Place::file counts these; the packs are the first
 std::unordered_map<std::string, Entry> g_entries;  // not changed after set_data
 std::mutex g_mutex;                                // for the two below and g_files
@@ -107,18 +107,19 @@ Place look_up_here(const std::string &name) {
 }
 
 Place look_up(const std::string &name) {
-    if (!g_japanese) return look_up_here(name);
-    if (name == "EBOOT.BIN") return look_up_here("EBOOT.JA.BIN");
-    if (name == "disc.manifest") return look_up_here("japanese.manifest");
+    if (g_language == 0) return look_up_here(name);
+    const std::string folder = g_language == 1 ? "japanese" : "spanish";
+    if (name == "EBOOT.BIN") return look_up_here(g_language == 1 ? "EBOOT.JA.BIN" : "EBOOT.ES.BIN");
+    if (name == "disc.manifest") return look_up_here(folder + ".manifest");
     if (name.starts_with("disc/"))
-        if (const Place own = look_up_here("japanese/" + name.substr(5)); own.file >= 0) return own;
+        if (const Place own = look_up_here(folder + "/" + name.substr(5)); own.file >= 0) return own;
     return look_up_here(name);
 }
 
 } // namespace
 
-void set_japanese(bool on) { g_japanese = on; }
-bool japanese() { return g_japanese; }
+void set_language(int number) { g_language = number >= 0 && number <= 2 ? number : 0; }
+int language() { return g_language; }
 
 bool set_data(const std::string &path) {
     const std::wstring place = wide(path);

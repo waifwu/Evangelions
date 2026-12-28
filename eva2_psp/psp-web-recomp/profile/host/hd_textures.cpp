@@ -62,8 +62,8 @@ template <typename T> T read_le(const std::uint8_t *p) {
     return value;
 }
 
-constexpr const char *kIndexUrl = "hd/index.bin";
-constexpr const char *kPackUrl = "hd/pictures.pak";
+constexpr const char *kIndexUrl = "hd/index.bin", *kSpanishIndexUrl = "hd/index.spanish.bin";
+constexpr const char *kPackUrl = "hd/pictures.pak", *kSpanishPackUrl = "hd/pictures.spanish.pak";
 constexpr std::uint32_t kOldEntryBytes = 48u, kEntryBytes = 64u;
 
 } // namespace
@@ -82,8 +82,8 @@ HdTextures &hd_textures() {
     return instance;
 }
 
-void HdTextures::load_index() {
-    const auto raw = hd_read_file(kIndexUrl, 8u + 100000u * kEntryBytes);
+void HdTextures::load_index(bool spanish) {
+    const auto raw = hd_read_file(spanish ? kSpanishIndexUrl : kIndexUrl, 8u + 100000u * kEntryBytes);
     const bool old = raw.size() >= 8u && std::memcmp(raw.data(), "EVHD", 4u) == 0;
     if (raw.size() < 8u || (!old && std::memcmp(raw.data(), "EVD2", 4u) != 0)) {
         std::cout << "[hd] no pack of finer pictures\n";
@@ -95,11 +95,13 @@ void HdTextures::load_index() {
         std::cout << "[hd] the pack's list could not be read\n";
         return;
     }
-    textures_.resize(count);
-    for (std::uint32_t i = 0; i < count; ++i) {
-        const std::uint8_t *e = raw.data() + 8u + static_cast<std::size_t>(i) * entry_bytes;
+    const auto first = static_cast<std::uint32_t>(textures_.size());
+    textures_.resize(first + count);
+    for (std::uint32_t i = first; i < first + count; ++i) {
+        const std::uint8_t *e = raw.data() + 8u + static_cast<std::size_t>(i - first) * entry_bytes;
         HdTexture &t = textures_[i];
         t.id = i;
+        t.spanish = spanish;
         const auto hash = read_le<std::uint64_t>(e);
         const auto length = read_le<std::uint32_t>(e + 8);
         const std::uint32_t format = read_le<std::uint16_t>(e + 12), buf_width = read_le<std::uint16_t>(e + 14);
@@ -129,7 +131,7 @@ void HdTextures::load_index() {
     }
     // A picture can begin with the same data as a smaller one: look for the longest first.
     for (auto &[kind, lengths] : lengths_) std::sort(lengths.begin(), lengths.end(), std::greater<>());
-    std::cout << "[hd] " << count << " finer pictures listed\n";
+    std::cout << "[hd] " << count << (spanish ? " finer pictures in Spanish listed\n" : " finer pictures listed\n");
 }
 
 const HdTexture *HdTextures::find(std::uint32_t format, std::uint32_t buf_width, const std::uint8_t *source, std::uint32_t bytes,
@@ -182,7 +184,7 @@ void HdTextures::start() {
 static std::vector<std::uint8_t> decode_picture(const HdTexture &t, std::vector<std::uint8_t> &packed, std::vector<std::uint8_t> &planes) {
     const std::size_t size = static_cast<std::size_t>(t.width) * t.height * 4u;
     if (!size || size > (32u << 20u) || !t.size || t.size > (32u << 20u)) return {};
-    if (!pspweb_hd_read(kPackUrl, t.offset, t.size, t.size)) return {};
+    if (!pspweb_hd_read(t.spanish ? kSpanishPackUrl : kPackUrl, t.offset, t.size, t.size)) return {};
     packed.resize(t.size);
     pspweb_hd_copy(packed.data());
     std::vector<std::uint8_t> pixels(size);
@@ -196,9 +198,10 @@ static std::vector<std::uint8_t> decode_picture(const HdTexture &t, std::vector<
 void HdTextures::run() {
     // The lists are asked for once per page. One failed request must not cost the finer pictures until the next start.
     for (const std::uint32_t pause : {500u, 2000u, 5000u, 0u}) {
-        if (textures_.empty()) load_index();
+        if (textures_.empty()) load_index(false);
+        if (spanish_ && !textures_.empty() && !textures_.back().spanish) load_index(true);
         if (hd_font().empty()) hd_font().load();
-        if ((!textures_.empty() && !hd_font().empty()) || pause == 0u) break;
+        if ((!textures_.empty() && textures_.back().spanish == spanish_ && !hd_font().empty()) || pause == 0u) break;
         emscripten_thread_sleep(pause);
     }
     ready_.store(true, std::memory_order_release);

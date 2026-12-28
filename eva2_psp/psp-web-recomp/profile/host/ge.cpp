@@ -4,6 +4,7 @@
 #include <emscripten.h>
 #endif
 #include "ge_gl.hpp"
+#include "psprecomp/common.hpp"
 
 #include <algorithm>
 #include <bit>
@@ -13,6 +14,7 @@
 #include <cstdlib>
 #include <cstring>
 #include <iostream>
+#include <limits>
 #include <fstream>
 #include <map>
 #include <set>
@@ -258,6 +260,7 @@ Ge::Ge(psprecomp::GuestMemory &memory) : memory_(memory) {
     call_stack_.reserve(64);
 }
 
+namespace { constexpr std::size_t kMostCalls = 64u; } // lists called from lists; the game goes no deeper than a few
 float Ge::cmd_float(std::uint32_t data) { return std::bit_cast<float>(data << 8u); }
 
 std::uint32_t Ge::relative_address(std::uint32_t data) const {
@@ -280,7 +283,29 @@ bool Ge::run_list(std::uint32_t start, std::uint32_t stall) {
     return go_on(stall);
 }
 
+// A list can lead out of the game's memory: one that is drawn again for a picture between two frames may have been written
+// over since. Nobody above would catch that on the graphics thread, and the program would end.
 bool Ge::go_on(std::uint32_t stall) {
+    try {
+        return follow_list(stall);
+    } catch (const psprecomp::Error &error) {
+        paused_ = false;
+        if (between_replay_) { // no picture then, as for any other list that changed
+            if (!between_lost_) ++between_stats_.changed;
+            between_lost_ = true;
+            return true;
+        }
+        static int told = 0;
+        if (told < 8) {
+            ++told;
+            std::cerr << "[ge] gave up a list: " << error.what() << "\n";
+        }
+        if (signal_sink_) signal_sink_(list_callback_, true, 0u); // or the game waits for its end for good
+        return true;
+    }
+}
+
+bool Ge::follow_list(std::uint32_t stall) {
     const double started = g_list_timing ? now_ms() : 0.0;
     struct Timer {
         Stats &stats;
@@ -325,6 +350,7 @@ bool Ge::go_on(std::uint32_t stall) {
             return true;
         }
         execute(op);
+        if (between_replay_ && between_lost_) return true; // not what was drawn then: nothing in it can be relied on
         previous = op;
         // Asking after every draw would cost more than it brings.
         if ((op >> 24u) == kPrim && pause_ && !between_replay_ && ++draws % 16u == 0u && pause_()) {
@@ -345,6 +371,7 @@ void Ge::execute(std::uint32_t op) {
     case kPrim: draw_primitive((data >> 16u) & 7u, data & 0xFFFFu); break;
     case kJump: pc_ = relative_address(data & 0xFFFFFCu); break;
     case kCall:
+        if (call_stack_.size() >= 2u * kMostCalls) throw psprecomp::Error("a GE list calls itself without end");
         call_stack_.push_back(pc_);
         call_stack_.push_back(offset_);
         pc_ = relative_address(data & 0xFFFFFCu);
@@ -884,6 +911,8 @@ void Ge::draw_primitive(std::uint32_t type, std::uint32_t count) {
     if (between_replay_) {
         between_matrices.keep();
         between_matrices.placed = between_place(type, count);
+        // Its lists are no longer what they were: that picture is given up, and where they point now is not read.
+        if (between_lost_) return;
     } else if (between_on_) {
         between_record(type, count);
     }
@@ -1017,8 +1046,6 @@ void Ge::draw_primitive(std::uint32_t type, std::uint32_t count) {
     }
     if (index_size != 0u) index_address_ += count * index_size;
     else vertex_address_ += count * l.size * l.morphs;
-    // Drawing a frame again and its lists are no longer what they were: that picture is given up, nothing more goes into it.
-    if (between_replay_ && between_lost_) return;
     g_section_ms[0] += 0.0; // decode timer ends with scope below
     const std::uint32_t prim_index = prim_in_frame_++;
     if (frame_ == g_dump_frame) log_primitive(prim_index, type, count);
@@ -2540,6 +2567,8 @@ int Ge::between_plan(std::uint32_t target) {
                     const BetweenDraw &p = before.draws[static_cast<std::size_t>(between_left_[k])];
                     float apart = between_apart(now.m43[d.world], before.m43[p.world]);
                     if (d.bones >= 0) apart += between_apart(now.bones[static_cast<std::size_t>(d.bones)][0], before.bones[static_cast<std::size_t>(p.bones)][0]);
+                    // A matrix with something in it that is no number: std::sort would run out of the list if it could not be ordered.
+                    if (!std::isfinite(apart)) apart = std::numeric_limits<float>::max();
                     if (n == k) in_order += apart;
                     between_nears_.push_back({apart, between_alike_[from + n].second, between_left_[k]});
                 }

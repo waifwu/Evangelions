@@ -5,6 +5,7 @@
 // GE.  When the game binds such a texture, the GL renderer draws from the
 // replacement instead; texture coordinates stay in the game's own texels, so
 // nothing in the game changes.  Without a pack every lookup simply misses.
+// The pictures with Spanish words have a pack of their own (hd/*.spanish.*), read only for the game in Spanish.
 
 #include <atomic>
 #include <condition_variable>
@@ -18,6 +19,7 @@ namespace pspweb {
 
 struct HdTexture {
     std::uint32_t id{};
+    bool spanish{};                   // in the Spanish pack
     std::uint32_t offset{}, size{};   // in pictures.pak (raw DEFLATE of RGBA8 rows or of their differences)
     std::uint16_t width{}, height{};  // of the replacement
     // A texel (u, v) of the game's texture lies at (u * kx + ox, v * ky + oy) in the replacement.
@@ -48,6 +50,7 @@ struct PageKey {
 
 class HdTextures {
 public:
+    void spanish(bool on) { spanish_ = on; } // before start()
     // Start once at boot. The index and font are immutable after publication.
     void start();
     bool ready() const { return ready_.load(std::memory_order_acquire); }
@@ -70,8 +73,9 @@ public:
     std::atomic<std::uint32_t> palettes_same_{}, palettes_faded_{}, palettes_other_{};
 
 private:
-    void load_index();
+    void load_index(bool spanish);
     void run();
+    bool spanish_{};
     std::atomic<bool> ready_{false};
     std::vector<HdTexture> textures_;
     std::unordered_map<std::uint64_t, std::uint32_t> by_hash_;                 // data hash -> textures_ index

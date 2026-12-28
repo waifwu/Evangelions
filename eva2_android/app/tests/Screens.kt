@@ -15,6 +15,8 @@ import android.graphics.Rect
 import android.media.AudioFocusRequest
 import android.media.AudioManager
 import android.net.Uri
+import android.os.Bundle
+import android.os.LocaleList
 import android.view.InputDevice
 import android.view.KeyEvent
 import android.view.DisplayCutout
@@ -33,6 +35,7 @@ import com.android.ide.common.resources.getConfiguredResources
 import com.android.ide.common.resources.ResourceResolver
 import com.android.ide.common.resources.configuration.FolderConfiguration
 import com.android.layoutlib.bridge.Bridge
+import com.android.layoutlib.bridge.android.BridgePackageManager
 import com.android.resources.*
 import com.android.resources.aar.FrameworkResourceRepository
 import com.sun.net.httpserver.HttpServer
@@ -154,6 +157,10 @@ class Phone(base: Context, private val files: File, private val cache: File = Fi
     val sounds = Sounds()
     override fun getFilesDir() = files
     override fun getSharedPreferences(name: String?, mode: Int) = kept
+    var edition = "" // in the manifest: "es" in the Spanish one
+    override fun getPackageManager() = object : BridgePackageManager(baseContext) {
+        override fun getApplicationInfo(name: String, flags: Int) = android.content.pm.ApplicationInfo().apply { metaData = Bundle().apply { putString("eva2.edition", edition) } }
+    }
     override fun getSystemService(name: String): Any? = if (name == AUDIO_SERVICE) sounds else if (name == "vibrator") null else super.getSystemService(name)
     override fun getCacheDir() = cache.apply { mkdirs() }
     override fun getPackageName() = "eva2.anothercases"
@@ -780,14 +787,14 @@ fun main(arguments: Array<String>) {
         val updates = app.phone.kept.map
         var page = ""
         var code = 200
-        var apk = true
+        var files = setOf("Evangelion2.apk") // of the release v99.0
         var pause = 0L
         val web = HttpServer.create(InetSocketAddress("127.0.0.1", 0), 0).apply {
             createContext("/") { one ->
                 Thread.sleep(pause)
                 val body = page.toByteArray()
                 if (one.requestURI.path == "/latest") { one.sendResponseHeaders(code, body.size.toLong()); try { one.responseBody.write(body) } catch (e: java.io.IOException) {} }
-                else one.sendResponseHeaders(if (apk && one.requestMethod == "HEAD" && one.requestURI.path == "/download/v99.0/Evangelion2.apk") 302 else 404, -1)
+                else one.sendResponseHeaders(if (one.requestMethod == "HEAD" && files.any { one.requestURI.path == "/download/v99.0/$it" }) 302 else 404, -1)
                 one.close()
             }
             start()
@@ -799,8 +806,14 @@ fun main(arguments: Array<String>) {
         page = """{"id":1,"tag_name":"v99.0"}"""
         check(press().startsWith("Version 99.0 is available."), "a release with a file for Android is offered")
         same(field(Updater::class.java, "file").get(asking), "http://127.0.0.1:${web.address.port}/download/v99.0/Evangelion2.apk", "and that file is the download")
-        apk = false
-        same(press(), "You have the newest version. Version ${updater.version}.", "one without is not")
+        files = setOf("Evangelion2-ES.apk")
+        same(press(), "You have the newest version. Version ${updater.version}.", "one without is not, also if it has one for the Spanish edition")
+        field(Words::class.java, "language").set(Words, 2)
+        check(press().startsWith("La versión 99.0 está disponible."), "which takes that one")
+        same(field(Updater::class.java, "file").get(asking), "http://127.0.0.1:${web.address.port}/download/v99.0/Evangelion2-ES.apk", "and downloads it")
+        files = setOf("Evangelion2.apk")
+        same(press(), "Tienes la versión más reciente. Versión ${updater.version}.", "and not the ordinary one")
+        field(Words::class.java, "language").set(Words, 0)
         code = 404
         same(press(), "Could not check for updates. GitHub answered 404.", "an answer of another kind")
         code = 200
@@ -809,7 +822,6 @@ fun main(arguments: Array<String>) {
         page = """{"tag_name":"v99.0"}""" + " ".repeat(3 shl 20)
         check(press().startsWith("Could not check for updates."), "one that does not end")
         page = """{"tag_name":"v99.0"}"""
-        apk = true
         pause = 300
         updates.remove("asked")
         app.on { asking.daily() }
@@ -919,34 +931,92 @@ fun main(arguments: Array<String>) {
     low.picture("small_not_saved")
     low.press("OK")
 
-    println("\n-- In Japanese")
-    field(Words::class.java, "japanese").set(Words, true)
-    low.on { low.root.removeAllViews() }
-    low.on { low.activity.settings() }
-    low.picture("japanese_settings")
-    low.on { find(low.root, ScrollView::class.java) { true }!!.apply { scrollTo(0, 560) } }
-    low.picture("japanese_settings_2")
-    low.on { find(low.root, ScrollView::class.java) { true }!!.apply { scrollTo(0, getChildAt(0).height) } }
-    low.picture("japanese_settings_3")
-    low.press("続ける")
-    save(stick, "_USR0000")
-    low.engine("onSaves", saving.toByteArray())
-    low.picture("japanese_saves")
-    low.press("キャンセル")
-    low.engine("onSaveFailed", true)
-    low.picture("japanese_not_saved")
-    low.press("OK")
-    play(true)
-    low.engine("onChosen", Engine.Row.LANGUAGE.ordinal, 0)
-    low.picture("japanese_language")
-    low.press("続ける")
-    Signs.taps().let { sheet ->
-        val image = java.awt.image.BufferedImage(sheet.width, sheet.height, java.awt.image.BufferedImage.TYPE_INT_ARGB)
-        for (y in 0 until sheet.height) for (x in 0 until sheet.width) image.setRGB(x, y, sheet.getPixel(x, y))
-        ImageIO.write(image, "png", File(arguments[2], "japanese_taps.png"))
+    println("\n-- The two editions and their languages")
+    run {
+        val phone = Phone(low.phone.baseContext, files)
+        val dates = LocaleList.getDefault()
+        val own = LocaleList(phone.resources.configuration.locales[0])
+        fun spoken(languages: String, chosen: String? = null): String { // the game's language by its number, and the one of the dates
+            val all = LocaleList.forLanguageTags(languages)
+            phone.kept.map["language"] = chosen
+            phone.resources.configuration.setLocales(all)
+            LocaleList.setDefault(all)
+            Words.load(phone)
+            return "${Words.language} ${java.util.Locale.getDefault().toLanguageTag()}"
+        }
+        same(listOf("en-GB", "ja-JP", "fr-FR,ja-JP", "fr-FR").map(::spoken), listOf("0 en-GB", "1 ja-JP", "1 ja-JP", "0 fr-FR"), "the ordinary one: the first of the phone's languages that is English or Japanese")
+        same(listOf("es-AR", "es-AR,ja-JP").map(::spoken), listOf("0 es-AR", "1 ja-JP"), "Spanish is none of the two")
+        same(listOf("en", "ja").map { spoken("ja-JP,en-US", it) }, listOf("0 en-US", "1 ja-JP"), "what the player chose goes before the phone's")
+        same(listOf("en-US", "ja-JP").map { spoken(it, "es") }, listOf("0 en-US", "1 ja-JP"), "\"es\" counts as nothing chosen")
+        for (japanese in listOf(true, false)) { Words.choose(phone, japanese); Words.load(phone); check(Words.japanese == japanese && !Words.spanish, "chosen, ${if (japanese) "Japanese" else "English"} is there after the new start") }
+        phone.edition = "es"
+        same(listOf("es-AR", "en-US", "ja-JP,es-CO,es-ES", "de-DE").map(::spoken), listOf("2 es-AR", "2 es-MX", "2 es-CO", "2 es-MX"), "the Spanish one: Spanish on every phone, with the dates of the player's country if the phone knows it")
+        same(listOf("en", "ja").map { spoken("es-ES", it) }, listOf("2 es-ES", "2 es-ES"), "whatever was chosen")
+        field(Engine::class.java, "started").set(Engine, false)
+        told()
+        Engine.begin("", "", Words.language, FloatArray(11))
+        same(told(), "start in language 2\n", "and the engine is told so")
+        phone.edition = ""
+        phone.kept.map.remove("language")
+        phone.resources.configuration.setLocales(own)
+        LocaleList.setDefault(dates)
+        Words.load(phone)
+        same(Words.language, 0, "the other checks are in English again")
     }
-    for (words in listOf("One moment…", "This is not a ZIP file.", "The ZIP file is damaged.", "The ZIP file is too large.", "The ZIP file has a file name that is not allowed: {0}", "The ZIP file is packed in a way that this app cannot read.")) t(words)
-    same(Words.missing, emptySet<String>(), "nothing is left in English")
+
+    /** The app's panels in another language, with the words of three of its buttons */
+    fun speak(language: Int, name: String, go: String, cancel: String, ok: String) {
+        println("\n-- In $name")
+        val pictures = name.lowercase()
+        field(Words::class.java, "language").set(Words, language)
+        Words.missing.clear()
+        low.on { low.root.removeAllViews() }
+        low.on { low.activity.settings() }
+        low.picture("${pictures}_settings")
+        same(low.words().any { it in listOf("日本語", "English", "Español") }, !Words.spanish, if (Words.spanish) "there is no language to choose" else "the language can be chosen")
+        low.on { find(low.root, ScrollView::class.java) { true }!!.apply { scrollTo(0, 560) } }
+        low.picture("${pictures}_settings_2")
+        low.on { find(low.root, ScrollView::class.java) { true }!!.apply { scrollTo(0, getChildAt(0).height) } }
+        low.picture("${pictures}_settings_3")
+        low.press(go)
+        save(stick, "_USR0000")
+        low.engine("onSaves", saving.toByteArray())
+        low.picture("${pictures}_saves")
+        low.press(cancel)
+        low.engine("onSaveFailed", true)
+        low.picture("${pictures}_not_saved")
+        low.press(ok)
+        play(true)
+        told()
+        low.engine("onChosen", Engine.Row.RATE.ordinal, 0)
+        val rows = told().lines().first { it.startsWith("options") }
+        if (Words.spanish) check(" 0:" !in rows && " 2:0 3:0 " in rows, "nor in the game's Options, which have the other rows")
+        else {
+            check(" 0:1 2:0 " in rows, "the game's Options say which one it is")
+            low.engine("onChosen", Engine.Row.LANGUAGE.ordinal, 0)
+            low.picture("${pictures}_language")
+            low.press(go)
+        }
+        low.engine("onChosen", Engine.Row.TITLE.ordinal, 0)
+        low.picture("${pictures}_title")
+        low.press(go)
+        low.on { (call(low.activity, "getUpdater") as Updater).answered("99.0", "", true) }
+        low.picture("${pictures}_update")
+        low.press(t("Later"))
+        Signs.taps().let { sheet ->
+            val image = java.awt.image.BufferedImage(sheet.width, sheet.height, java.awt.image.BufferedImage.TYPE_INT_ARGB)
+            for (y in 0 until sheet.height) for (x in 0 until sheet.width) image.setRGB(x, y, sheet.getPixel(x, y))
+            ImageIO.write(image, "png", File(arguments[2], "${pictures}_taps.png"))
+        }
+        for (words in listOf("One moment…", "This is not a ZIP file.", "The ZIP file is damaged.", "The ZIP file is too large.", "The ZIP file has a file name that is not allowed: {0}", "The ZIP file is packed in a way that this app cannot read.")) t(words)
+        same(Words.missing, emptySet<String>(), "nothing is left in English")
+    }
+    speak(1, "Japanese", "続ける", "キャンセル", "OK")
+    speak(2, "Spanish", "Seguir jugando", "Cancelar", "Aceptar")
+    @Suppress("UNCHECKED_CAST") fun table(name: String) = field(Words::class.java, name).get(Words) as Map<String, String>
+    same(listOf("SPANISH", "BUTTONS_SPANISH").map { table(it).keys }, listOf("JAPANESE", "BUTTONS").map { table(it).keys }, "Spanish has every word that Japanese has")
+    fun places(text: String) = Regex("\\{\\d\\}|\n").findAll(text).map { it.value }.sorted().toList()
+    same(table("SPANISH").filter { (english, words) -> places(english) != places(words) }, emptyMap<String, String>(), "with the same places for numbers and names")
 
     files.deleteRecursively()
     println("\n$wrong of $all are not as they should be")

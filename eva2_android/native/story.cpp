@@ -180,7 +180,7 @@ void Unlocks::open(std::uint32_t bits) {
     std::string lines;
     for (std::uint32_t n = 1; n <= 18; ++n)
         if ((fresh >> n & 1u) != 0u)
-            lines += (lines.empty() ? "" : "\n") + (japanese() ? "シナリオ" + std::to_string(n) + "が解放されました：" : "Scenario " + std::to_string(n) + " is open: ") + text(g_.word(kTitles + n * 4));
+            lines += (lines.empty() ? "" : "\n") + (language() == 1 ? "シナリオ" + std::to_string(n) + "が解放されました：" : language() == 2 ? "Escenario " + std::to_string(n) + " abierto: " : "Scenario " + std::to_string(n) + " is open: ") + text(g_.word(kTitles + n * 4));
     if (announce) announce(lines);
 }
 

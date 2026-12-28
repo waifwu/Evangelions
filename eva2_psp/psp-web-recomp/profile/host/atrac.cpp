@@ -34,6 +34,7 @@ constexpr std::uint32_t kErrorSecondBufferNotNeeded = 0x80630022u;
 constexpr std::uint32_t kErrorBufferIsEmpty = 0x80630023u;
 constexpr std::uint32_t kErrorAllDataDecoded = 0x80630024u;
 constexpr int kMaxIds = 6;
+constexpr std::size_t kInputPadding = 32u; // the decoders look at a few bytes after a frame, AV_INPUT_BUFFER_PADDING_SIZE
 
 std::uint32_t le32(const std::uint8_t *p) {
     return static_cast<std::uint32_t>(p[0]) | (static_cast<std::uint32_t>(p[1]) << 8u) |
@@ -117,6 +118,7 @@ struct Atrac {
     ATRAC3Context *at3{};
     std::uint32_t frame{~0u};        // frame held in pcm
     std::array<std::vector<float>, 2> pcm;
+    std::vector<std::uint8_t> input; // the frame being decoded and what follows it
 
     void release() {
         if (plus != nullptr) atrac3p_free(plus);
@@ -140,12 +142,16 @@ struct Atrac {
     bool run(std::uint32_t index) {
         const std::uint32_t offset = track.offset_of(index);
         if (static_cast<std::size_t>(offset) + track.block_align > file.size()) return false;
+        // From a copy with room after it: `file` can end with this frame, and what comes after it need not be ours, or be there at all.
+        const std::uint8_t *from = file.data() + offset;
+        input.assign(track.block_align + kInputPadding, 0u);
+        std::copy_n(from, std::min(input.size(), file.size() - offset), input.data());
         for (auto &channel : pcm) channel.assign(static_cast<std::size_t>(track.frame_samples()), 0.0f);
         float *out[2] = {pcm[0].data(), pcm[1].data()};
         int samples = 0;
         const int result = plus != nullptr
-            ? atrac3p_decode_frame(plus, out, &samples, file.data() + offset, static_cast<int>(track.block_align))
-            : atrac3_decode_frame(at3, out, &samples, file.data() + offset, static_cast<int>(track.block_align));
+            ? atrac3p_decode_frame(plus, out, &samples, input.data(), static_cast<int>(track.block_align))
+            : atrac3_decode_frame(at3, out, &samples, input.data(), static_cast<int>(track.block_align));
         if (result < 0) {
             for (auto &channel : pcm) std::fill(channel.begin(), channel.end(), 0.0f);
         }

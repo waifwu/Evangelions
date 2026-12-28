@@ -1,5 +1,6 @@
 // Reads the game's files from the APK as the app does and compares each with the original:
-//   check_apk <apk> <folder with disc/, flash0/ and the program> <folder with the HD packs> [ja: the game in Japanese]
+//   check_apk <apk> <folder with disc/, flash0/ and the program> <folder with the HD packs> [ja: the game in Japanese; es: the Spanish edition]
+// The ordinary APK is checked without a word and with ja, the one of tools/build_apk.sh es with es. What is in the folders decides, no number is written here.
 // Built in this folder, after tools/build_native.sh:
 //   clang++ -std=c++20 -O2 -include algorithm -include cstdlib -I../../build/native/host -I.. -I../shim check_apk.cpp ../platform_files.cpp ../disc_files.cpp -lz -o /tmp/check_apk
 #include "platform_files.hpp"
@@ -12,7 +13,9 @@
 #include <filesystem>
 #include <fstream>
 #include <random>
+#include <string>
 #include <thread>
+#include <vector>
 
 namespace fs = std::filesystem;
 static int g_wrong = 0;
@@ -44,10 +47,18 @@ static bool read(pspweb::WebFs &disc, const pspweb::WebFile &file, std::uint64_t
 int main(int argc, char **argv) {
     if (argc < 4) return 2;
     const fs::path root = argv[2], packs = argv[3];
-    const bool japanese = argc > 4; // its own files come from "japanese", all others from "disc"
+    const std::string own_folder = argc < 5 ? "" : std::string(argv[4]) == "es" ? "spanish" : "japanese"; // its own files come from there, all others from "disc"
+    const bool foreign = !own_folder.empty(), spanish = own_folder == "spanish";
     int own = 0;
-    eva2::set_japanese(japanese);
     if (!eva2::set_data(argv[1])) { std::puts("the APK cannot be read"); return 1; }
+    // Before a language is set a file is found by the name it has in the APK: nothing of the other edition may be there.
+    auto others = spanish ? std::vector<std::string>{"EBOOT.BIN", "disc.manifest", "EBOOT.JA.BIN", "japanese.manifest", "hd/font.bin", "hd/font.japanese.bin"}
+                          : std::vector<std::string>{"EBOOT.ES.BIN", "spanish.manifest", "hd/font.spanish.bin", "hd/index.spanish.bin", "hd/pictures.spanish.pak"};
+    for (const auto &entry : fs::recursive_directory_iterator(root / (spanish ? "japanese" : "spanish")))
+        if (entry.is_regular_file() && entry.path().filename() != ".DS_Store") others.push_back(fs::relative(entry.path(), root).string());
+    for (const auto &name : others)
+        if (eva2::find_file(name).file >= 0) wrong("of the other edition", name);
+    eva2::set_language(spanish ? 2 : foreign ? 1 : 0);
     pspweb::WebFs disc;
     if (!disc.load_manifest("disc.manifest", "disc")) { std::puts("no list of the disc's files"); return 1; }
     std::mt19937 random(1);
@@ -66,8 +77,8 @@ int main(int argc, char **argv) {
             if (disc.list(name).size() != there) wrong("other contents", name);
             continue;
         }
-        const bool changed = japanese && fs::exists(root / "japanese" / name);
-        const auto want = original(changed ? root / "japanese" / name : entry.path());
+        const bool changed = foreign && fs::exists(root / own_folder / name);
+        const auto want = original(changed ? root / own_folder / name : entry.path());
         own += changed;
         std::vector<std::uint8_t> got(want.size());
         if (file->size != want.size() || !read(disc, *file, 0, want.size(), got.data()) || got != want) wrong("different", name);
@@ -87,11 +98,13 @@ int main(int argc, char **argv) {
         bytes += want.size();
         ++files;
     };
-    whole("EBOOT.BIN", root / (japanese ? "EBOOT.JA.BIN" : "EBOOT.BIN"));
+    whole("EBOOT.BIN", root / (spanish ? "EBOOT.ES.BIN" : foreign ? "EBOOT.JA.BIN" : "EBOOT.BIN"));
     for (const auto &font : fs::directory_iterator(root / "flash0/font")) whole("flash0/font/" + font.path().filename().string(), font.path());
-    for (const char *pack : {"index.bin", "pictures.pak", "font.bin", "font.japanese.bin"}) whole(std::string("hd/") + pack, packs / pack);
+    for (const char *pack : {"index.bin", "pictures.pak"}) whole(std::string("hd/") + pack, packs / pack);
+    const auto own_packs = spanish ? std::vector<const char *>{"font.spanish.bin", "index.spanish.bin", "pictures.spanish.pak"} : std::vector<const char *>{"font.bin", "font.japanese.bin"};
+    for (const char *pack : own_packs) whole(std::string("hd/") + pack, packs / pack);
     if (eva2::find_file("disc/nothing").file >= 0 || disc.find("/nothing") != nullptr) wrong("found", "a file that does not exist");
-    if (japanese) std::printf("%d of the disc's files are the Japanese game's own\n", own);
+    if (foreign) std::printf("%d of the disc's files are the %s game's own\n", own, spanish ? "Spanish" : "Japanese");
     std::printf("%d files, %.0f MB, %d pieces: %d wrong\n", files, static_cast<double>(bytes) / 1e6, reads, g_wrong);
     return g_wrong != 0;
 }

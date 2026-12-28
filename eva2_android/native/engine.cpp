@@ -12,6 +12,7 @@
 
 #include "frame_pacer.hpp"
 #include "ge_gl.hpp"
+#include "hd_font.hpp"
 #include "hd_textures.hpp"
 #include "kernel.hpp"
 
@@ -745,12 +746,14 @@ void apply(const Settings &settings) {
     show_again(); // the picture may have made room for other buttons
 }
 
-void game_thread(const std::string &data, const std::string &memory_stick, bool japanese, const Settings &settings) {
+void game_thread(const std::string &data, const std::string &memory_stick, int language, const Settings &settings) {
     g.looper = ALooper_prepare(0);
     g.began = now_ms();
     ALooper_acquire(g.looper);
     std::string wrong;
-    set_japanese(japanese);
+    set_language(language);
+    pspweb::hd_font().spanish(language == 2);
+    pspweb::hd_textures().spanish(language == 2);
     try {
         if (!set_data(data) || !load(memory_stick)) wrong = "The game’s files in the app are damaged. Install it again.";
     } catch (const std::exception &e) {
@@ -800,13 +803,13 @@ void game_thread(const std::string &data, const std::string &memory_stick, bool 
 
 // ---- From the app's main thread ----
 
-void start(Host &host, const std::string &data, const std::string &memory_stick, bool japanese, const Settings &settings) {
+void start(Host &host, const std::string &data, const std::string &memory_stick, int language, const Settings &settings) {
     if (g.host != nullptr) return;
     static Log out(ANDROID_LOG_INFO), error(ANDROID_LOG_WARN);
     std::cout.rdbuf(&out);
     std::cerr.rdbuf(&error);
     g.host = &host;
-    static Thread thread("eva2 game", [=] { game_thread(data, memory_stick, japanese, settings); }, 32u << 20u);
+    static Thread thread("eva2 game", [=] { game_thread(data, memory_stick, language, settings); }, 32u << 20u);
 }
 
 void window(ANativeWindow *window) {

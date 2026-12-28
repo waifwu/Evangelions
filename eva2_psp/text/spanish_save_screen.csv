@@ -1,0 +1,134 @@
+﻿jp,en,es
+碇シンジ,Shinji Ikari,Shinji Ikari
+惣流・アスカ・ラングレー,Asuka Langley Soryu,Asuka Langley Soryu
+綾波レイ,Rei Ayanami,Rei Ayanami
+葛城ミサト,Misato Katsuragi,Misato Katsuragi
+碇ゲンドウ,Gendo Ikari,Gendo Ikari
+冬月コウゾウ,Kozo Fuyutsuki,Kozo Fuyutsuki
+赤木リツコ,Ritsuko Akagi,Ritsuko Akagi
+伊吹マヤ,Maya Ibuki,Maya Ibuki
+日向マコト,Makoto Hyuga,Makoto Hyuga
+青葉シゲル,Shigeru Aoba,Shigeru Aoba
+加持リョウジ,Ryoji Kaji,Ryoji Kaji
+洞木ヒカリ,Hikari Horaki,Hikari Horaki
+鈴原トウジ,Toji Suzuhara,Toji Suzuhara
+相田ケンスケ,Kensuke Aida,Kensuke Aida
+渚カヲル,Kaworu Nagisa,Kaworu Nagisa
+ペンペン,Pen Pen,Pen Pen
+使徒、襲来,Angel Attack,Ataque de un Ángel
+でも、この世界が好き,But I Love This World,Pero amo este mundo
+レイ、心のむこうに,"Rei, Beyond the Heart","Rei, más allá del corazón"
+脆いところへくちづけを,Kiss the Fragile Spot,Un beso donde más duele
+女の戦い,A Woman's Battle,Batalla de mujeres
+人類補完計画,Human Instrumentality Project,Proyecto de Complementación Humana
+見果てぬ白昼夢,Endless Reverie,Ensueño sin fin
+女は炎,A Woman Is Fire,La mujer es fuego
+若草の頃,Salad Days,Años verdes
+曖昧な空,Vague Sky,Cielo incierto
+コバルトスカイ,Cobalt Sky,Cielo de cobalto
+ＶＳ．ゼーレ,VS. SEELE,Contra SEELE
+心のありったけを,All My Heart,Con todo el corazón
+夢から覚めれば,Upon Waking from the Dream,Al despertar del sueño
+春を見たヒト,The One Who Saw Spring,Quien vio la primavera
+折れた翼,Broken Wing,Ala rota
+ニンゲンの手がまだ触れない,As Yet Untouched by Human Hands,Aún no tocado por manos humanas
+シバムラティックバランス,Shibamuratic Balance,Shibamuratic Balance
+零,0,0
+壱,1,1
+弐,2,2
+参,3,3
+四,4,4
+伍,5,5
+六,6,6
+七,7,7
+八,8,8
+九,9,9
+拾,,
+第,Episode ,Episodio 
+「,“,“
+」,”,”
+終了,Complete,Terminado
+シナリオクリアファイル,Scenario Clear File,Archivo de escenarios
+オープンシナリオ数,Scenarios unlocked: ,Escenarios abiertos: 
+コンプリートシナリオ数,Scenarios completed:,Escenarios terminados:
+ロードが完了しました。,Load complete.,Partida cargada.
+セーブが完了しました。,Save complete.,Partida guardada.
+"メモリースティック™の空き容量が不足しています。
+
+","Not enough free space on the
+Memory Stick™.
+
+","No hay espacio suficiente en el
+Memory Stick™.
+
+"
+"本タイトルには、あと、
+","This much more space is needed:
+","Falta este espacio:
+"
+ゲームデータ(,Game data (,Datos de juego (
+"KB)と
+","KB) and
+","KB) y
+"
+シナリオクリアデータ(,Scenario clear data (,Datos de escenarios (
+"KB)の
+","KB)
+","KB)
+"
+"空き容量が必要となります。
+
+","
+","
+"
+他のゲームデータの削除を行いますか？,Delete other game data?,¿Borrar otros datos de juego?
+ゲームを継続しますか？,Continue the game?,¿Continuar el juego?
+セーブを中止しますか？,Cancel the save?,¿Cancelar el guardado?
+"メモリースティック™が見つかりません。
+
+","No Memory Stick™ found.
+
+","No se encontró ningún Memory Stick™.
+
+"
+本タイトルには、ゲームデータ(,"Saving needs this much free space:
+Game data (","Para guardar hace falta este espacio:
+Datos de juego ("
+セーブを中止し、ゲームを継続しますか？,Stop saving and continue the game?,¿Cancelar el guardado y seguir jugando?
+"メモリースティック™のアクセスに失敗しました。
+
+","Could not access the Memory Stick™.
+
+","No se pudo acceder al Memory Stick™.
+
+"
+"メモリースティック™にセーブできませんでした。
+
+他のゲームデータを削除し、再度セーブを
+行いますか？","Could not save to the Memory Stick™.
+
+Delete other game data and
+try saving again?","No se pudo guardar en el Memory Stick™.
+
+¿Borrar otros datos de juego
+y volver a intentarlo?"
+新世紀エヴァンゲリオン２　造られしセカイ,Neon Genesis Evangelion 2: The Created World,Neon Genesis Evangelion 2: El mundo creado
+空きスロット,Empty Slot,Espacio vacío
+"メモリースティック™のロードは完了していません。
+
+ロードを中止し、ゲームを継続しますか？","Loading from the Memory Stick™ is not
+finished.
+
+Stop loading and continue the game?","La carga desde el Memory Stick™
+no ha terminado.
+
+¿Dejar de cargar y seguir jugando?"
+,Another World,Otro mundo
+,Toji Again,"Toji, otra vez"
+,%s  Day %d%s  %s %02d:%02d,%s  Día %d%s  %s %02d:%02d
+,%s%s%s  Day %d%s %s,%s%s%s Día %d%s %s
+,"%s %2d/18
+%s %2d/18
+","%s %2d/18
+%s %2d/18
+"

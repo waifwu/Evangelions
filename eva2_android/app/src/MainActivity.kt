@@ -69,7 +69,7 @@ class MainActivity : Activity(), Engine.Listener, SurfaceHolder.Callback {
         // Any app can send these, so only the build for tests listens (tools/build_apk.sh test).
         if (applicationInfo.flags and ApplicationInfo.FLAG_DEBUGGABLE != 0) {
             if (intent.hasExtra("scale")) settings.choose(Settings.SCALE, intent.getIntExtra("scale", 0).coerceIn(0, 4).toString())
-            if (intent.hasExtra("language")) { Words.choose(this, intent.getStringExtra("language") == "ja"); Words.load(this) }
+            if (intent.hasExtra("language") && !Words.spanish) { Words.choose(this, intent.getStringExtra("language") == "ja"); Words.load(this) }
             if (intent.hasExtra("speed")) settings.showsSpeed = intent.getBooleanExtra("speed", false)
         }
         look = Look(this)
@@ -83,7 +83,7 @@ class MainActivity : Activity(), Engine.Listener, SurfaceHolder.Callback {
         (getSystemService(INPUT_SERVICE) as InputManager).registerInputDeviceListener(devices, null)
         watchDisplay()
         fullScreen()
-        if (!Engine.started) Engine.begin(applicationInfo.sourceDir, Saves.memoryStick(this).path, Words.japanese, engineSettings())
+        if (!Engine.started) Engine.begin(applicationInfo.sourceDir, Saves.memoryStick(this).path, Words.language, engineSettings())
         connect() // or the activity was made anew and the game goes on
         root.post { Engine.asked?.invoke(this) } // once the panel for it knows how much room it has
         if (state == null) root.postDelayed(updater::daily, 5000)
@@ -400,8 +400,7 @@ class MainActivity : Activity(), Engine.Listener, SurfaceHolder.Callback {
 
     // ---- The game's Options ----
 
-    private fun tellOptions() = Engine.options(mapOf(
-        Engine.Row.LANGUAGE to if (Words.japanese) 1 else 0,
+    private fun tellOptions() = Engine.options((if (Words.spanish) emptyMap() else mapOf(Engine.Row.LANGUAGE to Words.language)) + mapOf(
         Engine.Row.AUTOMATIC_SIZE to settings.value(Settings.SCALE).toInt(),
         Engine.Row.RATE to if (settings.value(Settings.RATE) == "60") 0 else 1,
         Engine.Row.SOUND to if (settings.value(Settings.SOUND) == "on") 1 else 0,

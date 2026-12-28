@@ -3,15 +3,43 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#000000">
+<meta name="description" content="Play Neon Genesis Evangelion 2 (Another Cases) in your browser or offline. All 18 PSP scenarios + 2 PS2 exclusives, 60 fps, in English, Japanese &amp; Spanish.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Evangelion 2">
+<link rel="canonical" href="https://eva.ayanami.date/">
+<link rel="alternate" hreflang="en" href="https://eva.ayanami.date/">
+<link rel="alternate" hreflang="ja" href="https://eva.ayanami.date/ja/">
+<link rel="alternate" hreflang="es" href="https://eva.ayanami.date/es/">
+<link rel="alternate" hreflang="x-default" href="https://eva.ayanami.date/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Neon Genesis Evangelion 2 · Master Edition">
+<meta property="og:url" content="https://eva.ayanami.date/">
+<meta property="og:title" content="Neon Genesis Evangelion 2 · Master Edition — Play in Browser">
+<meta property="og:description" content="Play Neon Genesis Evangelion 2 (Another Cases) in your browser or offline. All 18 PSP scenarios + 2 PS2 exclusives, 60 fps, in English, Japanese &amp; Spanish.">
+<meta property="og:image" content="https://eva.ayanami.date/og.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Neon Genesis Evangelion 2: Master Edition title screen">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta property="og:locale:alternate" content="es_ES">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Neon Genesis Evangelion 2 · Master Edition — Play in Browser">
+<meta name="twitter:description" content="Play Neon Genesis Evangelion 2 (Another Cases) in your browser or offline. All 18 PSP scenarios + 2 PS2 exclusives, 60 fps, in English, Japanese &amp; Spanish.">
+<meta name="twitter:image" content="https://eva.ayanami.date/og.jpg">
+<meta name="twitter:image:alt" content="Neon Genesis Evangelion 2: Master Edition title screen">
 <link rel="manifest" href="app.webmanifest">
 <link rel="apple-touch-icon" href="title/icon-180.png">
 <link rel="icon" href="title/icon.ico" sizes="any">
-<title>Neon Genesis Evangelion 2 · Master Edition</title>
+<link rel="icon" type="image/png" sizes="192x192" href="title/icon-192.png">
+<title>Neon Genesis Evangelion 2 · Master Edition — Play in Browser</title>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://eva.ayanami.date/#website","name":"Neon Genesis Evangelion 2 · Master Edition","url":"https://eva.ayanami.date/","inLanguage":["en","ja","es"],"description":"Play Neon Genesis Evangelion 2 (Another Cases) in your browser or offline. All 18 PSP scenarios + 2 PS2 exclusives, 60 fps, in English, Japanese & Spanish."},{"@type":["VideoGame","WebApplication","SoftwareApplication"],"@id":"https://eva.ayanami.date/#game","name":"Neon Genesis Evangelion 2 · Master Edition","alternateName":["Neon Genesis Evangelion 2: Another Cases","Neon Genesis Evangelion 2: The Created World","新世紀エヴァンゲリオン2 造られしセカイ -another cases-"],"url":"https://eva.ayanami.date/","description":"PSP and PS2 editions of Neon Genesis Evangelion 2 in one game: all 18 PSP scenarios plus the two PS2 exclusives (Another World and Toji Again), PS2 opening, HD art, 60 fps, and transferable saves across browser and native Android, Mac, and Windows apps.","image":"https://eva.ayanami.date/og.jpg","applicationCategory":"GameApplication","genre":["Life Simulation","Role-Playing","Strategy"],"operatingSystem":"Web Browser, Android, macOS, Windows","gamePlatform":["Web Browser","Android","macOS","Windows"],"playMode":"SinglePlayer","numberOfPlayers":{"@type":"QuantitativeValue","minValue":1,"maxValue":1},"inLanguage":["en","ja","es"],"browserRequirements":"Requires JavaScript, WebAssembly, and WebGL","softwareVersion":"1.3","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD","availability":"https://schema.org/InStock"},"sameAs":["https://github.com/waifwu/Evangelions"]}]}</script>
 <link rel="stylesheet" href="start.css">
 <link rel="stylesheet" href="look.css">
 <link rel="stylesheet" href="touch.css">
@@ -37,38 +65,39 @@
   <symbol id="fetch" viewBox="0 0 24 24"><path d="M12 3V15M6.5 9.5 12 15 17.5 9.5M4 20H20"/></symbol>
   <symbol id="onward" viewBox="0 0 24 24"><path d="M9 5 16 12 9 19"/></symbol>
   <symbol id="cross" viewBox="0 0 24 24"><path d="M4 4 20 20M20 4 4 20"/></symbol>
+  <symbol id="page" viewBox="0 0 24 24"><path d="M14 3H21V10M21 3 11 13M19 14V20H4V5H10"/></symbol>
   <symbol id="github" viewBox="-1.5 -1.5 19 19"><path d="M8 0c4.42 0 8 3.58 8 8a8.013 8.013 0 0 1-5.45 7.59c-.4.08-.55-.17-.55-.38 0-.27.01-1.13.01-2.2 0-.75-.25-1.23-.54-1.48 1.78-.2 3.65-.88 3.65-3.95 0-.88-.31-1.59-.82-2.15.08-.2.36-1.02-.08-2.12 0 0-.67-.22-2.2.82-.64-.18-1.32-.27-2-.27-.68 0-1.36.09-2 .27-1.53-1.03-2.2-.82-2.2-.82-.44 1.1-.16 1.92-.08 2.12-.51.56-.82 1.28-.82 2.15 0 3.06 1.86 3.75 3.64 3.95-.23.2-.44.55-.51 1.07-.46.21-1.61.55-2.33-.66-.15-.24-.6-.83-1.23-.82-.67.01-.27.38.01.53.34.19.73.9.82 1.13.16.45.68 1.31 2.69.94 0 .67.01 1.3.01 1.49 0 .21-.15.45-.55.38A7.995 7.995 0 0 1 0 8c0-4.42 3.58-8 8-8Z"/></symbol>
 </svg>
 <main id="gate">
   <canvas id="smoke" aria-hidden="true"></canvas>
   <div id="stage">
     <button id="any" aria-label="Push any button"><svg viewBox="0 0 174 20" preserveAspectRatio="none" aria-hidden="true">
-      <text x="1" y="16.8" font-size="22.8" textLength="171" lengthAdjust="spacingAndGlyphs">PUSH ANY BUTTON</text>
+      <text x="1" y="16.8" font-size="22.8" textLength="171" data-es="20.5 171" lengthAdjust="spacingAndGlyphs">PUSH ANY BUTTON</text>
     </svg></button>
     <nav aria-label="Main menu">
       <button class="option" id="play" aria-label="Start Game"><svg viewBox="0 0 150 40" preserveAspectRatio="none" aria-hidden="true">
-        <text x="3.5" y="25.2" font-size="24.5" textLength="123" data-ja="21 140" lengthAdjust="spacingAndGlyphs">Start Game</text>
+        <text x="3.5" y="25.2" font-size="24.5" textLength="123" data-ja="21 140" data-es="24.5 135" lengthAdjust="spacingAndGlyphs">Start Game</text>
         <text x="64" y="37.8" font-size="13.3" textLength="83" lengthAdjust="spacingAndGlyphs">GAME START</text>
       </svg></button>
       <button class="option" id="guide-open" aria-label="How to Play" aria-haspopup="dialog"><svg viewBox="0 0 150 40" preserveAspectRatio="none" aria-hidden="true">
-        <text x="3.5" y="20.8" font-size="24.5" textLength="129" data-ja="23.5 68" lengthAdjust="spacingAndGlyphs">How to Play</text>
+        <text x="3.5" y="20.8" font-size="24.5" textLength="129" data-ja="23.5 68" data-es="24.5 127" lengthAdjust="spacingAndGlyphs">How to Play</text>
         <text x="72" y="37.8" font-size="13.3" textLength="75" lengthAdjust="spacingAndGlyphs">PLAY GUIDE</text>
       </svg></button>
       <button class="option" id="controls-open" aria-label="Controls" aria-haspopup="dialog"><svg viewBox="0 0 150 40" preserveAspectRatio="none" aria-hidden="true">
-        <text x="3.5" y="20.8" font-size="24.5" textLength="92" data-ja="23.5 92" lengthAdjust="spacingAndGlyphs">Controls</text>
+        <text x="3.5" y="20.8" font-size="24.5" textLength="92" data-ja="23.5 92" data-es="24.5 103" lengthAdjust="spacingAndGlyphs">Controls</text>
         <text x="86" y="37.8" font-size="13.3" textLength="61" lengthAdjust="spacingAndGlyphs">CONTROL</text>
       </svg></button>
       <button class="option" id="downloads-open" aria-label="Downloads" aria-haspopup="dialog"><svg viewBox="0 0 150 40" preserveAspectRatio="none" aria-hidden="true">
-        <text x="3.5" y="20.8" font-size="24.5" textLength="117" data-ja="21 121" lengthAdjust="spacingAndGlyphs">Downloads</text>
+        <text x="3.5" y="20.8" font-size="24.5" textLength="117" data-ja="21 121" data-es="24.5 107" lengthAdjust="spacingAndGlyphs">Downloads</text>
         <text x="31" y="37.8" font-size="13.3" textLength="116" lengthAdjust="spacingAndGlyphs">DOWNLOAD GAME</text>
       </svg></button>
       <button class="option" id="games-open" aria-label="Other Games" aria-haspopup="dialog"><svg viewBox="0 0 150 40" preserveAspectRatio="none" aria-hidden="true">
-        <text x="3.5" y="20.8" font-size="24.5" textLength="142" data-ja="21 124" lengthAdjust="spacingAndGlyphs">Other Games</text>
+        <text x="3.5" y="20.8" font-size="24.5" textLength="142" data-ja="21 124" data-es="24.5 134" lengthAdjust="spacingAndGlyphs">Other Games</text>
         <text x="24.5" y="37.8" font-size="13.3" textLength="122.5" lengthAdjust="spacingAndGlyphs">MORE EVANGELION</text>
       </svg></button>
     </nav>
     <canvas id="ring" aria-hidden="true"></canvas>
-    <h1><img id="logo" src="title.png" data-ja-src="title.ja.png" width="480" height="168" fetchpriority="high" alt="Neon Genesis Evangelion 2"><span class="sr">Master Edition</span></h1>
+    <h1><img id="logo" src="title.png" data-ja-src="title.ja.png" width="480" height="168" fetchpriority="high" alt="Neon Genesis Evangelion 2"> <span class="sr">Master Edition</span></h1>
   </div>
   <button id="app" aria-haspopup="dialog" hidden><svg aria-hidden="true"><use href="#fetch"/></svg><span><b>Download the app</b><span>for better performance</span></span></button>
   <section id="about" aria-label="About this edition">
@@ -83,7 +112,7 @@
     <div>
       <h2>New in this edition</h2>
       <ul>
-        <li>English or Japanese, sharper pictures, 60 fps</li>
+        <li>English, Japanese or Spanish, sharper pictures, 60 fps</li>
         <li>Keyboard, mouse, gamepad and touch controls</li>
         <li>Saves you can carry between browser and apps</li>
       </ul>
@@ -91,14 +120,15 @@
   </section>
   <div class="tools">
     <a id="repo" class="tool" href="https://github.com/waifwu/Evangelions" target="_blank" rel="noopener" title="Source code on GitHub" aria-label="Source code on GitHub"><svg aria-hidden="true"><use href="#github"/></svg></a>
-    <button id="language" class="tool"></button>
-    <button id="audio" class="tool" title="Mute sound" aria-label="Mute sound"><svg><use href="#sound"/></svg></button>
-    <button id="motion" class="tool" title="Stop the background" aria-label="Stop the background"><svg><use href="#halt"/></svg></button>
-    <button id="fullscreen" class="tool" title="Enter fullscreen" aria-label="Enter fullscreen"><svg><use href="#expand"/></svg></button>
+    <a id="language" class="tool" href="/ja/" hreflang="ja" lang="ja" title="日本語で遊ぶ" aria-label="日本語で遊ぶ">日本語</a>
+    <a id="language-2" class="tool" href="/es/" hreflang="es" lang="es" title="Jugar en español" aria-label="Jugar en español">Español</a>
+    <button id="audio" class="tool" title="Mute sound" aria-label="Mute sound"><svg aria-hidden="true"><use href="#sound"/></svg></button>
+    <button id="motion" class="tool" title="Stop the background" aria-label="Stop the background"><svg aria-hidden="true"><use href="#halt"/></svg></button>
+    <button id="fullscreen" class="tool" title="Enter fullscreen" aria-label="Enter fullscreen"><svg aria-hidden="true"><use href="#expand"/></svg></button>
   </div>
   <div id="curtain"></div>
   <p id="hint" class="hint" role="status"></p>
-  <noscript>Enable JavaScript to play this game.</noscript>
+  <noscript>Enable JavaScript to play Neon Genesis Evangelion 2 · Master Edition in your browser, read the <a href="/guide/">play guide</a>, or download the offline apps from <a href="https://github.com/waifwu/Evangelions/releases/latest">GitHub</a>.</noscript>
 </main>
 <section id="cinema" hidden aria-label="Opening movie">
   <div id="screen">
@@ -113,7 +143,7 @@
     <div class="modes">
       <button id="walkthrough" aria-pressed="true">Walkthrough</button>
       <button id="reference" aria-pressed="false">Reference</button>
-    </div><button class="tool close" aria-label="Close guide"><svg><use href="#cross"/></svg></button></header>
+    </div><a id="guide-page" class="tool" href="/guide/" title="Open full guide page" aria-label="Open full guide page"><svg aria-hidden="true"><use href="#page"/></svg></a><button class="tool close" aria-label="Close guide"><svg aria-hidden="true"><use href="#cross"/></svg></button></header>
   <div class="reader">
     <div class="library">
       <label for="search" class="sr">Search reference</label>
@@ -135,22 +165,22 @@
   </div>
 </dialog>
 <dialog id="controls" class="panel" aria-labelledby="controls-title">
-  <h1 class="panel-title"><span id="controls-title">Controls</span></h1>
+  <h2 class="panel-title"><span id="controls-title">Controls</span></h2>
   <div class="keys"></div>
   <form method="dialog" class="panel-actions"><button class="close" autofocus>Close</button></form>
 </dialog>
 <dialog id="downloads" class="panel shelf" aria-labelledby="downloads-title">
-  <h1 class="panel-title"><span id="downloads-title">Downloads</span></h1>
+  <h2 class="panel-title"><span id="downloads-title">Downloads</span></h2>
   <ul>
-    <li><a href="https://github.com/waifwu/Evangelions/releases/latest/download/Evangelion2.apk" autofocus><svg class="face" aria-hidden="true"><use href="#phone"/></svg><span><b>Android</b><span class="about"><span>Android 10 or later</span> · 1.74&nbsp;GB</span></span><svg class="go" aria-hidden="true"><use href="#fetch"/></svg></a></li>
-    <li><a href="https://github.com/waifwu/Evangelions/releases/latest/download/Evangelion2.dmg"><svg class="face" aria-hidden="true"><use href="#laptop"/></svg><span><b>Mac</b><span class="about"><span>Apple silicon, macOS 14 or later</span> · 1.64&nbsp;GB</span></span><svg class="go" aria-hidden="true"><use href="#fetch"/></svg></a></li>
-    <li><a href="https://github.com/waifwu/Evangelions/releases/latest/download/Evangelion2-Setup.exe"><svg class="face" aria-hidden="true"><use href="#desktop"/></svg><span><b>Windows</b><span class="about"><span>Windows 10 or later, 64-bit</span> · 1.72&nbsp;GB</span></span><svg class="go" aria-hidden="true"><use href="#fetch"/></svg></a></li>
+    <li><a href="https://github.com/waifwu/Evangelions/releases/latest/download/Evangelion2.apk" data-es-href="https://github.com/waifwu/Evangelions/releases/latest/download/Evangelion2-ES.apk" autofocus><svg class="face" aria-hidden="true"><use href="#phone"/></svg><span><b>Android</b><span class="about"><span>Android 10 or later</span> · <span data-es-text="1.78&nbsp;GB">1.74&nbsp;GB</span></span></span><svg class="go" aria-hidden="true"><use href="#fetch"/></svg></a></li>
+    <li><a href="https://github.com/waifwu/Evangelions/releases/latest/download/Evangelion2.dmg" data-es-href="https://github.com/waifwu/Evangelions/releases/latest/download/Evangelion2-ES.dmg"><svg class="face" aria-hidden="true"><use href="#laptop"/></svg><span><b>Mac</b><span class="about"><span>Apple silicon, macOS 14 or later</span> · <span data-es-text="1.68&nbsp;GB">1.64&nbsp;GB</span></span></span><svg class="go" aria-hidden="true"><use href="#fetch"/></svg></a></li>
+    <li><a href="https://github.com/waifwu/Evangelions/releases/latest/download/Evangelion2-Setup.exe" data-es-href="https://github.com/waifwu/Evangelions/releases/latest/download/Evangelion2-ES-Setup.exe"><svg class="face" aria-hidden="true"><use href="#desktop"/></svg><span><b>Windows</b><span class="about"><span>Windows 10 or later, 64-bit</span> · <span data-es-text="1.75&nbsp;GB">1.72&nbsp;GB</span></span></span><svg class="go" aria-hidden="true"><use href="#fetch"/></svg></a></li>
   </ul>
   <p>The app has the whole game in it and needs no connection. Your saves stay here: Export saves, in the settings, makes a file that the app can import.</p>
   <form method="dialog" class="panel-actions"><button class="close">Close</button></form>
 </dialog>
 <dialog id="games" class="panel shelf" aria-labelledby="games-title">
-  <h1 class="panel-title"><span id="games-title">Other Games</span></h1>
+  <h2 class="panel-title"><span id="games-title">Other Games</span></h2>
   <ul>
     <li><a href="https://ayanami.date/" autofocus><img class="face" src="title/game-steel.png" width="56" height="56" loading="lazy" alt=""><span><b>Girlfriend of Steel</b><span class="about">Visual novel, the Special Edition of 2006</span><small>ayanami.date</small></span><svg class="go" aria-hidden="true"><use href="#onward"/></svg></a></li>
     <li><a href="https://second.ayanami.date/"><img class="face" src="title/game-second.png" width="56" height="56" loading="lazy" alt=""><span><b>Girlfriend of Steel 2nd</b><span class="about">Visual novel from 2003</span><small>second.ayanami.date</small></span><svg class="go" aria-hidden="true"><use href="#onward"/></svg></a></li>
@@ -160,7 +190,7 @@
   <form method="dialog" class="panel-actions"><button class="close">Close</button></form>
 </dialog>
 <dialog id="home" class="panel notice" aria-labelledby="home-title">
-  <h1 class="panel-title"><span id="home-title">Full screen</span></h1>
+  <h2 class="panel-title"><span id="home-title">Full screen</span></h2>
   <div class="way" id="from-safari">
     <p>Safari’s bars take up part of the screen. Opened from your Home Screen, the game fills all of it.</p>
     <ol>

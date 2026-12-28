@@ -1,0 +1,245 @@
+﻿at,what,English,text
+0x1b77a4,no Spanish,"Place　%3D
+Narr src　%7D
+Narr no　%7D","場所　%3D
+ナレ元番　%7D
+ナレ番号　%7D"
+0x1bb7bc,no Spanish,"Can't transform %d
+","変身できません %d
+"
+0x1bb7d0,no Spanish,"Swapping. %d
+","入れ替えを行ないます。%d
+"
+0x1bbc18,no Spanish,[view ] Chara Init (pre),[view ] キャラ初期化(事前)
+0x1bbc34,no Spanish,[debug] Debug System,[debug] デバッグシステム
+0x1bbc60,no Spanish,[anno ] Anno Init,[anno ] 庵野初期化
+0x1bbc74,no Spanish,[view ] Attr Data,[view ] 属性データ
+0x1bbc88,no Spanish,[Ctrl ] Event Entry,[Ctrl ] イベントエントリー
+0x1bbca4,no Spanish,[ctrl ] Player Origin Sel,[ctrl ] プレイヤー起点選択
+0x1bbcc0,no Spanish,[shell] Game Data,[shell] ゲームデータ
+0x1bbcd8,no Spanish,[view ] Effect (draw),[view ] Effect(表示層)
+0x1bbcf0,no Spanish,[view ] Map (draw),[view ] マップ(表示層)
+0x1bbd08,no Spanish,[view ] Gimmick (draw),[view ] ギミック(表示層)
+0x1bbd24,no Spanish,[view ] Chara (draw),[view ] キャラ(表示層)
+0x1bbd3c,no Spanish,[view ] 2D Display,[view ] ２Ｄ表示関係
+0x1bbd54,no Spanish,[model] 2D Map Stuff,[model] ２Ｄマップ関係
+0x1bbd6c,no Spanish,[model] Map (logic),[model] マップ(論理層)
+0x1bbd84,no Spanish,[model] Chara (logic),[model] キャラ(論理層)
+0x1bbd9c,no Spanish,[model] Chara Move (logic),[model] キャラ移動(論理層)
+0x1bbdb8,no Spanish,[model] Gimmick (logic),[model] ギミック(論理層)
+0x1bbdd4,no Spanish,[model] Update,[model] 更新処理
+0x1bbde8,no Spanish,[model] Map Switching,[model] マップスイッチ処理
+0x1bbe04,no Spanish,[model] Move Params,[model] 移動パラメータ
+0x1bbe34,no Spanish,[Ctrl ] Angel Entry,[Ctrl ] 使徒エントリー
+0x1bbe4c,no Spanish,[Ctrl ] Time Mgmt,[Ctrl ] 時間管理
+0x1bbe60,no Spanish,[Ctrl ] Origin Sel,[Ctrl ] 起点選択
+0x1bbe74,no Spanish,[Ctrl ] OrigSel PSP,[Ctrl ] 起点選択PSP
+0x1bbe88,no Spanish,[Ctrl ] NPC Proc,[Ctrl ] ＮＰＣ処理
+0x1bbe9c,no Spanish,[Ctrl ] IM Flow,[Ctrl ] ＩＭフロー処理
+0x1bbeb4,no Spanish,[Ctrl ] AI Controller,[Ctrl ] ＡＩコントローラ
+0x1bbed0,no Spanish,[Ctrl ] Panic Warning,[Ctrl ] もうだめぽ警告処理
+0x1bbeec,no Spanish,[Ctrl ] Ireul Battle,[Ctrl ] イロウル戦処理
+0x1bbf24,no Spanish,[Ctrl ] Shop Basket,[Ctrl ] 買い物籠
+0x1bbf38,no Spanish,[Ctrl ] NPC AT Bar,[Ctrl ] NPCATバー
+0x1bc098,no Spanish,"Move stopped by trap
+","トラップにより移動停止
+"
+0x1bc278,no Spanish,"Move stopped by interrupt
+","インタラプトにより移動停止
+"
+0x1bc5ac,no Spanish,Rsv orig-%04d,予約起点-%04d
+0x1bc5bc,no Spanish,Desire-%04d D-%s(%d),欲望起点-%04d 欲-%s(%d)
+0x1bc5d4,no Spanish,"Log desire %s
+","欲望を記録 %s
+"
+0x1bc724,no Spanish,Thought #%d,%d回目の思考
+0x1bc734,no Spanish,"No IM to start
+","起動するIMがない
+"
+0x1bc77c,no Spanish,NoResel,再選×
+0x1bc784,no Spanish,NoPop,人口×
+0x1bc794,no Spanish,NoMap,マ×
+0x1bc79c,no Spanish,Mv only,移のみ
+0x1bc8b0,no Spanish,"Targeted for thought fix.
+","思考矯正の対象になりました。
+"
+0x1bca10,no Spanish,"MaxMystery chara map failed
+","謎最大キャラマップ算出 失敗
+"
+0x1bca50,no Spanish,"Occupied map calc failed
+","誰か居るマップ算出 失敗
+"
+0x1bcaa8,no Spanish,"Liked opp-sex map calc failed
+","好意が高い異性のマップ算出 失敗
+"
+0x1bcaf0,no Spanish,"Liked same-sex map calc failed
+","好意が高い同性のマップ算出 失敗
+"
+0x1bcb3c,no Spanish,"Interest chara map calc failed
+","関心が高いキャラのマップ算出 失敗
+"
+0x1bcdbc,no Spanish,"Can't pick map point.
+","マップポイントの選択不能。
+"
+0x1bce0c,no Spanish,"Too close; move limited.
+","近距離すぎるので移動制限。
+"
+0x1bcf98,no Spanish,"Trap on %s failed.
+","%s に対してのトラップが失敗しました。
+"
+0x1c3884,no Spanish,"Halted: map change by event
+","イベントによるマップチェンジで中断
+"
+0x1c4048,no Spanish,"<%s mode>
+","＜%sモード＞
+"
+0x1c4058,no Spanish,"Mode name　　　[ Score ]
+","モード名　　　　　[ 得点 ]
+"
+0x1c40a0,no Spanish,"Event queued [%3d,%3d,%3d]
+","イベント予約 [%3d,%3d,%3d]
+"
+0x1c5aec,no Spanish,"Move halted: passerby
+","すれ違いによる移動中断
+"
+0x1c5b04,no Spanish,"Seems stuck looping in one spot
+","ずっと同じ場所をループしているような
+"
+0x1c85b4,no Spanish,Target,受動者
+0x1cae08,no Spanish,Interrupt line missing,割込セリフが見つからない
+0x1cae24,no Spanish,Interrupt line missing,割込セリフが見つからない
+0x1cae40,no Spanish,Interrupt line missing,割込セリフが見つからない
+0x1cae5c,no Spanish,Interrupt line missing,割込セリフが見つからない
+0x1cae78,no Spanish,Interrupt line missing,割込セリフが見つからない
+0x1cb11c,no Spanish, ,インパルス　シンクロ技能
+0x1cb184,no Spanish,"%sB%sU%s%sj%s%s
+","%-24s　%-6s　　%s%-7s 　%s%s
+"
+0x1cb27c,no Spanish,"%s<%dB%s\%dk%d
+","%-6s　%3D　%-10s　%3D　　%3D
+"
+0x1cb2dc,no Spanish,"%sW%dk%d
+","%-28s　%4D　%3D
+"
+0x1d0c4c,no Spanish,Illegal map name,イリーガルマップ名
+0x1d0d5c,no Spanish,in (unnamed spare 1),（呼称未定義予備１）で
+0x1d0e0c,no Spanish,in (unnamed map Eva cage),（呼称未定義マップＥＶＡケイジ）で
+0x1d0e30,no Spanish,in (unnamed map spare quarters),（呼称未定義マップ予備宿舎）で
+0x1d0e50,no Spanish,in (unnamed map spare 5),（呼称未定義マップ予備５）で
+0x1d0e98,no Spanish,in (unnamed map own room),（呼称未定義マップ自室）で
+0x1d0ee0,no Spanish,in (unnamed map spare 6),（呼称未定義マップ予備６）で
+0x1d1128,no Spanish,at (undef. map: ruins),（呼称未定義マップ遠景廃墟）で
+0x1d1148,no Spanish,at (undef. map: roof),（呼称未定義マップ遠景屋上）で
+0x1d1168,no Spanish,at (undef. map: park),（呼称未定義マップ遠景公園）で
+0x1d1438,no Spanish,●Start Battle Play,●戦闘プレイ開始
+0x1d144c,no Spanish,● Battle Demo Test,●戦闘デモテスト
+0x1d1460,no Spanish,● Tuning Play,●調整プレイ
+0x1d1470,no Spanish,● Demo Check,●デモチェック
+0x1d1480,no Spanish,● Debug Switches,●デバッグスイッチ
+0x1d1494,no Spanish,● Set Game Flags,●ゲームフラグ設定
+0x1d14a8,no Spanish,● Anno Mode Settings,●庵野監督モード設定
+0x1d14c0,no Spanish,● Display Test Menu,●表示テストメニュー
+0x1d14d8,no Spanish,● Event Test Menu,●イベントテストメニュー
+0x1d14f4,no Spanish,● Screen Test Menu,●画面テストメニュー
+0x1d150c,no Spanish,● Other Test Menu,●その他テストメニュー
+0x1d1524,no Spanish,● Misato Day Off,●ミサト１日やすみ
+0x1d1538,no Spanish,* Options,●オプション
+0x1d1548,no Spanish,● Test,●テスト
+0x1d1574,no Spanish,* Narrow Win,●狭いウインドウ
+0x1d1588,no Spanish,* Win Frame,●ウインドウ枠
+0x1d1598,no Spanish,* Unit Plate,●ユニットプレート
+0x1d15ac,no Spanish,● Status Display Test,●ステータス表示テスト
+0x1d15c4,no Spanish,● Power Display Test,●体内電源表示テスト
+0x1d15dc,no Spanish,● Unit Name Draw Test,●ユニット名表示テスト
+0x1d15f4,no Spanish,● Unit Obj Draw Test,●ユニットobj表示テスト
+0x1d160c,no Spanish,● Demo Screen Test,●デモスクリーンテスト
+0x1d1624,no Spanish,● Guide Test,●ガイドテスト
+0x1d1634,no Spanish,* FAN Test,●FANテスト
+0x1d1640,no Spanish,* WING Test,●WINGテスト
+0x1d1650,no Spanish,* Assist Disp Test,●アシスト表示テスト
+0x1d1668,no Spanish,● Event 1 Test,●イベント１テスト
+0x1d167c,no Spanish,● Event 2 Test,●イベント２テスト
+0x1d1690,no Spanish,● Kaworu Q&A Test,●カヲル問答テスト
+0x1d16a4,no Spanish,* Leliel Q&A Test,●レリエル問答テスト
+0x1d16bc,no Spanish,● Non-Play Battle Demo,●非プレイ戦闘デモテスト
+0x1d16d8,no Spanish,● Angel Appear Demo,●使徒出現デモテスト
+0x1d16f0,no Spanish,* tevent Test,●teventテスト
+0x1d1700,no Spanish,* cevent Test,●ceventテスト
+0x1d1710,no Spanish,* bt2 Event Test,●bt2イベントテスト
+0x1d1724,no Spanish,* Report Test,●レポートテスト
+0x1d1738,no Spanish,* Info Scrn Test,●情報画面テスト
+0x1d174c,no Spanish,●Result Scrn Test,●結果画面テスト
+0x1d1760,no Spanish,● Briefing Screen Test,●作戦伝達画面テスト
+0x1d1778,no Spanish,● Tactics Screen Test,●作戦設定画面テスト
+0x1d1790,no Spanish,● IM319 Test,●IM319テスト
+0x1d17a0,no Spanish,● IM660 Test,●IM660テスト
+0x1d17b0,no Spanish,● IM003 Test,●IM003テスト
+0x1d17c0,no Spanish,● Player Standby,●プレーヤ待機画面
+0x1d17d4,no Spanish,● Eyecatch,●アイキャッチ
+0x1d17e4,no Spanish,● Study,●お勉強
+0x1d17f0,no Spanish,● Equip Info,●装備情報画面
+0x1d1800,no Spanish,●Days-Later Screen,●「○日後」画面
+0x1d1814,no Spanish,* IM Text Test,●IMテキストテスト
+0x1d1828,no Spanish,● Memory Test,●記憶テスト
+0x1d1838,no Spanish,●Auto Place Test,●自動配置テスト
+0x1d184c,no Spanish,● String Test,●文字列テスト
+0x1d185c,no Spanish,● Sortie Demo Test,●出撃デモテスト
+0x1d1870,no Spanish,● View Unit Data,●ユニットデータを見る
+0x1d1888,no Spanish,● View Angel Params,●使徒パラ計算を見る
+0x1d18a0,no Spanish,* Arms Deploy Test,●武器配備テスト
+0x1d18b4,no Spanish,* Equip List Test,●装備リストテスト
+0x1d18c8,no Spanish,* Battle IM List Test,●戦闘IMリストテスト
+0x1d1aa4,no Spanish,○ Debug Switches,○デバッグスイッチ
+0x1d1ab8,no Spanish,○ Anno Mode:%s,○庵野監督モード:%s
+0x1d1acc,no Spanish,○ Set Game Flags,○ゲームフラグ設定
+0x1d1ae0,no Spanish,○BG:%s,○背景タイプ:%s
+0x1d1af0,no Spanish,○ Select Player:%s,○プレーヤ選択:%s
+0x1d1b04,no Spanish,● Start Play,●プレイ開始
+0x1d1b14,no Spanish,○ Angel:%s,○使徒:%s
+0x1d1b20,no Spanish,○Ep:%d...%s,○話数:%d…%s
+0x1d1b30,no Spanish,○Sortie:%s,○出撃:%s
+0x1d1b3c,no Spanish,○ Tokyo-3 Uptime:%d％,○第３新東京市の施設稼動率:%d％
+0x1d1b5c,no Spanish,○ Geofront Uptime:%d％,○ジオフロントの施設稼動率:%d％
+0x1d1d5c,no Spanish,"%-8s Bond　%6d
+%-8s Eros　%6d
+%-8s Dear　%6d
+","%-8sへの友情　%6d
+%-8sへの性愛　%6d
+%-8sへの親愛　%6d
+"
+0x1d3330,no Spanish,Run All Demos,全デモ自動実行
+0x1d3340,no Spanish,Quick Run All Demos,全デモ簡易自動実行
+0x1d3354,no Spanish,Load All Demos,全デモロードテスト
+0x1d3368,no Spanish,Slowdown Test (Dev Only),処理落ちテスト（開発機専用）
+0x1d3388,no Spanish,Time:%s,　時間帯  　　:%s
+0x1d339c,no Spanish,　Dummy Plug:%s,　ダミープラグ:%s
+0x1d33b0,no Spanish,　Cable　　:%s,　ケーブル　　:%s
+0x1d33c4,no Spanish, Face line :%s,　顔窓セリフ  :%s
+0x1d33e4,no Spanish, left/right :%s,　左又は右　　:%s
+0x1d33fc,no Spanish,　Angle　　:%d,　アングル　　:%d
+0x1d3410,no Spanish,Eva 2:%s,　エヴァ２　　:%s
+0x1d3424,no Spanish,Eva 1:%s,　エヴァ１　　:%s
+0x1d3438,no Spanish, Angel     :%s,　使徒    　　:%s
+0x1d344c,no Spanish, Backdrop  :%s,　背景    　　:%s
+0x1d3a14,no Spanish,"[%3d/%3d](%3d/%3d)
+Scene　　　：%s(%d)
+Camera　　：%s (%d)
+Ｅｖａ１　　：%s
+Ｅｖａ２　　：%s
+Angel　　　：%s
+Cable　　　：%s
+Dummy Plug：%s
+Other：%2d %2d %2d
+","[%3d/%3d](%3d/%3d)
+シーン名　　：%s(%d)
+カメラ　　　：%s (%d)
+Ｅｖａ１　　：%s
+Ｅｖａ２　　：%s
+使徒　　　　：%s
+ケーブル　　：%s
+ダミープラグ：%s
+その他：%2d %2d %2d
+"
+0x1d4c80,no Spanish,Set %s to act_power,%sをact_powerにしました
+0x1d4cb4,no Spanish,Set %s to act_weapon,%sをact_weaponにしました
+0x1d4d28,no Spanish,Set %s to act_attack,%sをact_attackにしました

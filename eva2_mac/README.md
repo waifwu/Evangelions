@@ -13,6 +13,7 @@ certificate from Apple, so macOS refuses the first start of a downloaded copy: a
 - Language: the Mac's, English or Japanese; Settings, View > Language or OPTIONS choose another. The app starts itself again for it.
 - Updates: five seconds after the start and every six hours the app asks GitHub for the newest release, and says so when it is newer and has a file for the Mac. "Check for
   Updates" in the app's menu and in OPTIONS asks at once. It then opens the download in the browser; the new app is dragged over the old one. Saves and settings stay.
+- In Spanish the game is an app of its own, "Evangelion 2 Español" (below).
 - A build of your own is `build/Evangelion 2.app`. It is signed "ad hoc", for the Mac that made it, and starts there without a question.
 
 ## How it is made
@@ -41,6 +42,31 @@ After a change in `../eva2_psp` (texts, pictures, program) or in the Android app
 of the browser version changes (`controls.js`, `bindings.js`, the saves in `shell.html`), its twin here has to change too:
 `desk.cpp`, `Bindings.swift`, `Panels.swift`. `tools/make_icon.swift` makes the icon.
 
+## The Spanish edition
+
+"Evangelion 2 Español" comes from the same files, but it is an app of its own that can be installed beside the ordinary one. It is always in Spanish,
+whatever the Mac speaks, and offers no other language, neither in its settings and menu nor in OPTIONS. The ordinary app has no Spanish in it: on a Mac in Spanish it is in English.
+
+    tools/build_app.sh es               # "build/Evangelion 2 Español.app"
+    tools/make_dmg.sh es                # build/Evangelion2-ES.dmg
+    tools/build_app.sh test es          # build/test/Evangelion 2 Español, for EVA2_EDITION=es tools/try.sh
+
+| | Ordinary | Spanish |
+|---|---|---|
+| Swift | `Edition` and `Language` in `app/Words.swift` | the same, with `-D SPANISH` |
+| Words | `en.lproj`, `ja.lproj` | `es.lproj` alone. What the browser version says too has the same words as in `web/words.js` |
+| The game's files | English and Japanese | `EBOOT.ES.BIN`, `spanish.manifest`, `disc`, `spanish`, `flash0`; the finer pictures and `font.spanish.bin` |
+| Settings | `eva2.anothercases.mac` | `eva2.anothercases.mac.es` |
+| Saves | `Application Support/Evangelion 2` | `Application Support/Evangelion 2 Español`. Export and Import carry them from one to the other |
+| Updates | `Evangelion2.dmg` | `Evangelion2-ES.dmg`. For either app a release without its own file is no update |
+
+The build takes the game's files as they are at that moment, so new pictures only need `tools/build_app.sh es` again.
+
+Built for the first time on 27 December 2026 at 15:00, version 1.3: `build/Evangelion 2 Español.app` and `build/Evangelion2-ES.dmg` (1.68 GB). Tested with the test build, on a Mac in English and
+in French: title, scenario 2 into Shinji's room and out to the map, saving, loading, a pulse check, the settings, and keys whose sign is a letter in the Spanish font (`[`, `=`, `` ` ``). The game's
+files in the app are the originals, and the finished app starts from the disk image. A first start takes up to 20 seconds, while macOS checks the signature. The list of places on the map keeps
+the key name it was opened with; a changed key shows there at the next visit. Not listened to, and no whole scenario played.
+
 ## A new version
 
 Version 1.3 is out since 27 December 2026, with the builds of 10:15 (Android), 10:16 (Mac) and 10:30 (Windows) that day, at
@@ -48,12 +74,17 @@ Version 1.3 is out since 27 December 2026, with the builds of 10:15 (Android), 1
 with the builds of 1:48 and 1:49, and of 3:24, 3:25 and 3:28. A release needs a higher number than the one before: an app only offers a release whose number is above its own,
 so another 1.3 would reach nobody who has one. (Builds from before the first release were called 1.1, too. They are offered 1.3 like any 1.1.)
 
+Version 1.4 is built since 27 December 2026, 23:07 to 23:09, both editions, and lies ready under the release names in `../release_1.4` with a text for the release. It is not out yet.
+
 1. Raise the number in all three apps, always to the same one: `CFBundleShortVersionString` and `CFBundleVersion` in `app/Info.plist`; `versionName` and `versionCode` in
    `../eva2_android/app/AndroidManifest.xml`; all three lines of `../eva2_windows/app/version.h`, and the number in `app.manifest` beside it.
 2. Build all three: `tools/build_app.sh` and `tools/make_dmg.sh` here, `tools/build_native.sh` and `tools/build_apk.sh` for Android (with the same key as before, see its README), `tools/build_app.sh` for Windows.
+   For the Spanish edition add `es` to the commands for the Mac and Windows.
 3. Make a release at github.com/waifwu/Evangelions with the number and a v as its tag (the next is `v1.4`) and the files `Evangelion2.dmg`, `Evangelion2.apk` and `Evangelion2-Setup.exe`, always all three, under these
    names. The APK is called `evangelion2.apk` when it is built and needs its capital letter. GitHub takes files up to 2 GB; those of 1.2 and 1.3 have 1.64, 1.74 and 1.72 GB.
 4. The links on the site and in the READMEs go to the latest release and stay as they are. Only the sizes beside them, in `../eva2_psp/web/index.html` and the READMEs, are written by hand.
+
+The Spanish editions look for `Evangelion2-ES.dmg` and `Evangelion2-ES-Setup.exe` in the same release; those belong in it as well once the first of them is out.
 
 An app offers a release only if its own file is in it. The apps look at the latest release alone: one with a repair for a single system still needs all three files, or it hides the release before it from the others.
 
@@ -73,7 +104,7 @@ The updaters ask `/releases/latest` as anybody would and hold no key, so they wo
 - `tests/Script.swift`: `tools/build_app.sh test` makes a second app with settings of its own that plays a file of commands
   with real window events: `tools/try.sh <commands> <folder for saves>`. It stays behind all windows. `room` and `town` walk
   to Shinji's room and to the map where the game can be saved. `window <file>` takes a picture.
-  `EVA2_LANGUAGE=ja` plays in Japanese, `EVA2_UPDATE_FEED=<address>` lets something else answer for GitHub: `<address>/latest` with `{"tag_name": "v9.9"}` and
+  `EVA2_LANGUAGE=ja` plays in Japanese, `EVA2_EDITION=es` takes the Spanish edition, `EVA2_UPDATE_FEED=<address>` lets something else answer for GitHub: `<address>/latest` with `{"tag_name": "v9.9"}` and
   `<address>/download/v9.9/Evangelion2.dmg` (the finished app does not look at this variable), and
   `EVA2_THEN=<commands>` is for the app after it has started itself again. For that, `EVA2_GAME` has to be a folder outside the Desktop with real copies:
   the test app only links to the files, and one that the Mac starts by itself waits for leave to read the Desktop. The finished app has its files inside.
@@ -133,6 +164,9 @@ the window. The finished app itself was not started.
 New in the app and disk image of 27 December 2026, 3:25, version 1.2: B does the same as Esc from the beginning, and the bars of a pulse check ask for it ("Key names on the buttons of the pulse check" in `../eva2_psp/README.md`). A table of keys from before gets B too, unless its player changed Esc
 or uses B for something else. Tested with the test build: `pulse` in a script starts a pulse check from PRESS START and `buttons` prints what the game sees held (`../eva2_android/native/tests/pulse.hpp`).
 V, Enter and B stood at the bars and each sent its button, also with tables from before; in Shinji's room B opened the menu and closed it. The app in the disk image is the one in `build`.
+
+New in the app and disk image of 27 December 2026, 23:08 (Spanish: 23:09), version 1.4: the repairs of "Memory that is no longer there" in `../eva2_psp/README.md`. Tested: both test apps from the save before episode 4 through its first
+scenes. The finished apps themselves were not started.
 
 New in the app and disk image of 27 December 2026, 10:16, version 1.3: a voice that is cut off by a press fades out without a click ("The click" in `../eva2_psp/README.md`), and the renderer keeps what did not change since the last
 picture ("Reusing scenery lighting across frames" there).

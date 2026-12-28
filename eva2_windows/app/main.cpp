@@ -33,7 +33,7 @@
 namespace app {
 namespace {
 
-const wchar_t kTitle[] = L"Neon Genesis Evangelion 2 · Master Edition", kClass[] = L"Evangelion2Game";
+using edition::kClass, edition::kTitle;
 enum Item : UINT {
     kSettings = 100, kExport, kImport, kFolder, kBackToTitle, kQuit, kFullscreen, kSound, kSpeed, kUpdate, kAbout, kLanguage = 200, kScale = 300, kRate = 400
 };
@@ -291,7 +291,8 @@ void speak(int number) {
 void tell_options() {
     std::uint32_t shown = 0;
     int values[EVA2_ROWS] = {};
-    for (const int row : {EVA2_LANGUAGE, EVA2_AUTOMATIC_SIZE, EVA2_RATE, EVA2_FULLSCREEN, EVA2_SOUND, EVA2_SPEED, EVA2_CONTROLS, EVA2_EXPORT, EVA2_IMPORT, EVA2_FOLDER, EVA2_UPDATE, EVA2_TITLE}) shown |= 1u << row;
+    if (language::kCanChange) shown |= 1u << EVA2_LANGUAGE;
+    for (const int row : {EVA2_AUTOMATIC_SIZE, EVA2_RATE, EVA2_FULLSCREEN, EVA2_SOUND, EVA2_SPEED, EVA2_CONTROLS, EVA2_EXPORT, EVA2_IMPORT, EVA2_FOLDER, EVA2_UPDATE, EVA2_TITLE}) shown |= 1u << row;
     values[EVA2_LANGUAGE] = language::now();
     values[EVA2_AUTOMATIC_SIZE] = settings::scale();
     values[EVA2_RATE] = settings::rate() == 60 ? 0 : 1;
@@ -361,16 +362,16 @@ Eva2Host host() {
 // ---- The menu ----
 
 HMENU make_menu() {
-    // The letter that opens a menu together with Alt; Japanese words have it behind them.
+    // The letter that opens a menu together with Alt; Japanese words have it behind them, and the Spanish ones begin with one each.
     const auto with_letter = [](const std::string &name, wchar_t letter) {
         std::wstring words = t(name);
-        const std::size_t at = words.find(letter);
+        const std::size_t at = language::now() == 2 ? 0 : words.find(letter);
         return at != std::wstring::npos ? words.insert(at, L"&") : words + L"(&" + letter + L")";
     };
     const auto add = [](HMENU menu, UINT id, const std::wstring &words) { AppendMenuW(menu, MF_STRING, id, words.c_str()); };
     const auto line = [](HMENU menu) { AppendMenuW(menu, MF_SEPARATOR, 0, nullptr); };
     const auto sub = [](HMENU menu, HMENU inside, const std::wstring &words) { AppendMenuW(menu, MF_POPUP, reinterpret_cast<UINT_PTR>(inside), words.c_str()); };
-    const HMENU bar = CreateMenu(), game = CreatePopupMenu(), view = CreatePopupMenu(), help = CreatePopupMenu(), size = CreatePopupMenu(), rate = CreatePopupMenu(), tongue = CreatePopupMenu();
+    const HMENU bar = CreateMenu(), game = CreatePopupMenu(), view = CreatePopupMenu(), help = CreatePopupMenu(), size = CreatePopupMenu(), rate = CreatePopupMenu();
     add(game, kSettings, t("Settings…"));
     line(game);
     add(game, kExport, t("Export Saves…"));
@@ -390,8 +391,11 @@ HMENU make_menu() {
     line(view);
     add(view, kSound, t("Sound"));
     line(view);
-    for (UINT i = 0; i < 2; ++i) add(tongue, kLanguage + i, language::kNames[i]);
-    sub(view, tongue, t("Language"));
+    if (language::kCanChange) {
+        const HMENU tongue = CreatePopupMenu();
+        for (UINT i = 0; i < 2; ++i) add(tongue, kLanguage + i, language::kNames[i]);
+        sub(view, tongue, t("Language"));
+    }
     add(help, kUpdate, updater::menu_line());
     line(help);
     add(help, kAbout, t("About Evangelion 2"));
@@ -409,7 +413,7 @@ void show_marks() { // just before a menu opens
     for (UINT i = 0; i <= 4; ++i) mark(kScale + i, settings::scale() == static_cast<int>(i));
     mark(kRate + 60, settings::rate() == 60);
     mark(kRate + 30, settings::rate() == 30);
-    for (UINT i = 0; i < 2; ++i) mark(kLanguage + i, language::now() == static_cast<int>(i)), can(kLanguage + i, !panels::is_open());
+    for (UINT i = 0; language::kCanChange && i < 2; ++i) mark(kLanguage + i, language::now() == static_cast<int>(i)), can(kLanguage + i, !panels::is_open());
     // The list on the screen shows the saves as they were when it opened.
     for (const UINT id : {kSettings, kExport, kImport, kBackToTitle}) can(id, !panels::is_open());
     can(kUpdate, !panels::is_open() && updater::state() != updater::State::Checking);
@@ -429,7 +433,7 @@ void command(UINT id) {
     case kSound: return settings::set_sound(!settings::sound());
     case kSpeed: return settings::set_shows_speed(!settings::shows_speed());
     case kUpdate: return updater::press();
-    case kAbout: return panels::ask({.title = L"Evangelion 2", .text = std::wstring(kTitle) + L"\n\n" + t("Version %@.", {EVA2_VERSION_W}), .buttons = {t("OK")}});
+    case kAbout: return panels::ask({.title = edition::kName, .text = std::wstring(kTitle) + L"\n\n" + t("Version %@.", {EVA2_VERSION_W}), .buttons = {t("OK")}});
     default: return;
     }
 }
@@ -681,7 +685,7 @@ std::wstring g_data;
 // Two at once would write the same saves, so another one comes to the front instead of this. One that has just been started
 // has no window yet, and one that is about to end has none any more.
 bool is_alone() {
-    const HANDLE one = CreateMutexW(nullptr, TRUE, L"Evangelion2AnotherCases");
+    const HANDLE one = CreateMutexW(nullptr, TRUE, edition::kAlone);
     if (GetLastError() != ERROR_ALREADY_EXISTS) return true;
     for (int tries = 0; tries < 150; ++tries) {
         if (const HWND other = FindWindowW(kClass, nullptr); other != nullptr && IsWindowVisible(other)) {
@@ -783,8 +787,13 @@ std::string test_held() {
 [[gnu::constructor(101), gnu::target("arch=x86-64")]] static void check_processor() {
     __builtin_cpu_init();
     if (__builtin_cpu_supports("x86-64-v2")) return;
+#ifdef EVA2_SPANISH
+    const wchar_t *const words = L"Evangelion 2 necesita un procesador con SSE4.2.";
+#else
     const bool japanese = PRIMARYLANGID(GetUserDefaultUILanguage()) == LANG_JAPANESE;
-    MessageBoxW(nullptr, japanese ? L"Evangelion 2にはSSE4.2に対応したプロセッサが必要です。" : L"Evangelion 2 needs a processor with SSE4.2.", L"Evangelion 2", MB_OK | MB_ICONERROR);
+    const wchar_t *const words = japanese ? L"Evangelion 2にはSSE4.2に対応したプロセッサが必要です。" : L"Evangelion 2 needs a processor with SSE4.2.";
+#endif
+    MessageBoxW(nullptr, words, app::edition::kName, MB_OK | MB_ICONERROR);
     ExitProcess(1);
 }
 
@@ -811,7 +820,7 @@ int WINAPI wWinMain(HINSTANCE self, HINSTANCE, wchar_t *, int) {
     else {
         wchar_t *roaming = nullptr;
         SHGetKnownFolderPath(FOLDERID_RoamingAppData, KF_FLAG_CREATE, nullptr, &roaming);
-        g_folder = std::wstring(roaming != nullptr ? roaming : L".") + L"\\Evangelion 2";
+        g_folder = std::wstring(roaming != nullptr ? roaming : L".") + L"\\" + edition::kName;
         CoTaskMemFree(roaming);
         if (!is_alone()) return 0;
     }
@@ -842,7 +851,7 @@ int WINAPI wWinMain(HINSTANCE self, HINSTANCE, wchar_t *, int) {
     }
     make_window(self);
     w.engine = true;
-    eva2_start(host(), narrow(g_data).c_str(), narrow(g_folder).c_str(), language::now() == 1, settings::for_engine(), g_window);
+    eva2_start(host(), narrow(g_data).c_str(), narrow(g_folder).c_str(), language::now(), settings::for_engine(), g_window);
     tell_options();
     keyart::tell_engine();
     gamepads::start();

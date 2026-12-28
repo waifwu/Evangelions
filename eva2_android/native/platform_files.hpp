@@ -10,10 +10,11 @@
 namespace eva2 {
 // An APK or a folder. Set before anything is loaded; false if there is no such thing or a file in it is compressed.
 bool set_data(const std::string &path);
-// The game in Japanese: its own program, list of files and those of the disc's files that differ, which lie in "japanese".
-// Before anything is loaded as well.
-void set_japanese(bool on);
-bool japanese();
+// The game's language, by its number in the game's own Options (LANGUAGES in tools/options_rows.py): 0 English, 1 Japanese,
+// 2 Spanish. The last two have their own program, list of files and those of the disc's files that differ, which lie in
+// "japanese" and "spanish". Before anything is loaded as well.
+void set_language(int number);
+int language();
 
 struct Place {
     int file = -1; // to read from; it stays open

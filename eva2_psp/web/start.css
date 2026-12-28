@@ -101,14 +101,16 @@ h1 img[alt=""]{opacity:.25}
 /* No room for them */
 @media(max-height:280px),(max-aspect-ratio:4/5) and (max-height:430px),(min-aspect-ratio:4/5) and (max-width:480px){#about,#app{display:none}}
 .tools{position:absolute;right:max(1%,env(safe-area-inset-right));top:max(1%,env(safe-area-inset-top));display:flex}
-.tool{width:44px;height:44px;display:grid;place-items:center;color:#cee3ff}
+.tool{width:44px;height:44px;display:grid;place-items:center;color:#cee3ff;text-decoration:none}
 .tools .tool{color:#ffffffa6}
-#repo svg{width:22px;height:22px;fill:currentColor}
-#language{width:auto;padding:0 10px;font-size:14px}
+.tool svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round}
+#repo svg{width:22px;height:22px;fill:currentColor;stroke:none}
+#language,#language-2{width:auto;padding:0 10px;font-size:14px}
 .tool:hover,.tools .tool:hover,.tools .tool:focus-visible{color:#fff}
 .tool:not(.tools *):hover,.tool:not(.tools *):focus-visible{background:#3465ad66}
 #curtain{position:absolute;inset:0;background:#000;pointer-events:none}
-noscript{position:absolute;inset:auto 0 12%;text-align:center}
+noscript{position:absolute;inset:auto 0 12%;padding:0 16px;text-align:center}
+noscript a{color:#99eeff}
 @media(prefers-reduced-motion:reduce){
   #motion{display:none}
 }
@@ -169,7 +171,7 @@ dialog[open]{display:flex;flex-direction:column}
 dialog::backdrop{background:#000418bc}
 dialog header,.modes,.paging{display:flex;align-items:center}
 dialog header{flex:none;gap:20px;background:#020719;padding:6px 10px 6px 24px;border-bottom:2px solid var(--gold)}
-h2{font:italic bold 30px/1 var(--serif);color:var(--gold);margin-right:auto}
+dialog header h2{font:italic bold 30px/1 var(--serif);color:var(--gold);margin-right:auto}
 .modes button,.paging button,#contents{min-height:44px;padding:0 16px;font-size:16px;font-weight:bold}
 .modes button{color:#b5c5e1}
 .modes [aria-pressed=true]{color:white;box-shadow:inset 0 -3px #77eeff}

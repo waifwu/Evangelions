@@ -22,7 +22,7 @@ std::wstring releases() {
 #endif
     return L"https://github.com/waifwu/Evangelions/releases";
 }
-std::wstring file_of(const std::string &tag) { return releases() + L"/download/" + wide(tag) + L"/Evangelion2-Setup.exe"; }
+std::wstring file_of(const std::string &tag) { return releases() + L"/download/" + wide(tag) + L"/" + edition::kSetup; }
 State g_state = State::Idle;
 std::string g_tag, g_newest, g_told; // the release that is newer than this app, and its version
 
@@ -111,7 +111,7 @@ void answered(const Answer &answer, const std::string &tag, bool here, bool aske
         return;
     }
     const std::string newest = number_of(tag);
-    log("newest release " + tag + (here ? "" : " (nothing newer for Windows)") + ", this app " EVA2_VERSION);
+    log("newest release " + tag + (here ? "" : " (nothing newer in " + narrow(edition::kSetup) + ")") + ", this app " EVA2_VERSION);
     if (!here) {
         to(newer(newest, EVA2_VERSION) ? before : State::Idle); // an earlier one with a file can still be downloaded
         if (asked) say(t("You have the newest version."), t("Version %@.", {L"" EVA2_VERSION_W}));

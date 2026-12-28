@@ -13,7 +13,7 @@
 namespace pspweb {
 namespace {
 
-constexpr const char *kFontUrl = "hd/font.bin", *kJapaneseFontUrl = "hd/font.japanese.bin";
+constexpr const char *kFontUrl = "hd/font.bin", *kJapaneseFontUrl = "hd/font.japanese.bin", *kSpanishFontUrl = "hd/font.spanish.bin";
 constexpr std::uint32_t kHeaderBytes = 12u, kMaxPackBytes = 64u << 20u;
 constexpr std::uint32_t kRowBytes = FontSheet::kWidth / 2u, kCellRowBytes = FontSheet::kCell / 2u;
 constexpr std::uint32_t kCellBytes = kCellRowBytes * FontSheet::kCell;
@@ -59,7 +59,7 @@ HdFont &hd_font() {
 }
 
 void HdFont::load() {
-    auto file = hd_read_file(psprecomp::g_alternate_program ? kJapaneseFontUrl : kFontUrl, kMaxPackBytes);
+    auto file = hd_read_file(psprecomp::g_alternate_program ? kJapaneseFontUrl : spanish_ ? kSpanishFontUrl : kFontUrl, kMaxPackBytes);
     const auto *header = file.data();
     const bool proportional = file.size() >= kHeaderBytes && std::memcmp(header, "EVH2", 4u) == 0;
     const std::uint32_t entry_bytes = proportional ? 36u : 32u;

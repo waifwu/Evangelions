@@ -1,0 +1,382 @@
+﻿sheet,english,nr,japanese,spanish
+wk_st03,ARMOR,,耐久力,RESIST.
+wk_st01,ARMOR,,耐久力,RESIST.
+wk_st01,SYNC RATE,,シンクロ率,SINCRO
+wk_st01,IMPULSE,,,IMPULSO
+wk_ue02,ARMOR,,耐久力,RESIST.
+wk_ue,ARMOR,,耐久力,RESIST.
+wk_ue,TO ZERO AREA,,ゼロエリアまで,AL ÁREA CERO
+b_assist,STRIKE,,打撃,GOLPE
+b_assist,KNIFE,,短剣,CUCHILLO
+b_assist,SWORD,,長剣攻撃,ESPADA
+b_assist,RANGE UP,,射程延長,ALCANCE +
+b_assist,SUPPORT,,支援攻撃,APOYO
+b_name01,UNIT,,号機,UNIDAD
+b_name01,RD,,第,ER
+b_name01,TH,,第,º
+b_name01,ANGEL,,使徒,ÁNGEL
+b_name01,MASS PROD,,量産機,DE SERIE
+btl_ic,ARM,,武,ARS
+btl_ic,PWR,,電,ENE
+btl_ic,WPN,,兵,ARM
+btl_ic,DEF,,防,DEF
+btl_ic,NERV HQ,,ネルフ本部,NERV
+btl_info,ARMOR,,耐久力,RESIST.
+btl_info,HAYFLICK,,ヘイフリック,HAYFLICK
+btl_info,A.T. FIELD,,ＡＴフィールド,CAMPO A.T.
+btl_info,SYNC RATE,,シンクロ率,SINCRONÍA
+btl_info,SPEED,,移動速度,VELOCIDAD
+btl_info,STATUS,,,ESTADO
+btl_info,EQUIPMENT,,,EQUIPO
+btl_info,EVA 00 PROTO TYPE,,,EVA 00 PROTOTIPO
+btl_info,EVA 01 TEST TYPE,,,EVA 01 DE PRUEBAS
+btl_info,EVA %02d PRODUCTION MODEL,,,EVA %02d MODELO DE SERIE
+btl_unit,POWER,,電源ビル,EDIF.
+btl_unit,BLDG,1,電源ビル,ENERGÍA
+btl_unit,WEAPON,,兵装ビル,EDIF.
+btl_unit,BLDG,2,兵装ビル,ARMADO
+btl_unit,DEFENSE,,防衛施設,DEFENSA
+btl_unit,SITE,,防衛施設,URBANA
+btl_unit,ARMORY,,武器庫ビル,EDIF.
+btl_unit,BLDG,3,武器庫ビル,ARSENAL
+btl_unit,NERV,,ネルフ本部,C. G.
+btl_unit,HQ,,ネルフ本部,NERV
+btl_unit,UN,,国連軍,TROPAS
+btl_unit,FORCES,,国連軍,ONU
+btl_unit,ARMOR,,耐久力,RESIST.
+btl_unit,MP EVA SWORD,,量産機の剣,ESPADA DE SERIE
+btl_unit,PALLET RIFLE,,パレットライフル,RIFLE PALLET
+btl_unit,RIFLE,,ライフル,RIFLE
+btl_unit,POSITRON RIFLE,,ポジトロンライフル,R. DE POSITRONES
+btl_unit,S-POSITRON,,ポジトロン・Ｓ,POSITRONES S
+btl_unit,SHIELD,,シールド,ESCUDO
+btl_unit,REINF. SHIELD,,強化シールド,ESC. REFORZADO
+btl_unit,MASTEMA,,マステマ,MASTEMA
+btl_unit,DUAL SAW,,デュアルソー,SIERRA DOBLE
+btl_unit,MAGOROKU SWORD,,マゴロクソード,ESP. MAGOROKU
+btl_wlis,RANGE,,射程,ALCANCE
+btl_wlis,ARC,,射角,ÁNGULO
+btl_wlis,ATK DIR,,攻撃方向,DIRECCIÓN
+btl_wlis,POWER,,攻撃力,POTENCIA
+btl_wlis,AMMO,,弾数,MUN.
+btl_wlis,CHARGE TIME,,チャージ時間,T. DE CARGA
+btl_wlis,EVA SPEED,,エヴァの速度,VELOC. EVA
+btl_wlis,NOTE:,,備考：,NOTA:
+btl_wlis,WEAPON LIST,,,ARMAS
+btl_wlis,WEAPON SPEC,,,DATOS ARMA
+btl_wlis,ATTACK LIST,,,ATAQUES
+btl_wlis,ATTACK SPEC,,,DATOS ATAQUE
+pilot02,HOSPITAL,,入院中,HOSPITAL
+pilot02,DEAD,,死亡,MURIÓ
+pilot02,READY,,出撃可能,DISPONIBLE
+pilot02,EVA OFFLINE,,起動不可,NO ARRANCA
+pilot02,EVA FROZEN,,凍結中,CONGELADO
+pilot02,STATUS,,状態,ESTADO
+pilot02,SYNC RATE,,シンクロ率,SINCRONÍA
+pilot02,A.T. FIELD,,ＡＴフィールド,CAMPO A.T.
+pilot02,IMPULSE,1,インパルス,IMPULSO
+pilot02,GO,,出撃,SALE
+pilot02,WAIT,,待機,ESPERA
+pilot02,UNIT-%02d,,号機,UNIDAD %02d
+pilot02,PILOT SELECT,,パイロット選択,ELEGIR PILOTOS
+pilot02,IMPULSE,2,,IMPULSO
+pilot02,MEMBER SELECT,,,PARA EL COMBATE
+pilot02,EVA LOST,,,EVA PERDIDO
+pilot02,PILOT DATA,,,DATOS PILOTO
+pilot02,EVA DATA,,,DATOS EVA
+pilot03,LAUNCH PILOT,,出撃パイロット,VAN AL COMBATE
+pilot03,"PILOTS SET,",,選択完了,PILOTOS LISTOS:
+pilot03,PROCEED,,へ,SEGUIR
+pilot03,1st Children,,,Primera Elegida
+pilot03,2nd Children,,,Segunda Elegida
+pilot03,3rd Children,,,Tercer Elegido
+pilot03,4th Children,,,Cuarto Elegido
+pilot03,5th Children,,,Quinto Elegido
+pilot03,EQUIPMENT,,,EQUIPO
+con00,TAKE,,手に取る,TOMAR
+con00,BASKET,1,カゴを見る,CANASTA
+con00,PUT BACK,,棚に戻す,DEVOLVER
+con00,SHELF,1,棚を見る,ESTANTE
+con00,FUNDS,,所持金,FONDOS
+con00,TOTAL,,合計,TOTAL
+con00,LEFT,,残り,RESTO
+con00,YEN,,円,YENES
+con00,PCS,,個,UDS.
+con00,SHELF,2,商品棚,ESTANTE
+con00,BASKET,2,買い物カゴ,CANASTA
+con00,MONEY,,,DINERO
+con00,ITEM,,,OBJETO
+con00,PRICE,,,PRECIO
+con00,CONVENIENCE STORE,,,TIENDA
+item00,HUNGER,,空腹,HAMBRE
+item00,THIRST,,水分,SED
+item00,SLEEP,,眠気,SUEÑO
+item00,WC,,トイレ,WC
+item00,BATH,,風呂,ASEO
+status00,HUNGER,,空腹,HAMBRE
+status00,THIRST,,水分,SED
+status00,SLEEP,,眠気,SUEÑO
+status00,WC,,トイレ,WC
+status00,BATH,,風呂,ASEO
+item00,ITEM INFORMATION,,,DATOS DEL OBJETO
+status00,STATUS,1,ステータス,ESTADO
+status00,ITEMS,,アイテム,OBJETOS
+status00,STATUS,2,ステータス,ESTADO
+status00,EMOTION,,,ÁNIMO
+status00,SKILL,,,HAB.
+status00,CONDITION,,,SALUD
+status00,FINE,,,BIEN
+status00,CAUTION,,,ALERTA
+status00,DANGER,,,PELIGRO
+status01,YEN,,円,YENES
+status01,INVENTORY,,所持品,INVENTARIO
+status01,MONEY,,,DINERO
+status01,ITEMS,,,OBJETOS
+option,OPTIONS,,オプション,OPCIONES
+rela04,RELATIONS,,人間関係,RELACIONES
+secret,! NEW,,,NUEVO
+secret,SECRET INFO,,機密情報,INFO SECRETA
+tutorial,TUTORIAL,,チュートリアル,TUTORIAL
+rela05,HIGH,,高,ALTO
+rela05,LOW,,低,BAJO
+rela05,LIKING,,好意,SIMPATÍA
+rela05,INTEREST,,関心,INTERÉS
+wmap00,EAT,,食,COME
+wmap00,WC,,WC,WC
+wmap00,DRINK,,飲,BEBE
+wmap00,BATH,,風呂,ASEO
+wmap00,BED,,寝,CAMA
+wmap00,VEND,,自販,MÁQ.
+wmap00,SHOP,,店,TDA.
+wmap00,NERV HQ,,ネルフ本部,NERV
+wmap00,TOKYO-3,,第３新東京市,TOKIO-3
+wmap00,INFORMATION,,,INFORMACIÓN
+wmap00,STAYER,,,PRESENTES
+wmap_kpo,NO ENTRY,,立入禁止,NO PASAR
+pulse00,EFFECT PULSE,,効果判定パルス,PULSO DE EFECTO
+pulse00,RESULT PULSE,,成否判定パルス,PULSO DE RESULTADO
+pulse00,SUCCESS ZONE,,成功領域,ZONA DE ACIERTO
+pulse00,FAVORABLE,,有利要素,FAVORABLE
+pulse00,UNFAVORABLE,,不利要素,DESFAVORABLE
+pulse00,EFFICACY JUDGE,,,PRUEBA DE EFICACIA
+pulse00,SUCCESS OR FAILURE,,,ÉXITO O FRACASO
+pulse00,MISS,,,FALLO
+pulse00,PERFECT!,,,¡PERFECTO!
+load00,LOADING DATA,,データ読込中,CARGANDO DATOS
+menu,SELECT SCENARIO,,シナリオ選択,ELEGIR ESCENARIO
+menu,LOAD DATA,,データロード,CARGAR DATOS
+menu,OPTIONS,,オプション,OPCIONES
+menu,WATCH MODE,,観察モード,MODO OBSERVADOR
+menu,PUSH ANY BUTTON,,,PRESIONA UN BOTÓN
+scenario,SELECT SCENARIO,,シナリオ選択,ELEGIR ESCENARIO
+load,LOAD DATA,,データロード,CARGAR DATOS
+optmenu,OPTIONS,,オプション,OPCIONES
+watch,WATCH MODE,,観察モード,MODO OBSERVADOR
+push,PUSH ANY BUTTON,,,PRESIONA UN BOTÓN
+scn00,SCENARIO - %02d,,,ESCENARIO - %02d
+scn00,ANGEL ATTACK,,使徒、襲来,ATAQUE DE UN ÁNGEL
+scn00,BUT I LOVE THIS WORLD,,でも、この世界が好き,PERO AMO ESTE MUNDO
+scn00,"REI, BEYOND THE HEART",,レイ、心のむこうに,"REI, MÁS ALLÁ DEL CORAZÓN"
+scn00,KISS THE FRAGILE SPOT,,脆いところへくちづけを,UN BESO DONDE MÁS DUELE
+scn00,A WOMAN'S BATTLE,,女の戦い,BATALLA DE MUJERES
+scn00,HUMAN INSTRUMENTALITY PROJECT,,人類補完計画,PROYECTO DE COMPLEMENTACIÓN HUMANA
+scn00,ENDLESS REVERIE,,見果てぬ白昼夢,ENSUEÑO SIN FIN
+scn00,A WOMAN IS FIRE,,女は炎,LA MUJER ES FUEGO
+scn00,SALAD DAYS,,若草の頃,AÑOS VERDES
+scn00c,SCENARIO - %02d,,,ESCENARIO - %02d
+scn00c,ANGEL ATTACK,,使徒、襲来,ATAQUE DE UN ÁNGEL
+scn00c,BUT I LOVE THIS WORLD,,でも、この世界が好き,PERO AMO ESTE MUNDO
+scn00c,"REI, BEYOND THE HEART",,レイ、心のむこうに,"REI, MÁS ALLÁ DEL CORAZÓN"
+scn00c,KISS THE FRAGILE SPOT,,脆いところへくちづけを,UN BESO DONDE MÁS DUELE
+scn00c,A WOMAN'S BATTLE,,女の戦い,BATALLA DE MUJERES
+scn00c,HUMAN INSTRUMENTALITY PROJECT,,人類補完計画,PROYECTO DE COMPLEMENTACIÓN HUMANA
+scn00c,ENDLESS REVERIE,,見果てぬ白昼夢,ENSUEÑO SIN FIN
+scn00c,A WOMAN IS FIRE,,女は炎,LA MUJER ES FUEGO
+scn00c,SALAD DAYS,,若草の頃,AÑOS VERDES
+scn01,SCENARIO - %02d,,,ESCENARIO - %02d
+scn01,VAGUE SKY,,曖昧な空,CIELO INCIERTO
+scn01,COBALT SKY,,コバルトスカイ,CIELO DE COBALTO
+scn01,VS. SEELE,,ＶＳ．ゼーレ,CONTRA SEELE
+scn01,ALL MY HEART,,心のありったけを,CON TODO EL CORAZÓN
+scn01,UPON WAKING FROM THE DREAM,,夢から覚めれば,AL DESPERTAR DEL SUEÑO
+scn01,THE ONE WHO SAW SPRING,,春を見たヒト,QUIEN VIO LA PRIMAVERA
+scn01,BROKEN WING,,折れた翼,ALA ROTA
+scn01,AS YET UNTOUCHED BY HUMAN HANDS,,ニンゲンの手がまだ触れない,AÚN NO TOCADO POR MANOS HUMANAS
+scn01,SHIBAMURATIC BALANCE,,シバムラティックバランス,SHIBAMURATIC BALANCE
+scn01,ANOTHER WORLD,,,OTRO MUNDO
+scn01,TOJI AGAIN,,,"TOJI, OTRA VEZ"
+scn01c,SCENARIO - %02d,,,ESCENARIO - %02d
+scn01c,VAGUE SKY,,曖昧な空,CIELO INCIERTO
+scn01c,COBALT SKY,,コバルトスカイ,CIELO DE COBALTO
+scn01c,VS. SEELE,,ＶＳ．ゼーレ,CONTRA SEELE
+scn01c,ALL MY HEART,,心のありったけを,CON TODO EL CORAZÓN
+scn01c,UPON WAKING FROM THE DREAM,,夢から覚めれば,AL DESPERTAR DEL SUEÑO
+scn01c,THE ONE WHO SAW SPRING,,春を見たヒト,QUIEN VIO LA PRIMAVERA
+scn01c,BROKEN WING,,折れた翼,ALA ROTA
+scn01c,AS YET UNTOUCHED BY HUMAN HANDS,,ニンゲンの手がまだ触れない,AÚN NO TOCADO POR MANOS HUMANAS
+scn01c,SHIBAMURATIC BALANCE,,シバムラティックバランス,SHIBAMURATIC BALANCE
+scn03,SCENARIO,,シナリオ,ESCENARIO
+scn03,SELECT SCENARIO,,,ELEGIR ESCENARIO
+scn03,INFORMATION,,,INFORMACIÓN
+watchm02,HEART WATCHING,,心の補完観察,OBSERVAR EL CORAZÓN
+watchm02,CHARACTER OBSERVATION,,,OBSERVACIÓN DE PERSONAJES
+ic,Guard,,防御成功,Defensa
+ic,Fail,,防御失敗,Fallo
+ic,Slow,,Slow,Lento
+power0,ACTIVATION LIMIT,,活動限界まで,LÍMITE DE ACTIVIDAD
+power0,LEFT,,あと,QUEDAN
+yosou,PREDICTED ANGEL,,使徒出現予想範囲,ZONA PREVISTA DE
+yosou,APPEARANCE ZONE,,使徒出現予想範囲,APARICIÓN DEL ÁNGEL
+ja02,TO J.A.,,J.A.まで,HASTA J.A.
+ja02,LEFT,,あと,FALTAN
+vunit1,UNIT,,号機,UNIDAD
+vunit1,ARMOR,,耐久度,RESIST.
+vunit1,BOTH,,両機,AMBAS
+vunit1,UNITS,,両機,UNIDADES
+vunit1,dummy system,,dummy system,sistema dummy
+vunit1,MASS PROD,,量産機,DE SERIE
+b_f00,UNIT,,号機,UNIDAD
+b_f00,BOTH,,両機,AMBAS
+b_f00,SYNC RATE,,シンクロ率,SINCRONÍA
+b_f00,TO ZERO AREA,,ゼロエリアまで,AL ÁREA CERO
+b_f00,ARMOR,,耐久度,RESIST.
+b_f00,MASS PROD,,量産機,DE SERIE
+b_f00,ANGEL,,使徒,ÁNGEL
+ic_na001,ANGEL,,ANGEL,ÁNGEL
+b_f01,ANGEL,,使徒,ÁNGEL
+b_e01,EVA 01 TEST TYPE,,エヴァ初号機,EVA 01 DE PRUEBAS
+b_name00,PROTO TYPE,,PROTO TYPE,PROTOTIPO
+b_name00,TEST TYPE,,TEST TYPE,DE PRUEBAS
+b_name00,PRODUCTION MODEL,,PRODUCTION MODEL,DE SERIE
+b_name00,MASS PRODUCTION MODEL,,MASS PRODUCTION MODEL,EVA DE SERIE
+b_name00,ANGEL,,ANGEL,ÁNGEL
+ic_na001,3rd,,3rd,3er
+b_name00,3rd,,3rd,3er
+b_f01,3RD,,第参使徒,3ER
+b_f00,3RD,,第参使徒,3ER
+ic_na001,4th,,4th,4º
+b_name00,4th,,4th,4º
+b_f01,4TH,,第四使徒,4º
+b_f00,4TH,,第四使徒,4º
+ic_na001,5th,,5th,5º
+b_name00,5th,,5th,5º
+b_f01,5TH,,第五使徒,5º
+b_f00,5TH,,第五使徒,5º
+ic_na001,6th,,6th,6º
+b_name00,6th,,6th,6º
+b_f01,6TH,,第六使徒,6º
+b_f00,6TH,,第六使徒,6º
+ic_na001,7th,,7th,7º
+b_name00,7th,,7th,7º
+b_f01,7TH,,第七使徒,7º
+b_f00,7TH,,第七使徒,7º
+ic_na001,8th,,8th,8º
+b_name00,8th,,8th,8º
+b_f01,8TH,,第八使徒,8º
+b_f00,8TH,,第八使徒,8º
+ic_na001,9th,,9th,9º
+b_name00,9th,,9th,9º
+b_f01,9TH,,第九使徒,9º
+b_f00,9TH,,第九使徒,9º
+ic_na001,10th,,10th,10º
+b_name00,10th,,10th,10º
+b_f01,10TH,,第拾使徒,10º
+b_f00,10TH,,第拾使徒,10º
+ic_na001,11th,,11th,11º
+b_name00,11th,,11th,11º
+b_f01,11TH,,第拾壱使徒,11º
+b_f00,11TH,,第拾壱使徒,11º
+ic_na001,12th,,12th,12º
+b_name00,12th,,12th,12º
+b_f01,12TH,,第拾弐使徒,12º
+b_f00,12TH,,第拾弐使徒,12º
+ic_na001,13th,,13th,13er
+b_name00,13th,,13th,13er
+b_f01,13TH,,第拾参使徒,13ER
+b_f00,13TH,,第拾参使徒,13ER
+ic_na001,14th,,14th,14º
+b_name00,14th,,14th,14º
+b_f01,14TH,,第拾四使徒,14º
+b_f00,14TH,,第拾四使徒,14º
+ic_na001,15th,,15th,15º
+b_name00,15th,,15th,15º
+b_f01,15TH,,第拾伍使徒,15º
+b_f00,15TH,,第拾伍使徒,15º
+ic_na001,16th,,16th,16º
+b_name00,16th,,16th,16º
+b_f01,16TH,,第拾六使徒,16º
+b_f00,16TH,,第拾六使徒,16º
+ic_na001,17th,,17th,17º
+b_name00,17th,,17th,17º
+b_f01,17TH,,第拾七使徒,17º
+b_f00,17TH,,第拾七使徒,17º
+btl_tag,OPERATOR,,OPERATOR,OPERADOR
+btl_tag,COMMANDER,,COMMANDER,COMANDANTE
+btl_tag,PILOT,,PILOT,PILOTO
+btl_miss,MISS!,,MISS!,¡FALLO!
+rela01,Map of the Human Heart,,Map of the Human Heart,Mapa del corazón humano
+rela01,MYSELF,,MYSELF,YO
+rela01,OTHER,,OTHER,OTRO
+sys02,IMPULSE,,IMPULSE,IMPULSO
+sys06,IMPULSE,,IMPULSE,IMPULSO
+sys04,VOICE,,VOICE,VOZ
+pulse04,SUCCESS!,,SUCCESS!,¡ÉXITO!
+live01,LIVE,,LIVE,EN VIVO
+live01,AREA:,,AREA:,ÁREA:
+live01,Headquarters Monitor,,Headquarters Monitor,Monitor del cuartel general
+live01,CENTRAL DOGMA,,CENTRAL DOGMA,DOGMA CENTRAL
+b_status,Durability,,Durability,Resistencia
+state01,Status Check,,状態確認,Ver estado
+state01,CONFIRMATION,,CONFIRMATION,CONFIRMACIÓN
+state02,TOKYO-3,,TOKYO-3,TOKIO-3
+rslt_f00,EVA UNIT,,エヴァ[ ]号機、,UNIDAD
+rslt_f01,NO DAMAGE,,損害無し,SIN DAÑOS
+rslt_f01,LIGHT,,小破,LEVE
+rslt_f01,MEDIUM,,中破,MEDIO
+rslt_f01,HEAVY,,大破,GRAVE
+rslt_f01,LOST,,ロスト,PERDIDA
+rslt_f02,ITS PILOT,,同パイロット,SU PILOTO
+rslt_f03,NO INJURY,,負傷無し,SIN HERIDAS
+rslt_f03,MINOR,,軽傷,LEVE
+rslt_f03,SERIOUS,,重傷,GRAVE
+rslt_f03,"CRITICAL, UNCONSCIOUS",,意識不明の重体,"EN COMA, GRAVE"
+rslt_f03,DEAD,,死亡,MURIÓ
+rslt_f04,"ABOVE,",,上記[ ]名入院,TOTAL:
+rslt_f04,HOSPITALIZED,,上記[ ]名入院,AL HOSPITAL
+rslt_f05,DAMAGE TO TOKYO-3,,第3新東京市の被害,DAÑOS EN TOKIO-3
+rslt_f05,TOKYO-3 SUFFERED,,第3新東京市は、,TOKIO-3 SUFRIÓ
+rslt_f05,MINOR,,軽微,DAÑOS|LEVES
+rslt_f05,SEVERE,,甚大,DAÑOS|GRAVES
+rslt_f06,BATTLE DAMAGE REPORT,,本戦闘の被害報告,INFORME DE DAÑOS
+rslt_f07,MODERATE DAMAGE,,中規模の被害を被る,DAÑOS|MEDIOS
+rslt_f07,CRIPPLING DAMAGE,,壊滅的な被害を被る,DAÑOS|DEVASTADORES
+study01,THE PILOT'S A.T. AND THE EVA,,パイロットのA.T.とエヴァとの関係,EL A.T. DEL PILOTO Y EL EVA
+study02,DAMAGE FEEDBACK TO THE PILOT,,パイロットへのダメージフィードバック,EL DAÑO REPERCUTE EN EL PILOTO
+study03,PILOT'S A.T.,,パイロットのA.T.,A.T. DEL PILOTO
+study03,SYNC RATE,,シンクロ率,SINCRONÍA
+study03,(ATTACK),,(攻撃力),(ATAQUE)
+study03,A.T. FIELD,,A.T.フィールド,CAMPO A.T.
+study03,(DEFENSE),,(防御力),(DEFENSA)
+study04,A.T. LEVEL DRIVES,,A.T.の高さは「攻撃力」と「防御力」に影響!,¡EL A.T. INFLUYE EN
+study04,ATTACK,,攻撃力,ATAQUE
+study04,AND,,と,Y
+study04,DEFENSE,,防御力,DEFENSA
+study04,!,,!,!
+study06,HIGH A.T. MAKES THE EVA STRONGER!,,A.T.が高いとエヴァは強くなる!,¡A.T. ALTO: EL EVA ES MÁS FUERTE!
+study06,LOW A.T. MAKES THE EVA WEAKER!,,A.T.が低いとエヴァは弱くなる!,¡A.T. BAJO: EL EVA ES MÁS DÉBIL!
+study09,IMAGE CONTROL VIA FEEDBACK,,フィードバックによるイメージコントロール,CONTROL POR IMAGEN MENTAL
+study09,MENTAL DAMAGE VIA FEEDBACK,,フィードバックによる精神ダメージ,DAÑO MENTAL POR RETROALIMENTACIÓN
+study11,DAMAGE FROM THE ANGEL,,使徒からのダメージ,DAÑO RECIBIDO DEL ÁNGEL
+study11,PILOT'S A.T. FALLS,,パイロットのA.T.低下,BAJA EL A.T. DEL PILOTO
+study11,SYNC RATE DOWN,,シンクロ率低下,BAJA LA SINCRONÍA
+study11,(ATTACK DOWN),,(攻撃力低下),(BAJA EL ATAQUE)
+study11,A.T. FIELD DOWN,,A.T.フィールド低下,BAJA EL CAMPO A.T.
+study11,(DEFENSE DOWN),,(防御力低下),(BAJA LA DEFENSA)
+study12,SYNC RATE 30 OR LESS,,シンクロ率が30以下,SINCRONÍA DE 30 O MENOS
+study13,EVA OUT OF CONTROL!,,エヴァ、操縦不能!,¡EVA FUERA DE CONTROL!
+study14,DAMAGE TO THE ANGEL,,使徒へのダメージ,DAÑO CAUSADO AL ÁNGEL
+study14,PILOT'S A.T. RISES,,パイロットのA.T.上昇,SUBE EL A.T. DEL PILOTO
+study14,SYNC RATE UP,,シンクロ率上昇,SUBE LA SINCRONÍA
+study14,(ATTACK UP),,(攻撃力上昇),(SUBE EL ATAQUE)
+study14,A.T. FIELD UP,,A.T.フィールド上昇,SUBE EL CAMPO A.T.
+study14,(DEFENSE UP),,(防御力上昇),(SUBE LA DEFENSA)

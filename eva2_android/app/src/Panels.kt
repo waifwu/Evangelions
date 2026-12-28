@@ -274,7 +274,7 @@ class Panels(private val activity: Activity, private val root: FrameLayout) {
             plate.minimumWidth = look.dp(180)
             line(t(choice.name), plate)
         }
-        line(t("Language"), look.value(if (Words.japanese) "日本語" else "English") { does.language() }.apply { minimumWidth = look.dp(180) })
+        if (!Words.spanish) line(t("Language"), look.value(if (Words.japanese) "日本語" else "English") { does.language() }.apply { minimumWidth = look.dp(180) })
         group("PICTURE AND SOUND")
         choice(Settings.SCALE)
         choice(Settings.RATE)

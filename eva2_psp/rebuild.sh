@@ -32,6 +32,12 @@ if [ -d "$japanese" ]; then
   newer="$(find "$game/root/disc" -type f -newer "$game/root/japanese.manifest" | head -1)"
   [ -z "$newer" ] || echo "Note: ${newer#"$game/root/"} is newer than the Japanese files. Run tools/japanese.py disc again."
 fi
+# And in Spanish (tools/spanish_disc.py, tools/spanish_program.py)
+spanish="$game/root/spanish"
+if [ -d "$spanish" ]; then
+  newer="$(find "$game/root/disc" -type f -newer "$game/root/spanish.manifest" | head -1)"
+  [ -z "$newer" ] || echo "Note: ${newer#"$game/root/"} is newer than the Spanish files. Run tools/spanish_disc.py again."
+fi
 # The page loads all of preload/ before it starts. Of the PSP's 18 fonts the game only ever asks for the
 # Japanese one; port.sh copies them all, and root/flash0/font keeps them.
 unused="$(find "$game/preload" -name '*.pgf' ! -name jpn0.pgf -print -delete)"
@@ -45,17 +51,24 @@ emcmake cmake -S "$R/PSPRecomp" -B "$R/build/web-$name" -G Ninja -DCMAKE_BUILD_T
 cmake --build "$R/build/web-$name" --target pspweb -j "${JOBS:-8}"
 # The page of the game goes into the page of the title: one HTML file. What it loads and the PS2 opening movie sit beside it.
 python3 -I "$HERE/tools/one_page.py" "$HERE/web/index.html" "$page/index.html"
-cp -R "$HERE/web/"{start.css,look.css,start.js,title.js,words.js,bindings.js,controls.js,touch.js,touch.css,app.webmanifest,unlocks.js,pauses.js,options.js,guide.js,guide.ja.js,guide,title.png,title.ja.png,title,opening.mp4,opening.vtt} "$page/"
+cp -R "$HERE/web/"{start.css,look.css,start.js,title.js,words.js,bindings.js,controls.js,touch.js,touch.css,app.webmanifest,unlocks.js,pauses.js,options.js,guide.js,guide.ja.js,guide.es.js,guide,title.png,title.ja.png,title,opening.mp4,opening.vtt} "$page/"
 # The packs of finer pictures and letters (tools/build_hd_faces.py, tools/build_hd_font.py) are read by the page from hd/.
 [ -d "$HERE/build/hd" ] && ln -sfn "$HERE/build/hd" "$page/hd"
 if [ -d "$japanese" ]; then
   ln -sfn "$japanese" "$page/japanese"
   for file in EBOOT.JA.BIN japanese.manifest; do cmp -s "$game/root/$file" "$page/$file" || cp "$game/root/$file" "$page/"; done
 fi
+if [ -d "$spanish" ]; then
+  ln -sfn "$spanish" "$page/spanish"
+  for file in EBOOT.ES.BIN spanish.manifest; do cmp -s "$game/root/$file" "$page/$file" || cp "$game/root/$file" "$page/"; done
+fi
 # The finished apps, for Downloads on the start page. One that is not there is shown there as coming.
 mkdir -p "$page/downloads"
 [ -f "$HERE/../eva2_android/build/evangelion2.apk" ] && ln -sfn "$HERE/../eva2_android/build/evangelion2.apk" "$page/downloads/Evangelion2.apk"
 [ -f "$HERE/../eva2_mac/build/Evangelion2.dmg" ] && ln -sfn "$HERE/../eva2_mac/build/Evangelion2.dmg" "$page/downloads/Evangelion2.dmg"
 [ -f "$HERE/../eva2_windows/build/Evangelion2-Setup.exe" ] && ln -sfn "$HERE/../eva2_windows/build/Evangelion2-Setup.exe" "$page/downloads/Evangelion2-Setup.exe"
+[ -f "$HERE/../eva2_android/build/evangelion2-es.apk" ] && ln -sfn "$HERE/../eva2_android/build/evangelion2-es.apk" "$page/downloads/Evangelion2-ES.apk"
+[ -f "$HERE/../eva2_mac/build/Evangelion2-ES.dmg" ] && ln -sfn "$HERE/../eva2_mac/build/Evangelion2-ES.dmg" "$page/downloads/Evangelion2-ES.dmg"
+[ -f "$HERE/../eva2_windows/build/Evangelion2-ES-Setup.exe" ] && ln -sfn "$HERE/../eva2_windows/build/Evangelion2-ES-Setup.exe" "$page/downloads/Evangelion2-ES-Setup.exe"
 compress_page "$page"
 echo "built $page/index.html"

@@ -10,7 +10,7 @@ window.pages = (() => {
   const PIECE = 262144;
   const titlePage = 'title' in document.currentScript.dataset;
   const say = window.gameWords ? gameWords.t : text => text;
-  let japanese = !!window.gameWords?.japanese;
+  let language = window.gameWords?.language || 'en';
 
   // A packed file of the page itself. The page shows how much of it is there next to what else it counts.
   let coming; // in the frame: what the title page is loading right now, so that it is not loaded twice
@@ -58,7 +58,7 @@ window.pages = (() => {
   // since that page was opened: then the files that one knows may be gone.
   try {
     if (parent !== window && parent.pages?.list === LIST) {
-      parent.pages.speak(japanese);
+      parent.pages.speak(language);
       coming = parent.pages.flying;
       return {...parent.pages, piece:told(parent.pages.piece), unpack, program};
     }
@@ -121,9 +121,9 @@ window.pages = (() => {
     return [`/disc/${hash}/${n}.bin`, Math.min(PIECE, size - n * PIECE)];
   }
 
-  // The list names the English files. A Japanese one can be shorter: then there is no such piece.
-  function own({files, japanese:other}, item) {
-    const place = japanese && item >= 0 ? other[item >> 11] : undefined;
+  // The list names the English files. One in another language can be shorter: then there is no such piece.
+  function own({files, other}, item) {
+    const place = item >= 0 ? other[language]?.[item >> 11] : undefined;
     if (place === undefined) return item;
     return (item & 2047) * PIECE < files[place][2] ? place * 2048 + (item & 2047) : undefined;
   }
@@ -284,11 +284,11 @@ window.pages = (() => {
   // first, for it is needed whether the opening is watched or skipped. When Start Game calls for the opening before its
   // turn, that one goes ahead on the same line (priority). On a line that counts what it carries the opening waits for that call.
   async function preload() {
-    const {start, sets, language, program:parts} = await insist(list), ofPage = start.filter(Array.isArray);
+    const {start, sets, language:byLanguage, program:parts} = await insist(list), ofPage = start.filter(Array.isArray);
     soon.push(...start.filter(item => !Array.isArray(item)));
     later.push(...sets.first.splice(0));
     if (held) { // not if the game has been started by now: then it loads itself
-      await Promise.all([...[...ofPage, ...language[japanese ? 'ja' : 'en']].map(([url, size]) => load(url, size, {priority:'low'})),
+      await Promise.all([...[...ofPage, ...byLanguage[language]].map(([url, size]) => load(url, size, {priority:'low'})),
         ...parts.map(loadProgram)].map(going => going.catch(() => {})));
       if (held && !quiet()) await loadFilm().all;
     }
@@ -297,8 +297,8 @@ window.pages = (() => {
   }
   // The game can change its language in the frame, without a new title page around it.
   function speak(other) {
-    if (other === japanese) return;
-    japanese = other;
+    if (other === language) return;
+    language = other;
     insist(list).then(({start}) => {
       soon.unshift(...start.filter(item => !Array.isArray(item)));
       return ahead();

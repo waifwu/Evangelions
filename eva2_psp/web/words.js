@@ -1,25 +1,28 @@
-// The language of the game and its pages: English or Japanese.
+// The language of the game and its pages: English, Japanese or Spanish.
 //
 // The title (index.html) and the game in its frame (shell.html) both load this file before the others. It takes the first language of the browser
 // that it knows, unless the player chose one: on the title screen, in the settings or in the game's own Options. The
-// pages are written in English; what they say in Japanese is all here. The game page starts the Japanese program for it
+// pages are written in English; what they say in the others is all here. The game page starts another program for them
 // (options.js), and the words of the apps are the same (eva2_mac/app/ja.lproj, eva2_android/app/src/Words.kt).
 (function () {
   'use strict';
 
   var STORE = 'pspweb-ui'; // the settings of the game page
   function kept() { try { return JSON.parse(localStorage.getItem(STORE)) || {}; } catch (e) { return {}; } }
-  function known(name) { return /^ja\b/i.test(name) ? 'ja' : /^en\b/i.test(name) ? 'en' : ''; }
+  function known(name) { var found = /^(en|ja|es)(?:$|[-_])/i.exec(name); return found ? found[1].toLowerCase() : ''; }
   var asked = (navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || '']).map(known);
   // ?language=en in the address counts before all that, for this visit only: the game is opened so when the Japanese one
   // could not be loaded. The game has no address of its own, its frame says what comes after the ? (start.js).
   var query = window.frameElement && window.frameElement.dataset.query || location.search;
-  var once = /[?&]language=(en|ja)\b/.exec(query);
-  var language = once ? once[1] : known(kept().language || '') || asked.find(Boolean) || 'en', japanese = language === 'ja';
+  var once = /[?&]language=(en|ja|es)\b/.exec(query);
+  var frameLang = window.frameElement && known(window.frameElement.dataset.language || '');
+  var baked = known(document.documentElement.dataset.baked || '');
+  var language = once ? once[1] : frameLang || baked || known(kept().language || '') || asked.find(Boolean) || 'en', japanese = language === 'ja', spanish = language === 'es';
 
   var JA = {
     // ---- The title screen ----
     'Neon Genesis Evangelion 2 · Master Edition': '新世紀エヴァンゲリオン2 造られしセカイ -master edition-',
+    'Neon Genesis Evangelion 2 · Master Edition — Play in Browser': '新世紀エヴァンゲリオン2 造られしセカイ -master edition-｜ブラウザで遊ぶ',
     'Neon Genesis Evangelion 2': '新世紀エヴァンゲリオン2',
     'Master Edition': '造られしセカイ -master edition-',
     'Push any button': 'いずれかのボタンを押してください',
@@ -29,7 +32,7 @@
     'The PS2’s own two: Another World and Toji Again': 'PS2版の「アナザー・ワールド」「トウジふたたび」',
     'The PS2’s opening, title screen and portraits': 'PS2版のオープニング、タイトル画面、人物画像',
     'New in this edition': 'このエディションの新要素',
-    'English or Japanese, sharper pictures, 60 fps': '日本語・英語対応、より鮮明な画像、60 FPS',
+    'English, Japanese or Spanish, sharper pictures, 60 fps': '日本語・英語・スペイン語対応、より鮮明な画像、60 FPS',
     'Keyboard, mouse, gamepad and touch controls': 'キーボード、マウス、ゲームパッド、タッチ操作',
     'Saves you can carry between browser and apps': 'ブラウザとアプリの間でセーブデータを移行可能',
     'Download the app': 'アプリをダウンロード',
@@ -55,6 +58,7 @@
     'Starting opening…': 'オープニングを読み込み中…',
     'Walkthrough': 'ガイド',
     'Reference': 'リファレンス',
+    'Open full guide page': 'ガイドを別ページで開く',
     'Close guide': 'ガイドを閉じる',
     'Search reference': 'リファレンスを検索',
     'Search topics…': '項目を検索…',
@@ -321,54 +325,373 @@
       '<li>そこで<b>ゲームスタート</b>をタップすると、追加の方法が表示されます。</li></ol><p>先に追加しておいてください。Chromeでのセーブデータは、Chromeに残ります。</p>'
   };
 
+  var ES = {
+    // ---- The title screen ----
+    'Neon Genesis Evangelion 2 · Master Edition': 'Neon Genesis Evangelion 2 · Master Edition',
+    'Neon Genesis Evangelion 2 · Master Edition — Play in Browser': 'Neon Genesis Evangelion 2 · Master Edition — En Español',
+    'Neon Genesis Evangelion 2': 'Neon Genesis Evangelion 2',
+    'Master Edition': 'Master Edition',
+    'Push any button': 'Presiona un botón',
+    'PUSH ANY BUTTON': 'PRESIONA UN BOTÓN', // as on the title of the game, tools/spanish_menus.py
+    'About this edition': 'Sobre esta edición',
+    'PSP and PS2 in one game': 'PSP y PS2 en un solo juego',
+    'All 18 scenarios of the PSP version': 'Los 18 escenarios de la versión de PSP',
+    'The PS2’s own two: Another World and Toji Again': 'Los 2 exclusivos de PS2: “Otro mundo” y “Toji, otra vez”',
+    'The PS2’s opening, title screen and portraits': 'La introducción, el título y los retratos de PS2',
+    'New in this edition': 'Novedades de esta edición',
+    'English, Japanese or Spanish, sharper pictures, 60 fps': 'Español, inglés o japonés, imagen más nítida y 60 FPS',
+    'Keyboard, mouse, gamepad and touch controls': 'Teclado, mouse, gamepad y controles táctiles',
+    'Saves you can carry between browser and apps': 'Partidas que puedes pasar entre el navegador y las apps',
+    'Download the app': 'Descarga la app',
+    'Download the {0} app': 'Descarga la app para {0}',
+    'for better performance': 'para jugar con más fluidez',
+    'Main menu': 'Menú principal',
+    'Start Game': 'Iniciar juego',
+    'How to Play': 'Cómo jugar',
+    'Controls': 'Controles',
+    'Downloads': 'Descargas',
+    'Other Games': 'Otros juegos',
+    'Source code on GitHub': 'Código fuente en GitHub',
+    'Mute sound': 'Silenciar el sonido',
+    'Turn sound on': 'Activar el sonido',
+    'Stop the background': 'Detener el fondo',
+    'Move the background': 'Animar el fondo',
+    'Enter fullscreen': 'Pasar a pantalla completa',
+    'Exit fullscreen': 'Salir de pantalla completa',
+    'Play full screen': 'Jugar en pantalla completa',
+    'Opening movie': 'Video de introducción',
+    'Evangelion 2 opening': 'Introducción de Evangelion 2',
+    'Skip opening': 'Saltar introducción',
+    'Starting opening…': 'Cargando introducción…',
+    'Walkthrough': 'Paso a paso',
+    'Reference': 'Referencia',
+    'Open full guide page': 'Abrir la guía en página completa',
+    'Close guide': 'Cerrar la guía',
+    'Search reference': 'Buscar en la referencia',
+    'Search topics…': 'Buscar temas…',
+    '‹ Contents': '‹ Contenido',
+    '‹ Previous': '‹ Anterior',
+    'Next ›': 'Siguiente ›',
+    'Close': 'Cerrar',
+    'No matching topics': 'Ningún tema coincide',
+    'Clear your search or try a different word.': 'Borra la búsqueda o prueba con otra palabra.',
+    'No results. Try another word or clear your search.': 'Sin resultados. Prueba con otra palabra o borra la búsqueda.',
+    'Android 10 or later': 'Android 10 o posterior',
+    'Apple silicon, macOS 14 or later': 'Chip de Apple, macOS 14 o posterior',
+    'Windows 10 or later, 64-bit': 'Windows 10 o posterior, 64 bits',
+    'Looking…': 'Buscando…',
+    'Coming soon': 'Próximamente',
+    'No connection': 'Sin conexión',
+    'The app has the whole game in it and needs no connection. Your saves stay here: Export saves, in the settings, makes a file that the app can import.':
+      'La app trae el juego completo en español y no necesita conexión. Tus partidas se quedan aquí: “Exportar partidas”, en los ajustes, crea un archivo que la app puede importar.',
+    'Girlfriend of Steel': 'Girlfriend of Steel',
+    'Visual novel, the Special Edition of 2006': 'Novela visual, la edición especial de 2006',
+    'Girlfriend of Steel 2nd': 'Girlfriend of Steel 2nd',
+    'Visual novel from 2003': 'Novela visual de 2003',
+    'Ayanami Raising Project': 'Ayanami Raising Project',
+    'Raise Rei or Asuka, Master Edition': 'Educa a Rei o a Asuka, Master Edition',
+    'Secret of Evangelion': 'Secret of Evangelion',
+    'Visual novel from 2006': 'Novela visual de 2006',
+    'Full screen': 'Pantalla completa',
+    'Play in Safari': 'Jugar en Safari',
+    'Play in Chrome': 'Jugar en Chrome',
+    'Go back to the title screen? What you have not saved will be lost.': '¿Volver a la pantalla de título?\n\nSe perderá lo que no hayas guardado.',
+    'Go back': 'Volver',
+    'Keep playing': 'Seguir jugando',
+
+    // ---- The game page ----
+    'Loading game…': 'Cargando el juego…',
+    'Loading game… {0}%': 'Cargando el juego… {0}%',
+    // from pages_build/loader.js
+    'Loading opening… {0}%': 'Cargando introducción… {0}%',
+    'Waiting for the connection…': 'Esperando la conexión…',
+    'The game has ended.': 'El juego terminó.',
+    'Stopped: {0}': 'Se detuvo: {0}',
+    'Could not start game': 'No se pudo iniciar el juego',
+    'Reload the page to start it again.': 'Recarga la página para volver a iniciarlo.',
+    'This page has to be served with the Cross-Origin-Opener-Policy and Cross-Origin-Embedder-Policy headers (scripts/serve.py does this).':
+      'El servidor debe enviar esta página con los encabezados Cross-Origin-Opener-Policy y Cross-Origin-Embedder-Policy (scripts/serve.py lo hace).',
+    'Settings': 'Ajustes',
+    'Language': 'Idioma',
+    'Picture size': 'Tamaño de imagen',
+    'Automatic': 'Automático',
+    'Frame rate': 'Fluidez',
+    '60 a second': '60 FPS',
+    'As the game draws it': 'Original',
+    'Sound': 'Sonido',
+    'Mute': 'Silenciar',
+    'Unmute': 'Activar sonido',
+    'Screen': 'Pantalla',
+    'Fullscreen': 'Pantalla completa',
+    'Hide controls': 'Ocultar botones',
+    'Show controls': 'Mostrar botones',
+    'Saves (ZIP)': 'Partidas (ZIP)',
+    'Export saves': 'Exportar partidas',
+    'Import saves': 'Importar partidas',
+    'Touch': 'Pantalla táctil',
+    'Mouse and keys': 'Mouse y teclas',
+    'Back to title': 'Volver al título',
+    'Yes': 'Sí',
+    'No': 'No',
+    'OK': 'Aceptar',
+    'Cancel': 'Cancelar',
+    'Delete': 'Borrar',
+    'Overwrite': 'Sobrescribir',
+    'Load': 'Cargar',
+    'Save': 'Guardar',
+    'Load game': 'Cargar partida',
+    'Save game': 'Guardar partida',
+    'Delete saved data': 'Borrar partida',
+    'Delete this save?': '¿Borrar esta partida?',
+    'Overwrite this save?': '¿Sobrescribir esta partida?',
+    'New save': 'Partida nueva',
+    'Slot {0}': 'Espacio {0}',
+    'There is no saved data.': 'No hay partidas guardadas.',
+    'Tap a slot, and once more to take it.': 'Toca un espacio y vuelve a tocarlo para elegirlo.',
+    'Click a slot or use the arrow keys.': 'Haz clic en un espacio o usa las flechas.',
+    'confirms, Esc cancels, Del deletes.': 'acepta, Esc cancela, Supr borra.',
+    'Press F to exit fullscreen': 'Presiona F para salir de pantalla completa',
+    'The game starts again in the other language.': 'El juego empezará de nuevo en el otro idioma.',
+    'Go back to the title screen?': '¿Volver a la pantalla de título?',
+    'What you have not saved will be lost.': 'Se perderá lo que no hayas guardado.',
+    'Start again': 'Empezar de nuevo',
+    'Japanese version': 'Versión japonesa',
+    'The Japanese version could not be loaded: {0}.': 'No se pudo cargar la versión japonesa: {0}.',
+    'Spanish version': 'Versión en español',
+    'The Spanish version could not be loaded: {0}.': 'No se pudo cargar la versión en español: {0}.',
+    'Try again': 'Reintentar',
+    'Play in English': 'Jugar en inglés',
+    'Picture lost': 'Se perdió la imagen',
+    'The graphics of this device were reset, and the picture of the game with them. Reload the page and go on from your last save.':
+      'Los gráficos de este dispositivo se reiniciaron y se perdió la imagen del juego.\n\nRecarga la página y continúa desde tu última partida guardada.',
+    'Reload': 'Recargar',
+    'Graphics acceleration is off in this browser: the game may be slow': 'La aceleración gráfica está desactivada en este navegador: el juego puede funcionar lento',
+    '{0} FPS · speed {1}%': '{0} FPS · velocidad {1}%',
+
+    // ---- Saves ----
+    'Saves': 'Partidas',
+    'its storage is full': 'su almacenamiento está lleno',
+    'it does not let this page store anything': 'no permite que esta página guarde nada',
+    'it closed the storage': 'cerró el almacenamiento',
+    'Could not read the saves in the browser': 'No se pudieron leer las partidas del navegador',
+    'The browser could not read your saves: {0}. Nothing was deleted, but new saves may not be stored either.':
+      'El navegador no pudo leer tus partidas: {0}.\n\nNo se borró nada, pero quizá tampoco se guarden las partidas nuevas.',
+    'Play without them': 'Jugar sin ellas',
+    'Saves stored': 'Partidas guardadas',
+    'Not stored': 'No se guardó',
+    'The browser could not store your saves: {0}. They will be gone when you leave the game. Export them to keep them.':
+      'El navegador no pudo guardar tus partidas: {0}.\n\nSe perderán cuando salgas del juego.\nExpórtalas para conservarlas.',
+    'No saves yet': 'Aún no hay partidas',
+    'Downloading {0}': 'Descargando {0}',
+    'Imported 1 save': 'Se importó 1 partida',
+    'Imported {0} saves': 'Se importaron {0} partidas',
+    'No saves found in that file': 'No hay partidas en ese archivo',
+    'Import failed: {0}': 'No se pudo importar: {0}',
+    'this is not a ZIP file': 'no es un archivo ZIP',
+    'the ZIP file is damaged': 'el archivo ZIP está dañado',
+    'the ZIP file is too large': 'el archivo ZIP es demasiado grande',
+    'it has a file name that is not allowed: {0}': 'contiene un nombre de archivo no permitido: {0}',
+    '{0} uses an unsupported compression method': '{0} usa un método de compresión no compatible',
+    'Press the button to choose the ZIP file.': 'Presiona el botón para elegir el archivo ZIP.',
+    'Scenario {0} is open: {1}': 'Escenario {0} abierto: {1}',
+
+    // ---- Touch ----
+    'How to play': 'Cómo jugar',
+    'On the screen': 'En la pantalla',
+    'Buttons': 'Botones',
+    'As needed': 'Los necesarios',
+    'Whole pad': 'Todos',
+    'None': 'Ninguno',
+    'Size': 'Tamaño',
+    'Small': 'Pequeño',
+    'Medium': 'Normal',
+    'Large': 'Grande',
+    'Visibility': 'Visibilidad',
+    'Faint': 'Baja',
+    'Strong': 'Alta',
+    'Walk with': 'Caminar con',
+    'Left thumb': 'Pulgar izquierdo',
+    'Right thumb': 'Pulgar derecho',
+    'Vibration': 'Vibración',
+    'On': 'Sí',
+    'Off': 'No',
+    'Choose': 'Elegir',
+    'Tap it': 'Toca la opción',
+    'Next line': 'Siguiente frase',
+    'Tap anywhere': 'Toca en cualquier parte',
+    'Skip text': 'Saltar texto',
+    'Hold Skip': 'Mantén presionado Saltar',
+    'Walk': 'Caminar',
+    'Drag on the left, or tap the floor': 'Arrastra en el lado izquierdo o toca el piso',
+    'Drag on the right, or tap the floor': 'Arrastra en el lado derecho o toca el piso',
+    'Walk slowly': 'Caminar despacio',
+    'Drag only a little': 'Arrastra solo un poco',
+    'Tap them': 'Toca a esa persona',
+    'Scroll a list': 'Recorrer una lista',
+    'Drag it up or down': 'Arrástrala arriba o abajo',
+    'Next person in Status': 'Otra persona en Estado',
+    'Swipe left or right': 'Desliza a izquierda o derecha',
+    'Pulse check': 'Pulso',
+    'Tap the bar': 'Toca la barra',
+    'Turn your device sideways to play.': 'Gira el dispositivo para jugar en horizontal.',
+    'Tap': 'Toca',
+
+    // ---- Controls ----
+    'Mouse': 'Mouse',
+    'Move': 'Mover',
+    'Page': 'Página',
+    'Choose / next line': 'Elegir / siguiente frase',
+    'Picks what the pointer is on, such as a menu line or the small battle map. In a conversation it shows the next line.':
+      'Elige lo que señala el puntero, como una línea de un menú o el mapa pequeño del combate. En una conversación muestra la siguiente frase.',
+    'Walk / steer': 'Caminar / girar',
+    'Walks to the place you click. Hold it to steer.': 'Camina hasta donde haces clic. Mantenlo presionado para cambiar de dirección.',
+    'Talk to someone': 'Hablar con alguien',
+    'Walks up to the person you click and opens what you can say or do.': 'Se acerca a la persona en la que haces clic y muestra lo que puedes decir o hacer.',
+    'Hurry talk (hold)': 'Acelerar charla (mantener)',
+    'Runs through a conversation for as long as you hold it.': 'Pasa rápido la conversación mientras lo mantienes presionado.',
+    'Back / actions': 'Volver / acciones',
+    'Goes back. It opens the actions while you walk about, and the commands in battle.': 'Vuelve atrás. Mientras caminas, abre las acciones; en combate, los comandos.',
+    'Scroll up': 'Subir en la lista',
+    'Moves up a list.': 'Sube por una lista.',
+    'Scroll down': 'Bajar en la lista',
+    'Moves down a list.': 'Baja por una lista.',
+    'Up / forward': 'Arriba / avanzar',
+    'Moves up in menus and walks up the picture. In battle it walks forward.': 'Sube en los menús y camina hacia arriba en la pantalla. En combate avanza.',
+    'Down / back': 'Abajo / retroceder',
+    'Moves down in menus and walks down the picture. In battle it walks back.': 'Baja en los menús y camina hacia abajo en la pantalla. En combate retrocede.',
+    'Left': 'Izquierda',
+    'Moves left in menus and walks left. In battle it turns left.': 'Va a la izquierda en los menús y al caminar. En combate gira a la izquierda.',
+    'Right': 'Derecha',
+    'Moves right in menus and walks right. In battle it turns right.': 'Va a la derecha en los menús y al caminar. En combate gira a la derecha.',
+    'Walk slowly (hold)': 'Caminar despacio (mantener)',
+    'Hold it with a direction to walk instead of run.': 'Mantenlo presionado junto con una dirección para caminar en vez de correr.',
+    '○ Confirm / act': '○ Aceptar / actuar',
+    'Chooses, and shows the next line of a conversation. It opens the actions while you walk about.': 'Elige y muestra la siguiente frase de una conversación. Mientras caminas, abre las acciones.',
+    '✕ Cancel': '✕ Cancelar',
+    'Goes back.': 'Vuelve atrás.',
+    '✕ Cancel, or △': '✕ Cancelar, o △',
+    'Goes back. Where nothing is open it opens the system menu instead.': 'Vuelve atrás. Si no hay nada abierto, abre el menú del sistema.',
+    '△ System menu': '△ Menú del sistema',
+    'Opens Status, Relations and the rest of the menu. In battle it opens the large map.': 'Abre Estado, Relaciones y el resto del menú. En combate abre el mapa grande.',
+    'Skip text (hold)': 'Saltar texto (mantener)',
+    'Runs through the text for as long as you hold it. It stops at a choice.': 'Pasa rápido el texto mientras lo mantienes presionado. Se detiene cuando hay que elegir.',
+    '□ Square': '□ Cuadrado',
+    'The □ button of the PSP.': 'El botón □ de la PSP.',
+    'L trigger': 'Gatillo L',
+    'The left trigger of the PSP.': 'El gatillo izquierdo de la PSP.',
+    'R trigger': 'Gatillo R',
+    'The right trigger of the PSP.': 'El gatillo derecho de la PSP.',
+    'Start': 'START',
+    'The START button of the PSP.': 'El botón START de la PSP.',
+    'Select': 'SELECT',
+    'The SELECT button of the PSP.': 'El botón SELECT de la PSP.',
+    'Fills the screen with the game, and leaves fullscreen again.': 'Activa y desactiva la pantalla completa.',
+    'Opens picture size, sound and copies of your saves.': 'Abre los ajustes: tamaño de imagen, sonido y copias de tus partidas.',
+    'Click a key to change it, or + to add one. Gamepads work too.': 'Haz clic en una tecla para cambiarla o en + para agregar otra. También puedes usar un gamepad.',
+    'Defaults': 'Restablecer',
+    'Undo': 'Deshacer',
+    'Remove': 'Quitar',
+    'Your own controls are back.': 'Se recuperaron tus controles.',
+    'All controls are back to how they began.': 'Se restablecieron todos los controles.',
+    '{0} no longer works for {1}.': '{0} ya no sirve para “{1}”.',
+    'Nothing is set for {0} now.': 'Ahora no hay nada asignado a: {0}.',
+    'Press the new key or mouse button for {0}.': 'Presiona la nueva tecla o el botón del mouse para “{0}”.',
+    '{0} cannot do that. Press something else for {1}.': '{0} no sirve para eso. Presiona otra cosa para “{1}”.',
+    '{0} is now {1}.': '“{0}” ahora usa {1}.',
+    '{0} has {1} instead.': '“{0}” pasa a usar {1}.',
+    '{0} have {1} instead.': '{0} pasan a usar {1}.',
+    'It no longer works for {0}.': 'Ya no sirve para: {0}.',
+    'That key belongs to the browser. Press another one for {0}.': 'Esa tecla la usa el navegador. Presiona otra para “{0}”.',
+    '{0}: {1}. Change': '{0}: {1}. Cambiar',
+    'Add a key for {0}': 'Agregar una tecla para {0}',
+    'no key': 'sin tecla',
+    'Left click': 'Clic izquierdo',
+    'Middle click': 'Clic central',
+    'Right click': 'Clic derecho',
+    'Side back': 'Lateral (atrás)',
+    'Side forward': 'Lateral (adelante)',
+    'Wheel up': 'Rueda arriba',
+    'Wheel down': 'Rueda abajo',
+    'Up arrow': 'Flecha arriba',
+    'Down arrow': 'Flecha abajo',
+    'Left arrow': 'Flecha izquierda',
+    'Right arrow': 'Flecha derecha'
+  };
+  var ON_BUTTONS_ES = {
+    Start: 'Iniciar', Press: 'Presiona', Select: 'Elegir', Menu: 'Menú', Skip: 'Saltar', Next: 'Seguir', Back: 'Volver', Attacks: 'Ataques', Act: 'Actuar', Map: 'Mapa',
+    Details: 'Detalles', Exit: 'Salir', Plan: 'Planear', 'To UN': 'A la ONU', 'To Eva': 'Al Eva', Items: 'Objetos', Status: 'Estado', Go: 'Ir', Take: 'Tomar', Basket: 'Canasta',
+    Return: 'Devolver', Shelf: 'Estante', OK: 'Aceptar'
+  };
+  var PIECES_ES = {
+    'from-safari': '<p>Las barras de Safari tapan parte de la pantalla. Si abres el juego desde la pantalla de inicio, la llena por completo.</p><ol>' +
+      '<li>Toca <svg aria-hidden="true"><use href="#share"/></svg> <b>Compartir</b>. Si no lo ves, toca antes <b>•••</b>.</li>' +
+      '<li>Baja y elige <svg aria-hidden="true"><use href="#add"/></svg> <b>Agregar a Inicio</b>.</li>' +
+      '<li>Abre <b>Evangelion 2</b> desde la pantalla de inicio.</li></ol><p>Hazlo antes de empezar: las partidas de Safari y las de la pantalla de inicio se guardan por separado.</p>',
+    'from-chrome': '<p>En el iPhone, Chrome no permite jugar en pantalla completa. Con Safari sí: agrega el juego a la pantalla de inicio.</p><ol>' +
+      '<li>Copia la dirección de esta página y ábrela en <b>Safari</b>.</li>' +
+      '<li>Ahí toca <b>Iniciar juego</b>. Verás cómo agregarlo.</li></ol><p>Hazlo antes de empezar: las partidas hechas en Chrome se quedan en Chrome.</p>'
+  };
+
+  // The words of this visit: none in English, which the pages are written in
+  var WORDS = japanese ? JA : spanish ? ES : null, BUTTONS = japanese ? ON_BUTTONS : ON_BUTTONS_ES, OWN = japanese ? PIECES : PIECES_ES;
+
   var plain = function (text) { return text.replace(/\s+/g, ' ').trim(); };
   var missing = new Set(); // for tests: what a page asked for in vain
   function t(text) {
-    var out = text, key = japanese && text ? plain(String(text)) : '';
+    var out = text, key = WORDS && text ? plain(String(text)) : '';
     if (key) {
-      if (Object.hasOwn(JA, key)) out = JA[key];
+      if (Object.hasOwn(WORDS, key)) out = WORDS[key];
       else if (/[a-z]{2}/i.test(key)) missing.add(key);
     }
     for (var n = 1; n < arguments.length; n++) out = out.replaceAll('{' + (n - 1) + '}', arguments[n]);
     return out;
   }
 
-  // Puts what the page says as it was written into Japanese. A word of the menu is as wide as its data-ja says: the size
-  // of the letters and the length of the line, both in the units of its picture.
+  // Puts what the page says as it was written into the other language. A word of the menu is as wide as its data-ja or
+  // data-es says: the size of the letters and the length of the line, both in the units of its picture.
   function translate(root) {
-    for (var id in PIECES) if (document.getElementById(id)) document.getElementById(id).innerHTML = PIECES[id];
+    for (var id in OWN) if (document.getElementById(id)) document.getElementById(id).innerHTML = OWN[id];
     var walk = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, function (node) {
       return node.parentElement.closest('script, style, noscript, body [lang], .way') ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT;
     });
     for (var node; (node = walk.nextNode()); ) {
       var key = plain(node.data);
-      if (Object.hasOwn(JA, key)) node.data = JA[key];
+      // the blanks around it stay, for the word in bold beside it; Japanese has none
+      if (Object.hasOwn(WORDS, key)) node.data = japanese ? WORDS[key] : node.data.replace(/^(\s*)[^]*?(\s*)$/, function (all, before, after) { return before + WORDS[key] + after; });
       else if (/[a-z]{3}/i.test(key)) missing.add(key);
     }
     ['aria-label', 'title', 'placeholder', 'alt', 'data-needs'].forEach(function (name) {
       root.querySelectorAll('[' + name + ']').forEach(function (el) { el.setAttribute(name, t(el.getAttribute(name))); });
     });
-    root.querySelectorAll('[data-ja]').forEach(function (el) {
-      var size = el.dataset.ja.split(' ');
+    root.querySelectorAll('[data-' + language + ']').forEach(function (el) {
+      var size = el.dataset[language].split(' ');
       el.setAttribute('font-size', size[0]);
       el.setAttribute('textLength', size[1]);
     });
-    root.querySelectorAll('[data-ja-src]').forEach(function (el) { el.src = el.dataset.jaSrc; });
+    if (japanese) root.querySelectorAll('[data-ja-src]').forEach(function (el) { el.src = el.dataset.jaSrc; });
+    if (spanish) {
+      root.querySelectorAll('[data-es-href]').forEach(function (el) { el.href = el.dataset.esHref; });
+      root.querySelectorAll('[data-es-text]').forEach(function (el) { el.textContent = el.dataset.esText; });
+    }
     document.title = t(document.title);
   }
   document.documentElement.lang = language;
-  if (japanese) {
+  var redirecting = baked && language !== baked && document.documentElement.dataset.routes;
+  if (redirecting) location.replace((language === 'en' ? '/' : '/' + language + '/') + location.search);
+  else if (WORDS && baked !== language) {
     if (document.readyState === 'loading' && !document.body) document.addEventListener('DOMContentLoaded', function () { translate(document.body); });
     else translate(document.body);
   }
 
   window.gameWords = {
-    language: language, japanese: japanese, t: t, missing: missing,
-    button: function (word) { return japanese && ON_BUTTONS[word] || word; },
+    language: language, japanese: japanese, spanish: spanish, t: t, missing: missing,
+    button: function (word) { return WORDS && BUTTONS[word] || word; },
     // Sentences one after the other, and names in a row
     join: function (parts) { return parts.filter(Boolean).join(japanese ? '' : ' '); },
     list: function (names) {
-      return japanese || names.length < 2 ? names.join('、') : names.slice(0, -1).join(', ') + ' and ' + names[names.length - 1];
+      var last = names[names.length - 1];
+      if (japanese || names.length < 2) return names.join('、');
+      return names.slice(0, -1).join(', ') + (spanish ? /^h?i/i.test(last) ? ' e ' : ' y ' : ' and ') + last;
     },
     // For dates: the browser's own way of writing them, if it speaks this language
     locale: known(navigator.language || '') === language ? undefined : language,
@@ -377,7 +700,7 @@
       var all = kept();
       all.language = other;
       try { localStorage.setItem(STORE, JSON.stringify(all)); } catch (e) {}
-      if (once) history.replaceState(history.state, '', location.href.replace(/([?&])language=(en|ja)\b&?/, '$1'));
+      if (once) history.replaceState(history.state, '', location.href.replace(/([?&])language=(en|ja|es)\b&?/, '$1'));
     }
   };
 })();

@@ -1,0 +1,17 @@
+/* The Windows app's own words for its Spanish edition; the others are the Mac app's (eva2_mac/app/es.lproj/Localizable.strings). */
+/* These two are other words on Windows than on the Mac. */
+"Settings…" = "Ajustes…";
+"View" = "Ver";
+"Help" = "Ayuda";
+"Open Saves Folder" = "Abrir carpeta de partidas";
+"Open Folder" = "Abrir carpeta";
+"On" = "Sí";
+"Off" = "No";
+"Loading…" = "Cargando…";
+"The browser version and the apps for Android and the Mac take and make the same ZIP files." = "La versión del navegador y las apps para Android y Mac usan los mismos archivos ZIP.";
+"The disk has no room left. Make some, then save again." = "No queda espacio en el disco. Libera un poco y vuelve a guardar.";
+"The game’s files are damaged. Install it again." = "Los archivos del juego están dañados. Vuelve a instalarlo.";
+"The graphics could not be started. The game needs OpenGL 3.3; a newer driver from the maker of the graphics card brings it." = "No se pudieron iniciar los gráficos. El juego necesita OpenGL 3.3. Instala un controlador más reciente del fabricante de tu tarjeta gráfica.";
+"Windows has reset the graphics, and the game’s picture is lost with them. What you have saved is still there." = "Windows reinició los gráficos y se perdió la imagen del juego. Lo que guardaste sigue ahí.";
+"Download the new installer and open it. It takes the place of this version. Saves and settings are kept." = "Descarga el nuevo instalador y ábrelo. Reemplazará esta versión. Tus partidas y ajustes se conservan.";
+"Click a slot or use the arrow keys. %@ confirms, Esc cancels, Del deletes." = "Elige con clic o con las flechas. %@ acepta, Esc cancela, Supr borra.";

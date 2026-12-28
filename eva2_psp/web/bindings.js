@@ -141,11 +141,12 @@
   var MARKS = { '\u0300': 'grave', '\u0301': 'acute', '\u0302': 'hat', '\u0303': 'tilde', '\u0308': 'umlaut', '\u030a': 'ring', '\u030c': 'caron',
     '\u0327': 'cedilla' };
   var SIGNS = { '\u00b2': 'Squared', '\u00b4': 'Acute', '\u00a8': 'Umlaut', '\u00a7': 'Section', '\u00b0': 'Degree', '\u00c6': 'AE', '\u0152': 'OE', '\u00d8': 'O slash',
-    '\\': 'Backslash', '~': 'Tilde' }; // the game's font has a yen sign and a line above in these two places
+    '\u00a1': 'Inverted !', '\u00bf': 'Inverted ?', '\u00ba': 'Ordinal', '\u00ab': 'Guillemet', '\u00bd': 'Half', '\\': 'Backslash', '~': 'Tilde' }; // the game's font has a yen sign and a line above in these two places
   function plainName(code) {
     var printed = layout && layout.get(code), name = printed ? printed.toUpperCase() : named(code), parts = name.normalize('NFD');
     if (/^[ -~]+$/.test(name)) return SIGNS[name] || name;
     if (/^Digit/.test(code)) return named(code);
+    if (gameWords.spanish && /^[ÁÉÍÓÚÑ¿¡]$/.test(name)) return name;
     if (/^[A-Z].$/.test(parts) && MARKS[parts[1]]) return parts[0] + ' ' + MARKS[parts[1]];
     return SIGNS[name] || named(code);
   }
@@ -373,13 +374,18 @@
       var code = keyOf('fullscreen', 'KeyF'), key = document.createElement('b');
       key.textContent = code ? label(code) : 'Esc';
       if (gameWords.japanese) el.replaceChildren(key, code ? 'を押すとフルスクリーンを解除します' : 'を長押しするとフルスクリーンを解除します');
+      else if (gameWords.spanish) el.replaceChildren(code ? 'Pulsa ' : 'Mantén pulsada ', key, ' para salir de pantalla completa');
       else el.replaceChildren(code ? 'Press ' : 'Hold ', key, ' to exit fullscreen');
     },
     // What an input is called in a text inside the game, which shows plain letters only. Twelve letters at most; the
-    // longest name that fits in is WIDEST in tools/font_spacing.py.
+    // longest name that fits in is WIDEST in tools/font_spacing.py. Its font has a letter in the place of some signs: ñ in
+    // that of |, and in Spanish the accented ones in many more (tools/spanish_letters.py). Such a sign is shown in the
+    // double width that Japanese text has, and a Spanish letter as itself; controls.js puts both in the game's code.
     spell: function (code) {
       if (!code) return '';
-      return (SPOKEN[code] || plainName(code)).slice(0, 12);
+      var name = SPOKEN[code] || plainName(code);
+      if ((gameWords.spanish ? /^[`^_{}|@#<>[\]=]$/ : /^\|$/).test(name)) return String.fromCharCode(name.charCodeAt(0) + 0xfee0);
+      return name.slice(0, 12);
     },
     onchange: function (work) { listeners.push(work); }
   };

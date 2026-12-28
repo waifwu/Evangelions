@@ -27,15 +27,22 @@ std::string narrow(std::wstring_view text) {
 // ---- Words ----
 
 namespace {
-const std::unordered_map<std::string_view, const char *> kJapanese = {
+// Of the words that are not English an edition only has its own.
+#ifdef EVA2_SPANISH
+#define WORDS(english, japanese, spanish) {english, spanish},
+#else
+#define WORDS(english, japanese, spanish) {english, japanese},
+#endif
+const std::unordered_map<std::string_view, const char *> kWords = {
 #include "words.inc" // tools/make_words.py
 };
+#undef WORDS
 } // namespace
 
 std::wstring t(const std::string &english, std::initializer_list<std::wstring> parts) {
     std::string_view words = english;
-    if (language::now() == 1)
-        if (const auto it = kJapanese.find(english); it != kJapanese.end()) words = it->second;
+    if (language::now() != 0)
+        if (const auto it = kWords.find(english); it != kWords.end()) words = it->second;
     const std::wstring from = wide(words);
     if (parts.size() == 0) return from;
     std::wstring out;
@@ -60,6 +67,9 @@ std::wstring t(const std::string &english, std::initializer_list<std::wstring> p
 
 namespace language {
 const wchar_t *const kNames[2] = {L"English", L"日本語"};
+#ifdef EVA2_SPANISH
+void choose(int) {} // there is no other one
+#else
 namespace {
 int of_windows() { return PRIMARYLANGID(GetUserDefaultUILanguage()) == LANG_JAPANESE ? 1 : 0; }
 } // namespace
@@ -72,6 +82,21 @@ int now() {
 }
 // What Windows would choose by itself is not kept, so that the game still follows Windows.
 void choose(int number) { store::put("language", number == of_windows() ? "" : number == 1 ? "ja" : "en"); }
+#endif
+std::wstring list(const std::vector<std::wstring> &names) {
+    std::wstring out;
+    for (std::size_t i = 0; i < names.size(); ++i) {
+        const std::wstring &one = names[i];
+        if (now() == 1) out += (i > 0 ? L"、「" : L"「") + one + L"」";
+        else if (i == 0 || i + 1 < names.size()) out += (i == 0 ? L"" : L", ") + one;
+        else {
+            // The Spanish "y" becomes "e" before a word that begins with its sound.
+            const bool e = one.starts_with(L"I") || one.starts_with(L"i") || one.starts_with(L"Hi") || one.starts_with(L"hi");
+            out += (now() == 2 ? e ? L" e " : L" y " : L" and ") + one;
+        }
+    }
+    return out;
+}
 } // namespace language
 
 // ---- Later and elsewhere ----

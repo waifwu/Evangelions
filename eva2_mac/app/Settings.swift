@@ -81,8 +81,10 @@ private struct GameSettings: View {
 
     var body: some View {
         Form {
-            Section {
-                Picker("Language", selection: Binding(get: { Language.now }, set: speak)) { ForEach(Language.all, id: \.0) { Text($0.1).tag($0.0) } }
+            if Language.canChange {
+                Section {
+                    Picker("Language", selection: Binding(get: { Language.now }, set: speak)) { ForEach(Language.all, id: \.0) { Text($0.1).tag($0.0) } }
+                }
             }
             Section("Picture and sound") {
                 Picker("Picture size", selection: $settings.scale) { ForEach(Settings.sizes, id: \.0) { Text(settings.name($0)).tag($0.0) } }
@@ -122,10 +124,7 @@ private final class Taking: ObservableObject {
         sayEnd = end
         DispatchQueue.main.asyncAfter(deadline: .now() + 6, execute: end)
     }
-    private func names(_ all: [Bindings.Action]) -> String {
-        if Language.now == 1 { return all.map { "「\($0.name)」" }.joined(separator: "、") }
-        return all.count < 2 ? all.first?.name ?? "" : all.dropLast().map(\.name).joined(separator: ", ") + " and " + all.last!.name
-    }
+    private func names(_ all: [Bindings.Action]) -> String { Language.list(all.map(\.name)) }
     private func without(_ all: [Bindings.Action]) -> String {
         let none = all.filter { bindings.codes($0.id).isEmpty }
         return none.isEmpty ? "" : " " + t("Nothing is set for %@ now.", names(none))

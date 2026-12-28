@@ -1,0 +1,17 @@
+# To settle once all batches are in
+- 同時荷重攻撃: d00 "ataque simultáneo", d10 "ataque de carga simultánea" -> one of them everywhere
+- d10 quotes menu names (Estado, Relaciones, Info secreta, Tutorial, Opciones, Volver al título, Guardar datos, Sentarse a comer, Sentarse a la mesa, Comer, Sentarse, Hablar con Misato, Ponerse en guardia, Apuntar): compare with pt/pl
+- d10 battle reports N000-N014 are sentences over several lines: read them joined
+- enfad- -> enoj- (d13, d07, pt1, pl0)
+- minors rule: look through all batches for lines about 14-year-olds that slipped through
+- 102672 caption, recall sentence pt0 with pm
+- d01 quotes battle commands, compare with pt4: Ver el mapa completo, Conectar/Cortar cable umbilical, Equipar arma, Charlar para distraerse, Desplegar Unidad 01, Armar Unidad 01, Plan listo, continuar, Dar órdenes al piloto
+- ダミーシステム: d06 "sistema Dummy", d01 "Dummy System"; 神経接続: d06 "conexiones nerviosas", d01 "conexión neural"; 兵装ビル: d00 "edificio de armamento", d01 "edificio armado"; 凍結: d06 "congelar", d01 "inmovilización"
+- d19: 226 numbers left out on purpose (IM0078 from 14718, IM0100, single lines of IM0091/IM0092). They get neutral lines, made by work/es/neutral.py; never a real translation. Look at the labels of these commands in pl/pt too.
+- Terms to unify: sistema Dummy; plugsuit; edificio de armamento; ataque simultáneo; conexiones nerviosas; Segunda Rama (第２支部), sede estadounidense/alemana (支部 of a country); la serie Eva; mar de Dirac; SEELE's シナリオ = guion
+- 神経接続 -> conexión neural (pt4 menu, d00, d01); change d05, d06, d10
+- pilot value AT: tutorials/lessons "AT", menus/items "A.T.": settle
+- g01 34318, 34319, 34339: ○/△ as plain signs, English has %1i/%4i: put the codes in the build
+- アダムの分身: 654 "álter ego de Adán" -> el otro yo de Adán
+- 呆れた: d21 "no da crédito", d19/d27 for Pen Pen differ: fine
+- d17/d18 $o in quotes: both have quotes

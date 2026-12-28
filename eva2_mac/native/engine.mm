@@ -14,6 +14,7 @@
 
 #include "frame_pacer.hpp"
 #include "ge_gl.hpp"
+#include "hd_font.hpp"
 #include "hd_textures.hpp"
 #include "kernel.hpp"
 
@@ -646,14 +647,16 @@ void apply(const Eva2Settings &settings) {
     show_again();
 }
 
-void game_thread(const std::string &data, const std::string &memory_stick, bool japanese, const Eva2Settings &settings) {
+void game_thread(const std::string &data, const std::string &memory_stick, int language, const Eva2Settings &settings) {
     CFRunLoopSourceContext context{};
     context.perform = work_off;
     g.wake = CFRunLoopSourceCreate(nullptr, 0, &context);
     CFRunLoopAddSource(CFRunLoopGetCurrent(), g.wake, kCFRunLoopCommonModes);
     g.began = now_ms();
     std::string wrong;
-    set_japanese(japanese);
+    set_language(language);
+    pspweb::hd_font().spanish(language == 2);
+    pspweb::hd_textures().spanish(language == 2);
     try {
         if (!set_data(data) || !load(memory_stick)) wrong = "The game’s files in the app are damaged. Put the app back from where you got it.";
     } catch (const std::exception &e) {
@@ -723,7 +726,7 @@ const Guest &guest_for_tests() { return g.guest; } // tests/peek.mm
 
 using namespace eva2;
 
-void eva2_start(Eva2Host host, const char *data, const char *memory_stick, bool japanese, Eva2Settings settings) {
+void eva2_start(Eva2Host host, const char *data, const char *memory_stick, int language, Eva2Settings settings) {
     g.host = host;
     // Each file of the game stays open once it was read, and an app may have 256 to begin with.
     rlimit files{};
@@ -731,7 +734,7 @@ void eva2_start(Eva2Host host, const char *data, const char *memory_stick, bool 
         files.rlim_cur = std::min<rlim_t>(files.rlim_max, 8192);
         setrlimit(RLIMIT_NOFILE, &files);
     }
-    static Thread thread("eva2 game", [=, data = std::string(data), stick = std::string(memory_stick)] { game_thread(data, stick, japanese, settings); }, 32u << 20u);
+    static Thread thread("eva2 game", [=, data = std::string(data), stick = std::string(memory_stick)] { game_thread(data, stick, language, settings); }, 32u << 20u);
 }
 
 void *eva2_refresh_target(void) {

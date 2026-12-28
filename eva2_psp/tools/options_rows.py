@@ -5,7 +5,7 @@
     python3 -I tools/options_rows.py <program>        what a program has of it
 
 The game's screen has four rows (game speed, portraits, voices, directional buttons) and "Exit Options".  This puts more
-between them: ROWS below, with their texts in both languages.  The page or app says which of them it has and what they
+between them: ROWS below, with their texts in the three languages.  The page or app says which of them it has and what they
 stand at, and is told what the player chooses, through a few words of memory below the program (eva2_android/native/options.hpp and web/options.js).
 Where nothing says so, the screen is the game's own again.
 
@@ -17,6 +17,9 @@ movements; the two calls of the loop and the places that fill the two wheels (in
 texts lie over five routines of the mathematics library that nothing calls (0x18763c..0x1880d4).
 """
 import os, struct, subprocess, sys
+sys.dont_write_bytecode = True
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import spanish_letters
 
 OFF = 0x80
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -29,29 +32,46 @@ JAL = 0x0c000000
 # The order is the number the page and the apps know a row by: name, help, values.  A name or value has at most 24 bytes,
 # a help text two lines.
 SIZES = ('480x272', '960x544', '1440x816', '1920x1088')
-ON, ON_J = ('Off', 'On'), ('オフ', 'オン')
+ON, ON_J, ON_S = ('Off', 'On'), ('オフ', 'オン'), ('No', 'Sí')
+LANGUAGES = ('English', '日本語', 'Español')              # the ñ has the place of | in all three programs (tools/spanish_letters.py)
+# The programs count only the first two: Spanish is an app of its own, which has no such row.  The page has all three and
+# raises the number itself (LANGUAGES in web/options.js), at TEXTS + 12: rows[0] is always at the start.
+IN_APPS = 2
 ROWS = (
-    ('language', ('Language', 'Sets the language of the game.\nThe game starts again.', ('English', '日本語')),
-     ('言語', 'ゲームの言語を設定します。\nゲームは最初から始まります。', ('English', '日本語'))),
+    ('language', ('Language', 'Sets the language of the game.\nThe game starts again.', LANGUAGES),
+     ('言語', 'ゲームの言語を設定します。\nゲームは最初から始まります。', LANGUAGES),
+     ('Idioma', 'Elige el idioma del juego.\nEl juego empieza de nuevo.', LANGUAGES)),
     ('size', ('Picture Size', 'Sets how sharp the picture is.\nA smaller size is easier on the device.', SIZES),
-     ('画面サイズ', '画面の細かさを設定します。\n小さいほど動作が軽くなります。', SIZES)),
+     ('画面サイズ', '画面の細かさを設定します。\n小さいほど動作が軽くなります。', SIZES),
+     ('Tamaño de imagen', 'Elige la nitidez de la imagen.\nUna más pequeña exige menos al equipo.', SIZES)),
     ('size_auto', ('Picture Size', 'Sets how sharp the picture is.\nA smaller size is easier on the device.', ('Automatic',) + SIZES),
-     ('画面サイズ', '画面の細かさを設定します。\n小さいほど動作が軽くなります。', ('自動',) + SIZES)),
+     ('画面サイズ', '画面の細かさを設定します。\n小さいほど動作が軽くなります。', ('自動',) + SIZES),
+     ('Tamaño de imagen', 'Elige la nitidez de la imagen.\nUna más pequeña exige menos al equipo.', ('Automático',) + SIZES)),
     ('rate', ('Frame Rate', '60 FPS: everything moves more smoothly.\nOriginal: as the game draws it.', ('60 FPS', 'Original')),
-     ('フレームレート', '60 FPS：動きがなめらかになります。\nオリジナル：元のゲームのままです。', ('60 FPS', 'オリジナル'))),
-    ('full', ('Full Screen', 'Fills the whole screen with the game.', ON), ('全画面表示', 'ゲームを画面全体に表示します。', ON_J)),
-    ('sound', ('Sound', 'Turns all sound on or off.', ON), ('サウンド', 'すべての音の有無を設定します。', ON_J)),
-    ('speed', ('Show Speed', 'Shows how fast the game is running.', ON), ('速度表示', 'ゲームの動作速度を表示します。', ON_J)),
-    ('controls', ('Controls', 'Opens the settings for keys and buttons.', ('Open',)), ('操作設定', 'キーやボタンの設定を開きます。', ('開く',))),
+     ('フレームレート', '60 FPS：動きがなめらかになります。\nオリジナル：元のゲームのままです。', ('60 FPS', 'オリジナル')),
+     ('Fluidez', '60 FPS: todo se mueve con más suavidad.\nOriginal: tal como lo dibuja el juego.', ('60 FPS', 'Original'))),
+    ('full', ('Full Screen', 'Fills the whole screen with the game.', ON), ('全画面表示', 'ゲームを画面全体に表示します。', ON_J),
+     ('Pantalla completa', 'Muestra el juego en toda la pantalla.', ON_S)),
+    ('sound', ('Sound', 'Turns all sound on or off.', ON), ('サウンド', 'すべての音の有無を設定します。', ON_J),
+     ('Sonido', 'Activa o desactiva todo el sonido.', ON_S)),
+    ('speed', ('Show Speed', 'Shows how fast the game is running.', ON), ('速度表示', 'ゲームの動作速度を表示します。', ON_J),
+     ('Ver velocidad', 'Muestra a qué velocidad va el juego.', ON_S)),
+    ('controls', ('Controls', 'Opens the settings for keys and buttons.', ('Open',)), ('操作設定', 'キーやボタンの設定を開きます。', ('開く',)),
+     ('Controles', 'Abre los ajustes de teclas y botones.', ('Abrir',))),
     ('export', ('Export Saves', 'Makes a ZIP file with all your saves.', ('Make ZIP',)),
-     ('セーブの書き出し', 'すべてのセーブデータを\nZIPファイルに書き出します。', ('書き出す',))),
+     ('セーブの書き出し', 'すべてのセーブデータを\nZIPファイルに書き出します。', ('書き出す',)),
+     ('Exportar partidas', 'Crea un ZIP con todas tus partidas.', ('Crear ZIP',))),
     ('import', ('Import Saves', 'Adds the saves from a ZIP file.', ('Choose ZIP',)),
-     ('セーブの読み込み', 'ZIPファイルから\nセーブデータを読み込みます。', ('読み込む',))),
-    ('folder', ('Saves Folder', 'Shows your saves in the Finder.', ('Show',)), ('セーブフォルダ', 'セーブデータをFinderで表示します。', ('表示',))),
+     ('セーブの読み込み', 'ZIPファイルから\nセーブデータを読み込みます。', ('読み込む',)),
+     ('Importar partidas', 'Añade las partidas de un archivo ZIP.', ('Elegir ZIP',))),
+    ('folder', ('Saves Folder', 'Shows your saves in the Finder.', ('Show',)), ('セーブフォルダ', 'セーブデータをFinderで表示します。', ('表示',)),
+     ('Carpeta de partidas', 'Muestra tus partidas en el Finder.', ('Mostrar',))),
     ('update', ('Check for Updates', 'Asks GitHub whether there is a newer version.', ('Check',)),
-     ('アップデート確認', '新しいバージョンがあるか\nGitHubで確認します。', ('確認',))),
+     ('アップデート確認', '新しいバージョンがあるか\nGitHubで確認します。', ('確認',)),
+     ('Buscar novedades', 'Pregunta en GitHub si hay una versión nueva.', ('Buscar',))),
     ('title', ('Back to Title', 'Goes back to the title screen.\nWhat you have not saved is lost.', ('Leave',)),
-     ('タイトルに戻る', 'タイトル画面に戻ります。\nセーブしていない内容は失われます。', ('戻る',))),
+     ('タイトルに戻る', 'タイトル画面に戻ります。\nセーブしていない内容は失われます。', ('戻る',)),
+     ('Volver al título', 'Vuelve a la pantalla de título.\nSe pierde lo que no hayas guardado.', ('Salir',))),
 )
 
 GAME = dict(half=0x15b48, pressed=0x5cb50, held=0x5cac8, sound=0x518c, frame=0x6e33c, frames=0x6e4d0, new_names=0x176584,
@@ -95,16 +115,16 @@ def read_object():
     return words, fixes, {text(table[6], n): v for n, v, _, kind, _, home in symbols if home == code and kind & 15 == 2}
 
 
-def tables(japanese):
+def tables(language):
     """-> (bytes for TEXTS on, where rows[] is, [places in it that hold an address])"""
-    chosen = [r[2 if japanese else 1] for r in ROWS]
+    chosen = [r[1 + language] for r in ROWS]            # 0 English, 1 Japanese, 2 Spanish
     values = sum(len(r[2]) for r in chosen)
     texts_at = TEXTS + 16 * len(chosen) + 4 * values
     heap, seen, out, lists, words = b'', {}, [], [], []
 
     def put(text, most):
         nonlocal heap
-        data = text.encode('cp932')
+        data = spanish_letters.encode(text)
         assert len(data) <= most and '%' not in text, text
         if data not in seen:
             seen[data] = texts_at + len(heap)
@@ -113,8 +133,8 @@ def tables(japanese):
 
     for name, about, row in chosen:
         lines = about.split('\n')
-        assert len(lines) <= 2 and all(len(line.encode('cp932')) <= 46 for line in lines), about
-        out += [put(name, 24), put(about + '\n', 100), TEXTS + 16 * len(chosen) + 4 * len(lists), len(row)]
+        assert len(lines) <= 2 and all(len(spanish_letters.encode(line)) <= 46 for line in lines), about
+        out += [put(name, 24), put(about + '\n', 100), TEXTS + 16 * len(chosen) + 4 * len(lists), IN_APPS if row is LANGUAGES else len(row)]
         lists += [put(v, 24) for v in row]
     words = [k for k in range(4 * len(chosen)) if k % 4 != 3] + [4 * len(chosen) + k for k in range(values)]
     data = struct.pack('<%dI' % (len(out) + len(lists)), *out, *lists) + heap
@@ -125,7 +145,7 @@ def tables(japanese):
 def link(japanese):
     """-> ([(place, bytes)], [(place, relocation type)], {name: address})"""
     words, fixes, names = read_object()
-    data, rows, pointers = tables(japanese)
+    data, rows, pointers = tables(int(japanese))
     # The object is one piece; it goes into the first room as far as it fits, at the end of a routine, and on in the second.
     ends = sorted(names.values()) + [4 * len(words)]
     cut = max(e for e in ends if e <= LOOP_END - LOOP)
@@ -195,6 +215,7 @@ def patch(b, table, count, japanese):
         b[s + OFF:e + OFF] = bytes(e - s)
     for at, data in pieces:
         b[at + OFF:at + OFF + len(data)] = data
+    spanish_letters.put_n(b)                                # for "Español" among the languages
 
 
 def main(argv):

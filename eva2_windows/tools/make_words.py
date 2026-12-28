@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""The Japanese words for common.cpp: make_words.py <words.inc>. It stops when one that the app uses has none."""
+"""The Japanese and Spanish words for common.cpp: make_words.py <words.inc>. It stops when one that the app uses has none."""
 import json, re, sys
 from pathlib import Path
 
@@ -10,7 +10,7 @@ def strings(path):
     source = re.sub(r'/\*.*?\*/', '', path.read_text(), flags=re.S)
     return {json.loads(f'"{a}"'): json.loads(f'"{b}"') for a, b in re.findall(text + r'\s*=\s*' + text + r'\s*;', source)}
 
-words = strings(here.parent / 'eva2_mac/app/ja.lproj/Localizable.strings') | strings(here / 'app/ja.strings')
+tables = {name: strings(here.parent / f'eva2_mac/app/{code}.lproj/Localizable.strings') | strings(here / f'app/{code}.strings') for name, code in (('Japanese', 'ja'), ('Spanish', 'es'))}
 used = {}
 for path in sorted((here / 'app').glob('*.cpp')) + [here / 'native/engine.cpp']:
     source = path.read_text()
@@ -37,13 +37,16 @@ for path in sorted((here / 'app').glob('*.cpp')) + [here / 'native/engine.cpp']:
     for one in found:
         used.setdefault(json.loads(f'"{one}"'), path.name)
 skip = {'', 'save', 'delete', 'ja', 'en', 'confirm', 'Enter', 'Shift', 'Ctrl', 'Page up', 'Page down'}  # not words, or the same on a Japanese keyboard
-missing = [k for k in used if k not in words and k not in skip]
-for k in missing:
-    print(f'make_words.py: no Japanese for "{k}" of {used[k]}', file=sys.stderr)
-wrong = [k for k in words if sorted(re.findall(r'%(?:\d\$)?[@d]', k)) != sorted(re.findall(r'%(?:\d\$)?[@d]', words[k]))]
-for k in wrong:
-    print(f'make_words.py: other parts in "{k}"', file=sys.stderr)
-if missing or wrong:
+bad = False
+for name, words in tables.items():
+    missing = [k for k in used if k not in words and k not in skip]
+    for k in missing:
+        print(f'make_words.py: no {name} for "{k}" of {used[k]}', file=sys.stderr)
+    wrong = [k for k in words if sorted(re.findall(r'%(?:\d\$)?[@d]', k)) != sorted(re.findall(r'%(?:\d\$)?[@d]', words[k]))]
+    for k in wrong:
+        print(f'make_words.py: other parts in the {name} of "{k}"', file=sys.stderr)
+    bad = bad or bool(missing or wrong)
+if bad:
     sys.exit(1)
 quote = lambda s: json.dumps(s, ensure_ascii=False)
-Path(sys.argv[1]).write_text(''.join(f'{{{quote(k)}, {quote(words[k])}}},\n' for k in used if k in words))
+Path(sys.argv[1]).write_text(''.join(f'WORDS({", ".join(quote(one) for one in (k, *(words[k] for words in tables.values())))})\n' for k in used if all(k in words for words in tables.values())))

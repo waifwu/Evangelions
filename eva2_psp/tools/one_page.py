@@ -25,8 +25,8 @@ def split(page):
 def join(title, game):
     if title.count(EMPTY) != 1:
         sys.exit('one_page: the title page needs %s once' % EMPTY)
-    # These tags mean nothing inside a template, and there is to be only one end of the page.
-    game = re.sub(r'<!doctype ?html[^>]*>|</?(?:html|head|body)(?:\s[^>]*)?>', '', game, flags=re.I)
+    # These tags mean nothing inside a template, and there is to be only one end of the page (and one <title>).
+    game = re.sub(r'<!doctype ?html[^>]*>|</?(?:html|head|body)(?:\s[^>]*)?>|<title>.*?</title>', '', game, flags=re.I | re.S)
     if '<template' in game:
         sys.exit('one_page: a template in the page of the game would end the one around it')
     return title.replace(EMPTY, START + game + END)

@@ -1,6 +1,14 @@
 #include <windows.h>
 #include "version.h"
 
+#ifdef EVA2_SPANISH // edition::kName in common.hpp; \x00F1 is the letter with the tilde
+#define NAME L"Evangelion 2 Espa\x00F1ol"
+#define FILE_NAME L"Evangelion 2 Espa\x00F1ol.exe"
+#else
+#define NAME "Evangelion 2"
+#define FILE_NAME "Evangelion 2.exe"
+#endif
+
 1 ICON "AppIcon.ico"
 1 RT_MANIFEST "app.manifest"
 
@@ -12,11 +20,11 @@ FILETYPE VFT_APP
 {
     BLOCK "StringFileInfo" {
         BLOCK "040904B0" {
-            VALUE "FileDescription", "Evangelion 2"
-            VALUE "ProductName", "Evangelion 2"
+            VALUE "FileDescription", NAME
+            VALUE "ProductName", NAME
             VALUE "FileVersion", EVA2_VERSION
             VALUE "ProductVersion", EVA2_VERSION
-            VALUE "OriginalFilename", "Evangelion 2.exe"
+            VALUE "OriginalFilename", FILE_NAME
         }
     }
     BLOCK "VarFileInfo" { VALUE "Translation", 0x409, 1200 }

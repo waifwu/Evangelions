@@ -7,11 +7,17 @@ enum KeyArt {
     private struct Lines {
         var lines: [String], size: Double, width: Double
     }
-    // Buttons in front of a word: the piece of a numbered sheet, where its word is (from .. to), and the middle of the word
+    // Buttons in front of a word: the piece of a numbered sheet, where its word is (from .. to), and the middle of the word.
+    // The Spanish words are others: OBJETOS, ESTADO, TOMAR, CANASTA, DEVOLVER, ESTANTE.
     private static let labels: [(sheet: Int32, key: Int, x: Double, y: Double, w: Double, from: Double, to: Double, mid: Double)] = [
-        (1, 0, 128, 88, 96, 19.5, 63, 10), (1, 0, 128, 108, 96, 20, 76.25, 9.5), (2, 0, 0, 24, 92, 21, 56.75, 10),
-        (2, 3, 92, 24, 92, 21.75, 73, 10), (2, 0, 0, 48, 92, 20.75, 72, 8.5), (2, 3, 92, 48, 92, 23, 60, 8.5)
+        (1, 0, 128, 88, 96, 19.5, ends[0], 10), (1, 0, 128, 108, 96, 20, ends[1], 9.5), (2, 0, 0, 24, 92, 21, ends[2], 10),
+        (2, 3, 92, 24, 92, 21.75, ends[3], 10), (2, 0, 0, 48, 92, 20.75, ends[4], 8.5), (2, 3, 92, 48, 92, 23, ends[5], 8.5)
     ]
+#if SPANISH
+    private static let ends = [85, 78, 67.75, 79, 72, 79]
+#else
+    private static let ends = [63, 76.25, 56.75, 73, 72, 60]
+#endif
     private static let labelHeight = 20.0, left = 2.5, gap = 1.5
     private static let sign = (w: 40.0, h: 16.0, room: 30.0)
 

@@ -16,6 +16,7 @@
 
 #include "frame_pacer.hpp"
 #include "ge_gl.hpp"
+#include "hd_font.hpp"
 #include "hd_textures.hpp"
 #include "kernel.hpp"
 
@@ -570,10 +571,12 @@ void apply(const Eva2Settings &settings) {
     show_again();
 }
 
-void game_thread(const std::string &data, const std::string &memory_stick, bool japanese, const Eva2Settings &settings) {
+void game_thread(const std::string &data, const std::string &memory_stick, int language, const Eva2Settings &settings) {
     g.began = now_ms();
     std::string wrong;
-    set_japanese(japanese);
+    set_language(language);
+    pspweb::hd_font().spanish(language == 2);
+    pspweb::hd_textures().spanish(language == 2);
     try {
         if (!set_data(data) || !load(memory_stick)) wrong = "The game’s files are damaged. Install it again.";
     } catch (const std::exception &e) {
@@ -638,10 +641,10 @@ const Guest &guest_for_tests() { return g.guest; } // tests/peek.cpp
 
 using namespace eva2;
 
-void eva2_start(Eva2Host host, const char *data, const char *memory_stick, bool japanese, Eva2Settings settings, void *window) {
+void eva2_start(Eva2Host host, const char *data, const char *memory_stick, int language, Eva2Settings settings, void *window) {
     g.host = host;
     g.window = window;
-    static Thread thread("eva2 game", [=, data = std::string(data), stick = std::string(memory_stick)] { game_thread(data, stick, japanese, settings); }, 32u << 20u);
+    static Thread thread("eva2 game", [=, data = std::string(data), stick = std::string(memory_stick)] { game_thread(data, stick, language, settings); }, 32u << 20u);
 }
 
 void eva2_resized(void) { post([] { show_again(); }); }

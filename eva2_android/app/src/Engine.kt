@@ -31,10 +31,11 @@ object Engine {
 
     init { System.loadLibrary("eva2") }
 
-    fun begin(data: String, memoryStick: String, japanese: Boolean, settings: FloatArray) {
+    /** [language]: [Words.language] */
+    fun begin(data: String, memoryStick: String, language: Int, settings: FloatArray) {
         if (started) return
         started = true
-        start(data, memoryStick, japanese, settings)
+        start(data, memoryStick, language, settings)
     }
     /** The rows that the game's Options show, and what holds in each */
     fun options(holds: Map<Row, Int>) = options(holds.keys.sumOf { 1 shl it.ordinal }, IntArray(Row.entries.size) { holds[Row.entries[it]] ?: 0 })
@@ -50,7 +51,7 @@ object Engine {
         choose(place)
     }
 
-    private external fun start(data: String, memoryStick: String, japanese: Boolean, settings: FloatArray)
+    private external fun start(data: String, memoryStick: String, language: Int, settings: FloatArray)
     /** Without a surface it comes back once nothing draws on the one before. */
     external fun window(surface: Surface?)
     external fun place(density: Float, screen: FloatArray)

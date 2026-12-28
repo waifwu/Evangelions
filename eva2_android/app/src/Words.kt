@@ -1,43 +1,64 @@
 package eva2.app
 
 import android.content.Context
+import android.content.pm.PackageManager
 import android.os.LocaleList
 import java.util.Locale
 
 /**
- * The language of the game and of the app: English or Japanese. It is the first of the phone's languages that is one of the
- * two, unless the player chose one, in the settings or in the game's own Options. The app is written in English; what it
- * says in Japanese is all here, in the words of web/words.js.
+ * The language of the game and of the app. There are two editions of the app, made of the same source (tools/build_apk.sh). The
+ * ordinary one has English and Japanese: the first of the phone's languages that is one of the two, unless the player chose one,
+ * in the settings or in the game's own Options. The Spanish one is an app of its own, which has nothing else and so no choice.
+ * The app is written in English; what it says in the others is all here, in the words of web/words.js.
  */
 object Words {
-    var japanese = false
+    /** By its number in native/platform_files.hpp: 0 English, 1 Japanese, 2 Spanish */
+    var language = 0
         private set
+    val japanese get() = language == 1
+    /** Whether this is the Spanish edition. Everything that is different there asks this. */
+    val spanish get() = language == 2
 
     fun load(context: Context) {
-        val phone = context.resources.configuration.locales
-        val first = (0 until phone.size()).map { phone[it].language }.firstOrNull { it == "ja" || it == "en" }
-        japanese = (kept(context).getString("language", null) ?: first) == "ja"
+        val phone = context.resources.configuration.locales.let { all -> (0 until all.size()).map { all[it] } }
+        if (edition(context) == "es") {
+            language = 2
+            // Dates: as in the player's own country, if the phone knows it
+            if (Locale.getDefault().language != "es") LocaleList.setDefault(LocaleList(phone.firstOrNull { it.language == "es" } ?: Locale.forLanguageTag("es-MX")))
+            return
+        }
+        val first = phone.map { it.language }.firstOrNull { it == "ja" || it == "en" }
+        val chosen = kept(context).getString("language", null)?.takeIf { it == "ja" || it == "en" }
+        language = if ((chosen ?: first) == "ja") 1 else 0
         // Dates, and which country's shape a Chinese character has
         if (japanese != (Locale.getDefault().language == "ja")) LocaleList.setDefault(LocaleList(if (japanese) Locale.JAPAN else Locale.US))
     }
+    /** The one mark by which the app knows its edition: "es", or nothing in the ordinary one (the meta-data in AndroidManifest.xml, from res or res-es) */
+    private fun edition(context: Context) =
+        context.packageManager.getApplicationInfo(context.packageName, PackageManager.GET_META_DATA).metaData?.getString("eva2.edition")
     /** For the next start of the app, which comes right after it: so it is written at once. */
     fun choose(context: Context, japanese: Boolean) = kept(context).edit().putString("language", if (japanese) "ja" else "en").commit()
     private fun kept(context: Context) = context.getSharedPreferences("settings", Context.MODE_PRIVATE)
 
     /** [text] in the player's language, with [values] in the places of {0}, {1} */
     fun t(text: String, vararg values: Any): String {
-        var out = if (japanese) JAPANESE[text] ?: text.also { missing += it } else text
+        val words = when (language) { 1 -> JAPANESE; 2 -> SPANISH; else -> null }
+        var out = if (words == null) text else words[text] ?: text.also { missing += it }
         values.forEachIndexed { n, value -> out = out.replace("{$n}", value.toString()) }
         return out
     }
     /** A word on a touch button. Some of them mean something else elsewhere. */
-    fun button(word: String) = if (japanese) BUTTONS[word] ?: word else word
+    fun button(word: String) = when (language) { 1 -> BUTTONS[word]; 2 -> BUTTONS_SPANISH[word]; else -> null } ?: word
     val missing = HashSet<String>() // for the test: what was asked for in vain
 
     private val BUTTONS = mapOf(
         "Start" to "スタート", "Press" to "押す", "Select" to "選択", "Menu" to "メニュー", "Skip" to "スキップ", "Next" to "次へ", "Back" to "戻る",
         "Attacks" to "攻撃", "Act" to "行動", "Map" to "地図", "Details" to "詳細", "Exit" to "終了", "Plan" to "作戦", "To UN" to "国連軍", "To Eva" to "エヴァ",
         "Items" to "アイテム", "Status" to "ステータス", "Go" to "行く", "Take" to "取る", "Basket" to "カゴ", "Return" to "戻す", "Shelf" to "棚", "OK" to "決定", "Move" to "移動")
+    private val BUTTONS_SPANISH = mapOf(
+        "Start" to "Iniciar", "Press" to "Presiona", "Select" to "Elegir", "Menu" to "Menú", "Skip" to "Saltar", "Next" to "Seguir", "Back" to "Volver",
+        "Attacks" to "Ataques", "Act" to "Actuar", "Map" to "Mapa", "Details" to "Detalles", "Exit" to "Salir", "Plan" to "Planear", "To UN" to "A la ONU", "To Eva" to "Al Eva",
+        "Items" to "Objetos", "Status" to "Estado", "Go" to "Ir", "Take" to "Tomar", "Basket" to "Canasta", "Return" to "Devolver", "Shelf" to "Estante", "OK" to "Aceptar", "Move" to "Mover")
 
     private val JAPANESE = mapOf(
         // Settings
@@ -171,6 +192,140 @@ object Words {
             "ブラウザでダウンロードします。ダウンロードしたファイルを開くと、上書きでインストールされます。セーブデータと設定は残ります。",
         "Download" to "ダウンロード",
         "Later" to "あとで"
+    )
+
+    private val SPANISH = mapOf(
+        // Settings
+        "Settings" to "Ajustes",
+        "PICTURE AND SOUND" to "IMAGEN Y SONIDO",
+        "Picture size" to "Tamaño de imagen",
+        "Automatic" to "Automático",
+        "480×272" to "480×272",
+        "960×544" to "960×544",
+        "1440×816" to "1440×816",
+        "1920×1088" to "1920×1088",
+        "Frame rate" to "Fluidez",
+        "60 a second" to "60 FPS",
+        "As the game draws it" to "Original",
+        "Sound" to "Sonido",
+        "On" to "Sí",
+        "Off" to "No",
+        "Speed" to "Ver velocidad",
+        "Shown" to "Sí",
+        "Hidden" to "No",
+        "TOUCH CONTROLS" to "CONTROLES TÁCTILES",
+        "Buttons" to "Botones",
+        "As needed" to "Los necesarios",
+        "Whole pad" to "Todos",
+        "None" to "Ninguno",
+        "Size" to "Tamaño",
+        "Small" to "Pequeño",
+        "Medium" to "Normal",
+        "Large" to "Grande",
+        "Visibility" to "Visibilidad",
+        "Faint" to "Baja",
+        "Strong" to "Alta",
+        "Walk with" to "Caminar con",
+        "Left thumb" to "Pulgar izquierdo",
+        "Right thumb" to "Pulgar derecho",
+        "Vibration" to "Vibración",
+        "HOW TO PLAY" to "CÓMO JUGAR",
+        "Choose" to "Elegir",
+        "Tap it" to "Toca lo que quieras",
+        "Next line" to "Siguiente frase",
+        "Tap anywhere" to "Toca en cualquier parte",
+        "Skip text" to "Saltar texto",
+        "Hold Skip" to "Mantén presionado Saltar",
+        "Walk" to "Caminar",
+        "Drag on the left, or tap the floor" to "Arrastra en el lado izquierdo o toca el piso",
+        "Drag on the right, or tap the floor" to "Arrastra en el lado derecho o toca el piso",
+        "Walk slowly" to "Caminar despacio",
+        "Drag only a little" to "Arrastra solo un poco",
+        "Talk to someone" to "Hablar con alguien",
+        "Tap them" to "Toca a esa persona",
+        "Scroll a list" to "Mover una lista",
+        "Drag it up or down" to "Arrástrala arriba o abajo",
+        "Next person in Status" to "Otra persona en Estado",
+        "Swipe left or right" to "Desliza a izquierda o derecha",
+        "Pulse check" to "Pulso",
+        "Tap the bar" to "Toca la barra",
+        "Tap" to "Toca",
+        "SAVES" to "PARTIDAS",
+        "Copies as a ZIP file" to "Copias en un archivo ZIP",
+        "Export" to "Exportar",
+        "Import" to "Importar",
+        "APP" to "APP",
+        "Language" to "Idioma",
+        "Version {0}" to "Versión {0}",
+        "Check for updates" to "Buscar actualizaciones",
+        "Keep playing" to "Seguir jugando",
+        "Back to title" to "Volver al título",
+
+        // Questions and messages
+        "OK" to "Aceptar",
+        "Yes" to "Sí",
+        "No" to "No",
+        "Cancel" to "Cancelar",
+        "Go back to the title screen?" to "¿Volver a la pantalla de título?",
+        "What you have not saved will be lost." to "Se perderá lo que no hayas guardado.",
+        "Go back" to "Volver",
+        "The game starts again in the other language." to "El juego empezará de nuevo en el otro idioma.",
+        "Start again" to "Empezar de nuevo",
+        "Not saved" to "No se guardó",
+        "The phone has no room left. Make some, then save again." to "El teléfono no tiene espacio libre. Libera un poco y vuelve a guardar.",
+        "The save could not be written. Try it again." to "No se pudo guardar la partida. Inténtalo de nuevo.",
+        "What was saved before is still there." to "Lo que guardaste antes sigue ahí.",
+        "The game has stopped" to "El juego se detuvo",
+        "It ended by itself." to "Se cerró de forma inesperada.",
+        "The game’s files in the app are damaged. Install it again." to "Los archivos del juego en la app están dañados. Vuelve a instalarla.",
+        "This phone has no OpenGL ES 3.0." to "Este teléfono no tiene OpenGL ES 3.0.",
+        "The phone has reset its graphics, and the game’s picture is lost with them. What you have saved is still there." to
+            "Los gráficos del teléfono se reiniciaron y se perdió la imagen del juego. Lo que guardaste sigue ahí.",
+
+        // Saves
+        "There is no saved data." to "No hay partidas guardadas.",
+        "Slot {0}" to "Espacio {0}",
+        "New save" to "Partida nueva",
+        "Save game" to "Guardar partida",
+        "Load game" to "Cargar partida",
+        "Delete saved data" to "Borrar partida",
+        "Save" to "Guardar",
+        "Load" to "Cargar",
+        "Delete" to "Borrar",
+        "Overwrite" to "Sobrescribir",
+        "One moment…" to "Un momento…",
+        "Delete this save?" to "¿Borrar esta partida?",
+        "Overwrite this save?" to "¿Sobrescribir esta partida?",
+        "It cannot be brought back." to "No podrás recuperarla.",
+        "There are no saves yet." to "Aún no hay partidas.",
+        "Exported 1 save." to "Se exportó 1 partida.",
+        "Exported {0} saves." to "Se exportaron {0} partidas.",
+        "No saves were found in that file." to "No hay partidas en ese archivo.",
+        "Imported 1 save." to "Se importó 1 partida.",
+        "Imported {0} saves." to "Se importaron {0} partidas.",
+        "The file cannot be written." to "No se puede escribir el archivo.",
+        "The file cannot be opened." to "No se puede abrir el archivo.",
+        "The save could not be written." to "No se pudo guardar la partida.",
+        "The phone has no room left." to "El teléfono no tiene espacio libre.",
+        "The file could not be used." to "No se pudo usar el archivo.",
+        "This is not a ZIP file." to "No es un archivo ZIP.",
+        "The ZIP file is damaged." to "El archivo ZIP está dañado.",
+        "The ZIP file is too large." to "El archivo ZIP es demasiado grande.",
+        "The ZIP file has a file name that is not allowed: {0}" to "El archivo ZIP contiene un nombre de archivo no permitido: {0}",
+        "The ZIP file is packed in a way that this app cannot read." to "El archivo ZIP usa un método de compresión no compatible.",
+
+        // Updates
+        "Could not check for updates." to "No se pudo comprobar si hay actualizaciones.",
+        "GitHub answered {0}." to "GitHub respondió {0}.",
+        "There is no connection." to "No hay conexión.",
+        "You have the newest version." to "Tienes la versión más reciente.",
+        "Version {0}." to "Versión {0}.",
+        "Version {0} is available." to "La versión {0} está disponible.",
+        "Version {0} is out. You can download it in Options." to "Ya salió la versión {0}. Puedes descargarla en Opciones.",
+        "The browser downloads it. Open the file then to install it over this one. Saves and settings are kept." to
+            "La descarga el navegador. Después abre el archivo para instalarla sobre esta. Se conservan las partidas y los ajustes.",
+        "Download" to "Descargar",
+        "Later" to "Más tarde"
     )
 }
 

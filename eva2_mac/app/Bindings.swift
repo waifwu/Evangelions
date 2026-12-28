@@ -159,17 +159,31 @@ final class Bindings: ObservableObject {
     private static let marks: [Unicode.Scalar: String] = ["\u{300}": "grave", "\u{301}": "acute", "\u{302}": "hat", "\u{303}": "tilde", "\u{308}": "umlaut", "\u{30a}": "ring",
                                                           "\u{30c}": "caron", "\u{327}": "cedilla"]
     private static let signs = ["\u{b2}": "Squared", "\u{b4}": "Acute", "\u{a8}": "Umlaut", "\u{a7}": "Section", "\u{b0}": "Degree", "\u{c6}": "AE", "\u{152}": "OE", "\u{d8}": "O slash",
-                                "\\": "Backslash", "~": "Tilde"] // the game's font has a yen sign and a line above in these two places
+                                "\u{a1}": "Inverted !", "\u{bf}": "Inverted ?", "\u{ba}": "Ordinal", "\u{ab}": "Guillemet", "\u{bd}": "Half", "\\": "Backslash", "~": "Tilde"] // the game's font has a yen sign and a line above in these two places
     private func plainName(_ code: String) -> String {
         let name = label(code)
         if name.range(of: "^[ -~]+$", options: .regularExpression) != nil { return Self.signs[name] ?? name }
         if code.hasPrefix("Digit") { return named(code) }
+        if Self.ownLetters.contains(name) { return name }
         let parts = Array(name.decomposedStringWithCanonicalMapping.unicodeScalars)
         if parts.count == 2, ("A"..."Z").contains(parts[0]), let mark = Self.marks[parts[1]] { return "\(parts[0]) \(mark)" }
         return Self.signs[name] ?? named(code)
     }
-    /// What an input is called in a text inside the game, which shows plain letters only, twelve at most
-    func spell(_ code: String) -> String { code.isEmpty ? "" : String((Self.spoken[code] ?? plainName(code)).prefix(12)) }
+    // The game's font has a letter in the place of some signs: ñ in that of |, and in Spanish the accented ones in many more
+    // (eva2_psp/tools/spanish_letters.py). desk.cpp puts these letters and the signs of double width in the game's code.
+#if SPANISH
+    private static let ownLetters: Set = ["Á", "É", "Í", "Ó", "Ú", "Ñ", "¿", "¡"], taken = "`^_{}|@#<>[]="
+#else
+    private static let ownLetters: Set<String> = [], taken = "|"
+#endif
+    /// What an input is called in a text inside the game, which shows plain letters only, twelve at most. A sign that has lost
+    /// its place there is shown in the double width that Japanese text has.
+    func spell(_ code: String) -> String {
+        guard !code.isEmpty else { return "" }
+        let name = Self.spoken[code] ?? plainName(code)
+        if name.unicodeScalars.count == 1, Self.taken.contains(name), let wide = Unicode.Scalar(name.unicodeScalars.first!.value + 0xfee0) { return String(wide) }
+        return String(name.prefix(12))
+    }
 
     /// The inputs for circle, cross, square and triangle in the game's texts
     var onButtons: [String] {

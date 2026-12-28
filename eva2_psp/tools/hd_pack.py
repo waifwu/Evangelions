@@ -3,6 +3,9 @@
   python3 -I tools/hd_pack.py <parts folder> <pack folder>
   python3 -I tools/hd_pack.py --check <pack folder>          unpacks every picture and compares size and sum
 
+With a last word 'spanish' it is index.spanish.bin and pictures.spanish.pak in the pack folder, the pictures with Spanish
+words, which only the game in Spanish reads: tools/hd_pack.py build/hd_parts_spanish build/hd spanish
+
 Every builder writes its own part, a folder with index.bin and pictures.pak in the pack's format; this
 joins all parts under <parts folder> into the pack the page reads (build/hd). A picture that is in two
 parts is taken from the part whose name sorts last. Other files in the pack folder are left alone.
@@ -64,9 +67,9 @@ def unpack(data, r):
 
 class Writer:
     """a part written picture by picture; the old files stay until close()"""
-    def __init__(self, folder):
+    def __init__(self, folder, kind=''):
         os.makedirs(folder, exist_ok=True)
-        self.folder, self.at, self.recs = folder, 0, {}
+        self.folder, self.kind, self.at, self.recs = folder, kind, 0, {}
         self.pak = open(os.path.join(folder, 'pictures.new'), 'wb')
 
     def add(self, key, w, h, packed, place, palette=ANY):
@@ -81,8 +84,8 @@ class Writer:
         self.pak.close()
         with open(os.path.join(self.folder, 'index.new'), 'wb') as f:
             f.write(b'EVD2' + struct.pack('<I', len(self.recs)) + b''.join(self.recs[h] for h in sorted(self.recs)))
-        os.replace(os.path.join(self.folder, 'pictures.new'), os.path.join(self.folder, 'pictures.pak'))
-        os.replace(os.path.join(self.folder, 'index.new'), os.path.join(self.folder, 'index.bin'))
+        os.replace(os.path.join(self.folder, 'pictures.new'), os.path.join(self.folder, 'pictures%s.pak' % self.kind))
+        os.replace(os.path.join(self.folder, 'index.new'), os.path.join(self.folder, 'index%s.bin' % self.kind))
         return len(self.recs), self.at
 
 
@@ -96,8 +99,8 @@ def write(folder, entries):
     return out.close()
 
 
-def read(folder):
-    raw = open(os.path.join(folder, 'index.bin'), 'rb').read()
+def read(folder, kind=''):
+    raw = open(os.path.join(folder, 'index%s.bin' % kind), 'rb').read()
     n, = struct.unpack_from('<I', raw, 4)
     if raw[:4] == b'EVHD':
         assert len(raw) == 8 + 48 * n
@@ -128,14 +131,20 @@ def update(folder, entries):
     return out.close()
 
 
-def join(parts, out):
+def join(parts, out, kind=''):
     chosen = {}
     for p in sorted(os.listdir(parts)):
         if os.path.exists(os.path.join(parts, p, 'index.bin')):
             for r in read(os.path.join(parts, p)):
                 chosen[r[0]] = p, r
+    if kind:                               # what the ordinary pack has already, picture for picture; the game reads both
+        plain = {r[0]: r[6:15] for r in read(out)}
+        both = [k for k, (_, r) in chosen.items() if plain.get(k) == r[6:15]]
+        for k in both:
+            del chosen[k]
+        print('%d left out, the same as in the ordinary pack' % len(both))
     files = {p: open(os.path.join(parts, p, 'pictures.pak'), 'rb') for p in {p for p, _ in chosen.values()}}
-    made = Writer(out)               # finished beside the old files, so the page never reads a half-written pack
+    made = Writer(out, kind)               # finished beside the old files, so the page never reads a half-written pack
     for p, r in sorted(chosen.values(), key=lambda c: (c[0], c[1][4])):
         copy(made, files[p], r)
     n, at = made.close()
@@ -156,9 +165,9 @@ def sound(job):
     return bad
 
 
-def check(folder):
+def check(folder, kind=''):
     from multiprocessing import Pool
-    recs, path = read(folder), os.path.join(folder, 'pictures.pak')
+    recs, path = read(folder, kind), os.path.join(folder, 'pictures%s.pak' % kind)
     with Pool(6) as pool:
         bad = sum(pool.imap_unordered(sound, [(path, recs[i::200]) for i in range(200)]))
     whole = max(r[4] + r[5] for r in recs) == os.path.getsize(path)
@@ -167,6 +176,8 @@ def check(folder):
 
 
 if __name__ == '__main__':
-    if len(sys.argv) != 3:
+    kind = '.spanish' if sys.argv[-1] == 'spanish' else ''
+    args = sys.argv[1:-1] if kind else sys.argv[1:]
+    if len(args) != 2:
         sys.exit(__doc__)
-    check(sys.argv[2]) if sys.argv[1] == '--check' else join(*sys.argv[1:])
+    check(args[1], kind) if args[0] == '--check' else join(*args, kind)

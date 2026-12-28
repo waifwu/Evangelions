@@ -234,11 +234,16 @@ void Kernel::web_read(Ctx &ctx, std::int32_t fd, std::uint32_t buffer, std::uint
     }
     const std::int32_t waiting_thread = current_uid_;
     if (async) open.async_pending = true;
-    webfs_->fetch(file, position, count, [this, fd, buffer, count, position, async, waiting_thread](bool ok) {
+    webfs_->fetch(file, position, count, [this, fd, serial = open.serial, &file, buffer, count, position, async, waiting_thread](bool ok) {
         const auto it = files_.find(fd);
-        if (it == files_.end()) return;
+        if (it == files_.end() || it->second.serial != serial) { // closed meanwhile, and the number may be another file's by now
+            if (Thread *t = async ? nullptr : thread(waiting_thread); t != nullptr && t->uid == waiting_thread &&
+                t->state == ThreadState::Waiting && t->wait == WaitType::Io && t->wait_uid == fd && t->wait_mode == 0u)
+                wake(*t, kErrorBadFile);
+            return;
+        }
         std::uint8_t *out = rt_.memory().raw_pointer(buffer, count);
-        const bool copied = ok && out != nullptr && webfs_->read_cached(*it->second.web, position, count, out);
+        const bool copied = ok && out != nullptr && webfs_->read_cached(file, position, count, out);
         const std::int64_t result = copied ? static_cast<std::int64_t>(count) : static_cast<std::int64_t>(static_cast<std::int32_t>(kErrorIo));
         if (copied) it->second.position = position + count;
         if (async) {
@@ -464,6 +469,7 @@ void Kernel::sceIoOpenAsync(Ctx &ctx) {
     if (!ok) std::cerr << "[io] async open failed: " << psp_path << "\n";
     if (std::getenv("PSPWEB_TRACE_IO") != nullptr) std::cerr << "[io] open async " << psp_path << " -> " << fd << "\n";
     open.async_result = ok ? fd : static_cast<std::int32_t>(kErrorFileNotFound);
+    open.closing = !ok; // the number is free again once the game has asked for the result, as on the PSP
     files_[fd] = std::move(open);
     finish(ctx, static_cast<std::uint32_t>(fd));
 }
@@ -624,10 +630,10 @@ void Kernel::with_file_contents(Ctx &ctx, std::int32_t fd,
         return;
     }
     const std::int32_t waiting_thread = current_uid_;
-    webfs_->fetch(*open.web, 0u, size, [this, fd, size, bytes, use = std::move(use), waiting_thread](bool ok) {
+    webfs_->fetch(*open.web, 0u, size, [this, fd, serial = open.serial, web = open.web, size, bytes, use = std::move(use), waiting_thread](bool ok) {
         const auto it = files_.find(fd);
         std::uint32_t result = kErrorIo;
-        if (it != files_.end() && ok && webfs_->read_cached(*it->second.web, 0u, size, bytes->data()))
+        if (it != files_.end() && it->second.serial == serial && ok && webfs_->read_cached(*web, 0u, size, bytes->data()))
             result = use(it->second, *bytes);
         if (Thread *t = thread(waiting_thread); t != nullptr && t->uid == waiting_thread &&
             t->state == ThreadState::Waiting && t->wait == WaitType::Io)

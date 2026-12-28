@@ -29,7 +29,7 @@ void check(bool ok, const std::string &what) {
 } // namespace
 namespace eva2 {
 void save_failed(bool) { ++g_told; }
-bool japanese() { return false; }
+int language() { return 0; }
 } // namespace eva2
 
 namespace {

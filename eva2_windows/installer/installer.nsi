@@ -1,5 +1,7 @@
 ; "Evangelion2-Setup.exe": copies the program and the game's files to the user's own programs, so nobody has to be an
 ; administrator. tools/build_app.sh runs makensis with VERSION, NUMBERS (1.1.0.0), PROGRAM, GAME, PICTURES, ICON and OUT set.
+; With SPANISH it is the installer of the Spanish edition, "Evangelion2-ES-Setup.exe": in Spanish, and with a folder, a key, a
+; window and a sign that it runs of its own, so that the two editions leave each other alone. app/common.hpp has the same names.
 Unicode true
 !include MUI2.nsh
 !include LogicLib.nsh
@@ -7,8 +9,16 @@ Unicode true
 !include x64.nsh
 !include FileFunc.nsh
 
-!define NAME "Evangelion 2"
-!define KEY "Software\Microsoft\Windows\CurrentVersion\Uninstall\Evangelion2AnotherCases"
+!ifdef SPANISH
+  !define NAME "Evangelion 2 Español"
+  !define WINDOW "Evangelion2SpanishGame"
+  !define RUNS "Evangelion2AnotherCasesSpanish"
+!else
+  !define NAME "Evangelion 2"
+  !define WINDOW "Evangelion2Game"
+  !define RUNS "Evangelion2AnotherCases"
+!endif
+!define KEY "Software\Microsoft\Windows\CurrentVersion\Uninstall\${RUNS}"
 
 Name "${NAME}"
 OutFile "${OUT}"
@@ -35,6 +45,19 @@ VIAddVersionKey "LegalCopyright" ""
 !insertmacro MUI_PAGE_FINISH
 !insertmacro MUI_UNPAGE_CONFIRM
 !insertmacro MUI_UNPAGE_INSTFILES
+!ifdef SPANISH
+!insertmacro MUI_LANGUAGE "Spanish"
+
+LangString TOO_OLD ${LANG_SPANISH} "${NAME} necesita Windows 10 (versión 1607) o posterior, de 64 bits."
+LangString TOO_SLOW ${LANG_SPANISH} "Parece que el procesador de esta computadora no tiene SSE4.2, que ${NAME} necesita. ¿Instalarlo de todos modos?"
+LangString RUNNING ${LANG_SPANISH} "${NAME} está abierto. Guarda tu partida, ciérralo y luego presiona Reintentar."
+LangString GAME ${LANG_SPANISH} "${NAME} (necesario)"
+LangString DESKTOP ${LANG_SPANISH} "Icono en el escritorio"
+LangString NOT_COPIED ${LANG_SPANISH} "No se pudieron copiar los archivos del juego. ¿Hay espacio en el disco?"
+LangString NO_ROOM ${LANG_SPANISH} "No hay suficiente espacio en el disco. ${NAME} necesita $0 MB y hay $1 MB."
+LangString IN_USE ${LANG_SPANISH} "Otro programa está usando un archivo de ${NAME}. Ciérralo y luego presiona Reintentar. Con Cancelar todo queda como estaba."
+LangString KEPT ${LANG_SPANISH} "Tus partidas y ajustes se quedan en $APPDATA\${NAME}."
+!else
 !insertmacro MUI_LANGUAGE "English"
 !insertmacro MUI_LANGUAGE "Japanese"
 
@@ -56,14 +79,15 @@ LangString IN_USE ${LANG_ENGLISH} "Another program is using a file of Evangelion
 LangString IN_USE ${LANG_JAPANESE} "ほかのプログラムがEvangelion 2のファイルを使用しています。そのプログラムを終了してから、「再試行」を押してください。「キャンセル」を押すと、元のままになります。"
 LangString KEPT ${LANG_ENGLISH} "Your saves and settings stay in $APPDATA\Evangelion 2."
 LangString KEPT ${LANG_JAPANESE} "セーブデータと設定は $APPDATA\Evangelion 2 に残ります。"
+!endif
 
 !macro WAIT_FOR_END
   ${Do}
-    FindWindow $0 "Evangelion2Game"
+    FindWindow $0 "${WINDOW}"
     ${If} $0 == 0
       ; Without a window it is starting, or writing its last save.
       ${For} $1 1 100
-        System::Call 'kernel32::OpenMutexW(i 0x100000, i 0, w "Evangelion2AnotherCases") p .r0'
+        System::Call 'kernel32::OpenMutexW(i 0x100000, i 0, w "${RUNS}") p .r0'
         ${If} $0 == 0
           ${Break}
         ${EndIf}

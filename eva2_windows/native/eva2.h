@@ -39,7 +39,7 @@ typedef struct {
 } Eva2Host;
 
 // `window`: an HWND that nothing else draws into, for as long as the process lives. Paths are UTF-8.
-void eva2_start(Eva2Host host, const char *data, const char *memory_stick, bool japanese, Eva2Settings settings, void *window);
+void eva2_start(Eva2Host host, const char *data, const char *memory_stick, int language, Eva2Settings settings, void *window);
 void eva2_resized(void);
 void eva2_display_changed(void); // to another size or rate, or there is one more or less
 // What lies over the picture, by its place in the pile (native/layers.hpp)

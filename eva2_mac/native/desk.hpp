@@ -46,12 +46,9 @@ public:
     void wheel(double amount, std::uint32_t up, std::uint32_t down, double now_ms); // 40 is one row, down if above 0
     [[nodiscard]] Shape shape() const { return shape_; }
 
-    // What the game's texts call the keys for circle, cross, square and triangle: plain letters, twelve at most. With a
-    // gamepad it shows its own pictures of the buttons.
-    void name_keys(std::array<std::string, 4> names) {
-        names_ = std::move(names);
-        named_ = false;
-    }
+    // What the game's texts call the keys for circle, cross, square and triangle: plain letters, twelve at most, or what
+    // Bindings.spell() gives for a sign. With a gamepad it shows its own pictures of the buttons.
+    void name_keys(std::array<std::string, 4> names);
     [[nodiscard]] bool by_gamepad() const { return by_pad_; }
 
 private:

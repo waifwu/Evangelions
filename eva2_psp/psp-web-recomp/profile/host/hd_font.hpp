@@ -48,6 +48,7 @@ struct FontRamp {
 class HdFont {
 public:
     void load(); // called by the HD loader, until it worked, before the renderer can use the pack
+    void spanish(bool on) { spanish_ = on; } // which pack; the Japanese program is told apart by itself
     [[nodiscard]] bool empty() const { return letters_.empty(); }
     // The only shape of texture that can be a sheet of letters.
     [[nodiscard]] static bool shape(std::uint32_t format, std::uint32_t width, std::uint32_t height, std::uint32_t buf_width) {
@@ -66,6 +67,7 @@ private:
     std::vector<std::uint8_t> pack_;
     std::unordered_map<std::uint64_t, Letter> letters_; // by hash of a cell's 200 bytes
     std::uint64_t versions_{};
+    bool spanish_{};
     // Reused from one update to the next.
     std::uint8_t alpha_[256]{};
     std::vector<std::uint8_t> rows_, texels_, picture_;

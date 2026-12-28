@@ -588,7 +588,9 @@ void Kernel::exit_thread(Ctx &ctx, std::int32_t status, bool remove) {
             blocks_.erase(t->stack_block);
             t->stack_block = -1;
         }
-        Thread *caller = thread(call->second.caller);
+        // Nobody waits for an interrupt or alarm handler: its caller is 0, which thread() would take for the thread that ends here
+        // and is deleted below.
+        Thread *caller = call->second.caller != 0 ? thread(call->second.caller) : nullptr;
         const std::uint32_t result = call->second.done ? call->second.done(static_cast<std::uint32_t>(status))
                                                        : static_cast<std::uint32_t>(status);
         guest_calls_.erase(call);

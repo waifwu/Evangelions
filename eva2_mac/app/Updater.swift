@@ -76,13 +76,13 @@ final class Updater {
         let newest = tag.hasPrefix("v") ? String(tag.dropFirst()) : tag
         log("newest release \(tag), this app \(version)")
         guard Self.newer(newest, than: version) else { return .idle }
-        let image = "/download/\(tag)/Evangelion2.dmg"
+        let image = "/download/\(tag)/\(Edition.image)"
         switch try await ask(image, "HEAD").code {
         case 200..<400:
             file = image
             return .available(newest)
         case 404:
-            log("it has nothing for the Mac")
+            log("it has no \(Edition.image)")
             return before
         case let code: throw Saves.Failure(t("GitHub answered %d.", code))
         }

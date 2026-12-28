@@ -215,6 +215,7 @@
       <span hidden><select id="language" data-do="language">
         <option value="en" lang="en">English</option>
         <option value="ja" lang="ja">日本語</option>
+        <option value="es" lang="es">Español</option>
       </select></span>
       <label for="scale">Picture size</label>
       <span><select id="scale" data-do="scale">
@@ -522,13 +523,13 @@
   // English: the page starts again for that, so that its words and what is fetched ahead are English too. The address says
   // so (web/words.js) and not the player's choice, which stays: the next game tries the other language again.
   function loadLanguage() {
-    if (!words || !words.japanese || !window.gameOptions) return;
+    if (!words || words.language === 'en' || !window.gameOptions) return;
     addRunDependency('language');
-    gameOptions.japanese().catch(function (e) {
+    gameOptions.other(words.language).catch(function (e) {
       return new Promise(function () {
         ask({
-          title: t('Japanese version'),
-          text: t('The Japanese version could not be loaded: {0}.', String(e.message || e)),
+          title: words.japanese ? t('Japanese version') : t('Spanish version'),
+          text: t(words.japanese ? 'The Japanese version could not be loaded: {0}.' : 'The Spanish version could not be loaded: {0}.', String(e.message || e)),
           buttons: [t('Try again'), t('Play in English')],
           answer: function (i) {
             startAgain(i === 0 ? '' : 'en');
@@ -1364,8 +1365,9 @@
   }
   // The settings of this page in the game's own Options (web/options.js). A browser fills the screen and opens its list of
   // files only right after a key or a click. A gamepad is none: then full screen stays off, and the panel offers the file.
+  var LANGUAGES = ['en', 'ja', 'es']; // as LANGUAGES in tools/options_rows.py
   if (window.gameOptions) gameOptions.rows({
-    language: words && { value: function () { return words.japanese ? 1 : 0; }, choose: function (n) { setLanguage(n ? 'ja' : 'en'); } },
+    language: words && { value: function () { return LANGUAGES.indexOf(words.language); }, choose: function (n) { setLanguage(LANGUAGES[n] || 'en'); } },
     sizeAuto: { value: function () { return autoScale ? 0 : wantedScale; }, choose: function (n) { setScale(n); } },
     rate: { value: function () { return wantedRate === 60 ? 0 : 1; }, choose: function (n) { setRate(n ? 30 : 60); } },
     full: requestFullscreen && { value: function () { return isFullscreen() ? 1 : 0; }, choose: function (n) { if (isFullscreen() !== !!n) toggleFullscreen(); } },

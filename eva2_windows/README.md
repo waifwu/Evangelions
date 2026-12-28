@@ -21,7 +21,7 @@ administrator. Nobody has signed the program, so Windows may warn before the fir
 |---|---|
 | `native/` | the engine around the port: `engine.cpp` (threads, pictures, timing), `wgl.cpp` (OpenGL and the display's refresh), `audio.cpp`, `layers.cpp` (panels over the picture), `platform_files.cpp` (the packs), `shim/` (what the port expects of a browser or a phone). `CMakeLists.txt` takes the port's files through `eva2_android/tools/carry_over.py` and the controls, story and options from `eva2_android/native` and `eva2_mac/native/desk.cpp` |
 | `app/` | the window and its menu (`main.cpp`), messages, saves and settings painted in the game's style (`panels.cpp`, `paint.cpp`), keys (`bindings.cpp`), gamepads (XInput, and winmm for others), ZIP files of saves, the updater, key pictures (`keyart.cpp`) |
-| `app/ja.strings` | Japanese words that the Mac app does not have. `tools/make_words.py` joins both and stops the build if one is missing |
+| `app/ja.strings`, `app/es.strings` | Japanese and Spanish words that the Mac app does not have, or has otherwise. `tools/make_words.py` joins them with the Mac's and stops the build if one is missing |
 | `installer/installer.nsi` | the installer |
 
 ## Building
@@ -31,6 +31,20 @@ The first build translates the 475 generated files and takes minutes, later ones
 A new version: raise the numbers in `app/version.h`, build, and make a release for all three apps (`../eva2_mac/README.md`, "A new version").
 The app only offers a release that has this file, so one for the other systems alone does not reach Windows.
 The installer may not grow much more: with 2 GB `makensis` can make none, and it has 1.72 GB.
+
+### The Spanish edition
+
+`tools/build_app.sh es` makes "Evangelion 2 Español", a program of its own that can be installed beside the ordinary one: `build/Evangelion 2 Español/` and
+`build/Evangelion2-ES-Setup.exe`. It is always in Spanish, whatever Windows speaks, and offers no other language, neither in its settings and menu nor in OPTIONS. The ordinary
+one has no Spanish in it: on a Windows in Spanish it is in English.
+
+The sign `EVA2_SPANISH` tells the two apart. `edition` in `app/common.hpp` has the names: of the program and its folder in `%APPDATA%`, of the window and the mutex (with the same ones
+each would take the other for a second start of itself), and of the file that the updater looks for. The first lines of `installer/installer.nsi` have the same names and the
+uninstall key. Everything is compiled into `build/native-es`, so the first time takes minutes. The game's files are `EBOOT.ES.BIN`, `spanish.manifest`, `disc`, `spanish`, `flash0`,
+the finer pictures and `font.spanish.bin`; the two packs are made again when one of them has changed. Saves go from one to the other by export and import.
+
+`tools/build_app.sh test es` and `EVA2_EDITION=es tools/try.sh` are for the tests. Built for the first time on 27 December 2026 at 15:15, version 1.3 (installer 1.75 GB). Tested under Wine 11 with a Spanish region (`LC_ALL=es_ES.UTF-8`): Shinji's room, the map, saving,
+loading after a new start, the settings, the key `[` in the game's text; the installer, all 2,054 files in the packs, a start of the installed program, and uninstalling, which leaves the saves. Never on a real PC.
 
 ## Tests
 
@@ -115,3 +129,7 @@ updater against GitHub; `tests/parts.cpp` goes through seven regions (336 right;
 New in the installer of 27 December 2026, 10:30, version 1.3: that repair; a voice that is cut off by a press fades out without a click; the renderer keeps what did not change since the last picture (`../eva2_mac/README.md`, at the end).
 Tested with the test program of the same sources under Wine 11: with a German region into Shinji's room, out to the map, a first save, and loading it after a new start; the same in Japanese, at 60 pictures a second. All 2,071 files in the packs are the originals,
 and the program in the installer is the one in `build/Evangelion 2`. Still not on a real PC.
+
+Repaired in the sources on 27 December 2026, late in the evening, after a player's report of crashes in the classroom at the start of episodes 3 and 4: two places in the shared code that read memory which is no longer there,
+and lists and disc files that changed meanwhile ("Memory that is no longer there" in `../eva2_psp/README.md`). The installers of 27 December 2026, 23:07 (Spanish: 23:08), version 1.4, have the repairs; those of 1.3 do not.
+Tested under Wine with the test programs of the same sources: both editions from the save before episode 4 through its first scenes. The programs in the installers are the ones in `build`. Still not on a real PC.

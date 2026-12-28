@@ -63,7 +63,7 @@ class Updater(private val activity: Activity, private val releases: String = REL
             line.disconnect()
         }
     }
-    /** The newest release, or the version of this app if that one has no file for Android */
+    /** The newest release, or the version of this app if that one has no file for this edition */
     private fun newest(): String {
         val tag = open("$releases/latest") { line ->
             line.setRequestProperty("Accept", "application/json") // then the page of the newest release answers with its data
@@ -74,7 +74,7 @@ class Updater(private val activity: Activity, private val releases: String = REL
         }
         val newest = tag.trim().removePrefix("v").removePrefix("V")
         if (!newer(newest, version)) return newest
-        val file = "$releases/download/${Uri.encode(tag)}/Evangelion2.apk"
+        val file = "$releases/download/${Uri.encode(tag)}/${if (Words.spanish) "Evangelion2-ES.apk" else "Evangelion2.apk"}"
         return open(file) { line ->
             line.requestMethod = "HEAD"
             line.instanceFollowRedirects = false // a file that is there is somewhere else

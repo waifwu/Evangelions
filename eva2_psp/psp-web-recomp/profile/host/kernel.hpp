@@ -103,6 +103,11 @@ struct OpenFile {
     // Set once a PGD (DRM) file has been decrypted; reads come from here then.
     std::shared_ptr<const std::vector<std::uint8_t>> plain;
     std::uint32_t pgd_offset{}; // where the PGD container starts in the file
+    std::uint64_t serial{next_serial()}; // tells it from a later file with the same number
+    static std::uint64_t next_serial() {
+        static std::uint64_t last = 0u; // only the game's thread opens files
+        return ++last;
+    }
 };
 
 struct DirectoryEntry {
