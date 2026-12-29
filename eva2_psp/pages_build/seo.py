@@ -107,6 +107,7 @@ GUIDE_META = {
             ('Girlfriend of Steel 2nd', 'Visual novel from 2003', 'https://second.ayanami.date/'),
             ('Ayanami Raising Project', 'Raise Rei or Asuka, Master Edition', 'https://rei.ayanami.date/'),
             ('Secret of Evangelion', 'Visual novel from 2006', 'https://secret.ayanami.date/'),
+            ('Detective Evangelion', 'Detective game from 2007', 'https://detective.ayanami.date/'),
         ],
     },
     'ja': {
@@ -153,6 +154,7 @@ GUIDE_META = {
             ('鋼鉄のガールフレンド2nd', 'アドベンチャー、2003年', 'https://second.ayanami.date/'),
             ('綾波育成計画', 'レイやアスカの育成シミュレーション', 'https://rei.ayanami.date/'),
             ('シークレット オブ エヴァンゲリオン', 'アドベンチャー、2006年', 'https://secret.ayanami.date/'),
+            ('名探偵エヴァンゲリオン', '推理アドベンチャー、2007年', 'https://detective.ayanami.date/'),
         ],
     },
     'es': {
@@ -199,6 +201,7 @@ GUIDE_META = {
             ('Girlfriend of Steel 2nd', 'Novela visual de 2003', 'https://second.ayanami.date/'),
             ('Ayanami Raising Project', 'Educa a Rei o a Asuka, Master Edition', 'https://rei.ayanami.date/'),
             ('Secret of Evangelion', 'Novela visual de 2006', 'https://secret.ayanami.date/'),
+            ('Detective Evangelion', 'Juego de detectives de 2007', 'https://detective.ayanami.date/'),
         ],
     },
 }

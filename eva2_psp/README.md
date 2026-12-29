@@ -393,7 +393,7 @@ after every change of the window's size twice as many, three times as many and s
 **Downloads** has the three apps. Since 27 December 2026 its rows in `web/index.html` lead to the latest release on GitHub
 (`Evangelion2.apk`, `Evangelion2.dmg`, `Evangelion2-Setup.exe`), here and online; the sizes in them are written by hand. A row can also name a file beside the page with
 `data-file` instead of `href`: the page then asks for it, and one that is not there reads "Coming soon". `rebuild.sh` still links the own builds into `downloads/` for that.
-**Other Games** leads to four more Evangelion games, in the same tab; their pictures are `web/title/game-*.png`.
+**Other Games** leads to five more Evangelion games, in the same tab; their pictures are `web/title/game-*.png`.
 
 Since 27 December 2026 the first screen also says what the game is, at the foot, where the PS2 has its copyright lines: what is in it
 from the PSP and the PS2, and what is new (`#about` in `web/index.html`, its Japanese in `web/words.js`). It goes with PUSH ANY
