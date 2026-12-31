@@ -46,7 +46,7 @@ struct Slot {
         if (!FileTimeToSystemTime(&file, &there) || !SystemTimeToTzSpecificLocalTime(nullptr, &there, &here)) return L"";
         // As the player's region writes it, or else as the language does; Spanish has many regions, and any of them is right.
         const bool foreign = language::now() == 2 && PRIMARYLANGID(GetUserDefaultLangID()) != LANG_SPANISH;
-        const wchar_t *place = language::now() == 1 ? L"ja-JP" : foreign ? L"es-MX" : LOCALE_NAME_USER_DEFAULT;
+        const wchar_t *place = language::russian() ? L"ru-RU" : language::now() == 1 ? L"ja-JP" : foreign ? L"es-MX" : LOCALE_NAME_USER_DEFAULT;
         GetDateFormatEx(place, DATE_SHORTDATE, &here, nullptr, day, 80, nullptr);
         GetTimeFormatEx(place, TIME_NOSECONDS, &here, nullptr, hour, 40);
         return std::wstring(day) + L"  " + hour;
@@ -453,6 +453,7 @@ double game_tab(const Page &p, double w, double y) {
     };
     const settings::Doing &doing = settings::doing;
     if (language::kCanChange) row("language", t("Language"), {{language::kNames[0], language::now() == 0, [&] { doing.speak(0); }}, {language::kNames[1], language::now() == 1, [&] { doing.speak(1); }}});
+    if (language::now() == 0) row("ui_language", t("Interface language"), {{L"English", !language::russian(), [&] { doing.speak_ui(false); }}, {L"Русский", language::russian(), [&] { doing.speak_ui(true); }}});
     std::vector<Choice> sizes;
     for (const auto &[scale, text] : settings::sizes()) sizes.push_back({text, settings::scale() == scale, [scale = scale] { settings::set_scale(scale); }});
     row("size", t("Picture size"), sizes);

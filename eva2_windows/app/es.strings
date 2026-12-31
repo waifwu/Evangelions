@@ -15,3 +15,6 @@
 "Windows has reset the graphics, and the game’s picture is lost with them. What you have saved is still there." = "Windows reinició los gráficos y se perdió la imagen del juego. Lo que guardaste sigue ahí.";
 "Download the new installer and open it. It takes the place of this version. Saves and settings are kept." = "Descarga el nuevo instalador y ábrelo. Reemplazará esta versión. Tus partidas y ajustes se conservan.";
 "Click a slot or use the arrow keys. %@ confirms, Esc cancels, Del deletes." = "Elige con clic o con las flechas. %@ acepta, Esc cancela, Supr borra.";
+
+"Interface language" = "Idioma de la interfaz";
+"The app will restart to change the interface language." = "La aplicación se reiniciará para cambiar el idioma de la interfaz.";

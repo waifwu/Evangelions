@@ -86,7 +86,7 @@ file(GLOB APP_SOURCES CONFIGURE_DEPENDS "${APP}/*.cpp")
 add_custom_command(OUTPUT "${CMAKE_BINARY_DIR}/words/words.inc"
     COMMAND "${CMAKE_COMMAND}" -E make_directory "${CMAKE_BINARY_DIR}/words"
     COMMAND python3 "${APP}/../tools/make_words.py" "${CMAKE_BINARY_DIR}/words/words.inc"
-    DEPENDS ${APP_SOURCES} engine.cpp "${APP}/ja.strings" "${MAC}/app/ja.lproj/Localizable.strings" "${APP}/../tools/make_words.py")
+    DEPENDS ${APP_SOURCES} engine.cpp "${APP}/ja.strings" "${APP}/es.strings" "${APP}/ru.strings" "${MAC}/app/ja.lproj/Localizable.strings" "${MAC}/app/es.lproj/Localizable.strings" "${APP}/../tools/make_words.py")
 # The compiler of resources does not say which files it read: without this a new version number stayed out of the program.
 set_source_files_properties("${APP}/app.rc" PROPERTIES OBJECT_DEPENDS "${APP}/version.h;${APP}/app.manifest;${APP}/AppIcon.ico")
 # "test" can be played by a script (tests/script.cpp) and writes to the console it was started from.

@@ -949,6 +949,18 @@ fun main(arguments: Array<String>) {
         same(listOf("en", "ja").map { spoken("ja-JP,en-US", it) }, listOf("0 en-US", "1 ja-JP"), "what the player chose goes before the phone's")
         same(listOf("en-US", "ja-JP").map { spoken(it, "es") }, listOf("0 en-US", "1 ja-JP"), "\"es\" counts as nothing chosen")
         for (japanese in listOf(true, false)) { Words.choose(phone, japanese); Words.load(phone); check(Words.japanese == japanese && !Words.spanish, "chosen, ${if (japanese) "Japanese" else "English"} is there after the new start") }
+        same(spoken("ru-RU"), "0 ru-RU", "Russian UI keeps the English game")
+        check(Words.russian, "Russian phone selects Russian interface")
+        same(t("Settings"), "Настройки", "Russian settings label")
+        same(Words.button("Start"), "Старт", "Russian touch button")
+        Words.chooseInterface(phone, false)
+        spoken("ru-RU")
+        check(!Words.russian && t("Settings") == "Settings", "explicit English interface overrides Russian phone")
+        Words.chooseInterface(phone, true)
+        same(spoken("en-US"), "0 ru-RU", "explicit Russian interface on an English phone")
+        check(Words.russian, "explicit Russian interface survives reload")
+        same(spoken("ja-JP"), "1 ja-JP", "Japanese game keeps Japanese interface")
+        check(!Words.russian, "Russian interface is separate from the Japanese game")
         phone.edition = "es"
         same(listOf("es-AR", "en-US", "ja-JP,es-CO,es-ES", "de-DE").map(::spoken), listOf("2 es-AR", "2 es-MX", "2 es-CO", "2 es-MX"), "the Spanish one: Spanish on every phone, with the dates of the player's country if the phone knows it")
         same(listOf("en", "ja").map { spoken("es-ES", it) }, listOf("2 es-ES", "2 es-ES"), "whatever was chosen")
@@ -956,7 +968,9 @@ fun main(arguments: Array<String>) {
         told()
         Engine.begin("", "", Words.language, FloatArray(11))
         same(told(), "start in language 2\n", "and the engine is told so")
+        check(!Words.russian, "Spanish edition ignores the Russian interface preference")
         phone.edition = ""
+        phone.kept.map.remove("ui_language")
         phone.kept.map.remove("language")
         phone.resources.configuration.setLocales(own)
         LocaleList.setDefault(dates)

@@ -25,6 +25,7 @@ extern std::function<void()> changed;
 struct Doing {
     std::function<void()> save_to, take_from, show_folder;
     std::function<void(int)> speak;
+    std::function<void(bool)> speak_ui;
     std::function<void(bool)> fullscreen;
     std::function<bool()> is_fullscreen;
 };

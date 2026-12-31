@@ -35,7 +35,7 @@ namespace {
 
 using edition::kClass, edition::kTitle;
 enum Item : UINT {
-    kSettings = 100, kExport, kImport, kFolder, kBackToTitle, kQuit, kFullscreen, kSound, kSpeed, kUpdate, kAbout, kLanguage = 200, kScale = 300, kRate = 400
+    kSettings = 100, kExport, kImport, kFolder, kBackToTitle, kQuit, kFullscreen, kSound, kSpeed, kUpdate, kAbout, kInterfaceEnglish, kInterfaceRussian, kLanguage = 200, kScale = 300, kRate = 400
 };
 
 struct Window {
@@ -286,6 +286,19 @@ void speak(int number) {
                  .answer = [change](int button) { button == 0 ? change() : tell_options(); }});
 }
 
+// The native interface may change without changing the game's language.
+void speak_ui(bool russian) {
+    if (language::now() != 0 || russian == language::russian()) return;
+    const auto change = [russian] {
+        language::choose_ui(russian);
+        restart();
+    };
+    panels::close_settings();
+    if (!eva2_in_play()) return change();
+    panels::ask({.text = t("The app will restart to change the interface language.") + L"\n\n" + t("What you have not saved will be lost."), .buttons = {t("Start again"), t("Keep playing")}, .first = 1,
+                 .answer = [change](int button) { if (button == 0) change(); }});
+}
+
 // ---- The app's rows in the game's Options ----
 
 void tell_options() {
@@ -395,6 +408,12 @@ HMENU make_menu() {
         const HMENU tongue = CreatePopupMenu();
         for (UINT i = 0; i < 2; ++i) add(tongue, kLanguage + i, language::kNames[i]);
         sub(view, tongue, t("Language"));
+        if (language::now() == 0) {
+            const HMENU ui_menu = CreatePopupMenu();
+            add(ui_menu, kInterfaceEnglish, L"English");
+            add(ui_menu, kInterfaceRussian, L"Русский");
+            sub(view, ui_menu, t("Interface language"));
+        }
     }
     add(help, kUpdate, updater::menu_line());
     line(help);
@@ -414,6 +433,12 @@ void show_marks() { // just before a menu opens
     mark(kRate + 60, settings::rate() == 60);
     mark(kRate + 30, settings::rate() == 30);
     for (UINT i = 0; language::kCanChange && i < 2; ++i) mark(kLanguage + i, language::now() == static_cast<int>(i)), can(kLanguage + i, !panels::is_open());
+    if (language::now() == 0) {
+        mark(kInterfaceEnglish, !language::russian());
+        mark(kInterfaceRussian, language::russian());
+        can(kInterfaceEnglish, !panels::is_open());
+        can(kInterfaceRussian, !panels::is_open());
+    }
     // The list on the screen shows the saves as they were when it opened.
     for (const UINT id : {kSettings, kExport, kImport, kBackToTitle}) can(id, !panels::is_open());
     can(kUpdate, !panels::is_open() && updater::state() != updater::State::Checking);
@@ -423,6 +448,8 @@ void command(UINT id) {
     if (id >= kScale) return settings::set_scale(static_cast<int>(id - kScale));
     if (id >= kLanguage) return speak(static_cast<int>(id - kLanguage));
     switch (id) {
+    case kInterfaceEnglish: return speak_ui(false);
+    case kInterfaceRussian: return speak_ui(true);
     case kSettings: return panels::open_settings();
     case kExport: return export_saves();
     case kImport: return import_saves();
@@ -747,7 +774,7 @@ void make_window(HINSTANCE self) {
 }
 
 void connect() {
-    settings::doing = {export_saves, import_saves, show_folder, speak, set_fullscreen, [] { return w.full; }};
+    settings::doing = {export_saves, import_saves, show_folder, speak, speak_ui, set_fullscreen, [] { return w.full; }};
     settings::changed = [] {
         eva2_set(settings::for_engine());
         tell_options();

@@ -47,6 +47,8 @@ int now(); // 0 English, 1 Japanese
 constexpr bool kCanChange = true;
 #endif
 void choose(int number); // from the next start on
+bool russian(); // Russian app UI, with the English game
+void choose_ui(bool russian); // from the next start on
 extern const wchar_t *const kNames[2]; // of those that can be chosen
 std::wstring list(const std::vector<std::wstring> &names); // in a row, for a sentence
 } // namespace language

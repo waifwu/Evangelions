@@ -245,7 +245,7 @@ class Panels(private val activity: Activity, private val root: FrameLayout) {
     // ---- Settings ----
 
     /** What the buttons of the settings do */
-    class Does(val changed: () -> Unit, val sound: () -> Unit, val language: () -> Unit, val export: () -> Unit, val import: () -> Unit, val update: () -> Unit, val title: () -> Unit, val resume: () -> Unit)
+    class Does(val changed: () -> Unit, val sound: () -> Unit, val language: () -> Unit, val interfaceLanguage: () -> Unit, val export: () -> Unit, val import: () -> Unit, val update: () -> Unit, val title: () -> Unit, val resume: () -> Unit)
 
     /** `controls`: opened at the touch controls, from that line of the game's Options */
     fun settings(settings: Settings, version: String, does: Does, controls: Boolean = false) {
@@ -275,6 +275,7 @@ class Panels(private val activity: Activity, private val root: FrameLayout) {
             line(t(choice.name), plate)
         }
         if (!Words.spanish) line(t("Language"), look.value(if (Words.japanese) "日本語" else "English") { does.language() }.apply { minimumWidth = look.dp(180) })
+        if (Words.language == 0) line(t("Interface language"), look.value(if (Words.russian) "Русский" else "English") { does.interfaceLanguage() }.apply { minimumWidth = look.dp(180) })
         group("PICTURE AND SOUND")
         choice(Settings.SCALE)
         choice(Settings.RATE)

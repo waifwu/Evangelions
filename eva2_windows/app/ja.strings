@@ -15,3 +15,6 @@
 "It has a file name that is not allowed: %@" = "使用できないファイル名が含まれています：%@";
 "%@ uses an unsupported compression method." = "%@の圧縮方式に対応していません。";
 "Click a slot or use the arrow keys. %@ confirms, Esc cancels, Del deletes." = "クリックか矢印キーで選びます。%@で決定、Escで戻る、Delで削除します。";
+
+"Interface language" = "インターフェースの言語";
+"The app will restart to change the interface language." = "インターフェースの言語を変更するため、アプリを再起動します。";
