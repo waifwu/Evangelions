@@ -27,20 +27,32 @@ std::string narrow(std::wstring_view text) {
 // ---- Words ----
 
 namespace {
-// Of the words that are not English an edition only has its own.
+// Of the words that are not English the Spanish edition has only its own.
 #ifdef EVA2_SPANISH
-#define WORDS(english, japanese, spanish) {english, spanish},
+#define WORDS(english, japanese, spanish, russian) {english, spanish},
 #else
-#define WORDS(english, japanese, spanish) {english, japanese},
+#define WORDS(english, japanese, spanish, russian) {english, japanese},
 #endif
 const std::unordered_map<std::string_view, const char *> kWords = {
 #include "words.inc" // tools/make_words.py
 };
 #undef WORDS
+#ifndef EVA2_SPANISH
+#define WORDS(english, japanese, spanish, russian) {english, russian},
+const std::unordered_map<std::string_view, const char *> kRussian = {
+#include "words.inc"
+};
+#undef WORDS
+#endif
 } // namespace
 
 std::wstring t(const std::string &english, std::initializer_list<std::wstring> parts) {
     std::string_view words = english;
+#ifndef EVA2_SPANISH
+    if (language::russian()) {
+        if (const auto it = kRussian.find(english); it != kRussian.end()) words = it->second;
+    } else
+#endif
     if (language::now() != 0)
         if (const auto it = kWords.find(english); it != kWords.end()) words = it->second;
     const std::wstring from = wide(words);
@@ -69,6 +81,8 @@ namespace language {
 const wchar_t *const kNames[2] = {L"English", L"日本語"};
 #ifdef EVA2_SPANISH
 void choose(int) {} // there is no other one
+bool russian() { return false; }
+void choose_ui(bool) {}
 #else
 namespace {
 int of_windows() { return PRIMARYLANGID(GetUserDefaultUILanguage()) == LANG_JAPANESE ? 1 : 0; }
@@ -82,6 +96,14 @@ int now() {
 }
 // What Windows would choose by itself is not kept, so that the game still follows Windows.
 void choose(int number) { store::put("language", number == of_windows() ? "" : number == 1 ? "ja" : "en"); }
+bool russian() {
+    static const bool chosen = [] {
+        const std::string kept = store::text("ui_language");
+        return kept == "ru" || (kept != "en" && PRIMARYLANGID(GetUserDefaultUILanguage()) == LANG_RUSSIAN);
+    }();
+    return now() == 0 && chosen;
+}
+void choose_ui(bool russian) { store::put("ui_language", russian ? "ru" : "en"); }
 #endif
 std::wstring list(const std::vector<std::wstring> &names) {
     std::wstring out;
@@ -92,7 +114,7 @@ std::wstring list(const std::vector<std::wstring> &names) {
         else {
             // The Spanish "y" becomes "e" before a word that begins with its sound.
             const bool e = one.starts_with(L"I") || one.starts_with(L"i") || one.starts_with(L"Hi") || one.starts_with(L"hi");
-            out += (now() == 2 ? e ? L" e " : L" y " : L" and ") + one;
+            out += (now() == 2 ? e ? L" e " : L" y " : russian() ? L" и " : L" and ") + one;
         }
     }
     return out;

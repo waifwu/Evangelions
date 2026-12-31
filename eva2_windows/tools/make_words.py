@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""The Japanese and Spanish words for common.cpp: make_words.py <words.inc>. It stops when one that the app uses has none."""
+"""The Japanese, Spanish and Russian words for common.cpp: make_words.py <words.inc>. It stops when one that the app uses has none."""
 import json, re, sys
 from pathlib import Path
 
@@ -7,13 +7,14 @@ here = Path(__file__).resolve().parent.parent
 text = r'"((?:[^"\\]|\\.)*)"'
 
 def strings(path):
-    source = re.sub(r'/\*.*?\*/', '', path.read_text(), flags=re.S)
+    source = re.sub(r'/\*.*?\*/', '', path.read_text(encoding="utf-8"), flags=re.S)
     return {json.loads(f'"{a}"'): json.loads(f'"{b}"') for a, b in re.findall(text + r'\s*=\s*' + text + r'\s*;', source)}
 
 tables = {name: strings(here.parent / f'eva2_mac/app/{code}.lproj/Localizable.strings') | strings(here / f'app/{code}.strings') for name, code in (('Japanese', 'ja'), ('Spanish', 'es'))}
+tables["Russian"] = strings(here / "app/ru.strings")
 used = {}
 for path in sorted((here / 'app').glob('*.cpp')) + [here / 'native/engine.cpp']:
-    source = path.read_text()
+    source = path.read_text(encoding="utf-8")
     found = []
     if path.name == 'engine.cpp':
         found = re.findall(r'(?:stop_with\(|wrong = )' + text, source)
@@ -49,4 +50,4 @@ for name, words in tables.items():
 if bad:
     sys.exit(1)
 quote = lambda s: json.dumps(s, ensure_ascii=False)
-Path(sys.argv[1]).write_text(''.join(f'WORDS({", ".join(quote(one) for one in (k, *(words[k] for words in tables.values())))})\n' for k in used if all(k in words for words in tables.values())))
+Path(sys.argv[1]).write_text(''.join(f'WORDS({", ".join(quote(one) for one in (k, *(words[k] for words in tables.values())))})\n' for k in used if all(k in words for words in tables.values())), encoding='utf-8')

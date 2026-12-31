@@ -382,6 +382,7 @@ class MainActivity : Activity(), Engine.Listener, SurfaceHolder.Callback {
             changed = ::tellSettings,
             sound = ::askForSound,
             language = { speak(!Words.japanese) },
+            interfaceLanguage = { speakInterface(!Words.russian) },
             export = ::exportSaves,
             import = ::importSaves,
             update = updater::press,
@@ -427,6 +428,14 @@ class MainActivity : Activity(), Engine.Listener, SurfaceHolder.Callback {
         if (japanese == Words.japanese) return
         val change = { Words.choose(this, japanese); backToTitle() }
         if (Engine.playing()) ask(t("The game starts again in the other language.") + "\n\n" + t("What you have not saved will be lost."),
+            listOf(t("Start again") to change, t("Keep playing") to { inSettings = false }), 1)
+        else change()
+    }
+    /** Change only the app's interface, not the game's language. */
+    private fun speakInterface(russian: Boolean) {
+        if (Words.language != 0 || russian == Words.russian) return
+        val change = { Words.chooseInterface(this, russian); backToTitle() }
+        if (Engine.playing()) ask(t("The app will restart to change the interface language.") + "\n\n" + t("What you have not saved will be lost."),
             listOf(t("Start again") to change, t("Keep playing") to { inSettings = false }), 1)
         else change()
     }

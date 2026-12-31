@@ -32,6 +32,35 @@ A new version: raise the numbers in `app/version.h`, build, and make a release f
 The app only offers a release that has this file, so one for the other systems alone does not reach Windows.
 The installer may not grow much more: with 2 GB `makensis` can make none, and it has 1.72 GB.
 
+### Native Windows checks with MSYS2 UCRT64
+
+On Windows, a UCRT64 terminal with GCC, CMake, Ninja, Python and Git can compile the native UI language tests without PSPRecomp or game data:
+
+```bash
+# From the repository root
+bash eva2_windows/tools/test_ui_msys2.sh
+# Also display a small Windows text preview using the actual translated labels:
+bash eva2_windows/tools/test_ui_msys2.sh --preview
+```
+
+The tests exercise every generated dictionary key, numeric and string substitutions, persisted language choices across separate processes, and the Japanese and Spanish editions' selection behavior. They write settings only under `eva2_windows/build/ui-language-msys2/`, never into the installed application's save directory. The optional dialog is a text preview, not the game's actual settings screen.
+
+For visual testing of the actual native app menu and settings panels without a game, run:
+
+```bash
+bash eva2_windows/tools/preview_ui_msys2.sh
+```
+
+The preview links the real app shell against a test-only rendering stub. It starts with Russian settings open, draws the real panel bitmaps over a plain background, exercises the real language restart/confirmation path (a session is simulated), and disables gameplay, gamepad polling and network updates. It has a separate window identity and requires an isolated `-saves` folder; the script creates one under `build/ui-shell-msys2`. Neither the installed game files nor its saves are used. Close the preview and report any text clipping or switch problems before testing a full game build.
+
+For the full native Windows executable, once PSPRecomp and the generated C++ sources are available (see the top-level README's build prerequisites):
+
+```bash
+bash eva2_windows/tools/build_app_msys2.sh
+```
+
+This configures a separate `build/native-ucrt64` directory and builds the ordinary edition with the UCRT64 compiler. Set `JOBS` to change the parallel job count (default 2). It neither generates game data nor builds an installer. Running the resulting executable requires the corresponding game packs. The original macOS build script remains available.
+
 ### The Spanish edition
 
 `tools/build_app.sh es` makes "Evangelion 2 Español", a program of its own that can be installed beside the ordinary one: `build/Evangelion 2 Español/` and

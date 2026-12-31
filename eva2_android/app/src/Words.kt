@@ -9,7 +9,7 @@ import java.util.Locale
  * The language of the game and of the app. There are two editions of the app, made of the same source (tools/build_apk.sh). The
  * ordinary one has English and Japanese: the first of the phone's languages that is one of the two, unless the player chose one,
  * in the settings or in the game's own Options. The Spanish one is an app of its own, which has nothing else and so no choice.
- * The app is written in English; what it says in the others is all here, in the words of web/words.js.
+ * The English game also supports a separate Russian native interface (RussianWords.kt).
  */
 object Words {
     /** By its number in native/platform_files.hpp: 0 English, 1 Japanese, 2 Spanish */
@@ -18,9 +18,12 @@ object Words {
     val japanese get() = language == 1
     /** Whether this is the Spanish edition. Everything that is different there asks this. */
     val spanish get() = language == 2
+    private var russianInterface = false
+    val russian get() = language == 0 && russianInterface
 
     fun load(context: Context) {
         val phone = context.resources.configuration.locales.let { all -> (0 until all.size()).map { all[it] } }
+        russianInterface = false
         if (edition(context) == "es") {
             language = 2
             // Dates: as in the player's own country, if the phone knows it
@@ -30,25 +33,32 @@ object Words {
         val first = phone.map { it.language }.firstOrNull { it == "ja" || it == "en" }
         val chosen = kept(context).getString("language", null)?.takeIf { it == "ja" || it == "en" }
         language = if ((chosen ?: first) == "ja") 1 else 0
+        val interfaceChoice = kept(context).getString("ui_language", null)
+        russianInterface = interfaceChoice == "ru" || (interfaceChoice != "en" && phone.firstOrNull()?.language == "ru")
         // Dates, and which country's shape a Chinese character has
-        if (japanese != (Locale.getDefault().language == "ja")) LocaleList.setDefault(LocaleList(if (japanese) Locale.JAPAN else Locale.US))
+        if (russian) {
+            if (Locale.getDefault().language != "ru") LocaleList.setDefault(LocaleList(phone.firstOrNull { it.language == "ru" } ?: Locale.forLanguageTag("ru-RU")))
+        } else if (japanese != (Locale.getDefault().language == "ja")) {
+            LocaleList.setDefault(LocaleList(if (japanese) Locale.JAPAN else Locale.US))
+        }
     }
     /** The one mark by which the app knows its edition: "es", or nothing in the ordinary one (the meta-data in AndroidManifest.xml, from res or res-es) */
     private fun edition(context: Context) =
         context.packageManager.getApplicationInfo(context.packageName, PackageManager.GET_META_DATA).metaData?.getString("eva2.edition")
     /** For the next start of the app, which comes right after it: so it is written at once. */
     fun choose(context: Context, japanese: Boolean) = kept(context).edit().putString("language", if (japanese) "ja" else "en").commit()
+    fun chooseInterface(context: Context, russian: Boolean) = kept(context).edit().putString("ui_language", if (russian) "ru" else "en").commit()
     private fun kept(context: Context) = context.getSharedPreferences("settings", Context.MODE_PRIVATE)
 
     /** [text] in the player's language, with [values] in the places of {0}, {1} */
     fun t(text: String, vararg values: Any): String {
-        val words = when (language) { 1 -> JAPANESE; 2 -> SPANISH; else -> null }
+        val words = when { russian -> RussianWords.texts; japanese -> JAPANESE; spanish -> SPANISH; else -> null }
         var out = if (words == null) text else words[text] ?: text.also { missing += it }
         values.forEachIndexed { n, value -> out = out.replace("{$n}", value.toString()) }
         return out
     }
     /** A word on a touch button. Some of them mean something else elsewhere. */
-    fun button(word: String) = when (language) { 1 -> BUTTONS[word]; 2 -> BUTTONS_SPANISH[word]; else -> null } ?: word
+    fun button(word: String) = when { russian -> RussianWords.buttons[word]; japanese -> BUTTONS[word]; spanish -> BUTTONS_SPANISH[word]; else -> null } ?: word
     val missing = HashSet<String>() // for the test: what was asked for in vain
 
     private val BUTTONS = mapOf(

@@ -1,5 +1,6 @@
 cmake_minimum_required(VERSION 3.22)
 project(eva2_windows C CXX RC)
+find_package(Python3 REQUIRED COMPONENTS Interpreter)
 
 # The Windows app: the browser version's translated game and host code, the parts the Android and Mac apps have in place of
 # the browser's, and Windows' own around them. All but this folder and app/ stay in their places and are only read.
@@ -17,7 +18,7 @@ add_compile_definitions(UNICODE _UNICODE NOMINMAX WIN32_LEAN_AND_MEAN _WIN32_WIN
 set(CORE "${PORT}/PSPRecomp")
 set(GAME "${PORT}/profile/generated/eva2psp")
 set(HOST "${CMAKE_BINARY_DIR}/host")
-execute_process(COMMAND python3 "${PHONE}/tools/carry_over.py" "${PORT}/profile/host" "${HOST}" RESULT_VARIABLE failed)
+execute_process(COMMAND "${Python3_EXECUTABLE}" "${PHONE}/tools/carry_over.py" "${PORT}/profile/host" "${HOST}" RESULT_VARIABLE failed)
 if(failed)
     message(FATAL_ERROR "carry_over.py stopped")
 endif()
@@ -85,8 +86,8 @@ set(TESTS "${CMAKE_CURRENT_SOURCE_DIR}/../tests")
 file(GLOB APP_SOURCES CONFIGURE_DEPENDS "${APP}/*.cpp")
 add_custom_command(OUTPUT "${CMAKE_BINARY_DIR}/words/words.inc"
     COMMAND "${CMAKE_COMMAND}" -E make_directory "${CMAKE_BINARY_DIR}/words"
-    COMMAND python3 "${APP}/../tools/make_words.py" "${CMAKE_BINARY_DIR}/words/words.inc"
-    DEPENDS ${APP_SOURCES} engine.cpp "${APP}/ja.strings" "${MAC}/app/ja.lproj/Localizable.strings" "${APP}/../tools/make_words.py")
+    COMMAND "${Python3_EXECUTABLE}" "${APP}/../tools/make_words.py" "${CMAKE_BINARY_DIR}/words/words.inc"
+    DEPENDS ${APP_SOURCES} engine.cpp "${APP}/ja.strings" "${APP}/es.strings" "${APP}/ru.strings" "${MAC}/app/ja.lproj/Localizable.strings" "${MAC}/app/es.lproj/Localizable.strings" "${APP}/../tools/make_words.py")
 # The compiler of resources does not say which files it read: without this a new version number stayed out of the program.
 set_source_files_properties("${APP}/app.rc" PROPERTIES OBJECT_DEPENDS "${APP}/version.h;${APP}/app.manifest;${APP}/AppIcon.ico")
 # "test" can be played by a script (tests/script.cpp) and writes to the console it was started from.
@@ -102,4 +103,6 @@ target_link_options(app PRIVATE -mwindows)
 set_target_properties(app PROPERTIES OUTPUT_NAME "Evangelion 2")
 target_sources(test PRIVATE "${TESTS}/script.cpp" "${TESTS}/peek.cpp")
 target_compile_definitions(test PRIVATE EVA2_TESTS)
-add_custom_command(TARGET app POST_BUILD COMMAND x86_64-w64-mingw32-strip "$<TARGET_FILE:app>" VERBATIM)
+if(CMAKE_STRIP)
+    add_custom_command(TARGET app POST_BUILD COMMAND "${CMAKE_STRIP}" "$<TARGET_FILE:app>" VERBATIM)
+endif()
