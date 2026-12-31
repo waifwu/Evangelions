@@ -24,7 +24,10 @@ std::string narrow(std::wstring_view text);
 // Its window and its sign that it runs are its own as well, or the two would take each other for a second start.
 // installer/installer.nsi has the same names.
 namespace edition {
-#ifdef EVA2_SPANISH
+#ifdef EVA2_UI_PREVIEW
+inline constexpr wchar_t kName[] = L"Evangelion 2 UI Preview", kTitle[] = L"Evangelion 2 — UI preview (no game)",
+                         kClass[] = L"Evangelion2UiPreview", kAlone[] = L"Evangelion2UiPreviewOnly", kSetup[] = L"";
+#elif defined(EVA2_SPANISH)
 inline constexpr wchar_t kName[] = L"Evangelion 2 Español", kTitle[] = L"Neon Genesis Evangelion 2 Español · Master Edition", kClass[] = L"Evangelion2SpanishGame",
                          kAlone[] = L"Evangelion2AnotherCasesSpanish", kSetup[] = L"Evangelion2-ES-Setup.exe";
 #else

@@ -45,6 +45,14 @@ bash eva2_windows/tools/test_ui_msys2.sh --preview
 
 The tests exercise every generated dictionary key, numeric and string substitutions, persisted language choices across separate processes, and the Japanese and Spanish editions' selection behavior. They write settings only under `eva2_windows/build/ui-language-msys2/`, never into the installed application's save directory. The optional dialog is a text preview, not the game's actual settings screen.
 
+For visual testing of the actual native app menu and settings panels without a game, run:
+
+```bash
+bash eva2_windows/tools/preview_ui_msys2.sh
+```
+
+The preview links the real app shell against a test-only rendering stub. It starts with Russian settings open, draws the real panel bitmaps over a plain background, exercises the real language restart/confirmation path (a session is simulated), and disables gameplay, gamepad polling and network updates. It has a separate window identity and requires an isolated `-saves` folder; the script creates one under `build/ui-shell-msys2`. Neither the installed game files nor its saves are used. Close the preview and report any text clipping or switch problems before testing a full game build.
+
 For the full native Windows executable, once PSPRecomp and the generated C++ sources are available (see the top-level README's build prerequisites):
 
 ```bash

@@ -843,6 +843,13 @@ int WINAPI wWinMain(HINSTANCE self, HINSTANCE, wchar_t *, int) {
     g_quiet = given.contains(L"-quiet");
 #endif
 
+#ifdef EVA2_UI_PREVIEW
+    if (!given.contains(L"-saves")) {
+        MessageBoxW(nullptr, L"Start this program through preview_ui_msys2.sh for isolated settings.", L"UI preview", MB_OK);
+        return 2;
+    }
+    SetProcessDpiAwarenessContext(DPI_AWARENESS_CONTEXT_PER_MONITOR_AWARE_V2);
+#endif
     if (given.contains(L"-saves")) g_folder = given[L"-saves"];
     else {
         wchar_t *roaming = nullptr;
